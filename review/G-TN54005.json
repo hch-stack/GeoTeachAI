@@ -1,0 +1,34 @@
+{
+ "id": "G-TN54005",
+ "title": "鐵路與換電設施",
+ "sources": [
+  "https://data.gov.tw/dataset/33425",
+  "https://data.gov.tw/dataset/106247",
+  "https://data.gov.tw/dataset/8410",
+  "https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee",
+  "https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ods.railway.gov.tw",
+  "vipmbr.cpc.com.tw"
+ ],
+ "provider": {
+  "33425": "國營臺灣鐵路股份有限公司",
+  "106247": "台灣中油股份有限公司",
+  "8410": "戶政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/33425",
+  "https://data.gov.tw/api/v2/rest/dataset/106247",
+  "https://data.gov.tw/api/v2/rest/dataset/8410"
+ ],
+ "evidence": null,
+ "layers": []
+}

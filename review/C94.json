@@ -1,0 +1,24 @@
+{
+ "id": "C94",
+ "title": "貨櫃港口運量",
+ "sources": [
+  "https://data.worldbank.org/indicator/IS.SHP.GOOD.TU"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "IS.SHP.GOOD.TU": "UN Conference on Trade and Development (UNCTAD), uri: http://unctad.org/en/Pages/statistics.aspx"
+ },
+ "period": "2015 年，166 個經濟體",
+ "unit": "TEU",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/IS.SHP.GOOD.TU?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

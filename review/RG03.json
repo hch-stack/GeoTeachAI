@@ -1,0 +1,27 @@
+{
+ "id": "RG03",
+ "title": "中國｜都市集中與大城市",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS",
+  "https://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division",
+  "EN.URB.MCTY.TL.ZS": "World Urbanization Prospects 2018, United Nations (UN), uri: https://population.un.org/wup/, publisher: UN Population Division, date published: 2018"
+ },
+ "period": "中國｜2010–2024，共同有值 15 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/EN.URB.MCTY.TL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

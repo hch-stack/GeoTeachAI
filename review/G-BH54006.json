@@ -1,0 +1,26 @@
+{
+ "id": "G-BH54006",
+ "title": "雲邊緩衝距離會讓比較失效嗎",
+ "sources": [
+  "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+  "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1",
+  "https://www.usgs.gov/landsat-missions/landsat-data-access"
+ ],
+ "hosts": [
+  "planetarycomputer.microsoft.com",
+  "www.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1",
+  "https://www.usgs.gov/landsat-missions/landsat-data-access"
+ ],
+ "evidence": null,
+ "layers": []
+}

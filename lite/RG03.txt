@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG03.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG03.csv
 共 15 筆。第一列核對 中國 | CHN | 2010 | 49.2340270628041 | 23.2701013302634
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG03.json
 畫圖 1 中國｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG03&year=2010-2024&chart=line&country=CHN&metric=SP.URB.TOTL.IN.ZS
 畫圖 2 中國｜百萬以上城市人口占全體人口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG03&year=2010-2024&chart=line&country=CHN&metric=EN.URB.MCTY.TL.ZS
 畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG03&year=2010-2024&chart=scatter&country=CHN

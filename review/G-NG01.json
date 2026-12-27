@@ -1,0 +1,26 @@
+{
+ "id": "G-NG01",
+ "title": "南北半球的一月與七月",
+ "sources": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=48.85&longitude=2.35&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+  "https://archive-api.open-meteo.com/v1/archive?latitude=-33.87&longitude=151.21&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+  "https://open-meteo.com/en/terms"
+ ],
+ "hosts": [
+  "archive-api.open-meteo.com",
+  "open-meteo.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=-33.87&longitude=151.21&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+  "https://open-meteo.com/en/terms"
+ ],
+ "evidence": null,
+ "layers": []
+}

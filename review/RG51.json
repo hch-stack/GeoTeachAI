@@ -1,0 +1,27 @@
+{
+ "id": "RG51",
+ "title": "南部非洲｜年齡結構",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+  "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.POP.0014.TO.ZS": "United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division",
+  "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"
+ },
+ "period": "賴索托、史瓦帝尼、南非｜2010–2024，共同有值 15 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

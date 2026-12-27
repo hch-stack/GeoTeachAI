@@ -1,0 +1,36 @@
+{
+ "id": "CU35",
+ "title": "黃石國家公園的遊客季節性",
+ "sources": [
+  "https://www.nps.gov/yell/planyourvisit/visitationstats.htm"
+ ],
+ "hosts": [
+  "www.nps.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "美國國家公園署遊客統計 · 同源或同系列。依公園、月份及遊憩造訪人次比對，為同機構原表。",
+ "leads_not_proof": [
+  "https://irma.nps.gov/Stats/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://irma.nps.gov/Stats/",
+  "provider": "美國國家公園署遊客統計",
+  "scope": "依公園、月份及遊憩造訪人次比對，為同機構原表。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.nps.gov/yell/planyourvisit/visitationstats.htm",
+   "https://irma.nps.gov/Stats/"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "原機關資料集或清冊改由其他介面查詢，未提供另一套觀測。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

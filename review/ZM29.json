@@ -1,0 +1,38 @@
+{
+ "id": "ZM29",
+ "title": "尼羅河三角洲｜每日氣溫雙產品比對",
+ "sources": [
+  "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=31.0&latitude=30.8&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+  "https://archive-api.open-meteo.com/v1/archive?latitude=30.8&longitude=31.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+ ],
+ "hosts": [
+  "archive-api.open-meteo.com",
+  "power.larc.nasa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "雙產品已比對",
+ "independence": "未確認",
+ "next_check": "NASA POWER 與 ERA5 經 Open-Meteo，2023 UTC 共同 365 日，日均溫平均絕對差 0.958 °C。格點與海拔可能不同，可能共用觀測。",
+ "leads_not_proof": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=30.8&longitude=31.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+ ],
+ "evidence": {
+  "matched": 365,
+  "missing": 0,
+  "mean_power_minus_era5_C": -0.039,
+  "mean_absolute_difference_C": 0.958,
+  "max_absolute_difference_C": 3.27,
+  "request": [
+   31.0,
+   30.8
+  ],
+  "era5": [
+   31.0,
+   30.75
+  ]
+ },
+ "layers": []
+}

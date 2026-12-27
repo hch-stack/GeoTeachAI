@@ -1,0 +1,27 @@
+{
+ "id": "RG14",
+ "title": "澳紐｜農業面積與產值結構",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+  "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)",
+  "NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+ },
+ "period": "澳洲、紐西蘭｜2010–2023，共同有值 14 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

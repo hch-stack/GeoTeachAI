@@ -42,3 +42,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/A3701.csv
 1991 至 2020｜臺北附近格點最高溫達35°C日數 · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=A3701&year=1991-2020&chart=line&metric=%E6%9C%80%E9%AB%98%E6%BA%AB%E8%87%B3%E5%B0%9135%E5%BA%A6%E6%97%A5%E6%95%B8
 1991 至 2020｜臺北附近格點日降水達50毫米日數 · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=A3701&year=1991-2020&chart=line&metric=%E9%99%8D%E6%B0%B4%E8%87%B3%E5%B0%9150%E6%AF%AB%E7%B1%B3%E6%97%A5%E6%95%B8
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 中央氣象署 CODiS · 產品不同，原始獨立性未證。同站同日重算門檻日數，臺北測站不能直接代替附近格網。 https://hch-stack.github.io/GeoTeachAI/review/A3701.json

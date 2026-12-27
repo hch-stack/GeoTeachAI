@@ -5,3 +5,4 @@ https://rest.isric.org/soilgrids/v2.0/properties/query?lon=2.5&lat=48.5&property
 https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-93&lat=42&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean
 https://isric.org/explore/soilgrids
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查實測土壤剖面，同地點同深度配對。檢查 SoilGrids 倍率及模型誤差。 https://hch-stack.github.io/GeoTeachAI/review/N3803.json

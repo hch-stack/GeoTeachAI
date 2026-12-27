@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG105.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG105.csv
 共 42 筆。第一列核對 澳洲 | AUS | 2010 | 7.85430947824939 | 65.8063560806535
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG105.json
 畫圖 1 澳洲｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=AUS&metric=NV.IND.MANF.ZS
 畫圖 2 澳洲｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=AUS&metric=NV.SRV.TOTL.ZS
 畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=AUS

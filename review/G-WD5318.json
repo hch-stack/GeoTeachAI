@@ -1,0 +1,26 @@
+{
+ "id": "G-WD5318",
+ "title": "小學入學規定年齡（歲）",
+ "sources": [
+  "https://data.worldbank.org/indicator/SE.PRM.AGES",
+  "https://api.worldbank.org/v2/country/all/indicator/SE.PRM.AGES?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SE.PRM.AGES": "Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SE.PRM.AGES?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

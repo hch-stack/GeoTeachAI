@@ -1,0 +1,36 @@
+{
+ "id": "EXT020",
+ "title": "全球｜地震警報與災害風險",
+ "sources": [
+  "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ"
+ ],
+ "hosts": [
+  "www.gdacs.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USGS ComCat · 可能共用資料，待追溯。限地震事件的時間、位置與規模。警報層級無法靠規模獨立確認，可能共用震源。",
+ "leads_not_proof": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "provider": "USGS ComCat",
+  "scope": "限地震事件的時間、位置與規模。警報層級無法靠規模獨立確認，可能共用震源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ",
+   "https://earthquake.usgs.gov/fdsnws/event/1/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

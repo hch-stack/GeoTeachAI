@@ -1,0 +1,36 @@
+{
+ "id": "M-01",
+ "title": "從經緯度找位置",
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/latitude.html"
+ ],
+ "hosts": [
+  "oceanservice.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "EPSG Registry · 僅補充背景或方法。核對經緯度軸順序與坐標基準，不能代替地名查詢。",
+ "leads_not_proof": [
+  "https://epsg.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://epsg.org/",
+  "provider": "EPSG Registry",
+  "scope": "核對經緯度軸順序與坐標基準，不能代替地名查詢。",
+  "checked": true,
+  "evidence_urls": [
+   "https://oceanservice.noaa.gov/facts/latitude.html",
+   "https://epsg.org/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

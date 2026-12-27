@@ -13,3 +13,5 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH16.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 加拿大湖泊與極圈 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH16&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroLAKES 資料說明，依座標辨識湖泊、核對圖形及面積計算方式。時期、岸線簡化與共用上游待查。 https://hch-stack.github.io/GeoTeachAI/review/PH16.json
+可搭配圖層 lakes https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

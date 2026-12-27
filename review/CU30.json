@@ -1,0 +1,38 @@
+{
+ "id": "CU30",
+ "title": "核電的排放與廢料",
+ "sources": [
+  "https://www.eia.gov/energyexplained/nuclear/nuclear-power-and-the-environment.php"
+ ],
+ "hosts": [
+  "www.eia.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "IAEA · 互補。核對放射性廢棄物管理，不能由廢棄量推估生命週期碳排。",
+ "leads_not_proof": [
+  "https://www.iaea.org/topics/radioactive-waste-and-spent-fuel-management"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.iaea.org/topics/radioactive-waste-and-spent-fuel-management",
+  "provider": "IAEA",
+  "scope": "核對放射性廢棄物管理，不能由廢棄量推估生命週期碳排。",
+  "checked": true,
+  "original_url": "https://www.iaea.org/topics/radioactive-waste-management",
+  "original_http": "404",
+  "original_result": "找不到頁面",
+  "evidence": "放射性廢棄物與用過核燃料管理專題。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "放射性廢棄物與用過核燃料管理專題。"
+ },
+ "origin_status": "互補"
+}

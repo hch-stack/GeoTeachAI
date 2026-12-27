@@ -1,0 +1,36 @@
+{
+ "id": "C60",
+ "title": "氣象站月相對溼度與風速常年值",
+ "sources": [
+  "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html"
+ ],
+ "hosts": [
+  "www.cwa.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NASA POWER · 產品不同，原始獨立性未證。臺北格網降水、風速與濕度；高雄等地須改座標。測站和格網的高度、時間及降水日均口徑不同。",
+ "leads_not_proof": [
+  "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,WS10M,RH2M&community=AG&longitude=121.51&latitude=25.03&format=JSON"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,WS10M,RH2M&community=AG&longitude=121.51&latitude=25.03&format=JSON",
+  "provider": "NASA POWER",
+  "scope": "臺北格網降水、風速與濕度；高雄等地須改座標。測站和格網的高度、時間及降水日均口徑不同。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,WS10M,RH2M&community=AG&longitude=121.51&latitude=25.03&format=JSON"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "測站或插值氣候資料與再分析產品不同，但可能共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

@@ -1,0 +1,27 @@
+{
+ "id": "B37059",
+ "title": "生物紀錄分布｜Straßen- und Anlagenbaumbestand Berlin",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=c16570d5-882f-4626-9511-3e8c0b288b08&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/75ssj5",
+  "https://www.gbif.org/dataset/c16570d5-882f-4626-9511-3e8c0b288b08"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/75ssj5",
+  "https://www.gbif.org/dataset/c16570d5-882f-4626-9511-3e8c0b288b08"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -8,3 +8,5 @@ https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_bo
 https://github.com/fraxen/tectonicplates
 https://opendatacommons.org/licenses/by/1-0/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 地震目錄部分配對 以事件碼核對 USGS 與 GFZ 配對，按題目篩選地區和日期。未配對或一對多須人工查證。 https://hch-stack.github.io/GeoTeachAI/review/G-PL48.json
+可搭配圖層 quakes、plates、volcano https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

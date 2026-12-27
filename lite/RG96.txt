@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG96.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG96.csv
 共 45 筆。第一列核對 斐濟 | FJI | 2010 | 58.407772304324 | 19.1767925561029
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG96.json
 畫圖 1 斐濟｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=FJI&metric=AG.LND.FRST.ZS
 畫圖 2 斐濟｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=FJI&metric=AG.LND.AGRI.ZS
 畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=scatter&country=FJI

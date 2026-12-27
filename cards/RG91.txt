@@ -16,3 +16,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/RG91.csv
 塔吉克｜人均內部可再生淡水資源（立方公尺／人） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=TJK&metric=ER.H2O.INTR.PC
 https://hch-stack.github.io/GeoTeachAI/api/RG91-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/RG91.json

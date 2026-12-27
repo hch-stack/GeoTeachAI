@@ -1,0 +1,26 @@
+{
+ "id": "G-NT11",
+ "title": "都市計畫中的人口設定",
+ "sources": [
+  "https://data.gov.tw/dataset/84136",
+  "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=b0bfa9e4-2b20-4409-bcc2-0c84fcd765b2"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "newdatacenter.taichung.gov.tw"
+ ],
+ "provider": {
+  "84136": "臺中市政府都市發展局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/84136"
+ ],
+ "evidence": null,
+ "layers": []
+}

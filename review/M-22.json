@@ -1,0 +1,36 @@
+{
+ "id": "M-22",
+ "title": "沖積扇與三角洲的位置",
+ "sources": [
+  "https://maps.nlsc.gov.tw/"
+ ],
+ "hosts": [
+  "maps.nlsc.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "水利署 · 僅補充背景或方法。比對河名、流域位置與上下游地貌。示意河圖不可量測精確侵蝕量。",
+ "leads_not_proof": [
+  "https://www.wra.gov.tw/cl.aspx?n=3256"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.wra.gov.tw/cl.aspx?n=3256",
+  "provider": "水利署",
+  "scope": "比對河名、流域位置與上下游地貌。示意河圖不可量測精確侵蝕量。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.nlsc.gov.tw/",
+   "https://www.wra.gov.tw/cl.aspx?n=3256"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

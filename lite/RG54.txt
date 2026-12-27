@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG54.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG54.csv
 共 45 筆。第一列核對 肯亞 | KEN | 2010 | 9.75253891836806 | 1710.1
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG54.json
 畫圖 1 肯亞｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=KEN&metric=AG.LND.ARBL.ZS
 畫圖 2 肯亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=KEN&metric=AG.YLD.CREL.KG
 畫圖 3 肯亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=KEN

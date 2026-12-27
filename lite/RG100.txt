@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG100.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG100.csv
 共 45 筆。第一列核對 澳洲 | AUS | 2010 | 19.7115285536661 | 20.8501794073489
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG100.json
 畫圖 1 澳洲｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=AUS&metric=NE.EXP.GNFS.ZS
 畫圖 2 澳洲｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=AUS&metric=NE.IMP.GNFS.ZS
 畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=AUS

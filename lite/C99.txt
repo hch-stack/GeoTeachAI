@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C99.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C99.csv
 共 216 筆。第一列核對 荷屬阿魯巴 | ABW | 2024 | 68.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C99.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 CHI、GIB
 畫圖 1 國際移民存量占人口（%） · 2024 map world https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=map&method=quantile

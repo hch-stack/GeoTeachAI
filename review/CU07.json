@@ -1,0 +1,36 @@
+{
+ "id": "CU07",
+ "title": "格拉納達與伊比利半島政權",
+ "sources": [
+  "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492"
+ ],
+ "hosts": [
+  "www.metmuseum.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "UNESCO 世界遺產中心 · 僅補充背景或方法。查歷史城址、宗教建築與登錄範圍，不能由建築直接推論宗教人口。",
+ "leads_not_proof": [
+  "https://whc.unesco.org/en/list/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://whc.unesco.org/en/list/",
+  "provider": "UNESCO 世界遺產中心",
+  "scope": "查歷史城址、宗教建築與登錄範圍，不能由建築直接推論宗教人口。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492",
+   "https://whc.unesco.org/en/list/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

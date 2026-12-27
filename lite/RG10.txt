@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG10.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG10.csv
 共 45 筆。第一列核對 印度 | IND | 2010 | 1347.51939071367 | 1.45460361883041
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG10.json
 畫圖 1 孟加拉｜人均 GDP（當年美元） line  https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=BGD&metric=NY.GDP.PCAP.CD
 畫圖 2 孟加拉｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=BGD&metric=SP.POP.GROW
 畫圖 3 孟加拉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=scatter&country=BGD

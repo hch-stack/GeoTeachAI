@@ -1,0 +1,36 @@
+{
+ "id": "EXT138",
+ "title": "臺灣｜農村發展與坡地水保",
+ "sources": [
+  "https://www.ardswc.gov.tw/"
+ ],
+ "hosts": [
+  "www.ardswc.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "農村水保署土石流及大規模崩塌防災資訊網 · 可能共用資料，待追溯。比對土石流潛勢溪流與警戒範圍，不能當成實際受災面積。",
+ "leads_not_proof": [
+  "https://246.ardswc.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://246.ardswc.gov.tw/",
+  "provider": "農村水保署土石流及大規模崩塌防災資訊網",
+  "scope": "比對土石流潛勢溪流與警戒範圍，不能當成實際受災面積。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.ardswc.gov.tw/",
+   "https://246.ardswc.gov.tw/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "機關、協作網絡或底層產品重疊，不能單憑入口差異判為獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

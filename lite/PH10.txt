@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH10.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH10.csv
 共 2 筆。第一列核對 冰穹A | Dome A (Argus) | 102 | 77.3477 | -80.356 | 4093.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH10.json
 畫圖 1 南極冰穹與文森山 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH10&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 經度 | 緯度 | 圖載高程公尺
 冰穹A | Dome A (Argus) | 102 | 77.3477 | -80.356 | 4093.0

@@ -1,0 +1,24 @@
+{
+ "id": "G-NG09",
+ "title": "土壤含水率的月際變動",
+ "sources": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=25.03&longitude=121.56&start_date=2023-01-01&end_date=2023-12-31&hourly=soil_temperature_0_to_7cm,soil_temperature_28_to_100cm,soil_moisture_0_to_7cm,soil_moisture_28_to_100cm&models=era5_land&timezone=GMT",
+  "https://open-meteo.com/en/terms"
+ ],
+ "hosts": [
+  "archive-api.open-meteo.com",
+  "open-meteo.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/terms"
+ ],
+ "evidence": null,
+ "layers": []
+}

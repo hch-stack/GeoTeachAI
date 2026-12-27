@@ -1,0 +1,36 @@
+{
+ "id": "M-34",
+ "title": "工業區位與產業群聚",
+ "sources": [
+  "https://www.sipa.gov.tw/"
+ ],
+ "hosts": [
+  "www.sipa.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "經濟部產業園區管理局 · 僅補充背景或方法。比對園區位置與產業範圍，與科學園區主管機關不同。",
+ "leads_not_proof": [
+  "https://www.bip.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.bip.gov.tw/",
+  "provider": "經濟部產業園區管理局",
+  "scope": "比對園區位置與產業範圍，與科學園區主管機關不同。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.sipa.gov.tw/",
+   "https://www.bip.gov.tw/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

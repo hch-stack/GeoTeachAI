@@ -1,0 +1,36 @@
+{
+ "id": "EXT115",
+ "title": "阿根廷｜國家統計與物價",
+ "sources": [
+  "https://www.indec.gob.ar/"
+ ],
+ "hosts": [
+  "www.indec.gob.ar"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 可能共用資料，待追溯。比對年度消費者物價增幅，非月指數，可能用國家原表。",
+ "leads_not_proof": [
+  "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG",
+  "provider": "世界銀行 WDI",
+  "scope": "比對年度消費者物價增幅，非月指數，可能用國家原表。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.indec.gob.ar/",
+   "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "WDI 經濟數據可能由各國統計機關報送，分區數值也無法由國家總額反推。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

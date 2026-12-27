@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C89.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C89.csv
 共 176 筆。第一列核對 荷屬阿魯巴 | ABW | 2017 | 34.1019340520778
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C89.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 畫圖 1 製成品占商品出口（%） · 2017 map world https://hch-stack.github.io/GeoTeachAI/?id=C89&year=2017&chart=map&method=quantile
 畫圖 2 製成品占商品出口（%） · 2017 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C89&year=2017&chart=bar&top=5

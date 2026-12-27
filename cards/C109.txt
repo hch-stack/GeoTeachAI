@@ -13,3 +13,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C109.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 加勒比海｜海拔低於五公尺地區人口占比 · 2015 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C109&year=2015&chart=bar
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/C109.json

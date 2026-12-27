@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C50.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C50.csv
 共 217 筆。第一列核對 荷屬阿魯巴 | ABW | 2022 | 23.5192294269561
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C50.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 CHI、GIB、XKX
 畫圖 1 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 map world https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=map&method=quantile

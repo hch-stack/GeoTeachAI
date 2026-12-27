@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C91.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C91.csv
 共 3 筆。第一列核對 俄羅斯 | RUS | 2024 | 5727.09458928298 | 公斤油當量／人
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C91.json
 畫圖 1 俄羅斯與北美｜人均能源使用 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C91&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 俄羅斯 | RUS | 2024 | 5727.09458928298 | 公斤油當量／人

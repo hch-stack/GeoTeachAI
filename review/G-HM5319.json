@@ -1,0 +1,40 @@
+{
+ "id": "G-HM5319",
+ "title": "東亞港口總覽與江戶灣詳圖",
+ "sources": [
+  "https://maps.lib.utexas.edu/maps/historical/jedo_bay_1858.jpg",
+  "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "hosts": [
+  "maps.lib.utexas.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "日本國立國會圖書館 · 尚未定位對應資料。已讀品川宿、東海道與江戶關係的圖像展頁，只能補江戶灣西岸局部脈絡，不能用以校正整張港灣圖。",
+ "leads_not_proof": [
+  "https://www.ndl.go.jp/en/landmarks/sights/shinagawa",
+  "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.ndl.go.jp/en/landmarks/sights/shinagawa",
+  "provider": "日本國立國會圖書館",
+  "scope": "已讀品川宿、東海道與江戶關係的圖像展頁，只能補江戶灣西岸局部脈絡，不能用以校正整張港灣圖。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.lib.utexas.edu/maps/historical/jedo_bay_1858.jpg",
+   "https://www.ndl.go.jp/en/landmarks/sights/shinagawa"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未定位可對照的具體圖幅、藏品或原始測量。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

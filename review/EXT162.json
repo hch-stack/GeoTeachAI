@@ -1,0 +1,36 @@
+{
+ "id": "EXT162",
+ "title": "全球｜剖面浮標溫鹽觀測",
+ "sources": [
+  "https://argo.ucsd.edu/data/"
+ ],
+ "hosts": [
+  "argo.ucsd.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA AOML · 產品不同，原始獨立性未證。可比較海流或海表溫度背景，浮標多年平均不等於單站實況、風浪或深層剖面。",
+ "leads_not_proof": [
+  "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json",
+  "provider": "NOAA AOML",
+  "scope": "可比較海流或海表溫度背景，浮標多年平均不等於單站實況、風浪或深層剖面。",
+  "checked": true,
+  "evidence_urls": [
+   "https://argo.ucsd.edu/data/",
+   "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "浮標計畫與漂流浮標氣候統計不同，尚未定位同時空同深度的可比較實測。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

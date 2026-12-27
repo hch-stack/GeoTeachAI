@@ -1,0 +1,36 @@
+{
+ "id": "M-18",
+ "title": "沙漠一定很熱嗎？",
+ "sources": [
+  "https://www.worldclim.org/data/worldclim21.html"
+ ],
+ "hosts": [
+  "www.worldclim.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NASA POWER · 產品不同，原始獨立性未證。以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。",
+ "leads_not_proof": [
+  "https://power.larc.nasa.gov/data-access-viewer/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://power.larc.nasa.gov/data-access-viewer/",
+  "provider": "NASA POWER",
+  "scope": "以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.worldclim.org/data/worldclim21.html",
+   "https://power.larc.nasa.gov/data-access-viewer/"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "測站或插值氣候資料與再分析產品不同，但可能共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

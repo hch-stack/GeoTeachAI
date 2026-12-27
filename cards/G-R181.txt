@@ -3,3 +3,4 @@ https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly
 https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt
 https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。 https://hch-stack.github.io/GeoTeachAI/review/G-R181.json

@@ -21,3 +21,4 @@ us6000ue3p | 2026-11-28T13:15:07.416000+00:00 | 60 km NNW of Yelizovo, Russia | 
 震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 5000 km · 範圍計數 https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=5000
 https://hch-stack.github.io/GeoTeachAI/api/EQ01-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 GFZ GEOFON · 可能共用資料，待追溯。示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。 https://hch-stack.github.io/GeoTeachAI/review/EQ01.json

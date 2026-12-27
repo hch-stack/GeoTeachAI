@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5336636",
+ "title": "雲林縣公告無菸休憩空間(非公園綠地)",
+ "sources": [
+  "https://data.gov.tw/dataset/36636",
+  "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTM1NjMvMjcxMjc1LzlmMTExZTk2LTU1NjgtNDcwYS05YWI1LTAwZmU2Y2FlN2EwMy5jc3Y%3d&n=6Zuy5p6X57ij5YWs5ZGK54Sh6I%2b45LyR5oap56m66ZaTKOmdnuWFrOWckue2oOWcsCkuY3N2&icon=.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ws.yunlin.gov.tw"
+ ],
+ "provider": {
+  "36636": "雲林縣衛生局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/36636"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -4,3 +4,4 @@ EOX · 圖磚規格 · 入口抽查 2026-12-27
 讀 Layer、Style 與 TileMatrixSet，各層署名及授權可能不同。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 NASA Earthdata GIBS · 可能共用資料，待追溯。比較全球影像 WMTS 圖層、日期與坐標系，不能假設原始衛星或解析度相同。 https://hch-stack.github.io/GeoTeachAI/review/EXT145.json

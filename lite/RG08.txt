@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG08.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG08.csv
 共 45 筆。第一列核對 越南 | VNM | 2010 | 113.977687539714 | 33.0228771360005
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG08.json
 畫圖 1 馬來西亞｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=line&country=MYS&metric=NE.TRD.GNFS.ZS
 畫圖 2 馬來西亞｜工業含營造業增加值占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=line&country=MYS&metric=NV.IND.TOTL.ZS
 畫圖 3 馬來西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=scatter&country=MYS

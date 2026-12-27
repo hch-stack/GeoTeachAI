@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG30.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG30.csv
 共 45 筆。第一列核對 捷克 | CZE | 2010 | 20.6982379160476 | 86.3959344740362
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG30.json
 畫圖 1 捷克｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=CZE&metric=NV.IND.MANF.ZS
 畫圖 2 捷克｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=CZE&metric=TX.VAL.MANF.ZS.UN
 畫圖 3 捷克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=scatter&country=CZE

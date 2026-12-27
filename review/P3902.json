@@ -1,0 +1,24 @@
+{
+ "id": "P3902",
+ "title": "一歐元兌美元雙機構報價",
+ "sources": [
+  "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+  "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata"
+ ],
+ "hosts": [
+  "data-api.ecb.europa.eu",
+  "www.federalreserve.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "聯準會連線受阻。只有歐洲央行資料，無法完成每日匯率比對。",
+ "leads_not_proof": [
+  "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C22.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C22.csv
 共 22 筆。第一列核對 宜蘭縣 | 110.12
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C22.json
 畫圖 1 2025｜縣市生活用水指數（等權平均＝100） bar  https://hch-stack.github.io/GeoTeachAI/?id=C22&year=2025&chart=bar
 縣市 | 每人每日生活用水相對指數
 宜蘭縣 | 110.12

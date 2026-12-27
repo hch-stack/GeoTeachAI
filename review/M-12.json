@@ -1,0 +1,36 @@
+{
+ "id": "M-12",
+ "title": "衛星如何觀察地表",
+ "sources": [
+  "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/"
+ ],
+ "hosts": [
+  "science.nasa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Google／WRI Dynamic World · 僅補充背景或方法。利用 Sentinel-2 衍生分類圖輔助核對地表特徵與日期，不驗證 WMTS 參數。",
+ "leads_not_proof": [
+  "https://dynamicworld.app/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://dynamicworld.app/",
+  "provider": "Google／WRI Dynamic World",
+  "scope": "利用 Sentinel-2 衍生分類圖輔助核對地表特徵與日期，不驗證 WMTS 參數。",
+  "checked": true,
+  "evidence_urls": [
+   "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/",
+   "https://dynamicworld.app/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

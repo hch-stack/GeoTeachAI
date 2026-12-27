@@ -36,3 +36,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C78.csv
 2020｜各縣市耕作地與水源 · 主要水源地下水公頃 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E4%B8%BB%E8%A6%81%E6%B0%B4%E6%BA%90%E5%9C%B0%E4%B8%8B%E6%B0%B4%E5%85%AC%E9%A0%83
 2020｜各縣市耕作地與水源 · 無灌溉公頃 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E7%84%A1%E7%81%8C%E6%BA%89%E5%85%AC%E9%A0%83
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C78.json

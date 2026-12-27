@@ -1,0 +1,38 @@
+{
+ "id": "ZE16",
+ "title": "地中海東部｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=34.0,16.00000|34.0,16.50000|34.0,17.00000|34.0,17.50000|34.0,18.00000|34.0,18.50000|34.0,19.00000|34.0,19.50000|34.0,20.00000|34.0,20.50000|34.0,21.00000|34.0,21.50000|34.0,22.00000|34.0,22.50000|34.0,23.00000|34.0,23.50000|34.0,24.00000|34.0,24.50000|34.0,25.00000|34.0,25.50000|34.0,26.00000|34.0,26.50000|34.0,27.00000|34.0,27.50000|34.0,28.00000|34.0,28.50000|34.0,29.00000|34.0,29.50000|34.0,30.00000|34.0,30.50000|34.0,31.00000|34.0,31.50000|34.0,32.00000|34.0,32.50000|34.0,33.00000|34.0,33.50000|34.0,34.00000|34.0,34.50000|34.0,35.00000|34.0,35.50000|34.0,36.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（26.0°, 34.0°）。ETOPO1 -2873 m，ETOPO 2022 最近格心 -2869.8 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7440][12360]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7440][12360]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（26.0°, 34.0°）。ETOPO1 -2873 m，ETOPO 2022 最近格心 -2869.8 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

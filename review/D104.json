@@ -1,0 +1,24 @@
+{
+ "id": "D104",
+ "title": "東非與北歐｜國會單院或下議院女性議席",
+ "sources": [
+  "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SG.GEN.PARL.ZS": "Monthly ranking of women in national parliaments, Inter-Parliamentary Union (IPU), uri: https://data.ipu.org/women-ranking/, note: For the year of 1998, the data is as of August 10, 1998., type: Excel, date accessed: 2026-03-29"
+ },
+ "period": "2022 年｜盧安達、肯亞、瑞典",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查原始史料或普查問卷。保留自我認同、調查語言及年代。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SG.GEN.PARL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

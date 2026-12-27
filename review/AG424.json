@@ -1,0 +1,26 @@
+{
+ "id": "AG424",
+ "title": "臺南白河區香蕉作物分布",
+ "sources": [
+  "https://data.tainan.gov.tw/Resource/b32cda27-4513-4b41-a025-86e8d6d4ea14?fileId=6b856f98-e3f4-4d43-82d2-13624213113f&importFileType=ShapeFile&handler=DLGisFile",
+  "https://data.gov.tw/dataset/100204"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.tainan.gov.tw"
+ ],
+ "provider": {
+  "100204": "臺南市政府農業局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/100204"
+ ],
+ "evidence": null,
+ "layers": []
+}

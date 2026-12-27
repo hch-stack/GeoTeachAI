@@ -1,0 +1,38 @@
+{
+ "id": "G-GE5114",
+ "title": "震央位置有多精確？",
+ "sources": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+  "https://earthquake.usgs.gov/data/comcat/"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GFZ GEOFON · 可能共用資料，待追溯。示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。",
+ "leads_not_proof": [
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5",
+  "https://earthquake.usgs.gov/data/comcat/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5",
+  "provider": "GFZ GEOFON",
+  "scope": "示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。",
+  "checked": true,
+  "evidence_urls": [
+   "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+   "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "須查事件解算機構、首選震源與測站到時清單，目錄間可能轉載或共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5336639",
+ "title": "雲林縣公告無菸環境-國中無菸人行道",
+ "sources": [
+  "https://data.gov.tw/dataset/36639",
+  "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTM1NjMvMjcxMjc3LzZjYTE2ZjY5LTI3OGMtNGFjOC04NzY2LWIyMjY3NTc4NThmMS5jc3Y%3d&n=6Zuy5p6X57ij5YWs5ZGK54Sh6I%2b455Kw5aKDLeWci%2bS4reeEoeiPuOS6uuihjOmBky5jc3Y%3d&icon=.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ws.yunlin.gov.tw"
+ ],
+ "provider": {
+  "36639": "雲林縣衛生局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/36639"
+ ],
+ "evidence": null,
+ "layers": []
+}

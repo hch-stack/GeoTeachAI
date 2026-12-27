@@ -1,0 +1,28 @@
+{
+ "id": "G-OC48A",
+ "title": "紐約海平面在兩個十年間如何變化？",
+ "sources": [
+  "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=8518750&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv",
+  "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json",
+  "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "https://oceanservice.noaa.gov/disclaimer.html"
+ ],
+ "hosts": [
+  "api.tidesandcurrents.noaa.gov",
+  "oceanservice.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json",
+  "https://api.tidesandcurrents.noaa.gov/api/prod/",
+  "https://oceanservice.noaa.gov/disclaimer.html"
+ ],
+ "evidence": null,
+ "layers": []
+}

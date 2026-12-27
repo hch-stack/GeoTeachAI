@@ -1,0 +1,24 @@
+{
+ "id": "C79",
+ "title": "22縣市逐月出生死亡登記",
+ "sources": [
+  "https://data.gov.tw/dataset/77140"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "77140": "戶政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/77140"
+ ],
+ "evidence": null,
+ "layers": []
+}

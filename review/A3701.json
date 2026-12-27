@@ -1,0 +1,35 @@
+{
+ "id": "A3701",
+ "title": "臺北附近格點30年高溫與強降水日數",
+ "sources": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=25.04&longitude=121.51&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_max,precipitation_sum&models=era5&timezone=GMT&elevation=nan"
+ ],
+ "hosts": [
+  "archive-api.open-meteo.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "1991 至 2020",
+ "unit": "日",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "中央氣象署 CODiS · 產品不同，原始獨立性未證。同站同日重算門檻日數，臺北測站不能直接代替附近格網。",
+ "leads_not_proof": [
+  "https://codis.cwa.gov.tw/StationData"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://codis.cwa.gov.tw/StationData",
+  "provider": "中央氣象署 CODiS",
+  "scope": "同站同日重算門檻日數，臺北測站不能直接代替附近格網。",
+  "checked": true,
+  "evidence_urls": [
+   "https://open-meteo.com/en/docs/historical-weather-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "地面紀錄與再分析格網分屬不同產品，未確認同化依賴、深度或觀測時段。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

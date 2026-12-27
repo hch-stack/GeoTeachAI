@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG31.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG31.csv
 共 45 筆。第一列核對 波蘭 | POL | 2010 | 91.19 | 3584.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG31.json
 畫圖 1 匈牙利｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.PRD.FOOD.XD
 畫圖 2 匈牙利｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.YLD.CREL.KG
 畫圖 3 匈牙利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=HUN

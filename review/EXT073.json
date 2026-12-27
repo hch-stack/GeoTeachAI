@@ -1,0 +1,36 @@
+{
+ "id": "EXT073",
+ "title": "臺灣｜本土物種與學名對照",
+ "sources": [
+  "https://taicol.tw/zh-hant"
+ ],
+ "hosts": [
+  "taicol.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GBIF · 可能共用資料，待追溯。比對學名與臺灣出現點，依 occurrenceID 去重，不以紀錄數代替族群。",
+ "leads_not_proof": [
+  "https://api.gbif.org/v1/occurrence/search?country=TW&limit=1"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.gbif.org/v1/occurrence/search?country=TW&limit=1",
+  "provider": "GBIF",
+  "scope": "比對學名與臺灣出現點，依 occurrenceID 去重，不以紀錄數代替族群。",
+  "checked": true,
+  "evidence_urls": [
+   "https://taicol.tw/zh-hant",
+   "https://api.gbif.org/v1/occurrence/search?country=TW&limit=1"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

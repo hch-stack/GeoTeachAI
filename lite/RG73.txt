@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG73.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG73.csv
 共 45 筆。第一列核對 秘魯 | PER | 2010 | 1.40472259309594 | 0.652636898148331
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG73.json
 畫圖 1 玻利維亞｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=BOL&metric=SP.URB.GROW
 畫圖 2 玻利維亞｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=BOL&metric=SP.POP.GROW
 畫圖 3 玻利維亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=scatter&country=BOL

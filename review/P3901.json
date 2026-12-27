@@ -1,0 +1,28 @@
+{
+ "id": "P3901",
+ "title": "花蓮及土耳其強震雙目錄解算",
+ "sources": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2024-04-02T23:55:00&endtime=2024-04-03T00:05:00&minmagnitude=6&format=geojson",
+  "https://geofon.gfz.de/fdsnws/event/1/query?starttime=2024-04-02T23:55:00&endtime=2024-04-03T00:05:00&minmag=6&format=text",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2023-02-06T01:10:00&endtime=2023-02-06T01:25:00&minmagnitude=7&format=geojson",
+  "https://geofon.gfz.de/fdsnws/event/1/query?starttime=2023-02-06T01:10:00&endtime=2023-02-06T01:25:00&minmag=7&format=text"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov",
+  "geofon.gfz.de"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "兩機構窗口取用不完整，不列為已查證。",
+ "leads_not_proof": [
+  "https://geofon.gfz.de/fdsnws/event/1/query?starttime=2024-04-02T23:55:00&endtime=2024-04-03T00:05:00&minmag=6&format=text",
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2023-02-06T01:10:00&endtime=2023-02-06T01:25:00&minmagnitude=7&format=geojson",
+  "https://geofon.gfz.de/fdsnws/event/1/query?starttime=2023-02-06T01:10:00&endtime=2023-02-06T01:25:00&minmag=7&format=text"
+ ],
+ "evidence": null,
+ "layers": []
+}

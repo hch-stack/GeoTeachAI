@@ -1,0 +1,43 @@
+{
+ "id": "ZA19",
+ "title": "印度河平原｜地表氣候、輻射與風",
+ "sources": [
+  "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=70.0&latitude=28.0&format=JSON"
+ ],
+ "hosts": [
+  "power.larc.nasa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。",
+ "leads_not_proof": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=28.0&longitude=70.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.0&longitude=70.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan",
+  "provider": "Copernicus ERA5 / Open-Meteo",
+  "scope": "已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。",
+  "checked": true,
+  "points": [
+   [
+    70.0,
+    28.0
+   ]
+  ],
+  "evidence_urls": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.74&latitude=25.13&format=JSON",
+   "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/",
+   "https://open-meteo.com/en/docs/historical-weather-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "NASA POWER 氣象項目採 MERRA-2（抽查 CL36 回應），候選指定 ERA5。再分析系統分開，但可能同化相同站點與衛星資料。2023 年不能驗證 25 年平均。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

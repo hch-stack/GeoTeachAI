@@ -1,0 +1,36 @@
+{
+ "id": "M-36",
+ "title": "全球供應鏈與國際分工",
+ "sources": [
+  "https://comtradeplus.un.org/"
+ ],
+ "hosts": [
+  "comtradeplus.un.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "聯合國貿易與發展會議 · 可能共用資料，待追溯。按同年、產品、夥伴及貿易方向核對，可能共享海關資料。",
+ "leads_not_proof": [
+  "https://unctadstat.unctad.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://unctadstat.unctad.org/",
+  "provider": "聯合國貿易與發展會議",
+  "scope": "按同年、產品、夥伴及貿易方向核對，可能共享海關資料。",
+  "checked": true,
+  "evidence_urls": [
+   "https://comtradeplus.un.org/",
+   "https://unctadstat.unctad.org/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "國際彙編可能取自同一國家或產業報表，需定位指標、原報送機關與修訂批次。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

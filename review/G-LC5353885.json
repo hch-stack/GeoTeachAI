@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5353885",
+ "title": "臺南市實施耕地三七五減租成果統計表",
+ "sources": [
+  "https://data.gov.tw/dataset/53885",
+  "https://soa.tainan.gov.tw/Api/Service/Get/08a7ccd4-f22d-4b4b-960a-00f96f23ea76"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "soa.tainan.gov.tw"
+ ],
+ "provider": {
+  "53885": "臺南市政府地政局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/53885"
+ ],
+ "evidence": null,
+ "layers": []
+}

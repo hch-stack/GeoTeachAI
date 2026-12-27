@@ -14,3 +14,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C43.csv
 2025｜臺中市蔬菜生產 · 蔥生產公斤 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%94%A5
 https://hch-stack.github.io/GeoTeachAI/api/C43-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C43.json

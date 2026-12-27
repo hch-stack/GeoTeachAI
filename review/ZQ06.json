@@ -1,0 +1,32 @@
+{
+ "id": "ZQ06",
+ "title": "爪哇至小巽他｜規模至少6地震與震源深度",
+ "sources": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "地震目錄部分配對",
+ "independence": "未確認",
+ "next_check": "以事件碼核對 USGS 與 GFZ 配對，按題目篩選地區和日期。未配對或一對多須人工查證。",
+ "leads_not_proof": [
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2020-01-01&endtime=2021-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2021-01-01&endtime=2022-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2022-01-01&endtime=2023-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2023-01-01&endtime=2024-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5"
+ ],
+ "evidence": {
+  "url": "https://hch-stack.github.io/GeoTeachAI/review/evidence.json",
+  "scope": "2020–2024 全球樣本，按事件碼再篩選卡片範圍。僅地震，非火山。"
+ },
+ "layers": [
+  "quakes",
+  "plates"
+ ]
+}

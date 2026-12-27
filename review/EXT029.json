@@ -1,0 +1,36 @@
+{
+ "id": "EXT029",
+ "title": "全球｜地磁活動與極光帶",
+ "sources": [
+  "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json"
+ ],
+ "hosts": [
+  "services.swpc.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GFZ Potsdam · 可能共用資料，待追溯。按 UTC 比較 Kp 指數。指數不能保證個別地點可見極光。",
+ "leads_not_proof": [
+  "https://kp.gfz-potsdam.de/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://kp.gfz-potsdam.de/",
+  "provider": "GFZ Potsdam",
+  "scope": "按 UTC 比較 Kp 指數。指數不能保證個別地點可見極光。",
+  "checked": true,
+  "evidence_urls": [
+   "https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json",
+   "https://kp.gfz-potsdam.de/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同一環境量可由共用站網、測站或清冊衍生，需逐站、逐期或逐版核對出處。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

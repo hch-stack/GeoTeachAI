@@ -4,3 +4,4 @@ https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json
 依 timeSeries 的 timeDefines 對齊 areas，不將預報當歷史觀測。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Open-Meteo · 尚未定位對應資料。核對同座標及起報時間的短期預報。模型可能共用上游，預報不是實況。 https://hch-stack.github.io/GeoTeachAI/review/EXT036.json

@@ -14,3 +14,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH11.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 歐洲山地的高程差 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH11&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 3 個格點。差距最大處為 羅莎峰，圖載 4634 m、格點 4456 m。概化位置非精確地貌點，勿用格網逕改標高。 https://hch-stack.github.io/GeoTeachAI/review/PH11.json

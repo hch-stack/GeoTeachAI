@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/G-NT04.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/G-NT04.csv
 共 24 筆。第一列核對 01-05 | 34.4 | 52.6 | 88.9 | 79.7
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/G-NT04.json
 畫圖 1 2024｜中山國小總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E4%B8%AD%E5%B1%B1%E5%9C%8B%E5%B0%8F
 畫圖 2 2024｜文山國小總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E6%96%87%E5%B1%B1%E5%9C%8B%E5%B0%8F
 畫圖 3 2024｜梧棲衛生所總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E6%A2%A7%E6%A3%B2%E8%A1%9B%E7%94%9F%E6%89%80

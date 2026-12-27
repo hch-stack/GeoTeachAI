@@ -1,0 +1,24 @@
+{
+ "id": "C84",
+ "title": "糧食生產指數",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.PRD.FOOD.XD": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": "2022 年，195 個經濟體",
+ "unit": "2014–2016＝100",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.PRD.FOOD.XD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

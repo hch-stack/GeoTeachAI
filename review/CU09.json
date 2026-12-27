@@ -1,0 +1,24 @@
+{
+ "id": "CU09",
+ "title": "西非可可與公平貿易",
+ "sources": [
+  "https://www.fairtrade.org.uk/farmers-and-workers/cocoa/",
+  "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html"
+ ],
+ "hosts": [
+  "www.fairtrade.net",
+  "www.fairtrade.org.uk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。",
+ "leads_not_proof": [
+  "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,27 @@
+{
+ "id": "RG69",
+ "title": "中美洲｜穀物產出與耕地",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+  "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)",
+  "AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": "貝里斯、瓜地馬拉、宏都拉斯｜2010–2024，共同有值 15 年",
+ "unit": "公斤／公頃、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json",
+  "https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

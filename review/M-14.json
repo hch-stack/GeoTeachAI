@@ -1,0 +1,36 @@
+{
+ "id": "M-14",
+ "title": "極地海冰與冰蓋",
+ "sources": [
+  "https://climate.nasa.gov/vital-signs/arctic-sea-ice/"
+ ],
+ "hosts": [
+  "climate.nasa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NSIDC · 尚未定位對應資料。比較海冰範圍，不能與陸上冰蓋體積直接相比。",
+ "leads_not_proof": [
+  "https://nsidc.org/sea-ice-today"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://nsidc.org/sea-ice-today",
+  "provider": "NSIDC",
+  "scope": "比較海冰範圍，不能與陸上冰蓋體積直接相比。",
+  "checked": true,
+  "evidence_urls": [
+   "https://climate.nasa.gov/vital-signs/arctic-sea-ice/",
+   "https://nsidc.org/sea-ice-today"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未找到同一物件、時段或查詢對象的原始記錄，需先比對識別碼和資料出處。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

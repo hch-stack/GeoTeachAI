@@ -1,0 +1,24 @@
+{
+ "id": "Q11",
+ "title": "濁水溪河道面與縣界套疊",
+ "sources": [
+  "https://data.gov.tw/dataset/25781"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "25781": "經濟部水利署"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/25781"
+ ],
+ "evidence": null,
+ "layers": []
+}

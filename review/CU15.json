@@ -1,0 +1,36 @@
+{
+ "id": "CU15",
+ "title": "海運與中國外銷瓷",
+ "sources": [
+  "https://www.metmuseum.org/essays/east-and-west-chinese-export-porcelain"
+ ],
+ "hosts": [
+  "www.metmuseum.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "英國博物館 · 尚未定位對應資料。依年代、材質、產地搜尋館藏對照，並非同一件展品。",
+ "leads_not_proof": [
+  "https://www.britishmuseum.org/collection"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.britishmuseum.org/collection",
+  "provider": "英國博物館",
+  "scope": "依年代、材質、產地搜尋館藏對照，並非同一件展品。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.metmuseum.org/essays/east-and-west-chinese-export-porcelain",
+   "https://www.britishmuseum.org/collection"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未定位可對照的具體圖幅、藏品或原始測量。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

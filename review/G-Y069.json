@@ -1,0 +1,26 @@
+{
+ "id": "G-Y069",
+ "title": "每百萬人口研發研究人員（全時約當量）",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/SP.POP.SCIE.RD.P6?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/SP.POP.SCIE.RD.P6"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.POP.SCIE.RD.P6": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

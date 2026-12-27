@@ -33,6 +33,21 @@ def first_page(site,packets,groups):
     lines.extend(label+' '+site+'lite/'+key+'.txt' for key,label in groups.items())
     lines+=['可執行 Python 時先審閱 '+site+'draw.py 和 '+site+'chart.py ，兩檔放同一目錄，執行 python draw.py C49 1。無法出圖時回傳相符的畫圖網址。']
     lines.append('世界銀行八項跨年資料，需連線 '+site+'lite/world-series.txt')
+    lines[1:1]=[
+        '補充 20 個探究主題，先讀 '+site+'inquiry/guide.txt',
+        '先查相同年份、地區、定義與單位。轉載同一份調查不算獨立來源，數值有衝突並列來源，不得平均或猜測。',
+        '農糧署 2025 全年作落花生收量 雲林 35007453、彰化 7423920 公斤。臺南本地種與改良種芒果合計 2021–2025 依序 82761171、45544906、87926997、61914224、43981459 公斤。'+site+'inquiry/1.txt',
+        '氣象署 1991–2020 冬季 12、1、2 月平均雨日（≥0.1 mm）相加，基隆 57.0、高雄 9.2 天。非預報。'+site+'inquiry/3.txt',
+        'NOAA ISD 1997 年澎湖與臺北站同時刻 2707 筆平均風速，依序 4.046、2.621 公尺／秒。最多來向東北、東。'+site+'inquiry/4.txt',
+        '水利署重要河川圖 https://www.wra.gov.tw/cp.aspx?n=3257&dn=3258 濁水溪從合歡山主峰與東峰間流至彰化大城與雲林麥寮之間入海。https://www.wra.gov.tw/cp.aspx?n=3281&dn=3282',
+        '畜牧普查只有全國值。查縣市豬與乳牛須另取 '+site+'inquiry/2.txt',
+        '地形、季風、首都高程、地震距離、跨年農業能源水資源 '+site+'inquiry/index.json']
+    lines[1:1]=['全球土壤、岩性、年代、土地覆蓋、地震疊圖與量距 '+site+'spatial/README.txt','逐卡查證 '+site+'review/{id}.json 以卡號取代 {id}。第二網址不等於獨立證據。']
+    lines.insert(1,'推薦方法與限制，可自訂。'+site+'spatial/methods.json')
+    a=json.loads(Path('spatial/results.json').read_text())['summary'][1]
+    assert (a['topic'],a['year'],a['km'])==('quakes','all',100)
+    lines[0:0]=[f"本站預先統計，USGS 全球 2020–2024 UTC 規模≥6，震央距 PB2002 邊界≤100公里 {a['near']}/{a['total']} 起（{a['percent']}%）。不能預測災害。請附製圖連結 "+site+'spatial/lab.html?topic=quakes&year=all&km=100',
+        '地震與火山逐年或全期條件見 '+site+'spatial/summary.txt','NOAA 與 Scripps 獨立觀測 '+site+'review/independent.json']
     text[5:5]=lines
     # Keep local aggregates separate from the original town rows.
     p=packets['C08']
@@ -115,6 +130,7 @@ def publish(cards,groups,site,dump):
                 body.extend(['僅數值 '+site+'api/'+k+'.json','統計表 '+p['csv'],f'共 {len(rows)} 筆。第一列核對 '+' | '.join(rows[0])])
             else:
                 body.append('需連線查詢，預期 27 個單位，未取值不得排名。使用 python draw.py R3901 1 或畫圖網址。')
+            body.append('第二來源查證 '+site+'review/'+k+'.json')
             plots=[]
             for v in views:
                 plots.append('畫圖 '+str(v['number'])+' '+v['title']+' '+v['params']['chart']+' '+v['geo']+' '+v['url'])

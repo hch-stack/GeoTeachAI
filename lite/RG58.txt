@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG58.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG58.csv
 共 45 筆。第一列核對 塞內加爾 | SEN | 2010 | 15.945261535619 | 15.5728888059142
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG58.json
 畫圖 1 甘比亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG58&year=2010-2024&chart=line&country=GMB&metric=NV.AGR.TOTL.ZS
 畫圖 2 甘比亞｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG58&year=2010-2024&chart=line&country=GMB&metric=NV.IND.MANF.ZS
 畫圖 3 甘比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG58&year=2010-2024&chart=scatter&country=GMB

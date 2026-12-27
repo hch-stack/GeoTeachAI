@@ -1,0 +1,35 @@
+{
+ "id": "EXT024",
+ "title": "全球｜IBTrACS熱帶氣旋歷史路徑",
+ "sources": [
+  "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/"
+ ],
+ "hosts": [
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Japan-Meteorological-Agency · 可能共用資料，待追溯。已讀日本氣象廳最佳路徑入口。僅西北太平洋，IBTrACS 可能已採用同一機構資料，先比對機構、時區和風速平均時間。",
+ "leads_not_proof": [
+  "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/besttrack.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.jma.go.jp/jma/jma-eng/jma-center/rsmc-hp-pub-eg/besttrack.html",
+  "provider": "Japan-Meteorological-Agency",
+  "scope": "已讀日本氣象廳最佳路徑入口。僅西北太平洋，IBTrACS 可能已採用同一機構資料，先比對機構、時區和風速平均時間。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/international-best-track-archive"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "IBTrACS 已納入東京區域中心資料，若使用該欄就是 JMA 同源。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

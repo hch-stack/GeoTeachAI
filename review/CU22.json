@@ -1,0 +1,38 @@
+{
+ "id": "CU22",
+ "title": "世界都市的網絡位置",
+ "sources": [
+  "https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2024/"
+ ],
+ "hosts": [
+  "gawc.lboro.ac.uk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "聯合國經社部人口司 · 互補。比較城市規模與都市化背景，不以人口取代企業網絡中心性。",
+ "leads_not_proof": [
+  "https://population.un.org/wup/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://population.un.org/wup/",
+  "provider": "聯合國經社部人口司",
+  "scope": "比較城市規模與都市化背景，不以人口取代企業網絡中心性。",
+  "checked": true,
+  "original_url": "https://data.unhabitat.org/",
+  "original_http": "200",
+  "original_result": "僅前端框架",
+  "evidence": "世界都市化展望 2025 下載中心及國別入口，未取城市網絡資料。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "世界都市化展望 2025 下載中心及國別入口，未取城市網絡資料。"
+ },
+ "origin_status": "互補"
+}

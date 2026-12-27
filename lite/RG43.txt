@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG43.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG43.csv
 共 36 筆。第一列核對 丹麥 | DNK | 2010 | 31.9833770778653 | 6327.50645629896
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG43.json
 畫圖 1 巴西｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=BRA&metric=EG.ELC.RNEW.ZS
 畫圖 2 巴西｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=BRA&metric=EG.USE.ELEC.KH.PC
 畫圖 3 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=scatter&country=BRA

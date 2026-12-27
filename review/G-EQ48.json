@@ -1,0 +1,38 @@
+{
+ "id": "G-EQ48",
+ "title": "在教室裡練習防震",
+ "sources": [
+  "https://www.tfdp.com.tw/cht/index.php?code=list&ids=44",
+  "https://www.tfdp.com.tw/cht/index.php?code=list&ids=142"
+ ],
+ "hosts": [
+  "www.tfdp.com.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USGS · 僅補充背景或方法。比對感震回報與震度，與臺灣震度分級不同；不作防震操作規範。",
+ "leads_not_proof": [
+  "https://earthquake.usgs.gov/data/dyfi/",
+  "https://www.tfdp.com.tw/cht/index.php?code=list&ids=142"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://earthquake.usgs.gov/data/dyfi/",
+  "provider": "USGS",
+  "scope": "比對感震回報與震度，與臺灣震度分級不同；不作防震操作規範。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.tfdp.com.tw/cht/index.php?code=list&ids=44",
+   "https://earthquake.usgs.gov/data/dyfi/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "單一地質或災害事件不能核實整套空間圖資、歷史圖像或防災指引。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

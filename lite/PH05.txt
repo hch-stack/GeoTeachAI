@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH05.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH05.csv
 共 3 筆。第一列核對 富納富提 | Funafuti | 87 | 179.1984 | -8.4916
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH05.json
 畫圖 1 太平洋島嶼跨越一百八十度經線 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH05&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 經度 | 緯度
 富納富提 | Funafuti | 87 | 179.1984 | -8.4916

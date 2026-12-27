@@ -1,0 +1,26 @@
+{
+ "id": "G-Y026",
+ "title": "每立方公尺淡水取水所對應 GDP（2015 年不變美元）",
+ "sources": [
+  "https://data.worldbank.org/indicator/ER.GDP.FWTL.M3.KD",
+  "https://api.worldbank.org/v2/country/all/indicator/ER.GDP.FWTL.M3.KD?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "ER.GDP.FWTL.M3.KD": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank GDP estimates, World Bank (WB), publisher: World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD), publisher: Organisation for Economic Co-operation and Development (OECD)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/ER.GDP.FWTL.M3.KD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

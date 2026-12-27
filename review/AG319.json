@@ -1,0 +1,36 @@
+{
+ "id": "AG319",
+ "title": "臺灣農業天然災害救助專區",
+ "sources": [
+  "https://www.afa.gov.tw/cht/index.php?code=list&ids=636"
+ ],
+ "hosts": [
+  "www.afa.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "農業部 · 可能共用資料，待追溯。按事件、產期及縣市找公告，區分預估值、災損與最終收量，可能同源。",
+ "leads_not_proof": [
+  "https://www.moa.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.moa.gov.tw/",
+  "provider": "農業部",
+  "scope": "按事件、產期及縣市找公告，區分預估值、災損與最終收量，可能同源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.afa.gov.tw/cht/index.php?code=list&ids=636",
+   "https://www.moa.gov.tw/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同屬農政統計體系，需核對調查表號、原始填報單位及修訂批次，不能把公告和開放平台當成兩次調查。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

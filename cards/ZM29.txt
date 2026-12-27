@@ -2,3 +2,4 @@ ZM29 尼羅河三角洲｜每日氣溫雙產品比對
 https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=31.0&latitude=30.8&start=20230101&end=20231231&time-standard=UTC&format=JSON
 https://archive-api.open-meteo.com/v1/archive?latitude=30.8&longitude=31.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 雙產品已比對 NASA POWER 與 ERA5 經 Open-Meteo，2023 UTC 共同 365 日，日均溫平均絕對差 0.958 °C。格點與海拔可能不同，可能共用觀測。 https://hch-stack.github.io/GeoTeachAI/review/ZM29.json

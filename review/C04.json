@@ -1,0 +1,24 @@
+{
+ "id": "C04",
+ "title": "南亞｜人口密度",
+ "sources": [
+  "https://data.worldbank.org/indicator/EN.POP.DNST"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)"
+ },
+ "period": "2022 年｜印度、孟加拉、巴基斯坦",
+ "unit": "人／平方公里陸地",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

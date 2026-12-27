@@ -1,0 +1,36 @@
+{
+ "id": "M-02",
+ "title": "時區與跨日旅行",
+ "sources": [
+  "https://www.iana.org/time-zones"
+ ],
+ "hosts": [
+  "www.iana.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Time and Date · 可能共用資料，待追溯。比較指定城市與日期在地時間；可能使用相同時區資料庫。",
+ "leads_not_proof": [
+  "https://www.timeanddate.com/worldclock/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.timeanddate.com/worldclock/",
+  "provider": "Time and Date",
+  "scope": "比較指定城市與日期在地時間；可能使用相同時區資料庫。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.iana.org/time-zones",
+   "https://www.timeanddate.com/worldclock/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "換算工具可能使用同一時區資料庫，須查法定時間公告。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

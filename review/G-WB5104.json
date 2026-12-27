@@ -1,0 +1,26 @@
+{
+ "id": "G-WB5104",
+ "title": "長期平均年降水深度（毫米）",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.PRCP.MM",
+  "https://api.worldbank.org/v2/country/all/indicator/AG.LND.PRCP.MM?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.PRCP.MM": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查氣象站或不同再分析產品。核對時區、海拔及累計方式。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.PRCP.MM?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

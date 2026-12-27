@@ -1,0 +1,26 @@
+{
+ "id": "G-G5008",
+ "title": "至少有基本衛生設施服務的人口比例（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/SH.STA.BASS.ZS",
+  "https://api.worldbank.org/v2/country/all/indicator/SH.STA.BASS.ZS?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SH.STA.BASS.ZS": "WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene, World Health Organization (WHO), uri: washdata.org, publisher: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene (washdata.org), date accessed: 2025-09-30, date published: 2025-08-25;\nUN Children's Fund (UNICEF), uri: washdata.org, note: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SH.STA.BASS.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

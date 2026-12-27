@@ -1,0 +1,37 @@
+GeoTeachAI 地質樣點原圖出處
+Macrostrat API v2 · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+GeoTeachAI 篩選樣點，整理岩性與年代欄位。原始查詢網址見 layers.json 中 geology 條目。以下按 source_id 對應原圖作者，原圖另依各權利人條款。
+
+1 · Ontario Geological Survey. 1:250 000 scale bedrock geology of Ontario. ISBN 978-1-4435-5705-4. Miscellaneous Release–Data 126 - Revision 1.
+
+2 · J.C. Harrison, M.R. St-Onge, O.V. Petrov, S.I. Strelnikov, B.G. Lopatin,
+F.H. Wilson, S. Tella, D. Paul, T. Lynds, S.P. Shokalsky, C.K. Hults,
+S. Bergman, H.F. Jepsen, and A. Solli. Geological map of the Arctic. doi:10.4095/287868. Geological Survey of Canada Map 2159A.
+
+5 · Raymond, O.L., Liu, S., Gallagher, R., Zhang, W., Highet, L.M. Surface Geology of Australia 1:1 million scale dataset 2012 edition. Commonwealth of Australia (Geoscience Australia).
+
+7 · Garrity, C.P., and Soller, D.R.,. Database of the Geologic Map of North America: adapted from the map by J.C. Reed, Jr. and others (2005). U.S. Geological Survey Data Series 424 .
+
+11 · Raymond, O.L. (editor), Gallagher, R., Highet, L.M. Surface Geology of Australia, 1:2 500 000 scale, 2012 edition [Digital Dataset]. Geoscience Australia, Commonwealth of Australia, Canberra.
+
+41 · Council for Geoscience. Geologic map of South Africa, 1:1M. National Science Councils of South Africa.
+
+48 · Sherrod, D.R., J.M. Sinton, S.E. Watkins, K.M. Brunt. Geologic Map of the State of Hawaii. U.S. Geological Survey.
+
+147 · Asch, K. The 1:5M International Geological Map of Europe and Adjacent Areas: Development and Implementation of a GIS-enabled Concept. Geologisches Jahrbuch, SA 3.
+
+154 · Chorlton, L.B. Generalized geology of the world: bedrock domains and major faults in GIS format: a small-scale world geology map with an extended geological attribute database. doi: 10.4095/223767. Geological Survey of Canada, Open File 5529.
+
+180 · Armstrong, D.K, and J.E.P. Dodge. Paleozoic geology of southern Ontario. Ontario Geological Survey Miscellaneous Release–Data 219.
+
+190 · Thiéblemont, D. (ed.). New edition of the 1:10,000,000 geological map of Africa. CGMW-BRGM.
+
+530 · Fullerton, D.S., Cowan, W.R., Savon, W.D., Goldthwait, R.P., Ferrand, W.R., Muller, E.H., Bahling, R.E.,  and Stravers, J.A., compilers; Fullerton, D.S., and Richmond, G.M., eds.; 1991, Quaternary Geologic Map of the Lake Erie 4° x 6° Quadrangle, United States and Canada, U.S. Geological Survey Miscellaneous Investigations Series Map I-1420 (NK-17), scale 1:1,000,000, [Digital edition, 2002], https://pubs.usgs.gov/imap/i-1420/nk-17/.
+
+558 · Sherrod, D.R., Sinton, J.M., Watkins, S.E., and Brunt, K.M., 2021, Geologic map of the State of Hawaiʻi: U.S. Geological Survey Scientific Investigations Map 3143, pamphlet 72 p., 5 sheets, scales 1:100,000 and 1:250,000, https://doi.org/10.3133/sim3143. https://doi.org/10.3133/sim3143.
+
+1056 · EuroGeoSurveys. EGDI 1:1 Million pan-european Surface Geology.
+
+1080 · IS-NI contribution to EGDI 1:1 Million pan-european Surface Geology: NI_J600v_berg bedrock and IS 50V Vatnafar water bodies.
+
+1087 · Gómez, J., Schobbenhaus, C. & Montes, N.E., compilers. Geological Map of South America 2018. Scale 1:5 000 000. Commission for the Geological Map of the World (CGMW), Colombian Geological Survey and Geological Survey of Brazil.

@@ -1,3 +1,4 @@
 G-GE5117 最強風離風暴中心多遠？
 https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 NOAA NCEI IBTrACS · 可能共用資料，待追溯。按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。 https://hch-stack.github.io/GeoTeachAI/review/G-GE5117.json

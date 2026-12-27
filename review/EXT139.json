@@ -1,0 +1,36 @@
+{
+ "id": "EXT139",
+ "title": "臺灣｜流域治理與水資源",
+ "sources": [
+  "https://www.wra.gov.tw/"
+ ],
+ "hosts": [
+  "www.wra.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "政府資料開放平臺 · 同源或同系列。依流域範圍核對水資源研究區域，水利署資料同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/dataset/9823"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.gov.tw/dataset/9823",
+  "provider": "政府資料開放平臺",
+  "scope": "依流域範圍核對水資源研究區域，水利署資料同源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.wra.gov.tw/",
+   "https://data.gov.tw/dataset/9823"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "原機關資料集或清冊改由其他介面查詢，未提供另一套觀測。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

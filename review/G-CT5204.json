@@ -1,0 +1,26 @@
+{
+ "id": "G-CT5204",
+ "title": "農地邊界與建成地的接觸",
+ "sources": [
+  "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+  "https://creativecommons.org/licenses/by/4.0/"
+ ],
+ "hosts": [
+  "creativecommons.org",
+  "esa-worldcover.s3.eu-central-1.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。",
+ "leads_not_proof": [
+  "https://creativecommons.org/licenses/by/4.0/"
+ ],
+ "evidence": null,
+ "layers": [
+  "cover"
+ ]
+}

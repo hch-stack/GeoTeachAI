@@ -1,0 +1,12 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+臺灣 25 站｜降雨日數、雨量、氣溫及風速
+中央氣象署 1991–2020 年 12、1、2 月平均雨日合計，基隆 57.0 天、高雄 9.2 天。基隆較常需要雨具。
+降水達 0.1 毫米的日數才算雨日。只能比較平均頻率，不預報出遊日。新竹為 1992–2020，按期間分組。
+可向 https://codis.cwa.gov.tw/StationData 以同站逐日值重算，屬同源，不拿格網估計冒充測站。
+https://hch-stack.github.io/GeoTeachAI/inquiry/normal.csv
+https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
+https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_precpday.html
+https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_precp.html
+https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_tx.html
+https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_ws.html
+中央氣象署月平均資料，引用請註明來源、統計期間及測站。依 https://www.cwa.gov.tw/V8/C/information.html 註明出處，不代表機關認可。

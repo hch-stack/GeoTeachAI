@@ -1,0 +1,38 @@
+{
+ "id": "C3802",
+ "title": "美國人口普查的多樣性指數",
+ "sources": [
+  "https://www.census.gov/library/stories/2021/08/2020-united-states-population-more-racially-ethnically-diverse-than-2010.html",
+  "https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"
+ ],
+ "hosts": [
+  "www.census.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Pew Research Center · 可能共用資料，待追溯。比對族群自我認同及調查設計；問卷選項與普查可能不同，部分研究沿用普查。",
+ "leads_not_proof": [
+  "https://www.pewresearch.org/topic/race-ethnicity/",
+  "https://www.census.gov/data/tables/2020/dec/2020-apportionment-data.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.pewresearch.org/topic/race-ethnicity/",
+  "provider": "Pew Research Center",
+  "scope": "比對族群自我認同及調查設計；問卷選項與普查可能不同，部分研究沿用普查。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.census.gov/library/stories/2021/08/2020-united-states-population-more-racially-ethnically-diverse-than-2010.html",
+   "https://www.pewresearch.org/topic/race-ethnicity/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

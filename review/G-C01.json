@@ -1,0 +1,43 @@
+{
+ "id": "G-C01",
+ "title": "同站號的海拔記錄相同嗎？",
+ "sources": [
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094728.csv",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+ ],
+ "hosts": [
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open-Meteo · 僅補充背景或方法。已讀高程 API 說明，另取測站座標的格網值。站址沿革、儀器高度與站號一致性仍需原始站史。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/docs/elevation-api",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094728.csv",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://open-meteo.com/en/docs/elevation-api",
+  "provider": "Open-Meteo",
+  "scope": "已讀高程 API 說明，另取測站座標的格網值。站址沿革、儀器高度與站號一致性仍需原始站史。",
+  "checked": true,
+  "evidence_urls": [
+   "https://open-meteo.com/en/docs/elevation-api"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "地面高程不能驗證測站遷移史或儀器安裝高度。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

@@ -1,0 +1,70 @@
+{
+ "id": "PH11",
+ "title": "歐洲山地的高程差",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "圖資 5.0.0，比例尺 1:10,000,000",
+ "unit": "度、公尺",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 3 個格點。差距最大處為 羅莎峰，圖載 4634 m、格點 4456 m。概化位置非精確地貌點，勿用格網逕改標高。",
+ "leads_not_proof": [
+  "https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501"
+ ],
+ "evidence": [
+  {
+   "card": "PH11",
+   "name": "白朗峰",
+   "lon": 6.865,
+   "lat": 45.8337,
+   "NaturalEarth_m": 4807.0,
+   "GLO90_m": 4716.0,
+   "difference_m": -91.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  },
+  {
+   "card": "PH11",
+   "name": "羅莎峰",
+   "lon": 7.87,
+   "lat": 45.94,
+   "NaturalEarth_m": 4634.0,
+   "GLO90_m": 4456.0,
+   "difference_m": -178.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  },
+  {
+   "card": "PH11",
+   "name": "奧林帕斯山",
+   "lon": 22.3501,
+   "lat": 40.0833,
+   "NaturalEarth_m": 2917.0,
+   "GLO90_m": 2754.0,
+   "difference_m": -163.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  }
+ ],
+ "layers": [],
+ "candidate": {
+  "url": "https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501",
+  "provider": "Copernicus GLO-90（經 Open-Meteo）",
+  "scope": "依卡片點序讀取 3 個格點。差距最大處為 羅莎峰，圖載 4634 m、格點 4456 m。概化位置非精確地貌點，勿用格網逕改標高。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-geography-regions/",
+   "https://open-meteo.com/en/docs/elevation-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "Natural Earth 地名高程點與 Copernicus DEM 為不同產品。原標註採用的高程依據仍待追溯，山峰標高和像元表面高程不同。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

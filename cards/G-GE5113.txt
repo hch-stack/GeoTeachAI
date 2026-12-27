@@ -2,3 +2,4 @@ G-GE5113 花蓮地震的日期為何不同？
 https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6
 https://earthquake.usgs.gov/data/comcat/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 中央氣象署地震測報中心 · 可能共用資料，待追溯。依臺灣時間及事件位置查震度、震源與破裂背景，震央無法單獨確認斷層。 https://hch-stack.github.io/GeoTeachAI/review/G-GE5113.json

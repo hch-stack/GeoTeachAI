@@ -1,0 +1,38 @@
+{
+ "id": "H3808",
+ "title": "公平貿易最低價格與溢價",
+ "sources": [
+  "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html"
+ ],
+ "hosts": [
+  "www.fairtrade.net"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "國際貿易中心 ITC · 互補。比較認證標準適用範圍，確切最低價仍查原訂價表版本。",
+ "leads_not_proof": [
+  "https://www.intracen.org/resources/tools/standards-map"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.intracen.org/resources/tools/standards-map",
+  "provider": "國際貿易中心 ITC",
+  "scope": "比較認證標準適用範圍，確切最低價仍查原訂價表版本。",
+  "checked": true,
+  "original_url": "https://standardsmap.org/",
+  "original_http": "200",
+  "original_result": "僅前端框架",
+  "evidence": "Standards Map 服務及適用領域介紹，未取得公平貿易價表。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "Standards Map 服務及適用領域介紹，未取得公平貿易價表。"
+ },
+ "origin_status": "互補"
+}

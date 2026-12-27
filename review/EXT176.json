@@ -1,0 +1,38 @@
+{
+ "id": "EXT176",
+ "title": "全球｜碳收支與排放",
+ "sources": [
+  "https://www.globalcarbonproject.org/"
+ ],
+ "hosts": [
+  "www.globalcarbonproject.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI 轉載 EDGAR 與 IEA · 上游待核。比較同年化石燃料排放，非涵蓋所有碳匯的全球收支。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/country/WLD/indicator/EN.GHG.CO2.MT.CE.AR5?format=json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.worldbank.org/v2/country/WLD/indicator/EN.GHG.CO2.MT.CE.AR5?format=json",
+  "provider": "世界銀行 WDI 轉載 EDGAR 與 IEA",
+  "scope": "比較同年化石燃料排放，非涵蓋所有碳匯的全球收支。",
+  "checked": true,
+  "original_url": "https://edgar.jrc.ec.europa.eu/",
+  "original_http": "200",
+  "original_result": "服務暫停頁",
+  "evidence": "世界 CO₂（排除土地利用與林業）2023 年約 39112.69 Mt CO₂e，已讀指標來源欄。",
+  "relation": "上游待核",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "上游待核",
+  "reason": "世界 CO₂（排除土地利用與林業）2023 年約 39112.69 Mt CO₂e，已讀指標來源欄。"
+ },
+ "origin_status": "上游待核"
+}

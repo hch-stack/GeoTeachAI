@@ -1,0 +1,44 @@
+{
+ "id": "G-PL48",
+ "title": "全球地震、火山與板塊邊界",
+ "sources": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+  "https://earthquake.usgs.gov/data/comcat/",
+  "https://volcano.si.edu/database/list_volcano_holocene_excel.cfm",
+  "https://volcano.si.edu/volcanolist_holocene.cfm",
+  "https://volcano.si.edu/gvp_termsofuse.cfm",
+  "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json",
+  "https://github.com/fraxen/tectonicplates",
+  "https://opendatacommons.org/licenses/by/1-0/"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov",
+  "github.com",
+  "opendatacommons.org",
+  "raw.githubusercontent.com",
+  "volcano.si.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "地震目錄部分配對",
+ "independence": "未確認",
+ "next_check": "以事件碼核對 USGS 與 GFZ 配對，按題目篩選地區和日期。未配對或一對多須人工查證。",
+ "leads_not_proof": [
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2020-01-01&endtime=2021-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2021-01-01&endtime=2022-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2022-01-01&endtime=2023-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2023-01-01&endtime=2024-01-01&minmagnitude=5.5",
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5"
+ ],
+ "evidence": {
+  "url": "https://hch-stack.github.io/GeoTeachAI/review/evidence.json",
+  "scope": "2020–2024 全球樣本，按事件碼再篩選卡片範圍。僅地震，非火山。"
+ },
+ "layers": [
+  "quakes",
+  "plates",
+  "volcano"
+ ]
+}

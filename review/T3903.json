@@ -1,0 +1,36 @@
+{
+ "id": "T3903",
+ "title": "臺鐵車站位置",
+ "sources": [
+  "https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee"
+ ],
+ "hosts": [
+  "ods.railway.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "原表未列觀測日",
+ "unit": "度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "臺鐵 · 可能共用資料，待追溯。核對站名及時刻，同一營運機關，不能直接核實無障礙步行時間。",
+ "leads_not_proof": [
+  "https://www.railway.gov.tw/tra-tip-web/tip"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.railway.gov.tw/tra-tip-web/tip",
+  "provider": "臺鐵",
+  "scope": "核對站名及時刻，同一營運機關，不能直接核實無障礙步行時間。",
+  "checked": true,
+  "evidence_urls": [
+   "https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee",
+   "https://www.railway.gov.tw/tra-tip-web/tip"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "機關、協作網絡或底層產品重疊，不能單憑入口差異判為獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

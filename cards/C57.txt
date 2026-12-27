@@ -20,3 +20,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C57.csv
 2025-12｜臺灣地區國際商港貨櫃裝卸量 · 進港量（TEU） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C57&year=2025-12&chart=bar&metric=%E9%80%B2%E6%B8%AF%E9%87%8F
 2025-12｜臺灣地區國際商港貨櫃裝卸量 · 出港量（TEU） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C57&year=2025-12&chart=bar&metric=%E5%87%BA%E6%B8%AF%E9%87%8F
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C57.json

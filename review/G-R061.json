@@ -1,0 +1,24 @@
+{
+ "id": "G-R061",
+ "title": "英格蘭空置住宅",
+ "sources": [
+  "https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants",
+  "https://assets.publishing.service.gov.uk/media/6b229b3f1be320b21c290f5e/Live_Table_615.ods"
+ ],
+ "hosts": [
+  "assets.publishing.service.gov.uk",
+  "www.gov.uk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://assets.publishing.service.gov.uk/media/6b229b3f1be320b21c290f5e/Live_Table_615.ods"
+ ],
+ "evidence": null,
+ "layers": []
+}

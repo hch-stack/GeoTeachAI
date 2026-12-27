@@ -1,0 +1,40 @@
+{
+ "id": "G-B04",
+ "title": "地質圖上的沉積岩",
+ "sources": [
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=24.15&lng=120.67",
+  "https://macrostrat.org/about"
+ ],
+ "hosts": [
+  "macrostrat.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "OneGeology · 可能共用資料，待追溯。找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。",
+ "leads_not_proof": [
+  "https://onegeology.org/",
+  "https://macrostrat.org/about"
+ ],
+ "evidence": null,
+ "layers": [
+  "geology"
+ ],
+ "candidate": {
+  "url": "https://onegeology.org/",
+  "provider": "OneGeology",
+  "scope": "找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。",
+  "checked": true,
+  "evidence_urls": [
+   "https://macrostrat.org/api/v2/geologic_units/map?lat=24.15&lng=120.67",
+   "https://onegeology.org/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

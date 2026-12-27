@@ -1,0 +1,36 @@
+{
+ "id": "EXT145",
+ "title": "全球｜衛星底圖WMTS服務",
+ "sources": [
+  "https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml"
+ ],
+ "hosts": [
+  "tiles.maps.eox.at"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NASA Earthdata GIBS · 可能共用資料，待追溯。比較全球影像 WMTS 圖層、日期與坐標系，不能假設原始衛星或解析度相同。",
+ "leads_not_proof": [
+  "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml",
+  "provider": "NASA Earthdata GIBS",
+  "scope": "比較全球影像 WMTS 圖層、日期與坐標系，不能假設原始衛星或解析度相同。",
+  "checked": true,
+  "evidence_urls": [
+   "https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml",
+   "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

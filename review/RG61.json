@@ -1,0 +1,27 @@
+{
+ "id": "RG61",
+ "title": "北非｜人口與年齡轉型",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN",
+  "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.DYN.TFRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT)",
+  "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"
+ },
+ "period": "摩洛哥、阿爾及利亞、突尼西亞｜2010–2024，共同有值 15 年",
+ "unit": "每名婦女平均子女數、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.DYN.TFRT.IN?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

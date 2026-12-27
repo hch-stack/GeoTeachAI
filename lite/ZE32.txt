@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE32.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE32.csv
 共 41 筆。第一列核對 0 | 328.0 | -14.0 | 24.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE32.json
 畫圖 1 撒哈拉東西向 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE32&year=snapshot&chart=line
 距起點公里 | 高程公尺 | 經度 | 緯度
 0 | 328.0 | -14.0 | 24.0

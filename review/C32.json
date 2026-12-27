@@ -1,0 +1,24 @@
+{
+ "id": "C32",
+ "title": "服務業附加價值占 GDP",
+ "sources": [
+  "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"
+ },
+ "period": "2017 年，203 個經濟體",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

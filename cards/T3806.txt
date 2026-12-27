@@ -3,3 +3,4 @@ https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=5a5c2
 https://data.gov.tw/api/v2/rest/dataset/84136
 https://data.gov.tw/license
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/T3806.json

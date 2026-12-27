@@ -1,0 +1,24 @@
+{
+ "id": "C72",
+ "title": "商品服務貿易占GDP",
+ "sources": [
+  "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NE.TRD.GNFS.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+ },
+ "period": "2018 年，185 個經濟體",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

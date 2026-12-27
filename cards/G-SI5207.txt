@@ -2,3 +2,4 @@ G-SI5207 男性成人死亡機率（‰）
 https://data.worldbank.org/indicator/SP.DYN.AMRT.MA
 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.AMRT.MA?date=2022&format=json&per_page=400
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/G-SI5207.json

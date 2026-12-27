@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C76.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C76.csv
 共 22 筆。第一列核對 南投縣 | 2020 | 38833 | 3898 | 10044 | 20585
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C76.json
 畫圖 1 2020｜各縣市作物種植家數 · 總家數 bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E7%B8%BD%E5%AE%B6%E6%95%B8
 畫圖 2 2020｜各縣市作物種植家數 · 稻作（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E7%A8%BB%E4%BD%9C
 畫圖 3 2020｜各縣市作物種植家數 · 蔬菜（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E8%94%AC%E8%8F%9C

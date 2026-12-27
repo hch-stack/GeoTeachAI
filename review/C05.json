@@ -1,0 +1,24 @@
+{
+ "id": "C05",
+ "title": "人均國民所得（Atlas 法）",
+ "sources": [
+  "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NY.GNP.PCAP.CD": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"
+ },
+ "period": "2022 年，201 個經濟體",
+ "unit": "當年美元",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NY.GNP.PCAP.CD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

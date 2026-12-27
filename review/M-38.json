@@ -1,0 +1,36 @@
+{
+ "id": "M-38",
+ "title": "國際移民與難民",
+ "sources": [
+  "https://www.unhcr.org/refugee-statistics/"
+ ],
+ "hosts": [
+  "www.unhcr.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "境內流離失所監測中心 · 僅補充背景或方法。核對境內流離失所者期末人數與年度新增，不等同跨境難民。",
+ "leads_not_proof": [
+  "https://www.internal-displacement.org/database/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.internal-displacement.org/database/",
+  "provider": "境內流離失所監測中心",
+  "scope": "核對境內流離失所者期末人數與年度新增，不等同跨境難民。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.unhcr.org/refugee-statistics/",
+   "https://www.internal-displacement.org/database/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

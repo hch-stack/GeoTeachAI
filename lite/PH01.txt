@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH01.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH01.csv
 共 2 筆。第一列核對 格陵蘭約克角 | Cape York | 24 | -68.2186 | 76.2189
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH01.json
 畫圖 1 格陵蘭與澳洲的同名海角 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH01&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 經度 | 緯度
 格陵蘭約克角 | Cape York | 24 | -68.2186 | 76.2189

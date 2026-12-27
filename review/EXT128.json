@@ -1,0 +1,38 @@
+{
+ "id": "EXT128",
+ "title": "蒙古｜地區經濟與畜牧統計",
+ "sources": [
+  "https://www.1212.mn/en"
+ ],
+ "hosts": [
+  "www.1212.mn"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "FAOSTAT · 可能同源。按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。",
+ "leads_not_proof": [
+  "https://bulks-faostat.fao.org/production/datasets_E.json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://bulks-faostat.fao.org/production/datasets_E.json",
+  "provider": "FAOSTAT",
+  "scope": "按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。",
+  "checked": true,
+  "original_url": "https://www.fao.org/faostat/en/#data",
+  "original_http": "200",
+  "original_result": "僅前端框架",
+  "evidence": "讀到 QCL 作物及畜牧資料集與 FBS 食物平衡表下載清單，未取國別數值。",
+  "relation": "可能同源",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同源",
+  "reason": "讀到 QCL 作物及畜牧資料集與 FBS 食物平衡表下載清單，未取國別數值。"
+ },
+ "origin_status": "可能同源"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "G-GE5113",
+ "title": "花蓮地震的日期為何不同？",
+ "sources": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+  "https://earthquake.usgs.gov/data/comcat/"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "中央氣象署地震測報中心 · 可能共用資料，待追溯。依臺灣時間及事件位置查震度、震源與破裂背景，震央無法單獨確認斷層。",
+ "leads_not_proof": [
+  "https://scweb.cwa.gov.tw/",
+  "https://earthquake.usgs.gov/data/comcat/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://scweb.cwa.gov.tw/",
+  "provider": "中央氣象署地震測報中心",
+  "scope": "依臺灣時間及事件位置查震度、震源與破裂背景，震央無法單獨確認斷層。",
+  "checked": true,
+  "evidence_urls": [
+   "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+   "https://scweb.cwa.gov.tw/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "須查事件解算機構、首選震源與測站到時清單，目錄間可能轉載或共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

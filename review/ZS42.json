@@ -1,0 +1,40 @@
+{
+ "id": "ZS42",
+ "title": "芬蘭湖區｜土壤質地、酸鹼及有機碳",
+ "sources": [
+  "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=27.0&lat=63.0&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean"
+ ],
+ "hosts": [
+  "rest.isric.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "IIASA / FAO HWSD · 產品不同，原始獨立性未證。已讀土壤資料庫說明。依卡片座標另取土壤單元，先比深度、質地、pH 測法及有機碳單位。沒取到同點數值，不可替換 SoilGrids，亦可能共享剖面。",
+ "leads_not_proof": [
+  "https://iiasa.ac.at/models-tools-data/hwsd",
+  "https://www.isric.org/explore/wosis"
+ ],
+ "evidence": null,
+ "layers": [
+  "soil",
+  "cover"
+ ],
+ "candidate": {
+  "url": "https://iiasa.ac.at/models-tools-data/hwsd",
+  "provider": "IIASA / FAO HWSD",
+  "checked": true,
+  "scope": "已讀土壤資料庫說明。依卡片座標另取土壤單元，先比深度、質地、pH 測法及有機碳單位。沒取到同點數值，不可替換 SoilGrids，亦可能共享剖面。",
+  "evidence_urls": [
+   "https://www.isric.org/explore/soilgrids",
+   "https://iiasa.ac.at/models-tools-data/hwsd"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "土壤模型與土壤圖單元資料分屬不同產品，沒有排除共用原始土壤剖面，未取得對應土壤單元數值。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

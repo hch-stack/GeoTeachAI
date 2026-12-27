@@ -1,0 +1,19 @@
+{
+ "total": 1539,
+ "counts": {
+  "候選可讀，仍待比對": 566,
+  "已辨認提供機關": 227,
+  "同源核算": 23,
+  "多站待判定": 256,
+  "已追溯指標上游": 428,
+  "雙產品已比對": 12,
+  "地震目錄部分配對": 24,
+  "口徑不同": 1,
+  "獨立觀測，處理方法有別": 2
+ },
+ "card_url": "https://hch-stack.github.io/GeoTeachAI/review/{id}.json",
+ "list": "https://hch-stack.github.io/GeoTeachAI/review/catalog.csv",
+ "origins": "https://hch-stack.github.io/GeoTeachAI/review/origins.json",
+ "procedure": "origin_status 為來源關係，不能據此宣稱數值已獨立驗證。先查來源鏈、定義、單位、時地及界線。無配對保留缺漏。僅在同口徑時列差值，衝突不平均。leads_not_proof 為線索，非獨立性證明。",
+ "evidence": "https://hch-stack.github.io/GeoTeachAI/review/evidence.json"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "G-SO48",
+ "title": "用放大鏡看土壤",
+ "sources": [
+  "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/what-is-soil",
+  "https://www.soils4kids.org/about",
+  "https://www.soils4kids.org/experiments"
+ ],
+ "hosts": [
+  "www.nrcs.usda.gov",
+  "www.soils4kids.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://www.soils4kids.org/about",
+  "https://www.soils4kids.org/experiments"
+ ],
+ "evidence": null,
+ "layers": []
+}

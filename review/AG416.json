@@ -1,0 +1,26 @@
+{
+ "id": "AG416",
+ "title": "臺中市各區花卉生產",
+ "sources": [
+  "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=4269e7a6-8fd4-4f4d-9f9e-a6c2a772ebab",
+  "https://data.gov.tw/dataset/91790"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "newdatacenter.taichung.gov.tw"
+ ],
+ "provider": {
+  "91790": "臺中市政府農業局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/91790"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,39 @@
+{
+ "id": "V01",
+ "title": "火山位置判讀｜日本、義大利與夏威夷",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "Natural Earth 5.0.0，1:1000 萬",
+ "unit": "度、公尺",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Smithsonian-GVP · 尚未定位對應資料。已讀 GVP 全新世火山表，另依火山編號核對火山位置。注意火山群與單一噴口差異。",
+ "leads_not_proof": [
+  "https://volcano.si.edu/volcanolist_holocene.cfm"
+ ],
+ "evidence": null,
+ "layers": [
+  "volcano",
+  "plates"
+ ],
+ "candidate": {
+  "url": "https://volcano.si.edu/volcanolist_holocene.cfm",
+  "provider": "Smithsonian-GVP",
+  "scope": "已讀 GVP 全新世火山表，另依火山編號核對火山位置。注意火山群與單一噴口差異。",
+  "checked": true,
+  "evidence_urls": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+   "https://volcano.si.edu/volcanolist_holocene.cfm"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未找到同一物件、時段或查詢對象的原始記錄，需先比對識別碼和資料出處。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

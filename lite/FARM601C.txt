@@ -16,6 +16,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/FARM601C.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/FARM601C.csv
 共 21 筆。第一列核對 金門縣 | 09020 | 0.80 | 12150
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/FARM601C.json
 配對 按代碼及全名配對，圓面積代表第3欄種植面積。灰色未列，不得填零。
 配對 按代碼及全名配對，圓面積代表第4欄收量。灰色未列，不得填零。
 畫圖 1 2025 香蕉｜各縣市種植面積（公頃） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARM601C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county

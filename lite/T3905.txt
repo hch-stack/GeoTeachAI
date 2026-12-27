@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3905.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3905.csv
 共 22 筆。第一列核對 南投縣 | 250 | 404 | -154
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T3905.json
 畫圖 1 2018 年 4 月｜縣市自然增減（出生登記減死亡登記，人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3905&year=2018-04&chart=bar
 縣市 | 出生人數 | 死亡人數 | 自然增減
 南投縣 | 250 | 404 | -154

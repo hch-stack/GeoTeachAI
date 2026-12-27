@@ -1,0 +1,36 @@
+{
+ "id": "EXT036",
+ "title": "日本東京｜分區天氣預報",
+ "sources": [
+  "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json"
+ ],
+ "hosts": [
+  "www.jma.go.jp"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open-Meteo · 尚未定位對應資料。核對同座標及起報時間的短期預報。模型可能共用上游，預報不是實況。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/docs"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://open-meteo.com/en/docs",
+  "provider": "Open-Meteo",
+  "scope": "核對同座標及起報時間的短期預報。模型可能共用上游，預報不是實況。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json",
+   "https://open-meteo.com/en/docs"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "須先指定原模型、候選模型與版本，平台名稱不足以認定上游不同。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

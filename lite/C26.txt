@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C26.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C26.csv
 共 214 筆。第一列核對 荷屬阿魯巴 | ABW | 2011 | 25712.3843015186
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C26.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 CHI、XKX
 畫圖 1 人均 GDP（當年美元） · 2011 map world https://hch-stack.github.io/GeoTeachAI/?id=C26&year=2011&chart=map&method=quantile

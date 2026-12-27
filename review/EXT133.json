@@ -1,0 +1,35 @@
+{
+ "id": "EXT133",
+ "title": "馬來西亞｜州別人口年齡與族群",
+ "sources": [
+  "https://api.data.gov.my/data-catalogue?id=population_state&limit=5"
+ ],
+ "hosts": [
+  "api.data.gov.my"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 可能共用資料，待追溯。僅比較 MYS 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/country/MYS/indicator/SP.POP.TOTL?format=json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.worldbank.org/v2/country/MYS/indicator/SP.POP.TOTL?format=json",
+  "provider": "世界銀行 WDI",
+  "scope": "僅比較 MYS 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。",
+  "checked": true,
+  "evidence_urls": [
+   "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "WDI 總人口引用聯合國與各國統計，估計值可能依同次普查校準，不能獨立核實普查細目。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

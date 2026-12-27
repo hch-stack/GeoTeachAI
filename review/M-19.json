@@ -1,0 +1,36 @@
+{
+ "id": "M-19",
+ "title": "地中海型氣候與南北半球",
+ "sources": [
+  "https://climateknowledgeportal.worldbank.org/"
+ ],
+ "hosts": [
+  "climateknowledgeportal.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NASA POWER · 尚未定位對應資料。以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。",
+ "leads_not_proof": [
+  "https://power.larc.nasa.gov/data-access-viewer/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://power.larc.nasa.gov/data-access-viewer/",
+  "provider": "NASA POWER",
+  "scope": "以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。",
+  "checked": true,
+  "evidence_urls": [
+   "https://climateknowledgeportal.worldbank.org/",
+   "https://power.larc.nasa.gov/data-access-viewer/"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "須先指定原模型、候選模型與版本，平台名稱不足以認定上游不同。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

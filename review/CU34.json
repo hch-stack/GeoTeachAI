@@ -1,0 +1,36 @@
+{
+ "id": "CU34",
+ "title": "梵谷畫中的聖雷米",
+ "sources": [
+  "https://www.metmuseum.org/art/collection/search/436535"
+ ],
+ "hosts": [
+  "www.metmuseum.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "梵谷博物館 · 尚未定位對應資料。比對作品時期與地點，畫作風景非精密地圖。",
+ "leads_not_proof": [
+  "https://www.vangoghmuseum.nl/en/collection"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.vangoghmuseum.nl/en/collection",
+  "provider": "梵谷博物館",
+  "scope": "比對作品時期與地點，畫作風景非精密地圖。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.metmuseum.org/art/collection/search/436535",
+   "https://www.vangoghmuseum.nl/en/collection"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未找到同一物件、時段或查詢對象的原始記錄，需先比對識別碼和資料出處。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

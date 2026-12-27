@@ -1,0 +1,38 @@
+{
+ "id": "H36L",
+ "title": "臺灣歷史地圖與地名變遷",
+ "sources": [
+  "https://gissrv4.sinica.edu.tw/gis/twhgis/"
+ ],
+ "hosts": [
+  "gissrv4.sinica.edu.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "德州大學奧斯汀分校 PCL · 可能同圖版。比對同地舊地名、文獻與地圖版本，須查原藏者。",
+ "leads_not_proof": [
+  "https://maps.lib.utexas.edu/maps/ams/formosa/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://maps.lib.utexas.edu/maps/ams/formosa/",
+  "provider": "德州大學奧斯汀分校 PCL",
+  "scope": "比對同地舊地名、文獻與地圖版本，須查原藏者。",
+  "checked": true,
+  "original_url": "https://tm.ncl.edu.tw/",
+  "original_http": "000",
+  "original_result": "逾時",
+  "evidence": "美軍製圖局臺灣 L792 系列 1945 年起、五萬分之一，含圖幅名與編號。",
+  "relation": "可能同圖版",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同圖版",
+  "reason": "美軍製圖局臺灣 L792 系列 1945 年起、五萬分之一，含圖幅名與編號。"
+ },
+ "origin_status": "可能同圖版"
+}

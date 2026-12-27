@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53125573",
+ "title": "新北市社區照顧關懷據點名冊",
+ "sources": [
+  "https://data.gov.tw/dataset/125573",
+  "https://data.ntpc.gov.tw/api/datasets/abfde51a-e8c1-4b2b-bd8f-eeb548a793b7/csv/file"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.ntpc.gov.tw"
+ ],
+ "provider": {
+  "125573": "新北市政府社會局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/125573"
+ ],
+ "evidence": null,
+ "layers": []
+}

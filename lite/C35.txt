@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C35.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C35.csv
 共 3 筆。第一列核對 南非 | ZAF | 2024 | 52.7637578415451 | 人／平方公里陸地
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C35.json
 畫圖 1 南部非洲｜人口密度 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C35&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 南非 | ZAF | 2024 | 52.7637578415451 | 人／平方公里陸地

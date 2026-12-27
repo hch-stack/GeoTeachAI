@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/A3701.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/A3701.csv
 共 30 筆。第一列核對 1991 | 0 | 7
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/A3701.json
 畫圖 1 1991 至 2020｜臺北附近格點最高溫達35°C日數 line  https://hch-stack.github.io/GeoTeachAI/?id=A3701&year=1991-2020&chart=line&metric=%E6%9C%80%E9%AB%98%E6%BA%AB%E8%87%B3%E5%B0%9135%E5%BA%A6%E6%97%A5%E6%95%B8
 畫圖 2 1991 至 2020｜臺北附近格點日降水達50毫米日數 line  https://hch-stack.github.io/GeoTeachAI/?id=A3701&year=1991-2020&chart=line&metric=%E9%99%8D%E6%B0%B4%E8%87%B3%E5%B0%9150%E6%AF%AB%E7%B1%B3%E6%97%A5%E6%95%B8
 年 | 最高溫至少35度日數 | 降水至少50毫米日數

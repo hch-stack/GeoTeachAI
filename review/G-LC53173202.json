@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53173202",
+ "title": "苗栗縣農業事業廢棄物再利用機構資料",
+ "sources": [
+  "https://data.gov.tw/dataset/173202",
+  "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTg2NC80NGJiZjFlOS05OTQzLTRhZDctOWUzOC1kMDRhM2M1ZmVjYjEuY3N2&n=55Kw5aKD6YOo5o%2bQ5L6b5o%2bQ5L6b6L6y5aeU5pyD5YaN5Yip55So6Kmm6amX6KiI55Wr44CB5YCL5qGI5YaN5Yip55So44CB6YCa5qGI5Y%2bK5YaN5Yip55So5qmf5qeL55m76KiY5qqi5qC46LOH5paZ77yM5L2N5pa86IuX5qCX57ij5LmL6L6y5qWt5LqL5qWt5buiLmNzdg%3d%3d&icon=.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "webws.miaoli.gov.tw"
+ ],
+ "provider": {
+  "173202": "苗栗縣政府環境保護局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/173202"
+ ],
+ "evidence": null,
+ "layers": []
+}

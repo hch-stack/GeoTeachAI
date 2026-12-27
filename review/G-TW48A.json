@@ -1,0 +1,34 @@
+{
+ "id": "G-TW48A",
+ "title": "淹水潛勢和公園代表點",
+ "sources": [
+  "https://data.gov.tw/dataset/25766",
+  "https://data.gov.tw/dataset/26352",
+  "https://opendata.wra.gov.tw/api/v2/de9578fe-b014-4f00-b8ca-e6280324f08d?sort=_importdate%20asc&format=CSV",
+  "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=flood_300mm_12hr&filetype=SHP",
+  "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=flood_200mm_24hr&filetype=SHP",
+  "https://opendata.tycg.gov.tw/api/dataset/bed8a800-be39-4750-89a6-324b71f5d5fa/resource/bd906b29-9006-40ed-8bd7-67597c2577fc/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "gic.wra.gov.tw",
+  "opendata.tycg.gov.tw",
+  "opendata.wra.gov.tw"
+ ],
+ "provider": {
+  "25766": "經濟部水利署",
+  "26352": "桃園市政府觀光旅遊局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/25766",
+  "https://data.gov.tw/api/v2/rest/dataset/26352"
+ ],
+ "evidence": null,
+ "layers": []
+}

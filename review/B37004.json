@@ -1,0 +1,27 @@
+{
+ "id": "B37004",
+ "title": "生物紀錄分布｜Southern African Bird Atlas Project 2",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=906e6978-e292-4a8b-9c39-adf6bb0f3323&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.2989/00306525.2022.2125097",
+  "https://www.gbif.org/dataset/906e6978-e292-4a8b-9c39-adf6bb0f3323"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.2989/00306525.2022.2125097",
+  "https://www.gbif.org/dataset/906e6978-e292-4a8b-9c39-adf6bb0f3323"
+ ],
+ "evidence": null,
+ "layers": []
+}

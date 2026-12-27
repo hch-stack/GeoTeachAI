@@ -1,0 +1,35 @@
+{
+ "id": "FARMRICEC",
+ "title": "2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量",
+ "sources": [
+  "https://agr.afa.gov.tw/afa/pgricecity_cond.jsp",
+  "https://data.gov.tw/dataset/174507"
+ ],
+ "hosts": [
+  "agr.afa.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "174507": "農業部"
+ },
+ "wdi": {},
+ "period": "2025 年全年作",
+ "unit": "公頃、公斤",
+ "status": "同源核算",
+ "independence": "未確認",
+ "next_check": "農糧署全年作縣市減鄉鎮合計，保留收量公斤差額。",
+ "leads_not_proof": [
+  "https://hch-stack.github.io/GeoTeachAI/api/FARMRICEC.json",
+  "https://hch-stack.github.io/GeoTeachAI/api/FARMRICET.json"
+ ],
+ "evidence": {
+  "cards": [
+   "FARMRICEC",
+   "FARMRICET"
+  ],
+  "matched": 18,
+  "unmatched": [],
+  "county_minus_towns_kg": {}
+ },
+ "layers": []
+}

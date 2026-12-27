@@ -1,0 +1,29 @@
+{
+ "id": "G-WG51PV",
+ "title": "政治穩定與免於暴力估計值",
+ "sources": [
+  "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV.EST?date=2022&format=json&per_page=400",
+  "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV.SE?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "datacatalog.worldbank.org",
+  "www.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查原始史料或普查問卷。保留自我認同、調查語言及年代。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV.EST?date=2022&format=json&per_page=400",
+  "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_PV.SE?date=2022&format=json&per_page=400"
+ ],
+ "evidence": null,
+ "layers": []
+}

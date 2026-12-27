@@ -1,0 +1,38 @@
+{
+ "id": "R3905",
+ "title": "吐瓦魯富納富提B站相對潮位",
+ "sources": [
+  "https://psmsl.org/data/obtaining/rlr.annual.data/1839.rlrdata",
+  "https://psmsl.org/data/obtaining/stations/1839.php"
+ ],
+ "hosts": [
+  "psmsl.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "夏威夷大學海面中心 · 可能共用資料，待追溯。核對站址、基準水位及潮位紀錄期間；可能共享潮位儀。",
+ "leads_not_proof": [
+  "https://uhslc.soest.hawaii.edu/data/",
+  "https://psmsl.org/data/obtaining/stations/1839.php"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://uhslc.soest.hawaii.edu/data/",
+  "provider": "夏威夷大學海面中心",
+  "scope": "核對站址、基準水位及潮位紀錄期間；可能共享潮位儀。",
+  "checked": true,
+  "evidence_urls": [
+   "https://psmsl.org/data/obtaining/rlr.annual.data/1839.rlrdata",
+   "https://uhslc.soest.hawaii.edu/data/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同一環境量可由共用站網、測站或清冊衍生，需逐站、逐期或逐版核對出處。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

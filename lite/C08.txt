@@ -17,6 +17,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C08.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C08.csv
 共 368 筆。第一列核對 新北市板橋區 | 2025 | 549762 | 112896
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C08.json
 配對 先按地名前三字分縣市，加總總人口與高齡人口，再配對縣市。末欄高齡人口 ÷ 第 3 欄總人口 × 100%，排名前不四捨五入。
 配對 先按地名前三字分縣市，加總總人口與高齡人口，再配對縣市。符號面積代表第 3 欄總人口。
 配對 先按地名前三字分縣市，加總總人口與高齡人口，再配對縣市。符號面積代表末欄高齡人口。

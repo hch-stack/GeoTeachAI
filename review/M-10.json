@@ -1,0 +1,36 @@
+{
+ "id": "M-10",
+ "title": "宗教建築與文化景觀",
+ "sources": [
+  "https://whc.unesco.org/en/list/"
+ ],
+ "hosts": [
+  "whc.unesco.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "大都會藝術博物館 · 僅補充背景或方法。以宗教建築史資料對照遺產登錄敘述，非信徒分布。",
+ "leads_not_proof": [
+  "https://www.metmuseum.org/toah/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.metmuseum.org/toah/",
+  "provider": "大都會藝術博物館",
+  "scope": "以宗教建築史資料對照遺產登錄敘述，非信徒分布。",
+  "checked": true,
+  "evidence_urls": [
+   "https://whc.unesco.org/en/list/",
+   "https://www.metmuseum.org/toah/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

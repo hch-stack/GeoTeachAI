@@ -2,3 +2,4 @@ W3711 個人匯款收入占GDP%
 https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&date=2010:2024&per_page=5000
 https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/W3711.json

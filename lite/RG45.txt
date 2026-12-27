@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG45.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG45.csv
 共 45 筆。第一列核對 印度 | IND | 2010 | 7.5 | 1347.51939071367
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG45.json
 畫圖 1 巴西｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=BRA&metric=IT.NET.USER.ZS
 畫圖 2 巴西｜人均 GDP（當年美元） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=BRA&metric=NY.GDP.PCAP.CD
 畫圖 3 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=scatter&country=BRA

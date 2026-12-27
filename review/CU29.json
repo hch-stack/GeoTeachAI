@@ -1,0 +1,38 @@
+{
+ "id": "CU29",
+ "title": "鮪類管理措施的版本",
+ "sources": [
+  "https://cmm.wcpfc.int/measure/cmm-2023-01"
+ ],
+ "hosts": [
+  "cmm.wcpfc.int"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "FAO Common Oceans · 互補。核對區域漁業管理組織及魚種背景，規範版本須回原決議。",
+ "leads_not_proof": [
+  "https://www.fao.org/in-action/commonoceans/what-we-do/tuna-fisheries/en/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.fao.org/in-action/commonoceans/what-we-do/tuna-fisheries/en/",
+  "provider": "FAO Common Oceans",
+  "scope": "核對區域漁業管理組織及魚種背景，規範版本須回原決議。",
+  "checked": true,
+  "original_url": "https://www.fao.org/tuna/en/",
+  "original_http": "404",
+  "original_result": "找不到頁面",
+  "evidence": "鮪類區域漁業管理組織及漁業管理措施概述。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "鮪類區域漁業管理組織及漁業管理措施概述。"
+ },
+ "origin_status": "互補"
+}

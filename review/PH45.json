@@ -1,0 +1,38 @@
+{
+ "id": "PH45",
+ "title": "北大西洋與北極的板塊邊界",
+ "sources": [
+  "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json"
+ ],
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Britannica · 互補。核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。",
+ "leads_not_proof": [
+  "https://www.britannica.com/science/plate-tectonics"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.britannica.com/science/plate-tectonics",
+  "provider": "Britannica",
+  "scope": "核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。",
+  "checked": true,
+  "original_url": "https://pubs.usgs.gov/gip/dynamic/dynamic.html",
+  "original_http": "403",
+  "original_result": "存取遭拒",
+  "evidence": "板塊構造及大西洋海床製圖背景，無 PB2002 逐段速度。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "板塊構造及大西洋海床製圖背景，無 PB2002 逐段速度。"
+ },
+ "origin_status": "互補"
+}

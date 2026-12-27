@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3803.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3803.csv
 共 58 筆。第一列核對 1968 | 2805
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T3803.json
 畫圖 1 臺北市｜1968–2025 年底登記現有工廠家數 line  https://hch-stack.github.io/GeoTeachAI/?id=T3803&year=1968-2025&chart=line
 年底 | 登記現有家數
 1968 | 2805

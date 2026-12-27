@@ -1,0 +1,40 @@
+{
+ "id": "G-HM5337",
+ "title": "歷史普查中的識字差距",
+ "sources": [
+  "https://maps.lib.utexas.edu/maps/historical/us_illiteracy_1872.jpg",
+  "https://maps.lib.utexas.edu/maps/histus.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "hosts": [
+  "maps.lib.utexas.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "美國人口普查局 · 可能共用資料，待追溯。1870 年普查統計圖集目錄第 26 圖為總人口識字缺乏分布。核對分母與門檻，原圖、再版可能同一普查。",
+ "leads_not_proof": [
+  "https://www.census.gov/library/publications/1874/dec/1870d.html",
+  "https://maps.lib.utexas.edu/maps/histus.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.census.gov/library/publications/1874/dec/1870d.html",
+  "provider": "美國人口普查局",
+  "scope": "1870 年普查統計圖集目錄第 26 圖為總人口識字缺乏分布。核對分母與門檻，原圖、再版可能同一普查。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.lib.utexas.edu/maps/historical/us_illiteracy_1872.jpg",
+   "https://www.census.gov/library/publications/1874/dec/1870d.html"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

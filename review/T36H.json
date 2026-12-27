@@ -1,0 +1,36 @@
+{
+ "id": "T36H",
+ "title": "地質雲溫泉露頭與溫度",
+ "sources": [
+  "https://www.geologycloud.tw/api/v1/zh-tw/HotSpring?t=.json&all=true"
+ ],
+ "hosts": [
+  "www.geologycloud.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "經濟部地質調查及礦業管理中心 · 可能共用資料，待追溯。從原機關核對地質圖版本與溫泉調查。可能是同一上游。",
+ "leads_not_proof": [
+  "https://www.gsmma.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.gsmma.gov.tw/",
+  "provider": "經濟部地質調查及礦業管理中心",
+  "scope": "從原機關核對地質圖版本與溫泉調查。可能是同一上游。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.geologycloud.tw/api/v1/zh-tw/HotSpring?t=.json&all=true",
+   "https://www.gsmma.gov.tw/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "機關、協作網絡或底層產品重疊，不能單憑入口差異判為獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

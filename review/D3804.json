@@ -1,0 +1,26 @@
+{
+ "id": "D3804",
+ "title": "美國核能發電（TWh）",
+ "sources": [
+  "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+  "https://ourworldindata.org/grapher/nuclear-energy-generation.csv",
+  "https://ourworldindata.org/grapher/nuclear-energy-generation.metadata.json"
+ ],
+ "hosts": [
+  "ourworldindata.org",
+  "www.eia.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。",
+ "leads_not_proof": [
+  "https://ourworldindata.org/grapher/nuclear-energy-generation.csv",
+  "https://ourworldindata.org/grapher/nuclear-energy-generation.metadata.json"
+ ],
+ "evidence": null,
+ "layers": []
+}

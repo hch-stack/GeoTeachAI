@@ -1,0 +1,36 @@
+{
+ "id": "EXT066",
+ "title": "臺灣｜戶籍人口統計原表",
+ "sources": [
+  "https://www.ris.gov.tw/app/portal/346"
+ ],
+ "hosts": [
+  "www.ris.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "主計總處人口及住宅普查 · 產品不同，原始獨立性未證。比對人口普查常住人口，勿與當月戶籍人口直接相減推估流動。",
+ "leads_not_proof": [
+  "https://www.stat.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.stat.gov.tw/",
+  "provider": "主計總處人口及住宅普查",
+  "scope": "比對人口普查常住人口，勿與當月戶籍人口直接相減推估流動。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.ris.gov.tw/app/portal/346",
+   "https://www.stat.gov.tw/"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "戶籍登記與人口普查設計不同，普查可能參考行政檔，常住人口與設籍人口也有別。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

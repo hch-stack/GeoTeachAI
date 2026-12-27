@@ -1,3 +1,4 @@
 G-NG14 吉力馬札羅山的緯度與高程
 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。 https://hch-stack.github.io/GeoTeachAI/review/G-NG14.json

@@ -1,0 +1,36 @@
+{
+ "id": "H36G",
+ "title": "懷唐伊條約與土地治理",
+ "sources": [
+  "https://nzhistory.govt.nz/politics/treaty/the-treaty-in-brief"
+ ],
+ "hosts": [
+  "nzhistory.govt.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "紐西蘭懷唐伊法庭 · 僅補充背景或方法。比對條約解釋及土地申訴，區分歷史敘事與裁判。",
+ "leads_not_proof": [
+  "https://www.waitangitribunal.govt.nz/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.waitangitribunal.govt.nz/",
+  "provider": "紐西蘭懷唐伊法庭",
+  "scope": "比對條約解釋及土地申訴，區分歷史敘事與裁判。",
+  "checked": true,
+  "evidence_urls": [
+   "https://nzhistory.govt.nz/politics/treaty/the-treaty-in-brief",
+   "https://www.waitangitribunal.govt.nz/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

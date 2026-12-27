@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG38.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG38.csv
 共 36 筆。第一列核對 智利 | CHL | 2010 | 11.317663311545 | 53.8127810927788
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG38.json
 畫圖 1 玻利維亞｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=BOL&metric=NY.GDP.MINR.RT.ZS
 畫圖 2 玻利維亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=BOL&metric=NV.SRV.TOTL.ZS
 畫圖 3 玻利維亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=scatter&country=BOL

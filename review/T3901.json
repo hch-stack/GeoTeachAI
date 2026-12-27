@@ -1,0 +1,26 @@
+{
+ "id": "T3901",
+ "title": "臺南舊地名與俗稱",
+ "sources": [
+  "https://www.tainan.gov.tw/cp.aspx?n=13293",
+  "https://www.tainan.gov.tw/cp.aspx?n=13291",
+  "https://gn.moi.gov.tw/GeoNames/GNMap/index.aspx"
+ ],
+ "hosts": [
+  "gn.moi.gov.tw",
+  "www.tainan.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。",
+ "leads_not_proof": [
+  "https://www.tainan.gov.tw/cp.aspx?n=13291",
+  "https://gn.moi.gov.tw/GeoNames/GNMap/index.aspx"
+ ],
+ "evidence": null,
+ "layers": []
+}

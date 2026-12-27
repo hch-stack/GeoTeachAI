@@ -1,0 +1,38 @@
+{
+ "id": "EXT049",
+ "title": "全球｜Randolph冰川邊界清冊",
+ "sources": [
+  "https://www.glims.org/RGI/"
+ ],
+ "hosts": [
+  "www.glims.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "RGI Consortium · 同源或同系列。核對冰川分區與面積，原清冊同源。無法從面積確認冰蝕谷成因。",
+ "leads_not_proof": [
+  "https://rgidata.org/user_guide/regions/overview.html"
+ ],
+ "evidence": null,
+ "layers": [
+  "ice"
+ ],
+ "candidate": {
+  "url": "https://rgidata.org/user_guide/regions/overview.html",
+  "provider": "RGI Consortium",
+  "scope": "核對冰川分區與面積，原清冊同源。無法從面積確認冰蝕谷成因。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.glims.org/RGI/",
+   "https://rgidata.org/user_guide/regions/overview.html"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "原機關資料集或清冊改由其他介面查詢，未提供另一套觀測。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

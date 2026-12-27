@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53132378",
+ "title": "臺北市政府衛生局指定開設身心障礙牙科門診醫院一覽表",
+ "sources": [
+  "https://data.gov.tw/dataset/132378",
+  "https://data.taipei/api/dataset/cf4cc8cd-81b9-4440-8b9a-a0063f252b93/resource/2bee279b-2848-47c1-bb40-0607c3e6e88d/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.taipei"
+ ],
+ "provider": {
+  "132378": "臺北市政府衛生局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/132378"
+ ],
+ "evidence": null,
+ "layers": []
+}

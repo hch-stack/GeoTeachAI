@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C25.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C25.csv
 共 3 筆。第一列核對 義大利 | ITA | 2024 | 69.6047535143071 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C25.json
 畫圖 1 南歐｜都市人口占比 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C25&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 義大利 | ITA | 2024 | 69.6047535143071 | %

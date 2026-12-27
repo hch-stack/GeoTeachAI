@@ -4,3 +4,4 @@ https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.6
 https://doi.org/10.5066/P9OGBGM6
 https://www.usgs.gov/landsat-missions/landsat-data-access
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 https://hch-stack.github.io/GeoTeachAI/review/G-TH5301.json

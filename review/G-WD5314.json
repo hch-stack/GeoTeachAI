@@ -1,0 +1,26 @@
+{
+ "id": "G-WD5314",
+ "title": "紡織成衣業占製造業附加價值比例（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/NV.MNF.TXTL.ZS.UN",
+  "https://api.worldbank.org/v2/country/all/indicator/NV.MNF.TXTL.ZS.UN?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NV.MNF.TXTL.ZS.UN": "International Yearbook of Industrial Statistics, UN Industrial Development Organization (UNIDO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NV.MNF.TXTL.ZS.UN?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C49.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C49.csv
 共 29 筆。第一列核對 臺中市中區 | 2025 | 18029 | 4170
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C49.json
 配對 依行政區全名配對。末欄高齡人口 ÷ 第 3 欄總人口 × 100%，排名前不四捨五入。
 畫圖 1 臺中市｜2025 年底高齡人口比例 map districts https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=map
 畫圖 2 臺中市｜2025 年底高齡人口比例前五區 bar  https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=bar

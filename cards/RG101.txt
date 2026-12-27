@@ -47,3 +47,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/RG101.csv
 紐西蘭｜穀物單位面積產量（公斤／公頃） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=NZL&metric=AG.YLD.CREL.KG
 https://hch-stack.github.io/GeoTeachAI/api/RG101-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/RG101.json

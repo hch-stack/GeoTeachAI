@@ -1,0 +1,24 @@
+{
+ "id": "CU27",
+ "title": "地方生態知識與時間",
+ "sources": [
+  "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori",
+  "https://www.unesco.org/en/links"
+ ],
+ "hosts": [
+  "www.tepapa.govt.nz",
+  "www.unesco.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查野外調查或不同遙測產品。記錄數不能代替族群數。",
+ "leads_not_proof": [
+  "https://www.unesco.org/en/links"
+ ],
+ "evidence": null,
+ "layers": []
+}

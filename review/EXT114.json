@@ -1,0 +1,36 @@
+{
+ "id": "EXT114",
+ "title": "阿根廷｜省級行政區中心點",
+ "sources": [
+  "https://apis.datos.gob.ar/georef/api/provincias"
+ ],
+ "hosts": [
+  "apis.datos.gob.ar"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "geoBoundaries · 可能共用資料，待追溯。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。",
+ "leads_not_proof": [
+  "https://www.geoboundaries.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.geoboundaries.org/",
+  "provider": "geoBoundaries",
+  "scope": "核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。",
+  "checked": true,
+  "evidence_urls": [
+   "https://apis.datos.gob.ar/georef/api/provincias",
+   "https://www.geoboundaries.org/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

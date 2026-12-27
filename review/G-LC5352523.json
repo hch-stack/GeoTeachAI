@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5352523",
+ "title": "嘉義市各醫院門診科別、醫事人員數、病床數等醫療資源統計",
+ "sources": [
+  "https://data.gov.tw/dataset/52523",
+  "https://data.chiayi.gov.tw/opendata/api/getResource?oid=5d863fe5-c1af-4d18-98ed-253cd1315c98&rid=f927db33-8226-4b68-ab78-0b00f42b48e9"
+ ],
+ "hosts": [
+  "data.chiayi.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "52523": "嘉義市政府"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/52523"
+ ],
+ "evidence": null,
+ "layers": []
+}

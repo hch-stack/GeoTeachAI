@@ -2,3 +2,4 @@ G-I04 地面氣壓與風速
 https://archive-api.open-meteo.com/v1/archive?latitude=24.16&longitude=120.64&start_date=2024-01-01&end_date=2024-01-03&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,surface_pressure,et0_fao_evapotranspiration&daily=sunshine_duration&timezone=Asia%2FTaipei
 https://open-meteo.com/en/terms
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查氣象站或不同再分析產品。核對時區、海拔及累計方式。 https://hch-stack.github.io/GeoTeachAI/review/G-I04.json

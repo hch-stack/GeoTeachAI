@@ -2,3 +2,4 @@ G-NG09 土壤含水率的月際變動
 https://archive-api.open-meteo.com/v1/archive?latitude=25.03&longitude=121.56&start_date=2023-01-01&end_date=2023-12-31&hourly=soil_temperature_0_to_7cm,soil_temperature_28_to_100cm,soil_moisture_0_to_7cm,soil_moisture_28_to_100cm&models=era5_land&timezone=GMT
 https://open-meteo.com/en/terms
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 https://hch-stack.github.io/GeoTeachAI/review/G-NG09.json

@@ -1,0 +1,24 @@
+{
+ "id": "C02",
+ "title": "65 歲以上人口占比",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"
+ },
+ "period": "2022 年，217 個經濟體",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C85.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C85.csv
 共 199 筆。第一列核對 荷屬阿魯巴 | ABW | 2020 | 12.5
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C85.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 畫圖 1 肥料施用強度（公斤／公頃可耕地） · 2020 map world https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=map&method=quantile
 畫圖 2 肥料施用強度（公斤／公頃可耕地） · 2020 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=bar&top=5

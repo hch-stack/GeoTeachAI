@@ -2,3 +2,4 @@ G-Y029 工業占淡水取水量（%，含火力發電冷卻）
 https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWIN.ZS?date=2022&format=json&per_page=400
 https://data.worldbank.org/indicator/ER.H2O.FWIN.ZS
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/G-Y029.json

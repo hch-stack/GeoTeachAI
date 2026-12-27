@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL42.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL42.csv
 共 24 筆。第一列核對 鯨灣港 | 14.5 | -22.96 | 1 | 19.14 | 0.33
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL42.json
 畫圖 1 鯨灣港｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL42&year=2001-2025&chart=climate&place=%E9%AF%A8%E7%81%A3%E6%B8%AF
 畫圖 2 溫荷克｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL42&year=2001-2025&chart=climate&place=%E6%BA%AB%E8%8D%B7%E5%85%8B
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

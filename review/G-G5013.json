@@ -1,0 +1,26 @@
+{
+ "id": "G-G5013",
+ "title": "女性國會議席占比（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/SG.GEN.PARL.ZS",
+  "https://api.worldbank.org/v2/country/all/indicator/SG.GEN.PARL.ZS?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SG.GEN.PARL.ZS": "Monthly ranking of women in national parliaments, Inter-Parliamentary Union (IPU), uri: https://data.ipu.org/women-ranking/, note: For the year of 1998, the data is as of August 10, 1998., type: Excel, date accessed: 2026-03-29"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查原始史料或普查問卷。保留自我認同、調查語言及年代。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SG.GEN.PARL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

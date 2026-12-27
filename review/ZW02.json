@@ -1,0 +1,29 @@
+{
+ "id": "ZW02",
+ "title": "全球經濟體｜可使用電力人口占比",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?date=2000&format=json&per_page=400",
+  "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?date=2020&format=json&per_page=400",
+  "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json",
+  "https://api.worldbank.org/v2/country?per_page=400&format=json",
+  "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,24 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+南美洲｜首都海拔
+12 國 13 點中，哥倫比亞波哥大、厄瓜多基多及波利維亞蘇克雷、拉巴斯超過 2,000 公尺。蘇克雷為憲定首都，拉巴斯為政府所在地，國家只計一次。
+Natural Earth Admin-0 capital 座標取四位小數。用 ETOPO 原始格網取所在地像元，勿由抽稀底圖讀高度。
+與 Open-Meteo 的 Copernicus DEM GLO-90 比較，13 點門檻判定相同。地形產品可能共用原始資料，取樣差異須列出，並非城市平均。 GLO-90 資料透過 Open-Meteo 取得，與 ETOPO 比較時須列明兩者解析度。
+https://hch-stack.github.io/GeoTeachAI/inquiry/capital.csv
+https://hch-stack.github.io/GeoTeachAI/inquiry/south.png
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson
+https://api.open-meteo.com/v1/elevation?latitude=-34.9054,6.802,5.835,-25.2907,-0.213,-19.041,-16.496,-15.7814,10.5029,-12.0461,-34.6107,4.5984,-33.4402&longitude=-56.1868,-58.167,-55.167,-57.6258,-78.502,-65.2595,-68.1519,-47.918,-66.919,-77.052,-58.4325,-74.0853,-70.6505
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[1980:15:6210][5880:15:9000]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3305][7428]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5808][7309]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5750][7489]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3882][7342]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5387][6089]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4257][6884]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4410][6710]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4453][7924]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6030][6784]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4677][6176]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3323][7294]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5675][6354]
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3393][6560]
+NOAA NCEI ETOPO 2022 60 角秒地表高程，Natural Earth 公眾領域。圖為經緯度抽樣，勿用作精密測量。 Open-Meteo / Copernicus DEM，標示來源 https://open-meteo.com/en/docs/elevation-api

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG91.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG91.csv
 共 39 筆。第一列核對 塔吉克 | TJK | 2010 | 8293.10385158873 | 2.13859732955825
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG91.json
 畫圖 1 吉爾吉斯｜人均內部可再生淡水資源（立方公尺／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=KGZ&metric=ER.H2O.INTR.PC
 畫圖 2 吉爾吉斯｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=KGZ&metric=SP.POP.GROW
 畫圖 3 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=KGZ

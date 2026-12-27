@@ -1,0 +1,26 @@
+{
+ "id": "G-WD5308",
+ "title": "農林漁業每位就業者附加價值（2015年不變美元）",
+ "sources": [
+  "https://data.worldbank.org/indicator/NV.AGR.EMPL.KD",
+  "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.EMPL.KD?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NV.AGR.EMPL.KD": "World Development Indicators database, World Bank (WB);\nILOSTAT database, International Labour Organization (ILO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NV.AGR.EMPL.KD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,27 @@
+{
+ "id": "RG53",
+ "title": "剛果盆地周邊｜土地利用",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+  "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)",
+  "AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": "喀麥隆、中非共和國、剛果民主共和國｜2010–2024，共同有值 15 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

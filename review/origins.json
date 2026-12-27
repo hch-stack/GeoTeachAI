@@ -1,0 +1,74 @@
+{
+  "gsw": {
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_GlobalSurfaceWater",
+    "excerpt": "e generated using 4,716,475 scenes from Landsat 5, 7, and 8 acquired between 16 March 1984 and 31 December 2021. Each pixel "
+  },
+  "dw": {
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1",
+    "excerpt": "15-06-27 to present and is derived from Sentinel-2 L1C images with cloud percentage less than or equal to 35%. Predictions ar"
+  },
+  "power2": {
+    "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.74&latitude=25.13&format=JSON",
+    "excerpt": "e\":\"POWER Climatology API\"},\"sources\":[\"MERRA2\"],\"fill_value\":-999.0,\"time_standard\":\"LST\",\"range\":\"25-year Meteorologica"
+  },
+  "merra": {
+    "url": "https://gmao.gsfc.nasa.gov/reanalysis/MERRA-2/",
+    "excerpt": "s target of an Earth System reanalysis. MERRA-2 is the first long-term global reanalysis to assimilate space-based observatio"
+  },
+  "era": {
+    "url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "excerpt": "ther data using weather reanalysis from ERA5 (0.25°, from 1940) and ERA5-Land (0.1°, from 1950) and ECMWF IFS (9 km, fr"
+  },
+  "et": {
+    "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+    "excerpt": "-gt74 . Accessed [date]. Older Versions ETOPO1 (Deprecated) ETOPO1 is available in Ice Surface and Bedrock versions that "
+  },
+  "soil": {
+    "url": "https://www.isric.org/explore/soilgrids",
+    "excerpt": "soil mapping that uses state-of-the-art machine learning methods to map the spatial distribution of soil properties across the glob"
+  },
+  "hw": {
+    "url": "https://iiasa.ac.at/models-tools-data/hwsd",
+    "excerpt": "m exchange percentage Soil Soil content Soil map Total exchangeable nutrients Programming Language N/A Version - Version Nu"
+  },
+  "earth": {
+    "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-geography-regions/",
+    "excerpt": "oints (85.32 KB) version 5.0.0 Download elevation points (234.52 KB) version 5.0.0 Download marine areas (918.51 KB) version 5.1.0 "
+  },
+  "glo": {
+    "url": "https://open-meteo.com/en/docs/elevation-api",
+    "excerpt": "ased on the Copernicus DEM 2021 release GLO-90 with 90 meters resolution. The GLO-90 dataset is available worldwide with "
+  },
+  "cop": {
+    "url": "https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description",
+    "excerpt": "yses for recent years. Observations are assimilated by means of a reduced-order Kalman filter. Along track altimeter data (Sea"
+  },
+  "gis": {
+    "url": "https://data.giss.nasa.gov/gistemp/",
+    "excerpt": "onth using current data files from NOAA GHCN v4 (meteorological stations) and ERSST v5 (ocean areas), combined as descr"
+  },
+  "had": {
+    "url": "https://www.metoffice.gov.uk/hadobs/hadcrut5/",
+    "excerpt": "surface air temperature dataset and the HadSST4 sea-surface temperature (SST) dataset. The dataset is presented in two way"
+  },
+  "wc": {
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200",
+    "excerpt": "or 2021 at 10m resolution, derived from Sentinel-1 and Sentinel-2 data. This dataset includes 11 distinct land cover classes."
+  },
+  "ib": {
+    "url": "https://www.ncei.noaa.gov/products/international-best-track-archive",
+    "excerpt": "C Nadi, Fiji RSMC New Delhi, India RSMC Tokyo, Japan TCWC Wellington, New Zealand Korea Meteorological Administration Daily-Upd"
+  },
+  "un": {
+    "url": "https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ",
+    "excerpt": "N Conference on Trade and Development ( UNCTAD ) License : CC BY-4.0 Line Bar Map Share Details Shaded Points 2021 Contai"
+  },
+  "wdi": {
+    "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL",
+    "excerpt": "ues shown are midyear estimates. Source World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN P"
+  },
+  "hyr": {
+    "url": "https://www.hydrosheds.org/products/hydrosheds",
+    "excerpt": "SHEDS v1 are derived primarily from the SRTM (Shuttle Radar Topography Mission) digital elevation model at a resolution"
+  }
+}

@@ -1,0 +1,27 @@
+{
+ "id": "B37017",
+ "title": "生物紀錄分布｜UK Butterfly Monitoring Scheme (UKBMS)",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=1e266c3d-92ef-4d5a-8e4a-c04742c772c3&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/gmqvmk",
+  "https://www.gbif.org/dataset/1e266c3d-92ef-4d5a-8e4a-c04742c772c3"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/gmqvmk",
+  "https://www.gbif.org/dataset/1e266c3d-92ef-4d5a-8e4a-c04742c772c3"
+ ],
+ "evidence": null,
+ "layers": []
+}

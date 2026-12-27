@@ -1,0 +1,39 @@
+{
+ "id": "N36C",
+ "title": "全球板塊邊界與來源追蹤",
+ "sources": [
+  "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json"
+ ],
+ "hosts": [
+  "raw.githubusercontent.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USGS · 僅補充背景或方法。2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。",
+ "leads_not_proof": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=official20100227063411530_30"
+ ],
+ "evidence": null,
+ "layers": [
+  "plates",
+  "quakes"
+ ],
+ "candidate": {
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=official20100227063411530_30",
+  "provider": "USGS",
+  "scope": "2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。",
+  "checked": true,
+  "evidence_urls": [
+   "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json",
+   "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=official20100227063411530_30"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "單一地質或災害事件不能核實整套空間圖資、歷史圖像或防災指引。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

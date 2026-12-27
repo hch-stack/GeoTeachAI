@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG85.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG85.csv
 共 30 筆。第一列核對 吉爾吉斯 | KGZ | 2010 | 30.2528669995714 | 53.1417387548341
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG85.json
 畫圖 1 吉爾吉斯｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG85&year=2010-2024&chart=line&country=KGZ&metric=SP.POP.0014.TO.ZS
 畫圖 2 吉爾吉斯｜總扶養比（每百名15至64歲人口） line  https://hch-stack.github.io/GeoTeachAI/?id=RG85&year=2010-2024&chart=line&country=KGZ&metric=SP.POP.DPND
 畫圖 3 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG85&year=2010-2024&chart=scatter&country=KGZ

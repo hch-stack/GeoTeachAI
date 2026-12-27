@@ -1,0 +1,38 @@
+{
+ "id": "CU20",
+ "title": "貝寧王國與殖民入侵",
+ "sources": [
+  "https://www.metmuseum.org/art/collection/search/318622"
+ ],
+ "hosts": [
+  "www.metmuseum.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Digital Benin · 可能同源。核對貝寧文物來源及典藏紀錄，部分資料由博物館提供。",
+ "leads_not_proof": [
+  "https://digitalbenin.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://digitalbenin.org/",
+  "provider": "Digital Benin",
+  "scope": "核對貝寧文物來源及典藏紀錄，部分資料由博物館提供。",
+  "checked": true,
+  "original_url": "https://digitalbenin.org/",
+  "original_http": "200",
+  "original_result": "有效正文",
+  "evidence": "計畫說明十九世紀末貝寧王國文物掠奪及全球館藏整合。",
+  "relation": "可能同源",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同源",
+  "reason": "計畫說明十九世紀末貝寧王國文物掠奪及全球館藏整合。"
+ },
+ "origin_status": "可能同源"
+}

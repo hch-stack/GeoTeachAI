@@ -1,0 +1,36 @@
+{
+ "id": "H3907",
+ "title": "全球價值鏈",
+ "sources": [
+  "https://www.wto.org/english/res_e/statis_e/miwi_e/miwi_e.htm"
+ ],
+ "hosts": [
+  "www.wto.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "OECD · 可能共用資料，待追溯。比較附加價值貿易及產業分類，勿與總額貿易混用。",
+ "leads_not_proof": [
+  "https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html",
+  "provider": "OECD",
+  "scope": "比較附加價值貿易及產業分類，勿與總額貿易混用。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.wto.org/english/res_e/statis_e/miwi_e/miwi_e.htm",
+   "https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "國際彙編可能取自同一國家或產業報表，需定位指標、原報送機關與修訂批次。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -1,0 +1,36 @@
+{
+ "id": "G-NG15",
+ "title": "丹奈利峰的緯度與高程",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。",
+ "leads_not_proof": [
+  "https://api.open-meteo.com/v1/elevation?latitude=63.07&longitude=-151.01"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.open-meteo.com/v1/elevation?latitude=63.07&longitude=-151.01",
+  "provider": "Copernicus GLO-90（經 Open-Meteo）",
+  "scope": "已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-geography-regions/",
+   "https://open-meteo.com/en/docs/elevation-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "Natural Earth 地名高程點與 Copernicus DEM 為不同產品。原標註採用的高程依據仍待追溯，山峰標高和像元表面高程不同。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

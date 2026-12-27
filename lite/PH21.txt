@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH21.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH21.csv
 共 2 筆。第一列核對 黃河段甲 | Huang | 212 | 96.164 | 114.831 | 33.356 | 40.875
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH21.json
 畫圖 1 黃河的分段資料 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH21&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
 黃河段甲 | Huang | 212 | 96.164 | 114.831 | 33.356 | 40.875

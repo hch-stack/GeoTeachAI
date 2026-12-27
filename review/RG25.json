@@ -1,0 +1,27 @@
+{
+ "id": "RG25",
+ "title": "剛果盆地｜森林覆蓋及人口密度",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+  "https://data.worldbank.org/indicator/EN.POP.DNST"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)",
+  "EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)"
+ },
+ "period": "剛果民主共和國、剛果共和國、加彭｜2010–2024，共同有值 15 年",
+ "unit": "%、人／平方公里陸地",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

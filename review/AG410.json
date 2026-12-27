@@ -1,0 +1,26 @@
+{
+ "id": "AG410",
+ "title": "全臺縣市農產作物產量",
+ "sources": [
+  "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS8zOTE5NC8zZDA5N2Y4OS1mNzNjLTQ0ZDItYmIwOC03YmQ3NDI0OTEyNTMuY3N2&n=5Zyw5pa55Ym155Sf6LOH5paZ5bqrX%2bi%2bsueUouS9nOeJqeeUoumHjy5jc3Y%3d&icon=.csv",
+  "https://data.gov.tw/dataset/113776"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ws.ndc.gov.tw"
+ ],
+ "provider": {
+  "113776": "國家發展委員會"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/113776"
+ ],
+ "evidence": null,
+ "layers": []
+}

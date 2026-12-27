@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3804.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3804.csv
 共 6 筆。第一列核對 桃園市 | 112449 | 20263 | 5364 | 138076
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T3804.json
 畫圖 1 2023 年 11 月｜六都外籍勞工 · 產業人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%94%A2%E6%A5%AD%E4%BA%BA%E6%95%B8
 畫圖 2 2023 年 11 月｜六都外籍勞工 · 社福人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%A4%BE%E7%A6%8F%E4%BA%BA%E6%95%B8
 畫圖 3 2023 年 11 月｜六都外籍勞工 · 白領人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%99%BD%E9%A0%98%E4%BA%BA%E6%95%B8

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG66.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG66.csv
 共 45 筆。第一列核對 瓜地馬拉 | GTM | 2010 | 27.821 | 5.421
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG66.json
 畫圖 1 瓜地馬拉｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG66&year=2010-2024&chart=line&country=GTM&metric=SP.DYN.CBRT.IN
 畫圖 2 瓜地馬拉｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG66&year=2010-2024&chart=line&country=GTM&metric=SP.DYN.CDRT.IN
 畫圖 3 瓜地馬拉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG66&year=2010-2024&chart=scatter&country=GTM

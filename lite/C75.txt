@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C75.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C75.csv
 共 206 筆。第一列核對 荷屬阿魯巴 | ABW | 2022 | 11.1111111111111
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C75.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 畫圖 1 可耕地占土地面積（%） · 2022 map world https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=map&method=quantile
 畫圖 2 可耕地占土地面積（%） · 2022 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=bar&top=5

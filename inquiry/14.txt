@@ -1,0 +1,8 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+中東石油｜產量與消費
+OWID 2024 石油供需有缺值，不能做全區排名。
+先列國家範圍，再按年檢查 oil_production、oil_consumption 同為 TWh，列缺漏國，差值不等同出口。
+資料及欄位表來自同一整理者，需追溯 Energy Institute。
+https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv
+https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv
+外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。

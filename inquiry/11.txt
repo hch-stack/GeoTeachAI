@@ -1,0 +1,8 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+美國｜龍捲風
+近地面暖濕空氣往上升，若上方較冷，大氣可能不穩定。風速或風向隨高度改變，強雷雨的上升氣流可能旋轉。只有冷暖空氣相遇，不保證有龍捲風。
+分清形成條件與發生頻率。
+兩項同屬 NOAA，解釋一般機制。地區頻率還需要事件統計。
+https://www.noaa.gov/education/resource-collections/weather-atmosphere/tornadoes
+https://www.nesdis.noaa.gov/our-environment/severe-weather/tornadoes
+外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。

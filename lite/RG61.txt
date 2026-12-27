@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG61.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG61.csv
 共 45 筆。第一列核對 摩洛哥 | MAR | 2010 | 2.629 | 5.162106754161
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG61.json
 畫圖 1 阿爾及利亞｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=DZA&metric=SP.DYN.TFRT.IN
 畫圖 2 阿爾及利亞｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=DZA&metric=SP.POP.65UP.TO.ZS
 畫圖 3 阿爾及利亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=scatter&country=DZA

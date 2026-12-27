@@ -1,0 +1,36 @@
+{
+ "id": "EXT026",
+ "title": "太平洋｜Niño3.4月海表溫度",
+ "sources": [
+  "https://psl.noaa.gov/data/correlation/nina34.data"
+ ],
+ "hosts": [
+  "psl.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA 氣候預報中心 · 可能共用資料，待追溯。核對 Niño 3.4 月指數與版本；同機關且可能共享海溫產品。",
+ "leads_not_proof": [
+  "https://www.cpc.ncep.noaa.gov/data/indices/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.cpc.ncep.noaa.gov/data/indices/",
+  "provider": "NOAA 氣候預報中心",
+  "scope": "核對 Niño 3.4 月指數與版本；同機關且可能共享海溫產品。",
+  "checked": true,
+  "evidence_urls": [
+   "https://psl.noaa.gov/data/correlation/nina34.data",
+   "https://www.cpc.ncep.noaa.gov/data/indices/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "機關、協作網絡或底層產品重疊，不能單憑入口差異判為獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

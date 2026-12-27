@@ -7,3 +7,4 @@ https://agr.afa.gov.tw/afa/pgricemeaqty_all_cond.jsp
 僅在題意相符時使用實測表單範例，核對原表欄位，取不到請老師下載。{"label": "114 年一期作 · 全臺鄉鎮稉稻規模排名", "method": "POST", "url": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp", "encoding": "application/x-www-form-urlencoded", "params": {"accountingyear": "114", "isPrint": "", "crop": "C01", "item": "01", "desc_asc": "desc"}, "returns": "HTML"}
 民國 114 年一期作稉稻，雲林縣無收穫面積在鄉鎮表合計為 4.00 公頃，縣市表為 5.07 公頃。縣市查詢與規模排名的全臺收穫面積合計也相差 0.02 公頃。原因未確認，引用時註明報表，勿混用。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 農業部 · 可能共用資料，待追溯。已讀「臺灣地區稻作種植、收穫面積及產量」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。 https://hch-stack.github.io/GeoTeachAI/review/AG316.json

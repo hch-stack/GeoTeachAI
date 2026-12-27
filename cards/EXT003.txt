@@ -4,3 +4,4 @@ https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy
 variables 為維度。按年齡、性別與地區取值，總計不能與細項相加。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Eurostat · 可能共用資料，待追溯。核對年齡、性別與婚姻定義，可能由各國統計局供數；細區未必可比。 https://hch-stack.github.io/GeoTeachAI/review/EXT003.json

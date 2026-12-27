@@ -1,0 +1,26 @@
+{
+ "id": "AG417",
+ "title": "桃園市107年農產面積及產量",
+ "sources": [
+  "https://opendata.tycg.gov.tw/api/dataset/4a4159d2-3d50-4b24-b3c3-547e015ae504/resource/940c9ca9-fe7e-4cb7-b23b-511c4d148c85/download",
+  "https://data.gov.tw/dataset/105746"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opendata.tycg.gov.tw"
+ ],
+ "provider": {
+  "105746": "桃園市政府農業局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/105746"
+ ],
+ "evidence": null,
+ "layers": []
+}

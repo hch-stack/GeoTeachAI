@@ -1,0 +1,26 @@
+{
+ "id": "N36B",
+ "title": "國際地質年代｜22 個紀",
+ "sources": [
+  "https://macrostrat.org/api/v2/defs/intervals?scale_id=1&all",
+  "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+ ],
+ "hosts": [
+  "macrostrat.org",
+  "stratigraphy.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf"
+ ],
+ "evidence": null,
+ "layers": [
+  "geology"
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "id": "CU26",
+ "title": "感震資訊如何成圖",
+ "sources": [
+  "https://earthquake.usgs.gov/data/dyfi/"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "歐洲地中海地震中心 · 產品不同，原始獨立性未證。比較民眾回報震感與震央，受樣本偏誤影響。",
+ "leads_not_proof": [
+  "https://www.emsc-csem.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.emsc-csem.org/",
+  "provider": "歐洲地中海地震中心",
+  "scope": "比較民眾回報震感與震央，受樣本偏誤影響。",
+  "checked": true,
+  "evidence_urls": [
+   "https://earthquake.usgs.gov/data/dyfi/",
+   "https://www.emsc-csem.org/"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "感震回報平台不同，仍可能有相同回報人，未核對事件及問卷。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

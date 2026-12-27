@@ -1,0 +1,24 @@
+{
+ "id": "C109",
+ "title": "加勒比海｜海拔低於五公尺地區人口占比",
+ "sources": [
+  "https://data.worldbank.org/indicator/EN.POP.EL5M.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.POP.EL5M.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112;\nCUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112"
+ },
+ "period": "2015 年｜牙買加、多明尼加共和國、海地",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.POP.EL5M.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

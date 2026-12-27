@@ -1,0 +1,36 @@
+{
+ "id": "EXT060",
+ "title": "全球｜武裝衝突事件與死亡估計",
+ "sources": [
+  "https://ucdp.uu.se/downloads/"
+ ],
+ "hosts": [
+  "ucdp.uu.se"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "ACLED · 產品不同，原始獨立性未證。事件定義、時間、座標與死亡口徑需對齊；下載可能要求帳號。",
+ "leads_not_proof": [
+  "https://acleddata.com/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://acleddata.com/",
+  "provider": "ACLED",
+  "scope": "事件定義、時間、座標與死亡口徑需對齊；下載可能要求帳號。",
+  "checked": true,
+  "evidence_urls": [
+   "https://ucdp.uu.se/downloads/",
+   "https://acleddata.com/"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "事件編碼方法不同，但原始新聞和報告可能相同。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

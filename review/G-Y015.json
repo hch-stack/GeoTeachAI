@@ -1,0 +1,26 @@
+{
+ "id": "G-Y015",
+ "title": "低海拔土地占比",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/AG.LND.EL5M.ZS?date=2015&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/AG.LND.EL5M.ZS"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.EL5M.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-lecz-urplaev3-3.00, publisher: NASA Socioeconomic Data and Applications Center (SEDAC), date published: 2021"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.EL5M.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "G-Y019",
+ "title": "森林覆蓋率",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+  "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

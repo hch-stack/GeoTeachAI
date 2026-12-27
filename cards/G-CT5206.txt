@@ -2,3 +2,5 @@ G-CT5206 樹木覆蓋的內部與邊緣
 https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
 https://creativecommons.org/licenses/by/4.0/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 https://hch-stack.github.io/GeoTeachAI/review/G-CT5206.json
+可搭配圖層 cover https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

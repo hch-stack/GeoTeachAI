@@ -11,3 +11,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C54.csv
 2025｜臺中市有機農作物 · 戶 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C54&year=2025&chart=bar&metric=%E6%88%B6
 2025｜臺中市有機農作物 · 公頃 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C54&year=2025&chart=bar&metric=%E5%85%AC%E9%A0%83
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C54.json

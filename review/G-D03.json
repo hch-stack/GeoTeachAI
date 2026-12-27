@@ -1,0 +1,26 @@
+{
+ "id": "G-D03",
+ "title": "水庫供水用途",
+ "sources": [
+  "https://data.gov.tw/dataset/32728",
+  "https://opendata.wra.gov.tw/api/v2/43f3501e-c152-4774-ae8c-e2aa9efc1ad0?sort=_importdate%20asc&format=CSV"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opendata.wra.gov.tw"
+ ],
+ "provider": {
+  "32728": "經濟部水利署"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/32728"
+ ],
+ "evidence": null,
+ "layers": []
+}

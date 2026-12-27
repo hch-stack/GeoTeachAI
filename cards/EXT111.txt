@@ -4,3 +4,4 @@ https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5
 observations 只列五筆，每美元兌加幣。不可當月均值。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。 https://hch-stack.github.io/GeoTeachAI/review/EXT111.json

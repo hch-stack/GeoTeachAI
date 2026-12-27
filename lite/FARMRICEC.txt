@@ -16,6 +16,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/FARMRICEC.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/FARMRICEC.csv
 共 18 筆。第一列核對 宜蘭縣 | 10002 | 11078.87 | 73096110
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/FARMRICEC.json
 配對 按代碼及全名配對，圓面積代表第3欄實際種植面積。灰色未列，不得填零。
 配對 按代碼及全名配對，圓面積代表第4欄稻穀總產量。灰色未列，不得填零。
 畫圖 1 2025 稻米（六類稻作）｜各縣市實際種植面積（公頃） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARMRICEC&year=2025&chart=symbol&metric=%E5%AF%A6%E9%9A%9B%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county

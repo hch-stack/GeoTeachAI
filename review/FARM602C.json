@@ -1,0 +1,38 @@
+{
+ "id": "FARM602C",
+ "title": "2025 鳳梨｜各縣市的種植面積與收量",
+ "sources": [
+  "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+  "https://data.gov.tw/dataset/7302"
+ ],
+ "hosts": [
+  "agr.afa.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "7302": "農業部"
+ },
+ "wdi": {},
+ "period": "2025 年全年作",
+ "unit": "公頃、公斤",
+ "status": "同源核算",
+ "independence": "未確認",
+ "next_check": "農糧署全年作縣市減鄉鎮合計，保留收量公斤差額。",
+ "leads_not_proof": [
+  "https://hch-stack.github.io/GeoTeachAI/api/FARM602C.json",
+  "https://hch-stack.github.io/GeoTeachAI/api/FARM602T.json"
+ ],
+ "evidence": {
+  "cards": [
+   "FARM602C",
+   "FARM602T"
+  ],
+  "matched": 17,
+  "unmatched": [],
+  "county_minus_towns_kg": {
+   "南投縣": -1,
+   "嘉義市": 1
+  }
+ },
+ "layers": []
+}

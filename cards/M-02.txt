@@ -1,3 +1,4 @@
 M-02 時區與跨日旅行
 https://www.iana.org/time-zones
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Time and Date · 可能共用資料，待追溯。比較指定城市與日期在地時間；可能使用相同時區資料庫。 https://hch-stack.github.io/GeoTeachAI/review/M-02.json

@@ -14,6 +14,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C41.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C41.csv
 共 22 筆。第一列核對 新北市 | 2017 | 3986689 | 498155 | 502397
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C41.json
 配對 依行政區全名配對。末欄高齡人口 ÷ 第 3 欄總人口 × 100%，排名前不四捨五入。
 配對 依行政區全名配對。符號面積代表第 3 欄總人口。
 配對 依行政區全名配對。符號面積代表末欄高齡人口。

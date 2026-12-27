@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5343458",
+ "title": "桃園市公私立暨國中小學游泳池一覽表",
+ "sources": [
+  "https://data.gov.tw/dataset/43458",
+  "https://opendata.tycg.gov.tw/api/dataset/9815e278-3760-4e72-aa7c-f4718965d3f5/resource/e0412b75-3da8-49ad-9b71-4458cb409c0d/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opendata.tycg.gov.tw"
+ ],
+ "provider": {
+  "43458": "桃園市政府消防局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/43458"
+ ],
+ "evidence": null,
+ "layers": []
+}

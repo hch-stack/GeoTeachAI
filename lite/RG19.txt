@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG19.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG19.csv
 共 39 筆。第一列核對 哈薩克 | KAZ | 2010 | 59.1273674 | 10.6248101640923
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG19.json
 畫圖 1 哈薩克｜農業取水占淡水取水（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KAZ&metric=ER.H2O.FWAG.ZS
 畫圖 2 哈薩克｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KAZ&metric=AG.LND.ARBL.ZS
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=scatter&country=KAZ

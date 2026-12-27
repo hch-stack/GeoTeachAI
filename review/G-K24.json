@@ -1,0 +1,24 @@
+{
+ "id": "G-K24",
+ "title": "震央附近的城鎮",
+ "sources": [
+  "https://api.geonet.org.nz/quake?MMI=3",
+  "https://www.geonet.org.nz/policy"
+ ],
+ "hosts": [
+  "api.geonet.org.nz",
+  "www.geonet.org.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://www.geonet.org.nz/policy"
+ ],
+ "evidence": null,
+ "layers": []
+}

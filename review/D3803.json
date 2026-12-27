@@ -1,0 +1,28 @@
+{
+ "id": "D3803",
+ "title": "英國小麥產量（公噸）",
+ "sources": [
+  "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2023/chapter-7-crops",
+  "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/chapter-7-crops",
+  "https://ourworldindata.org/grapher/wheat-production.csv",
+  "https://ourworldindata.org/grapher/wheat-production.metadata.json"
+ ],
+ "hosts": [
+  "ourworldindata.org",
+  "www.gov.uk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。",
+ "leads_not_proof": [
+  "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/chapter-7-crops",
+  "https://ourworldindata.org/grapher/wheat-production.csv",
+  "https://ourworldindata.org/grapher/wheat-production.metadata.json"
+ ],
+ "evidence": null,
+ "layers": []
+}

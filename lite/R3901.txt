@@ -9,4 +9,5 @@ IBGE · 4714 / 93
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/R3901.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py R3901 圖號。無法執行時只給相符的畫圖網址。
 需連線查詢，預期 27 個單位，未取值不得排名。使用 python draw.py R3901 1 或畫圖網址。
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/R3901.json
 畫圖 1 巴西｜2022 普查人口前五州 bar  https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar

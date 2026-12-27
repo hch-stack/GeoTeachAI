@@ -1,0 +1,27 @@
+{
+ "id": "RG93",
+ "title": "中亞｜進出口依存度",
+ "sources": [
+  "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+  "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+  "NE.IMP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"
+ },
+ "period": "哈薩克、吉爾吉斯、塔吉克｜2010–2024，共同有值 15 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

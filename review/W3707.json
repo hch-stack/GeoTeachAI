@@ -1,0 +1,25 @@
+{
+ "id": "W3707",
+ "title": "人均溫室氣體排放公噸CO₂e",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/EN.GHG.ALL.PC.CE.AR5?format=json&date=2010:2024&per_page=5000",
+  "https://api.worldbank.org/v2/indicator/EN.GHG.ALL.PC.CE.AR5?format=json"
+ ],
+ "hosts": [
+  "api.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.GHG.ALL.PC.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.GHG.ALL.PC.CE.AR5?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

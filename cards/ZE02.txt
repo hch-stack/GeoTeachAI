@@ -10,3 +10,5 @@ https://hch-stack.github.io/GeoTeachAI/samples/ZE02.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 巴士海峽 · 高程（公尺）／沿線距離（公里） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=ZE02&year=snapshot&chart=line
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（121.0°, 21.0°）。ETOPO1 -1749 m，ETOPO 2022 最近格心 -2079.5 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。 https://hch-stack.github.io/GeoTeachAI/review/ZE02.json
+可搭配圖層 profiles https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

@@ -1,0 +1,24 @@
+{
+ "id": "G-NG04",
+ "title": "雅加達降水的季節集中度",
+ "sources": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=-6.2&longitude=106.8&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+  "https://open-meteo.com/en/terms"
+ ],
+ "hosts": [
+  "archive-api.open-meteo.com",
+  "open-meteo.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查氣象站或不同再分析產品。核對時區、海拔及累計方式。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/terms"
+ ],
+ "evidence": null,
+ "layers": []
+}

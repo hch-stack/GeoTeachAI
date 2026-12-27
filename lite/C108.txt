@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C108.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C108.csv
 共 3 筆。第一列核對 哈薩克 | KAZ | 2022 | 3211.94189514754 | 立方公尺／人
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C108.json
 畫圖 1 中亞｜人均內部可再生淡水資源 · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=C108&year=2022&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 哈薩克 | KAZ | 2022 | 3211.94189514754 | 立方公尺／人

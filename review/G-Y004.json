@@ -1,0 +1,26 @@
+{
+ "id": "G-Y004",
+ "title": "穀物收穫面積",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+  "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.CREL.HA": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.CREL.HA?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

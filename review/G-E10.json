@@ -1,0 +1,26 @@
+{
+ "id": "G-E10",
+ "title": "都市計畫區每萬人公園等設施面積",
+ "sources": [
+  "https://data.gov.tw/dataset/95319",
+  "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS82Mzk2LzFjZjAyM2Y1LTRhYjQtNGFiNy05M2ZiLTE4YzAyNGY4NDI3Yi5jc3Y%3d&n=Ni0yLTEg5q%2bP6JCs5Lq65Lqr5pyJ5YWs5ZyS57ag5Zyw6Z2i56mNLmNzdg%3d%3d&icon=.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ws.ndc.gov.tw"
+ ],
+ "provider": {
+  "95319": "國家發展委員會"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/95319"
+ ],
+ "evidence": null,
+ "layers": []
+}

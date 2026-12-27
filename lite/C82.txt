@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C82.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C82.csv
 共 3 筆。第一列核對 加拿大 | CAN | 2024 | 6.46238920431918 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C82.json
 畫圖 1 北美洲｜農業用地占土地面積 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C82&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 加拿大 | CAN | 2024 | 6.46238920431918 | %

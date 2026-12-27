@@ -1,0 +1,24 @@
+{
+ "id": "C96",
+ "title": "鐵路路線長度",
+ "sources": [
+  "https://data.worldbank.org/indicator/IS.RRS.TOTL.KM"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "IS.RRS.TOTL.KM": "Railisa Database, International Union of Railways (UIC), uri: https://uic-stats.uic.org/"
+ },
+ "period": "2018 年，78 個經濟體",
+ "unit": "公里",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/IS.RRS.TOTL.KM?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

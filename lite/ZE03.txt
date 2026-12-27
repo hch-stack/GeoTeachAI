@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE03.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE03.csv
 共 41 筆。第一列核對 0 | -250.0 | 137.0 | 38.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE03.json
 畫圖 1 日本海溝 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE03&year=snapshot&chart=line
 距起點公里 | 高程公尺 | 經度 | 緯度
 0 | -250.0 | 137.0 | 38.0

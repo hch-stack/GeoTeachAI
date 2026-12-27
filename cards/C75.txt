@@ -12,3 +12,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C75.csv
 可耕地占土地面積（%） · 2022 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=bar&top=5
 可耕地占土地面積（%） · 2022 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/C75.json

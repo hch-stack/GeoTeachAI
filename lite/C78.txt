@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C78.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C78.csv
 共 22 筆。第一列核對 2020 | 南投縣 | 33379.84 | 24346.22 | 5139.47 | 9033.62
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C78.json
 畫圖 1 2020｜各縣市耕作地與水源 · 可耕作地公頃 bar  https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E5%8F%AF%E8%80%95%E4%BD%9C%E5%9C%B0%E5%85%AC%E9%A0%83
 畫圖 2 2020｜各縣市耕作地與水源 · 灌溉公頃 bar  https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E7%81%8C%E6%BA%89%E5%85%AC%E9%A0%83
 畫圖 3 2020｜各縣市耕作地與水源 · 主要水源地下水公頃 bar  https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E4%B8%BB%E8%A6%81%E6%B0%B4%E6%BA%90%E5%9C%B0%E4%B8%8B%E6%B0%B4%E5%85%AC%E9%A0%83

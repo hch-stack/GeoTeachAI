@@ -1,0 +1,27 @@
+{
+ "id": "B37022",
+ "title": "生物紀錄分布｜INSDC Sequences",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=d8cd16ba-bb74-4420-821e-083f2bac17c2&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/sbmztx",
+  "https://www.gbif.org/dataset/d8cd16ba-bb74-4420-821e-083f2bac17c2"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/sbmztx",
+  "https://www.gbif.org/dataset/d8cd16ba-bb74-4420-821e-083f2bac17c2"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -5,3 +5,4 @@ https://data.gov.tw/dataset/8410
 https://www.vac.gov.tw/files/退輔會所屬農場遊憩區基本資料.CSV
 https://www.taisugar.com.tw/Upload/UserFiles/台灣糖業公司_砂糖事業部各農場聯絡資訊.csv
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/G-TN54014.json

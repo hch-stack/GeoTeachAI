@@ -1,0 +1,26 @@
+{
+ "id": "G-WB5102",
+ "title": "農業用地面積（平方公里）",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.AGRI.K2",
+  "https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.K2?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.AGRI.K2": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.AGRI.K2?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

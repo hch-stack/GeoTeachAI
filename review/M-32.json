@@ -1,0 +1,36 @@
+{
+ "id": "M-32",
+ "title": "全球化與發展差距",
+ "sources": [
+  "https://hdr.undp.org/data-center/human-development-index"
+ ],
+ "hosts": [
+  "hdr.undp.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 僅補充背景或方法。以人均 GDP 對照發展差距，非 HDI 替代值。",
+ "leads_not_proof": [
+  "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+  "provider": "世界銀行 WDI",
+  "scope": "以人均 GDP 對照發展差距，非 HDI 替代值。",
+  "checked": true,
+  "evidence_urls": [
+   "https://hdr.undp.org/data-center/human-development-index",
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "人均 GDP 與 HDI 衡量不同概念。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

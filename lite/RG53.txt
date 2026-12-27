@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG53.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG53.csv
 共 45 筆。第一列核對 喀麥隆 | CMR | 2010 | 44.2141693638806 | 20.5199805377504
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG53.json
 畫圖 1 中非共和國｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=CAF&metric=AG.LND.FRST.ZS
 畫圖 2 中非共和國｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=CAF&metric=AG.LND.AGRI.ZS
 畫圖 3 中非共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=scatter&country=CAF

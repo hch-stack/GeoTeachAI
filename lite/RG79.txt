@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG79.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG79.csv
 共 45 筆。第一列核對 巴西 | BRA | 2010 | 12.7218596106703 | 57.6129219708142
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG79.json
 畫圖 1 阿根廷｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.IND.MANF.ZS
 畫圖 2 阿根廷｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.SRV.TOTL.ZS
 畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=ARG

@@ -3,3 +3,4 @@ https://api.gbif.org/v1/occurrence/search?datasetKey=84b18cce-083a-4464-bee8-25b
 https://doi.org/10.15468/54hgbz
 https://www.gbif.org/dataset/84b18cce-083a-4464-bee8-25b2083a17cd
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。 https://hch-stack.github.io/GeoTeachAI/review/B37049.json

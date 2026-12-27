@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C107.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C107.csv
 共 3 筆。第一列核對 埃及 | EGY | 2022 | 79.16129032 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C107.json
 畫圖 1 北非｜農業取水占淡水取水 · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=C107&year=2022&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 埃及 | EGY | 2022 | 79.16129032 | %

@@ -1,0 +1,36 @@
+{
+ "id": "EXT065",
+ "title": "臺灣｜三維災害潛勢地圖",
+ "sources": [
+  "https://dmap.ncdr.nat.gov.tw/"
+ ],
+ "hosts": [
+  "dmap.ncdr.nat.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "農村水保署土石流及大規模崩塌防災資訊網 · 可能共用資料，待追溯。比對土石流潛勢溪流與警戒範圍，不能當成實際受災面積。",
+ "leads_not_proof": [
+  "https://246.ardswc.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://246.ardswc.gov.tw/",
+  "provider": "農村水保署土石流及大規模崩塌防災資訊網",
+  "scope": "比對土石流潛勢溪流與警戒範圍，不能當成實際受災面積。",
+  "checked": true,
+  "evidence_urls": [
+   "https://dmap.ncdr.nat.gov.tw/",
+   "https://246.ardswc.gov.tw/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

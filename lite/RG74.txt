@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG74.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG74.csv
 共 45 筆。第一列核對 阿根廷 | ARG | 2010 | 2.411 | 75.68
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG74.json
 畫圖 1 阿根廷｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=ARG&metric=SP.DYN.TFRT.IN
 畫圖 2 阿根廷｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=ARG&metric=SP.DYN.LE00.IN
 畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=scatter&country=ARG

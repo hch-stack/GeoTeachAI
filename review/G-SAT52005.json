@@ -1,0 +1,27 @@
+{
+ "id": "G-SAT52005",
+ "title": "雲林田區改用百公尺網格的影響",
+ "sources": [
+  "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_50QRM_20250228_0_L2A",
+  "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/Q/RM/2025/2/S2B_50QRM_20250228_0_L2A/SCL.tif",
+  "https://dataspace.copernicus.eu/terms-and-conditions"
+ ],
+ "hosts": [
+  "dataspace.copernicus.eu",
+  "earth-search.aws.element84.com",
+  "sentinel-cogs.s3.us-west-2.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。",
+ "leads_not_proof": [
+  "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/Q/RM/2025/2/S2B_50QRM_20250228_0_L2A/SCL.tif",
+  "https://dataspace.copernicus.eu/terms-and-conditions"
+ ],
+ "evidence": null,
+ "layers": []
+}

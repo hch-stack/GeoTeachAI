@@ -1,0 +1,14 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+地震、智利與板塊｜2024 全年及單日
+2024 規模 ≥6 有 72/99 起距邊界不足 100 公里。2026-12-26 UTC 規模 ≥5 為 4/4。智利附近納斯卡板塊隱沒到南美板塊下方，斷層滑動可引發地震。
+以 USGS 查 UTC 起日含、次日不含，排除非地震。將震央投至最近球面短弧或端點，地球半徑 6371.0088 公里。不以經緯度平面距離換算。問昨天須依指定時區重查，不得沿用範例。
+USGS 智利 2010 事件 general-text 解釋構造機制。這是互補證據，震央鄰近不代表因果。勿預測地震。
+https://hch-stack.github.io/GeoTeachAI/inquiry/eq24.csv
+https://hch-stack.github.io/GeoTeachAI/inquiry/eq24.png
+https://hch-stack.github.io/GeoTeachAI/inquiry/usgs.csv
+https://hch-stack.github.io/GeoTeachAI/inquiry/usgs.png
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2026-12-26&endtime=2026-12-27&minmagnitude=5
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=official20100227063411530_30
+USGS ComCat、Natural Earth、Peter Bird 2003 PB2002 / Hugo Ahlenius, Nordpil (fraxen) 邊界整理，ODC-By 1.0 https://opendatacommons.org/licenses/by/1-0/

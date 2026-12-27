@@ -1,0 +1,40 @@
+{
+ "id": "G-R084",
+ "title": "家戶交通工具",
+ "sources": [
+  "https://www.stats.govt.nz/places/nz/new-zealand/",
+  "https://www.stats.govt.nz/about-us/copyright/"
+ ],
+ "hosts": [
+  "www.stats.govt.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "紐西蘭 EHINZ · 互補。比較家戶旅行及車輛持有調查，抽樣與普查不等同。",
+ "leads_not_proof": [
+  "https://www.ehinz.ac.nz/indicators/transport/household-travel-time-by-mode-of-transport/",
+  "https://www.stats.govt.nz/about-us/copyright/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.ehinz.ac.nz/indicators/transport/household-travel-time-by-mode-of-transport/",
+  "provider": "紐西蘭 EHINZ",
+  "scope": "比較家戶旅行及車輛持有調查，抽樣與普查不等同。",
+  "checked": true,
+  "original_url": "https://www.transport.govt.nz/",
+  "original_http": "200",
+  "original_result": "無可讀正文",
+  "evidence": "紐西蘭家戶旅行調查按運具的旅行時間比例，並非家戶車輛持有數。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "紐西蘭家戶旅行調查按運具的旅行時間比例，並非家戶車輛持有數。"
+ },
+ "origin_status": "互補"
+}

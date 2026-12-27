@@ -1,0 +1,26 @@
+{
+ "id": "G-SI5209",
+ "title": "女性中80歲以上人口占比（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.POP.80UP.FE.5Y",
+  "https://api.worldbank.org/v2/country/all/indicator/SP.POP.80UP.FE.5Y?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.POP.80UP.FE.5Y": "World Population Prospects, United Nations (UN), publisher: UN Population Division"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.POP.80UP.FE.5Y?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

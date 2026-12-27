@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C33.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C33.csv
 共 3 筆。第一列核對 日本 | JPN | 2024 | 29.7807703973917 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C33.json
 畫圖 1 東亞｜65 歲以上人口占比 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C33&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 日本 | JPN | 2024 | 29.7807703973917 | %

@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL50.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL50.csv
 共 24 筆。第一列核對 希瓦 | 60.36 | 41.38 | 1 | -2.62 | 0.29
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL50.json
 畫圖 1 希瓦｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL50&year=2001-2025&chart=climate&place=%E5%B8%8C%E7%93%A6
 畫圖 2 阿什哈巴德｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL50&year=2001-2025&chart=climate&place=%E9%98%BF%E4%BB%80%E5%93%88%E5%B7%B4%E5%BE%B7
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

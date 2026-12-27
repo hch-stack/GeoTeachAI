@@ -13,3 +13,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C19.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 東非｜可使用電力人口比例 · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C19&year=2022&chart=bar
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/C19.json

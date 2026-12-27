@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG11.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG11.csv
 共 39 筆。第一列核對 印度 | IND | 2010 | 90.40735874 | 1162.86404387737
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG11.json
 畫圖 1 孟加拉｜農業取水占淡水取水（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=BGD&metric=ER.H2O.FWAG.ZS
 畫圖 2 孟加拉｜人均內部可再生淡水資源（立方公尺／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=BGD&metric=ER.H2O.INTR.PC
 畫圖 3 孟加拉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=scatter&country=BGD

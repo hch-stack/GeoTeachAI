@@ -4,3 +4,4 @@ https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lan
 查 rainfall 的起訖、地點、單位及更新時間，最高值非平均值。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 NASA GPM · 產品不同，原始獨立性未證。選 IMERG 與相應站點或格網比較，對齊時區及累積時段，雨量站與衛星估計不等價。 https://hch-stack.github.io/GeoTeachAI/review/EXT134.json

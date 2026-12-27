@@ -40,3 +40,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C55.csv
 2023-01 至 2025-04｜臺中市公車月運量（人次） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=C55&year=2023-01-2025-04&chart=line&metric=%E6%9C%88%E9%81%8B%E9%87%8F%E4%BA%BA%E6%AC%A1
 2023-01 至 2025-04｜臺中市公車核定路線數（條） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=C55&year=2023-01-2025-04&chart=line&metric=%E6%A0%B8%E5%AE%9A%E8%B7%AF%E7%B7%9A%E6%95%B8
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C55.json

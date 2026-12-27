@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53168016",
+ "title": "嘉義市水污染列管事業分布",
+ "sources": [
+  "https://data.gov.tw/dataset/168016",
+  "https://data.chiayi.gov.tw/opendata/api/getResource?oid=7800e897-a4ce-41be-95b3-f036f4e60f88&rid=ffcd3040-09fe-433f-a99e-402cbc62837b"
+ ],
+ "hosts": [
+  "data.chiayi.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "168016": "嘉義市政府"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/168016"
+ ],
+ "evidence": null,
+ "layers": []
+}

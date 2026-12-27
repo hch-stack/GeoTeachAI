@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG26.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG26.csv
 共 36 筆。第一列核對 南非 | ZAF | 2010 | 2.20832164667078 | 28.2409908532572
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG26.json
 畫圖 1 波札那｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=NY.GDP.MINR.RT.ZS
 畫圖 2 波札那｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=TX.VAL.MMTL.ZS.UN
 畫圖 3 波札那｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=BWA

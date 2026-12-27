@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL46.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL46.csv
 共 24 筆。第一列核對 彼得羅利納 | -40.5 | -9.39 | 1 | 27.86 | 2.75
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL46.json
 畫圖 1 彼得羅利納｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL46&year=2001-2025&chart=climate&place=%E5%BD%BC%E5%BE%97%E7%BE%85%E5%88%A9%E7%B4%8D
 畫圖 2 雷西費｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL46&year=2001-2025&chart=climate&place=%E9%9B%B7%E8%A5%BF%E8%B2%BB
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

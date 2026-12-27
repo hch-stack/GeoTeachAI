@@ -1,0 +1,36 @@
+{
+ "id": "EQ01",
+ "title": "全球顯著地震｜震源深度與規模",
+ "sources": [
+  "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson"
+ ],
+ "hosts": [
+  "earthquake.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "2026-12-26 23:07 UTC 產生的近一個月顯著事件清單，限 mww",
+ "unit": "度、公里、矩震級 mww",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GFZ GEOFON · 可能共用資料，待追溯。示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。",
+ "leads_not_proof": [
+  "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5",
+  "provider": "GFZ GEOFON",
+  "scope": "示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。",
+  "checked": true,
+  "evidence_urls": [
+   "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson",
+   "https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "須查事件解算機構、首選震源與測站到時清單，目錄間可能轉載或共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3903.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3903.csv
 共 246 筆。第一列核對 基隆 | 121.73837 | 25.13191 | 0900
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T3903.json
 畫圖 1 臺鐵站點經緯度 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=T3903&year=snapshot&chart=coordinates
 車站 | 經度 | 緯度 | 站碼
 基隆 | 121.73837 | 25.13191 | 0900

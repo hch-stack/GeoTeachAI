@@ -1,0 +1,26 @@
+{
+ "id": "G-Y097",
+ "title": "出口單價指數",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/TX.UVI.MRCH.XD.WD?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/TX.UVI.MRCH.XD.WD"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "TX.UVI.MRCH.XD.WD": "Handbook of Statistics and data files., UN Conference on Trade and Development (UNCTAD), uri: http://unctadstat.unctad.org"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/TX.UVI.MRCH.XD.WD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

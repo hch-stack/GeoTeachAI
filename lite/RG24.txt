@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG24.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG24.csv
 共 45 筆。第一列核對 迦納 | GHA | 2010 | 4.181 | 39.1081006906596
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG24.json
 畫圖 1 迦納｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG24&year=2010-2024&chart=line&country=GHA&metric=SP.DYN.TFRT.IN
 畫圖 2 迦納｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG24&year=2010-2024&chart=line&country=GHA&metric=SP.POP.0014.TO.ZS
 畫圖 3 迦納｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG24&year=2010-2024&chart=scatter&country=GHA

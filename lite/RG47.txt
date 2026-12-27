@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG47.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG47.csv
 共 45 筆。第一列核對 衣索比亞 | ETH | 2010 | 59.2 | 59.709
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG47.json
 畫圖 1 吉布地｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=DJI&metric=SP.DYN.IMRT.IN
 畫圖 2 吉布地｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=DJI&metric=SP.DYN.LE00.IN
 畫圖 3 吉布地｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=scatter&country=DJI

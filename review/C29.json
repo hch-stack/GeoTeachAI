@@ -1,0 +1,24 @@
+{
+ "id": "C29",
+ "title": "出生時平均餘命",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.DYN.LE00.IN": "World Population Prospects, United Nations (UN), uri: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics."
+ },
+ "period": "2024 年，217 個經濟體",
+ "unit": "歲",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

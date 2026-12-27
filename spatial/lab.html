@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探索板塊邊界｜GeoTeachAI</title>
+<link rel="icon" href="../logo.svg">
+<style>
+*{box-sizing:border-box}
+body{background:#f4f7ef;color:#163d31;font:17px/1.65 system-ui,sans-serif;margin:0}
+main{width:min(94%,900px);margin:0 auto;padding:24px 0}
+header,.actions,.stats{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{justify-content:space-between}
+header a:first-child{display:flex;align-items:center;font-weight:700;gap:10px;text-decoration:none}
+a{color:#145947;text-underline-offset:4px}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.34;letter-spacing:.015em;margin:32px 0 8px;text-wrap:balance}
+p{margin:5px 0 16px}
+section{padding:clamp(14px,3vw,30px);background:white;border:1px solid #dbe5da;border-radius:20px;margin:20px 0}
+form{display:grid;grid-template-columns:1.65fr 1fr 1fr;gap:14px}
+select,button,#save{font:inherit;border:1px solid #aec5b9;border-radius:10px;background:#fff;color:inherit;padding:10px 14px;cursor:pointer}
+select{display:block;width:100%;margin-top:5px;min-height:48px}
+select:disabled{background:#f3f5f2;color:#4e6259;opacity:1}
+button,#save{font-weight:600;text-decoration:none}
+button:disabled{cursor:wait;opacity:.68}
+#go,#save{background:#18583f;color:white;border-color:#18583f}
+.stats{background:#eaf3e9;border-radius:14px;padding:16px 20px;margin:22px 0 8px;gap:8px 22px}
+strong{font-size:clamp(34px,6vw,48px);line-height:1.2;font-variant-numeric:tabular-nums}
+small,.note,footer{font-size:15px;color:#456156}
+#notice{margin:12px 0 0}
+.error{color:#9b381e}
+#map{max-width:100%;width:100%;margin:14px auto}
+summary{cursor:pointer;font-weight:bold}
+footer{margin:18px 0}
+:focus-visible{outline:3px solid #c67a17;outline-offset:4px}
+[hidden]{display:none!important}
+@media(max-width:640px){form{grid-template-columns:1fr 1fr;gap:10px}label:first-child{grid-column:1/-1}select{padding:8px 4px}header{font-size:15px}.actions{gap:10px}.stats{padding:14px}#go,#save{width:100%;text-align:center}}
+</style>
+<script defer src="lab.js"></script>
+</head>
+<body><main>
+<header><a href="../index.html"><img src="../logo.svg" width="34" height="34" alt="">GeoTeachAI</a><a href="index.html">其他探究題目</a></header>
+<h1>有多少事件靠近板塊邊界？</h1>
+<p>選一種事件，改變距離，觀察全球事件中有多少符合條件。</p>
+<section aria-label="探索板塊邊界">
+<form id="options">
+<label>全球事件<select id="topic">
+<option value="quakes">規模 6 以上地震</option><option value="volcano">重大火山噴發</option>
+</select></label>
+<label>年份<select id="year"></select></label>
+<label>距邊界以內<select id="km">
+<option>50</option><option selected>100</option><option>200</option><option>500</option>
+</select></label>
+</form>
+<div class="stats" id="stats" hidden aria-live="polite"><strong id="rate"></strong><div><small>資料包預先計算</small><br><span id="count"></span></div></div>
+<p class="note" id="limit"></p>
+<div class="actions"><button id="go" disabled>用 Python 畫地圖</button><button id="copy">複製這組連結</button></div>
+<p id="notice" role="status">正在讀取資料…</p>
+<img id="map" alt="" hidden>
+<a id="save" hidden>下載地圖（SVG）</a>
+</section>
+<details><summary>處理過程</summary>
+<p>先用半徑 6,371.0088 公里的球體，計算每個震央或噴發位置到最近板塊邊界線段的距離。距離用原始精度比較，剛好等於門檻也計入。比例的分母是所選時段的全球事件總數。</p>
+<p>畫圖時，瀏覽器會下載免費的 Python 執行工具，依事先算好的逐筆距離重新分類、計數並繪圖。結果與預先統計一致才開放下載。地圖上的點可能重疊，請以統計筆數為準。</p>
+<p>板塊模型無法呈現所有活動斷層。位置接近不能證明成因，也不能預測災害。</p>
+<a href="summary.txt">查看完整統計</a>　<a href="layers.json">資料來源與授權</a>
+</details>
+<footer>GeoTeachAI · HgeoH　／　USGS、NOAA、PB2002、Natural Earth</footer>
+</main></body></html>

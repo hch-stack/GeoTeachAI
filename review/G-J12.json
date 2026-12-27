@@ -1,0 +1,42 @@
+{
+ "id": "G-J12",
+ "title": "歐洲整合的時間先後",
+ "sources": [
+  "https://european-union.europa.eu/principles-countries-history/eu-countries/france_en",
+  "https://european-union.europa.eu/principles-countries-history/eu-countries/croatia_en",
+  "https://european-union.europa.eu/legal-notice_en"
+ ],
+ "hosts": [
+  "european-union.europa.eu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Britannica · 同一史事。比對歐洲整合事件、簽署及生效時間，同屬歐盟機構。",
+ "leads_not_proof": [
+  "https://www.britannica.com/event/Treaty-of-Rome",
+  "https://european-union.europa.eu/principles-countries-history/eu-countries/croatia_en",
+  "https://european-union.europa.eu/legal-notice_en"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.britannica.com/event/Treaty-of-Rome",
+  "provider": "Britannica",
+  "scope": "比對歐洲整合事件、簽署及生效時間，同屬歐盟機構。",
+  "checked": true,
+  "original_url": "https://www.europarl.europa.eu/factsheets/en/",
+  "original_http": "403",
+  "original_result": "存取遭拒",
+  "evidence": "羅馬條約 1957 年 3 月 25 日簽署，含簽署國，僅核對一個節點。",
+  "relation": "同一史事",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "同一史事",
+  "reason": "羅馬條約 1957 年 3 月 25 日簽署，含簽署國，僅核對一個節點。"
+ },
+ "origin_status": "同一史事"
+}

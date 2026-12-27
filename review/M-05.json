@@ -1,0 +1,24 @@
+{
+ "id": "M-05",
+ "title": "板塊運動與海底擴張",
+ "sources": [
+  "https://www.usgs.gov/publications/dynamic-earth-story-plate-tectonics",
+  "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+ ],
+ "hosts": [
+  "pubs.usgs.gov",
+  "www.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53128678",
+ "title": "基隆市環保局垃圾清運相關資料",
+ "sources": [
+  "https://data.gov.tw/dataset/128678",
+  "https://opendata-kl.askeycloud.com/route_klepb.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opendata-kl.askeycloud.com"
+ ],
+ "provider": {
+  "128678": "基隆市環境保護局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/128678"
+ ],
+ "evidence": null,
+ "layers": []
+}

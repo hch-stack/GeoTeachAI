@@ -1,3 +1,4 @@
 C60 氣象站月相對溼度與風速常年值
 https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 NASA POWER · 產品不同，原始獨立性未證。臺北格網降水、風速與濕度；高雄等地須改座標。測站和格網的高度、時間及降水日均口徑不同。 https://hch-stack.github.io/GeoTeachAI/review/C60.json

@@ -1,0 +1,29 @@
+{
+ "id": "G-WG51VA",
+ "title": "發聲與問責估計值",
+ "sources": [
+  "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.EST?date=2022&format=json&per_page=400",
+  "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.SE?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "datacatalog.worldbank.org",
+  "www.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.EST?date=2022&format=json&per_page=400",
+  "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+  "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.SE?date=2022&format=json&per_page=400"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -36,3 +36,5 @@ https://hch-stack.github.io/GeoTeachAI/samples/CL53.csv
 維拉港｜2001–2025 年格網氣候圖 · 氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL53&year=2001-2025&chart=climate&place=%E7%B6%AD%E6%8B%89%E6%B8%AF
 荷尼阿拉｜2001–2025 年格網氣候圖 · 氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL53&year=2001-2025&chart=climate&place=%E8%8D%B7%E5%B0%BC%E9%98%BF%E6%8B%89
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。 https://hch-stack.github.io/GeoTeachAI/review/CL53.json
+可搭配圖層 climate https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG88.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG88.csv
 共 33 筆。第一列核對 哈薩克 | KAZ | 2010 | 1.4 | 9.706483072381
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG88.json
 畫圖 1 哈薩克｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KAZ&metric=EG.FEC.RNEW.ZS
 畫圖 2 哈薩克｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KAZ&metric=EG.ELC.RNEW.ZS
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=KAZ

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG15.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG15.csv
 共 36 筆。第一列核對 澳洲 | AUS | 2013 | 17.1788357653307 | 28.1
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG15.json
 畫圖 1 澳洲｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=AUS&metric=AG.LND.FRST.ZS
 畫圖 2 澳洲｜陸域及海洋保護區占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=AUS&metric=ER.PTD.TOTL.ZS
 畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=scatter&country=AUS

@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53104575",
+ "title": "高雄市空氣品質人工監測站位置",
+ "sources": [
+  "https://data.gov.tw/dataset/104575",
+  "https://openapi.kcg.gov.tw/Api/Service/Get/8017cdf1-268e-4908-a980-7430acedfcd2"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "openapi.kcg.gov.tw"
+ ],
+ "provider": {
+  "104575": "高雄市政府環境保護局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/104575"
+ ],
+ "evidence": null,
+ "layers": []
+}

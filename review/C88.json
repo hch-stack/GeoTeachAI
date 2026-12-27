@@ -1,0 +1,24 @@
+{
+ "id": "C88",
+ "title": "礦石與金屬占商品出口",
+ "sources": [
+  "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "TX.VAL.MMTL.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"
+ },
+ "period": "2017 年，176 個經濟體",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/TX.VAL.MMTL.ZS.UN?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

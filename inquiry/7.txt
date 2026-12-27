@@ -1,0 +1,11 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+澳洲｜東部高地及內陸
+沿海較接近水汽來源，潮濕氣流向山地抬升時易形成迎風雨，內陸距海遠。地形是因素之一。
+以 CL28 兩地月資料配合澳洲氣象局雨量圖及風花圖，先查當季風向，再判讀迎背風。
+尚未逐月核對兩站風向，不能直接斷言全年盛行風或單一成因。
+https://hch-stack.github.io/GeoTeachAI/inquiry/aus.png
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3060:10:4800][17520:10:20100]
+https://hch-stack.github.io/GeoTeachAI/lite/CL28.txt
+https://www.bom.gov.au/climate/maps/averages/rainfall/
+https://www.bom.gov.au/climate/averages/wind/IDCJCM0021_wind_roses.shtml
+NOAA NCEI ETOPO 2022 60 角秒地表高程，Natural Earth 公眾領域。圖為經緯度抽樣，勿用作精密測量。

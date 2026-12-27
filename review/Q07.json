@@ -1,0 +1,28 @@
+{
+ "id": "Q07",
+ "title": "測站周邊土地覆蓋樣區",
+ "sources": [
+  "https://doi.org/10.5281/zenodo.7254221",
+  "https://data.gov.tw/dataset/106682"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "doi.org"
+ ],
+ "provider": {
+  "106682": "交通部中央氣象署"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/106682"
+ ],
+ "evidence": null,
+ "layers": [
+  "cover"
+ ]
+}

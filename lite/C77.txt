@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C77.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C77.csv
 共 22 筆。第一列核對 南投縣 | 2020 | 3898 | 2709 | 20
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C77.json
 畫圖 1 2020｜各縣市稻作經營規模 · 稻作家數 bar  https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E7%A8%BB%E4%BD%9C%E5%AE%B6%E6%95%B8
 畫圖 2 2020｜各縣市稻作經營規模 · 未滿半公頃（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E6%9C%AA%E6%BB%BF%E5%8D%8A%E5%85%AC%E9%A0%83
 畫圖 3 2020｜各縣市稻作經營規模 · 十公頃以上（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E5%8D%81%E5%85%AC%E9%A0%83%E4%BB%A5%E4%B8%8A

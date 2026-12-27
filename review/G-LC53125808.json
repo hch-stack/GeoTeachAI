@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53125808",
+ "title": "新北市立圖書館地址電話一覽表",
+ "sources": [
+  "https://data.gov.tw/dataset/125808",
+  "https://data.ntpc.gov.tw/api/datasets/6be524a8-ef72-4cd7-82de-e75c9f46821d/csv/file"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.ntpc.gov.tw"
+ ],
+ "provider": {
+  "125808": "新北市政府文化局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/125808"
+ ],
+ "evidence": null,
+ "layers": []
+}

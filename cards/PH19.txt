@@ -14,3 +14,5 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH19.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 非洲河段與赤道相交 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH19&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。 https://hch-stack.github.io/GeoTeachAI/review/PH19.json
+可搭配圖層 rivers https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

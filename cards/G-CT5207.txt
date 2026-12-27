@@ -2,3 +2,5 @@ G-CT5207 臺中西側的東西向建成剖面
 https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
 https://creativecommons.org/licenses/by/4.0/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 https://hch-stack.github.io/GeoTeachAI/review/G-CT5207.json
+可搭配圖層 cover https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

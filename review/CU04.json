@@ -1,0 +1,36 @@
+{
+ "id": "CU04",
+ "title": "南極條約與合作",
+ "sources": [
+  "https://www.ats.aq/e/antarctictreaty.html"
+ ],
+ "hosts": [
+  "www.ats.aq"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "英國南極調查局 · 僅補充背景或方法。查條約研究合作背景，正式條款依條約原文。",
+ "leads_not_proof": [
+  "https://www.bas.ac.uk/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.bas.ac.uk/",
+  "provider": "英國南極調查局",
+  "scope": "查條約研究合作背景，正式條款依條約原文。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.ats.aq/e/antarctictreaty.html",
+   "https://www.bas.ac.uk/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

@@ -33,3 +33,4 @@ Amba Farit | 39.099945020525126 | 10.95009894283676 | 4270.0
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 東非｜山峰位置與高程 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=HT01&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 22 個格點。差距最大處為 Mount Batu，圖載 4307 m、格點 2210 m。概化位置非精確地貌點，勿用格網逕改標高。 https://hch-stack.github.io/GeoTeachAI/review/HT01.json

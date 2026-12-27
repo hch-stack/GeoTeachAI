@@ -1,0 +1,36 @@
+{
+ "id": "EXT144",
+ "title": "美國｜USGS地形底圖服務",
+ "sources": [
+  "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer?f=pjson"
+ ],
+ "hosts": [
+  "basemap.nationalmap.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "美國人口普查局 TIGER · 可能共用資料，待追溯。核對行政線、道路與地名位置，非高程來源。",
+ "leads_not_proof": [
+  "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html",
+  "provider": "美國人口普查局 TIGER",
+  "scope": "核對行政線、道路與地名位置，非高程來源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer?f=pjson",
+   "https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

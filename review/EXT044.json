@@ -1,0 +1,36 @@
+{
+ "id": "EXT044",
+ "title": "全球｜鮪屬海洋物種學名",
+ "sources": [
+  "https://www.marinespecies.org/rest/AphiaRecordsByName/Thunnus?like=false&marine_only=true"
+ ],
+ "hosts": [
+  "www.marinespecies.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GBIF · 可能共用資料，待追溯。核對鮪屬分類與觀察紀錄，留意與 WoRMS 或 OBIS 同源。",
+ "leads_not_proof": [
+  "https://api.gbif.org/v1/species/search?q=Thunnus&limit=1"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.gbif.org/v1/species/search?q=Thunnus&limit=1",
+  "provider": "GBIF",
+  "scope": "核對鮪屬分類與觀察紀錄，留意與 WoRMS 或 OBIS 同源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.marinespecies.org/rest/AphiaRecordsByName/Thunnus?like=false&marine_only=true",
+   "https://api.gbif.org/v1/species/search?q=Thunnus&limit=1"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

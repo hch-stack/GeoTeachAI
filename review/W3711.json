@@ -1,0 +1,25 @@
+{
+ "id": "W3711",
+ "title": "個人匯款收入占GDP%",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&date=2010:2024&per_page=5000",
+  "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json"
+ ],
+ "hosts": [
+  "api.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "BX.TRF.PWKR.DT.GD.ZS": "Staff estimates, World Bank (WB);\nIMF balance of payments data, International Monetary Fund (IMF);\nWorld Bank GDP estimates, World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

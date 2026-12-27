@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH02.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH02.csv
 共 2 筆。第一列核對 好望角 | Cape of Good Hope | 16 | 18.4413 | -34.3072
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH02.json
 畫圖 1 非洲南端的兩個海角 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH02&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 經度 | 緯度
 好望角 | Cape of Good Hope | 16 | 18.4413 | -34.3072

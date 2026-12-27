@@ -1,0 +1,27 @@
+{
+ "id": "RG47",
+ "title": "非洲之角｜健康與壽命",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN",
+  "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.DYN.IMRT.IN": "UN Inter-agency Group for Child Mortality Estimation, UN Children's Fund (UNICEF), uri: www.childmortality.org;\nWorld Health Organization (WHO), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nWorld Bank (WB), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nUnited Nations (UN), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation, publisher: UN Population Division",
+  "SP.DYN.LE00.IN": "World Population Prospects, United Nations (UN), uri: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics."
+ },
+ "period": "衣索比亞、吉布地、索馬利亞｜2010–2024，共同有值 15 年",
+ "unit": "每千活產、歲",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.DYN.IMRT.IN?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

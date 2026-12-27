@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C17.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C17.csv
 共 3 筆。第一列核對 尼泊爾 | NPL | 2022 | 70.087 | 歲
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C17.json
 畫圖 1 南亞｜出生時平均餘命 · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=C17&year=2022&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 尼泊爾 | NPL | 2022 | 70.087 | 歲

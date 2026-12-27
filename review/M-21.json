@@ -1,0 +1,38 @@
+{
+ "id": "M-21",
+ "title": "喀斯特地形與地下水",
+ "sources": [
+  "https://www.nps.gov/subjects/caves/index.htm"
+ ],
+ "hosts": [
+  "www.nps.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Britannica · 互補。核對地下水補注與岩溶機制，不從地表逕流直接推算補注量。",
+ "leads_not_proof": [
+  "https://www.britannica.com/science/karst-geology"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.britannica.com/science/karst-geology",
+  "provider": "Britannica",
+  "scope": "核對地下水補注與岩溶機制，不從地表逕流直接推算補注量。",
+  "checked": true,
+  "original_url": "https://www.usgs.gov/special-topics/water-science-school",
+  "original_http": "403",
+  "original_result": "存取遭拒",
+  "evidence": "地下水對石灰岩等可溶岩的溶蝕機制，僅可供概念查閱。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "地下水對石灰岩等可溶岩的溶蝕機制，僅可供概念查閱。"
+ },
+ "origin_status": "互補"
+}

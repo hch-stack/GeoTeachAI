@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG93.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG93.csv
 共 45 筆。第一列核對 哈薩克 | KAZ | 2010 | 44.2441794984735 | 29.8940863973107
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG93.json
 畫圖 1 哈薩克｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KAZ&metric=NE.EXP.GNFS.ZS
 畫圖 2 哈薩克｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KAZ&metric=NE.IMP.GNFS.ZS
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=KAZ

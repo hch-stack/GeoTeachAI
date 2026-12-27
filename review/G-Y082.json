@@ -1,0 +1,26 @@
+{
+ "id": "G-Y082",
+ "title": "五歲以下兒童出生登記比例（%）",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/SP.REG.BRTH.ZS?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/SP.REG.BRTH.ZS"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.REG.BRTH.ZS": "Household surveys, UN Children's Fund (UNICEF), note: Household surveys such as Demographic and Health Surveys and Multiple Indicator Cluster Surveys. Largely compiled by UNICEF."
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.REG.BRTH.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

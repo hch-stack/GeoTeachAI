@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG55.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG55.csv
 共 45 筆。第一列核對 布吉納法索 | BFA | 2010 | 43.2 | 11.334
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG55.json
 畫圖 1 布吉納法索｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG55&year=2010-2024&chart=line&country=BFA&metric=SP.DYN.CBRT.IN
 畫圖 2 布吉納法索｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG55&year=2010-2024&chart=line&country=BFA&metric=SP.DYN.CDRT.IN
 畫圖 3 布吉納法索｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG55&year=2010-2024&chart=scatter&country=BFA

@@ -1,0 +1,26 @@
+{
+ "id": "N3802",
+ "title": "北緯36度地形剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110",
+  "https://api.opentopodata.org/v1/srtm90m?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "hosts": [
+  "api.opentopodata.org",
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://api.opentopodata.org/v1/srtm90m?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": []
+}

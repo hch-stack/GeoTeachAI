@@ -1,0 +1,40 @@
+{
+ "id": "CU01",
+ "title": "臺灣兩種海域的起算方式",
+ "sources": [
+  "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000009",
+  "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000010"
+ ],
+ "hosts": [
+  "law.moj.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "聯合國條約彙編 · 法規背景。比較基線與海域法律定義。不能推定各方主權或具體界線。",
+ "leads_not_proof": [
+  "https://treaties.un.org/doc/Publication/UNTS/Volume%201833/volume-1833-A-31363-English.pdf",
+  "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000010"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201833/volume-1833-A-31363-English.pdf",
+  "provider": "聯合國條約彙編",
+  "scope": "比較基線與海域法律定義。不能推定各方主權或具體界線。",
+  "checked": true,
+  "original_url": "https://www.un.org/depts/los/convention_agreements/texts/unclos/unclos_e.pdf",
+  "original_http": "403",
+  "original_result": "存取遭拒",
+  "evidence": "海洋法公約英文本第 3、5 條，領海上限 12 海里及正常基線。",
+  "relation": "法規背景",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "法規背景",
+  "reason": "海洋法公約英文本第 3、5 條，領海上限 12 海里及正常基線。"
+ },
+ "origin_status": "法規背景"
+}

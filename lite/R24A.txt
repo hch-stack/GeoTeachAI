@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/R24A.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/R24A.csv
 共 3 筆。第一列核對 Fuji | 138.7309 | 35.3579 | 3776
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/R24A.json
 畫圖 1 東亞山峰的地圖高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=R24A&year=snapshot&chart=coordinates
 原圖名稱 | 經度 | 緯度 | 圖載高程公尺
 Fuji | 138.7309 | 35.3579 | 3776

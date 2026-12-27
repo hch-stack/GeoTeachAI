@@ -36,3 +36,5 @@ https://hch-stack.github.io/GeoTeachAI/samples/CL26.csv
 科伊艾克｜2001–2025 年格網氣候圖 · 氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL26&year=2001-2025&chart=climate&place=%E7%A7%91%E4%BC%8A%E8%89%BE%E5%85%8B
 里瓦達維亞海軍准將城｜2001–2025 年格網氣候圖 · 氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL26&year=2001-2025&chart=climate&place=%E9%87%8C%E7%93%A6%E9%81%94%E7%B6%AD%E4%BA%9E%E6%B5%B7%E8%BB%8D%E5%87%86%E5%B0%87%E5%9F%8E
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。 https://hch-stack.github.io/GeoTeachAI/review/CL26.json
+可搭配圖層 climate https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

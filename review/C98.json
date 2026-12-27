@@ -1,0 +1,24 @@
+{
+ "id": "C98",
+ "title": "淨移民人數",
+ "sources": [
+  "https://data.worldbank.org/indicator/SM.POP.NETM"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SM.POP.NETM": "World Population Prospects, United Nations (UN), publisher: UN Population Division"
+ },
+ "period": "2024 年，217 個經濟體",
+ "unit": "人",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SM.POP.NETM?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

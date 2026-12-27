@@ -1,0 +1,39 @@
+{
+ "id": "G-R184",
+ "title": "微量降水會改變連續無雨天數嗎？",
+ "sources": [
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+ ],
+ "hosts": [
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。",
+ "leads_not_proof": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=40.779&longitude=-73.969&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FNew_York&models=era5",
+  "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=40.779&longitude=-73.969&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FNew_York&models=era5",
+  "provider": "Open-Meteo-ERA5",
+  "scope": "已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。",
+  "checked": true,
+  "evidence_urls": [
+   "https://open-meteo.com/en/docs/historical-weather-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "格網與站點是不同產品，未查明站點是否參與同化。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

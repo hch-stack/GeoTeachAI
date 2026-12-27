@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C95.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C95.csv
 共 3 筆。第一列核對 美國 | USA | 2023 | 941557000.0 | 人次
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C95.json
 畫圖 1 北美與歐洲｜航空客運量 · 2023 bar  https://hch-stack.github.io/GeoTeachAI/?id=C95&year=2023&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 美國 | USA | 2023 | 941557000.0 | 人次

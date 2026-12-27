@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C46.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C46.csv
 共 12 筆。第一列核對 2025 | 苗栗縣 | 6202135 | 4.18
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C46.json
 畫圖 1 2025｜臺北市水果交易來源 · 公斤 bar  https://hch-stack.github.io/GeoTeachAI/?id=C46&year=2025&chart=bar&metric=%E5%85%AC%E6%96%A4
 畫圖 2 2025｜臺北市水果交易來源 · 占比百分比（%） bar  https://hch-stack.github.io/GeoTeachAI/?id=C46&year=2025&chart=bar&metric=%E5%8D%A0%E6%AF%94%E7%99%BE%E5%88%86%E6%AF%94
 年 | 來源地 | 公斤 | 占比百分比

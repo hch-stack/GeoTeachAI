@@ -1,0 +1,36 @@
+{
+ "id": "EXT002",
+ "title": "挪威｜區域年齡與性別人口表",
+ "sources": [
+  "https://data.ssb.no/api/v0/en/table/07459"
+ ],
+ "hosts": [
+  "data.ssb.no"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Eurostat · 可能共用資料，待追溯。核對年齡、性別與婚姻定義，可能由各國統計局供數；細區未必可比。",
+ "leads_not_proof": [
+  "https://ec.europa.eu/eurostat/web/population-demography"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://ec.europa.eu/eurostat/web/population-demography",
+  "provider": "Eurostat",
+  "scope": "核對年齡、性別與婚姻定義，可能由各國統計局供數；細區未必可比。",
+  "checked": true,
+  "evidence_urls": [
+   "https://data.ssb.no/api/v0/en/table/07459",
+   "https://ec.europa.eu/eurostat/web/population-demography"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

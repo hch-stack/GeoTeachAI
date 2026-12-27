@@ -1,0 +1,32 @@
+{
+ "id": "V3901",
+ "title": "全球小比例尺行政及自然向量",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_lakes.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip",
+  "https://www.naturalearthdata.com/about/terms-of-use/"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com",
+  "www.naturalearthdata.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另找有測繪年代的原圖。核對座標、比例尺、界線版本和授權。",
+ "leads_not_proof": [
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_lakes.zip",
+  "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip",
+  "https://www.naturalearthdata.com/about/terms-of-use/"
+ ],
+ "evidence": null,
+ "layers": []
+}

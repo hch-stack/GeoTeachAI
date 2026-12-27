@@ -1,0 +1,27 @@
+{
+ "id": "B37009",
+ "title": "生物紀錄分布｜Swiss National Databank of Vascular Plants",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=83fdfd3d-3a25-4705-9fbe-3db1d1892b13&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/7jffp3",
+  "https://www.gbif.org/dataset/83fdfd3d-3a25-4705-9fbe-3db1d1892b13"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/7jffp3",
+  "https://www.gbif.org/dataset/83fdfd3d-3a25-4705-9fbe-3db1d1892b13"
+ ],
+ "evidence": null,
+ "layers": []
+}

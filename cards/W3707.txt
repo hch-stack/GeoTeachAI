@@ -2,3 +2,4 @@ W3707 人均溫室氣體排放公噸CO₂e
 https://api.worldbank.org/v2/country/all/indicator/EN.GHG.ALL.PC.CE.AR5?format=json&date=2010:2024&per_page=5000
 https://api.worldbank.org/v2/indicator/EN.GHG.ALL.PC.CE.AR5?format=json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/W3707.json

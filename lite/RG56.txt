@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG56.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG56.csv
 共 45 筆。第一列核對 馬達加斯加 | MDG | 2010 | 3.88950225367973 | 2.90919662127516
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG56.json
 畫圖 1 葛摩｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=COM&metric=SP.URB.GROW
 畫圖 2 葛摩｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=COM&metric=SP.POP.GROW
 畫圖 3 葛摩｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=scatter&country=COM
