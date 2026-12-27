@@ -1,5 +1,6 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
+教師先貼 https://hch-stack.github.io/GeoTeachAI/ready.txt 和問題。若無法在對話畫圖，請 AI 提供相符的畫圖連結。
 [純文字製圖入口](https://hch-stack.github.io/GeoTeachAI/ready.txt)
 
 [AI 製圖入口](https://hch-stack.github.io/GeoTeachAI/api/ready.json) · [永久資料規範](https://github.com/hch-stack/GeoTeachAI/blob/main/AI-READY.md) · [Python 程式](https://hch-stack.github.io/GeoTeachAI/geoteach.py)

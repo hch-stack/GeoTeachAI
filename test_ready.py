@@ -96,3 +96,8 @@ class Ready(unittest.TestCase):
                         self.assertIn(url,entry)
             for row in q.get('rows',q.get('subtotals',[])):
                 self.assertIn(' | '.join(map(str,row)),entry)
+
+    def test_teacher_link(self):
+        for page in ('index.html','handoff.html'):
+            self.assertIn('>'+g.SITE+'ready.txt</span>',Path(page).read_text())
+        self.assertIn('api/ready.json',Path('handoff.html').read_text())
