@@ -55,7 +55,7 @@ def first_page(site,packets,groups):
     middle=packets['C49']['boundaries']['districts']['shapes']['臺中市中區']
     lines[:0]=['C49 臺中市中區完整 SVG 路徑，圖面座標非經緯度，內政部村里界合併簡化。其他區見 '+site+'direct/districts.txt',middle[0],
         'R3901 完整 27 筆直讀 '+packets['R3901']['source'][1]+' 首列是欄名。D1C 代碼，D1N 名稱，V 人口。排名排除 53，總計保留。']
-    text[1:1]=['逐列資料、WGS84 經緯度與巴西明細下載 '+site+'direct/access.txt']
+    text[1:1]=['依問題選圖層、行政區土地覆蓋與五圖層分析 '+site+'spatial/guide35.txt','20 個高程、坡度、距河、土壤、土地覆蓋實算樣點 '+site+'spatial/points35.txt','逐列資料、WGS84 經緯度與巴西明細下載 '+site+'direct/access.txt']
     text[6:6]=lines
     # Keep local aggregates separate from the original town rows.
     p=packets['C08']

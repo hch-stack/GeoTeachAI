@@ -44,7 +44,7 @@ input[type=checkbox]{width:19px;height:19px;accent-color:#18583f;vertical-align:
 #locate,#question{width:100%;font:inherit;border:1px solid #aec5b9;border-radius:10px;padding:10px;margin:8px 0}
 #window{display:block;width:100%;touch-action:none;background:#e4f2f5;border-radius:12px;cursor:crosshair;margin:10px 0}
 #hint{color:#754314}#matches{max-height:14em;overflow:auto}#matches button{margin:3px}
-</style><script defer src="explore.js"></script></head><body><main>
+</style><script defer src="area35.js"></script><script defer src="explore.js"></script></head><body><main>
 <header><a href="index.html">地理教學AI　/　空間分析</a><small>GeoTeachAI　·　HgeoH</small></header>
 <h1>選個地方，比較地理現象</h1><p><a href="compare.html">比較兩地天氣或地震</a>　<a href="compare.html#point">全球土壤與地質查點</a>　<a href="compare.html#land">兩地土地覆蓋</a></p>
 <p>試試看，臺灣東、西兩側各有幾個測站？切換月份，看看同一站的降水量怎麼變。</p>
@@ -55,7 +55,16 @@ input[type=checkbox]{width:19px;height:19px;accent-color:#18583f;vertical-align:
 <details id="picker"><summary>在地圖上拖曳框選</summary><canvas id="window" width="960" height="480"></canvas><button type="button" id="resetMap">回到世界</button> <button type="button" id="zoomMap">放大所選範圍</button><p>先框選再放大，可繼續縮小範圍。底圖採 Natural Earth 概略海岸與內政部臺灣簡化縣市界。</p></details>
 <small>點選地名會依收錄的界線裁切。自行框選或修改座標則統計整個矩形。</small>
 <label>先選範例，或直接改下方的經緯度<select id="preset"><option>臺灣與周邊</option><option>全球</option><option>日本列島</option><option>南美洲</option><option>南太平洋，跨換日線</option><option>自訂範圍</option></select></label>
-<div id="coords" class="grid"></div><small>西經、南緯填負數。跨換日線時，西界可大於東界。</small></section>
+<div id="coords" class="grid"></div><small>西經、南緯填負數。跨換日線時，西界可大於東界。</small>
+<div id="land35" style="border-top:1px solid #d6dfd2;margin-top:1em">
+<h3>這個範圍有多少樹木、耕地或建成區？</h3>
+<p>用 ESA 2021 年資料比較格數比例。小範圍逐格計算，大範圍抽樣。一次最多 64 幅。查詢範圍會送至 Microsoft Planetary Computer。</p>
+<label><input type="checkbox" id="join35"> 同時對照中心附近一點的高程、坡度、河線、土壤與地表</label>
+<small>選取後會傳送查詢座標給外部圖資服務。請勿輸入私人地址。</small>
+<div class="actions"><button type="button" id="area35">統計土地覆蓋</button><a href="points35.txt">查看 20 個已算好的樣點</a></div>
+<p role="status" id="status35"></p>
+<div id="out35" hidden><p id="counts35"></p><img id="image35" style="width:100%" alt="2021 年土地覆蓋與圖例"><p id="point35"></p><div class="actions" id="exports35"></div><details><summary>處理過程與來源</summary><p>先將圖幅對齊、拼接，按格心位置裁切，再以有效格數為分母。單點用 Mapzen 鄰格高差估算坡度，計算到收錄河線的近似直線距離，另查 SoilGrids 模型及 ESA 分類。</p><small id="sources35"></small></details></div>
+</div></section>
 <section><h2><b>2</b>要疊哪些資料？</h2>
 <label>底圖<select id="base"><option value="detail">分區下載高程（小範圍，需連網）</option><option value="surface">臺灣地表高度（約 250 公尺）</option><option value="relief">全球地形與海深（約 28 公里）</option><option value="none">留白</option></select></label>
 <div id="layers" class="grid"></div><label id="soilDepth" hidden>土壤深度<select id="depth"><option value="0">0–5 公分</option><option value="1">5–15 公分</option><option value="2">15–30 公分</option></select></label>
