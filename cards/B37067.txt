@@ -1,0 +1,6 @@
+B37067 生物紀錄分布｜Snow Entomological Museum Collection
+https://api.gbif.org/v1/occurrence/search?datasetKey=aae308f4-9f9c-4cdd-b4ef-c026f48be551&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/fhntpy
+https://www.gbif.org/dataset/aae308f4-9f9c-4cdd-b4ef-c026f48be551
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

@@ -1,0 +1,54 @@
+GeoTeachAI｜index.json｜11 類，1409 筆來源線索。索引筆數不可作為觀測值。
+
+
+https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/index.json
+
+https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/catalog.csv
+
+每筆獨立網址為 https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/cards/編號.txt
+
+先核對原站、地區、時間、單位及授權。無法查證時說明限制。未執行 Python 不可聲稱已製圖。
+
+C49 臺中市各區高齡人口比例
+https://data.gov.tw/dataset/77132
+https://data.gov.tw/api/v2/rest/dataset/77132
+同區同月底 65 歲以上人口合計 ÷ 同區總人口 × 100%。不可平均村里比率。固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C49.csv
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+M-08 洋流與海岸氣候
+https://oceanservice.noaa.gov/facts/current.html
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+N36C 全球板塊邊界與來源追蹤
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+N36D 全球全新世火山｜岩性與地貌
+https://volcano.si.edu/volcanolist_holocene.cfm
+https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type
+https://volcano.si.edu/volcanolist_countries.cfm?country=Japan
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+N36F 全球參考冰川的年度質量平衡
+https://wgms.ch/global-glacier-state/
+https://wgms.ch/data/faq/mb_ref.csv?db=2026-02-10
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+C03 日本與韓國的總人口
+https://data.worldbank.org/indicator/SP.POP.TOTL
+固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C03.csv
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+C04 南亞｜人口密度
+https://data.worldbank.org/indicator/EN.POP.DNST
+固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C04.csv
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+
+R3901 巴西人口普查各聯邦單位
+https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
+IBGE 4714，變數 93，2022 年常住人口（人）。確認 26 州與聯邦區各一次。若無法讀取，下載官方 JSON 後用工具開啟。
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

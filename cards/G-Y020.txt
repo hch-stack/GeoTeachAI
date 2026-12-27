@@ -1,0 +1,5 @@
+G-Y020 受威脅鳥類種數
+https://data.worldbank.org/indicator/EN.BIR.THRD.NO
+https://api.worldbank.org/v2/country/all/indicator/EN.BIR.THRD.NO?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

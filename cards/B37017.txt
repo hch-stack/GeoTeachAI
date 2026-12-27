@@ -1,0 +1,6 @@
+B37017 生物紀錄分布｜UK Butterfly Monitoring Scheme (UKBMS)
+https://api.gbif.org/v1/occurrence/search?datasetKey=1e266c3d-92ef-4d5a-8e4a-c04742c772c3&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/gmqvmk
+https://www.gbif.org/dataset/1e266c3d-92ef-4d5a-8e4a-c04742c772c3
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

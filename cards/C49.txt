@@ -1,0 +1,5 @@
+C49 臺中市各區高齡人口比例
+https://data.gov.tw/dataset/77132
+https://data.gov.tw/api/v2/rest/dataset/77132
+同區同月底 65 歲以上人口合計 ÷ 同區總人口 × 100%。不可平均村里比率。固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C49.csv
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

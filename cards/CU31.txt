@@ -1,0 +1,5 @@
+CU31 印度的營養指標
+https://api.worldbank.org/v2/country/IND/indicator/SN.ITK.DEFC.ZS?format=json&per_page=80
+https://api.worldbank.org/v2/country/IND/indicator/SH.STA.STNT.ZS?format=json&per_page=80
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

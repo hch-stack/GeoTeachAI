@@ -1,0 +1,5 @@
+CL22 美國｜大平原至密西西比河
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-104.99&latitude=39.74&format=JSON
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-90.2&latitude=38.63&format=JSON
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

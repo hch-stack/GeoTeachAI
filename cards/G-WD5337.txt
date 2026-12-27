@@ -1,0 +1,5 @@
+G-WD5337 旅行服務占商業服務進口比例（%）
+https://data.worldbank.org/indicator/TM.VAL.TRVL.ZS.WT
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.TRVL.ZS.WT?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

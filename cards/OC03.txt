@@ -1,0 +1,5 @@
+OC03 印度洋西南部｜海流分量與觀測密度
+https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(39.0):1:(40.0)%5D%5B(-33.0):1:(-32.0)%5D,V%5B(39.0):1:(40.0)%5D%5B(-33.0):1:(-32.0)%5D,N%5B(39.0):1:(40.0)%5D%5B(-33.0):1:(-32.0)%5D
+https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(51.0):1:(52.0)%5D%5B(-32.0):1:(-31.0)%5D,V%5B(51.0):1:(52.0)%5D%5B(-32.0):1:(-31.0)%5D,N%5B(51.0):1:(52.0)%5D%5B(-32.0):1:(-31.0)%5D
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

@@ -1,0 +1,5 @@
+CL31 北極圈｜沿岸與內陸
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.96&latitude=69.65&format=JSON
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=27.03&latitude=68.91&format=JSON
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

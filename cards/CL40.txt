@@ -1,0 +1,5 @@
+CL40 南部非洲｜高原與印度洋岸
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.05&latitude=-17.83&format=JSON
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=34.84&latitude=-19.84&format=JSON
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

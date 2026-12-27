@@ -1,7 +1,8 @@
 {
   "project": "GeoTeachAI",
   "language": "zh-Hant",
-  "scope": "僅含公開來源線索，沒有統計觀測值。主題為粗分，找不到可搜尋 catalog.csv。",
+  "start": "start.txt", "card": "cards/{id}.txt", "snapshots": ["samples/C03.csv","samples/C04.csv","samples/C49.csv"],
+  "scope": "索引只含來源線索。另有三份固定 CSV。主題為粗分，找不到可搜尋 catalog.csv。",
   "usage": "參考 README.md，確認地區、年份、單位、版本、授權後再從原站取值。無法核實就停止。",
   "topics": [
     {

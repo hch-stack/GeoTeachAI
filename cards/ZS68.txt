@@ -1,0 +1,4 @@
+ZS68 墨累河流域｜土壤質地、酸鹼及有機碳
+https://rest.isric.org/soilgrids/v2.0/properties/query?lon=144.0&lat=-35.0&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

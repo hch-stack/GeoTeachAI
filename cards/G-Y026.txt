@@ -1,0 +1,5 @@
+G-Y026 每立方公尺淡水取水所對應 GDP（2015 年不變美元）
+https://data.worldbank.org/indicator/ER.GDP.FWTL.M3.KD
+https://api.worldbank.org/v2/country/all/indicator/ER.GDP.FWTL.M3.KD?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

@@ -1,0 +1,6 @@
+B37020 生物紀錄分布｜NMNH Extant Specimen Records (USNM, US)
+https://api.gbif.org/v1/occurrence/search?datasetKey=821cc27a-e3bb-4bc5-ac34-89ada245069d&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/hnhrg3
+https://www.gbif.org/dataset/821cc27a-e3bb-4bc5-ac34-89ada245069d
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

@@ -1,0 +1,11 @@
+G-PL48 全球地震、火山與板塊邊界
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6
+https://earthquake.usgs.gov/data/comcat/
+https://volcano.si.edu/database/list_volcano_holocene_excel.cfm
+https://volcano.si.edu/volcanolist_holocene.cfm
+https://volcano.si.edu/gvp_termsofuse.cfm
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+https://github.com/fraxen/tectonicplates
+https://opendatacommons.org/licenses/by/1-0/
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

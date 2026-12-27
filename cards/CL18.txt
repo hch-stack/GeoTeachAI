@@ -1,0 +1,5 @@
+CL18 俄羅斯｜西伯利亞冬寒
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=37.62&latitude=55.75&format=JSON
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=129.73&latitude=62.03&format=JSON
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

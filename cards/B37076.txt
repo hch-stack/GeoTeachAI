@@ -1,0 +1,6 @@
+B37076 生物紀錄分布｜Monitoring offshore subtidal marine biodiversity in the Eastern Shore Islands Area of Interest using eDNA Metabarcoding
+https://api.gbif.org/v1/occurrence/search?datasetKey=d2aca710-ebf6-4f11-803b-a55cbb3b6266&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.25607/sespyq
+https://www.gbif.org/dataset/d2aca710-ebf6-4f11-803b-a55cbb3b6266
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

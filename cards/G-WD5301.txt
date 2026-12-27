@@ -1,0 +1,5 @@
+G-WD5301 家戶及服務家戶的非營利機構最終消費占GDP比例（%）
+https://data.worldbank.org/indicator/NE.CON.PRVT.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.ZS?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

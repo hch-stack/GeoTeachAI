@@ -1,0 +1,6 @@
+B37052 生物紀錄分布｜Vannmiljø - artsforekomster
+https://api.gbif.org/v1/occurrence/search?datasetKey=46293000-ddd1-4c32-a1e7-b5e793223ecd&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/u35j52
+https://www.gbif.org/dataset/46293000-ddd1-4c32-a1e7-b5e793223ecd
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

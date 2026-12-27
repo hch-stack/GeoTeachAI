@@ -1,0 +1,6 @@
+B37092 生物紀錄分布｜Griffon Vulture movement on the Balkans
+https://api.gbif.org/v1/occurrence/search?datasetKey=882161ab-5a7a-4206-b757-3f3383f4f363&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/k68juc
+https://www.gbif.org/dataset/882161ab-5a7a-4206-b757-3f3383f4f363
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

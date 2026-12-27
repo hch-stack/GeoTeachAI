@@ -1,0 +1,5 @@
+CL26 巴塔哥尼亞｜安地斯山雨影
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-72.07&latitude=-45.57&format=JSON
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-67.48&latitude=-45.86&format=JSON
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

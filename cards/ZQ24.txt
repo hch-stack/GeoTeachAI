@@ -1,0 +1,4 @@
+ZQ24 南大西洋南桑威奇｜規模至少6地震與震源深度
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

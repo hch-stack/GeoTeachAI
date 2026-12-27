@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoTeachAI｜查資料與畫圖</title>
+<style>
+body{margin:auto;padding:24px 5%;max-width:820px;font:17px/1.6 system-ui;color:#123745;background:#f1f6f5}header{letter-spacing:2px;font-weight:bold;color:#126758}
+section{background:white;padding:5%;border-radius:18px;margin:20px auto}h1,h2{margin:0 0 14px;line-height:1.35}h2{font-size:21px}input,select,textarea,button,a{font:inherit;padding:10px;border:1px solid #a9c4bf;border-radius:8px;box-sizing:border-box;max-width:100%;margin:4px 0}input,select,textarea,img{width:100%}button,a{background:#096554;color:white;cursor:pointer;border:none}button:disabled{opacity:.5}textarea{font-size:15px;height:140px}a{display:inline-block} [hidden]{display:none}small{display:block;color:#46616b}output{display:block;margin:10px 0;font-weight:bold}p{overflow-wrap:anywhere}
+</style>
+<header>GeoTeachAI　地理教學 AI</header><h1>查資料與畫圖</h1>
+<section><h2>1　找資料，貼給你的 AI</h2>
+<label>地名、主題或編號<input id="q" placeholder="例如 高齡、火山、洋流"></label>
+<select id="pick" aria-label="選資料卡"></select>
+<textarea id="msg" readonly aria-label="可複製給 AI 的內容"></textarea>
+<button id="copy">複製給 AI</button> <span id="notice" role="status"></span>
+<small>加上你的問題再貼出。若 AI 讀不到連結，可另外附上公開資料檔。請勿提供個資。</small></section>
+<section><h2>2　選一份資料，用 Python 畫圖</h2>
+<select id="mode" aria-label="製圖資料"><option value="R3901">巴西｜2022 普查人口前五州</option><option value="C49">臺中市｜2025 年底高齡人口比例前五區</option><option value="C03">日本與韓國｜2022 年人口</option><option value="C04">南亞三國｜2022 年人口密度</option></select>
+<div id="br"><small>自動讀取巴西官方資料。若失敗，請另存原始檔後在此選取。</small><a id="official" target="_blank" rel="noopener">開啟 IBGE 原始檔</a><input type="file" id="file" accept=".json,application/json" aria-label="選取巴西官方 JSON"></div>
+<p id="info"></p><button id="run">開始製圖</button>
+<small>首次需連線下載 Python（jsDelivr）。計算在本機完成。更換圖表不會改變上方資料卡。</small>
+<output id="status" role="status"></output><img hidden id="chart" alt="人口比較長條圖"><a hidden id="save" download>下載圖表 SVG</a> <a hidden id="data" download>下載資料 CSV</a></section>
+<script type="text/plain" id="py">
+import json,hashlib,html
+def draw(mode,raw):
+ d=json.loads(raw)
+ if mode=="R3901":
+  a,=d
+  assert a['id']=='93' and a['unidade']=='Pessoas'
+  b,=a['resultados']
+  rows=sorted((i['localidade']['id'],i['localidade']['nome'],i['serie']['2022']) for i in b['series'])
+  assert len(rows)==len(set(i[0] for i in rows))==27
+  assert hashlib.sha256(json.dumps(rows).encode()).hexdigest()=='fbe01934d2fa334e498f76719887265a6a686ae6e0c18e910c0b78c59010d9fa'
+  pairs=[(n,int(v)) for k,n,v in rows if k!='53']
+  note=f"27 個聯邦單位共 {sum(int(v) for _,_,v in rows):,} 人。排名排除聯邦區。"
+  title='巴西人口前五州（人）｜2022 年普查'
+  src='IBGE · SIDRA 4714 / 93 · R3901'
+ elif mode=='C49':
+  assert len(d)==29 and all(0<int(v)<=int(t) for n,y,t,v in d)
+  pairs=[(n,100*int(v)/int(t)) for n,y,t,v in d]
+  title='臺中市高齡人口比例前五區（%）｜2025 年底'
+  src='內政部戶政司 · 77132 · C49 · 65 歲以上戶籍人口占比'
+  note='依 29 區未四捨五入的比率排序。'
+ else:
+  pairs=[(r[0],float(r[3])) for r in d]
+  title,src=('日韓年中人口（人）','SP.POP.TOTL · C03') if mode=='C03' else ('南亞三國人口密度（人／平方公里陸地）','EN.POP.DNST · C04')
+  title+='｜2022 年'
+  src='World Bank · WDI · '+src+' · CC BY 4.0'
+  note='僅比較所列國家。完整署名與授權見 CSV。'
+ pairs=sorted(pairs,key=lambda p:-p[1])[:5]
+ h=120+len(pairs)*60
+ svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 {h}" width="760" height="{h}" font-family="sans-serif" fill="#143748" font-size="21"><rect width="100%" height="100%" fill="white"/><text x="16" y="40" font-weight="bold" font-size="25">{title}</text>'
+ for i,(n,v) in enumerate(pairs):
+  y=70+i*60
+  value=f'{v:,.0f}' if mode in ['R3901','C03'] else f'{v:,.2f}'
+  svg+=f'<text x="16" y="{y+24}">{html.escape(n)}</text><rect x="195" y="{y}" width="{390*v/pairs[0][1]}" height="32" fill="#107766"/><text x="600" y="{y+24}">{value}</text>'
+ svg+=f'<text x="16" y="{h-15}" font-size="16">{src} · GeoTeachAI</text></svg>'
+ return json.dumps([svg,note])
+draw(mode,raw)
+</script>
+<script>
+const cards=@@CARDS@@,samples=@@SAMPLES@@,base='https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/',el=id=>document.getElementById(id)
+const q=el('q'),pick=el('pick'),msg=el('msg'),mode=el('mode'),file=el('file'),run=el('run'),statusBox=el('status'),save=el('save'),chart=el('chart')
+function show(){let c=cards[pick.value];el('copy').disabled=!c;el('notice').textContent='';msg.value=c?[c.id+' '+c.title,...c.links,c.note,...(samples[c.id]||[]).map(r=>r.join(' ')),'請查核來源、時間、地區、單位及限制。若畫圖請用 Python。無法查證或執行請明說。'].join('\n'):'';if(c&&samples[c.id])msg.value=msg.value.replace(samples[c.id][0].join(' '),({C49:'行政區 年底 總人口(人) 65歲以上人口(人)',C03:'國家 代碼 年份 年中人口(人)',C04:'國家 代碼 年份 人口密度(人/平方公里陸地)'})[c.id]+'\n'+samples[c.id][0].join(' '))}
+q.oninput=()=>{let list=Object.values(cards).filter(c=>(c.id+' '+c.title).toLowerCase().includes(q.value.trim().toLowerCase()));pick.replaceChildren(...list.map(c=>new Option(c.id+' '+c.title,c.id)));if(!list.length)pick.add(new Option('找不到資料，請縮短關鍵字',''));show()}
+pick.onchange=show;q.oninput();pick.value='C49';show()
+el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg.value);el('notice').textContent='已複製'}catch{msg.select();el('notice').textContent='請手動複製選取文字'}}
+el('official').href=cards.R3901.links[0]
+function reset(){if(!save.hidden)URL.revokeObjectURL(save.href);save.hidden=chart.hidden=true;statusBox.textContent='';el('br').hidden=mode.value!=='R3901';el('info').textContent=cards[mode.value].note.split('http')[0];el('data').hidden=!samples[mode.value];el('data').href=base+'samples/'+mode.value+'.csv'}
+mode.onchange=file.onchange=reset;reset()
+let runtime
+async function load(){
+ if(!window.loadPyodide)await new Promise((ok,bad)=>{let s=document.createElement('script');s.src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js';s.onload=ok;s.onerror=bad;document.head.append(s)})
+ return loadPyodide({indexURL:'https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'})
+}
+run.onclick=async()=>{
+ reset();run.disabled=mode.disabled=file.disabled=true
+ let error='官方資料讀取失敗，請另存 IBGE 原始檔後選取。'
+ try{
+ let k=mode.value,raw=JSON.stringify(samples[k])
+ if(k==='R3901'){
+ statusBox.textContent='正在讀取普查資料…'
+ if(file.files.length){if(file.files[0].size>1000000)throw Error();raw=await file.files[0].text()}
+ else{let r=await fetch(el('official').href,{signal:AbortSignal.timeout(20000)});if(!r.ok)throw Error();raw=await r.text()}
+ }
+ statusBox.textContent='正在啟動 Python…';error='Python 載入失敗，請確認網路可使用 jsDelivr 再重試。'
+ runtime??=await load()
+ runtime.globals.set('mode',k);runtime.globals.set('raw',raw)
+ error='資料格式、版本或內容未通過檢查，已停止製圖。請核對原始資料。'
+ let [svg,note]=JSON.parse(await runtime.runPythonAsync(el('py').textContent))
+ chart.src=save.href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));save.download=k+'.svg';save.hidden=chart.hidden=false;statusBox.textContent=note
+ }catch(e){statusBox.textContent=error;console.warn(e)}finally{run.disabled=mode.disabled=file.disabled=false}
+}
+</script></html>

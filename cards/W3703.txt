@@ -1,0 +1,5 @@
+W3703 戰鬥相關死亡人數
+https://api.worldbank.org/v2/country/all/indicator/VC.BTL.DETH?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/VC.BTL.DETH?format=json
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

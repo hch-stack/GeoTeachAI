@@ -1,0 +1,6 @@
+B37050 生物紀錄分布｜Odonata, including both dragonfly and damselfly records, collected and collated by the BDS Recording Scheme, belonging to the British Dragonfly Society, for Great Britain covering the period 1800-2025.
+https://api.gbif.org/v1/occurrence/search?datasetKey=1270b3c8-ff55-4b63-a407-dcd7e08cd23f&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/cuyjyi
+https://www.gbif.org/dataset/1270b3c8-ff55-4b63-a407-dcd7e08cd23f
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

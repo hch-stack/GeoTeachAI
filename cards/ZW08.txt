@@ -1,0 +1,8 @@
+ZW08 全球經濟體｜使用網際網路人口占比
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2000&format=json&per_page=400
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2020&format=json&per_page=400
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://api.worldbank.org/v2/country?per_page=400&format=json
+https://data.worldbank.org/indicator/IT.NET.USER.ZS
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

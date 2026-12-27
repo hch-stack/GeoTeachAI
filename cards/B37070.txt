@@ -1,0 +1,6 @@
+B37070 生物紀錄分布｜Herbarium specimens of Université de Montpellier 2, Institut de Botanique (MPU))
+https://api.gbif.org/v1/occurrence/search?datasetKey=cb9beff3-a185-486f-975a-732251444158&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/gyvkrn
+https://www.gbif.org/dataset/cb9beff3-a185-486f-975a-732251444158
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

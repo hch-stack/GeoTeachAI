@@ -1,0 +1,5 @@
+H36A 全球世界遺產｜類別、位置與登錄年
+https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d
+https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

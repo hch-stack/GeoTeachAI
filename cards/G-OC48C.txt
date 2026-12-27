@@ -1,0 +1,10 @@
+G-OC48C 舊金山潮位資料缺了哪些月份？
+https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=9414290&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv
+https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json
+https://psmsl.org/data/obtaining/rlr.monthly.data/10.rlrdata
+https://psmsl.org/data/obtaining/stations/10.php
+https://psmsl.org/data/obtaining/psmsl.hel
+https://psmsl.org/data/obtaining/reference.php
+https://oceanservice.noaa.gov/disclaimer.html
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

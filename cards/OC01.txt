@@ -1,0 +1,5 @@
+OC01 西北太平洋及西北大西洋｜海流分量與觀測密度
+https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D,V%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D,N%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D
+https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D,V%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D,N%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

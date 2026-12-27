@@ -1,0 +1,4 @@
+ZA48 匈牙利平原｜地表氣候、輻射與風
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=20.0&latitude=47.0&format=JSON
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

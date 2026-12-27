@@ -1,0 +1,4 @@
+T3807 臺灣活動斷層線段
+https://www.geologycloud.tw/api/v1/zh-tw/ActiveFault?t=.json&all=true
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

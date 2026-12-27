@@ -1,0 +1,6 @@
+B37058 生物紀錄分布｜Edinburgh (E) Herbarium Specimens
+https://api.gbif.org/v1/occurrence/search?datasetKey=bf2a4bf0-5f31-11de-b67e-b8a03c50a862&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ypoair
+https://www.gbif.org/dataset/bf2a4bf0-5f31-11de-b67e-b8a03c50a862
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

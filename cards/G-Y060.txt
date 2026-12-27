@@ -1,0 +1,5 @@
+G-Y060 按航空公司註冊地統計的載客人次
+https://data.worldbank.org/indicator/IS.AIR.PSGR
+https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

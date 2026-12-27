@@ -1,0 +1,5 @@
+G-W1304 製造業附加價值占 GDP（%）
+https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

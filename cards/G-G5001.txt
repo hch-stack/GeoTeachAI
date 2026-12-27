@@ -1,0 +1,5 @@
+G-G5001 出生時平均餘命（歲）
+https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

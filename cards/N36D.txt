@@ -1,0 +1,6 @@
+N36D 全球全新世火山｜岩性與地貌
+https://volcano.si.edu/volcanolist_holocene.cfm
+https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type
+https://volcano.si.edu/volcanolist_countries.cfm?country=Japan
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

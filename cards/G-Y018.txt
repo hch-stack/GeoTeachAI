@@ -1,0 +1,5 @@
+G-Y018 居於海拔低於 5 公尺地區人口占比（%）
+https://api.worldbank.org/v2/country/all/indicator/EN.POP.EL5M.ZS?date=2015&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.POP.EL5M.ZS
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

@@ -1,0 +1,5 @@
+G-W1404 航空貨運量（百萬公噸公里）
+https://api.worldbank.org/v2/country/all/indicator/IS.AIR.GOOD.MT.K1?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/IS.AIR.GOOD.MT.K1
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

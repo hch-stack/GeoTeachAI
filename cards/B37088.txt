@@ -1,0 +1,6 @@
+B37088 生物紀錄分布｜Data associated with 'A 17-year time-series of fungal environmental DNA from a coastal marine ecosystem reveals long-term seasonal-scale and inter-annual diversity patterns'
+https://api.gbif.org/v1/occurrence/search?datasetKey=4cefd38b-8ada-46e0-9ef7-3531f8a204df&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/g7darx
+https://www.gbif.org/dataset/4cefd38b-8ada-46e0-9ef7-3531f8a204df
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

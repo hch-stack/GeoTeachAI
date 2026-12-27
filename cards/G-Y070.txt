@@ -1,0 +1,5 @@
+G-Y070 每百萬人研發技術員
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.TECH.RD.P6?date=2018&format=json&per_page=360
+https://data.worldbank.org/indicator/SP.POP.TECH.RD.P6
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

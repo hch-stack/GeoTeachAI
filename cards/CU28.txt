@@ -1,0 +1,5 @@
+CU28 智利的捕撈與養殖
+https://api.worldbank.org/v2/country/NOR;CHL/indicator/ER.FSH.AQUA.MT?format=json&per_page=150
+https://api.worldbank.org/v2/country/NOR;CHL/indicator/ER.FSH.CAPT.MT?format=json&per_page=150
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

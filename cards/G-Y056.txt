@@ -1,0 +1,5 @@
+G-Y056 逾百萬人口都市群人口占總人口比（%）
+https://api.worldbank.org/v2/country/all/indicator/EN.URB.MCTY.TL.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

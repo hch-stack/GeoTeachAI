@@ -1,0 +1,5 @@
+G-SI5217 未就學、就業或受訓青年占比（%）
+https://data.worldbank.org/indicator/SL.UEM.NEET.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.UEM.NEET.ZS?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

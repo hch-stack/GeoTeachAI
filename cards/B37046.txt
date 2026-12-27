@@ -1,0 +1,6 @@
+B37046 生物紀錄分布｜WildNet - Queensland Wildlife Data
+https://api.gbif.org/v1/occurrence/search?datasetKey=e4473544-f4cd-4429-b791-39d6e1fdb0a4&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/lxgoyb
+https://www.gbif.org/dataset/e4473544-f4cd-4429-b791-39d6e1fdb0a4
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

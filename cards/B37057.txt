@@ -1,0 +1,6 @@
+B37057 生物紀錄分布｜Biodiversitätsdatenbank Nationalpark Kalkalpen
+https://api.gbif.org/v1/occurrence/search?datasetKey=644536b8-e3a1-46bd-95cc-ebfb8e7d2c53&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/tgezgw
+https://www.gbif.org/dataset/644536b8-e3a1-46bd-95cc-ebfb8e7d2c53
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

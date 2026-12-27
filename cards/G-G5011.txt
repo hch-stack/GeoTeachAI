@@ -1,0 +1,5 @@
+G-G5011 人均經常性醫療支出（當年美元）
+https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD
+https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

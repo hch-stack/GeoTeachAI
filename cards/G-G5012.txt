@@ -1,0 +1,5 @@
+G-G5012 孕產婦死亡比（每十萬活產）
+https://data.worldbank.org/indicator/SH.STA.MMRT
+https://api.worldbank.org/v2/country/all/indicator/SH.STA.MMRT?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

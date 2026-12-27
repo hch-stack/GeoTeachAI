@@ -1,0 +1,5 @@
+ZM01 臺灣西部｜每日氣溫雙產品比對
+https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=120.5&latitude=23.5&start=20230101&end=20231231&time-standard=UTC&format=JSON
+https://archive-api.open-meteo.com/v1/archive?latitude=23.5&longitude=120.5&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

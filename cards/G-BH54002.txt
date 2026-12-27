@@ -1,0 +1,7 @@
+G-BH54002 每層三公尺的估法適用嗎
+https://api.openstreetmap.org/api/0.6/map.json?bbox=121.558,25.030,121.570,25.041
+https://wiki.openstreetmap.org/wiki/Key:height
+https://wiki.openstreetmap.org/wiki/Key:building:levels
+https://www.openstreetmap.org/copyright
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

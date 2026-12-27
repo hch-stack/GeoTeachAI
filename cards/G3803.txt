@@ -1,0 +1,5 @@
+G3803 美國食品召回執法資料分州筆數
+https://api.fda.gov/food/enforcement.json?search=report_date:%5B20230101+TO+20231231%5D&count=state.exact
+https://open.fda.gov/apis/food/enforcement/
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

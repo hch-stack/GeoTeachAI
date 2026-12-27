@@ -1,0 +1,5 @@
+G-W1802 每千人醫師數
+https://api.worldbank.org/v2/country/all/indicator/SH.MED.PHYS.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SH.MED.PHYS.ZS
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

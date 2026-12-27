@@ -1,0 +1,6 @@
+V3903 臺灣縣市參考界線
+https://www.geoboundaries.org/api/current/gbOpen/TWN/ADM1/
+https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/TWN/ADM1/geoBoundaries-TWN-ADM1_simplified.geojson
+https://data.gov.tw/api/v2/rest/dataset/7442
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

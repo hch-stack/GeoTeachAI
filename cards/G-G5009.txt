@@ -1,0 +1,5 @@
+G-G5009 幼兒三合一疫苗接種率（%）
+https://data.worldbank.org/indicator/SH.IMM.IDPT
+https://api.worldbank.org/v2/country/all/indicator/SH.IMM.IDPT?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

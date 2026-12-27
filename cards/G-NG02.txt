@@ -1,0 +1,6 @@
+G-NG02 氣溫年較差與緯度
+https://archive-api.open-meteo.com/v1/archive?latitude=-3.12&longitude=-60.02&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT
+https://archive-api.open-meteo.com/v1/archive?latitude=48.85&longitude=2.35&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT
+https://open-meteo.com/en/terms
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

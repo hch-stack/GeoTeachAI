@@ -1,0 +1,5 @@
+G-W1501 商品與服務進出口合計占 GDP（%）
+https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

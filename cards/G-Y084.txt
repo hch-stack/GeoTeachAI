@@ -1,0 +1,5 @@
+G-Y084 國際旅遊入境人次
+https://api.worldbank.org/v2/country/all/indicator/ST.INT.ARVL?date=2019&format=json&per_page=400
+https://data.worldbank.org/indicator/ST.INT.ARVL
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

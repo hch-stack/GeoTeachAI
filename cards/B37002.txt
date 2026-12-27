@@ -1,0 +1,6 @@
+B37002 生物紀錄分布｜Norwegian Species Observation Service
+https://api.gbif.org/v1/occurrence/search?datasetKey=b124e1e0-4755-430f-9eab-894f25a9b59c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/zjbzel
+https://www.gbif.org/dataset/b124e1e0-4755-430f-9eab-894f25a9b59c
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

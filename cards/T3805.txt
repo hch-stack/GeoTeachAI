@@ -1,0 +1,4 @@
+T3805 行政界線及國土利用現況 WMTS 目錄
+https://maps.nlsc.gov.tw/S_Maps/wmts?SERVICE=WMTS&REQUEST=GetCapabilities
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。

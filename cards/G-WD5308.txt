@@ -1,0 +1,5 @@
+G-WD5308 農林漁業每位就業者附加價值（2015年不變美元）
+https://data.worldbank.org/indicator/NV.AGR.EMPL.KD
+https://api.worldbank.org/v2/country/all/indicator/NV.AGR.EMPL.KD?date=2022&format=json&per_page=400
+
+連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
