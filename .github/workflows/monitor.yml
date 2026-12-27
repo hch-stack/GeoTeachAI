@@ -1,0 +1,37 @@
+name: GeoTeachAI 資料與網址檢查
+on:
+  schedule:
+    - cron: '17 22 * * 0'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/monitor.yml'
+      - 'monitor.py'
+      - 'crosscheck.py'
+permissions:
+  contents: read
+concurrency:
+  group: source-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    strategy:
+      fail-fast: false
+      matrix:
+        scope: [data, links]
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest test_monitor
+      - run: python3 monitor.py --scope ${{ matrix.scope }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: review-${{ matrix.scope }}
+          path: reports/results.csv
+          retention-days: 14
+          if-no-files-found: error
