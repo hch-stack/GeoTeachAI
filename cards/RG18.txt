@@ -1,4 +1,15 @@
 RG18 西亞｜乾燥區內部淡水與城市
 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+約旦、以色列、沙烏地阿拉伯｜2010–2021，共同有值 12 年 · 立方公尺／人、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG18.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人均內部可再生淡水資源：不含跨境流入，不代表可供飲用水。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+以色列｜人均內部可再生淡水資源（立方公尺／人） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=ER.H2O.INTR.PC
+以色列｜都市人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=SP.URB.TOTL.IN.ZS
+以色列｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=ISR
+約旦｜人均內部可再生淡水資源（立方公尺／人） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=JOR&metric=ER.H2O.INTR.PC
+https://hch-stack.github.io/GeoTeachAI/api/RG18-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

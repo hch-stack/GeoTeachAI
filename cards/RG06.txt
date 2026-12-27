@@ -1,4 +1,15 @@
 RG06 東北亞｜經濟成長與用電
 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
 https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+中國、日本、韓國｜2010–2024，共同有值 15 年 · %、度／人
+https://hch-stack.github.io/GeoTeachAI/samples/RG06.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。實質 GDP 年增率：NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。人均用電量：非家庭電費。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+中國｜實質 GDP 年增率（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=NY.GDP.MKTP.KD.ZG
+中國｜人均用電量（度／人） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=EG.USE.ELEC.KH.PC
+中國｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=CHN
+日本｜實質 GDP 年增率（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=NY.GDP.MKTP.KD.ZG
+https://hch-stack.github.io/GeoTeachAI/api/RG06-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

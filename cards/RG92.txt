@@ -1,4 +1,15 @@
 RG92 中亞｜穀物單產與施肥
 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+哈薩克、吉爾吉斯、烏茲別克｜2010–2024，共同有值 15 年 · 公斤／公頃、公斤／公頃可耕地
+https://hch-stack.github.io/GeoTeachAI/samples/RG92.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。肥料施用強度：分母是可耕地，非總土地，極值須核對分母與原供稿。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+哈薩克｜穀物單位面積產量（公斤／公頃） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.YLD.CREL.KG
+哈薩克｜肥料施用強度（公斤／公頃可耕地） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.CON.FERT.ZS
+哈薩克｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=KAZ
+吉爾吉斯｜穀物單位面積產量（公斤／公頃） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KGZ&metric=AG.YLD.CREL.KG
+https://hch-stack.github.io/GeoTeachAI/api/RG92-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

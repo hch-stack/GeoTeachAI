@@ -1,4 +1,15 @@
 RG19 中亞內陸｜灌溉需求的證據邊界
 https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+哈薩克、烏茲別克、吉爾吉斯｜2010–2022，共同有值 13 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG19.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業取水占淡水取水：取水量非耗水量。玻利維亞及納米比亞2020、2021年比例超界已隔離。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+哈薩克｜農業取水占淡水取水（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KAZ&metric=ER.H2O.FWAG.ZS
+哈薩克｜可耕地占土地面積（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KAZ&metric=AG.LND.ARBL.ZS
+哈薩克｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=scatter&country=KAZ
+吉爾吉斯｜農業取水占淡水取水（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KGZ&metric=ER.H2O.FWAG.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG19-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

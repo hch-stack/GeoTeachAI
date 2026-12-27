@@ -1,0 +1,1 @@
+{"defaults":"https://hch-stack.github.io/GeoTeachAI/api/charts.json","example":"https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=JPN&metric=SP.POP.65UP.TO.ZS&from=2015&to=2022","rule":"只限 RG 折線與散布圖。在清單原網址附加 from 和 to。兩值必須出現在同一筆 meta.years，且 from < to。其他參數須與原網址完全相符。未列年份不補值。"}

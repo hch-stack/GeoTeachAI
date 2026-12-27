@@ -33,7 +33,8 @@ for p in sorted(P('samples').glob('*.csv')):
  D[k].update(access='csv',csv=site+str(p),period=rows[0][-6],unit=rows[0][-5],limit=rows[0][-4],terms=rows[0][-2],fields=h[:-7],count=len(rows))
  dump('api/'+k+'.json',S[k])
 D['R3901'].update(access='live',period='2022',unit='人',limit='IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。')
-assert len(S)==91
+verified=json.loads(P('api/verified.json').read_text())
+assert set(verified)<=set(S) and len(S)==257
 counties=json.loads(P('geo/county.json').read_text())
 assert len({r[0] for r in S['C08']})==len(S['C08'])==368
 assert {r[0] for r in S['C08']}=={r[1] for r in json.loads(P('geo/town.json').read_text())}
@@ -48,7 +49,25 @@ def add(k,year,typ,title,credit,geo='',meta=None,**settings):
  routes.setdefault(k,{}).setdefault(typ,url)
 for k,rows in S.items():
  d=D[k]
- if k in ['C08','C41','C42']:
+ if k in verified:
+  codes=verified[k]['codes']
+  years=sorted({r[2] for r in rows})
+  credit='WDI · CC BY 4.0 · '+k+' · '
+  if k.startswith('RG'):
+   for country,place in sorted({(r[1],r[0]) for r in rows}):
+    part=[r for r in rows if r[1]==country]
+    assert sorted(r[2] for r in part)==years
+    for j,code in enumerate(codes):
+     field=d['fields'][3+j]
+     add(k,years[0]+'-'+years[-1],'line',place+'｜'+field,credit+code,meta=dict(years=years,column=j+3,place=place,field=field),country=country,metric=code)
+    add(k,years[0]+'-'+years[-1],'scatter',place+'｜雙指標逐年比較',credit+' / '.join(codes),meta=dict(years=years,place=place,fields=d['fields'][3:]),country=country)
+  else:
+   assert len(years)==1
+   title=d['title']+'（'+d['unit']+'） · '+years[0]
+   if k not in {'C68','C69','C94','C96','C97','C98','D109','D110','D121','D122'}:add(k,years[0],'map',title,credit+codes[0],'world',meta={'unit':d['unit']},method='quantile')
+   for n in ([3] if k=='C68' else [5,10]):
+    add(k,years[0],'bar',title+(' · 有值前'+str(n)+'名' if k!='C68' else ''),credit+codes[0],meta={'unit':d['unit']},top=str(n))
+ elif k in ['C08','C41','C42']:
   for y in sorted({r[1] for r in rows}):
    for level,county in [('county','')]+([('town','')]+[('town',r[1]) for r in counties] if k=='C08' else []):
     region=county or ('臺灣 22 縣市' if level=='county' else '臺灣 368 鄉鎮市區')
@@ -100,7 +119,8 @@ for t in idx['topics']:
  t['browse_list']=site+'api/topic-'+key+'.json'
  items=[d for k,d in D.items() if group(k)==key];t['browse_count']=len(items)
  dump('api/topic-'+key+'.json',items)
-idx.update(scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))
+extra={key:site+'api/'+key+'.json' for key in ['regions','comparison','verified','wmts','options']}
+idx.update(resources=extra,scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))
 P('index.json').write_text(json.dumps(idx,ensure_ascii=False,indent=2)+'\n')
 # Render a lightweight world preview from the same joined observations
 world=json.loads(P('geo/world.json').read_text())
@@ -122,6 +142,7 @@ def listing(keys,prefix=''):
   i=D[k];text=i['title'];key=group(k)
   if k.startswith('CL') and k in S:text+=' · '+'、'.join(dict.fromkeys(r[0] for r in S[k]))
   if k in ['C08','C41','C42']:text='臺灣｜'+text+' · '+i['period']
+  if k in verified:text+=(' · '+'、'.join(dict.fromkeys(r[0] for r in S[k])) if k.startswith('RG') or k=='C68' else ' · 世界各經濟體')
   if k=='C02':text='世界各經濟體｜65 歲以上人口占比（高齡人口）'
   if k=='C08':text='臺灣 22 縣市及 368 鄉鎮市區｜2025 年底總人口與高齡人口'
   out.append(f'<li data-topic="{key}" data-keywords="{esc(groups[key])} {esc(i.get("period",""))} {"臺灣 高齡人口 人口老化 鄉鎮市區" if k=="C08" else "世界 各國 人口老化 高齡人口" if k=="C02" else "臺中市 老化 高齡" if k=="C49" else ""}" data-kind="{i["access"]}"><small>{k}</small>'+link(prefix+'data/'+k+'.html',text)+f'<span class="tag {"soft" if k not in routes else ""}">{badge(k)}</span></li>')
@@ -135,12 +156,15 @@ def options(values):
  return ''.join(f'<option value="{k}">{v}</option>' for k,v in values.items())
 filters='<div class="filters"><label>地名、主題或編號<input id="search" type="search" placeholder="例如 高齡、氣候或 C49"></label><label>主題<select id="topic"><option value="">全部主題</option>'+options(groups)+'</select></label><label>用途<select id="kind"><option value="">全部用途</option>'+options({'chart':'可以畫圖','csv':'有 CSV','source':'僅來源','live':'連線取值'})+'</select></label></div><output id="count" aria-live="polite"></output>'
 page('directory.html','地理資料總目錄','<h1>找地理資料</h1><p>共有 1,409 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
-page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p>91 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　257 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 for k,i in D.items():
  links=[r for r in R if r['params']['id']==k]
  title=i['title'];desc=title+' · '+badge(k)
  body=f'<article class="narrow"><a class="trail" href="../topics/{group(k)}.html">← {groups[group(k)]}　/　{k}</a><h1>{esc(title)}</h1><span class="tag">{badge(k)}</span>　{esc(i.get("period","請至原站核對日期及範圍"))}'
  msg=[k+' '+title,*i['links']]
+ if k in verified:
+  msg.append('逐值比對 World Bank WDI · '+verified[k]['version']+' · '+site+'api/verified.json')
+  if k.startswith('RG'):msg.append('折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。')
  if k in S:
   msg.extend([i['period']+' · '+i['unit'],i['csv'],i['limit']])
   if len(S[k])<=30:msg.append('\n'.join(' | '.join(r) for r in [i['fields'],*S[k]]))
@@ -165,11 +189,16 @@ for k,i in D.items():
  body+='<p><button data-copy="msg">複製給 AI</button>　'+link('../cards/'+k+'.txt','純文字')+'</p><details><summary>查看要貼給 AI 的內容</summary><pre id="msg">'+esc('\n'.join(msg))+'</pre></details></section>'
  if k in S:
   body+='<h2>資料內容 · '+esc(i['unit'])+'</h2><div class="table"><table><thead><tr>'+''.join('<th>'+esc(v)+'</th>' for v in i['fields'])+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+esc(v)+'</td>' for v in row)+'</tr>' for row in S[k])+'</tbody></table></div>'
+ if k in S:
+  schema={'@context':'https://schema.org','@type':'Dataset','name':title+' · '+k,'url':i['url'],'description':title+'。'+i['period']+'。'+i['unit']+'。'+i['limit'],'isBasedOn':i['links'][0],'variableMeasured':i['fields'],'distribution':{'@type':'DataDownload','contentUrl':i['csv'],'encodingFormat':'text/csv'}}
+  if k in verified:schema['license']='https://creativecommons.org/licenses/by/4.0/'
+  body+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
+  desc=title+' · '+i['period']+' · '+i['unit']+' · CSV 與 Python 製圖'
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
 home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
-msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 91 份 CSV · 1 組連線取值。','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，不能推測年份、數值或宣稱已執行。']
+msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 257 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
 body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
@@ -186,9 +215,13 @@ body+='<h2>第三層 · 選製圖連結</h2><p>'+link('api/charts.json','全部 
 for k in ['C02','C08','C49','R3901','CL01','EQ01']:
  for r in [r for r in R if r['params']['id']==k][:5]:
   body+='<p>'+esc(k+' '+r['title'])+'<br>'+link(r['url'],r['url'])+'</p>';msg.append(r['title']+' '+r['url'])
+exec(P('atlas_pages.py').read_text())
+body+='<p>'+link('quick.html','單頁摘要 · AI 無法逐層讀取時使用')+'</p>'
+body+='<h2>第四層 · 空間資料與查證</h2><p>'+link('atlas.html','世界界線及地圖服務')+'　'+link('compare.html','跨年與跨來源比較')+'</p><p>'+link('api/options.json','可調年份規則')+'　'+link('api/regions.json','向量界線')+'　'+link('api/wmts.json','圖磚服務')+'　'+link('api/verified.json','原站查核網址')+'</p>'
+msg.extend([site+'compare.html',site+'atlas.html',site+'api/options.json'])
 page('ai.html','AI 與程式入口',body+'</div>')
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
 print(len(urls),'pages',len(R),'routes')
-P('api/guide.json').write_text(json.dumps(dict(start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
+P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))

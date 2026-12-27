@@ -1,4 +1,15 @@
 RG68 中美洲｜用電可近性與上網
 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+尼加拉瓜、哥斯大黎加、巴拿馬｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG68.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+哥斯大黎加｜可使用電力人口比例（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=CRI&metric=EG.ELC.ACCS.ZS
+哥斯大黎加｜使用網際網路人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=CRI&metric=IT.NET.USER.ZS
+哥斯大黎加｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=scatter&country=CRI
+尼加拉瓜｜可使用電力人口比例（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=NIC&metric=EG.ELC.ACCS.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG68-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

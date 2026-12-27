@@ -1,3 +1,10 @@
 C94 貨櫃港口運量
 https://data.worldbank.org/indicator/IS.SHP.GOOD.TU
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+2015 年，166 個經濟體 · TEU
+https://hch-stack.github.io/GeoTeachAI/samples/C94.csv
+經濟體包含地區，不能當成主權國家清單。未列者不補零。含轉運，非進出口貨值
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+貨櫃港口運量（TEU） · 2015 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C94&year=2015&chart=bar&top=5
+貨櫃港口運量（TEU） · 2015 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C94&year=2015&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

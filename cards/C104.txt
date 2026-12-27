@@ -1,3 +1,11 @@
 C104 嬰兒死亡率
 https://data.worldbank.org/indicator/SP.DYN.IMRT.IN
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+2024 年，196 個經濟體 · 每千活產
+https://hch-stack.github.io/GeoTeachAI/samples/C104.csv
+經濟體包含地區，不能當成主權國家清單。未列者不補零。未滿一歲，非百分比
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+嬰兒死亡率（每千活產） · 2024 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C104&year=2024&chart=map&method=quantile
+嬰兒死亡率（每千活產） · 2024 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C104&year=2024&chart=bar&top=5
+嬰兒死亡率（每千活產） · 2024 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C104&year=2024&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

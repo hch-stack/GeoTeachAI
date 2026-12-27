@@ -1,4 +1,15 @@
 RG31 東歐｜糧食生產指數與單產
 https://data.worldbank.org/indicator/AG.PRD.FOOD.XD
 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+波蘭、羅馬尼亞、匈牙利｜2010–2024，共同有值 15 年 · 2014–2016＝100、公斤／公頃
+https://hch-stack.github.io/GeoTeachAI/samples/RG31.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。糧食生產指數：反映相對基期變化，不能比較總噸數。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+匈牙利｜糧食生產指數（2014–2016＝100） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.PRD.FOOD.XD
+匈牙利｜穀物單位面積產量（公斤／公頃） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.YLD.CREL.KG
+匈牙利｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=HUN
+波蘭｜糧食生產指數（2014–2016＝100） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=POL&metric=AG.PRD.FOOD.XD
+https://hch-stack.github.io/GeoTeachAI/api/RG31-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

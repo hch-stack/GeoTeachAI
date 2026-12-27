@@ -1,0 +1,72 @@
+GeoTeachAI 地理教學 AI · 11 類共 1,409 卡，257 份 CSV。完整目錄 https://hch-stack.github.io/GeoTeachAI/index.json
+只引用下列已列明的值。請附卡號與原始來源，說明是否親自讀到原站。無法執行 Python 時提供完整連結。
+C02 · 65 歲以上人口占比 · 2022 年，217 個經濟體
+https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+https://hch-stack.github.io/GeoTeachAI/samples/C02.csv
+巴西 2022 10.251784783293 %
+日本 2022 29.4026473056942 %
+肯亞 2022 2.86391987696116 %
+https://hch-stack.github.io/GeoTeachAI/?id=C02&year=2022&chart=map&method=fixed
+C08 · 12 月戶籍人口與 65 歲以上人數 · 2025 年底
+https://data.gov.tw/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/samples/C08.csv
+65 歲以上戶籍人口合計 ÷ 同期同區總戶籍人口合計 × 100%。勿平均比率。
+臺灣 22 縣市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=county
+臺灣 368 鄉鎮市區｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town
+C49 · 臺中市各區高齡人口比例 · 臺中市 29 區，2025 年底。年齡以 65 歲以上計。
+https://data.gov.tw/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/samples/C49.csv
+65 歲以上戶籍人口合計 ÷ 同期同區總戶籍人口合計 × 100%。勿平均比率。
+臺中市｜2025 年底高齡人口比例 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=map
+C31 · 可使用電力人口比例 · 2024 年，215 個經濟體
+https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+https://hch-stack.github.io/GeoTeachAI/samples/C31.csv
+巴西 2024 99.8 %
+日本 2024 100.0 %
+肯亞 2024 77.0 %
+https://hch-stack.github.io/GeoTeachAI/?id=C31&year=2024&chart=map&method=quantile
+C75 · 可耕地占土地面積 · 2022 年，206 個經濟體
+https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+https://hch-stack.github.io/GeoTeachAI/samples/C75.csv
+巴西 2022 6.65722277923079 %
+日本 2022 11.1550068587106 %
+肯亞 2022 11.5133635164664 %
+https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=map&method=quantile
+C110 · 陸域及海洋保護區占比 · 2024 年，213 個經濟體
+https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS
+https://hch-stack.github.io/GeoTeachAI/samples/C110.csv
+巴西 2024 29.4 %
+日本 2024 15.1 %
+肯亞 2024 11.8 %
+https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=map&method=quantile
+C05 · 人均國民所得（Atlas 法） · 2022 年，201 個經濟體
+https://data.worldbank.org/indicator/NY.GNP.PCAP.CD
+https://hch-stack.github.io/GeoTeachAI/samples/C05.csv
+巴西 2022 8450.0 當年美元
+日本 2022 44300.0 當年美元
+肯亞 2022 2170.0 當年美元
+https://hch-stack.github.io/GeoTeachAI/?id=C05&year=2022&chart=map&method=quantile
+RG01 · 東亞｜幼年與高齡結構互換 · 中國、日本、韓國｜2010–2024，共同有值 15 年
+https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+https://hch-stack.github.io/GeoTeachAI/samples/RG01.csv
+https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+日本 · 65 歲以上人口占比（%）
+2010 23.0980258847984
+2011 23.6527395093536
+2012 24.5126783338024
+2013 25.4120635790966
+2014 26.2261883365166
+2015 26.9230034152781
+2016 27.5120281384821
+2017 27.9778213758677
+2018 28.3452163347643
+2019 28.6287707536412
+2020 28.9181743842737
+2021 29.2169970691602
+2022 29.4026473056942
+2023 29.5618100807812
+2024 29.7807703973917
+https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=JPN&metric=SP.POP.65UP.TO.ZS&from=2015&to=2022
+IBGE 2022 常住人口普查加總含聯邦區。WDI 為年中人口估計。兩者時間與方法不同，來源可能共享普查基礎。差值為 WDI 減普查，不能當成人口成長、普查漏計或互相替代。
+https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
+https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2022&format=json

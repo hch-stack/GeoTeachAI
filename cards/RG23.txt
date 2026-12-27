@@ -1,4 +1,34 @@
 RG23 非洲之角｜電力近用與發電結構
 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+衣索比亞、肯亞｜2010–2020，共同有值 9 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG23.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 再生能源發電占總發電（%）
+衣索比亞 | ETH | 2010 | 25.5 | 99.5631378827296
+衣索比亞 | ETH | 2011 | 23.0 | 99.8761438939729
+衣索比亞 | ETH | 2014 | 27.2 | 77.6623963036858
+衣索比亞 | ETH | 2015 | 29.0 | 91.560172331259
+衣索比亞 | ETH | 2016 | 42.9 | 83.6703821656051
+衣索比亞 | ETH | 2017 | 44.3 | 94.8154205607477
+衣索比亞 | ETH | 2018 | 44.8 | 91.046487674243
+衣索比亞 | ETH | 2019 | 48.0 | 96.5295834438843
+衣索比亞 | ETH | 2020 | 51.1 | 95.2654699450098
+肯亞 | KEN | 2010 | 19.2 | 62.7448651669694
+肯亞 | KEN | 2011 | 36.2 | 67.8164983164983
+肯亞 | KEN | 2014 | 36.0 | 77.1617567126862
+肯亞 | KEN | 2015 | 41.6 | 85.6406490705556
+肯亞 | KEN | 2016 | 53.1 | 83.5605809533093
+肯亞 | KEN | 2017 | 55.8 | 81.4669820428654
+肯亞 | KEN | 2018 | 61.2 | 79.3964402727353
+肯亞 | KEN | 2019 | 69.7 | 81.5853236413984
+肯亞 | KEN | 2020 | 71.5 | 83.1580658964484
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+衣索比亞｜可使用電力人口比例（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=ETH&metric=EG.ELC.ACCS.ZS
+衣索比亞｜再生能源發電占總發電（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=ETH&metric=EG.ELC.RNEW.ZS
+衣索比亞｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=scatter&country=ETH
+肯亞｜可使用電力人口比例（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=KEN&metric=EG.ELC.ACCS.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG23-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

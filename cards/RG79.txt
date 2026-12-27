@@ -1,4 +1,15 @@
 RG79 南美大國｜製造與服務
 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+巴西、阿根廷、哥倫比亞｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG79.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+阿根廷｜製造業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.IND.MANF.ZS
+阿根廷｜服務業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.SRV.TOTL.ZS
+阿根廷｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=ARG
+巴西｜製造業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=BRA&metric=NV.IND.MANF.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG79-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

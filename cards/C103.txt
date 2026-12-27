@@ -1,3 +1,11 @@
 C103 總扶養比
 https://data.worldbank.org/indicator/SP.POP.DPND
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+2024 年，217 個經濟體 · 每百名15至64歲人口
+https://hch-stack.github.io/GeoTeachAI/samples/C103.csv
+經濟體包含地區，不能當成主權國家清單。未列者不補零。每百名15–64歲人口對應的0–14歲與65歲以上人口數，非家庭實際負擔
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+總扶養比（每百名15至64歲人口） · 2024 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C103&year=2024&chart=map&method=quantile
+總扶養比（每百名15至64歲人口） · 2024 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C103&year=2024&chart=bar&top=5
+總扶養比（每百名15至64歲人口） · 2024 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C103&year=2024&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

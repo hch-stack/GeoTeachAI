@@ -1,4 +1,15 @@
 RG38 安地斯山區｜礦產與服務業
 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+智利、秘魯、玻利維亞｜2010–2021，共同有值 12 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG38.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。礦產租占GDP：經濟租不等於產值或礦藏量。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+玻利維亞｜礦產租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=BOL&metric=NY.GDP.MINR.RT.ZS
+玻利維亞｜服務業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=BOL&metric=NV.SRV.TOTL.ZS
+玻利維亞｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=scatter&country=BOL
+智利｜礦產租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=CHL&metric=NY.GDP.MINR.RT.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG38-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

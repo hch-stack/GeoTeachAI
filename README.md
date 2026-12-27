@@ -4,10 +4,10 @@
 
 ### 先選用途
 
-- [教師資料目錄](https://hch-stack.github.io/GeoTeachAI/directory.html) 有 11 個主題，可用地名、指標及用途篩選 1,409 張卡。1,317 張只列來源，91 張有固定 CSV，1 張查詢巴西官方服務。卡片數不等於獨立機構數。
+- [教師資料目錄](https://hch-stack.github.io/GeoTeachAI/directory.html) 有 11 個主題，可用地名、指標及用途篩選 1,409 張卡。1,151 張只列來源，257 張有固定 CSV，1 張查詢巴西官方服務。卡片數不等於獨立機構數。
 - [可製圖清單](https://hch-stack.github.io/GeoTeachAI/charts.html) 可選年份、尺度或圖種。點選後由瀏覽器執行 Python，首次需連線載入 Pyodide。完成後可下載 SVG。
 - [自備 Excel 或 CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1) 限 2 MB、500 筆、30 欄，取第一張工作表。日期建議改為年份，百分比轉為 0 至 100 數值。地圖須用 ISO 三碼或臺灣完整行政區名。請核對原始值、來源與期間。
-- [AI 與程式入口](https://hch-stack.github.io/GeoTeachAI/ai.html) 提供主題、來源、欄位、原始連結及 [281 組可用設定](api/charts.json)。AI 若無法讀取網站，打開資料卡「複製給 AI」。本庫無付費 AI 服務。原站另有使用條款。
+- [AI 與程式入口](https://hch-stack.github.io/GeoTeachAI/ai.html) 提供主題、來源、欄位、原始連結及 [1,329 組可用設定](api/charts.json)。AI 若無法讀取網站，打開資料卡「複製給 AI」。本庫無付費 AI 服務。原站另有使用條款。
 - 下載版 GeoTeachAI.html 保留第三輪功能，最新圖種及資料請使用線上版。
 
 ### 點一下即可畫圖
@@ -18,16 +18,16 @@
 - [巴西 2022 年普查人口前五州](https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar) · [日本與韓國總人口](https://hch-stack.github.io/GeoTeachAI/?id=C03&year=2022&chart=bar)
 ### 界線與統計限制
 
-- 世界圖採 [Natural Earth 1:50m Admin 0](https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip) 公眾領域底圖，Equal Earth 等積投影，經簡化。242 個底圖單元不代表主權國家數。世界銀行 WDI 2022 年 217 個經濟體中有 214 筆可依代碼上圖。CHI、GIB、XKX 保留在原表。法國與挪威採 ISO_A3_EH。政治邊界依圖源，僅供教學。
+- 世界圖採 [Natural Earth 1:50m Admin 0](https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip) 公眾領域底圖，Equal Earth 等積投影，經簡化。242 個底圖單元不代表主權國家數。高齡占比 C02 世界銀行 WDI 2022 年 217 個經濟體中有 214 筆可依代碼上圖。CHI、GIB、XKX 保留在原表。法國與挪威按 ADM0_A3 配對。政治邊界依圖源，僅供教學。
 - 臺灣縣市、鄉鎮市區沿用下列內政部地政司界線與政府開放授權。主圖省略部分遠離島。C08 年底 368 區戶籍資料依完整地名配對。縣市比例先加總分子分母。C41、C42 早期人口套疊 2025 年界線，僅作同名縣市概覽。
 - NASA POWER 2001–2025 格網平均，月降水量以每日平均乘每月平均天數估算。USGS 顯著事件清單固定取樣，按事件代碼去重，半徑為地球球面直線大圓距離，含邊界但不含中心事件。各資料的版本、授權、原供稿方與使用限制見對應 CSV。
-- 可用的圖種依資料而定。人口金字塔需自備年齡組、男性與女性人數。分級設色圖使用百分比，比例符號圖用人數，圓面積與人數成正比。
+- 可用的圖種依資料而定。人口金字塔需自備年齡組、男性與女性人數。自備分級設色圖使用百分比，比例符號圖用人數，圓面積與人數成正比。
 
 ### 複製這段給 AI
 
 > 請先讀 https://hch-stack.github.io/GeoTeachAI/ai.html ，查核資料卡、原始機關、時間和單位。需要製圖時請用 Python，無法執行請從 https://hch-stack.github.io/GeoTeachAI/api/charts.json 原樣提供符合的製圖網址。資料不足請明說，不要猜。我的問題是臺中市哪些區高齡人口比例較高？
 
-若 AI 讀不到網頁，請用線上工具搜尋主題，按「複製給 AI」，再補上問題。也能直接貼 [純文字入口](start.txt) 的內容。[完整索引](index.json) 含 11 類來源線索。1,409 筆線索中有 30 份固定快照，另有巴西官方即時取值。快照並非獨立來源，請保留 CSV 完整署名、限制與授權。
+若 AI 讀不到網頁，請用線上工具搜尋主題，按「複製給 AI」，再補上問題。也能直接貼 [純文字入口](start.txt) 的內容。[完整索引](index.json) 含 11 類來源線索。1,409 筆線索中有 257 份固定快照，另有巴西官方即時取值。快照並非獨立來源，請保留 CSV 完整署名、限制與授權。
 
 ### 臺中市教學地圖
 
@@ -50,6 +50,13 @@
 
 ## 資料範圍與查證
 
-本版提供 1,409 筆查找線索，按標題初步分類。同一來源可能對應好幾個問題。索引本身沒有觀測值。另附 91 份固定統計快照，請保留各 CSV 所列的完整署名、授權及限制。快照與原站同源。本庫未保證所有連結均可直接下載、持續免費或允許轉載。遇到機關改版、登入要求或授權不明，請查閱原站規定。
+本版提供 1,409 筆查找線索，按標題初步分類。同一來源可能對應好幾個問題。索引本身沒有觀測值。另附 257 份固定統計快照，請保留各 CSV 所列的完整署名、授權及限制。快照與原站同源。本庫未保證所有連結均可直接下載、持續免費或允許轉載。遇到機關改版、登入要求或授權不明，請查閱原站規定。
 
 AI 請先讀 [取用說明](AI.md)。歡迎參考 [共同維護方式](CONTRIBUTING.md) 協助勘誤。
+
+### 世界指標與分區資料
+
+- [比較年份與來源](https://hch-stack.github.io/GeoTeachAI/compare.html) · [界線、遙測、歷史圖與 WMTS](https://hch-stack.github.io/GeoTeachAI/atlas.html) · [單頁摘要](https://hch-stack.github.io/GeoTeachAI/quick.html)
+- 新增 166 份 WDI 教學摘錄。依各 CSV 末欄保留世界銀行及上游署名和限制。選年、篩選經濟體及翻譯由 GeoTeachAI 整理。CC BY 4.0 及附加條款見表內。資料庫快照和世界銀行 API 同源，不能當作兩個獨立證據。
+- 以 Python 3 執行 `python crosscheck.py` 可重新連線檢查 WDI 及巴西普查案例。原站改版、修訂或未連線時須查明差異。執行 `python build.py` 更新網頁，再以 `python verify.py` 測試。另傳入巴西原始 JSON 檔路徑可驗證連線案例。
+- 下載版 1:10m 界線與製圖版 1:50m 用途不同。使用 Natural Earth 公眾領域資料。將 [目錄](api/regions.json) 的 adm1、adm0 原檔依序傳給 regions.py，需 pyshp 和 shapely 2。WMTS 僅收錄連線說明，權利歸各機構。大型影像不入庫。

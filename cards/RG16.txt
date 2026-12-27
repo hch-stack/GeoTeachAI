@@ -1,4 +1,15 @@
 RG16 南太平洋｜人口成長與淨移民
 https://data.worldbank.org/indicator/SP.POP.GROW
 https://data.worldbank.org/indicator/SM.POP.NETM
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+斐濟、東加、萬那杜｜2010–2024，共同有值 15 年 · %、人
+https://hch-stack.github.io/GeoTeachAI/samples/RG16.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口年成長率：可為負值。排除區域合計和缺值。淨移民人數：可為負值，國際遷移估計不可比戶籍跨區遷徙，含公民及非公民，依原表年份及估算期。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+斐濟｜人口年成長率（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=FJI&metric=SP.POP.GROW
+斐濟｜淨移民人數（人） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=FJI&metric=SM.POP.NETM
+斐濟｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=scatter&country=FJI
+東加｜人口年成長率（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=TON&metric=SP.POP.GROW
+https://hch-stack.github.io/GeoTeachAI/api/RG16-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

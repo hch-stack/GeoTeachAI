@@ -1,4 +1,15 @@
 RG94 太平洋島國｜年齡結構
 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+薩摩亞、東加、斐濟｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG94.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。零至十四歲人口占比：含14歲。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+斐濟｜零至十四歲人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=FJI&metric=SP.POP.0014.TO.ZS
+斐濟｜65 歲以上人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=FJI&metric=SP.POP.65UP.TO.ZS
+斐濟｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=scatter&country=FJI
+東加｜零至十四歲人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=TON&metric=SP.POP.0014.TO.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG94-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

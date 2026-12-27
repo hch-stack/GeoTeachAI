@@ -1,4 +1,36 @@
 RG89 裏海東側｜石油租與產業
 https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS
 https://data.worldbank.org/indicator/NV.IND.TOTL.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+哈薩克、土庫曼｜2010–2019，共同有值 10 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG89.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。石油租占GDP：受成本和價格影響，非產油量。工業含營造業增加值占GDP：包括採礦與營造。
+經濟體 | 代碼 | 年份 | 石油租占GDP（%） | 工業含營造業增加值占GDP（%）
+哈薩克 | KAZ | 2010 | 14.3876480168855 | 40.6024221199984
+哈薩克 | KAZ | 2011 | 18.3529532976804 | 37.2660880953566
+哈薩克 | KAZ | 2012 | 16.1210271615703 | 36.3028533254093
+哈薩克 | KAZ | 2013 | 13.575329365067 | 33.6988156382046
+哈薩克 | KAZ | 2014 | 13.4439854013249 | 33.2094258316125
+哈薩克 | KAZ | 2015 | 6.77396398337604 | 30.8547873936113
+哈薩克 | KAZ | 2016 | 6.9499320090465 | 31.9797903606788
+哈薩克 | KAZ | 2017 | 9.66346231175396 | 32.3252253010728
+哈薩克 | KAZ | 2018 | 15.0881830400628 | 33.4962004017876
+哈薩克 | KAZ | 2019 | 13.3329218324239 | 33.028795913527
+土庫曼 | TKM | 2010 | 10.1728023386414 | 59.1311643516361
+土庫曼 | TKM | 2011 | 14.0634051116026 | 65.8692912440737
+土庫曼 | TKM | 2012 | 12.1349569552354 | 66.5798559141072
+土庫曼 | TKM | 2013 | 11.1133699718905 | 63.4277120836429
+土庫曼 | TKM | 2014 | 8.82992886177661 | 60.6696011092838
+土庫曼 | TKM | 2015 | 4.89963192640452 | 54.2933303537937
+土庫曼 | TKM | 2016 | 3.65533512745275 | 51.4325436635517
+土庫曼 | TKM | 2017 | 5.57117152728362 | 47.0438896506004
+土庫曼 | TKM | 2018 | 8.53882490078466 | 44.9063982786535
+土庫曼 | TKM | 2019 | 5.84622688648033 | 42.0811892510006
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+哈薩克｜石油租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=KAZ&metric=NY.GDP.PETR.RT.ZS
+哈薩克｜工業含營造業增加值占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=KAZ&metric=NV.IND.TOTL.ZS
+哈薩克｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=scatter&country=KAZ
+土庫曼｜石油租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=TKM&metric=NY.GDP.PETR.RT.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG89-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

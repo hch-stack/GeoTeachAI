@@ -1,4 +1,15 @@
 RG77 加勒比海島國｜人口稠密與都市化
 https://data.worldbank.org/indicator/EN.POP.DNST
 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+巴哈馬、巴貝多、千里達及托巴哥｜2010–2024，共同有值 15 年 · 人／平方公里陸地、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG77.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+巴哈馬｜人口密度（人／平方公里陸地） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BHS&metric=EN.POP.DNST
+巴哈馬｜都市人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BHS&metric=SP.URB.TOTL.IN.ZS
+巴哈馬｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=BHS
+巴貝多｜人口密度（人／平方公里陸地） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BRB&metric=EN.POP.DNST
+https://hch-stack.github.io/GeoTeachAI/api/RG77-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

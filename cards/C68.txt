@@ -1,3 +1,13 @@
 C68 東歐｜人口年成長率
 https://data.worldbank.org/indicator/SP.POP.GROW
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+2024 年｜波蘭、羅馬尼亞、保加利亞 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C68.csv
+只比較所列三地，不代表整個區域。可為負值。排除區域合計和缺值。
+地區 | 代碼 | 年份 | 數值 | 單位
+波蘭 | POL | 2024 | -0.349832361234927 | %
+羅馬尼亞 | ROU | 2024 | -0.0316815967571854 | %
+保加利亞 | BGR | 2024 | -0.0803071609561488 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+東歐｜人口年成長率（%） · 2024 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C68&year=2024&chart=bar&top=3
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

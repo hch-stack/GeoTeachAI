@@ -1,4 +1,15 @@
 RG52 南部非洲｜服務與製造
 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+納米比亞、波札那、南非｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG52.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+波札那｜服務業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=line&country=BWA&metric=NV.SRV.TOTL.ZS
+波札那｜製造業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=line&country=BWA&metric=NV.IND.MANF.ZS
+波札那｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=scatter&country=BWA
+納米比亞｜服務業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=line&country=NAM&metric=NV.SRV.TOTL.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG52-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

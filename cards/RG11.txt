@@ -1,4 +1,15 @@
 RG11 南亞｜農業用水與人均水資源
 https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+印度、巴基斯坦、孟加拉｜2010–2022，共同有值 13 年 · %、立方公尺／人
+https://hch-stack.github.io/GeoTeachAI/samples/RG11.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業取水占淡水取水：取水量非耗水量。玻利維亞及納米比亞2020、2021年比例超界已隔離。人均內部可再生淡水資源：不含跨境流入，不代表可供飲用水。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+孟加拉｜農業取水占淡水取水（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=BGD&metric=ER.H2O.FWAG.ZS
+孟加拉｜人均內部可再生淡水資源（立方公尺／人） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=BGD&metric=ER.H2O.INTR.PC
+孟加拉｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=scatter&country=BGD
+印度｜農業取水占淡水取水（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=IND&metric=ER.H2O.FWAG.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG11-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

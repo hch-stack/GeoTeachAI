@@ -1,4 +1,40 @@
 RG104 澳洲與紐西蘭｜發電與能源消費
 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+澳洲、紐西蘭｜2010–2021，共同有值 12 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG104.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+經濟體 | 代碼 | 年份 | 再生能源占最終能源消費（%） | 再生能源發電占總發電（%）
+澳洲 | AUS | 2010 | 8.2 | 8.61549665361888
+澳洲 | AUS | 2011 | 8.3 | 10.3928534854226
+澳洲 | AUS | 2012 | 8.3 | 10.5266932270916
+澳洲 | AUS | 2013 | 9.2 | 13.1701197247173
+澳洲 | AUS | 2014 | 9.3 | 14.6168601716305
+澳洲 | AUS | 2015 | 9.4 | 13.3253353778438
+澳洲 | AUS | 2016 | 9.6 | 14.5835767304562
+澳洲 | AUS | 2017 | 9.9 | 15.6784702494681
+澳洲 | AUS | 2018 | 9.8 | 17.0970979406717
+澳洲 | AUS | 2019 | 10.3 | 19.7037412982055
+澳洲 | AUS | 2020 | 11.2 | 22.6002911252065
+澳洲 | AUS | 2021 | 12.3 | 26.6608674695166
+紐西蘭 | NZL | 2010 | 29.4 | 73.3965954042402
+紐西蘭 | NZL | 2011 | 30.3 | 76.3174404015056
+紐西蘭 | NZL | 2012 | 28.8 | 72.204544435979
+紐西蘭 | NZL | 2013 | 28.3 | 74.6444145110842
+紐西蘭 | NZL | 2014 | 29.0 | 79.4223170897861
+紐西蘭 | NZL | 2015 | 29.3 | 80.3660826032541
+紐西蘭 | NZL | 2016 | 30.1 | 84.5298990539134
+紐西蘭 | NZL | 2017 | 28.4 | 81.5165770609319
+紐西蘭 | NZL | 2018 | 28.9 | 83.5504704015732
+紐西蘭 | NZL | 2019 | 28.0 | 81.8980007077141
+紐西蘭 | NZL | 2020 | 28.7 | 80.3112177403081
+紐西蘭 | NZL | 2021 | 28.9 | 81.4752517437036
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+澳洲｜再生能源占最終能源消費（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=AUS&metric=EG.FEC.RNEW.ZS
+澳洲｜再生能源發電占總發電（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=AUS&metric=EG.ELC.RNEW.ZS
+澳洲｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=scatter&country=AUS
+紐西蘭｜再生能源占最終能源消費（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=NZL&metric=EG.FEC.RNEW.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG104-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

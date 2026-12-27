@@ -1,4 +1,15 @@
 RG36 北美｜墨西哥的出口與供應鏈
 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
 https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+墨西哥、美國、加拿大｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG36.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。製成品占商品出口：與製造業增加值口徑不同。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+加拿大｜商品服務出口占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=CAN&metric=NE.EXP.GNFS.ZS
+加拿大｜製成品占商品出口（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=CAN&metric=TX.VAL.MANF.ZS.UN
+加拿大｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=scatter&country=CAN
+墨西哥｜商品服務出口占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=MEX&metric=NE.EXP.GNFS.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG36-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

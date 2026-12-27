@@ -1,4 +1,15 @@
 RG86 中亞｜農地與可耕地
 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+哈薩克、烏茲別克、土庫曼｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG86.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+哈薩克｜農業用地占土地面積（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG86&year=2010-2024&chart=line&country=KAZ&metric=AG.LND.AGRI.ZS
+哈薩克｜可耕地占土地面積（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG86&year=2010-2024&chart=line&country=KAZ&metric=AG.LND.ARBL.ZS
+哈薩克｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG86&year=2010-2024&chart=scatter&country=KAZ
+土庫曼｜農業用地占土地面積（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG86&year=2010-2024&chart=line&country=TKM&metric=AG.LND.AGRI.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG86-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

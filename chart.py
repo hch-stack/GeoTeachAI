@@ -31,7 +31,7 @@ def population(k,rows,opts):
   out[name]=(t+t0,a+a0)
  assert out
  return out
-def cartography(shapes,values,method,symbol=False,world=False):
+def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
  assert values and method in ('fixed','quantile')
  if not world:assert set(values)<={n for _,n,*_ in shapes}
  nums=sorted(values[c if world else n] for c,n,*_ in shapes if (c if world else n) in values)
@@ -59,7 +59,7 @@ def cartography(shapes,values,method,symbol=False,world=False):
   v=values.get(key)
   path=''.join('M'+' '.join('%g,%g'%xy(pt) for pt in ring)+'Z' for ring in rings)
   fill='#d7dddd' if v is None else '#e8f2ee' if symbol else colors[sum(v>=a for a in cuts)]
-  tip=html.escape((key+' '+n if world else key)+' '+('缺資料' if v is None else fmt(v)+(' 人' if symbol else '%')))
+  tip=html.escape((key+' '+n if world else key)+' '+('缺資料' if v is None else fmt(v)+(' 人' if symbol else unit)))
   body+=f'<path d="{path}" stroke="#52787b" stroke-width=".55" fill="{fill}" fill-rule="evenodd"><title>{tip}</title></path>'
   if symbol and v:
    x,y=xy(p);rad=22*math.sqrt(v/max(nums))
@@ -70,9 +70,10 @@ def cartography(shapes,values,method,symbol=False,world=False):
   for i,ratio in enumerate([1,.25]):
    body+=f'<circle cx="{625+180*i}" cy="622" r="{22*math.sqrt(ratio)}" fill="#e87839"/>'+text(658+180*i,628,fmt(max(nums)*ratio)+' 人')
  else:
+  legend=lambda v:fmt(v) if unit=="%" else f"{v:.4g}"
   for j in range(len(cuts)+1):
-   label=('全部' if not cuts else ('< '+fmt(cuts[0]) if j==0 else '≥ '+fmt(cuts[-1]) if j==len(cuts) else fmt(cuts[j-1])+'–<'+fmt(cuts[j])))+'%'
-   body+=f'<rect x="{22+j*170}" y="613" width="19" height="19" fill="{colors[j]}"/>'+text(48+j*170,629,label,15)
+   label=('全部' if not cuts else ('< '+legend(cuts[0]) if j==0 else '≥ '+legend(cuts[-1]) if j==len(cuts) else legend(cuts[j-1])+'–<'+legend(cuts[j])))+('%' if unit=='%' else '')
+   body+=f'<rect x="{22+j*170}" y="613" width="19" height="19" fill="{colors[j]}"/>'+text(48+j*170,629,label,15 if unit=='%' else 12)
   if world or len(values)<len(shapes):body+='<rect x="880" y="613" width="19" height="19" fill="#d7dddd"/>'+text(906,629,'未配對',15)
  info='Equal Earth · Natural Earth 1:50m · 邊界依底圖，無政治立場' if world else '北 ↑　TWD97 / TM2 121 · 內政部地政司 2025-10-31 村里界合併簡化'
  if trimmed:
@@ -233,6 +234,63 @@ def graph(kind,raw,mode,meta,shapes):
 def render(entry,raw,shapes,rows=None):
  opts=entry['params'];k=opts['id'];kind=opts['chart']
  title=entry['title'];src=entry['credit'];table=[]
+ if k.startswith('RG'):
+  meta=entry['meta'];years=meta['years']
+  start,end=opts.get('from',years[0]),opts.get('to',years[-1])
+  assert start in years and end in years and start<end
+  part=sorted((r for r in rows if r[1]==opts['country'] and start<=r[2]<=end),key=lambda r:r[2])
+  assert [r[2] for r in part]==[y for y in years if start<=y<=end]
+  line=kind=='line'
+  if line:
+   x,y='年份',meta['field']
+   data=[(int(r[2]),num(r[meta['column']])) for r in part]
+   table=[[r[2],r[meta['column']]] for r in part]
+  else:
+   x,y=meta['fields']
+   data=[(num(r[3]),num(r[4])) for r in part]
+   table=[[r[2],r[3],r[4]] for r in part]
+  def axis(vals):
+   low,high=min(vals),max(vals)
+   return (low,high) if low!=high else (low-1,high+1)
+  (a,b),(c,d)=map(axis,zip(*data))
+  body=text(24,81,y,16)+text(500,490,x,16,'middle')
+  title+=' · '+start+'–'+end
+  for j in range(5):
+   ty=420-76*j
+   body+=f'<path d="M160 {ty}H920" stroke="#d6e1e1"/>'+text(149,ty+5,f'{c+(d-c)*j/4:.6g}',14,'end')
+   if not line:body+=text(160+j*190,445,f'{a+(b-a)*j/4:.6g}',14,'middle')
+  prior=None
+  for row,(u,v) in zip(part,data):
+   xx=160+760*(u-a)/(b-a);yy=420-304*(v-c)/(d-c)
+   if line:
+    body+=text(xx,445,row[2],14,'middle')
+    if prior and u==prior[0]+1:body+=f'<path d="M{prior[1]} {prior[2]}L{xx} {yy}" stroke="#087469" stroke-width="3"/>'
+    prior=u,xx,yy
+   body+=f'<circle cx="{xx}" cy="{yy}" r="5" fill="#107766"><title>{row[2]} · {u}, {v}</title></circle>'
+  h=565;note=f'共 {len(data)} 年。'
+  if line:
+   note+='首年 '+fmt(data[0][1])+'，末年 '+fmt(data[-1][1])+'。缺年不連線。百分比相減為百分點。'
+  else:note+='每點代表一年。表格依序為年份、橫軸、縱軸。相關不代表因果。'
+  return json.dumps([svg(text(24,37,title,22)+body+text(22,h-16,src+' · GeoTeachAI',15),h),note,table])
+ if isinstance(entry.get('meta'),dict) and 'unit' in entry['meta']:
+  unit=entry['meta']['unit']
+  assert all(r[2]==opts['year'] for r in rows) and len(rows)==len({r[1] for r in rows})
+  if kind=='map':
+   body,h,note=cartography(shapes,{r[1]:num(r[3]) for r in rows},'quantile',world=True,unit=unit)
+   table=[[r[0],r[3]] for r in rows]
+  else:
+   ranked=sorted(rows,key=lambda r:(-num(r[3]),r[1]))[:int(opts['top'])]
+   table=[[r[0],r[3]] for r in ranked]
+   vals=[num(r[3]) for r in ranked]
+   low,high=min(0,*vals),max(0,*vals)
+   scale=440/(high-low or 1);zero=240-low*scale
+   h=145+len(vals)*46;body=''
+   for j,(r,v) in enumerate(zip(ranked,vals)):
+    y=70+j*46
+    body+=text(22,y+20,r[0][:13],15)+f'<rect x="{min(zero,zero+v*scale)}" y="{y}" width="{abs(v*scale)}" height="26" fill="#087469"/>'+text(700,y+20,fmt(v),16)
+   body+=f'<path d="M{zero} 60V{h-47}" stroke="#153c42"/>'
+   note='僅比較有值經濟體。相同數值按代碼排序，末位並列可能未全部列出。'
+  return json.dumps([svg(text(24,37,title,20)+body+text(22,h-16,src+' · GeoTeachAI',15),h),note,table])
  if k=='R3901':return draw(k,raw)
  if k=='custom':
   if kind=='map':

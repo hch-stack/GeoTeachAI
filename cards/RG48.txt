@@ -1,4 +1,15 @@
 RG48 西非沿岸｜農業與森林
 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+迦納、象牙海岸、賴比瑞亞｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG48.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。森林占土地面積：不等同原始森林比例。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+象牙海岸｜農林漁業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=CIV&metric=NV.AGR.TOTL.ZS
+象牙海岸｜森林占土地面積（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=CIV&metric=AG.LND.FRST.ZS
+象牙海岸｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=scatter&country=CIV
+迦納｜農林漁業附加價值占 GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=GHA&metric=NV.AGR.TOTL.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG48-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

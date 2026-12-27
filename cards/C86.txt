@@ -1,3 +1,11 @@
 C86 礦產租占GDP
 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+2014 年，212 個經濟體 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C86.csv
+經濟體包含地區，不能當成主權國家清單。未列者不補零。經濟租不等於產值或礦藏量
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+礦產租占GDP（%） · 2014 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=map&method=quantile
+礦產租占GDP（%） · 2014 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=bar&top=5
+礦產租占GDP（%） · 2014 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

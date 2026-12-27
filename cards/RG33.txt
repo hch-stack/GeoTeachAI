@@ -1,4 +1,40 @@
 RG33 北美｜航空與鐵路貨運
 https://data.worldbank.org/indicator/IS.AIR.PSGR
 https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+美國、加拿大｜2010–2021，共同有值 12 年 · 人次、百萬噸公里
+https://hch-stack.github.io/GeoTeachAI/samples/RG33.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。航空客運量：依在當地註冊的航空公司計，非機場旅客總量。鐵路貨運周轉量：重量與運距乘積。
+經濟體 | 代碼 | 年份 | 航空客運量（人次） | 鐵路貨運周轉量（百萬噸公里）
+美國 | USA | 2010 | 720497000.0 | 2468738.0
+美國 | USA | 2011 | 730796000.0 | 2524585.0
+美國 | USA | 2012 | 736699000.0 | 2500300.0
+美國 | USA | 2013 | 743171000.0 | 2541354.0
+美國 | USA | 2014 | 762710000.0 | 2702736.0
+美國 | USA | 2015 | 798222000.0 | 2547253.0
+美國 | USA | 2016 | 824039000.0 | 2314693.0
+美國 | USA | 2017 | 849403000.0 | 2445132.0
+美國 | USA | 2018 | 889024000.0 | 2525217.324
+美國 | USA | 2019 | 926737000.0 | 2357116.529
+美國 | USA | 2020 | 369501000.0 | 2102083.985
+美國 | USA | 2021 | 666153000.0 | 2239400.714
+加拿大 | CAN | 2010 | 63277409.3753385 | 332635.0
+加拿大 | CAN | 2011 | 66078011.9547392 | 347824.0
+加拿大 | CAN | 2012 | 70467400.7928687 | 368297.0
+加拿大 | CAN | 2013 | 71526725.918431 | 386266.0
+加拿大 | CAN | 2014 | 75528607.0 | 414069.0
+加拿大 | CAN | 2015 | 80228302.0 | 412985.0
+加拿大 | CAN | 2016 | 85406425.0 | 396806.0
+加拿大 | CAN | 2017 | 91404001.0 | 420143.0
+加拿大 | CAN | 2018 | 91504000.0 | 445546.0
+加拿大 | CAN | 2019 | 93352000.0 | 446081.0
+加拿大 | CAN | 2020 | 27620000.0 | 444032.0
+加拿大 | CAN | 2021 | 24951000.0 | 430170.0
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+加拿大｜航空客運量（人次） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG33&year=2010-2021&chart=line&country=CAN&metric=IS.AIR.PSGR
+加拿大｜鐵路貨運周轉量（百萬噸公里） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG33&year=2010-2021&chart=line&country=CAN&metric=IS.RRS.GOOD.MT.K6
+加拿大｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG33&year=2010-2021&chart=scatter&country=CAN
+美國｜航空客運量（人次） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG33&year=2010-2021&chart=line&country=USA&metric=IS.AIR.PSGR
+https://hch-stack.github.io/GeoTeachAI/api/RG33-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

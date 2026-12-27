@@ -69,7 +69,30 @@ async function run(){
  }finally{if(token===serial)$('go').disabled=false}
 }
 $('go').onclick=run
-const names={chart:'圖表',scale:'尺度',county:'縣市',method:'分級方式',metric:'指標',year:'資料年度',center:'中心事件',km:'半徑（公里）',place:'樣點'}
+const names={chart:'圖表',country:'地區',top:'顯示筆數',scale:'尺度',county:'縣市',method:'分級方式',metric:'指標',year:'資料年度',center:'中心事件',km:'半徑（公里）',place:'樣點'}
+function range(r,start,end){
+ const years=r.meta?.years
+ if(!years||!years.includes(start)||!years.includes(end)||start>=end)throw Error('請核對起迄年')
+ const url=new URL(r.url)
+ url.searchParams.set('from',start);url.searchParams.set('to',end)
+ return {...r,params:{...r.params,from:start,to:end},url:url.href}
+}
+function yearControls(r){
+ const years=r.meta?.years
+ if(!years)return
+ const a=r.params.from||years[0],b=r.params.to||years.at(-1)
+ for(const first of [true,false]){
+  const label=document.createElement('label'),sel=document.createElement('select')
+  label.textContent=first?'起年':'迄年'
+  for(const y of years)if(first?y<b:y>a)sel.add(new Option(y,y))
+  sel.value=first?a:b
+  sel.onchange=()=>{
+   const next=range(r,first?sel.value:a,first?b:sel.value)
+   history.replaceState(null,'',new URL(next.url).search);settings(next);run()
+  }
+  label.append(sel);$('options').append(label)
+ }
+}
 function settings(r){
  current=r;clear();$('options').replaceChildren()
  let subset=all
@@ -79,19 +102,24 @@ function settings(r){
    let label=document.createElement('label'),sel=document.createElement('select')
    label.textContent=names[key]
    const display={...charts,county:'縣市',town:'鄉鎮市區',fixed:'固定級距',quantile:'分位數',total:'戶籍總人口',age65:'高齡人口','':'全臺'}
-   for(const x of vals)sel.add(new Option(display[x]||x,x))
+   for(const x of vals){
+    const m=subset.find(i=>i.params[key]===x)?.meta
+    sel.add(new Option((key==='country'?m?.place:key==='metric'?m?.field:null)||display[x]||x,x))
+   }
    sel.value=r.params[key]||''
    const choices=subset
    sel.onchange=()=>{
     const next=choices.filter(i=>(i.params[key]||'')===sel.value)
     const score=i=>Object.keys(i.params).filter(k=>i.params[k]===r.params[k]).length
-    const best=next.sort((a,b)=>score(b)-score(a))[0]
+    let best=next.sort((a,b)=>score(b)-score(a))[0]
+    if(r.params.from&&best.meta?.years)best=range(best,r.params.from,r.params.to)
     history.replaceState(null,'',new URL(best.url).search);settings(best);run()
    }
    label.append(sel);$('options').append(label)
   }
   subset=subset.filter(i=>i.params[key]===r.params[key])
  }
+ yearControls(r)
  $('title').textContent=r.title;document.title=r.title+'｜GeoTeachAI';$('share').textContent='複製製圖連結'
  $('details').href='data/'+id+'.html';$('csv').hidden=id==='R3901';$('csv').href='samples/'+id+'.csv'
  $('fallback').hidden=id!=='R3901'
@@ -192,8 +220,14 @@ async function start(){
  const manifest=await request('routes.json')
  if(!Object.hasOwn(manifest,id))throw Error()
  all=await request('api/'+id+'-links.json')
- const r=all.find(r=>Object.keys(r.params).length===args.size&&Object.entries(r.params).every(([k,v])=>args.get(k)===v))
+ const hasRange=args.has('from')||args.has('to'),a=args.get('from'),b=args.get('to')
+ if(hasRange){
+  if(args.getAll('from').length!==1||args.getAll('to').length!==1)throw Error()
+  args.delete('from');args.delete('to')
+ }
+ let r=all.find(r=>Object.keys(r.params).length===args.size&&Object.entries(r.params).every(([k,v])=>args.get(k)===v))
  if(!r)throw Error()
+ if(hasRange)r=range(r,a,b)
  settings(r);run()
  }catch{status('未取得相符設定。請檢查連線、地區、年份及圖種，或回到可製圖資料重新選擇。',true);$('title').textContent='沒有製圖';$('go').hidden=$('share').hidden=$('details').hidden=true}
 }

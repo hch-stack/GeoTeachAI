@@ -13,3 +13,5 @@
 3. 讀取卡片 charts 網址，以 params 比對 id、year、chart、scale、county、method、metric、place、center、km 等適用欄位。請直接引用 url 完整字串，無完全相符設定請確認需求。routes.json 只有預設組合，全部設定見 [api/charts.json](https://hch-stack.github.io/GeoTeachAI/api/charts.json)。不得把繪圖網址當作已產出的圖。
 
 無法取用時請教師貼入資料卡的「複製給 AI」內容，並分開說明哪些來自使用者貼文、哪些曾親自查證。自備資料不產生分享連結。
+
+4. [可調設定](api/options.json) 允許 RG 區域折線與散布圖額外指定起迄年，限同一筆 meta.years 中兩個遞增年份。year 保留原資料期間。無法分層讀取時可試 [單頁摘要](https://hch-stack.github.io/GeoTeachAI/quick.html)。[區界](api/regions.json)、[WMTS](api/wmts.json) 與[跨來源案例](api/comparison.json) 的使用限制須一併說明。

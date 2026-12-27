@@ -1,4 +1,15 @@
 RG78 墨西哥及其南鄰｜嬰兒死亡與壽命
 https://data.worldbank.org/indicator/SP.DYN.IMRT.IN
 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+墨西哥、瓜地馬拉、貝里斯｜2010–2024，共同有值 15 年 · 每千活產、歲
+https://hch-stack.github.io/GeoTeachAI/samples/RG78.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。嬰兒死亡率：未滿一歲，非百分比。出生時平均餘命：SP.DYN.LE00.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C17 重疊，勿重計。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+貝里斯｜嬰兒死亡率（每千活產） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=BLZ&metric=SP.DYN.IMRT.IN
+貝里斯｜出生時平均餘命（歲） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=BLZ&metric=SP.DYN.LE00.IN
+貝里斯｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=scatter&country=BLZ
+瓜地馬拉｜嬰兒死亡率（每千活產） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=GTM&metric=SP.DYN.IMRT.IN
+https://hch-stack.github.io/GeoTeachAI/api/RG78-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

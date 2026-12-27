@@ -1,4 +1,15 @@
 RG08 臺灣鄰近市場｜東南亞貿易與工業
 https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS
 https://data.worldbank.org/indicator/NV.IND.TOTL.ZS
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+越南、泰國、馬來西亞｜2010–2024，共同有值 15 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG08.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務貿易占GDP：進出口相加，非貿易差額。排除區域合計和缺值。工業含營造業增加值占GDP：包括採礦與營造。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+馬來西亞｜商品服務貿易占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=line&country=MYS&metric=NE.TRD.GNFS.ZS
+馬來西亞｜工業含營造業增加值占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=line&country=MYS&metric=NV.IND.TOTL.ZS
+馬來西亞｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=scatter&country=MYS
+泰國｜商品服務貿易占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG08&year=2010-2024&chart=line&country=THA&metric=NE.TRD.GNFS.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG08-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

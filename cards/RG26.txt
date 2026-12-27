@@ -1,4 +1,15 @@
 RG26 南部非洲｜礦產租和礦石出口
 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
 https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN
+逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+南非、波札那、納米比亞｜2010–2021，共同有值 12 年 · %、%
+https://hch-stack.github.io/GeoTeachAI/samples/RG26.csv
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。礦產租占GDP：經濟租不等於產值或礦藏量。礦石與金屬占商品出口：分母不含服務出口。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+波札那｜礦產租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=NY.GDP.MINR.RT.ZS
+波札那｜礦石與金屬占商品出口（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=TX.VAL.MMTL.ZS.UN
+波札那｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=BWA
+納米比亞｜礦產租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=NAM&metric=NY.GDP.MINR.RT.ZS
+https://hch-stack.github.io/GeoTeachAI/api/RG26-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
