@@ -85,3 +85,14 @@ class Ready(unittest.TestCase):
                     self.assertEqual(q['max_'+unit],[[v[0],v[i]] for v in p['rows'] if Decimal(v[i])==top])
                     self.assertEqual(next(r for r in p['routes'] if r['url']==q['plot_'+unit])['meta']['column'],i)
             if 'subtotals' in q:self.assertEqual(q['subtotals'],read('api/R3901-summary.json')['rows'])
+
+    def test_text_entry(self):
+        entry=Path('ready.txt').read_text()
+        for q in read('api/ready.json')['quick']:
+            self.assertIn(q['packet'],entry)
+            for name,value in q.items():
+                if name.startswith('plot'):
+                    for url in value.values() if isinstance(value,dict) else [value]:
+                        self.assertIn(url,entry)
+            for row in q.get('rows',q.get('subtotals',[])):
+                self.assertIn(' | '.join(map(str,row)),entry)

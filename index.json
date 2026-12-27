@@ -504,6 +504,7 @@
     "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
     "tables": "https://hch-stack.github.io/GeoTeachAI/api/tables.json",
     "brazil_summary": "https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json",
+    "ready_text": "https://hch-stack.github.io/GeoTeachAI/ready.txt",
     "ready": "https://hch-stack.github.io/GeoTeachAI/api/ready.json",
     "crops": "https://hch-stack.github.io/GeoTeachAI/api/crops.json",
     "agriculture": "https://hch-stack.github.io/GeoTeachAI/api/agriculture.json",

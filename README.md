@@ -1,5 +1,7 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
+[純文字製圖入口](https://hch-stack.github.io/GeoTeachAI/ready.txt)
+
 [AI 製圖入口](https://hch-stack.github.io/GeoTeachAI/api/ready.json) · [永久資料規範](https://github.com/hch-stack/GeoTeachAI/blob/main/AI-READY.md) · [Python 程式](https://hch-stack.github.io/GeoTeachAI/geoteach.py)
 
 先讀入口的 topics，再選相符的 packet。查核年期與單位，依 routes 的 number 用 Python 出圖。無法執行時原樣提供對應的 url。

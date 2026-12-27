@@ -188,6 +188,8 @@ import map_packets
 map_packets.publish(D,S,R,site,dump)
 import ready
 ready.publish(D,R,groups,site,dump)
+ready.text_entry(site)
+extra["ready_text"]=site+"ready.txt"
 extra['ready']=site+'api/ready.json'
 import discovery
 featured=discovery.publish(D,groups,site,dump)
