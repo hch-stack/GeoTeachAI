@@ -7,6 +7,7 @@ NOAA 公眾領域資料 · Amante & Eakins (2009) https://doi.org/10.7289/V5C827
 建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/ZE35.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py ZE35 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/ZE35-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE35.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE35.csv
 共 41 筆。第一列核對 0 | -2352.0 | -10.0 | 40.0

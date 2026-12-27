@@ -9,6 +9,7 @@ The World Bank: World Development Indicators: IS.SHP.GOOD.TU Container port traf
 建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C94.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C94 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C94-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C94.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C94.csv
 共 166 筆。第一列核對 荷屬阿魯巴 | ABW | 2015 | 35342.0

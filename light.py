@@ -55,7 +55,8 @@ def first_page(site,packets,groups):
     middle=packets['C49']['boundaries']['districts']['shapes']['臺中市中區']
     lines[:0]=['C49 臺中市中區完整 SVG 路徑，圖面座標非經緯度，內政部村里界合併簡化。其他區見 '+site+'direct/districts.txt',middle[0],
         'R3901 完整 27 筆直讀 '+packets['R3901']['source'][1]+' 首列是欄名。D1C 代碼，D1N 名稱，V 人口。排名排除 53，總計保留。']
-    text[5:5]=lines
+    text[1:1]=['逐列資料、WGS84 經緯度與巴西明細下載 '+site+'direct/access.txt']
+    text[6:6]=lines
     # Keep local aggregates separate from the original town rows.
     p=packets['C08']
     totals=defaultdict(lambda:[0,0])
@@ -134,7 +135,7 @@ def publish(cards,groups,site,dump):
                 url=site+('districts.json' if geo=='districts' else 'geo/'+geo+'.json')
                 body+=['單區小檔索引 '+site+'direct/'+geo+'.txt','另取界線 '+geo+' '+url,b['credit']+' '+b['terms'],b['format']]
             if rows:
-                body.extend(['僅數值 '+site+'api/'+k+'.json','統計表 '+p['csv'],f'共 {len(rows)} 筆。第一列核對 '+' | '.join(rows[0])])
+                body.extend(['每頁最多 40 筆，依 next 讀至末頁 '+site+'direct/rows/'+k+'-1.json','僅數值 '+site+'api/'+k+'.json','統計表 '+p['csv'],f'共 {len(rows)} 筆。第一列核對 '+' | '.join(rows[0])])
             else:
                 body.append('需連線查詢，預期 27 個單位，未取值不得排名。使用 python draw.py R3901 1 或畫圖網址。')
             body.append('第二來源查證 '+site+'review/'+k+'.json')
@@ -157,6 +158,8 @@ def publish(cards,groups,site,dump):
         index.append(dict(topic=label,count=count,url=site+'lite/'+topic+'.txt'))
     import direct32
     direct32.build(site,packets)
+    import access34
+    access34.publish(site,packets)
     first_page(site,packets,groups)
     dump(root/'index.json',index)
     # Split file checks so a single request doesn't need every card's digests.

@@ -7,6 +7,7 @@ C76 農牧業八大類作物種植家數｜各縣市稻作、蔬菜、果樹種�
 建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C76.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C76 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C76-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C76.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C76.csv
 共 22 筆。第一列核對 南投縣 | 2020 | 38833 | 3898 | 10044 | 20585

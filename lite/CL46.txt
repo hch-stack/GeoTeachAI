@@ -9,6 +9,7 @@ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來�
 建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL46.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL46 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL46-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL46.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL46.csv
 共 24 筆。第一列核對 彼得羅利納 | -40.5 | -9.39 | 1 | 27.86 | 2.75

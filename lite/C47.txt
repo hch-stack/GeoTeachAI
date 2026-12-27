@@ -7,6 +7,7 @@ C47 水庫、河川、所在地與功能
 建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C47.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C47 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C47-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C47.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C47.csv
 共 40 筆。第一列核對 新山水庫 | 1 | 基隆河支流大武崙溪支流新山溪 | 公共給水

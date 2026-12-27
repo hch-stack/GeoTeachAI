@@ -1,0 +1,259 @@
+WGS84 經度、緯度。教學簡化界線，非法律界址。環採奇偶填色。
+不丹 Bhutan BTN https://hch-stack.github.io/GeoTeachAI/direct/wgs/ddb756589bbcab.json
+中華人民共和國 China CHN https://hch-stack.github.io/GeoTeachAI/direct/wgs/05a02878fa02f4.json
+中華民國 Taiwan TWN https://hch-stack.github.io/GeoTeachAI/direct/wgs/1f8fa9db430f7f.json
+中非共和國 Central African Rep. CAF https://hch-stack.github.io/GeoTeachAI/direct/wgs/8c02b7937e3af7.json
+丹麥 Denmark DNK https://hch-stack.github.io/GeoTeachAI/direct/wgs/aa2a3470e9fd79.json
+乍得 Chad TCD https://hch-stack.github.io/GeoTeachAI/direct/wgs/8560d6df0f1a43.json
+也門 Yemen YEM https://hch-stack.github.io/GeoTeachAI/direct/wgs/7d511209cc9c31.json
+亞美尼亞 Armenia ARM https://hch-stack.github.io/GeoTeachAI/direct/wgs/3909a7733827b2.json
+以色列 Israel ISR https://hch-stack.github.io/GeoTeachAI/direct/wgs/d2b50bf354f64f.json
+伊拉克 Iraq IRQ https://hch-stack.github.io/GeoTeachAI/direct/wgs/6dd66f3d91472c.json
+伊朗 Iran IRN https://hch-stack.github.io/GeoTeachAI/direct/wgs/e623d4d5b73342.json
+伯利茲 Belize BLZ https://hch-stack.github.io/GeoTeachAI/direct/wgs/0a19dec76b9fc3.json
+佛得角 Cabo Verde CPV https://hch-stack.github.io/GeoTeachAI/direct/wgs/8c3eec91f3f8f0.json
+俄羅斯 Russia RUS https://hch-stack.github.io/GeoTeachAI/direct/wgs/dd6132b54268b7.json
+保加利亞 Bulgaria BGR https://hch-stack.github.io/GeoTeachAI/direct/wgs/3c8f1f797fafc2.json
+克利珀頓島 Clipperton I. CLP https://hch-stack.github.io/GeoTeachAI/direct/wgs/e6e289a5e28105.json
+克羅地亞 Croatia HRV https://hch-stack.github.io/GeoTeachAI/direct/wgs/ad8f1835f5654a.json
+冰島 Iceland ISL https://hch-stack.github.io/GeoTeachAI/direct/wgs/1d4da144d7a020.json
+列支敦士登 Liechtenstein LIE https://hch-stack.github.io/GeoTeachAI/direct/wgs/a0e3d49a4ebff2.json
+利比亞 Libya LBY https://hch-stack.github.io/GeoTeachAI/direct/wgs/0d39d4450ff99f.json
+利比里亞 Liberia LBR https://hch-stack.github.io/GeoTeachAI/direct/wgs/b394099d092a37.json
+剛果共和國 Congo COG https://hch-stack.github.io/GeoTeachAI/direct/wgs/3857ffc6d22521.json
+剛果民主共和國 Dem. Rep. Congo COD https://hch-stack.github.io/GeoTeachAI/direct/wgs/6a9e4a1fa30e2a.json
+加拿大 Canada CAN https://hch-stack.github.io/GeoTeachAI/direct/wgs/759330f281d4c2.json
+加納 Ghana GHA https://hch-stack.github.io/GeoTeachAI/direct/wgs/5bf45c08ab5a04.json
+加蓬 Gabon GAB https://hch-stack.github.io/GeoTeachAI/direct/wgs/6ebaed67411edd.json
+匈牙利 Hungary HUN https://hch-stack.github.io/GeoTeachAI/direct/wgs/c27efdc9c9141c.json
+北塞浦路斯土耳其共和國 N. Cyprus CYN https://hch-stack.github.io/GeoTeachAI/direct/wgs/8d3eac142f08c1.json
+北馬其頓 North Macedonia MKD https://hch-stack.github.io/GeoTeachAI/direct/wgs/74b01bc18843f4.json
+北馬里亞納群島 N. Mariana Is. MNP https://hch-stack.github.io/GeoTeachAI/direct/wgs/4ff7e4288ad326.json
+南喬治亞和南桑威奇群島 S. Geo. and the Is. SGS https://hch-stack.github.io/GeoTeachAI/direct/wgs/0eaa9bcc7fff40.json
+南巴塔哥尼亞冰原 Southern Patagonian Ice Field SPI https://hch-stack.github.io/GeoTeachAI/direct/wgs/36ccb82a726b7d.json
+南極洲 Antarctica ATA https://hch-stack.github.io/GeoTeachAI/direct/wgs/0c896da6d3bfec.json
+南蘇丹 S. Sudan SDS https://hch-stack.github.io/GeoTeachAI/direct/wgs/5527649904f4c9.json
+南非 South Africa ZAF https://hch-stack.github.io/GeoTeachAI/direct/wgs/a1f2a73ccdae3c.json
+博茨瓦納 Botswana BWA https://hch-stack.github.io/GeoTeachAI/direct/wgs/ed9eb94c397fae.json
+卡塔爾 Qatar QAT https://hch-stack.github.io/GeoTeachAI/direct/wgs/6510cdecc931df.json
+印度 India IND https://hch-stack.github.io/GeoTeachAI/direct/wgs/6763eb9e2dbb1e.json
+印度尼西亞 Indonesia IDN https://hch-stack.github.io/GeoTeachAI/direct/wgs/ce11844037f9ed.json
+危地馬拉 Guatemala GTM https://hch-stack.github.io/GeoTeachAI/direct/wgs/61d59edb1138b3.json
+厄瓜多爾 Ecuador ECU https://hch-stack.github.io/GeoTeachAI/direct/wgs/5cbba544cf9c59.json
+厄立特里亞 Eritrea ERI https://hch-stack.github.io/GeoTeachAI/direct/wgs/4e0757e5992549.json
+古巴 Cuba CUB https://hch-stack.github.io/GeoTeachAI/direct/wgs/5d0076b3f12117.json
+吉布提 Djibouti DJI https://hch-stack.github.io/GeoTeachAI/direct/wgs/cec53e98c7bf6a.json
+吉爾吉斯斯坦 Kyrgyzstan KGZ https://hch-stack.github.io/GeoTeachAI/direct/wgs/93cf4ac939a4ed.json
+哈薩克斯坦 Kazakhstan KAZ https://hch-stack.github.io/GeoTeachAI/direct/wgs/237967a1319773.json
+哥倫比亞 Colombia COL https://hch-stack.github.io/GeoTeachAI/direct/wgs/97a619521921b0.json
+哥斯達黎加 Costa Rica CRI https://hch-stack.github.io/GeoTeachAI/direct/wgs/70cdb33b65a7bf.json
+喀麥隆 Cameroon CMR https://hch-stack.github.io/GeoTeachAI/direct/wgs/073dd7ce66d4b3.json
+圖瓦盧 Tuvalu TUV https://hch-stack.github.io/GeoTeachAI/direct/wgs/c75796e8c4a992.json
+土庫曼斯坦 Turkmenistan TKM https://hch-stack.github.io/GeoTeachAI/direct/wgs/e60eb35ceeb2e5.json
+土耳其 Turkey TUR https://hch-stack.github.io/GeoTeachAI/direct/wgs/734edaabde61c0.json
+圭亞那 Guyana GUY https://hch-stack.github.io/GeoTeachAI/direct/wgs/0bb7e50fbd012e.json
+坦桑尼亞 Tanzania TZA https://hch-stack.github.io/GeoTeachAI/direct/wgs/d06e386808147e.json
+埃及 Egypt EGY https://hch-stack.github.io/GeoTeachAI/direct/wgs/58a065fca370fe.json
+埃塞俄比亞 Ethiopia ETH https://hch-stack.github.io/GeoTeachAI/direct/wgs/a19474362949c5.json
+基里巴斯 Kiribati KIR https://hch-stack.github.io/GeoTeachAI/direct/wgs/77c64eb41900c1.json
+塔吉克斯坦 Tajikistan TJK https://hch-stack.github.io/GeoTeachAI/direct/wgs/0c6302db04c8ba.json
+塞內加爾 Senegal SEN https://hch-stack.github.io/GeoTeachAI/direct/wgs/85d860226d47fe.json
+塞拉利昂 Sierra Leone SLE https://hch-stack.github.io/GeoTeachAI/direct/wgs/1d291ee11a68c4.json
+塞拉尼拉淺灘 Serranilla Bank SER https://hch-stack.github.io/GeoTeachAI/direct/wgs/885988418e832c.json
+塞浦路斯 Cyprus CYP https://hch-stack.github.io/GeoTeachAI/direct/wgs/d0fb3a6b8cafa9.json
+塞浦路斯聯合國緩衝區 Cyprus U.N. Buffer Zone CNM https://hch-stack.github.io/GeoTeachAI/direct/wgs/729b70ce66ee70.json
+塞爾維亞 Serbia SRB https://hch-stack.github.io/GeoTeachAI/direct/wgs/4e111f6cec9eea.json
+塞舌爾 Seychelles SYC https://hch-stack.github.io/GeoTeachAI/direct/wgs/5075d3e26ef046.json
+墨西哥 Mexico MEX https://hch-stack.github.io/GeoTeachAI/direct/wgs/c71e29db43856c.json
+多哥 Togo TGO https://hch-stack.github.io/GeoTeachAI/direct/wgs/fee92ca6417a62.json
+多米尼克 Dominica DMA https://hch-stack.github.io/GeoTeachAI/direct/wgs/b884054696d918.json
+多米尼加 Dominican Rep. DOM https://hch-stack.github.io/GeoTeachAI/direct/wgs/ab8ab01aa28212.json
+大韓民國 South Korea KOR https://hch-stack.github.io/GeoTeachAI/direct/wgs/19b2ad465032c7.json
+奧地利 Austria AUT https://hch-stack.github.io/GeoTeachAI/direct/wgs/0592d4a763418e.json
+奧蘭 Åland ALD https://hch-stack.github.io/GeoTeachAI/direct/wgs/4fb968dd15083f.json
+委內瑞拉 Venezuela VEN https://hch-stack.github.io/GeoTeachAI/direct/wgs/dd214b73a254ea.json
+威克島 Spratly Is. PGA https://hch-stack.github.io/GeoTeachAI/direct/wgs/e7bc517035d861.json
+孟加拉國 Bangladesh BGD https://hch-stack.github.io/GeoTeachAI/direct/wgs/c864669da8e1b4.json
+安哥拉 Angola AGO https://hch-stack.github.io/GeoTeachAI/direct/wgs/6454d2c5f8de22.json
+安圭拉 Anguilla AIA https://hch-stack.github.io/GeoTeachAI/direct/wgs/463663efff98e8.json
+安提瓜和巴布達 Antigua and Barb. ATG https://hch-stack.github.io/GeoTeachAI/direct/wgs/dbc3ae6921bbae.json
+安道爾 Andorra AND https://hch-stack.github.io/GeoTeachAI/direct/wgs/833b8871b44543.json
+密克羅尼西亞聯邦 Micronesia FSM https://hch-stack.github.io/GeoTeachAI/direct/wgs/6dc035e1b51611.json
+尼加拉瓜 Nicaragua NIC https://hch-stack.github.io/GeoTeachAI/direct/wgs/47e1cc39bccde8.json
+尼日利亞 Nigeria NGA https://hch-stack.github.io/GeoTeachAI/direct/wgs/77c6e7ed6c0bbc.json
+尼日爾 Niger NER https://hch-stack.github.io/GeoTeachAI/direct/wgs/89863e54fa4768.json
+尼泊爾 Nepal NPL https://hch-stack.github.io/GeoTeachAI/direct/wgs/031031d7ee1b49.json
+岡比亞 Gambia GMB https://hch-stack.github.io/GeoTeachAI/direct/wgs/0cfb84d8933b0b.json
+巴勒斯坦 Palestine PSX https://hch-stack.github.io/GeoTeachAI/direct/wgs/22f9e4f75fa1e9.json
+巴哈馬 Bahamas BHS https://hch-stack.github.io/GeoTeachAI/direct/wgs/36add5ad88136b.json
+巴基斯坦 Pakistan PAK https://hch-stack.github.io/GeoTeachAI/direct/wgs/e60d2e046ec424.json
+巴巴多斯 Barbados BRB https://hch-stack.github.io/GeoTeachAI/direct/wgs/283e90539c117d.json
+巴布亞新幾內亞 Papua New Guinea PNG https://hch-stack.github.io/GeoTeachAI/direct/wgs/708f0697dee66d.json
+巴拉圭 Paraguay PRY https://hch-stack.github.io/GeoTeachAI/direct/wgs/1733211b6b881a.json
+巴拿馬 Panama PAN https://hch-stack.github.io/GeoTeachAI/direct/wgs/fe044defcf8f21.json
+巴林 Bahrain BHR https://hch-stack.github.io/GeoTeachAI/direct/wgs/8a879624170431.json
+巴西 Brazil BRA https://hch-stack.github.io/GeoTeachAI/direct/wgs/c5aa27c3ec88c6.json
+巴西島 Brazilian I. BRI https://hch-stack.github.io/GeoTeachAI/direct/wgs/5e14f2d59194b8.json
+巴霍努埃沃淺灘 Bajo Nuevo Bank BJN https://hch-stack.github.io/GeoTeachAI/direct/wgs/26ee818a4e2fc2.json
+布基納法索 Burkina Faso BFA https://hch-stack.github.io/GeoTeachAI/direct/wgs/cb36cdba3690b1.json
+布隆迪 Burundi BDI https://hch-stack.github.io/GeoTeachAI/direct/wgs/6b948bdbf0f451.json
+希臘 Greece GRC https://hch-stack.github.io/GeoTeachAI/direct/wgs/dd713cd5b1a9a0.json
+帕勞 Palau PLW https://hch-stack.github.io/GeoTeachAI/direct/wgs/1fa7c769eea025.json
+幾內亞 Guinea GIN https://hch-stack.github.io/GeoTeachAI/direct/wgs/5e56f26758654c.json
+幾內亞比紹 Guinea-Bissau GNB https://hch-stack.github.io/GeoTeachAI/direct/wgs/6378fb1918f982.json
+庫克群島 Cook Is. COK https://hch-stack.github.io/GeoTeachAI/direct/wgs/49dfe26409a925.json
+庫拉索 Curaçao CUW https://hch-stack.github.io/GeoTeachAI/direct/wgs/74de7ae247fc3f.json
+德國 Germany DEU https://hch-stack.github.io/GeoTeachAI/direct/wgs/a337adbe9dcaec.json
+意大利 Italy ITA https://hch-stack.github.io/GeoTeachAI/direct/wgs/bad580f0635aca.json
+愛沙尼亞 Estonia EST https://hch-stack.github.io/GeoTeachAI/direct/wgs/01e92b35c00e46.json
+愛爾蘭 Ireland IRL https://hch-stack.github.io/GeoTeachAI/direct/wgs/bc20781ffc15ea.json
+所羅門群島 Solomon Is. SLB https://hch-stack.github.io/GeoTeachAI/direct/wgs/6c9ac88811b991.json
+拉脫維亞 Latvia LVA https://hch-stack.github.io/GeoTeachAI/direct/wgs/4e3a12c9bd8f26.json
+拜科努爾 Baikonur KAB https://hch-stack.github.io/GeoTeachAI/direct/wgs/ed9c4f61a43a6e.json
+挪威 Norway NOR https://hch-stack.github.io/GeoTeachAI/direct/wgs/85bb14aa2903df.json
+捷克 Czechia CZE https://hch-stack.github.io/GeoTeachAI/direct/wgs/d44b9f15fa4301.json
+摩洛哥 Morocco MAR https://hch-stack.github.io/GeoTeachAI/direct/wgs/8dfca67431fd86.json
+摩爾多瓦 Moldova MDA https://hch-stack.github.io/GeoTeachAI/direct/wgs/7501638e59636a.json
+摩納哥 Monaco MCO https://hch-stack.github.io/GeoTeachAI/direct/wgs/0320701e4c6c7c.json
+敘利亞 Syria SYR https://hch-stack.github.io/GeoTeachAI/direct/wgs/ff34f4d9fee2ee.json
+文萊 Brunei BRN https://hch-stack.github.io/GeoTeachAI/direct/wgs/6d7f3f4bc8ea43.json
+斐濟 Fiji FJI https://hch-stack.github.io/GeoTeachAI/direct/wgs/d5496ed4f17f6e.json
+斯威士蘭 eSwatini SWZ https://hch-stack.github.io/GeoTeachAI/direct/wgs/17325f9cfff0a3.json
+斯洛伐克 Slovakia SVK https://hch-stack.github.io/GeoTeachAI/direct/wgs/2cb67c896c3300.json
+斯洛文尼亞 Slovenia SVN https://hch-stack.github.io/GeoTeachAI/direct/wgs/6670733d715db6.json
+斯里蘭卡 Sri Lanka LKA https://hch-stack.github.io/GeoTeachAI/direct/wgs/672fccf7aaf552.json
+新加坡 Singapore SGP https://hch-stack.github.io/GeoTeachAI/direct/wgs/fd47932030f583.json
+新喀里多尼亞 New Caledonia NCL https://hch-stack.github.io/GeoTeachAI/direct/wgs/1501be9c091ce4.json
+新西蘭 New Zealand NZL https://hch-stack.github.io/GeoTeachAI/direct/wgs/d1773f6b70a461.json
+日本 Japan JPN https://hch-stack.github.io/GeoTeachAI/direct/wgs/84b4c809794a6b.json
+智利 Chile CHL https://hch-stack.github.io/GeoTeachAI/direct/wgs/de9ad01d5056d3.json
+朝鮮民主主義人民共和國 North Korea PRK https://hch-stack.github.io/GeoTeachAI/direct/wgs/a543fa79343ade.json
+東帝汶 Timor-Leste TLS https://hch-stack.github.io/GeoTeachAI/direct/wgs/67b7ead49002c0.json
+柬埔寨 Cambodia KHM https://hch-stack.github.io/GeoTeachAI/direct/wgs/759bcffd736cf8.json
+根西 Guernsey GGY https://hch-stack.github.io/GeoTeachAI/direct/wgs/6b37b1a4fc9ee6.json
+格林納達 Grenada GRD https://hch-stack.github.io/GeoTeachAI/direct/wgs/0ce6c2debd2474.json
+格陵蘭 Greenland GRL https://hch-stack.github.io/GeoTeachAI/direct/wgs/230f794169efa7.json
+格魯吉亞 Georgia GEO https://hch-stack.github.io/GeoTeachAI/direct/wgs/dddfa61464b75c.json
+梵蒂岡 Vatican VAT https://hch-stack.github.io/GeoTeachAI/direct/wgs/7b48a59d58de93.json
+比利時 Belgium BEL https://hch-stack.github.io/GeoTeachAI/direct/wgs/df7b816ea22868.json
+比爾泰維勒 Bir Tawil BRT https://hch-stack.github.io/GeoTeachAI/direct/wgs/ce670c09e73a06.json
+毛里塔尼亞 Mauritania MRT https://hch-stack.github.io/GeoTeachAI/direct/wgs/5c41b50c848d19.json
+毛里求斯 Mauritius MUS https://hch-stack.github.io/GeoTeachAI/direct/wgs/dffbee7f7fde76.json
+沙特阿拉伯 Saudi Arabia SAU https://hch-stack.github.io/GeoTeachAI/direct/wgs/7df59603953a9a.json
+法國 France FRA https://hch-stack.github.io/GeoTeachAI/direct/wgs/eb327fbc40c163.json
+法屬南部和南極領地 Fr. S. Antarctic Lands ATF https://hch-stack.github.io/GeoTeachAI/direct/wgs/de7006bc0b0377.json
+法屬波利尼西亞 Fr. Polynesia PYF https://hch-stack.github.io/GeoTeachAI/direct/wgs/99a8c9623b636d.json
+法屬聖馬丁 St-Martin MAF https://hch-stack.github.io/GeoTeachAI/direct/wgs/2c3a7c2cc9e113.json
+法羅群島 Faeroe Is. FRO https://hch-stack.github.io/GeoTeachAI/direct/wgs/acc940d34ebdf6.json
+波多黎各 Puerto Rico PRI https://hch-stack.github.io/GeoTeachAI/direct/wgs/1570e618e80f95.json
+波斯尼亞和黑塞哥維那 Bosnia and Herz. BIH https://hch-stack.github.io/GeoTeachAI/direct/wgs/a311bcd9cd5eaf.json
+波蘭 Poland POL https://hch-stack.github.io/GeoTeachAI/direct/wgs/9e74509ff6006d.json
+泰國 Thailand THA https://hch-stack.github.io/GeoTeachAI/direct/wgs/093b4247a5f8af.json
+津巴布韋 Zimbabwe ZWE https://hch-stack.github.io/GeoTeachAI/direct/wgs/e4b3d280e1be1c.json
+洪都拉斯 Honduras HND https://hch-stack.github.io/GeoTeachAI/direct/wgs/9d928416269376.json
+海地 Haiti HTI https://hch-stack.github.io/GeoTeachAI/direct/wgs/1988eec82327d0.json
+湯加 Tonga TON https://hch-stack.github.io/GeoTeachAI/direct/wgs/fea39d88ef6146.json
+澤凱利亞軍營 Dhekelia ESB https://hch-stack.github.io/GeoTeachAI/direct/wgs/25bfb62b771c0a.json
+澤西 Jersey JEY https://hch-stack.github.io/GeoTeachAI/direct/wgs/414cd4f20e02cb.json
+澳大利亞 Australia AUS https://hch-stack.github.io/GeoTeachAI/direct/wgs/3a7d956a68265e.json
+澳屬印度洋領地 Indian Ocean Ter. IOA https://hch-stack.github.io/GeoTeachAI/direct/wgs/38c18b5495d358.json
+澳門 Macao MAC https://hch-stack.github.io/GeoTeachAI/direct/wgs/11248e5e5e563d.json
+烏克蘭 Ukraine UKR https://hch-stack.github.io/GeoTeachAI/direct/wgs/4ee49c29f14894.json
+烏干達 Uganda UGA https://hch-stack.github.io/GeoTeachAI/direct/wgs/c8379003f23c10.json
+烏拉圭 Uruguay URY https://hch-stack.github.io/GeoTeachAI/direct/wgs/c6cdc75632f99f.json
+烏茲別克斯坦 Uzbekistan UZB https://hch-stack.github.io/GeoTeachAI/direct/wgs/1d6cc71f8de1ff.json
+牙買加 Jamaica JAM https://hch-stack.github.io/GeoTeachAI/direct/wgs/5e4bf4d24be196.json
+特克斯和凱科斯群島 Turks and Caicos Is. TCA https://hch-stack.github.io/GeoTeachAI/direct/wgs/5711f802479c59.json
+特立尼達和多巴哥 Trinidad and Tobago TTO https://hch-stack.github.io/GeoTeachAI/direct/wgs/551859319001d7.json
+玻利維亞 Bolivia BOL https://hch-stack.github.io/GeoTeachAI/direct/wgs/9da91bb2bb7aee.json
+珊瑚海群島 Coral Sea Is. CSI https://hch-stack.github.io/GeoTeachAI/direct/wgs/385ef00dfa4563.json
+瑙魯 Nauru NRU https://hch-stack.github.io/GeoTeachAI/direct/wgs/a8ce00f51de47f.json
+瑞典 Sweden SWE https://hch-stack.github.io/GeoTeachAI/direct/wgs/74d0424f219619.json
+瑞士 Switzerland CHE https://hch-stack.github.io/GeoTeachAI/direct/wgs/c6e070c4538817.json
+瓦利斯和富圖納 Wallis and Futuna Is. WLF https://hch-stack.github.io/GeoTeachAI/direct/wgs/4ee00786f2ca37.json
+瓦努阿圖 Vanuatu VUT https://hch-stack.github.io/GeoTeachAI/direct/wgs/a47f482eef4981.json
+白俄羅斯 Belarus BLR https://hch-stack.github.io/GeoTeachAI/direct/wgs/c5a30dc2864e3a.json
+百慕大 Bermuda BMU https://hch-stack.github.io/GeoTeachAI/direct/wgs/8119a892f44404.json
+皮特凱恩群島 Pitcairn Is. PCN https://hch-stack.github.io/GeoTeachAI/direct/wgs/84f617b5eaaff7.json
+盧旺達 Rwanda RWA https://hch-stack.github.io/GeoTeachAI/direct/wgs/c373fe296bc591.json
+盧森堡 Luxembourg LUX https://hch-stack.github.io/GeoTeachAI/direct/wgs/9297e14f403726.json
+直布羅陀 Gibraltar GIB https://hch-stack.github.io/GeoTeachAI/direct/wgs/6f2668c1a8a853.json
+福克蘭群島 Falkland Is. FLK https://hch-stack.github.io/GeoTeachAI/direct/wgs/10030ccdde284f.json
+科威特 Kuwait KWT https://hch-stack.github.io/GeoTeachAI/direct/wgs/030ac7edf0157f.json
+科摩羅 Comoros COM https://hch-stack.github.io/GeoTeachAI/direct/wgs/702000c8ea1360.json
+科特迪瓦 Côte d'Ivoire CIV https://hch-stack.github.io/GeoTeachAI/direct/wgs/3af23808ed5bdf.json
+科索沃 Kosovo KOS https://hch-stack.github.io/GeoTeachAI/direct/wgs/5ac1d7b71e2961.json
+秘魯 Peru PER https://hch-stack.github.io/GeoTeachAI/direct/wgs/150354f8262162.json
+突尼斯 Tunisia TUN https://hch-stack.github.io/GeoTeachAI/direct/wgs/26ad8ed378a7c0.json
+立陶宛 Lithuania LTU https://hch-stack.github.io/GeoTeachAI/direct/wgs/c2d964077760cf.json
+約旦 Jordan JOR https://hch-stack.github.io/GeoTeachAI/direct/wgs/87dc0c193c9204.json
+納米比亞 Namibia NAM https://hch-stack.github.io/GeoTeachAI/direct/wgs/79bc41bd65636d.json
+紐埃 Niue NIU https://hch-stack.github.io/GeoTeachAI/direct/wgs/a7558b1c507ac9.json
+索馬里 Somalia SOM https://hch-stack.github.io/GeoTeachAI/direct/wgs/53ade8f22a1fdf.json
+索馬里蘭 Somaliland SOL https://hch-stack.github.io/GeoTeachAI/direct/wgs/3b57eed0071d5a.json
+緬甸 Myanmar MMR https://hch-stack.github.io/GeoTeachAI/direct/wgs/aa8f69479af3e7.json
+羅馬尼亞 Romania ROU https://hch-stack.github.io/GeoTeachAI/direct/wgs/8c8b1b17071ced.json
+美國 United States of America USA https://hch-stack.github.io/GeoTeachAI/direct/wgs/d165429c1cd9db.json
+美國本土外小島嶼 U.S. Minor Outlying Is. UMI https://hch-stack.github.io/GeoTeachAI/direct/wgs/efc221476669cc.json
+美屬維爾京群島 U.S. Virgin Is. VIR https://hch-stack.github.io/GeoTeachAI/direct/wgs/6a900a02e67f31.json
+美屬薩摩亞 American Samoa ASM https://hch-stack.github.io/GeoTeachAI/direct/wgs/c0a295489ec93a.json
+老撾 Laos LAO https://hch-stack.github.io/GeoTeachAI/direct/wgs/eb1613f005d25e.json
+聖基茨和尼維斯 St. Kitts and Nevis KNA https://hch-stack.github.io/GeoTeachAI/direct/wgs/25bbdc1f63aae7.json
+聖多美和普林西比 São Tomé and Principe STP https://hch-stack.github.io/GeoTeachAI/direct/wgs/bb817c45b7011e.json
+聖巴泰勒米 St-Barthélemy BLM https://hch-stack.github.io/GeoTeachAI/direct/wgs/445656787d9aa9.json
+聖文森特和格林納丁斯 St. Vin. and Gren. VCT https://hch-stack.github.io/GeoTeachAI/direct/wgs/76a9a65c6fe878.json
+聖皮埃爾和密克隆 St. Pierre and Miquelon SPM https://hch-stack.github.io/GeoTeachAI/direct/wgs/92cd486c1bd93d.json
+聖盧西亞 Saint Lucia LCA https://hch-stack.github.io/GeoTeachAI/direct/wgs/11bacba63d794e.json
+聖赫勒拿 Saint Helena SHN https://hch-stack.github.io/GeoTeachAI/direct/wgs/5b0b50732b9b68.json
+聖馬力諾 San Marino SMR https://hch-stack.github.io/GeoTeachAI/direct/wgs/7dec3c2ee0fa0d.json
+肯尼亞 Kenya KEN https://hch-stack.github.io/GeoTeachAI/direct/wgs/da377190d9c5f8.json
+芬蘭 Finland FIN https://hch-stack.github.io/GeoTeachAI/direct/wgs/bed3f4add88512.json
+英國 United Kingdom GBR https://hch-stack.github.io/GeoTeachAI/direct/wgs/77a00fbc24c5cf.json
+英屬印度洋領地 Br. Indian Ocean Ter. IOT https://hch-stack.github.io/GeoTeachAI/direct/wgs/cd1a9afcef0f5a.json
+英屬維爾京群島 British Virgin Is. VGB https://hch-stack.github.io/GeoTeachAI/direct/wgs/e372e60cdf0a2f.json
+荷屬聖馬丁 Sint Maarten SXM https://hch-stack.github.io/GeoTeachAI/direct/wgs/720ad116d688b7.json
+荷蘭 Netherlands NLD https://hch-stack.github.io/GeoTeachAI/direct/wgs/d8502fe1262cd7.json
+莫桑比克 Mozambique MOZ https://hch-stack.github.io/GeoTeachAI/direct/wgs/ed15d75273433b.json
+菲律賓 Philippines PHL https://hch-stack.github.io/GeoTeachAI/direct/wgs/56846e7846d9c6.json
+萊索托 Lesotho LSO https://hch-stack.github.io/GeoTeachAI/direct/wgs/5aadc92656fdbb.json
+葡萄牙 Portugal PRT https://hch-stack.github.io/GeoTeachAI/direct/wgs/9942270438cf9a.json
+蒙古國 Mongolia MNG https://hch-stack.github.io/GeoTeachAI/direct/wgs/b64e894bd08ad4.json
+蒙特塞拉特 Montserrat MSR https://hch-stack.github.io/GeoTeachAI/direct/wgs/c320a43cf2318d.json
+薩摩亞 Samoa WSM https://hch-stack.github.io/GeoTeachAI/direct/wgs/5dd42ba51d34fe.json
+薩爾瓦多 El Salvador SLV https://hch-stack.github.io/GeoTeachAI/direct/wgs/77037214d94be6.json
+蘇丹 Sudan SDN https://hch-stack.github.io/GeoTeachAI/direct/wgs/0c52451c77307f.json
+蘇里南 Suriname SUR https://hch-stack.github.io/GeoTeachAI/direct/wgs/c97e73b0f3953d.json
+西撒哈拉 W. Sahara SAH https://hch-stack.github.io/GeoTeachAI/direct/wgs/8acf3d81fd97c1.json
+西班牙 Spain ESP https://hch-stack.github.io/GeoTeachAI/direct/wgs/00ce24552704ad.json
+諾福克島 Norfolk Island NFK https://hch-stack.github.io/GeoTeachAI/direct/wgs/01c9eb0892a31d.json
+貝寧 Benin BEN https://hch-stack.github.io/GeoTeachAI/direct/wgs/95c8ff099ab80b.json
+贊比亞 Zambia ZMB https://hch-stack.github.io/GeoTeachAI/direct/wgs/f43d890e695ce5.json
+赤道幾內亞 Eq. Guinea GNQ https://hch-stack.github.io/GeoTeachAI/direct/wgs/2281d8a537e164.json
+赫德島和麥克唐納群島 Heard I. and McDonald Is. HMD https://hch-stack.github.io/GeoTeachAI/direct/wgs/30446a1668558a.json
+越南 Vietnam VNM https://hch-stack.github.io/GeoTeachAI/direct/wgs/f44fa168f53ac3.json
+錫亞琴冰川 Siachen Glacier KAS https://hch-stack.github.io/GeoTeachAI/direct/wgs/21a15b1d49a98c.json
+開曼群島 Cayman Is. CYM https://hch-stack.github.io/GeoTeachAI/direct/wgs/369e88074f386f.json
+關塔那摩灣海軍基地 USNB Guantanamo Bay USG https://hch-stack.github.io/GeoTeachAI/direct/wgs/20d9fc7cb1203c.json
+關島 Guam GUM https://hch-stack.github.io/GeoTeachAI/direct/wgs/fc17afb4aeee0f.json
+阿什莫爾和卡捷群島 Ashmore and Cartier Is. ATC https://hch-stack.github.io/GeoTeachAI/direct/wgs/f5678eb4f736ed.json
+阿克羅蒂裡主權基地區 Akrotiri WSB https://hch-stack.github.io/GeoTeachAI/direct/wgs/970283202fd7c4.json
+阿塞拜疆 Azerbaijan AZE https://hch-stack.github.io/GeoTeachAI/direct/wgs/d92c3803b702d2.json
+阿富汗 Afghanistan AFG https://hch-stack.github.io/GeoTeachAI/direct/wgs/f3c85849160e3a.json
+阿拉伯聯合酋長國 United Arab Emirates ARE https://hch-stack.github.io/GeoTeachAI/direct/wgs/4aa791b839851a.json
+阿曼 Oman OMN https://hch-stack.github.io/GeoTeachAI/direct/wgs/784829795d3f68.json
+阿根廷 Argentina ARG https://hch-stack.github.io/GeoTeachAI/direct/wgs/6a81c52c855ee1.json
+阿爾及利亞 Algeria DZA https://hch-stack.github.io/GeoTeachAI/direct/wgs/2b72c7721ce54e.json
+阿爾巴尼亞 Albania ALB https://hch-stack.github.io/GeoTeachAI/direct/wgs/5aa83fd6315bc3.json
+阿魯巴 Aruba ABW https://hch-stack.github.io/GeoTeachAI/direct/wgs/c15143394c2310.json
+香港 Hong Kong HKG https://hch-stack.github.io/GeoTeachAI/direct/wgs/d35b7baf0f6699.json
+馬來西亞 Malaysia MYS https://hch-stack.github.io/GeoTeachAI/direct/wgs/e6125983bec187.json
+馬恩島 Isle of Man IMN https://hch-stack.github.io/GeoTeachAI/direct/wgs/8f349a76bfa727.json
+馬拉維 Malawi MWI https://hch-stack.github.io/GeoTeachAI/direct/wgs/99096e2d2a9cb4.json
+馬爾代夫 Maldives MDV https://hch-stack.github.io/GeoTeachAI/direct/wgs/a96873a6d624e7.json
+馬紹爾群島 Marshall Is. MHL https://hch-stack.github.io/GeoTeachAI/direct/wgs/5282a4058c2bdc.json
+馬耳他 Malta MLT https://hch-stack.github.io/GeoTeachAI/direct/wgs/9297e46e7e58c9.json
+馬裡 Mali MLI https://hch-stack.github.io/GeoTeachAI/direct/wgs/b69c25530ea79c.json
+馬達加斯加 Madagascar MDG https://hch-stack.github.io/GeoTeachAI/direct/wgs/03f8352e8fe115.json
+黃巖島 Scarborough Reef SCR https://hch-stack.github.io/GeoTeachAI/direct/wgs/7e6778ad464877.json
+黎巴嫩 Lebanon LBN https://hch-stack.github.io/GeoTeachAI/direct/wgs/9f3219930b8b50.json
+黑山 Montenegro MNE https://hch-stack.github.io/GeoTeachAI/direct/wgs/84161e3c9dcb58.json

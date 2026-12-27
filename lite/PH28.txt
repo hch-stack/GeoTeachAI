@@ -7,6 +7,7 @@ Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-ear
 建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH28.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH28 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH28-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH28.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH28.csv
 共 3 筆。第一列核對 納米布沙漠 | NAMIB DESERT | 248 | 11.722 | 17.202 | -26.999 | -12.547

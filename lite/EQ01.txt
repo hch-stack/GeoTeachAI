@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
 Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 [代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/EQ01-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/EQ01.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/EQ01.csv
 共 7 筆。第一列核對 us7000u7bn | 2026-12-19T21:36:22.332000+00:00 | 34 km ESE of Erciş, Turkey | 43.7259 | 38.91 | 10 | 5.8 | https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn

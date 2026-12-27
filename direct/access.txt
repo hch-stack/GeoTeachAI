@@ -1,0 +1,11 @@
+GeoTeachAI｜逐列讀取與經緯度界線
+先按主題找卡號 https://hch-stack.github.io/GeoTeachAI/lite/index.json
+有站內資料的卡，將 C49 換成卡號，從 https://hch-stack.github.io/GeoTeachAI/direct/rows/C49-1.json 開始。每頁最多 40 列，核對欄位、期間、來源、限制。逐頁沿 next 到 null，列號必須連續且末列等於 count，才可說已讀完整表。不足時交代已讀頁與列號，不補零。完整分頁索引 https://hch-stack.github.io/GeoTeachAI/direct/pages.json
+巴西 R3901 只連線。AI 讀不到時請教師開 https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar ，核對成功後下載 27 筆資料交給 AI。排除聯邦區 53 只適用於州排名。
+WGS84 查地名後取單區檔。每點順序為經度、緯度。rings 是環陣列，採奇偶填色，不是 GeoJSON Polygon 的單一外環。跨日界線應分段處理。非官方精密界址，勿直接用經緯度算面積。
+縣市及臺灣 https://hch-stack.github.io/GeoTeachAI/direct/county-wgs.txt
+鄉鎮市區 https://hch-stack.github.io/GeoTeachAI/direct/town-wgs.txt
+世界國家及地區 https://hch-stack.github.io/GeoTeachAI/direct/adm0-wgs.txt
+全名與雜湊 https://hch-stack.github.io/GeoTeachAI/direct/wgs.json
+臺中市中區 https://hch-stack.github.io/GeoTeachAI/direct/wgs/fdc3004419e7fe.json
+若需複製本站圖面座標請改讀 https://hch-stack.github.io/GeoTeachAI/direct/start.txt 。兩套界線比例尺及名稱可能不同，不可照列序合併。

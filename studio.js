@@ -28,6 +28,14 @@ function showRows(rows){
  const box=document.createElement('details'),title=document.createElement('summary'),el=document.createElement('table')
  title.textContent='查看數值（'+rows.length+' 筆）'
  for(const row of rows){const tr=el.insertRow();for(const x of row)tr.insertCell().textContent=x}
+ if(id==='R3901'&&rows.length===27){
+  const a=document.createElement('a')
+  a.textContent='下載 27 筆人口資料給 AI（JSON）'
+  a.download='IBGE-4714-2022.json'
+  const data={source:'IBGE SIDRA 4714 / 93',url:$('sidra').href,year:2022,fields:['聯邦單位代碼','名稱','常住人口（人）'],note:'總計保留聯邦區，州排名排除 53。',rows}
+  a.href='data:application/json;charset=utf-8,'+encodeURIComponent(JSON.stringify(data))
+  $('values').append(a)
+ }
  box.className='table';box.append(title,el);$('values').append(box)
 }
 async function run(){
