@@ -59,8 +59,19 @@ el('coords').onsubmit=e=>run(e,el('pointout'),el('raw'),async p=>{
  const x=+el('lon').value,y=+el('lat').value,k=el('layer').value
  if(!(x>=-180&&x<180&&Math.abs(y)<90))throw Error('座標超出範圍')
  const output=[],raw={}
- for(const item of ['soil','rock']){
-  if(k!==item&&k!=='both')continue
+ for(const item of ['soil','rock','cover']){
+  if(k!=='all'&&k!==item&&!(k==='both'&&item!=='cover'))continue
+  if(item==='cover'){
+   try{
+    p.globals.set('xy',JSON.stringify([x,y]))
+    const url=p.runPython('compare32.cover_url(*json.loads(xy))')
+    const body=JSON.parse(await read(url))
+    p.globals.set('coverBody',JSON.stringify([x,y,url,body]))
+    raw.cover=JSON.parse(p.runPython('json.dumps(compare32.cover_result(*json.loads(coverBody)))'))
+    output.push('2021 年土地覆蓋　'+raw.cover.label+'（代碼 '+raw.cover.code+'）')
+   }catch(err){output.push('土地覆蓋無法確認　'+String(err).trim().split('\n').pop())}
+   continue
+  }
   const soil=item==='soil'
   const url=soil?'https://rest.isric.org/soilgrids/v2.0/properties/query?lon='+x+'&lat='+y+'&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean':'https://macrostrat.org/api/v2/geologic_units/map?lat='+y+'&lng='+x
   try{

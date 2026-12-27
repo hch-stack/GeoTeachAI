@@ -29,3 +29,20 @@ def compare(a,b,k,m=0):
             if all(None not in v for v in vals):series[s['id']]=[round(sum(v),3) for v in vals]
         rows.append(dict(region=name,values=[round(statistics.mean(v[i] for v in series.values()),2) if series else None for i in range(len(years))],used=len(series),total=len(sites),stations=series))
     return dict(rows=rows,years=years,method=(str(m)+' 月 '+d['fields'][j] if m else '年雨量 mm（2025 年 9 月大批旗標待查，全年暫不比較）')+'。各縣市所列年份同一批資料齊全站等權平均，非面積平均。無合格站則無值。'+d['limits'],source=d['source'],official=d['official'])
+
+def cover_url(x,y):
+    import math
+    if not (-180<=x<180 and -90<y<90):raise ValueError('座標超出範圍')
+    w,s=math.floor(x/3)*3,math.floor(y/3)*3
+    tile=f'{"N" if s>=0 else "S"}{abs(s):02}{"E" if w>=0 else "W"}{abs(w):03}'
+    return (f'https://planetarycomputer.microsoft.com/api/data/v1/item/point/{x},{y}'
+            f'?collection=esa-worldcover&item=ESA_WorldCover_10m_2021_v200_{tile}&assets=map')
+
+def cover_result(x,y,url,doc):
+    vals=doc.get('values')
+    if (url!=cover_url(x,y) or doc.get('coordinates')!=[x,y] or doc.get('band_names')!=['map_b1']
+        or not isinstance(vals,list) or len(vals)!=1 or type(vals[0]) not in (int,float)
+        or vals[0] not in (10,20,30,40,50,60,70,80,90,95,100)):
+        raise ValueError('土地覆蓋缺值或位置、分類不符')
+    meta=analyze.INDEX['cover']
+    return dict(code=int(vals[0]),label=meta['classes'][str(int(vals[0]))],source=url,credit=meta['credit'],period=meta['period'])

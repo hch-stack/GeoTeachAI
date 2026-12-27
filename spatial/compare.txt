@@ -5,4 +5,4 @@ https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?left=臺中市&right
 https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?left=JPN&right=IDN&kind=quakes
 同層級範圍內 2020–2024 規模 6 以上震央數，非災害風險。
 https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?lon=120.6&lat=23.6&layer=both#point
-WGS84 經緯度；layer=soil、rock 或 both。按需查 ISRIC 和 Macrostrat，查無資料即停該層，不用最近樣點代替。土地覆蓋須解壓 bundle.zip，安裝 GDAL，執行 python world.py 120.6 23.6 --out new_result。依需求改座標。
+WGS84 經緯度；layer=soil、rock 或 both。按需查 ISRIC 和 Macrostrat，查無資料即停該層，不用最近樣點代替。layer=cover 查 2021 ESA WorldCover 單一像元，layer=all 三層一起查。不能用單一像元估計整區面積。繪製周邊土地覆蓋須解壓 bundle.zip，安裝 GDAL，執行 python world.py 120.6 23.6 --out new_result。依需求改座標。
