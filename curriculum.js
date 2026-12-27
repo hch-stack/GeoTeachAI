@@ -2,7 +2,7 @@ const el = id => document.getElementById(id)
 const stage = el('stage'), theme = el('theme'), keyword = el('keyword'), downloadable = el('downloadable')
 const normalize = s => s.normalize('NFKC').replaceAll('台','臺').toLowerCase().replace(/[\s-]/g,'')
 const lessons = Array.from(document.querySelectorAll('.lesson'),node=>({
-  node, text:normalize(node.querySelector('summary').textContent+' '+node.querySelector('.task').textContent+' '+(node.querySelector('ul')?.textContent||''))
+  node, text:normalize(node.querySelector('summary').textContent+' '+node.querySelector('.task').textContent+' '+(node.querySelector('.practice')?.textContent||'')+' '+(node.querySelector('ul')?.textContent||''))
 }))
 function themes(){
   const topics = new Set(lessons.filter(({node})=>!stage.value||node.dataset.stage===stage.value).map(({node})=>node.dataset.theme))
