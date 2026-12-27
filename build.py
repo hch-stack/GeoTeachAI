@@ -186,7 +186,7 @@ urls=[]
 def page(path,title,body,desc='查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。'):
  depth='../' if '/' in path else ''
  urls.append(site+('' if path=='index.html' else path))
- P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="author" content="HgeoH"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}curriculum.html">依課綱找</a><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a><a href="{depth}teacher.html">教師使用說明</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　作者 HgeoH　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="{depth}participate.html?type=suggest">推薦資料</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="author" content="HgeoH"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}curriculum.html">依課綱找</a><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a><a href="{depth}handoff.html">交給我的 AI</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　作者 HgeoH　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="{depth}participate.html?type=suggest">推薦資料</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
 def badge(k):
  return {'csv':'可下載 · 可畫圖','live':'連線畫圖','source':'來源連結'}[D[k]['access']]
 def listing(keys,prefix=''):
@@ -262,7 +262,6 @@ for k,i in D.items():
   body+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
   desc=title+' · '+i['period']+' · '+i['unit']+' · CSV 與 Python 製圖'
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
-page('teacher.html','教師使用說明',P('teacher.part').read_text().replace('@@TW@@',esc(routes['C08']['map'])))
 page('participate.html','推薦資料與回報錯誤',P('participate.part').read_text())
 levels=''.join('<label><input type="radio" name="stage" value="'+level+'"'+(' checked' if level=='不指定' else '')+'>'+level+'</label>' for level in ['國小','國中','高中','不指定'])
 page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@LEVELS@@',levels))
