@@ -234,7 +234,29 @@ def graph(kind,raw,mode,meta,shapes):
 def lesson_chart(entry,rows,shapes):
  opts=entry['params'];mode=entry['meta']['lesson'];title=entry['title']
  note=entry['meta']['limit'];credit=entry['credit'];body='';h=650
- if mode=='density':
+ if mode in ('trend','profile'):
+  col=entry['meta']['column']
+  table=[[r[0],r[col]] for r in rows]
+  xs=[num(r[0]) for r in rows] if mode=='profile' else list(range(len(rows)))
+  ys=[num(r[col]) for r in rows]
+  assert len(xs)>1 and all(a<b for a,b in zip(xs,xs[1:]))
+  lo,hi=min(0,*ys),max(0,*ys)
+  if lo==hi:hi+=1
+  def px(v):return 140+760*(v-xs[0])/(xs[-1]-xs[0])
+  def py(v):return 495-400*(v-lo)/(hi-lo)
+  for n in range(6):
+   val=lo+(hi-lo)*n/5
+   body+=text(124,py(val)+5,fmt(val),15,'end')+f'<path d="M140 {py(val)}H900" stroke="#bdd1c7"/>'
+  body+=f'<path d="M140 {py(0)}H900" stroke="#516572" stroke-width="2"/>'
+  body+='<polyline fill="none" stroke="#087469" stroke-width="3" points="'+' '.join(f'{px(x)},{py(y)}' for x,y in zip(xs,ys))+'"/>'
+  for j,(x,y) in enumerate(zip(xs,ys)):
+   label=html.escape(str(table[j][0]))
+   body+=f'<circle cx="{px(x)}" cy="{py(y)}" r="4" fill="#0b7164"><title>{label} · {fmt(y)}</title></circle>'
+   if j in {round(i*(len(xs)-1)/6) for i in range(7)}:body+=text(px(x),524,label,15,'middle')
+  msg='沿線距離（公里） · 高程零線以下為負值，垂直軸放大，不能直接量坡度。' if mode=='profile' else ('月份' if opts['id']=='C06' else '年月' if opts['id']=='C55' else '年份')
+  body+=text(520,565,msg,16,'middle')
+  h=620
+ elif mode=='density':
   vals={r[0]:num(r[3]) for r in rows}
   assert len(vals)==len(rows)==len(shapes)==368 and all(v>0 for v in vals.values())
   body,h,more=cartography(shapes,vals,'quantile',unit=' 人／平方公里')
@@ -320,7 +342,7 @@ def lesson_chart(entry,rows,shapes):
    body+=text(22,y+18,name,15)+f'<rect x="292" y="{y}" width="{470*num(v)/top}" height="23" fill="#126f66"/>'+text(785,y+18,fmt(num(v)),15)
   body+=text(22,h-48,'長條由零起算。來源定義與未列項目請見資料卡。',15)
  else:
-  col={'rice':4,'zone':1,'labor':{'產業人數':1,'社福人數':2,'白領人數':3,'總人數':4}.get(opts.get('metric')),'vital':3}[mode]
+  col={'bars':entry['meta'].get('column'),'rice':4,'zone':1,'labor':{'產業人數':1,'社福人數':2,'白領人數':3,'總人數':4}.get(opts.get('metric')),'vital':3}[mode]
   table=[[r[0].split('_')[-1],r[col]] for r in rows if mode!='zone' or r[0].split('_')[0]==opts['place']]
   assert table and len({r[0] for r in table})==len(table)
   vals=[num(r[1]) for r in table];lo,hi=min(0,*vals),max(0,*vals)

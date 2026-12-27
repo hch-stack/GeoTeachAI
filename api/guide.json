@@ -17,7 +17,7 @@
       "file": "sources/taiwan.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/taiwan.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-taiwan.json",
-      "browse_count": 203
+      "browse_count": 205
     },
     {
       "topic": "氣候與大氣",
@@ -25,7 +25,7 @@
       "file": "sources/climate.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/climate.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-climate.json",
-      "browse_count": 169
+      "browse_count": 171
     },
     {
       "topic": "地形、地質與災害",
@@ -33,7 +33,7 @@
       "file": "sources/land.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/land.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-land.json",
-      "browse_count": 132
+      "browse_count": 134
     },
     {
       "topic": "海洋與水文",
@@ -73,7 +73,7 @@
       "file": "sources/economy.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/economy.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-economy.json",
-      "browse_count": 138
+      "browse_count": 137
     },
     {
       "topic": "文化、歷史與社會",
@@ -97,7 +97,7 @@
       "file": "sources/other.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/other.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-other.json",
-      "browse_count": 150
+      "browse_count": 145
     }
   ],
   "cards": "https://hch-stack.github.io/GeoTeachAI/api/cards.json",

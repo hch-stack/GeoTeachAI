@@ -35,7 +35,7 @@ for p in sorted(P('samples').glob('*.csv')):
 D['R3901'].update(access='live',period='2022',unit='人',limit='IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。')
 verified=json.loads(P('api/verified.json').read_text())
 evidence=json.loads(P('api/evidence.json').read_text())
-assert set(verified)|set(evidence)<=set(S) and len(S)==322
+assert set(verified)|set(evidence)<=set(S) and len(S)==373
 for k,e in evidence.items():
  assert e['count']==len(S[k]) and e['csv_sha256']==hashlib.sha256(P('samples/'+k+'.csv').read_bytes()).hexdigest()
  D[k]['evidence']=e
@@ -58,7 +58,21 @@ for k,rows in S.items():
   credit=e.get('agency','Natural Earth')+' · '+str(e.get('dataset','public domain'))+' · '+k
   def offer(year,kind,title,geo='',**params):
    add(k,year,kind,title,credit,geo,meta={'lesson':typ,'limit':d['limit']},**params)
-  if typ=='compare':
+  if 'plot' in e:
+   kind={'profile':'line','trend':'line','bars':'bar','point':'coordinates'}[typ]
+   columns={'C06':[1,2,3,4],'A3701':[1,2],'G-NT04':[1,2,3,4],'C55':[1,2],'C66':[1,2,3],'C58':[1,2]}.get(k,[e['column']])
+   for col in columns:
+    field=d['fields'][col]
+    title=e['plot']
+    if k=='C06':title=field+'逐月人次'
+    if k=='G-NT04':title=field+'總懸浮微粒（微克／立方公尺）'
+    if k=='A3701' and col==2:title='臺北附近格點日降水達50毫米日數'
+    if k=='C55' and col==2:title='臺中市公車核定路線數（條）'
+    if k=='C66':title='縣市戶籍'+field+'（人）'
+    if k=='C58' and col==2:title='國家風景區國際觀光客推估（人次）'
+    offer('snapshot' if typ in ['profile','point'] else d['period'].replace(' 至 ','-'),kind,('' if typ in ['profile','point'] else d['period']+'｜')+title,**({'metric':field} if len(columns)>1 else {}))
+    R[-1]['meta'].update(column=col)
+  elif typ=='compare':
    title={'C76':'各縣市作物種植家數','C77':'各縣市稻作經營規模','C78':'各縣市耕作地與水源','C21':'水庫用水占比','C54':'臺中市有機農作物','C43':'臺中市蔬菜生產'}.get(k,d['title'])
    years='2020' if k in ('C76','C77','C78') else '2025-12' if k in ('C56','C57') else '2025'
    options={'C43':[5],'C54':[4]}.get(k,list(range(2,len(d['fields']))))
@@ -135,6 +149,9 @@ for k in routes:
 dump('routes.json',routes);dump('api/charts.json',R);dump('api/cards.json',D)
 groups={P(t['file']).stem:t['topic'] for t in idx['topics']}
 def group(k):
+ if k.startswith('ZE'):return 'land'
+ if k in ('A3701','G-GE5106'):return 'climate'
+ if k in ('C55','C06','C58','C66','C22','T04','G-NT04','T3903'):return 'taiwan'
  if k.startswith('CL') and k in S:return 'climate'
  if k in ['C08','C41','C42','C49']:return 'taiwan'
  if tags[k]=='other':
@@ -167,7 +184,7 @@ urls=[]
 def page(path,title,body,desc='查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。'):
  depth='../' if '/' in path else ''
  urls.append(site+('' if path=='index.html' else path))
- P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="author" content="HgeoH"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}curriculum.html">依課綱找</a><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　作者 HgeoH　·　<a href="{depth}teacher.html">教師使用說明</a>　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="{depth}participate.html?type=suggest">推薦資料</a>　·　<a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="author" content="HgeoH"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}curriculum.html">依課綱找</a><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a><a href="{depth}teacher.html">教師使用說明</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　作者 HgeoH　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="{depth}participate.html?type=suggest">推薦資料</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
 def badge(k):
  return {'csv':'可下載 · 可畫圖','live':'連線畫圖','source':'來源連結'}[D[k]['access']]
 def listing(keys,prefix=''):
@@ -191,7 +208,7 @@ def options(values):
  return ''.join(f'<option value="{k}">{v}</option>' for k,v in values.items())
 filters='<div class="filters"><label>地名、主題或編號<input id="search" type="search" placeholder="例如 高齡、氣候或 C49"></label><label>主題<select id="topic"><option value="">全部主題</option>'+options(groups)+'</select></label><label>用途<select id="kind"><option value="">全部用途</option>'+options({'chart':'可以畫圖','csv':'有 CSV','source':'僅來源','live':'連線取值'})+'</select></label></div><output id="count" aria-live="polite"></output>'
 page('directory.html','地理資料總目錄','<h1>找地理資料</h1><p>共有 1,409 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
-page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　322 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　373 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)
 for k,i in D.items():
@@ -242,7 +259,7 @@ page('participate.html','推薦資料與回報錯誤',P('participate.part').read
 home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
-msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 322 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 373 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
 body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:

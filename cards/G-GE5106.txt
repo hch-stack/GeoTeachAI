@@ -1,4 +1,10 @@
 G-GE5106 去除季節變化後的濃度
 https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
 https://gml.noaa.gov/ccgg/trends/
+核對原檔 https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
+1991 至 2025 · ppm
+https://hch-stack.github.io/GeoTeachAI/samples/G-GE5106.csv
+每年僅取1月，含原機構補值，非年平均。茂納羅亞單站序列，火山中斷期間曾以茂納凱亞接續。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+1991 至 2025｜茂納羅亞序列每年1月去季節化 CO₂（ppm） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=G-GE5106&year=1991-2025&chart=line
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

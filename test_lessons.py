@@ -69,3 +69,32 @@ class Lessons(unittest.TestCase):
         rates={int(r[2]):Decimal(r[3])-Decimal(r[4]) for r in values('地Bc-V-1','RG02')}
         self.assertEqual(min(y for y in rates if rates[y]<0),2022)
         self.assertNotIn(2035,rates)
+
+    def test_classroom_data(self):
+        def values(key):
+            return read(ROOT+'api/'+key+'.json')
+        for k,card in self.cards.items():
+            if card.get('evidence',{}).get('kind')=='profile':
+                profile=values(k)
+                self.assertEqual(len(profile),41)
+                dist=[float(row[0]) for row in profile]
+                self.assertEqual(dist[0],0)
+                self.assertTrue(all(a<b for a,b in zip(dist,dist[1:])))
+                for _,height,x,y in profile:
+                    self.assertTrue(-11500<float(height)<9000 and abs(float(x))<=180 and abs(float(y))<=90)
+        self.assertEqual(len(values('C66')),22)
+        for name,arrive,leave,net in values('C66'):
+            self.assertEqual(int(arrive)-int(leave),int(net),name)
+        self.assertAlmostEqual(sum(float(r[1]) for r in values('C22'))/22,100,places=3)
+        self.assertEqual(sum(int(r[3]) for r in values('C06')),1874994)
+        for row in read(ROOT+'api/curriculum.json')['items']:
+            expected=any(c['access']=='csv' for c in row['cards'])
+            self.assertEqual(row['status']=='有試算表',expected)
+            if row['status']=='到原站查資料':
+                self.assertTrue(row['practice'].strip())
+
+    def test_teacher_navigation(self):
+        for filename in ('index.html','curriculum.html','data/ZE26.html','topics/taiwan.html'):
+            header=Path(filename).read_text().split('</nav>')[0]
+            self.assertIn('teacher.html">教師使用說明',header)
+            self.assertIn('https://forms.gle/mjpzQpvxg2ZSvfqYA',header)
