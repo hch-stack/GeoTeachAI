@@ -1,0 +1,35 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="author" content="HgeoH"><meta name="viewport" content="width=device-width, initial-scale=1"><title>教師使用說明｜地理教學 AI</title><meta name="description" content="查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="canonical" href="https://hch-stack.github.io/GeoTeachAI/teacher.html"><link rel="stylesheet" href="style.css"><header><nav><a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="GeoTeachAI">
+  <rect width="1024" height="1024" rx="260" fill="#2d5035"/>
+  <path d="M311 249V778 M711 249V778 M311 546L462 447 579 581 711 509" fill="none" stroke="#e9f1de" stroke-width="101" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="curriculum.html">依課綱找</a><a href="directory.html">找資料</a><a href="charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="ai.html">AI 入口</a></div></nav></header><main><article class="narrow">
+<a class="trail" href="./">← 回首頁</a>
+<h1>第一次用 GeoTeachAI</h1>
+<p>這裡幫你找到地理資料和它的出處。你可以直接畫圖、下載表格，或把資料交給自己慣用的 AI。全程免費，不用先註冊本站。</p>
+<p><b>跟著試一次</b>　想教「臺灣的人口組成」，哪些縣市的高齡人口比例比較高？</p>
+<section class="panel">
+<h2>1　找一份合用的資料</h2>
+<p>進入「依課綱找」，選「國中地理」和「臺灣人口與文化」，展開「地Ad-Ⅳ-2 臺灣的人口組成。」。不用記代碼，輸入「人口」也能找。</p>
+<a class="btn" href="curriculum.html#地Ad-Ⅳ-2">試試看這條課綱 →</a>
+<p>如果已有主題，直接<a href="directory.html?q=高齡">搜尋「高齡」</a>。點選資料名稱，就能看到這份資料的說明和原始網址。</p>
+</section>
+<section class="panel">
+<h2>2　確認數字在說什麼</h2>
+<p>打開<a href="data/C08.html">C08 資料卡</a>，在「來源與使用方式」找到原站。先確認誰發布、哪一年、哪個地區、用什麼單位。</p>
+<p>這份表是內政部戶政司 2025 年底的戶籍人口。要算全縣高齡比例，把各鄉鎮市區的 65 歲以上人數加起來，除以全縣戶籍人口，再乘以 100%。各區人數不同，直接平均各區比例會算錯。</p>
+<p>「來源連結」表示需要到原站查詢。「可下載 · 可畫圖」表示本站有固定版本的表格。CSV 是可用 Excel 開啟的表格。缺少數字時請保留空白。</p>
+</section>
+<section class="panel">
+<h2>3　選你要的成果</h2>
+<p><b>想直接畫圖</b>　按下方按鈕，等瀏覽器畫好圖。可修改分級方式，展開「處理過程」查看算法，再下載 SVG 圖檔插入簡報。首次開啟需連網。</p>
+<a class="btn" href="https://hch-stack.github.io/GeoTeachAI/?id=C08&amp;year=2025&amp;chart=map&amp;method=fixed&amp;scale=county">畫出臺灣縣市高齡比例圖 →</a>
+<p><b>想交給自己的 AI</b>　複製下面這段，貼到 ChatGPT 或 Gemini。也可以改成你想教的問題。</p>
+<button data-copy="example">複製提問範例</button>
+<pre id="example">https://hch-stack.github.io/GeoTeachAI/data/C08.html
+我是國中地理老師。請依這張資料卡比較臺灣各縣市 2025 年底高齡人口比例。列出資料來源、期間、算法和限制，用 Python 畫地圖。如果不能畫，請提供資料卡上的縣市製圖連結。若讀不到網址請直說，不要猜數字。</pre>
+<p>如果 AI 讀不到網頁，回到資料卡按「複製給 AI」，把文字貼到對話裡。需要計算時，再下載 CSV 給能讀取檔案的 AI。不要上傳學生個資。</p>
+</section>
+<h2>上課前再看一眼</h2>
+<p>對照原表核對一個縣市的數字，確認圖名、年份、圖例和來源都正確。地圖可以顯示差異，解釋原因還需要其他證據。</p>
+<p><a href="participate.html?id=C08">這份資料有問題？</a>　<a href="participate.html?type=suggest">推薦其他資料</a></p>
+</article>
+</main><footer>GeoTeachAI　·　作者 HgeoH　·　<a href="teacher.html">教師使用說明</a>　·　<a href="ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="participate.html?type=suggest">推薦資料</a>　·　<a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="browse.js"></script></html>
