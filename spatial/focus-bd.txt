@@ -1,0 +1,66 @@
+孟加拉周邊｜bd
+氣候為 2001–2025 格網月平均，非氣象站。高程為最近格心，可落在海中。距離只對圖上主要河段及湖心線量測，不代表最近河岸或洪災風險。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。 CC BY 4.0，轉為月陣列；達卡另取。
+Natural Earth 公眾領域，1:50m
+
+1 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=1
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 17.31 | 0.42
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 17.65 | 0.32
+
+2 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=2
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 22.01 | 0.71
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 21.68 | 0.74
+
+3 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=3
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 27.37 | 0.99
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 26.74 | 1.74
+
+4 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=4
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 31.19 | 1.67
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 29.55 | 5.85
+
+5 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=5
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 31.53 | 4.64
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 29.61 | 10.01
+
+6 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=6
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 29.9 | 7.69
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 28.77 | 12.89
+
+7 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=7
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 28.67 | 10.73
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 28.39 | 13.04
+
+8 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=8
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 28.24 | 9.95
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 28.24 | 10.54
+
+9 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=9
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 27.69 | 8.62
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 27.79 | 9.02
+
+10 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=10
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 26.02 | 4.7
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 26.14 | 5.67
+
+11 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=11
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 21.89 | 0.75
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 22.54 | 1.02
+
+12 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=bd&view=12
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 至河段或湖心線 km | 氣溫 °C | 日均降水 mm
+加爾各答 | CL08 | 88.36 | 22.57 | 6.2 | 4.9 | 17.78 | 0.28
+達卡 | inquiry/6 | 90.41 | 23.81 | 9.3 | 12.5 | 18.87 | 0.52

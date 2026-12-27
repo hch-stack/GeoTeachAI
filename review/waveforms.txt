@@ -1,0 +1,19 @@
+花蓮地震｜四個測網各自錄到了什麼？
+參照 USGS us7000m9g4，UTC 2024-04-02 23:58:12.173（臺灣時間 4 月 3 日 07:58:12.173）。
+各測網獨立記錄地面運動，由同一 EarthScope 服務提供。USGS 定位可能使用相關測站，這些波形不能獨立驗證規模、震央或板塊距離。
+方法｜取 BHZ 垂直通道，每秒 20 點。原始計數先取相鄰差，以後一點時間分組。以發震前 60 至 10 秒差分均方根當基準，逐秒計算發震後 100 秒與基準的比，缺樣不算。首次連續 3 秒達 10 倍的起始秒為教學門檻，非正式到時。未移除儀器響應，不跨站比較計數或震度。
+測站 | 實際點數 | 起始秒 | 100 秒內缺漏秒數
+TW.NACB..BHZ | 1948 | 4 | 75
+IU.TATO.00.BHZ | 4800 | 18 | 0
+JP.YOJ..BHZ | 4801 | 22 | 0
+PS.ISG..BHZ | 4800 | 36 | 0
+TW.NACB 提前中斷，不補零，不據此推斷中斷原因。
+原始觀測由各測網提供，僅發布計算摘要、原檔連結與版本指紋。
+https://earthquake.usgs.gov/earthquakes/eventpage/us7000m9g4
+https://service.iris.edu/fdsnws/station/1/query?net=TW,IU,PS,JP&level=network&format=text
+https://service.iris.edu/fdsnws/station/1/query?minlat=20&maxlat=28&minlon=118&maxlon=128&level=channel&cha=BHZ&format=text&starttime=2024-04-02&endtime=2024-04-03
+Broadband Array in Taiwan for Seismology https://service.iris.edu/fdsnws/dataselect/1/query?net=TW&sta=NACB&loc=--&cha=BHZ&starttime=2024-04-02T23:57:00&endtime=2024-04-03T00:01:00
+Global Seismograph Network (GSN - IRIS/USGS) https://service.iris.edu/fdsnws/dataselect/1/query?net=IU&sta=TATO&loc=00&cha=BHZ&starttime=2024-04-02T23:57:00&endtime=2024-04-03T00:01:00
+Japan Meteorological Agency Seismic Network https://service.iris.edu/fdsnws/dataselect/1/query?net=JP&sta=YOJ&loc=--&cha=BHZ&starttime=2024-04-02T23:57:00&endtime=2024-04-03T00:01:00
+Pacific21 https://service.iris.edu/fdsnws/dataselect/1/query?net=PS&sta=ISG&loc=--&cha=BHZ&starttime=2024-04-02T23:57:00&endtime=2024-04-03T00:01:00
+逐秒結果 https://hch-stack.github.io/GeoTeachAI/review/waveforms.json

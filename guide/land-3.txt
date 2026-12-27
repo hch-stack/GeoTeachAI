@@ -1,0 +1,17 @@
+地形、地質與災害｜本站表格。選擇符合地區與年期的單卡。
+ZE33 剛果盆地｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE33.txt
+ZE34 阿爾卑斯山｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE34.txt
+ZE35 伊比利半島｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE35.txt
+ZE36 北美洛磯山｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE36.txt
+ZE37 阿帕拉契山｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE37.txt
+ZE38 巴西高原｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE38.txt
+ZE39 亞馬遜橫斷｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE39.txt
+ZE40 澳洲中部橫斷｜地形與海底剖面 https://hch-stack.github.io/GeoTeachAI/lite/ZE40.txt
+C109 加勒比海｜海拔低於五公尺地區人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C109.txt
+EQ01 全球顯著地震｜震源深度與規模 https://hch-stack.github.io/GeoTeachAI/lite/EQ01.txt
+HT01 東非｜山峰位置與高程 https://hch-stack.github.io/GeoTeachAI/lite/HT01.txt
+HT02 安地斯山中段｜山峰位置與高程 https://hch-stack.github.io/GeoTeachAI/lite/HT02.txt
+HT03 中亞至南亞山地｜山峰位置與高程 https://hch-stack.github.io/GeoTeachAI/lite/HT03.txt
+HT04 澳洲至西南太平洋｜山峰位置與高程 https://hch-stack.github.io/GeoTeachAI/lite/HT04.txt
+PH11 歐洲山地的高程差 https://hch-stack.github.io/GeoTeachAI/lite/PH11.txt
+R24A 東亞山峰的地圖高程 https://hch-stack.github.io/GeoTeachAI/lite/R24A.txt

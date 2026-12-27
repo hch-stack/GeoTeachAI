@@ -1,7 +1,7 @@
 <div id="handoff" class="narrow">
 <div class="kicker">GeoTeachAI　／　教師工具</div>
 <h1>交給我的 AI</h1>
-<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/ready.txt</span></p><p><a href="ready.txt">查看常用資料摘要</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。AI 讀不到時，請選下方資料包下載再上傳。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
+<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/ready.txt</span></p><p><a href="ready.txt">查看常用資料摘要</a> · <a href="guide/start.txt">全部資料短目錄</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。AI 讀不到時，請選下方資料包下載再上傳。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
 <details class="panel"><summary>按主題複製給 AI</summary><p>選一個主題，貼到對話後說明地區和年份。若 AI 無法繼續找，點主題，複製對應卡片的網址。</p>@@TOPICS@@</details>
 <form class="panel" id="prepare">
 <label for="question">1　你想探討什麼？</label>

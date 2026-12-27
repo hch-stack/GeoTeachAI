@@ -1,0 +1,17 @@
+臺灣地方｜原站線索。選擇符合地區與年期的單卡。
+AG403 臺北市農情調查｜分區果品面積與產量 https://hch-stack.github.io/GeoTeachAI/cards/AG403.txt
+EXT065 臺灣｜三維災害潛勢地圖 https://hch-stack.github.io/GeoTeachAI/cards/EXT065.txt
+G-L02 臺中附近衛星影像與雲量 https://hch-stack.github.io/GeoTeachAI/cards/G-L02.txt
+G-SAT52001 高雄港東西兩側的水域差距 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52001.txt
+G-SAT52003 臺北市區植生是否集中成片 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52003.txt
+G-SAT52004 澎湖水域在對角線上相通嗎 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52004.txt
+G-SAT52005 雲林田區改用百公尺網格的影響 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52005.txt
+G-SAT52008 嘉義沿海封閉水面篩選 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52008.txt
+G-SAT52009 桃園機場周邊連續非植生帶 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52009.txt
+G-SAT52010 花蓮雲影周邊需要留多少緩衝 https://hch-stack.github.io/GeoTeachAI/cards/G-SAT52010.txt
+G-GE5113 花蓮地震的日期為何不同？ https://hch-stack.github.io/GeoTeachAI/cards/G-GE5113.txt
+P3901 花蓮及土耳其強震雙目錄解算 https://hch-stack.github.io/GeoTeachAI/cards/P3901.txt
+ZQ01 臺灣周邊｜規模至少6地震與震源深度 https://hch-stack.github.io/GeoTeachAI/cards/ZQ01.txt
+N3804 臺灣東方海流分量與海溫 https://hch-stack.github.io/GeoTeachAI/cards/N3804.txt
+ZO01 臺灣東方｜浮標海流與海溫 https://hch-stack.github.io/GeoTeachAI/cards/ZO01.txt
+G-CT5207 臺中西側的東西向建成剖面 https://hch-stack.github.io/GeoTeachAI/cards/G-CT5207.txt

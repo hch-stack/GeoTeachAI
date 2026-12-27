@@ -1,4 +1,5 @@
 GeoTeachAI｜自然地理空間分析包
+地形、河川、氣候、土壤、土地覆蓋先讀 https://hch-stack.github.io/GeoTeachAI/spatial/nature.txt ，依地名選擇，再引用該月或該深度對應的完整網址。
 地震或重大噴發與板塊邊界請先讀 https://hch-stack.github.io/GeoTeachAI/spatial/summary.txt 。引用預先統計並給該列的 lab.html 完整網址，無法執行時不可聲稱自己算過。結果是事件比例，不是災害機率。
 地質原圖出處見 credits.txt。CC BY 4.0 授權條文 https://creativecommons.org/licenses/by/4.0/ 。
 教師先說明想研究的地區、時間、比較項目，再把這份資料包交給能使用 Python 的 AI。

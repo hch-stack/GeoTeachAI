@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>自選全球範圍｜GeoTeachAI</title>
+<link rel="icon" href="../logo.svg">
+<style>
+*{box-sizing:border-box}
+body{background:#f4f7ef;color:#163d31;font:17px/1.65 system-ui,sans-serif;margin:0}
+main{width:min(94%,900px);margin:0 auto;padding:24px 0}
+header,.actions,.stats{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+header{justify-content:space-between}
+header a:first-child{display:flex;align-items:center;font-weight:700;gap:10px;text-decoration:none}
+a{color:#145947;text-underline-offset:4px}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.34;letter-spacing:.015em;margin:32px 0 8px;text-wrap:balance}
+p{margin:5px 0 16px}
+section{padding:clamp(14px,3vw,30px);background:white;border:1px solid #dbe5da;border-radius:20px;margin:20px 0}
+form{display:grid;grid-template-columns:1.65fr 1fr 1fr;gap:14px}
+select,button,#save{font:inherit;border:1px solid #aec5b9;border-radius:10px;background:#fff;color:inherit;padding:10px 14px;cursor:pointer}
+select{display:block;width:100%;margin-top:5px;min-height:48px}
+select:disabled{background:#f3f5f2;color:#4e6259;opacity:1}
+button,#save{font-weight:600;text-decoration:none}
+button:disabled{cursor:wait;opacity:.68}
+#go,#save{background:#18583f;color:white;border-color:#18583f}
+.stats{background:#eaf3e9;border-radius:14px;padding:16px 20px;margin:22px 0 8px;gap:8px 22px}
+strong{font-size:clamp(34px,6vw,48px);line-height:1.2;font-variant-numeric:tabular-nums}
+small,.note,footer{font-size:15px;color:#456156}
+#notice{margin:12px 0 0}
+.error{color:#9b381e}
+#map{max-width:100%;width:100%;margin:14px auto}
+summary{cursor:pointer;font-weight:bold}
+footer{margin:18px 0}
+:focus-visible{outline:3px solid #c67a17;outline-offset:4px}
+[hidden]{display:none!important}
+@media(max-width:640px){form{grid-template-columns:1fr 1fr;gap:10px}label:first-child{grid-column:1/-1}select{padding:8px 4px}header{font-size:15px}.actions{gap:10px}.stats{padding:14px}#go,#save{width:100%;text-align:center}}
+form{display:block}h2{font-size:21px;margin:0 0 12px}h2 b{background:#e6f2e4;display:inline-block;padding:2px 12px;border-radius:50%;margin-right:10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+input[type=number]{width:100%;font:inherit;color:inherit;padding:9px;border:1px solid #aec5b9;border-radius:10px}
+input[type=checkbox]{width:19px;height:19px;accent-color:#18583f;vertical-align:middle}
+#preview{overflow:auto}table{font-size:15px;white-space:nowrap;border-collapse:collapse}td,th{padding:7px;border-bottom:1px solid #ddd;text-align:left}
+#layers label{padding:8px;background:#f5f8f2;border-radius:9px}#map{display:block}#summary{white-space:pre-line}#links{overflow-wrap:anywhere}
+@media(min-width:700px){#coords{grid-template-columns:repeat(4,1fr)}#layers{grid-template-columns:repeat(3,1fr)}}
+#locate,#question{width:100%;font:inherit;border:1px solid #aec5b9;border-radius:10px;padding:10px;margin:8px 0}
+#window{display:block;width:100%;touch-action:none;background:#e4f2f5;border-radius:12px;cursor:crosshair;margin:10px 0}
+#hint{color:#754314}#matches{max-height:14em;overflow:auto}#matches button{margin:3px}
+</style><script defer src="explore.js"></script></head><body><main>
+<header><a href="index.html">地理教學AI　/　空間分析</a><small>GeoTeachAI　·　HgeoH</small></header>
+<h1>選個地方，比較地理現象</h1>
+<p>試試看，臺灣東、西兩側各有幾個測站？切換月份，看看同一站的降水量怎麼變。</p>
+<section><label for="question">想先聽聽建議嗎？寫下你的問題</label>
+<input id="question" placeholder="例如，臺灣測站距河流 1 公里內外的坡度有何不同？"><button id="advise">推薦圖層與方法</button><p id="why" role="status"></p></section>
+<form id="controls"><section><h2><b>1</b>想看哪裡？</h2>
+<label>搜尋國家、臺灣縣市、鄉鎮區或流域<input type="search" id="locate" placeholder="例如，淡水河流域、日本"></label><div id="matches"></div><p id="hint"></p>
+<details id="picker"><summary>在地圖上拖曳框選</summary><canvas id="window" width="960" height="480"></canvas><button type="button" id="resetMap">回到世界</button> <button type="button" id="zoomMap">放大所選範圍</button><p>先框選再放大，可繼續縮小範圍。底圖採 Natural Earth 概略海岸與內政部臺灣簡化縣市界。</p></details>
+<small>點選地名會依收錄的界線裁切。自行框選或修改座標則統計整個矩形。</small>
+<label>先選範例，或直接改下方的經緯度<select id="preset"><option>臺灣與周邊</option><option>全球</option><option>日本列島</option><option>南美洲</option><option>南太平洋，跨換日線</option><option>自訂範圍</option></select></label>
+<div id="coords" class="grid"></div><small>西經、南緯填負數。跨換日線時，西界可大於東界。</small></section>
+<section><h2><b>2</b>要疊哪些資料？</h2>
+<label>底圖<select id="base"><option value="detail">分區下載高程（小範圍，需連網）</option><option value="surface">臺灣地表高度（約 250 公尺）</option><option value="relief">全球地形與海深（約 28 公里）</option><option value="none">留白</option></select></label>
+<div id="layers" class="grid"></div><label id="soilDepth" hidden>土壤深度<select id="depth"><option value="0">0–5 公分</option><option value="1">5–15 公分</option><option value="2">15–30 公分</option></select></label>
+<small>土壤、岩性與土地覆蓋可在 20 個相同位置比較，選到其他地區可能沒有樣點。</small></section>
+<section><h2><b>3</b>想怎麼比較？</h2>
+<label>要計算什麼？<select id="analysis"><option value="basic">筆數與高度</option><option value="slope">坡度與坡向</option><option value="river">離河多遠、是否在河流環域內</option><option value="overlay">比較河流環域內外的坡度</option></select></label>
+<small>沒有勾選點位時，坡度與河流分析會在框內均勻取 108 個樣點。地形分區下載限南北緯 85° 內的小範圍。</small>
+<label>分區方式<select id="mode"><option value="all">範圍內的紀錄與高度</option><option value="ew">比較西半部和東半部</option><option value="ns">比較南半部和北半部</option><option value="near">找出框內靠近中心的點</option></select></label>
+<div class="grid"><label id="mo">月份（自動站雨量限 9–11 月）<select id="month"></select></label><label id="radius">半徑（公里）<input id="km" type="number" value="100" required min="0.001" max="20100" step="any"></label></div>
+<div class="actions"><button id="go">開始分析</button><small>首次需連網載入 Python，資料在本機運算。</small></div><p id="notice" role="status"></p></section></form>
+<section id="result" hidden><h2>這個範圍裡有什麼？</h2><img id="map" alt="所選圖層與圖例"><p id="summary"></p><div id="preview"></div>
+<p class="actions"><button id="save">下載地圖 SVG</button><button id="data">下載分析資料 JSON</button><button id="copy">複製設定網址</button></p>
+<details><summary>處理過程與資料來源</summary><p>先依經緯度篩選，跨換日線時向東續算。用球面距離排序，讀取各點所在格的高度。全球氣候樣點以相同座標去重，噴發依事件計數。格網高度與實測站高可能不同。這張圖不適合量面積或判定災害風險。</p><div id="links"></div></details></section>
+<footer>地理教學AI　·　HgeoH</footer></main></body></html>

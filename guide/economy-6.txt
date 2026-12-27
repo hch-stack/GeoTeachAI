@@ -1,0 +1,17 @@
+產業與經貿｜原站線索。選擇符合地區與年期的單卡。
+G-Y097 出口單價指數 https://hch-stack.github.io/GeoTeachAI/cards/G-Y097.txt
+G-Y099 食品出口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y099.txt
+G-Y100 資通訊產品出口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y100.txt
+G-Y101 製成品出口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y101.txt
+G-Y102 出口價值指數 https://hch-stack.github.io/GeoTeachAI/cards/G-Y102.txt
+G-Y103 商業服務出口額 https://hch-stack.github.io/GeoTeachAI/cards/G-Y103.txt
+G-Y104 運輸服務出口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y104.txt
+G-Y105 旅行服務出口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y105.txt
+W3708 高科技出口占製造品出口% https://hch-stack.github.io/GeoTeachAI/cards/W3708.txt
+W3711 個人匯款收入占GDP% https://hch-stack.github.io/GeoTeachAI/cards/W3711.txt
+G-FA51CP 消費者物價指數｜1月食品物價指數（2015年為100） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51CP.txt
+G-NT12 就業者的服務業占比 https://hch-stack.github.io/GeoTeachAI/cards/G-NT12.txt
+G-NT13 服務業就業結構的短期變動 https://hch-stack.github.io/GeoTeachAI/cards/G-NT13.txt
+G-G5010 經常性醫療支出占GDP比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-G5010.txt
+G-G5011 人均經常性醫療支出（當年美元） https://hch-stack.github.io/GeoTeachAI/cards/G-G5011.txt
+G-G5014 政府教育支出占GDP比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-G5014.txt

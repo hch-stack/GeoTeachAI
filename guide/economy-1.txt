@@ -1,0 +1,17 @@
+產業與經貿｜本站表格。選擇符合地區與年期的單卡。
+C05 人均國民所得（Atlas 法） https://hch-stack.github.io/GeoTeachAI/lite/C05.txt
+C14 西亞｜人均 GDP https://hch-stack.github.io/GeoTeachAI/lite/C14.txt
+C16 製造業附加價值占 GDP https://hch-stack.github.io/GeoTeachAI/lite/C16.txt
+C20 服務業附加價值占 GDP https://hch-stack.github.io/GeoTeachAI/lite/C20.txt
+C26 人均 GDP https://hch-stack.github.io/GeoTeachAI/lite/C26.txt
+C28 西歐｜製造業附加價值占 GDP https://hch-stack.github.io/GeoTeachAI/lite/C28.txt
+C32 服務業附加價值占 GDP https://hch-stack.github.io/GeoTeachAI/lite/C32.txt
+C36 人均國民所得（Atlas 法） https://hch-stack.github.io/GeoTeachAI/lite/C36.txt
+C40 實質 GDP 年增率 https://hch-stack.github.io/GeoTeachAI/lite/C40.txt
+C52 燃料進口占比 https://hch-stack.github.io/GeoTeachAI/lite/C52.txt
+C69 國內生產毛額 https://hch-stack.github.io/GeoTeachAI/lite/C69.txt
+C70 東南亞｜商品服務出口占GDP https://hch-stack.github.io/GeoTeachAI/lite/C70.txt
+C71 商品服務進口占GDP https://hch-stack.github.io/GeoTeachAI/lite/C71.txt
+C72 商品服務貿易占GDP https://hch-stack.github.io/GeoTeachAI/lite/C72.txt
+C86 礦產租占GDP https://hch-stack.github.io/GeoTeachAI/lite/C86.txt
+C88 礦石與金屬占商品出口 https://hch-stack.github.io/GeoTeachAI/lite/C88.txt

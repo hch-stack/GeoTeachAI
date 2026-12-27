@@ -1,0 +1,17 @@
+地圖與空間資料｜本站表格。選擇符合地區與年期的單卡。
+N10 十度經緯網 https://hch-stack.github.io/GeoTeachAI/lite/N10.txt
+PH01 格陵蘭與澳洲的同名海角 https://hch-stack.github.io/GeoTeachAI/lite/PH01.txt
+PH02 非洲南端的兩個海角 https://hch-stack.github.io/GeoTeachAI/lite/PH02.txt
+PH03 澳洲兩岸的地方太陽時 https://hch-stack.github.io/GeoTeachAI/lite/PH03.txt
+PH04 瀑布與赤道距離 https://hch-stack.github.io/GeoTeachAI/lite/PH04.txt
+PH05 太平洋島嶼跨越一百八十度經線 https://hch-stack.github.io/GeoTeachAI/lite/PH05.txt
+PH06 北極圈附近的島與岬 https://hch-stack.github.io/GeoTeachAI/lite/PH06.txt
+PH07 窪地不一定低於海平面 https://hch-stack.github.io/GeoTeachAI/lite/PH07.txt
+PH08 喜馬拉雅與喀喇崑崙的高峰 https://hch-stack.github.io/GeoTeachAI/lite/PH08.txt
+PH09 東非高山與赤道 https://hch-stack.github.io/GeoTeachAI/lite/PH09.txt
+PH10 南極冰穹與文森山 https://hch-stack.github.io/GeoTeachAI/lite/PH10.txt
+PH12 山口高度與交通條件 https://hch-stack.github.io/GeoTeachAI/lite/PH12.txt
+PH16 加拿大湖泊與極圈 https://hch-stack.github.io/GeoTeachAI/lite/PH16.txt
+PH17 中亞湖泊的東西分布 https://hch-stack.github.io/GeoTeachAI/lite/PH17.txt
+PH18 湖泊的同名圖形查核 https://hch-stack.github.io/GeoTeachAI/lite/PH18.txt
+PH19 非洲河段與赤道相交 https://hch-stack.github.io/GeoTeachAI/lite/PH19.txt

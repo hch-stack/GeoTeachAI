@@ -1,0 +1,17 @@
+海洋與水文｜原站線索。選擇符合地區與年期的單卡。
+G-WB5115 年淡水取水量占境內資源比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5115.txt
+G-Y026 每立方公尺淡水取水所對應 GDP（2015 年不變美元） https://hch-stack.github.io/GeoTeachAI/cards/G-Y026.txt
+G-Y030 年淡水取水量（十億立方公尺） https://hch-stack.github.io/GeoTeachAI/cards/G-Y030.txt
+G-Y031 境內可再生淡水總量 https://hch-stack.github.io/GeoTeachAI/cards/G-Y031.txt
+G-Y032 人均境內可再生淡水量（立方公尺） https://hch-stack.github.io/GeoTeachAI/cards/G-Y032.txt
+EXT031 英格蘭｜水文站點與河流 https://hch-stack.github.io/GeoTeachAI/cards/EXT031.txt
+OC01 西北太平洋及西北大西洋｜海流分量與觀測密度 https://hch-stack.github.io/GeoTeachAI/cards/OC01.txt
+OC02 南半球兩處西岸｜海流分量與觀測密度 https://hch-stack.github.io/GeoTeachAI/cards/OC02.txt
+OC03 印度洋西南部｜海流分量與觀測密度 https://hch-stack.github.io/GeoTeachAI/cards/OC03.txt
+OC04 南太平洋｜海流分量與觀測密度 https://hch-stack.github.io/GeoTeachAI/cards/OC04.txt
+Q13 七處外海長期平均海流 https://hch-stack.github.io/GeoTeachAI/cards/Q13.txt
+ZO02 日本以東｜浮標海流與海溫 https://hch-stack.github.io/GeoTeachAI/cards/ZO02.txt
+ZO03 阿拉斯加灣｜浮標海流與海溫 https://hch-stack.github.io/GeoTeachAI/cards/ZO03.txt
+ZO04 加州外海｜浮標海流與海溫 https://hch-stack.github.io/GeoTeachAI/cards/ZO04.txt
+ZO05 赤道東太平洋｜浮標海流與海溫 https://hch-stack.github.io/GeoTeachAI/cards/ZO05.txt
+ZO06 秘魯外海｜浮標海流與海溫 https://hch-stack.github.io/GeoTeachAI/cards/ZO06.txt

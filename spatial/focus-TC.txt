@@ -1,0 +1,13 @@
+臺中｜TC
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+僅土地覆蓋 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=TC&view=0
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+建成區 | 13820 | 95.97
+樹木 | 514 | 3.57
+草地 | 37 | 0.26
+耕地 | 22 | 0.15
+裸地或稀疏植被 | 7 | 0.05

@@ -1,0 +1,27 @@
+GeoTeachAI｜外部 AI 製圖指引
+先確認地點、現象、期間與分析單位。不要捏造結果。教師只需開連結核對設定，按「開始分析」。未執行 Python 請說明尚未計算。兩種方式擇一。
+
+1. 不確定怎麼選圖層時，把不含個資的單一地區中文問題做 URL 編碼，接在下列網址的 ask= 後。頁面依關鍵字建議，無法解析時須讓老師確認。不要聲稱網站能回答任何問題。
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?ask=臺灣測站距河流1公里內外的坡度有何不同
+
+2. 能選方法時，優先使用下方完整參數網址。請讀地名表取得 box，或由教師框選。不帶 zone 為矩形。按界線統計請從 zones.json 取鍵名和座標，設定 zone=完整鍵名及 box。邊界排除待核。
+https://hch-stack.github.io/GeoTeachAI/spatial/zones.json
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?zone=淡水河流域&box=121.192809,24.427469,121.861801,25.188521&base=surface&layers=rain,streams&month=9
+https://hch-stack.github.io/GeoTeachAI/spatial/areas31.json 各區站點預先統計，無資料不補零
+https://hch-stack.github.io/GeoTeachAI/spatial/match31.json 20 個同址樣點，土壤依 0–5、5–15、15–30 公分排列。地質圖源 154，年齡為百萬年前。土地覆蓋為 2021 格點。
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=-180,-90,180,90&base=relief&layers=soil,rock,cover,coasts&depth=0
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=118,21,123,26.5&base=surface&layers=streams,stations&month=7&mode=all&analysis=overlay&km=1
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=120.925,23.45,120.962,23.489&base=detail&layers=&month=7&mode=all&analysis=slope&km=1
+
+box 西,南,東,北，十進位度，西大於東跨換日線。base 單選 relief 全球含海底 0.25 度、surface 臺灣地表 9 角秒、detail 連網分區高程（南北緯 85° 內，最多 16 塊 z10–12，超過請縮小）或 none 留白。
+layers 逗號多選。coasts 概略海岸、rivers 全球主要河段與湖心線、streams 臺灣河網、plates 板塊邊界。quakes 2020–2024 規模至少 6 地震、volcano 1900–2024 重大噴發、climate NASA POWER 2001–2025 氣候樣點、stations 氣象署常年值、auto 自動站單一時刻、rain 自動站月雨量（限 2026 年 9–11 月）。month 1–12 改變氣候樣點、站點月雨量與常年值，不會篩選事件。
+analysis 單選 basic 筆數與高度、river 最近河線距離與環域（須有 streams 或 rivers）、slope 坡度坡向（須有高度底圖）、overlay 河流環域內外坡度比較（須有河線與高度）。後三者缺少點圖層時取 12 × 9 個等經緯度樣點。距離為局部平面估算，不含完整水系，不做風險判定。坡向下坡正北 0° 順時針。海面海底未排除。
+mode all 全框、ew 東西、ns 南北、near 框中心半徑。km 正數公里，near 與河流共用，streams 優先且上限 100，rivers 上限 500，僅中心距離上限 20100。距河超過資料搜尋上限屬未知。沒有符合點位不可當成現象不存在。
+資料與限制
+https://hch-stack.github.io/GeoTeachAI/spatial/auto.json 自動站快照，非即時
+https://hch-stack.github.io/GeoTeachAI/spatial/weather31.txt 自動站與臺北市水利處逐日雨量
+https://www.ncei.noaa.gov/data/global-summary-of-the-day/doc/readme.txt GSOD 非美站限原站取用，不提供衍生年值
+https://hch-stack.github.io/GeoTeachAI/spatial/stations.json 臺灣測站 1–12 月及年值，2020 年底站址
+https://hch-stack.github.io/GeoTeachAI/spatial/local.json
+https://hch-stack.github.io/GeoTeachAI/spatial/atlas.json
+https://hch-stack.github.io/GeoTeachAI/spatial/layers.json

@@ -1,0 +1,17 @@
+人口與聚落｜原站線索。選擇符合地區與年期的單卡。
+G-SI5213 15歲以上就業人口比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5213.txt
+G-SI5218 15至64歲勞動參與率（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5218.txt
+G-SI5219 0至14歲人口數（人） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5219.txt
+G-SI5220 65歲以上人口數（人） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5220.txt
+G-SI5221 15至64歲人口數（人） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5221.txt
+G-SI5222 鄉村人口數（人） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5222.txt
+G-WB5117 淨遷移人數（人） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5117.txt
+G-WB5118 其他需要國際保護者按庇護地統計（人） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5118.txt
+G-WB5121 聯合國難民署職權內難民按原籍統計（人） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5121.txt
+G-WB5122 近東救濟工程處職權內難民按庇護地統計（人） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5122.txt
+G-WB5126 戰鬥相關死亡估計（人） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5126.txt
+G-WB5129 每十萬人故意殺人死亡數 https://hch-stack.github.io/GeoTeachAI/cards/G-WB5129.txt
+G-Y036 都市供電普及率 https://hch-stack.github.io/GeoTeachAI/cards/G-Y036.txt
+G-Y055 最大城市人口占都市人口（%） https://hch-stack.github.io/GeoTeachAI/cards/G-Y055.txt
+G-Y057 鄉村人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/cards/G-Y057.txt
+G-Y058 都市人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/cards/G-Y058.txt

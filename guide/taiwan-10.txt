@@ -1,0 +1,17 @@
+臺灣地方｜原站線索。選擇符合地區與年期的單卡。
+G-LT5204 市有路邊停車格收費比重 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5204.txt
+G-LT5205 窄路占全市道路長度的比例 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5205.txt
+G-LT5206 道路挖掘申請的來源 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5206.txt
+G-LT5207 路燈採用 LED 的比率 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5207.txt
+G-LT5208 登記工廠平均廠地規模 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5208.txt
+G-LT5209 商業設立與歇業的差額 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5209.txt
+G-LT5210 公有傳統市場的平均攤位數 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5210.txt
+G-LT5211 直潭配水量相對總出水量 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5211.txt
+G-LT5212 二級污水處理量與收集量 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5212.txt
+G-LT5213 公共污水下水道累計接管戶 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5213.txt
+G-LT5214 醫院加護病床的配置比重 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5214.txt
+G-LT5215 消防車隊中的雲梯車 https://hch-stack.github.io/GeoTeachAI/cards/G-LT5215.txt
+G-NT01 臺北市森林裡，樹林和竹林哪個面積大？ https://hch-stack.github.io/GeoTeachAI/cards/G-NT01.txt
+G-NT02 臺北市樹林的組成 https://hch-stack.github.io/GeoTeachAI/cards/G-NT02.txt
+G-NT03 臺北市森林統計的年際斷點 https://hch-stack.github.io/GeoTeachAI/cards/G-NT03.txt
+G-NT05 兩次採樣的變化方向 https://hch-stack.github.io/GeoTeachAI/cards/G-NT05.txt

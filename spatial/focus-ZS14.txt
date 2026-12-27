@@ -1,0 +1,35 @@
+呵叻高原｜ZS14
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+ISRIC SoilGrids CC BY 4.0 https://soilgrids.org/ ，GeoTeachAI 換算及重整。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+0–5 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS14&view=0
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+呵叻高原 | 103.0 | 16.0 | 耕地 | 5.7 | 32.5 | 39.5 | 22.2
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 13717 | 95.26
+草地 | 361 | 2.51
+樹木 | 318 | 2.21
+裸地或稀疏植被 | 4 | 0.03
+
+5–15 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS14&view=1
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+呵叻高原 | 103.0 | 16.0 | 耕地 | 5.7 | 34.1 | 39.0 | 10.0
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 13717 | 95.26
+草地 | 361 | 2.51
+樹木 | 318 | 2.21
+裸地或稀疏植被 | 4 | 0.03
+
+15–30 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS14&view=2
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+呵叻高原 | 103.0 | 16.0 | 耕地 | 5.7 | 34.5 | 38.7 | 5.9
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 13717 | 95.26
+草地 | 361 | 2.51
+樹木 | 318 | 2.21
+裸地或稀疏植被 | 4 | 0.03
