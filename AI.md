@@ -15,3 +15,7 @@
 無法取用時請教師貼入資料卡的「複製給 AI」內容，並分開說明哪些來自使用者貼文、哪些曾親自查證。自備資料不產生分享連結。
 
 4. [可調設定](api/options.json) 允許 RG 區域折線與散布圖額外指定起迄年，限同一筆 meta.years 中兩個遞增年份。year 保留原資料期間。無法分層讀取時可試 [單頁摘要](https://hch-stack.github.io/GeoTeachAI/quick.html)。[區界](api/regions.json)、[WMTS](api/wmts.json) 與[跨來源案例](api/comparison.json) 的使用限制須一併說明。
+
+## 依學習內容找資料
+
+讀取 [課綱對照表](api/curriculum.json)，以 items 中的 stage、topic、code、content 選條目。official 連到國教院原文，cards 附資料卡和原始網址。配對為本站教學建議。請說明 gap 所列仍需查證的證據，空清單不可自行猜卡號。

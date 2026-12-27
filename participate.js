@@ -17,6 +17,7 @@ function updateLabels() {
 }
 if (query.get('type') === 'suggest') purpose.value = 'suggest'
 else if (/^[A-Za-z0-9_-]{1,40}$/.test(query.get('id') || '')) subject.value = query.get('id')
+if (purpose.value==='suggest' && query.get('code')) reason.value='對應課綱 '+query.get('code').slice(0,30)+'　'
 updateLabels()
 purpose.onchange = updateLabels
 field('contribute').oninput = e => {

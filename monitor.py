@@ -21,6 +21,8 @@ def sources():
             urls[item[key]].add(item['id'])
     for level in ['adm0','adm1']:
         urls[read('regions')[level]['source']].add(level)
+    urls[read('curriculum')['source']].add('課綱')
+    urls['https://forms.gle/mjpzQpvxg2ZSvfqYA'].add('表單')
     return urls
 
 def classify(status):

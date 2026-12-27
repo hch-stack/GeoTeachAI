@@ -31,6 +31,13 @@ def check():
         assert len(rows)*len(info['codes'])==info['checks'],k
         for row in rows:
             assert all(math.isfinite(float(row[3+j])) for j in range(len(info['codes']))),k
+    syllabus=json.loads(Path('api/curriculum.json').read_text())
+    public(syllabus['source'])
+    for item in syllabus['items']:
+        assert item['content'].strip() and item['stage'] and item['page']>0
+        assert item['ids']==[d['id'] for d in item['cards']]
+        for d in item['cards']:
+            assert d['sources']==cards[d['id']]['links']
     files=subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
     size=sum(Path(f).stat().st_size for f in files if f)
     assert size<=300_000_000,size

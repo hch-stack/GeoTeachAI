@@ -364,6 +364,7 @@
     "comparison": "https://hch-stack.github.io/GeoTeachAI/api/comparison.json",
     "verified": "https://hch-stack.github.io/GeoTeachAI/api/verified.json",
     "wmts": "https://hch-stack.github.io/GeoTeachAI/api/wmts.json",
-    "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json"
+    "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
+    "curriculum": "https://hch-stack.github.io/GeoTeachAI/api/curriculum.json"
   }
 }

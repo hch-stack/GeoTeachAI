@@ -47,3 +47,7 @@
 ### 管理者設定
 
 [檢查主分支規則](https://github.com/hch-stack/GeoTeachAI/settings/rules)。倉庫內的 [main-review.json](.github/main-review.json) 只是規則範本。若尚未啟用，至 Settings → Rules → Rulesets → New ruleset → Import a ruleset，匯入 JSON 並確認 Active，指定 main、至少 1 人核准、更新後重審、所有討論已解決、GeoTeachAI quality 通過，以及禁止強制推送和刪除。啟用前請安排另一位有寫入權的維護者，作者不能核准自己的修改。若教師從自己的 Fork 送件，倉庫擁有者可負責核准。
+
+## 維護課綱
+
+編輯 curriculum.json 的 ids，先核對國教院官方 PDF、課綱代碼、頁碼與學習內容，再確認卡號已公開並列出仍需查證的 gap。不可把本站配對標示為官方推薦。原始檔改版須重核指紋與頁碼偏移。執行 python build.py 及 python quality.py，送交第二人複核。
