@@ -1,6 +1,7 @@
 C21 水庫三類用水結構
 https://data.gov.tw/dataset/32728
 核對原檔 https://opendata.wra.gov.tw/api/v2/43f3501e-c152-4774-ae8c-e2aa9efc1ad0?sort=_importdate%20asc&format=JSON
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C21.json
 2025 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C21.csv
 按原表各標的用水量總計計算農業、生活、工業占比。排除缺項或零分母，不含發電放流與回流。 已排除一筆名稱含問號的水庫，不能宣稱全數。

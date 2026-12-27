@@ -1,5 +1,6 @@
 C28 西歐｜製造業附加價值占 GDP
 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C28.json
 2024 年｜法國、德國、荷蘭 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C28.csv
 只比較所列三地，不代表整個區域。NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。跨年比較請核對相同地區和口徑。

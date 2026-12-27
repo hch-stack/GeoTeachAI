@@ -3,6 +3,7 @@ https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/RG21.json
 尼日、塞內加爾、馬利｜2010–2024，共同有值 15 年 · %、%
 https://hch-stack.github.io/GeoTeachAI/samples/RG21.csv
 全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。森林占土地面積：不等同原始森林比例。

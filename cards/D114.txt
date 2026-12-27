@@ -1,6 +1,7 @@
 D114 高科技產品占製造品出口
 https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/D114.json
 2022 年，164 個經濟體 · %
 https://hch-stack.github.io/GeoTeachAI/samples/D114.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。僅納入世界銀行經濟體清單中有值的地區，缺項不得補零。

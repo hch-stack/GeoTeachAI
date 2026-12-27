@@ -1,6 +1,7 @@
 PH07 窪地不一定低於海平面
 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
 核對原檔 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH07.json
 圖資 5.0.0，比例尺 1:10,000,000 · 度、公尺
 https://hch-stack.github.io/GeoTeachAI/samples/PH07.csv
 圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。

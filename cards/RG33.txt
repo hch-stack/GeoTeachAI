@@ -3,6 +3,7 @@ https://data.worldbank.org/indicator/IS.AIR.PSGR
 https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/RG33.json
 美國、加拿大｜2010–2021，共同有值 12 年 · 人次、百萬噸公里
 https://hch-stack.github.io/GeoTeachAI/samples/RG33.csv
 全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。航空客運量：依在當地註冊的航空公司計，非機場旅客總量。鐵路貨運周轉量：重量與運距乘積。

@@ -1,6 +1,7 @@
 N10 十度經緯網
 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip
 核對原檔 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/N10.json
 全球十度經緯網，版本 4.1.0 · 度
 https://hch-stack.github.io/GeoTeachAI/samples/N10.csv
 東經與北緯為正，西經與南緯為負。180 度經線只列一次。兩條 0 度線的方向不同。來源 dd 欄與標示有不一致（如西經100度），本表依 degrees 和 direction 重建正負號。

@@ -1,5 +1,6 @@
 C91 俄羅斯與北美｜人均能源使用
 https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C91.json
 2024 年｜俄羅斯、加拿大、美國 · 公斤油當量／人
 https://hch-stack.github.io/GeoTeachAI/samples/C91.csv
 只比較所列三地，不代表整個區域。以初級能源為基礎，非家庭用量

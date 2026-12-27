@@ -1,6 +1,7 @@
 CL27 澳洲｜北部季風與南部冬雨
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=130.84&latitude=-12.46&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL27.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL27.csv
 25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。

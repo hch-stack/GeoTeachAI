@@ -1,6 +1,7 @@
 C45 臺北市蔬菜交易來源
 https://data.gov.tw/dataset/131727
 核對原檔 https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=6400&kind=21&type=0&funid=a05013201&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C45.json
 2025 年 · 公斤、%
 https://hch-stack.github.io/GeoTeachAI/samples/C45.csv
 依來源地統計，含「其他」。交易地不是生產地，交易量不是消費量。

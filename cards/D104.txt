@@ -1,5 +1,6 @@
 D104 東非與北歐｜國會單院或下議院女性議席
 https://data.worldbank.org/indicator/SG.GEN.PARL.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/D104.json
 2022 年｜盧安達、肯亞、瑞典 · %
 https://hch-stack.github.io/GeoTeachAI/samples/D104.csv
 只比較所列三地，不代表整個區域。僅納入世界銀行經濟體清單中有值的地區，缺項不得補零。

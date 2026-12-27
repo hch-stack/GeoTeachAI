@@ -1,6 +1,7 @@
 C40 實質 GDP 年增率
 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C40.json
 2018 年，211 個經濟體 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C40.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。

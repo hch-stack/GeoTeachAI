@@ -1,5 +1,6 @@
 C42 縣市年末戶籍人口、0–14 歲及 65 歲以上
 https://data.gov.tw/dataset/77132
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C42.json
 2018–2020 · 人
 https://hch-stack.github.io/GeoTeachAI/samples/C42.csv
 各年 12 月逐齡加總，與現住人口概念不同，2017 年以前以區域與村里名核重。

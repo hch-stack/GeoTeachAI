@@ -1,6 +1,7 @@
 C75 可耕地占土地面積
 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C75.json
 2022 年，206 個經濟體 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C75.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。不同於永久作物用地。排除區域合計和缺值。

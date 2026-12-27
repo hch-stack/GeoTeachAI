@@ -3,6 +3,7 @@ https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS
 https://data.worldbank.org/indicator/NV.IND.TOTL.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/RG89.json
 哈薩克、土庫曼｜2010–2019，共同有值 10 年 · %、%
 https://hch-stack.github.io/GeoTeachAI/samples/RG89.csv
 全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。石油租占GDP：受成本和價格影響，非產油量。工業含營造業增加值占GDP：包括採礦與營造。

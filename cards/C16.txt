@@ -1,6 +1,7 @@
 C16 製造業附加價值占 GDP
 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C16.json
 2022 年，188 個經濟體 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C16.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。NV.IND.MANF.ZS。排除無代碼、彙總及缺值，各表比較須取交集。都市定義依各地，所得與 GDP 不可混用。

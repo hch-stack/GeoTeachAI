@@ -1,6 +1,7 @@
 C111 臺中市各區水稻面積與糙米產量
 https://data.gov.tw/dataset/91785
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=bf7d5634-281f-4aca-9a6b-7da2e2683de6
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C111.json
 2025 · 公頃、糙米公斤
 https://hch-stack.github.io/GeoTeachAI/samples/C111.csv
 水稻不含陸稻。使用原表水稻小計，不再加總品種，收穫面積為零時不計單產。

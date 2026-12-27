@@ -1,5 +1,6 @@
 C107 北非｜農業取水占淡水取水
 https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C107.json
 2022 年｜埃及、摩洛哥、突尼西亞 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C107.csv
 只比較所列三地，不代表整個區域。取水量非耗水量。

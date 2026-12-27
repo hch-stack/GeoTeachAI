@@ -1,6 +1,7 @@
 CL06 中南半島｜雨季高峰
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=105.85&latitude=21.03&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=108.2&latitude=16.05&format=JSON
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL06.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL06.csv
 25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
