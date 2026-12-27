@@ -145,6 +145,7 @@ for k,i in D.items():
  if k in S:
   msg.extend([i['period']+' · '+i['unit'],i['csv'],i['limit']])
   if len(S[k])<=30:msg.append('\n'.join(' | '.join(r) for r in [i['fields'],*S[k]]))
+ if k=='C02':msg.append('世界銀行 SP.POP.65UP.TO.ZS · 217 個經濟體，214 筆配對，CHI、GIB、XKX 未上圖。')
  if k in ['C49','C08','C41','C42']:msg.append('高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。')
  if links:
   body+='<section class="panel"><h2>用瀏覽器畫圖</h2>'
@@ -170,7 +171,12 @@ home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 91 份 CSV · 1 組連線取值。','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，不能推測年份、數值或宣稱已執行。']
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+msg[0]+'其中 91 張有 CSV，另有巴西官方連線。以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
+for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
+ row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
+ compare.extend([code+' '+row['title'],{'C49':'臺中 29 區。界線為 2025 年 10 月底，人口為 12 月底。分界 15、18、21、24%。','C08':'全臺 368 區或 22 縣市，先加總人數再算比例。分界 10、15、20、25%。界線 2025 年 10 月底。','C02':'世界銀行 217 個經濟體，214 筆配對，CHI、GIB、XKX 僅列原表。分界 10、15、20、25%。灰色不等於零。'}[code],D[code]['links'][0],row['url']])
+body+='<section class="panel"><h2>AI 讀不到網頁時</h2><p>以高齡人口為例，複製四張圖的來源、年份、分級和完整網址，貼到 AI 再提問。其他主題請從個別資料卡複製。</p><button data-copy="compare">複製高齡人口比較資料</button><details><summary>查看摘要與連結</summary><pre id="compare">'+esc('\n'.join(compare))+'</pre></details></section>'
 body+='<h2>第一層 · 選主題</h2><p>'+link('index.json','index.json')+'　'+link('api/guide.json','取用規則')+'　'+link('api/cards.json','完整資料卡')+'　'+link('catalog.csv','CSV 目錄')+'</p><ul>'
 for t in idx['topics']:body+='<li>'+link(t['browse_list'],t['topic']+' · '+str(t['browse_count']))+'　'+link(t['browse_page'],'網頁版')+'</li>'
 body+='</ul><h2>第二層 · 查原始來源與限制</h2><p>卡片內 access 為 source 時請回原站，csv 可取固定快照，live 須連網。無法取值請說明。</p>'
