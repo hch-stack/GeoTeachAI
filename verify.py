@@ -13,3 +13,10 @@ for r in read('api/charts'):
 for k in read('api/cards'):
  assert p.Path('data/'+k+'.html').is_file() and p.Path('cards/'+k+'.txt').is_file()
 print('PASS',len(read('api/charts'))-int(len(sys.argv)<2))
+assert read('index')['topics']==read('api/guide')['topics']
+seen=[]
+for t in read('index')['topics']:
+ cards=read('api/'+t['browse_list'].split('/')[-1][:-5])
+ assert len(cards)==t['browse_count']
+ seen.extend(c['id'] for c in cards)
+assert sorted(seen)==sorted(read('api/cards'))
