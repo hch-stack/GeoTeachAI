@@ -132,7 +132,7 @@ draw(mode,raw) if mode=='R3901' or (mode=='C49' and kind=='bar') else graph(kind
 <script>
 const cards=@@CARDS@@,samples=@@SAMPLES@@,base='https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/',el=id=>document.getElementById(id)
 const q=el('q'),pick=el('pick'),msg=el('msg'),mode=el('mode'),file=el('file'),run=el('run'),statusBox=el('status'),save=el('save'),chart=el('chart')
-function show(){let c=cards[pick.value];el('use').hidden=!c||(!samples[c.id]&&c.id!=='R3901');el('copy').disabled=!c;el('notice').textContent='';msg.value=c?[c.id+' '+c.title,...c.links,c.note,...(samples[c.id]||[]).map(r=>r.join(' ')),'請查核來源、時間、地區、單位及限制。若畫圖請用 Python。無法查證或執行請明說。'].join('\n'):'';if(c&&samples[c.id])msg.value=msg.value.replace(samples[c.id][0].join(' '),(({C49:'行政區 年底 總人口(人) 65歲以上人口(人)',C03:'國家 代碼 年份 年中人口(人)',C04:'國家 代碼 年份 人口密度(人/平方公里陸地)'})[c.id]||'地區 代碼 年份 數值（'+meta[c.id][1]+'）')+'\n'+samples[c.id][0].join(' '))}
+function show(){let c=cards[pick.value];el('use').hidden=!c||(!samples[c.id]&&c.id!=='R3901');el('copy').disabled=!c;el('notice').textContent='';msg.value=c?[c.id+' '+c.title,...c.links,c.note,...(meta[c.id]?['無法執行 Python 時，請原樣提供符合需求的瀏覽器製圖網址，不得聲稱已完成。',...allowed(c.id).map(t=>types[t]+' '+site+'?id='+c.id+'&year='+meta[c.id][0]+'&chart='+t)]:[]),...(samples[c.id]||[]).map(r=>r.join(' ')),'請查核來源、時間、地區、單位及限制。若畫圖請用 Python。無法查證或執行請明說。'].join('\n'):'';if(c&&samples[c.id])msg.value=msg.value.replace(samples[c.id][0].join(' '),(({C49:'行政區 年底 總人口(人) 65歲以上人口(人)',C03:'國家 代碼 年份 年中人口(人)',C04:'國家 代碼 年份 人口密度(人/平方公里陸地)'})[c.id]||'地區 代碼 年份 數值（'+meta[c.id][1]+'）')+'\n'+samples[c.id][0].join(' '))}
 q.oninput=()=>{let list=Object.values(cards).filter(c=>(c.id+' '+c.title).toLowerCase().includes(q.value.trim().toLowerCase()));pick.replaceChildren(...list.map(c=>new Option(c.id+' '+c.title,c.id)));if(!list.length)pick.add(new Option('找不到資料，請縮短關鍵字',''));show()}
 pick.onchange=show;
 el('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg.value);el('notice').textContent='已複製'}catch{msg.select();el('notice').textContent='請手動複製選取文字'}}
@@ -188,6 +188,7 @@ q.oninput();pick.value='C49';show()
 el('rows').addEventListener('input',()=>{if(el('credit').value.startsWith('教學虛構'))el('credit').value=''})
 el('use').onclick=()=>{mode.value=pick.value;selectMode();el('studio').scrollIntoView()}
 const args=new URLSearchParams(location.search)
+for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 if(args.size){
  const k=args.get('id'),typ=args.get('chart')
  el('studio').scrollIntoView()

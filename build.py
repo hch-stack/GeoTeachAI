@@ -63,6 +63,8 @@ for k,i in D.items():
  P('data/'+k+'.html').write_text(page(name,body))
 P('directory.html').write_text(page('地理資料目錄',intro+'<ol>'+''.join(directory)+'</ol>'))
 P('ai.html').write_text(page('GeoTeachAI · AI 資料入口',intro+'<p><a href="index.json">完整索引</a> · <a href="directory.html">所有資料卡</a> · <a href="routes.json">可製圖網址</a></p>先核對資料卡和原站。不能執行 Python 時請原樣提供對應網址，請老師點開後在瀏覽器執行。<ul>'+''.join(f'<li><a href="data/{k}.html">{k} {esc(D[k]["title"])}</a> · {esc(D[k]["links"][0])}</li>' for k in dict.fromkeys(['C49','R3901','N36C','N36D','N36F','M-08',*meta]))+'</ul>'))
+page_ai=P('ai.html')
+page_ai.write_text(page_ai.read_text().replace('</html>','<h2>可直接交給教師的 Python 製圖連結</h2><ol>'+''.join(f'<li>{k} {esc(D[k]["title"])} {typ} <a href="{esc(u)}">{esc(u)}</a></li>' for k,types in routes.items() for typ,u in types.items())+'</ol></html>'))
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+site+x+'</loc></url>' for x in ['','ai.html','directory.html']+['data/'+k+'.html' for k in D])+'</urlset>')
 P('.nojekyll').touch()
 template=P('tool.template').read_text()
