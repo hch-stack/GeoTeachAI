@@ -19,7 +19,7 @@
 <h2>3　選你要的成果</h2>
 <p><b>想直接畫圖</b>　按下方按鈕，等瀏覽器畫好圖。可修改分級方式，展開「處理過程」查看算法，再下載 SVG 圖檔插入簡報。首次開啟需連網。</p>
 <a class="btn" href="@@TW@@">畫出臺灣縣市高齡比例圖 →</a>
-<p><b>想交給自己的 AI</b>　複製下面這段，貼到 ChatGPT 或 Gemini。也可以改成你想教的問題。</p>
+<p><b>想交給自己的 AI</b>　複製下面這段，貼到 ChatGPT 或 Claude。也可以改成你想教的問題。</p>
 <button data-copy="example">複製提問範例</button>
 <pre id="example">https://hch-stack.github.io/GeoTeachAI/data/C08.html
 我是國中地理老師。請依這張資料卡比較臺灣各縣市 2025 年底高齡人口比例。列出資料來源、期間、算法和限制，用 Python 畫地圖。如果不能畫，請提供資料卡上的縣市製圖連結。若讀不到網址請直說，不要猜數字。</pre>
