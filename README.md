@@ -1,6 +1,7 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
 # 地理教學 AI · GeoTeachAI
+作者 **HgeoH**　·　[教師使用說明](https://hch-stack.github.io/GeoTeachAI/teacher.html)
 
 [推薦資料](https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest) · [回報錯誤或更正](https://forms.gle/mjpzQpvxg2ZSvfqYA) · [共同維護與審查制度](CONTRIBUTING.md)
 
