@@ -40,10 +40,10 @@ def handout(site):
            areas[0]['credit']]
     for a in areas:
         assert sum(x['count'] for x in a['classes'])==a['valid']
-        names=' '.join(f"{x['label']}{x['count']}" for x in a['classes'])
-        lines.extend([f"{a['area']} {a['method']} 有效{a['valid']} 缺{a['missing']} {names}，最多{a['classes'][0]['percent']}%",a['reproduce']])
-    lines+=['世界樣點｜按距離分兩組，比較中位數。排除 ZS01（水利署，河網不同）、ZS31（距離缺值）。可改門檻，等於門檻歸近組，列兩組編號。',*Path('spatial/points35.txt').read_text().splitlines(),
-            '兩組比較圖（預設100公里，網址 km 可改為1至499整數） '+site+'spatial/groups36.html?km=100',
+        names=' '.join(f"{x['label']}{x['count']}格({100*x['count']/a['valid']:.4f}%)" for x in a['classes'])
+        lines.extend([f"{a['area']} {a['method']} 有效{a['valid']} 缺{a['missing']} {names}",a['reproduce']])
+    lines+=['世界樣點｜按距離分兩組，比較中位數。排除 ZS01（水利署，河網不同）、ZS31（距離缺值）。可改門檻，等於門檻歸近組，逐組列出所有 ZS 編號再算。',*Path('spatial/points35.txt').read_text().splitlines(),
+            '兩組比較圖（請直接印出完整網址，勿只給標題。預設100公里，網址 km 可改為1至499整數） '+site+'spatial/groups36.html?km=100',
             '格數與百分比不可混用。樣點的坡度用度、距離用公里、黏土用百分比，分組圖沿用原單位。非隨機樣點，勿推因果。']
     Path('spatial/inquiry36.txt').write_text('\n'.join(lines)+'\n')
     return lines

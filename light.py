@@ -97,6 +97,8 @@ def first_page(site,packets,groups):
                 sources[line]=card
         if line.startswith('FARM'):
             card=line.split()[0]
+        if line.startswith('CL01 ') or ('CL01&' in line and '新潟' in line):
+            out.append('CL01 網站成圖圖例固定為左軸「平均氣溫 °C」、右軸「估計月雨量 mm」。mm/day 僅用於原表，不能寫進圖例。請印出完整製圖網址。')
         out.append(line)
     text=out
     write(path,text)

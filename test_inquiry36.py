@@ -18,6 +18,8 @@ class SingleEntry(unittest.TestCase):
     def test_entry(self):
         body=Path('spatial/inquiry36.txt').read_text()
         self.assertIn(body,Path('ready.txt').read_text())
+        self.assertIn("估計月雨量 mm",Path("ready.txt").read_text())
+        self.assertIn("建成區2993格(16.7104%)",body)
         for a in json.loads(Path('spatial/areas35.json').read_text()):
             self.assertIn(a['reproduce'],body)
             self.assertIn('有效'+str(a['valid']),body)

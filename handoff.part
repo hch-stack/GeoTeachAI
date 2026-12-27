@@ -1,7 +1,7 @@
 <div id="handoff" class="narrow">
 <div class="kicker">GeoTeachAI　／　教師工具</div>
 <h1>交給我的 AI</h1>
-<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/ready.txt?v=36</span></p><p><a href="ready.txt">查看常用資料摘要</a> · <a download href="spatial/inquiry36.txt">下載探究包（土地覆蓋與世界樣點）</a> · <a href="spatial/groups36.html?km=100">比較河川遠近</a> · <a href="guide/start.txt">全部資料短目錄</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。AI 讀不到時，請選下方資料包下載再上傳。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
+<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/ready.txt?v=36.1</span></p><p><a href="ready.txt">查看常用資料摘要</a> · <a download href="spatial/inquiry36.txt">下載探究包（土地覆蓋與世界樣點）</a> · <a href="spatial/groups36.html?km=100">比較河川遠近</a> · <a href="guide/start.txt">全部資料短目錄</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。AI 讀不到時，請選下方資料包下載再上傳。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
 <details class="panel"><summary>按主題複製給 AI</summary><p>選一個主題，貼到對話後說明地區和年份。若 AI 無法繼續找，點主題，複製對應卡片的網址。</p>@@TOPICS@@</details>
 <form class="panel" id="prepare">
 <label for="question">1　你想探討什麼？</label>
@@ -36,4 +36,4 @@
 <p>啟動包只有使用說明。上方選好表格後再下載「完整提問檔」，就會包含數值。無法連網時，請從<a href="directory.html?kind=csv">有表格的資料卡</a>下載 CSV 一起上傳。若不能上傳，請按卡片的「複製給 AI」，並補上需要的數值。</p>
 <p>試用人口老化範例　<a href="samples/C49.csv" download>下載臺中市 29 區表格</a> · <a href="data/C49.html">查看來源</a></p></details>
 <p><strong>不用 AI</strong>　<a href="curriculum.html">依課綱找</a>　<a href="directory.html">自己找資料</a>　<a href="charts.html">直接畫圖</a></p><small>不會帶入你的問題。找資料時請另輸入關鍵字，或直接看<a href="directory.html?q=高齡">高齡人口</a>、<a href="directory.html?q=剖面">地形剖面</a>。</small></section>
-</div><script defer src="handoff.js?v=36"></script>
+</div><script defer src="handoff.js?v=36.1"></script>
