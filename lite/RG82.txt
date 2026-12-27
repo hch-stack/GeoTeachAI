@@ -1,0 +1,72 @@
+RG82 拉丁美洲｜幼年與高齡
+墨西哥、巴西、阿根廷｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。零至十四歲人口占比：含14歲。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+The World Bank: World Development Indicators: SP.POP.0014.TO.ZS Population ages 0-14 (% of total population) — United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division | SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG82.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG82 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG82.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG82.csv
+共 45 筆。第一列核對 墨西哥 | MEX | 2010 | 29.7720329865474 | 6.09750132223508
+畫圖 1 阿根廷｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=ARG&metric=SP.POP.0014.TO.ZS
+畫圖 2 阿根廷｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=ARG&metric=SP.POP.65UP.TO.ZS
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=ARG
+畫圖 4 巴西｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=BRA&metric=SP.POP.0014.TO.ZS
+畫圖 5 巴西｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=BRA&metric=SP.POP.65UP.TO.ZS
+畫圖 6 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=BRA
+畫圖 7 墨西哥｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=MEX&metric=SP.POP.0014.TO.ZS
+畫圖 8 墨西哥｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=MEX&metric=SP.POP.65UP.TO.ZS
+畫圖 9 墨西哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=MEX
+經濟體 | 代碼 | 年份 | 零至十四歲人口占比（%） | 65 歲以上人口占比（%）
+墨西哥 | MEX | 2010 | 29.7720329865474 | 6.09750132223508
+墨西哥 | MEX | 2011 | 29.3751716772477 | 6.18329821949573
+墨西哥 | MEX | 2012 | 29.0183118156619 | 6.28324051040382
+墨西哥 | MEX | 2013 | 28.6828647635981 | 6.39365899489954
+墨西哥 | MEX | 2014 | 28.3445326761251 | 6.51446394948331
+墨西哥 | MEX | 2015 | 27.9777528149171 | 6.65084837815842
+墨西哥 | MEX | 2016 | 27.5802572831292 | 6.8015894842814
+墨西哥 | MEX | 2017 | 27.1658495783116 | 6.96592017390268
+墨西哥 | MEX | 2018 | 26.7483787169189 | 7.14422403295026
+墨西哥 | MEX | 2019 | 26.3467733838135 | 7.33464157467799
+墨西哥 | MEX | 2020 | 25.9842947015035 | 7.48607987451515
+墨西哥 | MEX | 2021 | 25.6612568545109 | 7.58575873574664
+墨西哥 | MEX | 2022 | 25.3113209855908 | 7.74526983999124
+墨西哥 | MEX | 2023 | 24.9179721383635 | 7.98664578990007
+墨西哥 | MEX | 2024 | 24.5094927322392 | 8.24857017950351
+巴西 | BRA | 2010 | 24.7077541372658 | 6.66688609315066
+巴西 | BRA | 2011 | 24.2289729512882 | 6.88200029275714
+巴西 | BRA | 2012 | 23.7494519491259 | 7.11476668920292
+巴西 | BRA | 2013 | 23.2696192059022 | 7.37028483055902
+巴西 | BRA | 2014 | 22.8142776949133 | 7.65357587023447
+巴西 | BRA | 2015 | 22.4022029603472 | 7.95680732355772
+巴西 | BRA | 2016 | 22.0157734610601 | 8.26857395268557
+巴西 | BRA | 2017 | 21.6593948870768 | 8.5916529152697
+巴西 | BRA | 2018 | 21.3525316348572 | 8.92785021515533
+巴西 | BRA | 2019 | 21.0598118773538 | 9.27307434876159
+巴西 | BRA | 2020 | 20.7566949222876 | 9.59866487647293
+巴西 | BRA | 2021 | 20.4706372304111 | 9.91109990998152
+巴西 | BRA | 2022 | 20.2024769910192 | 10.251784783293
+巴西 | BRA | 2023 | 19.9359520540445 | 10.6336314676644
+巴西 | BRA | 2024 | 19.6651396335929 | 11.0491844889702
+阿根廷 | ARG | 2010 | 25.680586139157 | 10.4021031811045
+阿根廷 | ARG | 2011 | 25.4937170237217 | 10.5160940359427
+阿根廷 | ARG | 2012 | 25.3153574386188 | 10.6423346589394
+阿根廷 | ARG | 2013 | 25.1502863661773 | 10.7671573801093
+阿根廷 | ARG | 2014 | 25.0138297580693 | 10.894142131574
+阿根廷 | ARG | 2015 | 24.887393365487 | 11.0315216694284
+阿根廷 | ARG | 2016 | 24.7475897865741 | 11.1688143183761
+阿根廷 | ARG | 2017 | 24.5791315086803 | 11.3071247613454
+阿根廷 | ARG | 2018 | 24.3732916411389 | 11.4636515159043
+阿根廷 | ARG | 2019 | 24.0972913239252 | 11.6325391913594
+阿根廷 | ARG | 2020 | 23.6990914612707 | 11.7934339853714
+阿根廷 | ARG | 2021 | 23.2387470933239 | 11.9186207827562
+阿根廷 | ARG | 2022 | 22.7507462136988 | 12.0340800139112
+阿根廷 | ARG | 2023 | 22.190657287242 | 12.2030217969226
+阿根廷 | ARG | 2024 | 21.6039426858612 | 12.4160041547474

@@ -1,5 +1,6 @@
 C71 商品服務進口占GDP
 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C71.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C71.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C71.json

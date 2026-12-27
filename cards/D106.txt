@@ -1,5 +1,6 @@
 D106 青年失業率（ILO模型）
 https://data.worldbank.org/indicator/SL.UEM.1524.ZS
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/D106.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/D106.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/D106.json

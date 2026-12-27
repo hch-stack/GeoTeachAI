@@ -1,0 +1,16 @@
+PH01 格陵蘭與澳洲的同名海角
+圖資 5.0.0，比例尺 1:50,000,000｜度
+圖載代表點與實際位置可能有差異。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH01 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH01.csv
+共 2 筆。第一列核對 格陵蘭約克角 | Cape York | 24 | -68.2186 | 76.2189
+畫圖 1 格陵蘭與澳洲的同名海角 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH01&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 經度 | 緯度
+格陵蘭約克角 | Cape York | 24 | -68.2186 | 76.2189
+澳洲約克角 | Cape York | 51 | 142.5217 | -10.7107

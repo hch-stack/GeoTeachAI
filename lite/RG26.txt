@@ -1,0 +1,63 @@
+RG26 南部非洲｜礦產租和礦石出口
+南非、波札那、納米比亞｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。礦產租占GDP：經濟租不等於產值或礦藏量。礦石與金屬占商品出口：分母不含服務出口。
+The World Bank: World Development Indicators: NY.GDP.MINR.RT.ZS Mineral rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations. | TX.VAL.MMTL.ZS.UN Ores and metals exports (% of merchandise exports) — Comtrade database, United Nations (UN), publisher: UN Statistics Division; World Integrated Trade Solution system (WITS); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
+來源 https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MINR.RT.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MMTL.ZS.UN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG26.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG26 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG26.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG26.csv
+共 36 筆。第一列核對 南非 | ZAF | 2010 | 2.20832164667078 | 28.2409908532572
+畫圖 1 波札那｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=NY.GDP.MINR.RT.ZS
+畫圖 2 波札那｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=TX.VAL.MMTL.ZS.UN
+畫圖 3 波札那｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=BWA
+畫圖 4 納米比亞｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=NAM&metric=NY.GDP.MINR.RT.ZS
+畫圖 5 納米比亞｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=NAM&metric=TX.VAL.MMTL.ZS.UN
+畫圖 6 納米比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=NAM
+畫圖 7 南非｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=ZAF&metric=NY.GDP.MINR.RT.ZS
+畫圖 8 南非｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=ZAF&metric=TX.VAL.MMTL.ZS.UN
+畫圖 9 南非｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=ZAF
+經濟體 | 代碼 | 年份 | 礦產租占GDP（%） | 礦石與金屬占商品出口（%）
+南非 | ZAF | 2010 | 2.20832164667078 | 28.2409908532572
+南非 | ZAF | 2011 | 2.43339625717376 | 28.0454412835201
+南非 | ZAF | 2012 | 1.93209444082154 | 25.2999847349273
+南非 | ZAF | 2013 | 2.06617800745958 | 27.8724763359246
+南非 | ZAF | 2014 | 1.41413205264697 | 24.2293790861848
+南非 | ZAF | 2015 | 0.484685252972113 | 23.2733809317436
+南非 | ZAF | 2016 | 0.908658964178643 | 22.069403504453
+南非 | ZAF | 2017 | 0.865006959954753 | 24.185244340361
+南非 | ZAF | 2018 | 0.509756015166847 | 25.6101432342632
+南非 | ZAF | 2019 | 1.38576110729649 | 28.4545998457312
+南非 | ZAF | 2020 | 1.42688004952484 | 31.4389170033873
+南非 | ZAF | 2021 | 3.83186872976266 | 37.7780356859312
+波札那 | BWA | 2010 | 1.33622855939048 | 14.8128125013666
+波札那 | BWA | 2011 | 1.20501593357667 | 8.65765255185259
+波札那 | BWA | 2012 | 1.35326347337962 | 9.36861731308661
+波札那 | BWA | 2013 | 0.617000175777391 | 9.17675940466915
+波札那 | BWA | 2014 | 0.221227865232098 | 6.87842773234643
+波札那 | BWA | 2015 | 0.0458970459055873 | 7.23455616795649
+波札那 | BWA | 2016 | 0.059400480666283 | 4.03406783470444
+波札那 | BWA | 2017 | 0.0638031677366841 | 2.5686042046248
+波札那 | BWA | 2018 | 0.062240812691455 | 1.01152178764121
+波札那 | BWA | 2019 | 0.0539100990692102 | 0.782897705093807
+波札那 | BWA | 2020 | 0.0692367788657271 | 1.48964248285021
+波札那 | BWA | 2021 | 0.242401015769655 | 2.50339632023003
+納米比亞 | NAM | 2010 | 1.90274394248915 | 27.2440537959122
+納米比亞 | NAM | 2011 | 1.58560287259435 | 27.0724156333109
+納米比亞 | NAM | 2012 | 1.17565876827297 | 28.5258009515605
+納米比亞 | NAM | 2013 | 0.56432604132088 | 27.0692376564231
+納米比亞 | NAM | 2014 | 0.94761204800766 | 24.4448866918562
+納米比亞 | NAM | 2015 | 1.00339287496743 | 26.2402867219328
+納米比亞 | NAM | 2016 | 1.63512832007077 | 20.6938330168728
+納米比亞 | NAM | 2017 | 2.5751532371798 | 19.8156734654732
+納米比亞 | NAM | 2018 | 0.772592097720402 | 28.2843145094375
+納米比亞 | NAM | 2019 | 0.814900879106456 | 32.4864115651513
+納米比亞 | NAM | 2020 | 1.03656406986947 | 31.1750030209145
+納米比亞 | NAM | 2021 | 3.16791637362429 | 27.4732735217223

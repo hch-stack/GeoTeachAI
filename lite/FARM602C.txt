@@ -1,0 +1,40 @@
+FARM602C 2025 鳳梨｜各縣市的種植面積與收量
+2025 年全年作｜公頃、公斤
+未列地區不是零。全年面積可重複計作，不等於土地面積。勿混加縣市與鄉鎮。依本表原值，其他報表或加總可能有尾差。
+農業部農糧署農情報告資源網，GeoTeachAI 整理及配對行政區。
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+來源 https://data.gov.tw/dataset/7302
+查核 https://hch-stack.github.io/GeoTeachAI/api/crop-audit.json
+計算官方單產前需查收穫或結實面積，不可直接採用種植面積。
+建議 以圓面積比較總量，半徑與數值平方根成正比，圓心是代表點。 留意 比較圓面積，不比較半徑或行政區面積。未列不補零。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM602C.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py FARM602C 圖號。無法執行時只給相符的畫圖網址。
+另取界線 county https://hch-stack.github.io/GeoTeachAI/geo/county.json
+內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/FARM602C.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/FARM602C.csv
+共 17 筆。第一列核對 宜蘭縣 | 10002 | 31.21 | 614503
+配對 按代碼及全名配對，圓面積代表第3欄種植面積。灰色未列，不得填零。
+配對 按代碼及全名配對，圓面積代表第4欄收量。灰色未列，不得填零。
+畫圖 1 2025 鳳梨｜各縣市種植面積（公頃） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARM602C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
+畫圖 2 2025 鳳梨｜各縣市收量（公斤） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARM602C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
+行政區 | 行政區代碼 | 種植面積_公頃 | 收量_公斤
+宜蘭縣 | 10002 | 31.21 | 614503
+新竹縣 | 10004 | 0.32 | 5640
+苗栗縣 | 10005 | 1.77 | 51980
+彰化縣 | 10007 | 219.59 | 9453305
+南投縣 | 10008 | 930.11 | 44035987
+雲林縣 | 10009 | 852.50 | 32289563
+嘉義縣 | 10010 | 1493.44 | 38647672
+屏東縣 | 10013 | 3551.55 | 100120404
+臺東縣 | 10014 | 352.67 | 10189754
+花蓮縣 | 10015 | 108.89 | 3235474
+基隆市 | 10017 | 0.17 | 3180
+嘉義市 | 10020 | 77.99 | 2175307
+高雄市 | 64000 | 1417.73 | 49959247
+新北市 | 65000 | 4.73 | 71458
+臺中市 | 66000 | 168.26 | 7349495
+臺南市 | 67000 | 1488.13 | 45606032
+桃園市 | 68000 | 1.03 | 18128

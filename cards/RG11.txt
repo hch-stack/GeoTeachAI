@@ -1,6 +1,7 @@
 RG11 南亞｜農業用水與人均水資源
 https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/RG11.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG11.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。

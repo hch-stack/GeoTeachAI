@@ -1,0 +1,17 @@
+C82 北美洲｜農業用地占土地面積
+2024 年｜加拿大、美國、墨西哥｜%
+只比較所列三地，不代表整個區域。包括永久牧草地，不能當作可耕地占比
+The World Bank: World Development Indicators: AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C82.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C82 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C82.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C82.csv
+共 3 筆。第一列核對 加拿大 | CAN | 2024 | 6.46238920431918 | %
+畫圖 1 北美洲｜農業用地占土地面積 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C82&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+加拿大 | CAN | 2024 | 6.46238920431918 | %
+美國 | USA | 2024 | 46.0829796817026 | %
+墨西哥 | MEX | 2024 | 50.633799377556 | %

@@ -1,5 +1,6 @@
 C108 中亞｜人均內部可再生淡水資源
 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C108.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C108.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C108.json
 2022 年｜哈薩克、烏茲別克、吉爾吉斯 · 立方公尺／人

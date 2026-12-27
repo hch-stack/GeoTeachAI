@@ -1,0 +1,72 @@
+RG97 大洋洲｜農業與服務
+巴布亞紐幾內亞、斐濟、薩摩亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG97.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG97 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG97.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG97.csv
+共 45 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 19.6083870979546 | 44.1440002030136
+畫圖 1 斐濟｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=FJI&metric=NV.AGR.TOTL.ZS
+畫圖 2 斐濟｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=FJI&metric=NV.SRV.TOTL.ZS
+畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=FJI
+畫圖 4 巴布亞紐幾內亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=PNG&metric=NV.AGR.TOTL.ZS
+畫圖 5 巴布亞紐幾內亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=PNG&metric=NV.SRV.TOTL.ZS
+畫圖 6 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=PNG
+畫圖 7 薩摩亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=WSM&metric=NV.AGR.TOTL.ZS
+畫圖 8 薩摩亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=WSM&metric=NV.SRV.TOTL.ZS
+畫圖 9 薩摩亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=WSM
+經濟體 | 代碼 | 年份 | 農林漁業附加價值占 GDP（%） | 服務業附加價值占 GDP（%）
+巴布亞紐幾內亞 | PNG | 2010 | 19.6083870979546 | 44.1440002030136
+巴布亞紐幾內亞 | PNG | 2011 | 19.1997113715188 | 47.0232947143647
+巴布亞紐幾內亞 | PNG | 2012 | 19.2739507668723 | 49.6021773873939
+巴布亞紐幾內亞 | PNG | 2013 | 19.2600193533343 | 50.4989633986372
+巴布亞紐幾內亞 | PNG | 2014 | 17.6919442750767 | 44.4755050929294
+巴布亞紐幾內亞 | PNG | 2015 | 17.4570148144855 | 43.2812207145237
+巴布亞紐幾內亞 | PNG | 2016 | 17.8663092779446 | 43.4305809537829
+巴布亞紐幾內亞 | PNG | 2017 | 17.649568905745 | 41.5021183585627
+巴布亞紐幾內亞 | PNG | 2018 | 16.9738355202322 | 41.6473438003943
+巴布亞紐幾內亞 | PNG | 2019 | 16.9764457469667 | 41.8361672652699
+巴布亞紐幾內亞 | PNG | 2020 | 18.7553254780877 | 44.0310760674396
+巴布亞紐幾內亞 | PNG | 2021 | 18.9927879202426 | 42.6087360883136
+巴布亞紐幾內亞 | PNG | 2022 | 16.9085919325011 | 38.9579007220385
+巴布亞紐幾內亞 | PNG | 2023 | 16.9595908086069 | 42.0273807046412
+巴布亞紐幾內亞 | PNG | 2024 | 17.0217320294142 | 41.9638883311025
+斐濟 | FJI | 2010 | 9.38189737562413 | 57.4879987562657
+斐濟 | FJI | 2011 | 9.21771557173261 | 58.1562651146195
+斐濟 | FJI | 2012 | 9.67577870713452 | 57.995596402467
+斐濟 | FJI | 2013 | 10.1131069949223 | 56.8721322624871
+斐濟 | FJI | 2014 | 8.0985227018506 | 55.5436806354039
+斐濟 | FJI | 2015 | 7.8716240846939 | 55.437236334029
+斐濟 | FJI | 2016 | 10.6643336396929 | 54.535348585053
+斐濟 | FJI | 2017 | 10.5318273601847 | 54.4863657605154
+斐濟 | FJI | 2018 | 10.9065639753696 | 53.9248445799443
+斐濟 | FJI | 2019 | 12.4003469440589 | 55.445061903903
+斐濟 | FJI | 2020 | 15.6908685991532 | 54.1452879555266
+斐濟 | FJI | 2021 | 17.2534360047731 | 53.5007826780889
+斐濟 | FJI | 2022 | 14.1933493908723 | 55.014598638624
+斐濟 | FJI | 2023 | 12.8435874113725 | 56.3863712943481
+斐濟 | FJI | 2024 | 12.7879803754509 | 54.9553387234938
+薩摩亞 | WSM | 2010 | 10.1420948693988 | 68.0848831828917
+薩摩亞 | WSM | 2011 | 8.74914768052862 | 70.5098110253002
+薩摩亞 | WSM | 2012 | 8.99062542491428 | 68.8172629289593
+薩摩亞 | WSM | 2013 | 9.36698695177158 | 68.2075602851152
+薩摩亞 | WSM | 2014 | 8.97743064055918 | 67.3450833690281
+薩摩亞 | WSM | 2015 | 8.32395364948745 | 69.3591744269817
+薩摩亞 | WSM | 2016 | 8.64439767739187 | 67.6444407007429
+薩摩亞 | WSM | 2017 | 9.90757564175906 | 67.0490950221707
+薩摩亞 | WSM | 2018 | 9.14766033843446 | 69.5741752697084
+薩摩亞 | WSM | 2019 | 9.10454875149409 | 68.9795416806271
+薩摩亞 | WSM | 2020 | 9.53642989262121 | 69.4440522057518
+薩摩亞 | WSM | 2021 | 9.67170140141047 | 70.0672339660755
+薩摩亞 | WSM | 2022 | 9.35673735856576 | 72.2158309531651
+薩摩亞 | WSM | 2023 | 9.85408517045162 | 70.7373740209545
+薩摩亞 | WSM | 2024 | 9.79503060602777 | 69.3629975714968

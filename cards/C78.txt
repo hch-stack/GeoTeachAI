@@ -1,5 +1,6 @@
 C78 可耕作地面積依主要灌溉水源
 https://data.gov.tw/dataset/72659
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C78.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C78.json
 核對原檔 https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232442/mp01109a109.xml
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C78.json

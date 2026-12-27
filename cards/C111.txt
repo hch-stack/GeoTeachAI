@@ -1,5 +1,6 @@
 C111 臺中市各區水稻面積與糙米產量
 https://data.gov.tw/dataset/91785
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C111.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C111.json
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=bf7d5634-281f-4aca-9a6b-7da2e2683de6
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C111.json

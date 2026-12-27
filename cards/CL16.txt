@@ -1,6 +1,7 @@
 CL16 歐洲｜海洋性與大陸性
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.13&latitude=51.51&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.01&latitude=52.23&format=JSON
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/CL16.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL16.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL16.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度

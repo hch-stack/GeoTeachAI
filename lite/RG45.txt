@@ -1,0 +1,72 @@
+RG45 跨洲數位落差｜使用網路和人均 GDP
+印度、巴西、南非｜2010–2024，共同有值 15 年｜%、當年美元
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。使用網際網路人口占比：非固定寬頻戶數。人均 GDP：NY.GDP.PCAP.CD。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C14 重疊，勿重計。
+The World Bank: World Development Indicators: IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/ | NY.GDP.PCAP.CD GDP per capita (current US$) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+來源 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG45.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG45 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG45.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG45.csv
+共 45 筆。第一列核對 印度 | IND | 2010 | 7.5 | 1347.51939071367
+畫圖 1 巴西｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=BRA&metric=IT.NET.USER.ZS
+畫圖 2 巴西｜人均 GDP（當年美元） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=BRA&metric=NY.GDP.PCAP.CD
+畫圖 3 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=scatter&country=BRA
+畫圖 4 印度｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=IND&metric=IT.NET.USER.ZS
+畫圖 5 印度｜人均 GDP（當年美元） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=IND&metric=NY.GDP.PCAP.CD
+畫圖 6 印度｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=scatter&country=IND
+畫圖 7 南非｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=ZAF&metric=IT.NET.USER.ZS
+畫圖 8 南非｜人均 GDP（當年美元） line  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=line&country=ZAF&metric=NY.GDP.PCAP.CD
+畫圖 9 南非｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG45&year=2010-2024&chart=scatter&country=ZAF
+經濟體 | 代碼 | 年份 | 使用網際網路人口占比（%） | 人均 GDP（當年美元）
+印度 | IND | 2010 | 7.5 | 1347.51939071367
+印度 | IND | 2011 | 10.07 | 1445.46127486037
+印度 | IND | 2012 | 11.10000038 | 1429.32199520032
+印度 | IND | 2013 | 12.30000019 | 1432.84397512195
+印度 | IND | 2014 | 13.5 | 1553.88396075118
+印度 | IND | 2015 | 14.89999962 | 1583.99815907985
+印度 | IND | 2016 | 16.5 | 1707.50892912243
+印度 | IND | 2017 | 18.20000076 | 1950.10468280866
+印度 | IND | 2018 | 20.0813000379 | 1966.25455171679
+印度 | IND | 2019 | 29.52350044 | 2041.42863698585
+印度 | IND | 2020 | 43.40544313 | 1907.04251637669
+印度 | IND | 2021 | 49.2580986 | 2239.61384367482
+印度 | IND | 2022 | 55.9 | 2285.16465192042
+印度 | IND | 2023 | 60.25230026 | 2441.95535031146
+印度 | IND | 2024 | 64.9434967 | 2591.27580724352
+巴西 | BRA | 2010 | 40.65 | 11403.2821278747
+巴西 | BRA | 2011 | 45.69 | 13396.6243562986
+巴西 | BRA | 2012 | 48.56 | 12521.7213519966
+巴西 | BRA | 2013 | 51.04 | 12458.8912138813
+巴西 | BRA | 2014 | 54.5510018796 | 12274.9939689363
+巴西 | BRA | 2015 | 58.3279517341 | 8936.19661712113
+巴西 | BRA | 2016 | 60.8725400681 | 8836.28652735657
+巴西 | BRA | 2017 | 67.4712845236 | 10080.5092819305
+巴西 | BRA | 2018 | 70.4342825404 | 9300.66164923219
+巴西 | BRA | 2019 | 73.9124399134 | 9029.83326681073
+巴西 | BRA | 2020 | 81.34269353 | 7074.19378337644
+巴西 | BRA | 2021 | 80.68989314 | 7972.5366498646
+巴西 | BRA | 2022 | 80.52775094 | 9281.33334441234
+巴西 | BRA | 2023 | 84.15060238 | 10377.5892792557
+巴西 | BRA | 2024 | 84.46347227 | 10310.5486973693
+南非 | ZAF | 2010 | 24.0 | 7973.47195771517
+南非 | ZAF | 2011 | 33.97 | 8646.05571071635
+南非 | ZAF | 2012 | 41.0 | 8076.97678479741
+南非 | ZAF | 2013 | 46.5 | 7331.65467384919
+南非 | ZAF | 2014 | 49.0 | 6856.73137092522
+南非 | ZAF | 2015 | 51.91910172 | 6112.27382485974
+南非 | ZAF | 2016 | 54.0 | 5651.20585165749
+南非 | ZAF | 2017 | 56.16740036 | 6618.33508255701
+南非 | ZAF | 2018 | 62.40000153 | 7156.15491967079
+南非 | ZAF | 2019 | 69.69689941 | 6785.48836432023
+南非 | ZAF | 2020 | 72.1128006 | 5819.18868153373
+南非 | ZAF | 2021 | 74.96859741 | 7122.90055617129
+南非 | ZAF | 2022 | 78.29319763 | 6851.67522909944
+南非 | ZAF | 2023 | 78.33670044 | 6311.75308643289
+南非 | ZAF | 2024 | 78.35759735 | 6567.04822105359

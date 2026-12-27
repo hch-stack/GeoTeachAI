@@ -1,0 +1,41 @@
+CL24 南美洲｜安地斯山與亞馬遜
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-78.47&latitude=-0.18&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-60.02&latitude=-3.12&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL24.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL24 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL24.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL24.csv
+共 24 筆。第一列核對 基多 | -78.47 | -0.18 | 1 | 17.21 | 4.49
+畫圖 1 基多｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL24&year=2001-2025&chart=climate&place=%E5%9F%BA%E5%A4%9A
+畫圖 2 瑪瑙斯｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL24&year=2001-2025&chart=climate&place=%E7%91%AA%E7%91%99%E6%96%AF
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+基多 | -78.47 | -0.18 | 1 | 17.21 | 4.49
+基多 | -78.47 | -0.18 | 2 | 17.33 | 5.07
+基多 | -78.47 | -0.18 | 3 | 17.48 | 5.67
+基多 | -78.47 | -0.18 | 4 | 17.71 | 5.91
+基多 | -78.47 | -0.18 | 5 | 17.79 | 3.95
+基多 | -78.47 | -0.18 | 6 | 17.5 | 1.93
+基多 | -78.47 | -0.18 | 7 | 17.45 | 1.11
+基多 | -78.47 | -0.18 | 8 | 17.69 | 0.81
+基多 | -78.47 | -0.18 | 9 | 17.8 | 1.27
+基多 | -78.47 | -0.18 | 10 | 17.4 | 2.46
+基多 | -78.47 | -0.18 | 11 | 17.16 | 3.0
+基多 | -78.47 | -0.18 | 12 | 17.17 | 3.23
+瑪瑙斯 | -60.02 | -3.12 | 1 | 26.47 | 7.24
+瑪瑙斯 | -60.02 | -3.12 | 2 | 26.21 | 8.36
+瑪瑙斯 | -60.02 | -3.12 | 3 | 26.17 | 8.63
+瑪瑙斯 | -60.02 | -3.12 | 4 | 26.13 | 8.72
+瑪瑙斯 | -60.02 | -3.12 | 5 | 26.18 | 6.62
+瑪瑙斯 | -60.02 | -3.12 | 6 | 26.0 | 3.97
+瑪瑙斯 | -60.02 | -3.12 | 7 | 26.27 | 2.44
+瑪瑙斯 | -60.02 | -3.12 | 8 | 27.55 | 1.61
+瑪瑙斯 | -60.02 | -3.12 | 9 | 28.95 | 2.26
+瑪瑙斯 | -60.02 | -3.12 | 10 | 29.16 | 3.33
+瑪瑙斯 | -60.02 | -3.12 | 11 | 28.41 | 4.5
+瑪瑙斯 | -60.02 | -3.12 | 12 | 27.09 | 6.87

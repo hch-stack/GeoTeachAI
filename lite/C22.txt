@@ -1,0 +1,36 @@
+C22 縣市自來水每人每日生活用水相對指數
+2025｜指數
+依水利署每人每日生活用水原值換算。22縣市等權平均為100，並非全臺人口加權平均或公升數。
+經濟部水利署 · 8316 · 縣市自來水每人每日生活用水相對指數 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/8316
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C22.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C22 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C22.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C22.csv
+共 22 筆。第一列核對 宜蘭縣 | 110.12
+畫圖 1 2025｜縣市生活用水指數（等權平均＝100） bar  https://hch-stack.github.io/GeoTeachAI/?id=C22&year=2025&chart=bar
+縣市 | 每人每日生活用水相對指數
+宜蘭縣 | 110.12
+花蓮縣 | 108.378
+金門縣 | 45.59
+南投縣 | 102.193
+屏東縣 | 86.847
+苗栗縣 | 99.547
+桃園市 | 100.77
+高雄市 | 103.112
+基隆市 | 106.193
+連江縣 | 77.174
+雲林縣 | 103.561
+新北市 | 111.183
+新竹市 | 116.245
+新竹縣 | 101.453
+嘉義市 | 108.515
+嘉義縣 | 101.799
+彰化縣 | 88.517
+臺中市 | 106.207
+臺北市 | 122.44
+臺東縣 | 109.884
+臺南市 | 102.599
+澎湖縣 | 87.674

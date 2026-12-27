@@ -1,0 +1,41 @@
+CL56 紐西蘭｜南北島緯度差
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.76&latitude=-36.85&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.5&latitude=-45.87&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL56.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL56 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL56.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL56.csv
+共 24 筆。第一列核對 奧克蘭 | 174.76 | -36.85 | 1 | 19.79 | 1.88
+畫圖 1 奧克蘭｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL56&year=2001-2025&chart=climate&place=%E5%A5%A7%E5%85%8B%E8%98%AD
+畫圖 2 達尼丁｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL56&year=2001-2025&chart=climate&place=%E9%81%94%E5%B0%BC%E4%B8%81
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+奧克蘭 | 174.76 | -36.85 | 1 | 19.79 | 1.88
+奧克蘭 | 174.76 | -36.85 | 2 | 20.38 | 2.27
+奧克蘭 | 174.76 | -36.85 | 3 | 19.08 | 2.32
+奧克蘭 | 174.76 | -36.85 | 4 | 17.01 | 2.78
+奧克蘭 | 174.76 | -36.85 | 5 | 14.74 | 3.81
+奧克蘭 | 174.76 | -36.85 | 6 | 12.63 | 3.53
+奧克蘭 | 174.76 | -36.85 | 7 | 11.4 | 3.71
+奧克蘭 | 174.76 | -36.85 | 8 | 11.76 | 3.22
+奧克蘭 | 174.76 | -36.85 | 9 | 12.92 | 2.85
+奧克蘭 | 174.76 | -36.85 | 10 | 14.24 | 2.57
+奧克蘭 | 174.76 | -36.85 | 11 | 16.01 | 1.74
+奧克蘭 | 174.76 | -36.85 | 12 | 18.24 | 2.6
+達尼丁 | 170.5 | -45.87 | 1 | 13.8 | 2.21
+達尼丁 | 170.5 | -45.87 | 2 | 13.89 | 2.18
+達尼丁 | 170.5 | -45.87 | 3 | 13.15 | 1.74
+達尼丁 | 170.5 | -45.87 | 4 | 11.59 | 1.85
+達尼丁 | 170.5 | -45.87 | 5 | 9.88 | 2.22
+達尼丁 | 170.5 | -45.87 | 6 | 8.2 | 1.83
+達尼丁 | 170.5 | -45.87 | 7 | 7.59 | 1.47
+達尼丁 | 170.5 | -45.87 | 8 | 8.03 | 1.39
+達尼丁 | 170.5 | -45.87 | 9 | 9.01 | 1.55
+達尼丁 | 170.5 | -45.87 | 10 | 9.88 | 1.92
+達尼丁 | 170.5 | -45.87 | 11 | 11.22 | 2.1
+達尼丁 | 170.5 | -45.87 | 12 | 12.72 | 2.13

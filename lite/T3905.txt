@@ -1,0 +1,36 @@
+T3905 縣市出生與死亡登記
+2018 年 4 月｜人
+按村里加總出生與死亡登記，單月自然增減未計遷移，並非全年人口變化。
+內政部戶政司，各村（里）戶籍人口統計月報表（新增區域代碼），資料集 77140。GeoTeachAI 篩選、彙整與欄位整理。
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/7930741D-4019-420F-89C8-0CAD6983051A/download
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/T3905.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py T3905 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3905.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3905.csv
+共 22 筆。第一列核對 南投縣 | 250 | 404 | -154
+畫圖 1 2018 年 4 月｜縣市自然增減（出生登記減死亡登記，人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3905&year=2018-04&chart=bar
+縣市 | 出生人數 | 死亡人數 | 自然增減
+南投縣 | 250 | 404 | -154
+嘉義市 | 149 | 175 | -26
+嘉義縣 | 181 | 449 | -268
+基隆市 | 166 | 246 | -80
+宜蘭縣 | 244 | 309 | -65
+屏東縣 | 320 | 690 | -370
+彰化縣 | 926 | 890 | 36
+新北市 | 2150 | 1914 | 236
+新竹市 | 297 | 228 | 69
+新竹縣 | 341 | 308 | 33
+桃園市 | 1719 | 1038 | 681
+澎湖縣 | 75 | 78 | -3
+臺中市 | 1701 | 1399 | 302
+臺北市 | 1755 | 1418 | 337
+臺南市 | 938 | 1216 | -278
+臺東縣 | 113 | 174 | -61
+花蓮縣 | 159 | 299 | -140
+苗栗縣 | 276 | 403 | -127
+連江縣 | 12 | 5 | 7
+金門縣 | 104 | 48 | 56
+雲林縣 | 299 | 570 | -271
+高雄市 | 1501 | 1727 | -226

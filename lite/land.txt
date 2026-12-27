@@ -1,0 +1,51 @@
+地形、地質與災害｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。
+ZE01 臺灣海峽至琉球海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE01.txt
+ZE26 臺灣中部橫斷｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE26.txt
+C109 加勒比海｜海拔低於五公尺地區人口占比 2015 年｜牙買加、多明尼加共和國、海地  https://hch-stack.github.io/GeoTeachAI/lite/C109.txt
+EQ01 全球顯著地震｜震源深度與規模 2026-12-26 23:07 UTC 產生的近一個月顯著事件清單，限 mww  https://hch-stack.github.io/GeoTeachAI/lite/EQ01.txt
+HT01 東非｜山峰位置與高程 一千萬分之一，經度 28 至 42、緯度 -10 至 14 之內，不含端點  https://hch-stack.github.io/GeoTeachAI/lite/HT01.txt
+HT02 安地斯山中段｜山峰位置與高程 一千萬分之一，經度 -80 至 -65、緯度 -33 至 0 之內，不含端點  https://hch-stack.github.io/GeoTeachAI/lite/HT02.txt
+HT03 中亞至南亞山地｜山峰位置與高程 一千萬分之一，經度 65 至 80、緯度 34 至 45 之內，不含端點  https://hch-stack.github.io/GeoTeachAI/lite/HT03.txt
+HT04 澳洲至西南太平洋｜山峰位置與高程 一千萬分之一，經度 140 至 179、緯度 -48 至 -3 之內，不含端點  https://hch-stack.github.io/GeoTeachAI/lite/HT04.txt
+PH11 歐洲山地的高程差 圖資 5.0.0，比例尺 1:10,000,000  https://hch-stack.github.io/GeoTeachAI/lite/PH11.txt
+R24A 東亞山峰的地圖高程 Natural Earth 5.0.0，1:1000 萬  https://hch-stack.github.io/GeoTeachAI/lite/R24A.txt
+V01 火山位置判讀｜日本、義大利與夏威夷 Natural Earth 5.0.0，1:1000 萬  https://hch-stack.github.io/GeoTeachAI/lite/V01.txt
+ZE02 巴士海峽｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE02.txt
+ZE03 日本海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE03.txt
+ZE04 馬里亞納海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE04.txt
+ZE05 巽他海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE05.txt
+ZE06 東加海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE06.txt
+ZE07 阿留申島弧｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE07.txt
+ZE08 秘魯海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE08.txt
+ZE09 智利海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE09.txt
+ZE10 中美洲海溝｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE10.txt
+ZE11 東太平洋海隆｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE11.txt
+ZE12 大西洋中洋脊北段｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE12.txt
+ZE13 南大西洋海盆｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE13.txt
+ZE14 印度洋中脊｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE14.txt
+ZE15 孟加拉灣｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE15.txt
+ZE16 地中海東部｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE16.txt
+ZE17 紅海裂谷｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE17.txt
+ZE18 加勒比海｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE18.txt
+ZE19 南海陸棚｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE19.txt
+ZE20 澳洲大堡礁外緣｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE20.txt
+ZE21 喜馬拉雅山前緣｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE21.txt
+ZE22 藏北高原｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE22.txt
+ZE23 天山山脈｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE23.txt
+ZE24 塔里木盆地｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE24.txt
+ZE25 日本本州｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE25.txt
+ZE27 蘇門答臘火山帶｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE27.txt
+ZE28 新幾內亞高地｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE28.txt
+ZE29 東非裂谷｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE29.txt
+ZE30 衣索比亞高地｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE30.txt
+ZE31 南部非洲大斷崖｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE31.txt
+ZE32 撒哈拉東西向｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE32.txt
+ZE33 剛果盆地｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE33.txt
+ZE34 阿爾卑斯山｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE34.txt
+ZE35 伊比利半島｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE35.txt
+ZE36 北美洛磯山｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE36.txt
+ZE37 阿帕拉契山｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE37.txt
+ZE38 巴西高原｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE38.txt
+ZE39 亞馬遜橫斷｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE39.txt
+ZE40 澳洲中部橫斷｜地形與海底剖面 ETOPO1（2009 版）  https://hch-stack.github.io/GeoTeachAI/lite/ZE40.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/land-sources-1.txt

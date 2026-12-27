@@ -1,6 +1,7 @@
 RG45 跨洲數位落差｜使用網路和人均 GDP
 https://data.worldbank.org/indicator/IT.NET.USER.ZS
 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/RG45.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG45.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。

@@ -1,0 +1,17 @@
+C35 南部非洲｜人口密度
+2024 年｜南非、波札那、納米比亞｜人／平方公里陸地
+只比較所列三地，不代表整個區域。EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。跨年比較請核對相同地區和口徑。
+The World Bank: World Development Indicators: EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C35.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C35 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C35.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C35.csv
+共 3 筆。第一列核對 南非 | ZAF | 2024 | 52.7637578415451 | 人／平方公里陸地
+畫圖 1 南部非洲｜人口密度 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C35&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+南非 | ZAF | 2024 | 52.7637578415451 | 人／平方公里陸地
+波札那 | BWA | 2024 | 4.44857163022956 | 人／平方公里陸地
+納米比亞 | NAM | 2024 | 3.68051476393494 | 人／平方公里陸地

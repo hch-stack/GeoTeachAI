@@ -1,0 +1,46 @@
+農業與能源｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。
+C15 大洋洲｜農林漁業附加價值占 GDP 2022 年｜澳洲、紐西蘭、斐濟  https://hch-stack.github.io/GeoTeachAI/lite/C15.txt
+C27 中美洲｜農林漁業附加價值占 GDP 2024 年｜瓜地馬拉、哥斯大黎加、巴拿馬  https://hch-stack.github.io/GeoTeachAI/lite/C27.txt
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 年，195 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C51.txt
+C53 南美洲｜永久作物用地占比 2022 年｜巴西、哥倫比亞、厄瓜多  https://hch-stack.github.io/GeoTeachAI/lite/C53.txt
+C73 北歐｜再生能源占最終能源消費 2021 年｜瑞典、芬蘭、挪威  https://hch-stack.github.io/GeoTeachAI/lite/C73.txt
+C74 東南亞｜再生能源發電占總發電 2021 年｜印尼、馬來西亞、菲律賓  https://hch-stack.github.io/GeoTeachAI/lite/C74.txt
+C75 可耕地占土地面積 2022 年，206 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C75.txt
+C78 可耕作地面積依主要灌溉水源 2020 年  https://hch-stack.github.io/GeoTeachAI/lite/C78.txt
+C82 北美洲｜農業用地占土地面積 2024 年｜加拿大、美國、墨西哥  https://hch-stack.github.io/GeoTeachAI/lite/C82.txt
+C84 糧食生產指數 2022 年，195 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C84.txt
+C87 石油租占GDP 2018 年，197 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C87.txt
+C91 俄羅斯與北美｜人均能源使用 2024 年｜俄羅斯、加拿大、美國  https://hch-stack.github.io/GeoTeachAI/lite/C91.txt
+RG101 澳洲與紐西蘭｜穀物與耕地 澳洲、紐西蘭｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG101.txt
+RG104 澳洲與紐西蘭｜發電與能源消費 澳洲、紐西蘭｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG104.txt
+RG14 澳紐｜農業面積與產值結構 澳洲、紐西蘭｜2010–2023，共同有值 14 年  https://hch-stack.github.io/GeoTeachAI/lite/RG14.txt
+RG17 西亞｜石油租與產業占比 沙烏地阿拉伯、阿曼、科威特｜2010–2020，共同有值 11 年  https://hch-stack.github.io/GeoTeachAI/lite/RG17.txt
+RG20 北非｜可耕地與穀物產量效率 埃及、突尼西亞、摩洛哥｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG20.txt
+RG23 非洲之角｜電力近用與發電結構 衣索比亞、肯亞｜2010–2020，共同有值 9 年  https://hch-stack.github.io/GeoTeachAI/lite/RG23.txt
+RG27 北歐｜再生能源的兩種比例 丹麥、瑞典、挪威、芬蘭｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG27.txt
+RG28 西歐｜能源消耗與電力 法國、德國、荷蘭｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG28.txt
+RG31 東歐｜糧食生產指數與單產 波蘭、羅馬尼亞、匈牙利｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG31.txt
+RG32 俄羅斯｜礦產與石油租 俄羅斯｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG32.txt
+RG40 南美草原地帶｜農牧土地和耕地 阿根廷、烏拉圭｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG40.txt
+RG43 跨洲比較｜不同地區的能源結構 丹麥、挪威、巴西｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG43.txt
+RG50 薩赫爾｜電力與數位落差 尼日、查德、馬利｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG50.txt
+RG54 東非｜耕地與穀物 肯亞、坦尚尼亞、烏干達｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG54.txt
+RG57 東非沿岸｜能源可近性 肯亞、莫三比克、坦尚尼亞｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG57.txt
+RG58 西非沿岸｜農業與製造 塞內加爾、甘比亞、幾內亞比索｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG58.txt
+RG59 中非石油生產國｜石油租與服務 加彭、剛果共和國、安哥拉｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG59.txt
+RG69 中美洲｜穀物產出與耕地 貝里斯、瓜地馬拉、宏都拉斯｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG69.txt
+RG75 南美東部｜再生能源的兩種分母 巴西、阿根廷、烏拉圭｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG75.txt
+RG76 巴拉圭河周邊｜農業與服務 巴拉圭、玻利維亞、巴西｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG76.txt
+RG81 加勒比海｜農地與農業產值 海地、多明尼加共和國、牙買加｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG81.txt
+RG86 中亞｜農地與可耕地 哈薩克、烏茲別克、土庫曼｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG86.txt
+RG87 中亞｜製造與農業 烏茲別克、吉爾吉斯、塔吉克｜2011–2024，共同有值 14 年  https://hch-stack.github.io/GeoTeachAI/lite/RG87.txt
+RG88 中亞｜再生能源與電力 哈薩克、吉爾吉斯、塔吉克｜2010–2021，共同有值 11 年  https://hch-stack.github.io/GeoTeachAI/lite/RG88.txt
+RG89 裏海東側｜石油租與產業 哈薩克、土庫曼｜2010–2019，共同有值 10 年  https://hch-stack.github.io/GeoTeachAI/lite/RG89.txt
+RG97 大洋洲｜農業與服務 巴布亞紐幾內亞、斐濟、薩摩亞｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG97.txt
+C83 南美洲南部｜穀物單位面積產量 2024 年｜阿根廷、智利、烏拉圭  https://hch-stack.github.io/GeoTeachAI/lite/C83.txt
+C85 肥料施用強度 2020 年，199 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C85.txt
+C92 人均用電量 2014 年，150 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C92.txt
+RG09 中南半島｜穀物單產和肥料 泰國、越南、柬埔寨｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG09.txt
+RG68 中美洲｜用電可近性與上網 尼加拉瓜、哥斯大黎加、巴拿馬｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG68.txt
+RG92 中亞｜穀物單產與施肥 哈薩克、吉爾吉斯、烏茲別克｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG92.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/livelihood-sources-1.txt

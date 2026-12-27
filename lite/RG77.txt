@@ -1,0 +1,72 @@
+RG77 加勒比海島國｜人口稠密與都市化
+巴哈馬、巴貝多、千里達及托巴哥｜2010–2024，共同有值 15 年｜人／平方公里陸地、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+The World Bank: World Development Indicators: EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB) | SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG77.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG77 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG77.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG77.csv
+共 45 筆。第一列核對 巴哈馬 | BHS | 2010 | 36.7110889110889 | 82.4198104431593
+畫圖 1 巴哈馬｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BHS&metric=EN.POP.DNST
+畫圖 2 巴哈馬｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BHS&metric=SP.URB.TOTL.IN.ZS
+畫圖 3 巴哈馬｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=BHS
+畫圖 4 巴貝多｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BRB&metric=EN.POP.DNST
+畫圖 5 巴貝多｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BRB&metric=SP.URB.TOTL.IN.ZS
+畫圖 6 巴貝多｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=BRB
+畫圖 7 千里達及托巴哥｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=TTO&metric=EN.POP.DNST
+畫圖 8 千里達及托巴哥｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=TTO&metric=SP.URB.TOTL.IN.ZS
+畫圖 9 千里達及托巴哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=TTO
+經濟體 | 代碼 | 年份 | 人口密度（人／平方公里陸地） | 都市人口占比（%）
+巴哈馬 | BHS | 2010 | 36.7110889110889 | 82.4198104431593
+巴哈馬 | BHS | 2011 | 37.1357642357642 | 82.4130347470308
+巴哈馬 | BHS | 2012 | 37.5093906093906 | 82.3947485339925
+巴哈馬 | BHS | 2013 | 37.8574425574426 | 82.3635791100868
+巴哈馬 | BHS | 2014 | 38.1916083916084 | 82.3180931037043
+巴哈馬 | BHS | 2015 | 38.4961038961039 | 82.2568571432361
+巴哈馬 | BHS | 2016 | 38.7667332667333 | 82.1784378570728
+巴哈馬 | BHS | 2017 | 39.0094905094905 | 82.0814018736052
+巴哈馬 | BHS | 2018 | 39.2324675324675 | 81.9643158212241
+巴哈馬 | BHS | 2019 | 39.4280719280719 | 81.8257463283204
+巴哈馬 | BHS | 2020 | 39.5467532467532 | 81.6642600232849
+巴哈馬 | BHS | 2021 | 39.5977022977023 | 81.4784235345083
+巴哈馬 | BHS | 2022 | 39.7140859140859 | 81.3200717047725
+巴哈馬 | BHS | 2023 | 39.9040959040959 | 81.3213799173676
+巴哈馬 | BHS | 2024 | 40.0882117882118 | 81.3249262966481
+巴貝多 | BRB | 2010 | 640.1 | 59.2366008990356
+巴貝多 | BRB | 2011 | 642.183720930233 | 59.236693205614
+巴貝多 | BRB | 2012 | 644.041860465116 | 59.2372151062924
+巴貝多 | BRB | 2013 | 645.732558139535 | 59.2385370835674
+巴貝多 | BRB | 2014 | 647.320930232558 | 59.2410313429534
+巴貝多 | BRB | 2015 | 648.813953488372 | 59.2450700899645
+巴貝多 | BRB | 2016 | 650.227906976744 | 59.2510255301153
+巴貝多 | BRB | 2017 | 651.560465116279 | 59.25926986892
+巴貝多 | BRB | 2018 | 652.816279069767 | 59.270175311893
+巴貝多 | BRB | 2019 | 653.96976744186 | 59.2841140645486
+巴貝多 | BRB | 2020 | 655.111627906977 | 59.3014583324011
+巴貝多 | BRB | 2021 | 656.155813953488 | 59.3220365433819
+巴貝多 | BRB | 2022 | 656.553488372093 | 59.3538514107686
+巴貝多 | BRB | 2023 | 656.595348837209 | 59.4235740235775
+巴貝多 | BRB | 2024 | 655.375870069606 | 59.5397032429174
+千里達及托巴哥 | TTO | 2010 | 256.86432748538 | 54.0899565963587
+千里達及托巴哥 | TTO | 2011 | 258.873099415205 | 53.9253615474727
+千里達及托巴哥 | TTO | 2012 | 260.271734892788 | 53.9254053431618
+千里達及托巴哥 | TTO | 2013 | 261.317153996101 | 53.9255789963372
+千里達及托巴哥 | TTO | 2014 | 262.250097465887 | 53.9259699537793
+千里達及托巴哥 | TTO | 2015 | 263.09298245614 | 53.926665238022
+千里達及托巴哥 | TTO | 2016 | 263.917153996101 | 53.9277523084951
+千里達及托巴哥 | TTO | 2017 | 264.450877192982 | 53.9293186833833
+千里達及托巴哥 | TTO | 2018 | 264.949902534113 | 53.9314518934907
+千里達及托巴哥 | TTO | 2019 | 265.884015594542 | 53.9342394732739
+千里達及托巴哥 | TTO | 2020 | 266.418128654971 | 53.9377689584806
+千里達及托巴哥 | TTO | 2021 | 266.580506822612 | 53.9421278853848
+千里達及托巴哥 | TTO | 2022 | 266.238791423002 | 53.9474037904998
+千里達及托巴哥 | TTO | 2023 | 266.67511700468 | 53.9536842104572
+千里達及托巴哥 | TTO | 2024 | 266.835608424337 | 53.961056681951

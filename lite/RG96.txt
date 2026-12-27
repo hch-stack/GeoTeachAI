@@ -1,0 +1,72 @@
+RG96 南太平洋｜森林與農地
+斐濟、索羅門群島、萬那杜｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。森林占土地面積：不等同原始森林比例。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG96.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG96 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG96.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG96.csv
+共 45 筆。第一列核對 斐濟 | FJI | 2010 | 58.407772304324 | 19.1767925561029
+畫圖 1 斐濟｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=FJI&metric=AG.LND.FRST.ZS
+畫圖 2 斐濟｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=FJI&metric=AG.LND.AGRI.ZS
+畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=scatter&country=FJI
+畫圖 4 索羅門群島｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=SLB&metric=AG.LND.FRST.ZS
+畫圖 5 索羅門群島｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=SLB&metric=AG.LND.AGRI.ZS
+畫圖 6 索羅門群島｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=scatter&country=SLB
+畫圖 7 萬那杜｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=VUT&metric=AG.LND.FRST.ZS
+畫圖 8 萬那杜｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=line&country=VUT&metric=AG.LND.AGRI.ZS
+畫圖 9 萬那杜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG96&year=2010-2024&chart=scatter&country=VUT
+經濟體 | 代碼 | 年份 | 森林占土地面積（%） | 農業用地占土地面積（%）
+斐濟 | FJI | 2010 | 58.407772304324 | 19.1767925561029
+斐濟 | FJI | 2011 | 58.6611932129174 | 18.9644225506294
+斐濟 | FJI | 2012 | 58.9151614668856 | 18.7525998905309
+斐濟 | FJI | 2013 | 59.1685823754789 | 18.5402298850575
+斐濟 | FJI | 2014 | 59.4225506294472 | 18.3284072249589
+斐濟 | FJI | 2015 | 59.6759715380405 | 18.1160372194855
+斐濟 | FJI | 2016 | 59.9293924466338 | 17.903667214012
+斐濟 | FJI | 2017 | 60.1828133552271 | 17.6918445539135
+斐濟 | FJI | 2018 | 60.4367816091954 | 17.4794745484401
+斐濟 | FJI | 2019 | 60.6902025177887 | 17.2676518883415
+斐濟 | FJI | 2020 | 60.943623426382 | 17.0552818828681
+斐濟 | FJI | 2021 | 61.1970443349754 | 17.0552818828681
+斐濟 | FJI | 2022 | 61.4504652435687 | 17.0552818828681
+斐濟 | FJI | 2023 | 61.7044334975369 | 17.0552818828681
+斐濟 | FJI | 2024 | 61.7449408171058 | 16.9966726667758
+索羅門群島 | SLB | 2010 | 90.2093604858878 | 3.30546623794212
+索羅門群島 | SLB | 2011 | 90.1829224723115 | 3.44265809217578
+索羅門群島 | SLB | 2012 | 90.1564844587353 | 3.43015362629511
+索羅門群島 | SLB | 2013 | 90.1304037156127 | 3.49053233297606
+索羅門群島 | SLB | 2014 | 90.1039657020364 | 3.59199714183637
+索羅門群島 | SLB | 2015 | 90.0775276884602 | 3.59985709181851
+索羅門群島 | SLB | 2016 | 90.0514469453376 | 3.6627366916756
+索羅門群島 | SLB | 2017 | 90.0250089317613 | 3.72668810289389
+索羅門群島 | SLB | 2018 | 89.9989281886388 | 3.80528760271526
+索羅門群島 | SLB | 2019 | 89.9724901750625 | 3.83172561629153
+索羅門群島 | SLB | 2020 | 89.94640943194 | 3.87245444801715
+索羅門群島 | SLB | 2021 | 89.9203286888174 | 4.02536620221508
+索羅門群島 | SLB | 2022 | 89.8938906752412 | 3.97070382279386
+索羅門群島 | SLB | 2023 | 89.8678099321186 | 4.04037156127188
+索羅門群島 | SLB | 2024 | 89.8413719185423 | 4.13826366559486
+萬那杜 | VUT | 2010 | 77.3748974569319 | 13.2633305988515
+萬那杜 | VUT | 2011 | 77.1796554552912 | 13.2633305988515
+萬那杜 | VUT | 2012 | 76.9835931091058 | 13.2633305988515
+萬那杜 | VUT | 2013 | 76.7883511074651 | 13.2633305988515
+萬那杜 | VUT | 2014 | 76.5922887612797 | 13.2633305988515
+萬那杜 | VUT | 2015 | 76.397046759639 | 13.2633305988515
+萬那杜 | VUT | 2016 | 76.2018047579984 | 13.2633305988515
+萬那杜 | VUT | 2017 | 76.005742411813 | 13.2633305988515
+萬那杜 | VUT | 2018 | 75.8105004101723 | 13.2633305988515
+萬那杜 | VUT | 2019 | 75.6144380639869 | 13.2633305988515
+萬那杜 | VUT | 2020 | 75.4191960623462 | 13.2633305988515
+萬那杜 | VUT | 2021 | 75.2239540607055 | 13.2633305988515
+萬那杜 | VUT | 2022 | 75.0278917145201 | 13.2633305988515
+萬那杜 | VUT | 2023 | 74.8387890721142 | 13.2644187382066
+萬那杜 | VUT | 2024 | 74.6427106407417 | 13.2644187382066

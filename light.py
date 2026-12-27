@@ -1,0 +1,169 @@
+"""Small, independently readable views of the validated chart inputs."""
+from collections import defaultdict
+from decimal import Decimal
+from hashlib import sha256
+from html import escape
+from pathlib import Path
+import json
+
+CAUTION = {
+    'bar':'先比較同年同單位，勿把選列項目合計當全體。',
+    'line':'確認時間或距離間隔，不跨缺年推算趨勢。',
+    'scatter':'核對同一觀測單位，不用相關性證明原因。',
+    'map':'比率須核對分母，分位數同色不保證跨圖數值相同。',
+    'symbol':'比較圓面積，不比較半徑或行政區面積。未列不補零。',
+    'points':'事件樣本不能當完整災害清單。',
+    'coordinates':'樣點不等於全區，先核對經緯度順序。',
+    'radius':'直線距離不是道路距離，範圍內事件數不是風險。',
+    'climate':'格網日平均降水量須換算才是估計月量。',
+    'pyramid':'確認年齡分組、兩軸和單位一致。'
+}
+
+
+def write(path,lines):
+    text='\n'.join(line.rstrip() for line in lines)+'\n'
+    assert len(text.encode())<=32000,(path,len(text.encode()))
+    Path(path).write_text(text)
+
+
+def first_page(site,packets,groups):
+    path=Path('ready.txt')
+    text=path.read_text().splitlines()
+    lines=['','依主題找資料（可直接貼主題網址）。若無法讀下一頁，請老師複製單卡文字。']
+    lines.extend(label+' '+site+'lite/'+key+'.txt' for key,label in groups.items())
+    lines+=['可執行 Python 時先審閱 '+site+'draw.py 和 '+site+'chart.py ，兩檔放同一目錄，執行 python draw.py C49 1。無法出圖時回傳相符的畫圖網址。']
+    lines.append('世界銀行八項跨年資料，需連線 '+site+'lite/world-series.txt')
+    text[5:5]=lines
+    # Keep local aggregates separate from the original town rows.
+    p=packets['C08']
+    totals=defaultdict(lambda:[0,0])
+    for name,year,n,a in p['rows']:
+        assert year=='2025'
+        totals[name[:3]][0]+=int(n)
+        totals[name[:3]][1]+=int(a)
+    assert len(totals)==22 and sum(v[0] for v in totals.values())==23299132
+    areas=defaultdict(Decimal)
+    population={r[0]:r[2] for r in p['rows']}
+    land=packets['T36114']
+    assert set(population)=={r[0] for r in land['rows']} and len(land['rows'])==368
+    for name,n,area,_ in land['rows']:
+        assert n==population[name] and Decimal(area)>0
+        areas[name[:3]]+=Decimal(area)
+    text+=['','C08、T36114 2025 年底，依 368 個鄉鎮市區加總，與臺中各區重疊。戶籍人口除以所列面積得每平方公里人數，不代表實住密度。不含東沙與南沙無人口值列。','來源 '+' '.join(land['source']),
+           '縣市 | 戶籍人口 | 65歲以上（人） | 面積平方公里 | 人／平方公里']
+    text.extend(f'{n} | {v[0]} | {v[1]} | {areas[n]} | {Decimal(v[0])/areas[n]:.2f}' for n,v in totals.items())
+    for key in ['CL36','C56','C66']:
+        p=packets[key]
+        text.extend(['',key+' '+p['title']+' '+p['period']+' '+p['unit'],p['limit'],' | '.join(p['fields'])])
+        text.extend(' | '.join(r) for r in p['rows'])
+        text.extend('畫圖 '+v['title']+' '+v['url'] for v in p['routes'])
+        text.append('來源 '+' '.join(p['source']))
+    write(path,text)
+
+
+def publish(cards,groups,site,dump):
+    root=Path('lite')
+    root.mkdir(exist_ok=True)
+    series(root)
+    files={}
+    packets={}
+    index=[]
+    def asset(path):
+        files[path]=sha256(Path(path).read_bytes()).hexdigest()
+    asset('chart.py')
+    for geo in ['geo/world.json','geo/county.json','geo/town.json','districts.json']:
+        asset(geo)
+    verified=json.loads(Path('api/verified.json').read_text())
+    for topic,label in groups.items():
+        lines=[label+'｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。']
+        sources=[label+'｜只列來源線索。需另向原站核對年份、授權與數值，不可當作已讀取。']
+        count=0
+        for k,d in cards.items():
+            if d['browse']!=topic:continue
+            if 'ready' not in d:
+                sources.append(k+' '+d['title']+' '+site+'cards/'+k+'.txt')
+                continue
+            p=json.loads(Path('api/ready/'+k+'.json').read_text())
+            packets[k]=p
+            count+=1
+            keyfile=root/(k+'.txt')
+            rows=p['rows']
+            views=p['routes']
+            places=list(dict.fromkeys(v['params'].get('place','') for v in views))
+            places='、'.join(x for x in places if x)
+            lines.append(k+' '+p['title']+' '+p['period']+' '+places+' '+site+str(keyfile))
+            if rows:asset('api/'+k+'.json')
+            else:asset('api/ready/'+k+'.json')
+            asset('api/'+k+'-links.json')
+            body=[k+' '+p['title'],p['period']+'｜'+p['unit'],p['limit'],p['credit'],p['terms']]
+            body+=['來源 '+url for url in p['source']]
+            if k in verified:
+                body+=['世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。']
+                body+=['原始查詢 '+url for url in verified[k]['original']]
+            if k.startswith('CL') and '月' in p['fields']:
+                body.append('估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。')
+            if 'audit' in p:body+=['查核 '+p['audit'],'計算官方單產前需查收穫或結實面積，不可直接採用種植面積。']
+            for typ in dict.fromkeys(v['params']['chart'] for v in views):
+                v=next(r for r in views if r['params']['chart']==typ)
+                body.append('建議 '+v['analysis']+' 留意 '+CAUTION[typ])
+            body+=['完整包 '+p['packet']]
+            body+=['Python '+site+'draw.py 搭配 '+site+'chart.py 。執行 python draw.py '+k+' 圖號。無法執行時只給相符的畫圖網址。']
+            for geo,b in p['boundaries'].items():
+                url=site+('districts.json' if geo=='districts' else 'geo/'+geo+'.json')
+                body+=['另取界線 '+geo+' '+url,b['credit']+' '+b['terms'],b['format']]
+            if rows:
+                body.extend(['僅數值 '+site+'api/'+k+'.json','統計表 '+p['csv'],f'共 {len(rows)} 筆。第一列核對 '+' | '.join(rows[0])])
+            else:
+                body.append('需連線查詢，預期 27 個單位，未取值不得排名。使用 python draw.py R3901 1 或畫圖網址。')
+            plots=[]
+            for v in views:
+                plots.append('畫圖 '+str(v['number'])+' '+v['title']+' '+v['params']['chart']+' '+v['geo']+' '+v['url'])
+            for rule in dict.fromkeys(v['rule'] for v in views if 'rule' in v):body.append('配對 '+rule)
+            if any(v.get('unmatched') for v in views):body.append('未配對 '+'、'.join(sorted({c for v in views for c in v.get('unmatched',[])})))
+            values=[' | '.join(p['fields'])]+[' | '.join(row) for row in rows] if rows else []
+            if len('\n'.join(body+plots+values).encode())>31000:
+                write(root/(k+'-plots.txt'),plots)
+                plots=['全部畫圖網址 '+site+'lite/'+k+'-plots.txt',plots[0]]
+            write(keyfile,body+plots+values)
+        if len(sources)>1:
+            for start in range(1,len(sources),100):
+                part=root/(topic+'-sources-'+str(start//100+1)+'.txt')
+                write(part,[sources[0]]+sources[start:start+100])
+                lines.append('另查來源，沒有本站數值 '+site+str(part))
+        write(root/(topic+'.txt'),lines)
+        index.append(dict(topic=label,count=count,url=site+'lite/'+topic+'.txt'))
+    first_page(site,packets,groups)
+    dump(root/'index.json',index)
+    # Split file checks so a single request doesn't need every card's digests.
+    buckets=[{k:v for k,v in files.items() if not k.startswith('api/')} for _ in range(16)]
+    for key in packets:
+        bucket=buckets[sha256(key.encode()).digest()[0]%16]
+        for path in ('api/'+key+'-links.json',('api/ready/' if key=='R3901' else 'api/')+key+'.json'):
+            bucket[path]=files[path]
+    hashes=[]
+    for n,bucket in enumerate(buckets):
+        path=root/f'files-{n}.json'
+        dump(path,bucket)
+        hashes.append(sha256(path.read_bytes()).hexdigest())
+    Path('draw.py').write_text(Path('draw.part').read_text().replace('@@HASH@@',repr(hashes)))
+    return ''.join(f'<p><button type="button" data-copy="topic{i}">複製</button>　<a href="{item["url"]}">{escape(item["topic"])}（{item["count"]} 份）</a><span hidden id="topic{i}">{item["url"]}</span></p>' for i,item in enumerate(index))
+
+
+def series(root):
+    indicators={
+        'SP.POP.TOTL':'總人口（人）',
+        'SP.URB.TOTL.IN.ZS':'都市人口占比（%），各地都市定義可能不同',
+        'EN.POP.DNST':'人口密度（人／平方公里陸地）',
+        'AG.LND.FRST.ZS':'森林占陸地面積（%），兩年相減用百分點',
+        'NY.GDP.PCAP.CD':'人均 GDP（當年美元），未調整物價',
+        'EN.GHG.CO2.MT.CE.AR5':'二氧化碳排放，不含土地利用變化及林業（百萬公噸 CO₂ 當量）。換算每人公噸先乘一百萬，再除同年同地人口',
+        'SL.UEM.TOTL.ZS':'失業率（占勞動力 %，ILO 模型估計）',
+        'FP.CPI.TOTL.ZG':'消費者物價通膨率（年增 %）'}
+    lines=['世界銀行 WDI｜2010–2024 多年查詢，需連線。非固定數值，先核對各指標來源、版本、授權及回應頁數。',
+           '先取經濟體名錄 https://api.worldbank.org/v2/country?format=json&per_page=400',
+           '用名錄 id 對應 countryiso3code，去除 region.value 為 Aggregates 的彙總列。經濟體不等於主權國家。',
+           '按代碼及年份配對，每地每年一列。列出未配對項，缺值不得補零。跨年比較使用共同有值樣本。相關不等於因果。',
+           '時間序列可畫折線，成對指標用散布圖。自行用 Python 製圖時附來源、年份與限制。不可套用其他年份的網站畫圖連結。']
+    for code,label in indicators.items():
+        lines.append(label+' https://api.worldbank.org/v2/country/all/indicator/'+code+'?format=json&per_page=20000&date=2010:2024')
+    write(root/'world-series.txt',lines)

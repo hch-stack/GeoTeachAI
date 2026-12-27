@@ -1,0 +1,41 @@
+CL48 中亞｜哈薩克南北
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=71.43&latitude=51.16&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.59&latitude=42.32&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL48.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL48 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL48.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL48.csv
+共 24 筆。第一列核對 阿斯塔納 | 71.43 | 51.16 | 1 | -16.95 | 0.66
+畫圖 1 阿斯塔納｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL48&year=2001-2025&chart=climate&place=%E9%98%BF%E6%96%AF%E5%A1%94%E7%B4%8D
+畫圖 2 奇姆肯特｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL48&year=2001-2025&chart=climate&place=%E5%A5%87%E5%A7%86%E8%82%AF%E7%89%B9
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+阿斯塔納 | 71.43 | 51.16 | 1 | -16.95 | 0.66
+阿斯塔納 | 71.43 | 51.16 | 2 | -14.29 | 0.72
+阿斯塔納 | 71.43 | 51.16 | 3 | -5.67 | 0.86
+阿斯塔納 | 71.43 | 51.16 | 4 | 5.86 | 0.96
+阿斯塔納 | 71.43 | 51.16 | 5 | 13.87 | 1.13
+阿斯塔納 | 71.43 | 51.16 | 6 | 19.34 | 1.37
+阿斯塔納 | 71.43 | 51.16 | 7 | 20.66 | 1.77
+阿斯塔納 | 71.43 | 51.16 | 8 | 19.32 | 0.91
+阿斯塔納 | 71.43 | 51.16 | 9 | 12.32 | 0.71
+阿斯塔納 | 71.43 | 51.16 | 10 | 3.62 | 1.06
+阿斯塔納 | 71.43 | 51.16 | 11 | -5.85 | 1.13
+阿斯塔納 | 71.43 | 51.16 | 12 | -14.06 | 0.87
+奇姆肯特 | 69.59 | 42.32 | 1 | -1.29 | 1.91
+奇姆肯特 | 69.59 | 42.32 | 2 | 0.79 | 2.45
+奇姆肯特 | 69.59 | 42.32 | 3 | 7.96 | 2.35
+奇姆肯特 | 69.59 | 42.32 | 4 | 13.84 | 2.18
+奇姆肯特 | 69.59 | 42.32 | 5 | 20.37 | 1.36
+奇姆肯特 | 69.59 | 42.32 | 6 | 26.41 | 0.59
+奇姆肯特 | 69.59 | 42.32 | 7 | 29.36 | 0.23
+奇姆肯特 | 69.59 | 42.32 | 8 | 28.01 | 0.13
+奇姆肯特 | 69.59 | 42.32 | 9 | 21.51 | 0.2
+奇姆肯特 | 69.59 | 42.32 | 10 | 13.19 | 1.2
+奇姆肯特 | 69.59 | 42.32 | 11 | 5.59 | 2.18
+奇姆肯特 | 69.59 | 42.32 | 12 | -0.5 | 2.13

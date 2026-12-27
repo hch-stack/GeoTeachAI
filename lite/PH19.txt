@@ -1,0 +1,17 @@
+PH19 非洲河段與赤道相交
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH19.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH19 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH19.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH19.csv
+共 3 筆。第一列核對 尼日河 | Niger | 297 | -10.816 | 6.776 | 4.291 | 17.057
+畫圖 1 非洲河段與赤道相交 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH19&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+尼日河 | Niger | 297 | -10.816 | 6.776 | 4.291 | 17.057
+剛果河 | Congo | 157 | 13.068 | 27.049 | -8.272 | 2.178
+贊比西河 | Zambezi | 448 | 22.544 | 36.498 | -18.842 | -11.101

@@ -1,5 +1,7 @@
 # GeoTeachAI 地理教學助手
 
+[主題文字目錄](https://hch-stack.github.io/GeoTeachAI/lite/index.json) · [世界銀行跨年資料](https://hch-stack.github.io/GeoTeachAI/lite/world-series.txt) · [精簡製圖程式](https://hch-stack.github.io/GeoTeachAI/draw.py) 搭配 [chart.py](https://hch-stack.github.io/GeoTeachAI/chart.py)
+
 [純文字製圖入口](https://hch-stack.github.io/GeoTeachAI/ready.txt)
 
 [AI 製圖入口](https://hch-stack.github.io/GeoTeachAI/api/ready.json) · [永久資料規範](https://github.com/hch-stack/GeoTeachAI/blob/main/AI-READY.md) · [Python 程式](https://hch-stack.github.io/GeoTeachAI/geoteach.py)

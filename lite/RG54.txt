@@ -1,0 +1,72 @@
+RG54 東非｜耕地與穀物
+肯亞、坦尚尼亞、烏干達｜2010–2024，共同有值 15 年｜%、公斤／公頃
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.LND.ARBL.ZS Arable land (% of land area) — FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG54.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG54 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG54.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG54.csv
+共 45 筆。第一列核對 肯亞 | KEN | 2010 | 9.75253891836806 | 1710.1
+畫圖 1 肯亞｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=KEN&metric=AG.LND.ARBL.ZS
+畫圖 2 肯亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=KEN&metric=AG.YLD.CREL.KG
+畫圖 3 肯亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=KEN
+畫圖 4 坦尚尼亞｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=TZA&metric=AG.LND.ARBL.ZS
+畫圖 5 坦尚尼亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=TZA&metric=AG.YLD.CREL.KG
+畫圖 6 坦尚尼亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=TZA
+畫圖 7 烏干達｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=UGA&metric=AG.LND.ARBL.ZS
+畫圖 8 烏干達｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=UGA&metric=AG.YLD.CREL.KG
+畫圖 9 烏干達｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=UGA
+經濟體 | 代碼 | 年份 | 可耕地占土地面積（%） | 穀物單位面積產量（公斤／公頃）
+肯亞 | KEN | 2010 | 9.75253891836806 | 1710.1
+肯亞 | KEN | 2011 | 9.84659310538708 | 1514.6
+肯亞 | KEN | 2012 | 10.0401834346558 | 1744.8
+肯亞 | KEN | 2013 | 10.1549706574832 | 1661.5
+肯亞 | KEN | 2014 | 10.3143866184067 | 1583.4
+肯亞 | KEN | 2015 | 10.497392645476 | 1772.7
+肯亞 | KEN | 2016 | 10.6319303253579 | 1383.1
+肯亞 | KEN | 2017 | 10.7542466350915 | 1426.0
+肯亞 | KEN | 2018 | 10.915321955851 | 1709.2
+肯亞 | KEN | 2019 | 11.0180796907623 | 1604.7
+肯亞 | KEN | 2020 | 11.1114879364161 | 1842.6
+肯亞 | KEN | 2021 | 11.1194070062766 | 1522.4
+肯亞 | KEN | 2022 | 11.5133635164664 | 1477.4
+肯亞 | KEN | 2023 | 11.5133635164664 | 1757.5
+肯亞 | KEN | 2024 | 11.5132901804159 | 1693.1
+坦尚尼亞 | TZA | 2010 | 13.2531609844209 | 1647.9
+坦尚尼亞 | TZA | 2011 | 13.4928313389027 | 1390.4
+坦尚尼亞 | TZA | 2012 | 13.7325016933845 | 1314.8
+坦尚尼亞 | TZA | 2013 | 13.8441860465116 | 1418.0
+坦尚尼亞 | TZA | 2014 | 14.0685143373222 | 1669.1
+坦尚尼亞 | TZA | 2015 | 14.2928313389027 | 1617.2
+坦尚尼亞 | TZA | 2016 | 14.5171483404832 | 1711.1
+坦尚尼亞 | TZA | 2017 | 14.7414653420637 | 1692.0
+坦尚尼亞 | TZA | 2018 | 14.9657823436442 | 1938.5
+坦尚尼亞 | TZA | 2019 | 15.1900993452247 | 1883.5
+坦尚尼亞 | TZA | 2020 | 15.4448981900452 | 1869.5
+坦尚尼亞 | TZA | 2021 | 15.3912669683258 | 1782.4
+坦尚尼亞 | TZA | 2022 | 15.766149321267 | 1815.4
+坦尚尼亞 | TZA | 2023 | 15.4997748868778 | 1961.1
+坦尚尼亞 | TZA | 2024 | 15.4997737556561 | 1872.1
+烏干達 | UGA | 2010 | 39.2979253939757 | 1978.5
+烏干達 | UGA | 2011 | 39.9213046080191 | 2056.9
+烏干達 | UGA | 2012 | 40.5446838220626 | 2029.1
+烏干達 | UGA | 2013 | 41.1680630361061 | 1997.5
+烏干達 | UGA | 2014 | 41.7914422501496 | 2080.6
+烏干達 | UGA | 2015 | 42.4148214641931 | 2086.8
+烏干達 | UGA | 2016 | 42.7489527229204 | 1880.5
+烏干達 | UGA | 2017 | 43.0830839816477 | 1704.0
+烏干達 | UGA | 2018 | 43.1941452224217 | 1338.0
+烏干達 | UGA | 2019 | 40.0225413923798 | 1401.1
+烏干達 | UGA | 2020 | 41.8328346299621 | 1616.9
+烏干達 | UGA | 2021 | 43.6431278675444 | 1908.1
+烏干達 | UGA | 2022 | 43.6431278675444 | 1964.8
+烏干達 | UGA | 2023 | 43.6431278675444 | 1958.2
+烏干達 | UGA | 2024 | 43.6431278675444 | 1919.8

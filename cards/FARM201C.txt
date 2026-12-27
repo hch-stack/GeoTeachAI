@@ -1,6 +1,7 @@
 FARM201C 2025 甘藷｜各縣市的種植面積與收量
 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
 https://data.gov.tw/dataset/7302
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/FARM201C.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM201C.json
 含界線 https://hch-stack.github.io/GeoTeachAI/api/crops-county.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/FARM201C.json

@@ -1,6 +1,7 @@
 RG33 北美｜航空與鐵路貨運
 https://data.worldbank.org/indicator/IS.AIR.PSGR
 https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/RG33.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG33.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。

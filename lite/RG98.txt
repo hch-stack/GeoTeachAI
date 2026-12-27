@@ -1,0 +1,72 @@
+RG98 密克羅尼西亞地區｜人口密度與都市
+密克羅尼西亞、吉里巴斯、帛琉｜2010–2024，共同有值 15 年｜人／平方公里陸地、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+The World Bank: World Development Indicators: EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB) | SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG98.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG98 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG98.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG98.csv
+共 45 筆。第一列核對 密克羅尼西亞 | FSM | 2010 | 153.628571428571 | 22.2903529875138
+畫圖 1 密克羅尼西亞｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=FSM&metric=EN.POP.DNST
+畫圖 2 密克羅尼西亞｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=FSM&metric=SP.URB.TOTL.IN.ZS
+畫圖 3 密克羅尼西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=FSM
+畫圖 4 吉里巴斯｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=KIR&metric=EN.POP.DNST
+畫圖 5 吉里巴斯｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=KIR&metric=SP.URB.TOTL.IN.ZS
+畫圖 6 吉里巴斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=KIR
+畫圖 7 帛琉｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=PLW&metric=EN.POP.DNST
+畫圖 8 帛琉｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=PLW&metric=SP.URB.TOTL.IN.ZS
+畫圖 9 帛琉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=PLW
+經濟體 | 代碼 | 年份 | 人口密度（人／平方公里陸地） | 都市人口占比（%）
+密克羅尼西亞 | FSM | 2010 | 153.628571428571 | 22.2903529875138
+密克羅尼西亞 | FSM | 2011 | 153.854285714286 | 22.2914664135472
+密克羅尼西亞 | FSM | 2012 | 154.128571428571 | 22.2942568788425
+密克羅尼西亞 | FSM | 2013 | 154.458571428571 | 22.2986323961146
+密克羅尼西亞 | FSM | 2014 | 154.851428571429 | 22.3046193122479
+密克羅尼西亞 | FSM | 2015 | 155.308571428571 | 22.3122336099411
+密克羅尼西亞 | FSM | 2016 | 155.821428571429 | 22.3214896137555
+密克羅尼西亞 | FSM | 2017 | 156.401428571429 | 22.332401189542
+密克羅尼西亞 | FSM | 2018 | 157.012857142857 | 22.3449820355433
+密克羅尼西亞 | FSM | 2019 | 157.545714285714 | 22.359245777081
+密克羅尼西亞 | FSM | 2020 | 158.451428571429 | 22.3752060036598
+密克羅尼西亞 | FSM | 2021 | 159.462857142857 | 22.3928762855411
+密克羅尼西亞 | FSM | 2022 | 160.162857142857 | 22.4122701819053
+密克羅尼西亞 | FSM | 2023 | 160.670470756063 | 22.4334012451903
+密克羅尼西亞 | FSM | 2024 | 161.426533523538 | 22.4562830235421
+吉里巴斯 | KIR | 2010 | 134.202469135802 | 48.4603839564718
+吉里巴斯 | KIR | 2011 | 136.601234567901 | 49.1228169536795
+吉里巴斯 | KIR | 2012 | 138.622222222222 | 49.5800786695548
+吉里巴斯 | KIR | 2013 | 140.540740740741 | 49.9687043258795
+吉里巴斯 | KIR | 2014 | 142.377777777778 | 50.3909308922385
+吉里巴斯 | KIR | 2015 | 144.216049382716 | 50.9541970402064
+吉里巴斯 | KIR | 2016 | 146.269135802469 | 51.7710553002321
+吉里巴斯 | KIR | 2017 | 148.487654320988 | 52.9734697275451
+吉里巴斯 | KIR | 2018 | 150.720987654321 | 54.5004023142497
+吉里巴斯 | KIR | 2019 | 152.988888888889 | 56.2846727145489
+吉里巴斯 | KIR | 2020 | 155.677777777778 | 58.4123714112748
+吉里巴斯 | KIR | 2021 | 158.49012345679 | 59.6364645301985
+吉里巴斯 | KIR | 2022 | 161.072839506173 | 60.5739126559419
+吉里巴斯 | KIR | 2023 | 163.415536374846 | 61.5244676194408
+吉里巴斯 | KIR | 2024 | 165.86683107275 | 62.4620431275642
+帛琉 | PLW | 2010 | 39.9913043478261 | 80.6626667312304
+帛琉 | PLW | 2011 | 39.3 | 80.9747231246263
+帛琉 | PLW | 2012 | 38.6195652173913 | 81.1285663568435
+帛琉 | PLW | 2013 | 38.3652173913043 | 81.0756895339142
+帛琉 | PLW | 2014 | 38.5108695652174 | 80.7338640362566
+帛琉 | PLW | 2015 | 38.6304347826087 | 80.388246269234
+帛琉 | PLW | 2016 | 38.6891304347826 | 80.1089335766065
+帛琉 | PLW | 2017 | 38.7217391304348 | 79.8284579022498
+帛琉 | PLW | 2018 | 38.7260869565217 | 79.5520868568744
+帛琉 | PLW | 2019 | 38.6913043478261 | 79.2803814152827
+帛琉 | PLW | 2020 | 38.7625272331155 | 79.0796884006264
+帛琉 | PLW | 2021 | 38.7429193899782 | 79.0890798782416
+帛琉 | PLW | 2022 | 38.6906318082789 | 79.1134831712956
+帛琉 | PLW | 2023 | 38.6209150326797 | 79.1531991438847
+帛琉 | PLW | 2024 | 38.4673913043478 | 79.2095042878667

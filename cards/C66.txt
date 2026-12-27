@@ -1,5 +1,6 @@
 C66 22縣市戶籍遷入及遷出
 https://data.gov.tw/dataset/77144
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C66.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C66.json
 核對原檔 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/C21E9008-2AC7-4574-BC7D-933E17F4418F/resource/A59C637A-173A-47BE-B5AF-0110EDD4E7B1/download
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C66.json

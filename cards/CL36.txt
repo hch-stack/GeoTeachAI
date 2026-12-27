@@ -1,6 +1,7 @@
 CL36 臺灣南北｜冬季格網比較
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.74&latitude=25.13&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=120.74&latitude=22.0&format=JSON
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/CL36.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL36.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL36.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度

@@ -1,5 +1,6 @@
 C54 臺中市有機農作物栽培
 https://data.gov.tw/dataset/91792
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C54.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C54.json
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=19e0b83a-b935-4dc4-b409-0859420d4934
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C54.json

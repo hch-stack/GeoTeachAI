@@ -1,5 +1,6 @@
 PH41 黃海與日本海的緯度差
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/PH41.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH41.json
 核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH41.json

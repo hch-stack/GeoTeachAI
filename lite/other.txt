@@ -1,0 +1,26 @@
+其他地理主題｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。
+C106 成人識字率 2011 年，54 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C106.txt
+C43 六項蔬菜種植、收穫及產量 2025 年 甘藍、竹筍、芋、蔥、西瓜、馬鈴薯 https://hch-stack.github.io/GeoTeachAI/lite/C43.txt
+C77 稻作種植家數依面積級距 2020 年  https://hch-stack.github.io/GeoTeachAI/lite/C77.txt
+C94 貨櫃港口運量 2015 年，166 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C94.txt
+C96 鐵路路線長度 2018 年，78 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C96.txt
+D109 受威脅魚種 2022 年，215 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D109.txt
+D111 小學規定修業年數 2022 年，210 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D111.txt
+D116 跨洲比較｜女性上網比例 2022 年｜日本、巴西、加拿大  https://hch-stack.github.io/GeoTeachAI/lite/D116.txt
+D117 男性上網比例 2022 年，69 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D117.txt
+RG102 大洋洲｜自然增減 巴布亞紐幾內亞、萬那杜、索羅門群島｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG102.txt
+RG12 東南亞島嶼｜通電與上網 印尼、菲律賓｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG12.txt
+RG19 中亞內陸｜灌溉需求的證據邊界 哈薩克、烏茲別克、吉爾吉斯｜2010–2022，共同有值 13 年  https://hch-stack.github.io/GeoTeachAI/lite/RG19.txt
+RG22 東非｜嬰兒死亡與平均餘命 肯亞、坦尚尼亞、烏干達｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG22.txt
+RG38 安地斯山區｜礦產與服務業 智利、秘魯、玻利維亞｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG38.txt
+RG47 非洲之角｜健康與壽命 衣索比亞、吉布地、索馬利亞｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG47.txt
+RG51 南部非洲｜年齡結構 賴索托、史瓦帝尼、南非｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG51.txt
+RG53 剛果盆地周邊｜土地利用 喀麥隆、中非共和國、剛果民主共和國｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG53.txt
+RG55 西非內陸｜自然增減 布吉納法索、馬利、尼日｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG55.txt
+RG66 中美洲北部｜自然增減 瓜地馬拉、宏都拉斯、薩爾瓦多｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG66.txt
+RG70 南美太平洋沿岸｜外貿結構 哥倫比亞、厄瓜多、秘魯｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG70.txt
+RG78 墨西哥及其南鄰｜嬰兒死亡與壽命 墨西哥、瓜地馬拉、貝里斯｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG78.txt
+RG94 太平洋島國｜年齡結構 薩摩亞、東加、斐濟｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG94.txt
+RG95 美拉尼西亞｜供電與連網 巴布亞紐幾內亞、索羅門群島、萬那杜｜2010–2015，共同有值 6 年  https://hch-stack.github.io/GeoTeachAI/lite/RG95.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/other-sources-1.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/other-sources-2.txt

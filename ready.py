@@ -122,12 +122,17 @@ def text_entry(site):
            '本頁從 '+str(len(index['topics']))+' 個主題共 '+str(sum(t['count'] for t in index['topics']))+' 份資料包摘錄。以下是本站快照或摘要，沒有界線。請按題目選用，引用原機關與卡號。',
            '先讀本頁數值再查完整包。不得把摘錄當作逐筆查證。若無法實際執行 Python 或缺界線，請把相應「畫圖」網址原樣交給老師。未列不能補零，未來推估不可當作實測，相關不能證明因果。',
            '程式 '+index['python']]
+    lines.append('作物表取各指標前三名（含同值），面積單位公頃，收量公斤。農糧署報表尾差見 '+index['crop_audit'])
     for q in index['quick']:
         lines.extend(['',q['card']+' '+q['title']+' '+q.get('period','')])
         if 'max_ha' in q:
-            lines.append('農糧署全年作，報表列出 '+str(q['count'])+' 筆，未列不可當零。稻穀非糙米。報表尾差見 '+index['crop_audit'])
+            lines.append('農糧署全年作，報表列出 '+str(q['count'])+' 筆，未列不可當零。'+('稻穀非糙米。' if q['card'].startswith('FARMRICE') else ''))
+            values=json.loads(Path('api/'+q['card']+'.json').read_text())
             for unit,label in [('ha','種植面積（公頃）'),('kg','收量（公斤）')]:
-                lines.append(label+'最高 '+ '、'.join(' '.join(row) for row in q['max_'+unit]))
+                col=2 if unit=='ha' else 3
+                ranked=sorted(values,key=lambda r:-float(r[col]))
+                top=[row for row in ranked if float(row[col])>=float(ranked[2][col])]
+                lines.append(label+'前三 '+'、'.join(row[0]+' '+row[col] for row in top))
                 lines.append('畫圖 '+q['plot_'+unit])
         elif 'fields' in q:
             lines.append(' | '.join(q['fields']))

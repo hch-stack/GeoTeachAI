@@ -1,5 +1,6 @@
 C46 臺北市水果交易來源
 https://data.gov.tw/dataset/145735
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C46.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C46.json
 核對原檔 https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=6400&kind=21&type=0&funid=a05013501&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C46.json

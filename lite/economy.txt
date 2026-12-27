@@ -1,0 +1,54 @@
+產業與經貿｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。
+C05 人均國民所得（Atlas 法） 2022 年，201 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C05.txt
+C14 西亞｜人均 GDP 2022 年｜卡達、阿曼、沙烏地阿拉伯  https://hch-stack.github.io/GeoTeachAI/lite/C14.txt
+C16 製造業附加價值占 GDP 2022 年，188 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C16.txt
+C20 服務業附加價值占 GDP 2022 年，199 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C20.txt
+C26 人均 GDP 2011 年，214 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C26.txt
+C28 西歐｜製造業附加價值占 GDP 2024 年｜法國、德國、荷蘭  https://hch-stack.github.io/GeoTeachAI/lite/C28.txt
+C32 服務業附加價值占 GDP 2017 年，203 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C32.txt
+C36 人均國民所得（Atlas 法） 2019 年，202 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C36.txt
+C40 實質 GDP 年增率 2018 年，211 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C40.txt
+C52 燃料進口占比 2022 年，164 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C52.txt
+C69 國內生產毛額 2011 年，214 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C69.txt
+C70 東南亞｜商品服務出口占GDP 2024 年｜新加坡、泰國、馬來西亞  https://hch-stack.github.io/GeoTeachAI/lite/C70.txt
+C71 商品服務進口占GDP 2018 年，185 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C71.txt
+C72 商品服務貿易占GDP 2018 年，185 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C72.txt
+C86 礦產租占GDP 2014 年，212 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C86.txt
+C88 礦石與金屬占商品出口 2017 年，176 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C88.txt
+C89 製成品占商品出口 2017 年，176 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C89.txt
+C90 工業含營造業增加值占GDP 2015 年，204 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C90.txt
+D105 購買力平價人均GDP 2022 年，199 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D105.txt
+D106 青年失業率（ILO模型） 2022 年，186 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D106.txt
+D108 總失業率（ILO模型） 2022 年，186 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D108.txt
+D113 畜產生產指數 2022 年，194 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D113.txt
+D114 高科技產品占製造品出口 2022 年，164 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D114.txt
+D115 食品占商品進口 2022 年，165 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D115.txt
+D118 收到個人匯款占GDP 2022 年，176 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D118.txt
+D119 外人直接投資淨流入占GDP 2022 年，195 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D119.txt
+D120 研發支出占GDP 2022 年，86 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D120.txt
+D121 商品出口 2022 年，205 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D121.txt
+D122 商品進口 2022 年，205 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D122.txt
+RG04 中國｜製造業與服務業轉型 中國｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG04.txt
+RG05 中國｜進出口依存變化 中國｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG05.txt
+RG06 東北亞｜經濟成長與用電 中國、日本、韓國｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG06.txt
+RG100 大洋洲｜出口與進口 澳洲、紐西蘭、斐濟｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG100.txt
+RG105 大洋洲｜製造與服務 澳洲、紐西蘭、斐濟｜2010–2023，共同有值 14 年  https://hch-stack.github.io/GeoTeachAI/lite/RG105.txt
+RG26 南部非洲｜礦產租和礦石出口 南非、波札那、納米比亞｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG26.txt
+RG30 中歐｜製造業與製成品出口 捷克、波蘭、德國｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG30.txt
+RG35 美國｜服務業與製造業長期占比 美國｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG35.txt
+RG36 北美｜墨西哥的出口與供應鏈 墨西哥、美國、加拿大｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG36.txt
+RG41 中美洲｜港口和貿易依存 巴拿馬、哥斯大黎加｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG41.txt
+RG45 跨洲數位落差｜使用網路和人均 GDP 印度、巴西、南非｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG45.txt
+RG49 幾內亞灣｜出口與進口 迦納、象牙海岸、多哥｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG49.txt
+RG52 南部非洲｜服務與製造 納米比亞、波札那、南非｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG52.txt
+RG63 北非沿岸｜貿易與製造 突尼西亞、摩洛哥、埃及｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG63.txt
+RG65 南部非洲｜經濟波動 南非、尚比亞、辛巴威｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG65.txt
+RG72 太平洋沿岸｜礦產與製造 智利、秘魯、厄瓜多｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG72.txt
+RG79 南美大國｜製造與服務 巴西、阿根廷、哥倫比亞｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG79.txt
+RG80 巴拿馬及鄰國｜貿易與服務 巴拿馬、哥倫比亞、哥斯大黎加｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG80.txt
+RG93 中亞｜進出口依存度 哈薩克、吉爾吉斯、塔吉克｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG93.txt
+C95 北美與歐洲｜航空客運量 2023 年｜美國、英國、法國  https://hch-stack.github.io/GeoTeachAI/lite/C95.txt
+C97 鐵路貨運周轉量 2010 年，81 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/C97.txt
+D103 消費者物價通膨年增率 2022 年，179 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D103.txt
+RG33 北美｜航空與鐵路貨運 美國、加拿大｜2010–2021，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG33.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/economy-sources-1.txt

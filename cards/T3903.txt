@@ -1,5 +1,6 @@
 T3903 臺鐵車站位置
 https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/T3903.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/T3903.json
 核對原檔 https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T3903.json

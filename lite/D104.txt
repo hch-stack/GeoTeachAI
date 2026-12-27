@@ -1,0 +1,17 @@
+D104 東非與北歐｜國會單院或下議院女性議席
+2022 年｜盧安達、肯亞、瑞典｜%
+只比較所列三地，不代表整個區域。僅納入世界銀行經濟體清單中有值的地區，缺項不得補零。
+The World Bank: World Development Indicators: SG.GEN.PARL.ZS Proportion of seats held by women in national parliaments (%) — Monthly ranking of women in national parliaments, Inter-Parliamentary Union (IPU), uri: https://data.ipu.org/women-ranking/, note: For the year of 1998, the data is as of August 10, 1998., type: Excel, date accessed: 2026-03-29。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SG.GEN.PARL.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/D104.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py D104 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/D104.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/D104.csv
+共 3 筆。第一列核對 盧安達 | RWA | 2022 | 61.25 | %
+畫圖 1 東非與北歐｜國會單院或下議院女性議席 · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=D104&year=2022&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+盧安達 | RWA | 2022 | 61.25 | %
+肯亞 | KEN | 2022 | 23.4285714285714 | %
+瑞典 | SWE | 2022 | 46.4183381088825 | %
