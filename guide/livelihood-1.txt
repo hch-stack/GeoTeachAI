@@ -1,0 +1,17 @@
+農業與能源｜本站表格。選擇符合地區與年期的單卡。
+C78 可耕作地面積依主要灌溉水源 https://hch-stack.github.io/GeoTeachAI/lite/C78.txt
+C15 大洋洲｜農林漁業附加價值占 GDP https://hch-stack.github.io/GeoTeachAI/lite/C15.txt
+C27 中美洲｜農林漁業附加價值占 GDP https://hch-stack.github.io/GeoTeachAI/lite/C27.txt
+C51 作物生產指數（2014 至 2016 年平均為 100） https://hch-stack.github.io/GeoTeachAI/lite/C51.txt
+C53 南美洲｜永久作物用地占比 https://hch-stack.github.io/GeoTeachAI/lite/C53.txt
+C73 北歐｜再生能源占最終能源消費 https://hch-stack.github.io/GeoTeachAI/lite/C73.txt
+C74 東南亞｜再生能源發電占總發電 https://hch-stack.github.io/GeoTeachAI/lite/C74.txt
+C75 可耕地占土地面積 https://hch-stack.github.io/GeoTeachAI/lite/C75.txt
+C82 北美洲｜農業用地占土地面積 https://hch-stack.github.io/GeoTeachAI/lite/C82.txt
+C83 南美洲南部｜穀物單位面積產量 https://hch-stack.github.io/GeoTeachAI/lite/C83.txt
+C84 糧食生產指數 https://hch-stack.github.io/GeoTeachAI/lite/C84.txt
+C85 肥料施用強度 https://hch-stack.github.io/GeoTeachAI/lite/C85.txt
+C87 石油租占GDP https://hch-stack.github.io/GeoTeachAI/lite/C87.txt
+C91 俄羅斯與北美｜人均能源使用 https://hch-stack.github.io/GeoTeachAI/lite/C91.txt
+C92 人均用電量 https://hch-stack.github.io/GeoTeachAI/lite/C92.txt
+RG09 中南半島｜穀物單產和肥料 https://hch-stack.github.io/GeoTeachAI/lite/RG09.txt

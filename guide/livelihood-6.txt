@@ -1,0 +1,17 @@
+農業與能源｜原站線索。選擇符合地區與年期的單卡。
+G-CR53572 酪梨的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR53572.txt
+G-CR53574 鳳梨的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR53574.txt
+G-CR53577 椰棗的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR53577.txt
+G-CR53667 茶葉的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR53667.txt
+G-CR5371 黑麥的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR5371.txt
+G-CR5375 燕麥的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR5375.txt
+G-CR5379 粟類的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR5379.txt
+G-CR5383 高粱的收穫面積與單位面積產量 https://hch-stack.github.io/GeoTeachAI/cards/G-CR5383.txt
+G-FA51AE 農業研發經費｜農業研發總支出（百萬標準本幣） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51AE.txt
+G-FA51AF 農業研究人員｜農業研究人員（全時約當量） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51AF.txt
+G-FA51BE 生質能源｜木炭能源生產量（太焦耳） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51BE.txt
+G-FA51CS 農業資本存量｜農林漁業固定資本形成毛額（百萬標準本幣） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51CS.txt
+G-FA51EI 農糧系統排放強度｜不含稻米的穀物排放強度（公斤二氧化碳當量／公斤） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51EI.txt
+G-FA51ESB 耕地養分收支｜礦質肥料供應的耕地氮量（公噸） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51ESB.txt
+G-FA51GCE 作物生產排放｜大麥作物殘餘物含氮量（公斤） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51GCE.txt
+G-FA51GN 農業能源使用排放｜農業用電能量（太焦耳） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51GN.txt

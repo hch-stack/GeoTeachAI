@@ -1,0 +1,17 @@
+地形、地質與災害｜原站線索。選擇符合地區與年期的單卡。
+G-K24 震央附近的城鎮 https://hch-stack.github.io/GeoTeachAI/cards/G-K24.txt
+N3802 北緯36度地形剖面 https://hch-stack.github.io/GeoTeachAI/cards/N3802.txt
+G-Y013 農村低海拔土地面積 https://hch-stack.github.io/GeoTeachAI/cards/G-Y013.txt
+G-Y014 都市低海拔土地面積 https://hch-stack.github.io/GeoTeachAI/cards/G-Y014.txt
+G-Y015 低海拔土地占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y015.txt
+G-Y016 低海拔鄉村人口暴露 https://hch-stack.github.io/GeoTeachAI/cards/G-Y016.txt
+G-Y017 低海拔都市人口暴露 https://hch-stack.github.io/GeoTeachAI/cards/G-Y017.txt
+G-Y018 居於海拔低於 5 公尺地區人口占比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-Y018.txt
+G-NG09 土壤含水率的月際變動 https://hch-stack.github.io/GeoTeachAI/cards/G-NG09.txt
+G-FA51GV 排水有機土壤排放｜耕作有機土面積（公頃） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51GV.txt
+G-TH5309 屋頂離地高度與海拔 https://hch-stack.github.io/GeoTeachAI/cards/G-TH5309.txt
+G-B01 20 公尺高程格網 https://hch-stack.github.io/GeoTeachAI/cards/G-B01.txt
+G-B02 坡度的百分比與角度 https://hch-stack.github.io/GeoTeachAI/cards/G-B02.txt
+G-TW48D 土壤液化圖能用來判定一棟房屋嗎？ https://hch-stack.github.io/GeoTeachAI/cards/G-TW48D.txt
+N07 土石流潛勢溪流縣市彙總 https://hch-stack.github.io/GeoTeachAI/cards/N07.txt
+G-GE5114 震央位置有多精確？ https://hch-stack.github.io/GeoTeachAI/cards/G-GE5114.txt

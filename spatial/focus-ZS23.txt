@@ -1,0 +1,26 @@
+哈薩克草原｜ZS23
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+ISRIC SoilGrids CC BY 4.0 https://soilgrids.org/ ，GeoTeachAI 換算及重整。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+0–5 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS23&view=0
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+哈薩克草原 | 68.0 | 50.0 | 草地 | 7.6 | 25.7 | 43.7 | 45.2
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+草地 | 14400 | 100.0
+
+5–15 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS23&view=1
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+哈薩克草原 | 68.0 | 50.0 | 草地 | 7.7 | 26.8 | 43.0 | 29.2
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+草地 | 14400 | 100.0
+
+15–30 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS23&view=2
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+哈薩克草原 | 68.0 | 50.0 | 草地 | 7.7 | 30.3 | 41.1 | 31.8
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+草地 | 14400 | 100.0

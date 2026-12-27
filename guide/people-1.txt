@@ -1,0 +1,17 @@
+人口與聚落｜本站表格。選擇符合地區與年期的單卡。
+C02 65 歲以上人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C02.txt
+C03 日本與韓國的總人口 https://hch-stack.github.io/GeoTeachAI/lite/C03.txt
+C04 南亞｜人口密度 https://hch-stack.github.io/GeoTeachAI/lite/C04.txt
+C100 都市人口年成長率 https://hch-stack.github.io/GeoTeachAI/lite/C100.txt
+C101 西非｜零至十四歲人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C101.txt
+C102 十五至六十四歲人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C102.txt
+C103 總扶養比 https://hch-stack.github.io/GeoTeachAI/lite/C103.txt
+C104 嬰兒死亡率 https://hch-stack.github.io/GeoTeachAI/lite/C104.txt
+C105 使用網際網路人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C105.txt
+C13 西亞｜都市人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C13.txt
+C17 南亞｜出生時平均餘命 https://hch-stack.github.io/GeoTeachAI/lite/C17.txt
+C18 百萬以上城市人口占全體人口 https://hch-stack.github.io/GeoTeachAI/lite/C18.txt
+C19 東非｜可使用電力人口比例 https://hch-stack.github.io/GeoTeachAI/lite/C19.txt
+C25 南歐｜都市人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C25.txt
+C29 出生時平均餘命 https://hch-stack.github.io/GeoTeachAI/lite/C29.txt
+C30 百萬以上城市人口占全體人口 https://hch-stack.github.io/GeoTeachAI/lite/C30.txt

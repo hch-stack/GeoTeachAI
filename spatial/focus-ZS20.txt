@@ -1,0 +1,44 @@
+恆河平原｜ZS20
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+ISRIC SoilGrids CC BY 4.0 https://soilgrids.org/ ，GeoTeachAI 換算及重整。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+0–5 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS20&view=0
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+恆河平原 | 83.0 | 26.0 | 耕地 | 7.4 | 29.5 | 27.2 | 18.6
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 11422 | 79.32
+樹木 | 1869 | 12.98
+建成區 | 817 | 5.67
+草地 | 243 | 1.69
+裸地或稀疏植被 | 39 | 0.27
+永久水體 | 9 | 0.06
+灌木 | 1 | 0.01
+
+5–15 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS20&view=1
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+恆河平原 | 83.0 | 26.0 | 耕地 | 7.4 | 31.1 | 26.0 | 12.5
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 11422 | 79.32
+樹木 | 1869 | 12.98
+建成區 | 817 | 5.67
+草地 | 243 | 1.69
+裸地或稀疏植被 | 39 | 0.27
+永久水體 | 9 | 0.06
+灌木 | 1 | 0.01
+
+15–30 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS20&view=2
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+恆河平原 | 83.0 | 26.0 | 耕地 | 7.4 | 32.2 | 25.7 | 5.7
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 11422 | 79.32
+樹木 | 1869 | 12.98
+建成區 | 817 | 5.67
+草地 | 243 | 1.69
+裸地或稀疏植被 | 39 | 0.27
+永久水體 | 9 | 0.06
+灌木 | 1 | 0.01

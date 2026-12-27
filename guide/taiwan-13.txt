@@ -1,0 +1,17 @@
+臺灣地方｜原站線索。選擇符合地區與年期的單卡。
+G-TW5105 勞動年齡兩端的人數比 https://hch-stack.github.io/GeoTeachAI/cards/G-TW5105.txt
+G-TW5109 村里的平均人口規模 https://hch-stack.github.io/GeoTeachAI/cards/G-TW5109.txt
+G-TW5110 每平方公里登記戶數 https://hch-stack.github.io/GeoTeachAI/cards/G-TW5110.txt
+G-TW5111 村里平均行政面積 https://hch-stack.github.io/GeoTeachAI/cards/G-TW5111.txt
+Q01 臺灣流域範圍 https://hch-stack.github.io/GeoTeachAI/cards/Q01.txt
+T01 臺北市市區自行車站與車數 https://hch-stack.github.io/GeoTeachAI/cards/T01.txt
+T02 臺北市市有路邊收費與免費車位 https://hch-stack.github.io/GeoTeachAI/cards/T02.txt
+T03 臺北市道路挖掘新案 https://hch-stack.github.io/GeoTeachAI/cards/T03.txt
+T05 臺北市醫院總床及加護病床 https://hch-stack.github.io/GeoTeachAI/cards/T05.txt
+T06 臺北市樹林與竹林 https://hch-stack.github.io/GeoTeachAI/cards/T06.txt
+T07 國小名錄按區彙整 https://hch-stack.github.io/GeoTeachAI/cards/T07.txt
+T08 國中名錄按區彙整 https://hch-stack.github.io/GeoTeachAI/cards/T08.txt
+T36S 臺灣溫泉露頭調查｜鄉鎮、泉質與坐標 https://hch-stack.github.io/GeoTeachAI/cards/T36S.txt
+AG423 臺南白河區蓮子作物分布 https://hch-stack.github.io/GeoTeachAI/cards/AG423.txt
+AG424 臺南白河區香蕉作物分布 https://hch-stack.github.io/GeoTeachAI/cards/AG424.txt
+AG425 臺南白河區二期稻米分布 https://hch-stack.github.io/GeoTeachAI/cards/AG425.txt

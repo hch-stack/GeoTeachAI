@@ -2,7 +2,9 @@
 <style>body{max-width:760px;padding:5vw;margin:auto;background:#f4f7ef;color:#1c4030;font:17px/1.75 system-ui}a{color:#145b4d}section{background:white;border-radius:16px;padding:20px;margin:20px auto}h1,h2{line-height:1.35}button,.btn{border:0;border-radius:8px;background:#195941;color:white;text-decoration:none;font:inherit;padding:10px 14px;display:inline-block;cursor:pointer}textarea{font:inherit;width:100%;box-sizing:border-box;min-height:155px;padding:12px;margin-bottom:12px}h2{font-size:21px}summary{cursor:pointer}</style>
 <a href="../handoff.html">回到交給我的 AI</a>　GeoTeachAI · HgeoH
 <h1>讓 AI 比較不同地圖</h1>
-<section><h2>地震和火山離板塊邊界多近？</h2><p>選擇年份與距離，查看比例，再用瀏覽器畫圖。</p><a class="btn" href="lab.html">直接試畫地圖</a></section><section><h2>1　先選一個想探究的問題</h2>
+<section><h2>想研究哪個地方？</h2><p>輸入地名、框選或直接提問，選擇距河分析或比較坡度與坡向。</p><a class="btn" href="explore.html">自選全球範圍與圖層</a></section>
+<section><h2>想核對站點和雨量？</h2><a href="weather31.txt">逐日雨量與資料限制</a>　<a href="areas31.json">各區測站統計</a>　<a href="match31.json">土壤、岩性與覆蓋樣點</a></section>
+<section><h2>氣候和地形有什麼關係？</h2><p>比較不同月份的氣溫與降水，或查看土壤樣點周圍的土地覆蓋。</p><a class="btn" href="nature.html">開始比較</a></section><section><h2>地震和火山離板塊邊界多近？</h2><p>選擇年份與距離，查看比例，再用瀏覽器畫圖。</p><a class="btn" href="lab.html">直接試畫地圖</a></section><section><h2>1　先選一個想探究的問題</h2>
 <select style="max-width:100%;font:inherit" id="example"><option>地震與板塊邊界</option><option>臺灣氣候與流域</option><option>孟加拉地形與河道</option><option>臺灣東方海流</option><option>阿爾卑斯山地形與冰川</option><option>臺灣農業、土壤和土地覆蓋</option><option>重大火山噴發與板塊</option><option>岩性與地質年代</option><option>自選地點的土壤、地質與土地覆蓋</option></select>
 <p>可以直接改寫下面的問題。最後一題可換成自己的經緯度。請用公開地點，查詢會把位置傳給資料提供者。</p>
 <textarea id="ask" aria-label="給 AI 的問題"></textarea><button id="copy">複製給 AI</button></section>

@@ -1,0 +1,17 @@
+人口與聚落｜原站線索。選擇符合地區與年期的單卡。
+EXT000 美國｜2020普查人口族群分類 https://hch-stack.github.io/GeoTeachAI/cards/EXT000.txt
+EXT133 馬來西亞｜州別人口年齡與族群 https://hch-stack.github.io/GeoTeachAI/cards/EXT133.txt
+EXT003 瑞典｜地區人口與婚姻狀態 https://hch-stack.github.io/GeoTeachAI/cards/EXT003.txt
+EXT015 全球｜2023年難民與境內流離失所者 https://hch-stack.github.io/GeoTeachAI/cards/EXT015.txt
+G-W1301 可用電人口占比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1301.txt
+G-W1603 小學末年級新入讀人數與該年級適齡人口之比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1603.txt
+G-Y054 貧民區人口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y054.txt
+G-Y056 逾百萬人口都市群人口占總人口比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-Y056.txt
+G-Y069 每百萬人口研發研究人員（全時約當量） https://hch-stack.github.io/GeoTeachAI/cards/G-Y069.txt
+G-Y074 國際移民存量占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y074.txt
+G-Y082 五歲以下兒童出生登記比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-Y082.txt
+W3701 國際移民存量占人口% https://hch-stack.github.io/GeoTeachAI/cards/W3701.txt
+W3702 淨遷移人數 https://hch-stack.github.io/GeoTeachAI/cards/W3702.txt
+ZW02 全球經濟體｜可使用電力人口占比 https://hch-stack.github.io/GeoTeachAI/cards/ZW02.txt
+ZW03 全球經濟體｜都市人口占比 https://hch-stack.github.io/GeoTeachAI/cards/ZW03.txt
+ZW05 全球經濟體｜65歲以上人口占比 https://hch-stack.github.io/GeoTeachAI/cards/ZW05.txt

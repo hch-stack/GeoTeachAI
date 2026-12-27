@@ -1,0 +1,17 @@
+臺灣地方｜本站表格。選擇符合地區與年期的單卡。
+FARM001C 2025 硬質玉米｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM001C.txt
+FARM001T 2025 硬質玉米｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM001T.txt
+FARM002C 2025 食用玉米｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM002C.txt
+FARM002T 2025 食用玉米｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM002T.txt
+FARM201C 2025 甘藷｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM201C.txt
+FARM201T 2025 甘藷｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM201T.txt
+FARM305C 2025 茶葉（茶）｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM305C.txt
+FARM305T 2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM305T.txt
+FARM419C 2025 甘藍｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM419C.txt
+FARM419T 2025 甘藍｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM419T.txt
+FARM601C 2025 香蕉｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM601C.txt
+FARM601T 2025 香蕉｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM601T.txt
+FARM602C 2025 鳳梨｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM602C.txt
+FARM602T 2025 鳳梨｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM602T.txt
+FARM620C 2025 本地種芒果｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM620C.txt
+FARM620T 2025 本地種芒果｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/lite/FARM620T.txt

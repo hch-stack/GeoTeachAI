@@ -1,0 +1,17 @@
+生物與環境｜原站線索。選擇符合地區與年期的單卡。
+R3909 美國各郡空氣品質年度統計 https://hch-stack.github.io/GeoTeachAI/cards/R3909.txt
+G-FA51GF 森林部門排放與移除｜森林地面積（千公頃） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51GF.txt
+G-FA51GPP 農業生產前後環節排放｜肥料製造二氧化碳排放（千公噸） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51GPP.txt
+G-WB5103 森林面積（平方公里） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5103.txt
+G-WB5130 溫室氣體排放含土地利用變化與林業（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5130.txt
+G-WB5131 溫室氣體排放不含土地利用變化與林業（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5131.txt
+G-WB5133 二氧化碳排放不含土地利用變化與林業（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5133.txt
+G-WB5135 農業二氧化碳排放（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5135.txt
+G-WB5136 工業燃燒二氧化碳排放（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5136.txt
+G-WB5137 工業製程二氧化碳排放（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5137.txt
+G-WB5138 發電及供熱二氧化碳排放（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5138.txt
+G-WB5139 廢棄物部門二氧化碳排放（百萬公噸CO₂當量） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5139.txt
+G-Y019 森林覆蓋率 https://hch-stack.github.io/GeoTeachAI/cards/G-Y019.txt
+G-Y022 受威脅高等植物種數 https://hch-stack.github.io/GeoTeachAI/cards/G-Y022.txt
+M-26 森林、草原與荒漠的過渡帶 https://hch-stack.github.io/GeoTeachAI/cards/M-26.txt
+R3908 美國基改作物種植占比 https://hch-stack.github.io/GeoTeachAI/cards/R3908.txt

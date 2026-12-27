@@ -1,0 +1,29 @@
+GeoTeachAI 自然地理｜引用本站預先計算，註明地區、月份或深度。每份摘要都附有瀏覽器製圖網址。
+氣候為 2001–2025 格網月平均，非氣象站。高程為最近格心，可落在海中。距離只對圖上主要河段及湖心線量測，不代表最近河岸或洪災風險。
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源與圖層說明 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+地形、河川與氣候 臺灣 https://hch-stack.github.io/GeoTeachAI/spatial/focus-tw.txt
+地形、河川與氣候 孟加拉周邊 https://hch-stack.github.io/GeoTeachAI/spatial/focus-bd.txt
+地形、河川與氣候 澳洲 https://hch-stack.github.io/GeoTeachAI/spatial/focus-aus.txt
+地形、河川與氣候 南美洲 https://hch-stack.github.io/GeoTeachAI/spatial/focus-south.txt
+土地覆蓋 臺中 https://hch-stack.github.io/GeoTeachAI/spatial/focus-TC.txt
+土壤與土地覆蓋 臺灣西部 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS01.txt
+土壤與土地覆蓋 北海道中部 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS03.txt
+土壤與土地覆蓋 四川盆地 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS07.txt
+土壤與土地覆蓋 蒙古草原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS09.txt
+土壤與土地覆蓋 呵叻高原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS14.txt
+土壤與土地覆蓋 婆羅洲內陸 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS16.txt
+土壤與土地覆蓋 恆河平原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS20.txt
+土壤與土地覆蓋 哈薩克草原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS23.txt
+土壤與土地覆蓋 安納托利亞高原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS27.txt
+土壤與土地覆蓋 薩赫爾中段 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS31.txt
+土壤與土地覆蓋 剛果盆地 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS33.txt
+土壤與土地覆蓋 東非高地 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS34.txt
+土壤與土地覆蓋 卡拉哈里 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS37.txt
+土壤與土地覆蓋 芬蘭湖區 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS42.txt
+土壤與土地覆蓋 北德平原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS44.txt
+土壤與土地覆蓋 加拿大草原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS50.txt
+土壤與土地覆蓋 北美大平原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS52.txt
+土壤與土地覆蓋 亞馬遜東部 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS60.txt
+土壤與土地覆蓋 彭巴草原 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS64.txt
+土壤與土地覆蓋 墨累河流域 https://hch-stack.github.io/GeoTeachAI/spatial/focus-ZS68.txt

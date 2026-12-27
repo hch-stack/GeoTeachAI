@@ -1,0 +1,32 @@
+安納托利亞高原｜ZS27
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+ISRIC SoilGrids CC BY 4.0 https://soilgrids.org/ ，GeoTeachAI 換算及重整。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+0–5 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS27&view=0
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+安納托利亞高原 | 33.0 | 39.0 | 草地 | 7.5 | 30.1 | 28.5 | 20.8
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 10103 | 70.16
+草地 | 3511 | 24.38
+裸地或稀疏植被 | 786 | 5.46
+
+5–15 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS27&view=1
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+安納托利亞高原 | 33.0 | 39.0 | 草地 | 7.6 | 31.4 | 27.2 | 13.3
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 10103 | 70.16
+草地 | 3511 | 24.38
+裸地或稀疏植被 | 786 | 5.46
+
+15–30 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS27&view=2
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+安納托利亞高原 | 33.0 | 39.0 | 草地 | 7.7 | 36.8 | 24.8 | 8.8
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 10103 | 70.16
+草地 | 3511 | 24.38
+裸地或稀疏植被 | 786 | 5.46

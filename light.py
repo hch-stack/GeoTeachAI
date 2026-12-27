@@ -48,6 +48,7 @@ def first_page(site,packets,groups):
     assert (a['topic'],a['year'],a['km'])==('quakes','all',100)
     lines[0:0]=[f"本站預先統計，USGS 全球 2020–2024 UTC 規模≥6，震央距 PB2002 邊界≤100公里 {a['near']}/{a['total']} 起（{a['percent']}%）。不能預測災害。請附製圖連結 "+site+'spatial/lab.html?topic=quakes&year=all&km=100',
         '地震與火山逐年或全期條件見 '+site+'spatial/summary.txt','NOAA 與 Scripps 獨立觀測 '+site+'review/independent.json']
+    lines[0:0]=['全球自選範圍 '+site+'spatial/explore.txt','潮位與太陽 '+site+'review/paired.txt','全部資料短目錄 '+site+'guide/start.txt','地形、河川、氣候、土壤與土地覆蓋 '+site+'spatial/nature.txt','花蓮地震四測網 '+site+'review/waveforms.txt','衛星同日觀測 '+site+'review/sensors.txt']
     text[5:5]=lines
     # Keep local aggregates separate from the original town rows.
     p=packets['C08']

@@ -2,7 +2,8 @@
 from html import escape
 from pathlib import Path
 import argparse,math
-from analyze import INDEX,load,select,register_grid
+if __package__:from .analyze import INDEX,load,select,register_grid
+else:from analyze import INDEX,load,select,register_grid
 
 def draw(keys,box,title,year=None,card=None,grid=None):
     w,s,e,n=box

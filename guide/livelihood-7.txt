@@ -1,0 +1,17 @@
+農業與能源｜原站線索。選擇符合地區與年期的單卡。
+G-FA51PP 農產品生產者價格｜帶殼扁桃每公噸生產者價格（當地貨幣） https://hch-stack.github.io/GeoTeachAI/cards/G-FA51PP.txt
+G-QC51156 甘蔗總產量與每公頃產量 https://hch-stack.github.io/GeoTeachAI/cards/G-QC51156.txt
+G-QC51236 大豆總產量與每公頃產量 https://hch-stack.github.io/GeoTeachAI/cards/G-QC51236.txt
+G-QC5127 稻米總產量與每公頃產量 https://hch-stack.github.io/GeoTeachAI/cards/G-QC5127.txt
+G-QC5156 玉米總產量與每公頃產量 https://hch-stack.github.io/GeoTeachAI/cards/G-QC5156.txt
+G-QC51656 咖啡生豆總產量與每公頃產量 https://hch-stack.github.io/GeoTeachAI/cards/G-QC51656.txt
+G-QC51661 可可豆總產量與每公頃產量 https://hch-stack.github.io/GeoTeachAI/cards/G-QC51661.txt
+C24 全國毛發電量及結構 https://hch-stack.github.io/GeoTeachAI/cards/C24.txt
+C44 各區主要園藝作物蔬菜類合計 https://hch-stack.github.io/GeoTeachAI/cards/C44.txt
+C80 稻作、蔬菜、果樹種植家數依初級農產品可銷售收入有無｜按可銷售收入有無分類，未分收入的種植家數請另查 C76 https://hch-stack.github.io/GeoTeachAI/cards/C80.txt
+G-TN54012 農產品整理與批發市場業 https://hch-stack.github.io/GeoTeachAI/cards/G-TN54012.txt
+G-TN54013 台糖農場與整理業登記 https://hch-stack.github.io/GeoTeachAI/cards/G-TN54013.txt
+G-TN54014 兩份公營農場名錄 https://hch-stack.github.io/GeoTeachAI/cards/G-TN54014.txt
+G-G5022 農林漁業附加價值占GDP比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-G5022.txt
+G-WB5101 每公頃可耕地肥料消耗量（公斤） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5101.txt
+G-WB5102 農業用地面積（平方公里） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5102.txt

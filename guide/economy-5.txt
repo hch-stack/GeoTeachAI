@@ -1,0 +1,17 @@
+產業與經貿｜原站線索。選擇符合地區與年期的單卡。
+EXT100 歐洲｜區域批發電價 https://hch-stack.github.io/GeoTeachAI/cards/EXT100.txt
+EXT110 波蘭｜官方外幣平均匯率 https://hch-stack.github.io/GeoTeachAI/cards/EXT110.txt
+G-W1101 人均國民所得，世界銀行 Atlas 法，當年美元 https://hch-stack.github.io/GeoTeachAI/cards/G-W1101.txt
+G-W1103 消費者物價年增率（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1103.txt
+G-W1304 製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1304.txt
+G-W1404 航空貨運量（百萬公噸公里） https://hch-stack.github.io/GeoTeachAI/cards/G-W1404.txt
+G-W1501 商品與服務進出口合計占 GDP（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1501.txt
+G-W1502 高科技產品占製造品出口（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1502.txt
+G-W1503 燃料占商品出口（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1503.txt
+G-W1504 食品占商品進口（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1504.txt
+G-W1505 礦石與金屬占商品出口（%） https://hch-stack.github.io/GeoTeachAI/cards/G-W1505.txt
+G-Y084 國際旅遊入境人次 https://hch-stack.github.io/GeoTeachAI/cards/G-Y084.txt
+G-Y085 國際旅遊出境人次 https://hch-stack.github.io/GeoTeachAI/cards/G-Y085.txt
+G-Y086 旅遊收入占出口比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y086.txt
+G-Y087 旅遊支出占進口比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y087.txt
+G-Y096 出口數量指數 https://hch-stack.github.io/GeoTeachAI/cards/G-Y096.txt

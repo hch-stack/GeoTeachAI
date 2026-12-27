@@ -1,0 +1,17 @@
+氣候與大氣｜原站線索。選擇符合地區與年期的單卡。
+EXT132 新加坡｜雨量站與時段降雨 https://hch-stack.github.io/GeoTeachAI/cards/EXT132.txt
+EXT030 美國堪薩斯州｜格點天氣預報 https://hch-stack.github.io/GeoTeachAI/cards/EXT030.txt
+G-C07 日照時數與相對濕度 https://hch-stack.github.io/GeoTeachAI/cards/G-C07.txt
+G-I04 地面氣壓與風速 https://hch-stack.github.io/GeoTeachAI/cards/G-I04.txt
+G-NG02 氣溫年較差與緯度 https://hch-stack.github.io/GeoTeachAI/cards/G-NG02.txt
+G-NG03 熱帶雨林與乾燥區的降水 https://hch-stack.github.io/GeoTeachAI/cards/G-NG03.txt
+G-NG04 雅加達降水的季節集中度 https://hch-stack.github.io/GeoTeachAI/cards/G-NG04.txt
+M-19 地中海型氣候與南北半球 https://hch-stack.github.io/GeoTeachAI/cards/M-19.txt
+G-GE5101 南北半球的年溫度距平 https://hch-stack.github.io/GeoTeachAI/cards/G-GE5101.txt
+G-GE5102 高緯與低緯的年溫度距平 https://hch-stack.github.io/GeoTeachAI/cards/G-GE5102.txt
+EXT134 香港｜分區降雨與氣溫 https://hch-stack.github.io/GeoTeachAI/cards/EXT134.txt
+G-WB5104 長期平均年降水深度（毫米） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5104.txt
+M-40 氣候變遷與碳排責任 https://hch-stack.github.io/GeoTeachAI/cards/M-40.txt
+M-08 洋流與海岸氣候 https://hch-stack.github.io/GeoTeachAI/cards/M-08.txt
+G-BH54004 改變樣框會改變城郊溫差嗎 https://hch-stack.github.io/GeoTeachAI/cards/G-BH54004.txt
+G-BH54005 高溫地表在樣區中占多少 https://hch-stack.github.io/GeoTeachAI/cards/G-BH54005.txt

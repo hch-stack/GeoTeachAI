@@ -1,0 +1,17 @@
+農業與能源｜本站表格。選擇符合地區與年期的單卡。
+RG101 澳洲與紐西蘭｜穀物與耕地 https://hch-stack.github.io/GeoTeachAI/lite/RG101.txt
+RG104 澳洲與紐西蘭｜發電與能源消費 https://hch-stack.github.io/GeoTeachAI/lite/RG104.txt
+RG14 澳紐｜農業面積與產值結構 https://hch-stack.github.io/GeoTeachAI/lite/RG14.txt
+RG17 西亞｜石油租與產業占比 https://hch-stack.github.io/GeoTeachAI/lite/RG17.txt
+RG20 北非｜可耕地與穀物產量效率 https://hch-stack.github.io/GeoTeachAI/lite/RG20.txt
+RG23 非洲之角｜電力近用與發電結構 https://hch-stack.github.io/GeoTeachAI/lite/RG23.txt
+RG27 北歐｜再生能源的兩種比例 https://hch-stack.github.io/GeoTeachAI/lite/RG27.txt
+RG28 西歐｜能源消耗與電力 https://hch-stack.github.io/GeoTeachAI/lite/RG28.txt
+RG31 東歐｜糧食生產指數與單產 https://hch-stack.github.io/GeoTeachAI/lite/RG31.txt
+RG32 俄羅斯｜礦產與石油租 https://hch-stack.github.io/GeoTeachAI/lite/RG32.txt
+RG40 南美草原地帶｜農牧土地和耕地 https://hch-stack.github.io/GeoTeachAI/lite/RG40.txt
+RG43 跨洲比較｜不同地區的能源結構 https://hch-stack.github.io/GeoTeachAI/lite/RG43.txt
+RG50 薩赫爾｜電力與數位落差 https://hch-stack.github.io/GeoTeachAI/lite/RG50.txt
+RG54 東非｜耕地與穀物 https://hch-stack.github.io/GeoTeachAI/lite/RG54.txt
+RG57 東非沿岸｜能源可近性 https://hch-stack.github.io/GeoTeachAI/lite/RG57.txt
+RG58 西非沿岸｜農業與製造 https://hch-stack.github.io/GeoTeachAI/lite/RG58.txt

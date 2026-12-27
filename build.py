@@ -198,13 +198,18 @@ extra["second"]=site+"review/second.json"
 import inquiry_pages
 inquiry_pages.publish(site)
 extra["inquiry"]=site+"inquiry/index.json"
+import guide28
+from spatial import nature
+nature.build(site+'spatial/')
+short_topics=guide28.publish(D,groups,site)
+extra.update(short_guide=site+'guide/start.txt',short_topics=site+'guide/index.json',nature=site+'spatial/nature.txt',nature_data=site+'spatial/nature.json',nature_lab=site+'spatial/nature.html',satellites=site+'review/sensors.json',waveforms=site+'review/waveforms.json')
 import precompute
 precompute.publish(site)
 extra['spatial_summary']=site+'spatial/summary.txt'
 extra['spatial_lab']=site+'spatial/lab.html'
 extra['independent_observations']=site+'review/independent.json'
 import light
-topic_buttons='<p><a href="spatial/lab.html">用 Python 畫地震與火山地圖</a>　<a href="spatial/index.html">組合地形、氣候、河川與地震</a>　<a href="review/catalog.csv">查核清單</a></p><p><a href="inquiry/index.html">從地理問題找資料與查證方法</a></p>'+light.publish(D,groups,site,dump)
+topic_buttons='<p><a href="spatial/explore.html">自選全球範圍與圖層</a>　<a href="spatial/nature.html">比較地形、河川、氣候與土壤</a>　<a href="spatial/lab.html">用 Python 畫地震與火山地圖</a>　<a href="spatial/index.html">組合地形、氣候、河川與地震</a>　<a href="review/catalog.csv">查核清單</a></p><p><a href="inquiry/index.html">從地理問題找資料與查證方法</a></p>'+short_topics+'<details><summary>原有主題長清單</summary>'+light.publish(D,groups,site,dump)+'</details>'
 extra["light"]=site+"lite/index.json"
 extra["ready_text"]=site+"ready.txt"
 extra['ready']=site+'api/ready.json'

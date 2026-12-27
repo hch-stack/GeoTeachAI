@@ -3,6 +3,12 @@ GeoTeachAI 地理教學 AI｜教師提問與 Python 製圖
 本頁從 11 個主題共 394 份資料包摘錄。以下是本站快照或摘要，沒有界線。請按題目選用，引用原機關與卡號。
 先讀本頁數值再查完整包。不得把摘錄當作逐筆查證。若無法實際執行 Python 或缺界線，請把相應「畫圖」網址原樣交給老師。未列不能補零，未來推估不可當作實測，相關不能證明因果。
 程式 https://hch-stack.github.io/GeoTeachAI/geoteach.py
+全球自選範圍 https://hch-stack.github.io/GeoTeachAI/spatial/explore.txt
+潮位與太陽 https://hch-stack.github.io/GeoTeachAI/review/paired.txt
+全部資料短目錄 https://hch-stack.github.io/GeoTeachAI/guide/start.txt
+地形、河川、氣候、土壤與土地覆蓋 https://hch-stack.github.io/GeoTeachAI/spatial/nature.txt
+花蓮地震四測網 https://hch-stack.github.io/GeoTeachAI/review/waveforms.txt
+衛星同日觀測 https://hch-stack.github.io/GeoTeachAI/review/sensors.txt
 本站預先統計，USGS 全球 2020–2024 UTC 規模≥6，震央距 PB2002 邊界≤100公里 427/651 起（65.59%）。不能預測災害。請附製圖連結 https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=all&km=100
 地震與火山逐年或全期條件見 https://hch-stack.github.io/GeoTeachAI/spatial/summary.txt
 NOAA 與 Scripps 獨立觀測 https://hch-stack.github.io/GeoTeachAI/review/independent.json

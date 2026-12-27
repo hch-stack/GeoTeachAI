@@ -1,0 +1,17 @@
+人口與聚落｜原站線索。選擇符合地區與年期的單卡。
+G-G5006 男性出生時平均餘命（歲） https://hch-stack.github.io/GeoTeachAI/cards/G-G5006.txt
+G-G5007 至少有基本飲水服務的人口比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-G5007.txt
+G-G5008 至少有基本衛生設施服務的人口比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-G5008.txt
+G-G5029 人口密度（人／平方公里） https://hch-stack.github.io/GeoTeachAI/cards/G-G5029.txt
+G-SI5201 都市安全管理衛生服務比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5201.txt
+G-SI5202 新生兒死亡率（每千活產） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5202.txt
+G-SI5203 女性存活至65歲比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5203.txt
+G-SI5204 男性存活至65歲比例（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5204.txt
+G-SI5205 15至19歲女性生育率（‰） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5205.txt
+G-SI5206 女性成人死亡機率（‰） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5206.txt
+G-SI5207 男性成人死亡機率（‰） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5207.txt
+G-SI5208 女性人口占比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5208.txt
+G-SI5209 女性中80歲以上人口占比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5209.txt
+G-SI5210 男性中80歲以上人口占比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5210.txt
+G-SI5211 15歲以上勞動參與率（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5211.txt
+G-SI5212 勞動力中的女性占比（%） https://hch-stack.github.io/GeoTeachAI/cards/G-SI5212.txt

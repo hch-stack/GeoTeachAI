@@ -1,0 +1,35 @@
+彭巴草原｜ZS64
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+ISRIC SoilGrids CC BY 4.0 https://soilgrids.org/ ，GeoTeachAI 換算及重整。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+0–5 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS64&view=0
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+彭巴草原 | -61.0 | -35.0 | 耕地 | 6.5 | 20.3 | 52.4 | 30.3
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 12306 | 85.46
+草地 | 1438 | 9.99
+樹木 | 633 | 4.4
+建成區 | 23 | 0.16
+
+5–15 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS64&view=1
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+彭巴草原 | -61.0 | -35.0 | 耕地 | 6.6 | 19.8 | 53.1 | 20.5
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 12306 | 85.46
+草地 | 1438 | 9.99
+樹木 | 633 | 4.4
+建成區 | 23 | 0.16
+
+15–30 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS64&view=2
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+彭巴草原 | -61.0 | -35.0 | 耕地 | 6.8 | 21.1 | 52.3 | 14.3
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+耕地 | 12306 | 85.46
+草地 | 1438 | 9.99
+樹木 | 633 | 4.4
+建成區 | 23 | 0.16

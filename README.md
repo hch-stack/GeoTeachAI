@@ -1,5 +1,7 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
+[全站分層短目錄](guide/start.txt) · [自然地理統計](spatial/nature.txt) · [四個地震測網](review/waveforms.txt) · [衛星實際取樣日比對](review/sensors.txt)
+
 [用瀏覽器畫地震與火山地圖](https://hch-stack.github.io/GeoTeachAI/spatial/lab.html) · [28 組統計與製圖連結](https://hch-stack.github.io/GeoTeachAI/spatial/summary.txt) · [獨立觀測案例](review/independent.md)
 
 選事件、時段與距離就能先看比例。按「用 Python 畫地圖」，瀏覽器會依逐筆距離重新分類。結果一致才可下載。若 AI 引用預先統計，應註明使用本站結果，附上同條件連結。資料維護者執行 `python build.py` 可由原圖層重算球面距離。

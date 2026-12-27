@@ -1,0 +1,17 @@
+臺灣地方｜原站線索。選擇符合地區與年期的單卡。
+G-NT06 人工測站的採樣次數 https://hch-stack.github.io/GeoTeachAI/cards/G-NT06.txt
+G-NT07 臺中公車的四月運量 https://hch-stack.github.io/GeoTeachAI/cards/G-NT07.txt
+G-NT08 路線數和月運量變動 https://hch-stack.github.io/GeoTeachAI/cards/G-NT08.txt
+G-NT09 公車運量的月份差異 https://hch-stack.github.io/GeoTeachAI/cards/G-NT09.txt
+G-NT14 移工統計的分類與小計 https://hch-stack.github.io/GeoTeachAI/cards/G-NT14.txt
+G-NT15 六都與其他縣市的社福移工比重 https://hch-stack.github.io/GeoTeachAI/cards/G-NT15.txt
+G-TN53001 哪個鄉未出現在國小名錄？ https://hch-stack.github.io/GeoTeachAI/cards/G-TN53001.txt
+G-TN53002 國中和一般高中名錄重疊多少？ https://hch-stack.github.io/GeoTeachAI/cards/G-TN53002.txt
+G-TN53004 桃園國小名錄的中間值 https://hch-stack.github.io/GeoTeachAI/cards/G-TN53004.txt
+G-TN53005 臺北一般高中集中在哪些區？ https://hch-stack.github.io/GeoTeachAI/cards/G-TN53005.txt
+G-TN53006 兩個東區若合併會怎樣？ https://hch-stack.github.io/GeoTeachAI/cards/G-TN53006.txt
+G-TN53007 澎湖各鄉市的兩份名錄比例 https://hch-stack.github.io/GeoTeachAI/cards/G-TN53007.txt
+G-TN53008 只保留兩表共有鄉鎮會漏掉多少國小？ https://hch-stack.github.io/GeoTeachAI/cards/G-TN53008.txt
+G-TN53009 新竹縣國中名錄按鄉鎮市分類 https://hch-stack.github.io/GeoTeachAI/cards/G-TN53009.txt
+G-TN53010 臺東市占全縣名錄的比例 https://hch-stack.github.io/GeoTeachAI/cards/G-TN53010.txt
+G-TN53011 新竹市私立一般高中占比怎麼算？ https://hch-stack.github.io/GeoTeachAI/cards/G-TN53011.txt

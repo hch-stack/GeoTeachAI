@@ -1,0 +1,17 @@
+農業與能源｜原站線索。選擇符合地區與年期的單卡。
+G-WB5114 漁業總產量（公噸） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5114.txt
+G-WB5124 中度或重度糧食不安全盛行率（%） https://hch-stack.github.io/GeoTeachAI/cards/G-WB5124.txt
+G-WD5308 農林漁業每位就業者附加價值（2015年不變美元） https://hch-stack.github.io/GeoTeachAI/cards/G-WD5308.txt
+G-Y001 農地占陸地面積比例 https://hch-stack.github.io/GeoTeachAI/cards/G-Y001.txt
+G-Y002 人均可耕地 https://hch-stack.github.io/GeoTeachAI/cards/G-Y002.txt
+G-Y003 可耕地占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y003.txt
+G-Y004 穀物收穫面積 https://hch-stack.github.io/GeoTeachAI/cards/G-Y004.txt
+G-Y007 穀物總產量 https://hch-stack.github.io/GeoTeachAI/cards/G-Y007.txt
+G-Y012 漁業捕撈產量 https://hch-stack.github.io/GeoTeachAI/cards/G-Y012.txt
+G-Y089 農業原料進口占比 https://hch-stack.github.io/GeoTeachAI/cards/G-Y089.txt
+G-CT5204 農地邊界與建成地的接觸 https://hch-stack.github.io/GeoTeachAI/cards/G-CT5204.txt
+EXT127 烏茲別克｜農業及地區統計 https://hch-stack.github.io/GeoTeachAI/cards/EXT127.txt
+D3804 美國核能發電（TWh） https://hch-stack.github.io/GeoTeachAI/cards/D3804.txt
+EXT103 美國｜發電燃料與能源統計 https://hch-stack.github.io/GeoTeachAI/cards/EXT103.txt
+M-33 農業區位與市場距離 https://hch-stack.github.io/GeoTeachAI/cards/M-33.txt
+D3803 英國小麥產量（公噸） https://hch-stack.github.io/GeoTeachAI/cards/D3803.txt

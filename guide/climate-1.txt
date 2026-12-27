@@ -1,0 +1,17 @@
+氣候與大氣｜本站表格。選擇符合地區與年期的單卡。
+A3701 臺北附近格點30年高溫與強降水日數 https://hch-stack.github.io/GeoTeachAI/lite/A3701.txt
+G-GE5106 去除季節變化後的濃度 https://hch-stack.github.io/GeoTeachAI/lite/G-GE5106.txt
+CL01 東亞季風｜日本海側與太平洋側 https://hch-stack.github.io/GeoTeachAI/lite/CL01.txt
+CL02 中國沿海與內陸｜冬夏溫差 https://hch-stack.github.io/GeoTeachAI/lite/CL02.txt
+CL03 中國西南｜高原與盆地 https://hch-stack.github.io/GeoTeachAI/lite/CL03.txt
+CL04 日本與韓國｜緯度相近的冬季 https://hch-stack.github.io/GeoTeachAI/lite/CL04.txt
+CL05 東南亞｜赤道與熱帶季風 https://hch-stack.github.io/GeoTeachAI/lite/CL05.txt
+CL06 中南半島｜雨季高峰 https://hch-stack.github.io/GeoTeachAI/lite/CL06.txt
+CL07 南亞｜西南季風與印度半島 https://hch-stack.github.io/GeoTeachAI/lite/CL07.txt
+CL08 南亞｜恆河平原的東西差異 https://hch-stack.github.io/GeoTeachAI/lite/CL08.txt
+CL09 中亞｜乾燥與寒冷 https://hch-stack.github.io/GeoTeachAI/lite/CL09.txt
+CL10 西亞｜地中海岸與沙漠內陸 https://hch-stack.github.io/GeoTeachAI/lite/CL10.txt
+CL11 北非｜海岸與撒哈拉 https://hch-stack.github.io/GeoTeachAI/lite/CL11.txt
+CL12 非洲｜薩赫爾至幾內亞灣 https://hch-stack.github.io/GeoTeachAI/lite/CL12.txt
+CL13 東非高原｜赤道附近的溫度 https://hch-stack.github.io/GeoTeachAI/lite/CL13.txt
+CL14 剛果盆地｜赤道兩側雨季 https://hch-stack.github.io/GeoTeachAI/lite/CL14.txt

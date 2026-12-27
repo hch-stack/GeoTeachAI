@@ -1,0 +1,78 @@
+臺灣｜tw
+臺灣用水利署流域界線，流域不等於河道。氣候為 2001–2025 格網月平均，非氣象站。高程為最近格心，可落在海中。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。 CC BY 4.0，轉為月陣列；達卡另取。
+水利署 河川流域範圍圖，政府資料開放授權條款第 1 版，EPSG:3826 轉 WGS84，保留五位小數
+
+1 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=1
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 14.33 | 3.07
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 16.99 | 3.19
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 22.45 | 1.07
+
+2 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=2
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 15.23 | 3.12
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 17.77 | 3.24
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 22.96 | 1.03
+
+3 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=3
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 17.19 | 4.08
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 19.07 | 4.22
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 23.88 | 1.18
+
+4 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=4
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 20.83 | 4.08
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 21.93 | 4.21
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 25.76 | 1.68
+
+5 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=5
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 24.11 | 7.33
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 24.83 | 7.35
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 27.55 | 5.19
+
+6 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=6
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 26.3 | 9.01
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 27.04 | 8.74
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 28.57 | 8.36
+
+7 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=7
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 27.66 | 5.46
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 28.26 | 5.23
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 28.93 | 8.32
+
+8 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=8
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 27.31 | 8.48
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 28.14 | 8.47
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 28.79 | 12.52
+
+9 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=9
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 25.65 | 8.09
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 26.74 | 8.4
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 28.44 | 7.67
+
+10 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=10
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 22.57 | 3.5
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 24.12 | 3.75
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 27.23 | 2.8
+
+11 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=11
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 19.98 | 3.56
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 21.83 | 3.84
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 25.65 | 2.06
+
+12 月 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=tw&view=12
+地名 | 卡號 | 經度 | 緯度 | 格心高程 m | 水利署流域 | 氣溫 °C | 日均降水 mm
+臺北 | CL35 | 121.56 | 25.04 | 9.9 | 淡水河 | 16.05 | 3.09
+基隆 | CL36 | 121.74 | 25.13 | 38.8 | 田寮河 | 18.47 | 3.24
+恆春 | CL36 | 120.74 | 22.0 | 16.6 | 保力溪 | 23.36 | 1.51

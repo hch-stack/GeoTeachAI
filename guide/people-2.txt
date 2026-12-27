@@ -1,0 +1,17 @@
+人口與聚落｜本站表格。選擇符合地區與年期的單卡。
+C31 可使用電力人口比例 https://hch-stack.github.io/GeoTeachAI/lite/C31.txt
+C33 東亞｜65 歲以上人口占比 https://hch-stack.github.io/GeoTeachAI/lite/C33.txt
+C34 太平洋島國｜總人口 https://hch-stack.github.io/GeoTeachAI/lite/C34.txt
+C35 南部非洲｜人口密度 https://hch-stack.github.io/GeoTeachAI/lite/C35.txt
+C37 粗出生率 https://hch-stack.github.io/GeoTeachAI/lite/C37.txt
+C38 粗死亡率 https://hch-stack.github.io/GeoTeachAI/lite/C38.txt
+C39 東南亞｜總生育率 https://hch-stack.github.io/GeoTeachAI/lite/C39.txt
+C50 每百名 15 至 64 歲人口對應的高齡人數 https://hch-stack.github.io/GeoTeachAI/lite/C50.txt
+C68 東歐｜人口年成長率 https://hch-stack.github.io/GeoTeachAI/lite/C68.txt
+C98 淨移民人數 https://hch-stack.github.io/GeoTeachAI/lite/C98.txt
+C99 國際移民存量占人口 https://hch-stack.github.io/GeoTeachAI/lite/C99.txt
+D101 女性出生時預期壽命 https://hch-stack.github.io/GeoTeachAI/lite/D101.txt
+D102 男性出生時預期壽命 https://hch-stack.github.io/GeoTeachAI/lite/D102.txt
+D107 五歲以下死亡率 https://hch-stack.github.io/GeoTeachAI/lite/D107.txt
+RG01 東亞｜幼年與高齡結構互換 https://hch-stack.github.io/GeoTeachAI/lite/RG01.txt
+RG02 中國｜人口自然增減轉折 https://hch-stack.github.io/GeoTeachAI/lite/RG02.txt

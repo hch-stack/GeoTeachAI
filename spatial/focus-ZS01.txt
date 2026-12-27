@@ -1,0 +1,41 @@
+臺灣西部｜ZS01
+土壤是模型估計。土地覆蓋為 2021 年局部視窗，格數比例不等於面積比，不能判斷作物或土地用途。
+來源 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+ISRIC SoilGrids CC BY 4.0 https://soilgrids.org/ ，GeoTeachAI 換算及重整。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+
+0–5 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS01&view=0
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+臺灣西部 | 120.5 | 23.5 | 建成區 | 5.9 | 28.8 | 23.1 | 26.5
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+樹木 | 11144 | 77.39
+建成區 | 1954 | 13.57
+耕地 | 1085 | 7.53
+草地 | 133 | 0.92
+永久水體 | 65 | 0.45
+裸地或稀疏植被 | 19 | 0.13
+
+5–15 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS01&view=1
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+臺灣西部 | 120.5 | 23.5 | 建成區 | 5.9 | 28.4 | 23.3 | 19.6
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+樹木 | 11144 | 77.39
+建成區 | 1954 | 13.57
+耕地 | 1085 | 7.53
+草地 | 133 | 0.92
+永久水體 | 65 | 0.45
+裸地或稀疏植被 | 19 | 0.13
+
+15–30 公分 https://hch-stack.github.io/GeoTeachAI/spatial/nature.html?area=ZS01&view=2
+地名 | 經度 | 緯度 | 所在格 | pH | 黏土 % | 砂 % | 有機碳 g/kg
+臺灣西部 | 120.5 | 23.5 | 建成區 | 5.9 | 32.2 | 21.5 | 10.8
+有效格 14400，缺值格 0
+地表 | 格數 | 有效格占比 %
+樹木 | 11144 | 77.39
+建成區 | 1954 | 13.57
+耕地 | 1085 | 7.53
+草地 | 133 | 0.92
+永久水體 | 65 | 0.45
+裸地或稀疏植被 | 19 | 0.13

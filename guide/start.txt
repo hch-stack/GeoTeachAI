@@ -1,0 +1,21 @@
+GeoTeachAI｜1539 張資料卡，先選主題，再按資料類型與摘要開啟短清單，最後讀單卡。
+本站數值仍須核對單位、年期與範圍。原站線索不是已讀資料。僅引用實際讀到的內容，附來源及符合條件的製圖網址。
+全球自選區域 https://hch-stack.github.io/GeoTeachAI/spatial/explore.txt
+潮位與太陽雙觀測 https://hch-stack.github.io/GeoTeachAI/review/paired.txt
+自然地理疊圖 https://hch-stack.github.io/GeoTeachAI/spatial/nature.txt
+地震與板塊 https://hch-stack.github.io/GeoTeachAI/spatial/summary.txt
+花蓮地震四測網 https://hch-stack.github.io/GeoTeachAI/review/waveforms.txt
+兩顆衛星植生指數 https://hch-stack.github.io/GeoTeachAI/review/sensors.txt
+二氧化碳雙觀測 https://hch-stack.github.io/GeoTeachAI/review/independent.json
+臺灣農業與測站等探究 https://hch-stack.github.io/GeoTeachAI/inquiry/guide.txt
+臺灣地方｜270 張 https://hch-stack.github.io/GeoTeachAI/guide/taiwan.txt
+氣候與大氣｜182 張 https://hch-stack.github.io/GeoTeachAI/guide/climate.txt
+地形、地質與災害｜142 張 https://hch-stack.github.io/GeoTeachAI/guide/land.txt
+海洋與水文｜78 張 https://hch-stack.github.io/GeoTeachAI/guide/water.txt
+生物與環境｜125 張 https://hch-stack.github.io/GeoTeachAI/guide/ecology.txt
+人口與聚落｜175 張 https://hch-stack.github.io/GeoTeachAI/guide/people.txt
+農業與能源｜125 張 https://hch-stack.github.io/GeoTeachAI/guide/livelihood.txt
+產業與經貿｜143 張 https://hch-stack.github.io/GeoTeachAI/guide/economy.txt
+文化、歷史與社會｜51 張 https://hch-stack.github.io/GeoTeachAI/guide/culture.txt
+地圖與空間資料｜103 張 https://hch-stack.github.io/GeoTeachAI/guide/maps.txt
+其他地理主題｜145 張 https://hch-stack.github.io/GeoTeachAI/guide/other.txt
