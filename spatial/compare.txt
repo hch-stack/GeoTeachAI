@@ -1,0 +1,8 @@
+依縣市及站名分批讀取 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/index.txt
+先問清地區、目標和月份。只用列出的功能，產生網址後請教師核對並按「用 Python 比較」。未執行不可聲稱已算。
+https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?left=臺中市&right=臺北市&kind=rain&period=0
+地名 https://hch-stack.github.io/GeoTeachAI/spatial/zones.json 。參數需 URL 編碼。kind=rain 兩縣市年雨量 period=0 限 2023、2024。rain、temperature、wind 指定 period=1 至 12 比較 2023–2025 相同月份。僅納入各年皆有可用值的同站群，站均非面均。月資料 https://hch-stack.github.io/GeoTeachAI/spatial/month32.json ，缺值不可補零，來源為中央氣象署 CODIS 經第三方整理。
+https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?left=JPN&right=IDN&kind=quakes
+同層級範圍內 2020–2024 規模 6 以上震央數，非災害風險。
+https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?lon=120.6&lat=23.6&layer=both#point
+WGS84 經緯度；layer=soil、rock 或 both。按需查 ISRIC 和 Macrostrat，查無資料即停該層，不用最近樣點代替。土地覆蓋須解壓 bundle.zip，安裝 GDAL，執行 python world.py 120.6 23.6 --out new_result。依需求改座標。

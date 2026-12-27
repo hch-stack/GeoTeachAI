@@ -10,6 +10,7 @@ The World Bank: World Development Indicators: SE.ADT.LITR.ZS Literacy rate, adul
 建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C106.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C106 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
 另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
 Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 [代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。

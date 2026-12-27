@@ -1,0 +1,26 @@
+county　[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121
+https://data.gov.tw/dataset/130549
+全名 | 第一片相對路徑 | 總片數，依序串接 -1.txt 至 -N.txt，片段不可當成完整邊界。
+連江縣 | county/09007-1.txt | 4
+金門縣 | county/09020-1.txt | 2
+宜蘭縣 | county/10002-1.txt | 5
+新竹縣 | county/10004-1.txt | 4
+苗栗縣 | county/10005-1.txt | 3
+彰化縣 | county/10007-1.txt | 2
+南投縣 | county/10008-1.txt | 5
+雲林縣 | county/10009-1.txt | 4
+嘉義縣 | county/10010-1.txt | 5
+屏東縣 | county/10013-1.txt | 4
+臺東縣 | county/10014-1.txt | 6
+花蓮縣 | county/10015-1.txt | 5
+澎湖縣 | county/10016-1.txt | 9
+基隆市 | county/10017-1.txt | 2
+新竹市 | county/10018-1.txt | 1
+嘉義市 | county/10020-1.txt | 1
+臺北市 | county/63000-1.txt | 2
+高雄市 | county/64000-1.txt | 5
+新北市 | county/65000-1.txt | 7
+臺中市 | county/66000-1.txt | 4
+臺南市 | county/67000-1.txt | 3
+桃園市 | county/68000-1.txt | 4

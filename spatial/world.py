@@ -16,6 +16,9 @@ def geology(x, y):
     url = f'https://macrostrat.org/api/v2/geologic_units/map?lat={y}&lng={x}'
     with urlopen(url, timeout=25) as response:
         doc = json.loads(response.read(2000000))['success']
+    return geology_result(x,y,url,doc)
+
+def geology_result(x,y,url,doc):
     if doc.get('v') != 2 or doc.get('license') != 'CC-BY 4.0':
         raise ValueError('請複核 Macrostrat 格式或授權。')
     features = []

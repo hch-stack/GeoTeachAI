@@ -10,6 +10,7 @@ FARM002T 2025 食用玉米｜各鄉鎮市區的種植面積與收量
 建議 以圓面積比較總量，半徑與數值平方根成正比，圓心是代表點。 留意 比較圓面積，不比較半徑或行政區面積。未列不補零。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM002T.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py FARM002T 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/town.txt
 另取界線 town https://hch-stack.github.io/GeoTeachAI/geo/town.json
 內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
 [代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
