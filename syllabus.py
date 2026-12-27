@@ -17,7 +17,7 @@ def generate(cards,site,page,link,dump):
     reverse={}
     for item in rows:
         stage,theme,code,content=[item[k] for k in ('stage','topic','code','content')]
-        ids=item['ids']
+        ids=item['ids']=sorted(item['ids'],key=lambda k:cards[k]['access']!='csv')
         assert len(ids)==len(set(ids)) and set(ids)<=cards.keys()
         item['official']=source['source']+'#page='+str(item['page']+4)
         item['cards']=[]
@@ -26,7 +26,7 @@ def generate(cards,site,page,link,dump):
         if ids:
             body+='<p>還需另查或補充的部分　'+e(item['gap'])+'</p>'
             body+='<ul>'
-        for k in sorted(ids,key=lambda k:cards[k]['access']!='csv'):
+        for k in ids:
             d=cards[k];origin=d['links'][0]
             reverse.setdefault(k,[]).append((code,content))
             item['cards'].append(dict(id=k,title=d['title'],access=d['access'],url=d['url'],sources=d['links']))
