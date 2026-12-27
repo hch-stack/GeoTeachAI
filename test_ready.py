@@ -99,5 +99,5 @@ class Ready(unittest.TestCase):
 
     def test_teacher_link(self):
         for page in ('index.html','handoff.html'):
-            self.assertIn('>'+g.SITE+'ready.txt</span>',Path(page).read_text())
+            self.assertIn('>'+g.SITE+'ready.txt?v=32</span>',Path(page).read_text())
         self.assertIn('api/ready.json',Path('handoff.html').read_text())

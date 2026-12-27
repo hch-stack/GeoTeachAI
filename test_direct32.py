@@ -32,3 +32,12 @@ class Access(unittest.TestCase):
         parts=[s for path in Path('spatial/monthly').glob('*.json') for s in json.loads(path.read_bytes())['sites']]
         self.assertEqual(sorted(parts,key=lambda s:s['id']),sorted(full,key=lambda s:s['id']))
         self.assertEqual(len(set(s['id'] for s in full)),451)
+    def test_cover(self):
+        from spatial.compare32 import cover_url,cover_result
+        u=cover_url(120.6,23.6)
+        self.assertIn('N21E120',u)
+        self.assertIn('S24W048',cover_url(-46.6,-23.5))
+        d=dict(coordinates=[120.6,23.6],values=[10.0],band_names=['map_b1'])
+        self.assertEqual(cover_result(120.6,23.6,u,d)['label'],'樹木')
+        for bad in [dict(values=[0]),dict(values=[None]),dict(values=[10.1]),dict(coordinates=[23.6,120.6]),dict(band_names=['quality'])]:
+            with self.assertRaises(ValueError):cover_result(120.6,23.6,u,dict(d,**bad))

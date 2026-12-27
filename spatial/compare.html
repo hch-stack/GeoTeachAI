@@ -21,8 +21,8 @@
 <p>請輸入 WGS84 經緯度。座標會送至所選的公開資料服務，請勿輸入私人地址。點位結果不能代表整個區域。</p>
 <form id="coords"><label>經度（東正西負）<input id="lon" required type="number" step="any" value="120.6"></label>
 <label>緯度（北正南負）<input id="lat" required type="number" step="any" value="23.6"></label>
-<label>查詢圖層<select id="layer"><option value="both">土壤與地質</option><option value="soil">土壤</option><option value="rock">岩性與地質年代</option></select></label>
+<label>查詢圖層<select id="layer"><option value="all">土壤、地質與土地覆蓋</option><option value="cover">土地覆蓋（2021）</option><option value="both">土壤與地質</option><option value="soil">土壤</option><option value="rock">岩性與地質年代</option></select></label>
 <button>查這個位置</button></form>
 <output id="pointout" aria-live="polite"></output>
 <details><summary>各深度、圖件與來源</summary><pre id="raw"></pre></details>
-<small>ISRIC SoilGrids 模型估計，每次土壤查詢請間隔 13 秒。Macrostrat 地質圖可能重疊，請核對比例尺。兩者均為 CC BY 4.0。土地覆蓋請用 <a href="bundle.zip">Python 工具包</a> 與 GDAL。</small></section>
+<small>ISRIC SoilGrids 模型估計，每次土壤查詢請間隔 13 秒。Macrostrat 地質圖可能重疊，請核對比例尺。兩者均為 CC BY 4.0。土地覆蓋查詢單一約 10 公尺像元，不能推定土地用途。© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0。經 Microsoft Planetary Computer 讀取。要畫周邊範圍請用 <a href="bundle.zip">Python 工具包</a> 與 GDAL。</small></section>
