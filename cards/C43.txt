@@ -1,3 +1,13 @@
 C43 六項蔬菜種植、收穫及產量
 https://data.gov.tw/dataset/91787
+核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=80bf5380-0a4f-4efc-843e-11db0f5ba560
+2025 年 · 公頃、公斤
+https://hch-stack.github.io/GeoTeachAI/samples/C43.csv
+保留有完整三欄的區與作物。未收錄聯絡欄，無列不可當零，單產只用非零收穫面積。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+2025｜臺中市蔬菜生產 · 甘藍生產公斤 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E7%94%98%E8%97%8D
+2025｜臺中市蔬菜生產 · 竹筍生產公斤 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E7%AB%B9%E7%AD%8D
+2025｜臺中市蔬菜生產 · 芋生產公斤 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%8A%8B
+2025｜臺中市蔬菜生產 · 蔥生產公斤 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%94%A5
+https://hch-stack.github.io/GeoTeachAI/api/C43-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -1,3 +1,12 @@
 PH12 山口高度與交通條件
 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+圖資 5.0.0，比例尺 1:10,000,000 · 度、公尺
+https://hch-stack.github.io/GeoTeachAI/samples/PH12.csv
+圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。
+地名 | 原名 | 索引 | 經度 | 緯度 | 圖載高程公尺
+開伯爾山口 | Khyber Pass | 242 | 71.0978 | 34.0984 | 1070.0
+奇爾庫特山口 | Chilkoot Pass | 436 | -135.2951 | 59.7037 | 1067.0
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+山口高度與交通條件 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH12&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

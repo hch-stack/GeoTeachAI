@@ -1,0 +1,495 @@
+{
+ "HT01": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 22,
+  "kind": "point",
+  "csv_sha256": "ab9e22e629db26fcc60af75eb638e84bc2a8bbda942b25fa442398c46bfdb58f"
+ },
+ "HT02": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 11,
+  "kind": "point",
+  "csv_sha256": "c7fa05e38d303d32e83e1d3a0d32b944d57820f5f7690790f6a115f4aeacdcb8"
+ },
+ "HT03": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 14,
+  "kind": "point",
+  "csv_sha256": "7b68235f1c849570323053d9ec173ef69ddf1c13a6d57aa0dc795bce28d1f7d3"
+ },
+ "HT04": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 27,
+  "kind": "point",
+  "csv_sha256": "3456c4e545348f8b437633d86f2db580e4f4a2558e71a465f475d5029d5e878d"
+ },
+ "N10": {
+  "url": "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip",
+  "sha256": "6a3f90c774f508c5cae45e88f18dac77a78e4f8290b3aaf1191aa9c54f9878db",
+  "count": 53,
+  "kind": "grid",
+  "csv_sha256": "e9806c337d497b84c2205a5f07c78eb49fddca4e29514f49eae26f20586c595e"
+ },
+ "PH01": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip",
+  "sha256": "c4498acc334dc84209bdac0f3262a1762a7983ed66d50073cab17bd3435cdfb9",
+  "count": 2,
+  "kind": "point",
+  "csv_sha256": "f2f1a6a1ee76be161d2948d4e94ed78b9aa37ca8e359935b30a4f9272bfa54bb"
+ },
+ "PH02": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip",
+  "sha256": "c4498acc334dc84209bdac0f3262a1762a7983ed66d50073cab17bd3435cdfb9",
+  "count": 2,
+  "kind": "point",
+  "csv_sha256": "4b663023a41fba2b143e94520ea068e956c379de633a582c00ecefc84eda5d46"
+ },
+ "PH03": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip",
+  "sha256": "c4498acc334dc84209bdac0f3262a1762a7983ed66d50073cab17bd3435cdfb9",
+  "count": 2,
+  "kind": "point",
+  "csv_sha256": "1743923d8bc659fd97a0a1f1a273e221c42314d62af0d396530bf3e50721c1c5"
+ },
+ "PH04": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip",
+  "sha256": "c4498acc334dc84209bdac0f3262a1762a7983ed66d50073cab17bd3435cdfb9",
+  "count": 4,
+  "kind": "point",
+  "csv_sha256": "fc6beeee959937a6e6630d34c5245cd3a246d82216ab5c8af24cc32ffc0a7681"
+ },
+ "PH05": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip",
+  "sha256": "c4498acc334dc84209bdac0f3262a1762a7983ed66d50073cab17bd3435cdfb9",
+  "count": 3,
+  "kind": "point",
+  "csv_sha256": "4aad86f57ba6b9f2f3aef6aee0634a6212ea02b4a30013e6ff93948ac6353d8a"
+ },
+ "PH06": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip",
+  "sha256": "c4498acc334dc84209bdac0f3262a1762a7983ed66d50073cab17bd3435cdfb9",
+  "count": 3,
+  "kind": "point",
+  "csv_sha256": "340690fb4c090c53c2469570dad2aed5012caed4ace3196b6814488c70996cae"
+ },
+ "PH07": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 4,
+  "kind": "point",
+  "csv_sha256": "3e6ae7aa30d76cf852ca57637bbc233dc872474eeef89df85fc2bde67f929c6a"
+ },
+ "PH08": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 2,
+  "kind": "point",
+  "csv_sha256": "54bf36d57c585c658bb1d15df0a2d3dadedfdf278e332674c9e3b5e486202919"
+ },
+ "PH09": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 4,
+  "kind": "point",
+  "csv_sha256": "5fabcaad48148e51c6502a57fdcb6c447297ea7be6ce56f575519d1b491f9469"
+ },
+ "PH10": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 2,
+  "kind": "point",
+  "csv_sha256": "6e26535c34cd0f3acabbee84691f7402db9ee0b9170fb6f822b14d9a2252e076"
+ },
+ "PH11": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 3,
+  "kind": "point",
+  "csv_sha256": "d90a7d52ce2b53d842a63d5502f992ed0eb3c9448e3d922ad971047402aba0c7"
+ },
+ "PH12": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 2,
+  "kind": "point",
+  "csv_sha256": "5514c42505a046d378302438976abc513d68d6a98fe35a236bdabab72e36987d"
+ },
+ "PH16": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip",
+  "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "857d52c9ef4ed3f7519f21c9269085ff452865fa82af0227fb824b20509fe2b5"
+ },
+ "PH17": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip",
+  "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "64d0e56b030927b32c49088021953f49af3a5cb86633edcb495579ffb86f1f30"
+ },
+ "PH18": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip",
+  "sha256": "f28d42c286d96b57a17aac2cbeb432f8c65532c20063495711fbc64e24666df3",
+  "count": 4,
+  "kind": "bounds",
+  "csv_sha256": "94d1480ce1d0d6faf4f862dccf4ae48e4e6fcc9e7be7082d08e459e343fbc048"
+ },
+ "PH19": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip",
+  "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "348dbdd0944514e38a8efd91c0f55488e507427167ba4770002e36b269d9d4b9"
+ },
+ "PH20": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip",
+  "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "04eebf6ca20415f4283e1a2479639404f3211e98cfdefd2eacf89d513fc723a1"
+ },
+ "PH21": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip",
+  "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "cd6c409a37e2b5ef7c2d5208b0c3651d651613b6fdf579992fa04ef89f8cee10"
+ },
+ "PH22": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip",
+  "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "aec55d4edc252813e987e63b078409e0a69adc66b3d1fd4949db14ad885c2d95"
+ },
+ "PH23": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip",
+  "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "2794064bd23e1b83b2a88941aad4f099e23cc79b813ba9574bb520fd147fa354"
+ },
+ "PH24": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip",
+  "sha256": "c607d9d7e7702827a7996fff6dc17b87a338c5ed3b52d12c402e0c9669cc7b56",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "3e546b37620de449ac2aefa033a83c78ff6f517c305a1e815fec2c4183140ee6"
+ },
+ "PH25": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "c2e9512ea57097cd02c0a2d524ce7d5e3e15639abadc5486a21689f664afe567"
+ },
+ "PH26": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 4,
+  "kind": "bounds",
+  "csv_sha256": "2521c3101fcbf408d5d8eb0aa7c011b79fc9d90b463302115bd9dea4503c732d"
+ },
+ "PH27": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "8cba3422256afb863ae5480364808aa0bd5fb4844f75ee1b73fbda00ee03f079"
+ },
+ "PH28": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "854ccca5fce6af5d0e6229225be9f065013ea748fd5d2d7379f5e3abeb232d85"
+ },
+ "PH29": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "1ebc07263f5a32aa63b05bc84199a5aeb4ae0c094de3f7bb34c8e2ea942b4647"
+ },
+ "PH30": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "8981aedc0bd9d3ad3c8364cdc3a969bc3033fbf8ef1427d1096ab90f8121937b"
+ },
+ "PH31": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "604256cf4458a33be792ba5ea8aa829e07bc691a4026bd0e9d002accf1377bea"
+ },
+ "PH32": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 4,
+  "kind": "bounds",
+  "csv_sha256": "0df1ae73efd538213cd99a6fcf48791d0b230839b3535bb2f8f43df8ae1e6921"
+ },
+ "PH33": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 4,
+  "kind": "bounds",
+  "csv_sha256": "a696b1c510f5dfc7f54cd65f8142a4255985a1d90ae7c1c7eabc30eb313f77f7"
+ },
+ "PH34": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "46e9302c8d354c4d38b6873ed6a8568fe7e6e7982668a4f863788a8c28b220b2"
+ },
+ "PH35": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "95f03d94f922e089f1a75c727c93b97eab6660f2fdb00aa4b98b2b3a1755573a"
+ },
+ "PH36": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "c8ad3b70e5531c52236354a7ca0d54161bbf45bda8a0d680eea829d64234c358"
+ },
+ "PH37": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 4,
+  "kind": "bounds",
+  "csv_sha256": "ed379b92709a3803262ff9197bdb8c99c44e727ae63a88e32d8a41e685d4d92b"
+ },
+ "PH38": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "31b97ea9142f789e129aaffdf143085373654d6b5128dc0c2c368a360bf27317"
+ },
+ "PH39": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "1328a0f230e85feb49e552463c5bfc1044edc3fdf10d512953108ba0ab7adbe5"
+ },
+ "PH40": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+  "sha256": "a6e7ac257f6f0847ed80e6dc6e776441456652c093cfe90c7bf26dc8069f0d03",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "0770fe9f3c00dde6b51b5c0543752139ff6c109ab1a8522650656391723eba4d"
+ },
+ "PH41": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 3,
+  "kind": "bounds",
+  "csv_sha256": "226bef6a99e342d580a60c1fb9eb05f1513061bb937deaa384349b7f5fc17a16"
+ },
+ "PH42": {
+  "url": "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+  "sha256": "9e460b9fe2566d3f466d69096348953f5348bab63ce1328c94c3072b9f48eef1",
+  "count": 2,
+  "kind": "bounds",
+  "csv_sha256": "4ecdf816b2f51770eb40b0989ba20678d58c2401b85f4fd5335f88cef8861214"
+ },
+ "R24A": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 3,
+  "kind": "point",
+  "csv_sha256": "3ccf7b0bb6cacbb3df6623ab7e8eb8be18f60489c1d0ade09ebf174a17d3a1d6"
+ },
+ "V01": {
+  "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "sha256": "c7465b5df43045c3b639ab26ce61128273c2391b597074077a55f06fe63e1c99",
+  "count": 4,
+  "kind": "point",
+  "csv_sha256": "74d65e8ddaeefcd065419e417d7251aed3d8acac512dc5c8db8aaea6742a027d"
+ },
+ "T3802": {
+  "url": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=6f1c0634-05f1-4d5e-abf7-129a1b0d9a24",
+  "sha256": "4afb5e4c3cc4e0bb6a6a023694c1e80fb4b94276469b52f04a7e89b66f030e85",
+  "count": 234,
+  "kind": "zone",
+  "agency": "臺中市政府都市發展局",
+  "dataset": "90725",
+  "csv_sha256": "4667f1422394a7757dacc5cadcb4a279722315c19e8c84da6a8513079ffff61a"
+ },
+ "T3803": {
+  "url": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&&kind=21&type=0&funid=a05011801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+  "sha256": "cf962d7ee3dd8b7e910f812df6ef860558daf725fc98704c934ef187506f9c23",
+  "count": 58,
+  "kind": "factory",
+  "agency": "臺北市政府主計處",
+  "dataset": "131232",
+  "csv_sha256": "1f0db49786fbd3027fed1b78b90be84db748f5b2c0e19ea48a16ae12750efb91"
+ },
+ "T3804": {
+  "url": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=caf6730e-efc1-4ea1-9ab3-1bb91bc26f34",
+  "sha256": "0b71d1335847ca42bfc0fc5430f29bbd81bf5709a5b6a5f65f0c82eaa6a0de7a",
+  "count": 6,
+  "kind": "labor",
+  "agency": "臺中市政府勞工局",
+  "dataset": "84911",
+  "csv_sha256": "9bd7945d98a6d9970cbafd71f1f301cc67be578cbc986758feb7568e4eb26ecf"
+ },
+ "T3905": {
+  "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/7930741D-4019-420F-89C8-0CAD6983051A/download",
+  "sha256": "d7d5bc858f9a16c087f30f51244513f266d6cb5079a21b1aa11faf4bb067764d",
+  "count": 22,
+  "kind": "vital",
+  "agency": "內政部戶政司",
+  "dataset": "77140",
+  "csv_sha256": "f8177577efc96a7b57cc6a3bccf7ecb451c85571e002851afd5be2f8a29f830e"
+ },
+ "C111": {
+  "url": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=bf7d5634-281f-4aca-9a6b-7da2e2683de6",
+  "sha256": "9a6af5f17dc1ec85030bdb9b5f0d500335d4b50b3a5ddd8b8bbc999317a2b5d3",
+  "count": 29,
+  "kind": "rice",
+  "agency": "臺中市政府農業局",
+  "dataset": "91785",
+  "csv_sha256": "7f75537141faa704efc5535ec1a1bd412a187dd15bb83b6c050c1afa7fa95891"
+ },
+ "Q04": {
+  "url": "https://opendata.wra.gov.tw/api/v2/25d934ae-ecc4-4952-a05b-7ecc208bfd3a?sort=_importdate%20asc&format=JSON",
+  "sha256": "45850afff44ac25732a455ac236be563818c54d95b4ce463b0bb17e289567d43",
+  "count": 25,
+  "kind": "river",
+  "agency": "經濟部水利署",
+  "dataset": "167897",
+  "csv_sha256": "726dd21f230c21297b3eca82b1623e226731a6b1fffe3a8c43c42d0e9ba5426f"
+ },
+ "T36104": {
+  "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/EC708E79-7160-4148-AB36-C055F4D55CC5/download",
+  "sha256": "1792221e6b6526606608dfa830e5c1cc0785340624c453bd44cb14c05df94cf0",
+  "count": 368,
+  "kind": "density",
+  "agency": "內政部戶政司",
+  "dataset": "8410",
+  "csv_sha256": "1cd96a756d1bd9e1302d2b3df3eb404a8dc4b002a17ba351a85ba0b4f9f074e0"
+ },
+ "T36109": {
+  "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/F6DC3228-CA65-4F0C-A2B1-39D18D6D29DA/download",
+  "sha256": "47dee99ee0dfa93e23ef22fdcbc53234a8b1111c5a28d3cba3874ab622d10b66",
+  "count": 368,
+  "kind": "density",
+  "agency": "內政部戶政司",
+  "dataset": "8410",
+  "csv_sha256": "3a8c76ccb1f7a1d02bb4dc9d15eb35a6021d8bb10a24fc6ff84ab9278b4de1a6"
+ },
+ "T36114": {
+  "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download",
+  "sha256": "8706fcc4c70a6315d26b3e18aa4ac04fe1691ff844d53265881e494761ea6bd0",
+  "count": 368,
+  "kind": "density",
+  "agency": "內政部戶政司",
+  "dataset": "8410",
+  "csv_sha256": "e399eb875b6716ebfaaec9f3dbdf8764f2663078899cb0dc8aa9ad7f7e4b149b"
+ },
+ "C76": {
+  "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232442/mp01089a109.xml",
+  "sha256": "9469e174d270e7dbd64ba56ea27dcc9d1334a0c3aad3a144b332af0ed796151b",
+  "csv_sha256": "19fbf65f0592043311d899aeecff367a90651650d58795f7293dd415b234bfad",
+  "count": 22,
+  "kind": "compare",
+  "agency": "行政院主計總處",
+  "dataset": "72639"
+ },
+ "C77": {
+  "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232442/mp01090a109.xml",
+  "sha256": "40316c03fb7fc4bf005aca5e26d7c3bf3d1a200da0ceab72c711ca93bfbbd4cd",
+  "csv_sha256": "32e991572d17fe8be6106eeb731775d6e293f1b1f298602e7a7ca5449c2c404a",
+  "count": 22,
+  "kind": "compare",
+  "agency": "行政院主計總處",
+  "dataset": "72640"
+ },
+ "C78": {
+  "url": "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232442/mp01109a109.xml",
+  "sha256": "14a2485454731ba4992619ebdcdf30bcf78aec9aaea020ed8e182d4ff4f1c0ad",
+  "csv_sha256": "46942005c65a1e26c527c589ac063ca0b9327ef4fbd4db1ec681c04c658feef7",
+  "count": 22,
+  "kind": "compare",
+  "agency": "行政院主計總處",
+  "dataset": "72659"
+ },
+ "C56": {
+  "url": "https://www.twport.com.tw/fapi/opendata?id=13875",
+  "sha256": "aa0493a097dbb957082742b8eccdfd95962f1b44ffce5944acf2a859c2516874",
+  "csv_sha256": "a87107827aee34fbf554e45566cfc6af0c9cd842ffcd962cd9f2fdf7c2a1d75b",
+  "count": 7,
+  "kind": "compare",
+  "agency": "臺灣港務股份有限公司",
+  "dataset": "8369"
+ },
+ "C57": {
+  "url": "https://www.twport.com.tw/fapi/opendata?id=13878",
+  "sha256": "2abdf7bb921fcfa038902d43c08d5a264289992b97c043f9192d4fc98bb33607",
+  "csv_sha256": "b349b1f86d6f031c6d2b3d9ae5eb1836771113f1bbb1e039a88b6d322faa78e4",
+  "count": 7,
+  "kind": "compare",
+  "agency": "臺灣港務股份有限公司",
+  "dataset": "8368"
+ },
+ "C45": {
+  "url": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=6400&kind=21&type=0&funid=a05013201&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+  "sha256": "385923bc39cda338a8806e9a372a375e5653d18c93b9e433f28223177d568985",
+  "csv_sha256": "9391406f6346ad5b37e267ffcc5dd01bc87dfaa5182ce2dca5b515a16d4b5eff",
+  "count": 12,
+  "kind": "compare",
+  "agency": "臺北市政府主計處",
+  "dataset": "131727"
+ },
+ "C46": {
+  "url": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=6400&kind=21&type=0&funid=a05013501&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+  "sha256": "b7ea99d4d2250573c98d0b457b65758f45a972b5ae0c488307cb18a96ea5eae6",
+  "csv_sha256": "f142d8421da7d05edca06ea93f0efa96abffc917bb2048b7fda283c7bf10c61b",
+  "count": 12,
+  "kind": "compare",
+  "agency": "臺北市政府主計處",
+  "dataset": "145735"
+ },
+ "C21": {
+  "url": "https://opendata.wra.gov.tw/api/v2/43f3501e-c152-4774-ae8c-e2aa9efc1ad0?sort=_importdate%20asc&format=JSON",
+  "sha256": "4cced761c31a035f157dd4bafa84d392fc2e431bacd6ff60bd63e6001a10e70f",
+  "csv_sha256": "045e0d4b39c237ab116ba38f77738f3fd583d634bbd82dcc59968404d1565494",
+  "count": 50,
+  "kind": "compare",
+  "agency": "經濟部水利署",
+  "dataset": "32728"
+ },
+ "C43": {
+  "url": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=80bf5380-0a4f-4efc-843e-11db0f5ba560",
+  "sha256": "2b83eca749d7d72b30768022d1990e4e82eec40e401ac948d852c1364b18f469",
+  "csv_sha256": "53026ca84bd313ad66915ee9104194583be9fde3816b33031413432b8c36811a",
+  "count": 174,
+  "kind": "compare",
+  "agency": "臺中市政府農業局",
+  "dataset": "91787"
+ },
+ "C54": {
+  "url": "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=19e0b83a-b935-4dc4-b409-0859420d4934",
+  "sha256": "8575ec8eac7dbf62247a173744ccbdcf5210057670df9e329c46da62fff36068",
+  "csv_sha256": "d19508698a8e04b99467e8928413bcaa0c49b95ea8561b97c45a7b65cbc54d83",
+  "count": 58,
+  "kind": "compare",
+  "agency": "臺中市政府農業局",
+  "dataset": "91792"
+ }
+}

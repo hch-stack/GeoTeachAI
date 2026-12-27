@@ -1,9 +1,10 @@
-GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 257 份 CSV · 1 組連線取值。
+GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 322 份 CSV · 1 組連線取值。
 單頁摘要 https://hch-stack.github.io/GeoTeachAI/quick.html
 先讀 https://hch-stack.github.io/GeoTeachAI/index.json
 程式取用 https://hch-stack.github.io/GeoTeachAI/api/guide.json
 全部指定製圖網址 https://hch-stack.github.io/GeoTeachAI/api/charts.json
 請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。
+按課綱代碼查詢 https://hch-stack.github.io/GeoTeachAI/api/lessons.json
 課綱對照 https://hch-stack.github.io/GeoTeachAI/api/curriculum.json
 C02 65 歲以上人口占比 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS https://hch-stack.github.io/GeoTeachAI/data/C02.html
 C08 12 月戶籍人口與 65 歲以上人數 https://data.gov.tw/dataset/77132 https://hch-stack.github.io/GeoTeachAI/data/C08.html

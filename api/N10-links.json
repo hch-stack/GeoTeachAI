@@ -1,0 +1,1 @@
+[{"params":{"id":"N10","year":"snapshot","chart":"coordinates"},"title":"十度經緯網 · 經緯度示意","credit":"Natural Earth · public domain · N10","url":"https://hch-stack.github.io/GeoTeachAI/?id=N10&year=snapshot&chart=coordinates","geo":"","meta":{"lesson":"grid","limit":"東經與北緯為正，西經與南緯為負。180 度經線只列一次。兩條 0 度線的方向不同。來源 dd 欄與標示有不一致（如西經100度），本表依 degrees 和 direction 重建正負號。"}}]

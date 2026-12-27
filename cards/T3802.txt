@@ -2,4 +2,14 @@ T3802 臺中市都市計畫土地使用分區
 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=6f1c0634-05f1-4d5e-abf7-129a1b0d9a24
 https://data.gov.tw/api/v2/rest/dataset/90725
 https://data.gov.tw/license
+核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=6f1c0634-05f1-4d5e-abf7-129a1b0d9a24
+2025 · 公頃
+https://hch-stack.github.io/GeoTeachAI/samples/T3802.csv
+都市計畫分區面積，不能當成現況土地使用或直接相加所有層級。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+2025 年｜臺中主要(都市)計畫 · 計畫分區面積（公頃） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E8%87%BA%E4%B8%AD%E4%B8%BB%E8%A6%81%28%E9%83%BD%E5%B8%82%29%E8%A8%88%E7%95%AB
+2025 年｜豐潭雅神 · 計畫分區面積（公頃） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E8%B1%90%E6%BD%AD%E9%9B%85%E7%A5%9E
+2025 年｜大平霧 · 計畫分區面積（公頃） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E5%A4%A7%E5%B9%B3%E9%9C%A7
+2025 年｜東勢都市計畫 · 計畫分區面積（公頃） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E6%9D%B1%E5%8B%A2%E9%83%BD%E5%B8%82%E8%A8%88%E7%95%AB
+https://hch-stack.github.io/GeoTeachAI/api/T3802-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

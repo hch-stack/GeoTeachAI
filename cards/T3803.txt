@@ -2,4 +2,10 @@ T3803 臺北市工廠登記數
 https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&&kind=21&type=0&funid=a05011801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
 https://data.gov.tw/api/v2/rest/dataset/131232
 https://data.gov.tw/license
+核對原檔 https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&&kind=21&type=0&funid=a05011801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+1968–2025 年底 · 家
+https://hch-stack.github.io/GeoTeachAI/samples/T3803.csv
+統計為年底登記現有家數。登記範圍及制度可能變化，不能推論產值。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+臺北市｜1968–2025 年底登記現有工廠家數 · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=T3803&year=1968-2025&chart=line
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

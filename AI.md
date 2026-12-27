@@ -19,3 +19,9 @@
 ## 依學習內容找資料
 
 讀取 [課綱對照表](api/curriculum.json)，以 items 中的 stage、topic、code、content 選條目。official 連到國教院原文，cards 附資料卡和原始網址。配對為本站教學建議。請說明 gap 所列仍需查證的證據，空清單不可自行猜卡號。
+
+## 從課綱代碼開始
+
+依 index.json 的 resources.lessons 進入 [單條索引](api/lessons.json)。用 code 或經 NFKC 正規化的 alias 精確比對，再讀取 url。例如 [地Ad-IV-2](api/lessons/G-Ad-IV-2.json)。task 是建議活動，method 是可用方法，gap 列出限制。extra 是補充閱讀。若 cards 為空，請說明沒有直接配對的資料，清楚標明模擬情境。
+
+先核對 sources 和資料版本，再依 fields 取 csv。evidence 提供部分原檔網址與檔案指紋。網頁、API 和快照若來自同一統計，僅算一個來源。自動取用遇到權限限制時，列出未查證的部分。不可繞過限制。charts 是該卡可用的繪圖選項，若題目要求衍生量，需另外計算並確認圖表呈現的是該量。

@@ -16,7 +16,7 @@
 <section class="panel"><h2>想比較不同年份，或找地圖底圖？</h2><p><a href="compare.html">世界指標與跨年比較 →</a>　　 <a href="atlas.html">各國界線、衛星影像與歷史地圖 →</a></p></section>
 <p>一起維護地理資料　<a href="participate.html?type=suggest">推薦資料</a>　<a href="participate.html">回報錯誤</a></p>
 <section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 1,409 張 →</a></div>
-<p class="muted">1,151 張提供來源，257 張附可下載的統計表，1 張連線取得原始數據。</p>
+<p class="muted">1,086 張提供來源，322 張附可下載的統計表，1 張連線取得原始數據。</p>
 <div class="grid">@@TOPICS@@</div></section>
 <section class="panel"><h2>把資料交給自己的 AI</h2><p>先貼 <a href="ai.html">AI 入口</a> 和問題。若 AI 看不到網頁，打開資料卡按「複製給 AI」，把內容貼到對話裡。</p><button data-copy="ask">複製提問範例</button><pre id="ask">請從 https://hch-stack.github.io/GeoTeachAI/ai.html 找臺灣各縣市的高齡人口比例。請列明資料來源、年份和算法。請用 Python 製圖，若無法執行，直接提供資料卡列出的縣市地圖連結。無法查證請說明。</pre></section>
 </div>

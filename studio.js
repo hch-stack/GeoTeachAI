@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id),args=new URLSearchParams(location.search
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const own=args.size===1&&args.get('custom')==='1',id=args.get('id')
 let runtime,all,current,table,serial=0
-const charts={map:'分級設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
+const charts={coordinates:'經緯網與定位圖',map:'分級設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
 function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
 function clear(){
  serial++

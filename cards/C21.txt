@@ -1,3 +1,11 @@
 C21 水庫三類用水結構
 https://data.gov.tw/dataset/32728
+核對原檔 https://opendata.wra.gov.tw/api/v2/43f3501e-c152-4774-ae8c-e2aa9efc1ad0?sort=_importdate%20asc&format=JSON
+2025 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C21.csv
+按原表各標的用水量總計計算農業、生活、工業占比。排除缺項或零分母，不含發電放流與回流。 已排除一筆名稱含問號的水庫，不能宣稱全數。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+2025｜水庫用水占比 · 農業百分比（%） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E8%BE%B2%E6%A5%AD%E7%99%BE%E5%88%86%E6%AF%94
+2025｜水庫用水占比 · 生活百分比（%） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E7%94%9F%E6%B4%BB%E7%99%BE%E5%88%86%E6%AF%94
+2025｜水庫用水占比 · 工業百分比（%） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E5%B7%A5%E6%A5%AD%E7%99%BE%E5%88%86%E6%AF%94
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

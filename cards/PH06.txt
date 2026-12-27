@@ -1,3 +1,13 @@
 PH06 北極圈附近的島與岬
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+圖資 5.0.0，比例尺 1:50,000,000 · 度
+https://hch-stack.github.io/GeoTeachAI/samples/PH06.csv
+圖載代表點與實際位置可能有差異。索引從 0 開始，角度採北、東為正，南、西為負。
+地名 | 原名 | 索引 | 經度 | 緯度
+莫里斯傑瑟普角 | Cape Morris Jesup | 62 | -32.4915 | 83.6263
+格里姆塞島 | Grímsey | 63 | -18.2511 | 66.6694
+敘爾特塞島 | Surtsey | 64 | -20.4348 | 63.2177
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+北極圈附近的島與岬 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH06&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

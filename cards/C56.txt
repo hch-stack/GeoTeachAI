@@ -1,3 +1,20 @@
 C56 臺灣地區國際商港貨物吞吐量
 https://data.gov.tw/dataset/8369
+核對原檔 https://www.twport.com.tw/fapi/opendata?id=13875
+2025 年 12 月 · 公噸
+https://hch-stack.github.io/GeoTeachAI/samples/C56.csv
+七港分列，不含總計。
+年月 | 商港 | 總量 | 進口 | 出口 | 國內
+202512 | 基隆港 | 1442983 | 879530 | 220840 | 342613
+202512 | 臺中港 | 5506722 | 4479808 | 576969 | 449945
+202512 | 高雄港 | 7076587 | 4523777 | 1782722 | 770088
+202512 | 花蓮港 | 677704 | 214052 | 7000 | 456652
+202512 | 臺北港 | 1965936 | 1324648 | 276054 | 365234
+202512 | 蘇澳港 | 217236 | 149316 | 13304 | 54616
+202512 | 安平港 | 197061 | 110255 | 13475 | 73331
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+2025-12｜臺灣地區國際商港貨物吞吐量 · 總量（公噸） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E7%B8%BD%E9%87%8F
+2025-12｜臺灣地區國際商港貨物吞吐量 · 進口（公噸） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E9%80%B2%E5%8F%A3
+2025-12｜臺灣地區國際商港貨物吞吐量 · 出口（公噸） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E5%87%BA%E5%8F%A3
+2025-12｜臺灣地區國際商港貨物吞吐量 · 國內（公噸） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E5%9C%8B%E5%85%A7
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -1,3 +1,12 @@
 PH16 加拿大湖泊與極圈
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip
+圖資 5.0.0，比例尺 1:50,000,000 · 度
+https://hch-stack.github.io/GeoTeachAI/samples/PH16.csv
+為簡化圖層中的指定水域圖形，形狀和面積隨時期及比例尺而異，不代表即時水位或官方面積。索引從 0 開始，角度採北、東為正，南、西為負。
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+大熊湖 | Great Bear Lake | 11 | -125.09 | -117.514 | 64.827 | 67.029
+大奴湖 | Great Slave Lake | 9 | -117.668 | -108.919 | 60.838 | 62.952
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+加拿大湖泊與極圈 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH16&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
