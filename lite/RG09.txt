@@ -1,0 +1,72 @@
+RG09 中南半島｜穀物單產和肥料
+泰國、越南、柬埔寨｜2010–2024，共同有值 15 年｜公斤／公頃、公斤／公頃可耕地
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。肥料施用強度：分母是可耕地，非總土地，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.CON.FERT.ZS Fertilizer consumption (kilograms per hectare of arable land) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+來源 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG09.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG09 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG09.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG09.csv
+共 45 筆。第一列核對 泰國 | THA | 2010 | 2996.8 | 145.404740433384
+畫圖 1 柬埔寨｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=KHM&metric=AG.YLD.CREL.KG
+畫圖 2 柬埔寨｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=KHM&metric=AG.CON.FERT.ZS
+畫圖 3 柬埔寨｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=KHM
+畫圖 4 泰國｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=THA&metric=AG.YLD.CREL.KG
+畫圖 5 泰國｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=THA&metric=AG.CON.FERT.ZS
+畫圖 6 泰國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=THA
+畫圖 7 越南｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=VNM&metric=AG.YLD.CREL.KG
+畫圖 8 越南｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=VNM&metric=AG.CON.FERT.ZS
+畫圖 9 越南｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=VNM
+經濟體 | 代碼 | 年份 | 穀物單位面積產量（公斤／公頃） | 肥料施用強度（公斤／公頃可耕地）
+泰國 | THA | 2010 | 2996.8 | 145.404740433384
+泰國 | THA | 2011 | 3182.5 | 149.195166594603
+泰國 | THA | 2012 | 3280.0 | 146.91233286217
+泰國 | THA | 2013 | 3254.9 | 162.203701066462
+泰國 | THA | 2014 | 3146.0 | 156.825176878138
+泰國 | THA | 2015 | 3014.6 | 135.25212267623
+泰國 | THA | 2016 | 2983.6 | 146.941221732896
+泰國 | THA | 2017 | 3128.5 | 166.988055157209
+泰國 | THA | 2018 | 3170.8 | 138.49610951551
+泰國 | THA | 2019 | 3092.2 | 113.527218493661
+泰國 | THA | 2020 | 2994.9 | 136.504751866773
+泰國 | THA | 2021 | 3039.7 | 147.521712750389
+泰國 | THA | 2022 | 3087.2 | 229.434977578475
+泰國 | THA | 2023 | 3087.6 | 289.275757126476
+泰國 | THA | 2024 | 3084.8 | 171.40298598559
+越南 | VNM | 2010 | 5177.5 | 365.25320781682
+越南 | VNM | 2011 | 5381.2 | 353.756524170498
+越南 | VNM | 2012 | 5462.0 | 371.137425210504
+越南 | VNM | 2013 | 5425.5 | 483.857507629071
+越南 | VNM | 2014 | 5577.8 | 436.848272096107
+越南 | VNM | 2015 | 5601.2 | 432.27337636374
+越南 | VNM | 2016 | 5441.0 | 424.697199199771
+越南 | VNM | 2017 | 5434.4 | 457.985919322296
+越南 | VNM | 2018 | 5685.4 | 417.43588268293
+越南 | VNM | 2019 | 5715.8 | 432.696049528302
+越南 | VNM | 2020 | 5797.3 | 456.874318550169
+越南 | VNM | 2021 | 5947.1 | 460.037566536342
+越南 | VNM | 2022 | 5903.9 | 418.424255886273
+越南 | VNM | 2023 | 5995.3 | 419.94908211067
+越南 | VNM | 2024 | 6037.8 | 420.429131096473
+柬埔寨 | KHM | 2010 | 3015.7 | 15.6267342582711
+柬埔寨 | KHM | 2011 | 3021.5 | 20.0875203190988
+柬埔寨 | KHM | 2012 | 3177.8 | 26.884229707946
+柬埔寨 | KHM | 2013 | 3213.4 | 24.2300598641979
+柬埔寨 | KHM | 2014 | 3095.7 | 26.9358978291768
+柬埔寨 | KHM | 2015 | 3088.8 | 29.6669144490985
+柬埔寨 | KHM | 2016 | 3266.5 | 21.2943611540573
+柬埔寨 | KHM | 2017 | 3438.6 | 39.7750135586697
+柬埔寨 | KHM | 2018 | 3507.8 | 42.1920275473346
+柬埔寨 | KHM | 2019 | 3415.2 | 42.7627172071398
+柬埔寨 | KHM | 2020 | 3441.6 | 44.2410136930708
+柬埔寨 | KHM | 2021 | 3565.6 | 49.5832665880286
+柬埔寨 | KHM | 2022 | 3678.3 | 32.9306771129136
+柬埔寨 | KHM | 2023 | 3755.4 | 51.0900115044634
+柬埔寨 | KHM | 2024 | 3778.0 | 78.3514637852112

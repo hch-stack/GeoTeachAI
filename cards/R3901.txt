@@ -1,6 +1,7 @@
 R3901 巴西人口普查各聯邦單位
 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
 https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/R3901.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/R3901.json
 第二網址是同一機構 SIDRA。第一列為欄名，以 D1C 去重，取 V 加總 27 個單位，州排名排除 53。
 原站無法讀取時，可加總五組小計，註明未逐筆讀取。

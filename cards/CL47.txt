@@ -1,6 +1,7 @@
 CL47 南美南部｜平原與山麓
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-58.38&latitude=-34.6&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-68.84&latitude=-32.89&format=JSON
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/CL47.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL47.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL47.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度

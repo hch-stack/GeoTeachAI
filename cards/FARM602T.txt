@@ -1,6 +1,7 @@
 FARM602T 2025 鳳梨｜各鄉鎮市區的種植面積與收量
 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
 https://data.gov.tw/dataset/7302
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/FARM602T.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM602T.json
 含界線 https://hch-stack.github.io/GeoTeachAI/api/crops-town.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/FARM602T.json

@@ -1,5 +1,6 @@
 D122 商品進口
 https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/D122.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/D122.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/D122.json

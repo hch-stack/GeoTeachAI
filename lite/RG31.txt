@@ -1,0 +1,72 @@
+RG31 東歐｜糧食生產指數與單產
+波蘭、羅馬尼亞、匈牙利｜2010–2024，共同有值 15 年｜2014–2016＝100、公斤／公頃
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。糧食生產指數：反映相對基期變化，不能比較總噸數。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.PRD.FOOD.XD Food production index (2014-2016 = 100) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.PRD.FOOD.XD
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.PRD.FOOD.XD?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG31.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG31 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG31.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG31.csv
+共 45 筆。第一列核對 波蘭 | POL | 2010 | 91.19 | 3584.0
+畫圖 1 匈牙利｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.PRD.FOOD.XD
+畫圖 2 匈牙利｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.YLD.CREL.KG
+畫圖 3 匈牙利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=HUN
+畫圖 4 波蘭｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=POL&metric=AG.PRD.FOOD.XD
+畫圖 5 波蘭｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=POL&metric=AG.YLD.CREL.KG
+畫圖 6 波蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=POL
+畫圖 7 羅馬尼亞｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=ROU&metric=AG.PRD.FOOD.XD
+畫圖 8 羅馬尼亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=ROU&metric=AG.YLD.CREL.KG
+畫圖 9 羅馬尼亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=ROU
+經濟體 | 代碼 | 年份 | 糧食生產指數（2014–2016＝100） | 穀物單位面積產量（公斤／公頃）
+波蘭 | POL | 2010 | 91.19 | 3584.0
+波蘭 | POL | 2011 | 93.24 | 3430.4
+波蘭 | POL | 2012 | 96.02 | 3704.9
+波蘭 | POL | 2013 | 95.19 | 3804.4
+波蘭 | POL | 2014 | 101.74 | 4268.0
+波蘭 | POL | 2015 | 96.53 | 3727.8
+波蘭 | POL | 2016 | 101.73 | 4033.5
+波蘭 | POL | 2017 | 106.19 | 4199.6
+波蘭 | POL | 2018 | 102.62 | 3366.7
+波蘭 | POL | 2019 | 101.5 | 3605.3
+波蘭 | POL | 2020 | 111.91 | 4691.7
+波蘭 | POL | 2021 | 110.8 | 4562.5
+波蘭 | POL | 2022 | 112.28 | 4861.5
+波蘭 | POL | 2023 | 111.08 | 4894.7
+波蘭 | POL | 2024 | 113.05 | 4851.2
+羅馬尼亞 | ROU | 2010 | 92.32 | 3329.7
+羅馬尼亞 | ROU | 2011 | 102.81 | 3993.0
+羅馬尼亞 | ROU | 2012 | 79.61 | 2364.1
+羅馬尼亞 | ROU | 2013 | 98.45 | 3863.2
+羅馬尼亞 | ROU | 2014 | 103.07 | 4069.2
+羅馬尼亞 | ROU | 2015 | 96.09 | 3543.9
+羅馬尼亞 | ROU | 2016 | 100.84 | 3971.3
+羅馬尼亞 | ROU | 2017 | 115.92 | 5227.7
+羅馬尼亞 | ROU | 2018 | 118.69 | 5997.2
+羅馬尼亞 | ROU | 2019 | 112.46 | 5457.5
+羅馬尼亞 | ROU | 2020 | 86.94 | 3398.6
+羅馬尼亞 | ROU | 2021 | 106.69 | 5187.8
+羅馬尼亞 | ROU | 2022 | 85.29 | 3634.1
+羅馬尼亞 | ROU | 2023 | 89.77 | 4020.8
+羅馬尼亞 | ROU | 2024 | 80.88 | 3525.7
+匈牙利 | HUN | 2010 | 79.18 | 4719.0
+匈牙利 | HUN | 2011 | 87.57 | 5105.1
+匈牙利 | HUN | 2012 | 79.07 | 3761.1
+匈牙利 | HUN | 2013 | 88.31 | 4831.5
+匈牙利 | HUN | 2014 | 100.22 | 5897.0
+匈牙利 | HUN | 2015 | 95.39 | 5243.4
+匈牙利 | HUN | 2016 | 104.39 | 6486.6
+匈牙利 | HUN | 2017 | 98.88 | 5835.5
+匈牙利 | HUN | 2018 | 98.34 | 6286.2
+匈牙利 | HUN | 2019 | 97.08 | 6365.8
+匈牙利 | HUN | 2020 | 94.07 | 6659.1
+匈牙利 | HUN | 2021 | 92.11 | 5920.0
+匈牙利 | HUN | 2022 | 74.64 | 4032.1
+匈牙利 | HUN | 2023 | 94.13 | 6252.0
+匈牙利 | HUN | 2024 | 87.97 | 5629.7

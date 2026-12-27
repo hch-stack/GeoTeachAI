@@ -189,6 +189,9 @@ map_packets.publish(D,S,R,site,dump)
 import ready
 ready.publish(D,R,groups,site,dump)
 ready.text_entry(site)
+import light
+topic_buttons=light.publish(D,groups,site,dump)
+extra["light"]=site+"lite/index.json"
 extra["ready_text"]=site+"ready.txt"
 extra['ready']=site+'api/ready.json'
 import discovery
@@ -261,8 +264,9 @@ for k,i in D.items():
  if k in reverse:body+='<details><summary>對應課綱學習內容</summary>'+''.join('<p>'+link('../curriculum.html#'+code,code+' '+content)+'</p>' for code,content in reverse[k])+'</details>'
  msg=[k+' '+title,*i['links']]
  if links:
+  msg.append('純文字資料與圖表 '+site+'lite/'+k+'.txt')
   msg.append('Python 資料包 '+i['ready'])
-  body+='<section class="panel"><h2>貼給 AI 畫圖</h2><p>複製網址，貼上後說明想畫什麼。若 AI 讀不到，請下載後上傳。</p><span hidden id="readyURL">'+i['ready']+'</span><button data-copy="readyURL">複製資料包網址</button>　<a download href="../api/ready/'+k+'.json">'+('下載含界線資料包' if any(r['geo'] for r in links) else '下載統計資料包' if k in S else '下載連線指引（需另取數值）')+'</a></section>'
+  body+='<section class="panel"><h2>貼給 AI 畫圖</h2><p>複製網址，貼上後說明想畫什麼。若 AI 讀不到，請下載後上傳。</p><span hidden id="readyURL">'+i['ready']+'</span><span hidden id="liteURL">'+site+'lite/'+k+'.txt</span><button data-copy="liteURL">複製純文字網址</button>　<button data-copy="readyURL">複製資料包網址</button>　<a download href="../api/ready/'+k+'.json">'+('下載含界線資料包' if any(r['geo'] for r in links) else '下載統計資料包' if k in S else '下載連線指引（需另取數值）')+'</a></section>'
  if 'provider' in i:
   note=i['provider']+' · '+discovery.LABELS[i['kind']]+' · 入口抽查 '+i['checked']
   msg.extend([note,i['limit'],i['terms']])
@@ -345,7 +349,7 @@ for topic,label in groups.items():
   for k in keys:
    options+=f'<option data-card="{k}" value="api/tables/{k}.json">{k} · {esc(D[k]["title"])}</option>'
   options+='</optgroup>'
-page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
+page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@TOPICS@@',topic_buttons).replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
 for extension in ['md','txt']:
  P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
 home=P('home.part').read_text().replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
@@ -359,7 +363,7 @@ msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="ready.txt">純文字入口</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)

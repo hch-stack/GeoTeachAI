@@ -1,6 +1,7 @@
 CL17 歐洲南北｜地中海夏乾
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.73&latitude=37.98&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.4&latitude=52.52&format=JSON
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/CL17.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL17.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL17.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度

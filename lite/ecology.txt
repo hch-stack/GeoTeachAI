@@ -1,0 +1,13 @@
+生物與環境｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。
+C76 農牧業八大類作物種植家數｜各縣市稻作、蔬菜、果樹種植家數及總家數，未分銷售收入 2020 年  https://hch-stack.github.io/GeoTeachAI/lite/C76.txt
+C81 中非｜森林占土地面積 2024 年｜喀麥隆、加彭、剛果民主共和國  https://hch-stack.github.io/GeoTeachAI/lite/C81.txt
+RG15 大洋洲｜森林及保護區分母 澳洲、紐西蘭、斐濟｜2013–2024，共同有值 12 年  https://hch-stack.github.io/GeoTeachAI/lite/RG15.txt
+RG21 薩赫爾｜農業用地與森林 尼日、塞內加爾、馬利｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG21.txt
+RG25 剛果盆地｜森林覆蓋及人口密度 剛果民主共和國、剛果共和國、加彭｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG25.txt
+RG37 亞馬遜流域國家｜森林與農地 巴西、秘魯、哥倫比亞｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG37.txt
+RG48 西非沿岸｜農業與森林 迦納、象牙海岸、賴比瑞亞｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG48.txt
+RG71 亞馬遜周邊｜森林與農業比重 厄瓜多、玻利維亞、秘魯｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG71.txt
+RG96 南太平洋｜森林與農地 斐濟、索羅門群島、萬那杜｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG96.txt
+D110 受威脅高等植物 2022 年，215 個經濟體  https://hch-stack.github.io/GeoTeachAI/lite/D110.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/ecology-sources-1.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/ecology-sources-2.txt

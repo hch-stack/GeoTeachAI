@@ -1,0 +1,60 @@
+RG88 中亞｜再生能源與電力
+哈薩克、吉爾吉斯、塔吉克｜2010–2021，共同有值 11 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+The World Bank: World Development Indicators: EG.FEC.RNEW.ZS Renewable energy consumption (% of total final energy consumption) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG88.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG88 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG88.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG88.csv
+共 33 筆。第一列核對 哈薩克 | KAZ | 2010 | 1.4 | 9.706483072381
+畫圖 1 哈薩克｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KAZ&metric=EG.FEC.RNEW.ZS
+畫圖 2 哈薩克｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KAZ&metric=EG.ELC.RNEW.ZS
+畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=KAZ
+畫圖 4 吉爾吉斯｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KGZ&metric=EG.FEC.RNEW.ZS
+畫圖 5 吉爾吉斯｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KGZ&metric=EG.ELC.RNEW.ZS
+畫圖 6 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=KGZ
+畫圖 7 塔吉克｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=TJK&metric=EG.FEC.RNEW.ZS
+畫圖 8 塔吉克｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=TJK&metric=EG.ELC.RNEW.ZS
+畫圖 9 塔吉克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=TJK
+經濟體 | 代碼 | 年份 | 再生能源占最終能源消費（%） | 再生能源發電占總發電（%）
+哈薩克 | KAZ | 2010 | 1.4 | 9.706483072381
+哈薩克 | KAZ | 2011 | 1.4 | 9.12387683921188
+哈薩克 | KAZ | 2012 | 1.3 | 8.19145199694022
+哈薩克 | KAZ | 2013 | 1.2 | 7.50480671290682
+哈薩克 | KAZ | 2015 | 1.7 | 10.3259180252933
+哈薩克 | KAZ | 2016 | 2.1 | 12.7040647143928
+哈薩克 | KAZ | 2017 | 2.0 | 11.3313888135199
+哈薩克 | KAZ | 2018 | 1.9 | 10.2450466525408
+哈薩克 | KAZ | 2019 | 1.9 | 10.5762418481058
+哈薩克 | KAZ | 2020 | 1.8 | 10.9314906664262
+哈薩克 | KAZ | 2021 | 2.0 | 10.9976885243053
+吉爾吉斯 | KGZ | 2010 | 25.6 | 93.0132231404959
+吉爾吉斯 | KGZ | 2011 | 26.0 | 94.3996569468268
+吉爾吉斯 | KGZ | 2012 | 22.4 | 93.479694092827
+吉爾吉斯 | KGZ | 2013 | 24.8 | 93.4744129612447
+吉爾吉斯 | KGZ | 2015 | 23.5 | 85.1320030698388
+吉爾吉斯 | KGZ | 2016 | 22.2 | 86.6973307193485
+吉爾吉斯 | KGZ | 2017 | 24.7 | 91.5586927093405
+吉爾吉斯 | KGZ | 2018 | 23.4 | 92.2273752012882
+吉爾吉斯 | KGZ | 2019 | 28.3 | 91.6916969897453
+吉爾吉斯 | KGZ | 2020 | 30.0 | 90.7499350817969
+吉爾吉斯 | KGZ | 2021 | 27.6 | 85.5934733782534
+塔吉克 | TJK | 2010 | 61.8 | 99.7870398539702
+塔吉克 | TJK | 2011 | 60.0 | 99.7659810321468
+塔吉克 | TJK | 2012 | 55.8 | 99.5640391186521
+塔吉克 | TJK | 2013 | 55.1 | 99.7429155711364
+塔吉克 | TJK | 2015 | 48.1 | 98.4733714019345
+塔吉克 | TJK | 2016 | 43.7 | 97.5097493036212
+塔吉克 | TJK | 2017 | 44.2 | 95.5729270177763
+塔吉克 | TJK | 2018 | 41.6 | 94.0800324181947
+塔吉克 | TJK | 2019 | 40.1 | 92.3222789521401
+塔吉克 | TJK | 2020 | 38.8 | 96.2586069651741
+塔吉克 | TJK | 2021 | 34.9 | 93.3827887446305

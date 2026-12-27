@@ -1,0 +1,41 @@
+CL01 東亞季風｜日本海側與太平洋側
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=138.99&latitude=37.92&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=139.69&latitude=35.68&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL01 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL01.csv
+共 24 筆。第一列核對 新潟 | 138.99 | 37.92 | 1 | 4.87 | 5.37
+畫圖 1 新潟｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL01&year=2001-2025&chart=climate&place=%E6%96%B0%E6%BD%9F
+畫圖 2 東京｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL01&year=2001-2025&chart=climate&place=%E6%9D%B1%E4%BA%AC
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+新潟 | 138.99 | 37.92 | 1 | 4.87 | 5.37
+新潟 | 138.99 | 37.92 | 2 | 4.68 | 3.7
+新潟 | 138.99 | 37.92 | 3 | 6.56 | 3.45
+新潟 | 138.99 | 37.92 | 4 | 10.41 | 3.16
+新潟 | 138.99 | 37.92 | 5 | 15.38 | 2.73
+新潟 | 138.99 | 37.92 | 6 | 19.91 | 3.75
+新潟 | 138.99 | 37.92 | 7 | 23.85 | 6.86
+新潟 | 138.99 | 37.92 | 8 | 26.07 | 4.67
+新潟 | 138.99 | 37.92 | 9 | 23.11 | 4.7
+新潟 | 138.99 | 37.92 | 10 | 17.99 | 4.87
+新潟 | 138.99 | 37.92 | 11 | 12.78 | 5.61
+新潟 | 138.99 | 37.92 | 12 | 7.72 | 6.93
+東京 | 139.69 | 35.68 | 1 | 4.66 | 2.59
+東京 | 139.69 | 35.68 | 2 | 5.58 | 2.64
+東京 | 139.69 | 35.68 | 3 | 8.8 | 4.0
+東京 | 139.69 | 35.68 | 4 | 13.48 | 4.51
+東京 | 139.69 | 35.68 | 5 | 18.22 | 4.76
+東京 | 139.69 | 35.68 | 6 | 21.77 | 6.17
+東京 | 139.69 | 35.68 | 7 | 25.54 | 4.92
+東京 | 139.69 | 35.68 | 8 | 26.86 | 4.33
+東京 | 139.69 | 35.68 | 9 | 23.61 | 7.02
+東京 | 139.69 | 35.68 | 10 | 18.13 | 7.94
+東京 | 139.69 | 35.68 | 11 | 12.72 | 3.99
+東京 | 139.69 | 35.68 | 12 | 7.31 | 2.69

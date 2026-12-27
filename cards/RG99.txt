@@ -1,6 +1,7 @@
 RG99 澳洲與紐西蘭｜壽命與高齡
 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/RG99.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG99.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。

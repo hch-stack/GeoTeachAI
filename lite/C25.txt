@@ -1,0 +1,17 @@
+C25 南歐｜都市人口占比
+2024 年｜義大利、西班牙、希臘｜%
+只比較所列三地，不代表整個區域。SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。跨年比較請核對相同地區和口徑。
+The World Bank: World Development Indicators: SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C25.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C25 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C25.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C25.csv
+共 3 筆。第一列核對 義大利 | ITA | 2024 | 69.6047535143071 | %
+畫圖 1 南歐｜都市人口占比 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C25&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+義大利 | ITA | 2024 | 69.6047535143071 | %
+西班牙 | ESP | 2024 | 80.315199821207 | %
+希臘 | GRC | 2024 | 78.9967856500534 | %

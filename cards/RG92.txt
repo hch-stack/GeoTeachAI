@@ -1,6 +1,7 @@
 RG92 中亞｜穀物單產與施肥
 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/RG92.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG92.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。

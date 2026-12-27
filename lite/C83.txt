@@ -1,0 +1,17 @@
+C83 南美洲南部｜穀物單位面積產量
+2024 年｜阿根廷、智利、烏拉圭｜公斤／公頃
+只比較所列三地，不代表整個區域。穀物合計，不能代替稻米單產，極值須核對分母與原供稿
+The World Bank: World Development Indicators: AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C83.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C83 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C83.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C83.csv
+共 3 筆。第一列核對 阿根廷 | ARG | 2024 | 4854.2 | 公斤／公頃
+畫圖 1 南美洲南部｜穀物單位面積產量 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C83&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+阿根廷 | ARG | 2024 | 4854.2 | 公斤／公頃
+智利 | CHL | 2024 | 6606.1 | 公斤／公頃
+烏拉圭 | URY | 2024 | 5057.7 | 公斤／公頃

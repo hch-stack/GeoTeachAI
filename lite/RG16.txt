@@ -1,0 +1,72 @@
+RG16 南太平洋｜人口成長與淨移民
+斐濟、東加、萬那杜｜2010–2024，共同有值 15 年｜%、人
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口年成長率：可為負值。排除區域合計和缺值。淨移民人數：可為負值，國際遷移估計不可比戶籍跨區遷徙，含公民及非公民，依原表年份及估算期。
+The World Bank: World Development Indicators: SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division | SM.POP.NETM Net migration — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+來源 https://data.worldbank.org/indicator/SM.POP.NETM
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG16.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG16 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG16.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG16.csv
+共 45 筆。第一列核對 斐濟 | FJI | 2010 | 0.34990116341096 | -10354.0
+畫圖 1 斐濟｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=FJI&metric=SP.POP.GROW
+畫圖 2 斐濟｜淨移民人數（人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=FJI&metric=SM.POP.NETM
+畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=scatter&country=FJI
+畫圖 4 東加｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=TON&metric=SP.POP.GROW
+畫圖 5 東加｜淨移民人數（人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=TON&metric=SM.POP.NETM
+畫圖 6 東加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=scatter&country=TON
+畫圖 7 萬那杜｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=VUT&metric=SP.POP.GROW
+畫圖 8 萬那杜｜淨移民人數（人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=line&country=VUT&metric=SM.POP.NETM
+畫圖 9 萬那杜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG16&year=2010-2024&chart=scatter&country=VUT
+經濟體 | 代碼 | 年份 | 人口年成長率（%） | 淨移民人數（人）
+斐濟 | FJI | 2010 | 0.34990116341096 | -10354.0
+斐濟 | FJI | 2011 | 0.28188992280493 | -10396.0
+斐濟 | FJI | 2012 | 0.211061144367838 | -10114.0
+斐濟 | FJI | 2013 | 0.156612656036956 | -10703.0
+斐濟 | FJI | 2014 | 0.134464835572885 | -10493.0
+斐濟 | FJI | 2015 | 0.108160342715375 | -10401.0
+斐濟 | FJI | 2016 | 0.0639915048086223 | -10441.0
+斐濟 | FJI | 2017 | -0.0442890767199793 | -11607.0
+斐濟 | FJI | 2018 | -0.172010114641272 | -11738.0
+斐濟 | FJI | 2019 | -0.24900685817593 | -11873.0
+斐濟 | FJI | 2020 | 0.00699506301854314 | -6008.0
+斐濟 | FJI | 2021 | 0.190863715994045 | -6008.0
+斐濟 | FJI | 2022 | 0.295294727557318 | -3557.0
+斐濟 | FJI | 2023 | 0.51237740019889 | -3289.0
+斐濟 | FJI | 2024 | 0.500721796949901 | -3278.0
+東加 | TON | 2010 | 0.183594875501069 | -2097.0
+東加 | TON | 2011 | 0.158161636914974 | -2198.0
+東加 | TON | 2012 | -0.102311314323862 | -2578.0
+東加 | TON | 2013 | -0.356114444715887 | -2637.0
+東加 | TON | 2014 | -0.438960491824116 | -2622.0
+東加 | TON | 2015 | -0.483301677921251 | -2610.0
+東加 | TON | 2016 | -0.539650395978897 | -2591.0
+東加 | TON | 2017 | -0.159332355407353 | -1642.0
+東加 | TON | 2018 | 0.20007307916608 | -1723.0
+東加 | TON | 2019 | 0.09657445504329 | -1778.0
+東加 | TON | 2020 | 0.0331168127621577 | -1807.0
+東加 | TON | 2021 | -0.202657341819835 | -2220.0
+東加 | TON | 2022 | -0.425589151486705 | -2218.0
+東加 | TON | 2023 | -0.424539964766316 | -2173.0
+東加 | TON | 2024 | -0.404269322267007 | -2149.0
+萬那杜 | VUT | 2010 | 2.34288677835416 | -1413.0
+萬那杜 | VUT | 2011 | 2.16980126854337 | -1395.0
+萬那杜 | VUT | 2012 | 2.19727458776971 | -1369.0
+萬那杜 | VUT | 2013 | 2.22472000551293 | -1343.0
+萬那杜 | VUT | 2014 | 2.23741755913055 | -1320.0
+萬那杜 | VUT | 2015 | 2.22716537972059 | -1324.0
+萬那杜 | VUT | 2016 | 2.22459321328248 | -1235.0
+萬那杜 | VUT | 2017 | 2.3321325606252 | -610.0
+萬那杜 | VUT | 2018 | 2.39543458138902 | -638.0
+萬那杜 | VUT | 2019 | 2.33048915705222 | -652.0
+萬那杜 | VUT | 2020 | 2.32661131084294 | -201.0
+萬那杜 | VUT | 2021 | 2.31850921412366 | -201.0
+萬那杜 | VUT | 2022 | 2.31965082626492 | 0.0
+萬那杜 | VUT | 2023 | 2.32481600892244 | 0.0
+萬那杜 | VUT | 2024 | 2.27351944261437 | -43.0

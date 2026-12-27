@@ -1,5 +1,6 @@
 C43 六項蔬菜種植、收穫及產量
 https://data.gov.tw/dataset/91787
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C43.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C43.json
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=80bf5380-0a4f-4efc-843e-11db0f5ba560
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C43.json

@@ -1,5 +1,6 @@
 PH42 加勒比海與墨西哥灣
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/PH42.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH42.json
 核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH42.json

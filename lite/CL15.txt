@@ -1,0 +1,41 @@
+CL15 南部非洲｜東西岸雨季
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.42&latitude=-33.93&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.02&latitude=-29.86&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL15.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL15 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL15.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL15.csv
+共 24 筆。第一列核對 開普敦 | 18.42 | -33.93 | 1 | 20.04 | 0.44
+畫圖 1 開普敦｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL15&year=2001-2025&chart=climate&place=%E9%96%8B%E6%99%AE%E6%95%A6
+畫圖 2 德班｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL15&year=2001-2025&chart=climate&place=%E5%BE%B7%E7%8F%AD
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+開普敦 | 18.42 | -33.93 | 1 | 20.04 | 0.44
+開普敦 | 18.42 | -33.93 | 2 | 20.3 | 0.33
+開普敦 | 18.42 | -33.93 | 3 | 19.31 | 0.55
+開普敦 | 18.42 | -33.93 | 4 | 17.74 | 1.24
+開普敦 | 18.42 | -33.93 | 5 | 16.48 | 1.64
+開普敦 | 18.42 | -33.93 | 6 | 15.09 | 3.03
+開普敦 | 18.42 | -33.93 | 7 | 14.44 | 2.62
+開普敦 | 18.42 | -33.93 | 8 | 14.3 | 2.46
+開普敦 | 18.42 | -33.93 | 9 | 15.01 | 1.33
+開普敦 | 18.42 | -33.93 | 10 | 16.2 | 1.0
+開普敦 | 18.42 | -33.93 | 11 | 17.41 | 0.99
+開普敦 | 18.42 | -33.93 | 12 | 19.07 | 0.38
+德班 | 31.02 | -29.86 | 1 | 24.52 | 3.44
+德班 | 31.02 | -29.86 | 2 | 25.02 | 2.96
+德班 | 31.02 | -29.86 | 3 | 24.66 | 2.91
+德班 | 31.02 | -29.86 | 4 | 23.4 | 2.18
+德班 | 31.02 | -29.86 | 5 | 22.25 | 1.28
+德班 | 31.02 | -29.86 | 6 | 20.79 | 0.9
+德班 | 31.02 | -29.86 | 7 | 19.98 | 1.35
+德班 | 31.02 | -29.86 | 8 | 19.97 | 1.16
+德班 | 31.02 | -29.86 | 9 | 20.42 | 2.15
+德班 | 31.02 | -29.86 | 10 | 20.97 | 3.24
+德班 | 31.02 | -29.86 | 11 | 21.91 | 4.06
+德班 | 31.02 | -29.86 | 12 | 23.32 | 3.56

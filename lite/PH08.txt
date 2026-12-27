@@ -1,0 +1,16 @@
+PH08 喜馬拉雅與喀喇崑崙的高峰
+圖資 5.0.0，比例尺 1:10,000,000｜度、公尺
+圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:10,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH08.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH08 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH08.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH08.csv
+共 2 筆。第一列核對 聖母峰 | Mount Everest | 237 | 86.8806 | 27.9805 | 8848.0
+畫圖 1 喜馬拉雅與喀喇崑崙的高峰 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH08&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 經度 | 緯度 | 圖載高程公尺
+聖母峰 | Mount Everest | 237 | 86.8806 | 27.9805 | 8848.0
+喬戈里峰 | K2 | 243 | 76.5132 | 35.8824 | 8611.0

@@ -1,6 +1,7 @@
 G-NT04 同一天，四處的空氣微粒一樣多嗎？
 https://data.gov.tw/dataset/132063
 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/G-NT04.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/G-NT04.json
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/G-NT04.json

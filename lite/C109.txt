@@ -1,0 +1,17 @@
+C109 加勒比海｜海拔低於五公尺地區人口占比
+2015 年｜牙買加、多明尼加共和國、海地｜%
+只比較所列三地，不代表整個區域。非淹水預測
+The World Bank: World Development Indicators: EN.POP.EL5M.ZS Population living in areas where elevation is below 5 meters (% of total population) — Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112; CUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.EL5M.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C109.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C109 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C109.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C109.csv
+共 3 筆。第一列核對 牙買加 | JAM | 2015 | 9.15485047135585 | %
+畫圖 1 加勒比海｜海拔低於五公尺地區人口占比 · 2015 bar  https://hch-stack.github.io/GeoTeachAI/?id=C109&year=2015&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+牙買加 | JAM | 2015 | 9.15485047135585 | %
+多明尼加共和國 | DOM | 2015 | 1.84398033192546 | %
+海地 | HTI | 2015 | 4.07394014873398 | %

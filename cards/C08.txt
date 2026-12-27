@@ -1,5 +1,6 @@
 C08 12 月戶籍人口與 65 歲以上人數
 https://data.gov.tw/dataset/77132
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C08.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C08.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C08.json
 2025 年底 · 人

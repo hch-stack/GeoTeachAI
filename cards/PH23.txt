@@ -1,5 +1,6 @@
 PH23 西亞兩河的方位
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/PH23.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH23.json
 核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH23.json

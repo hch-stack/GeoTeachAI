@@ -1,0 +1,36 @@
+RG05 中國｜進出口依存變化
+中國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。商品服務進口占GDP：含服務，可能超過100%。排除區域合計和缺值。
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NE.IMP.GNFS.ZS Imports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG05.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG05 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG05.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG05.csv
+共 15 筆。第一列核對 中國 | CHN | 2010 | 26.7227451502264 | 23.1313270837192
+畫圖 1 中國｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=line&country=CHN&metric=NE.EXP.GNFS.ZS
+畫圖 2 中國｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=line&country=CHN&metric=NE.IMP.GNFS.ZS
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=scatter&country=CHN
+經濟體 | 代碼 | 年份 | 商品服務出口占GDP（%） | 商品服務進口占GDP（%）
+中國 | CHN | 2010 | 26.7227451502264 | 23.1313270837192
+中國 | CHN | 2011 | 26.1518828948067 | 23.7939443305376
+中國 | CHN | 2012 | 25.0767043295175 | 22.4035087488925
+中國 | CHN | 2013 | 24.163343090563 | 21.7526982889514
+中國 | CHN | 2014 | 23.0719766946892 | 20.9964797865509
+中國 | CHN | 2015 | 20.939064223381 | 17.7581206128424
+中國 | CHN | 2016 | 19.2036507364961 | 16.9735199564108
+中國 | CHN | 2017 | 19.3356301658109 | 17.6152224501166
+中國 | CHN | 2018 | 18.7705198029033 | 18.1238645885115
+中國 | CHN | 2019 | 18.1398222864269 | 17.3146127417279
+中國 | CHN | 2020 | 18.2696013805158 | 16.068177093338
+中國 | CHN | 2021 | 19.4350556514921 | 17.2078233129002
+中國 | CHN | 2022 | 20.2277560330414 | 17.2847996451171
+中國 | CHN | 2023 | 19.402309164832 | 17.3368405289708
+中國 | CHN | 2024 | 20.442828366589 | 17.5132317706488

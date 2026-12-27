@@ -1,5 +1,6 @@
 HT01 東非｜山峰位置與高程
 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/HT01.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/HT01.json
 核對原檔 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/HT01.json

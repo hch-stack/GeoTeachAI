@@ -1,6 +1,7 @@
 CL08 南亞｜恆河平原的東西差異
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=77.21&latitude=28.61&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=88.36&latitude=22.57&format=JSON
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/CL08.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL08.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL08.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度

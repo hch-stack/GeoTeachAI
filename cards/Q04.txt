@@ -1,5 +1,6 @@
 Q04 主要流域基本資料
 https://data.gov.tw/dataset/167897
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/Q04.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/Q04.json
 核對原檔 https://opendata.wra.gov.tw/api/v2/25d934ae-ecc4-4952-a05b-7ecc208bfd3a?sort=_importdate%20asc&format=JSON
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/Q04.json

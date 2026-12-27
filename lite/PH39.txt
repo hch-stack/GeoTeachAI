@@ -1,0 +1,17 @@
+PH39 赤道穿越東南亞群島
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH39.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH39 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH39.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH39.csv
+共 3 筆。第一列核對 蘇門答臘島 | SUMATRA | 64 | 95.208 | 106.058 | -5.908 | 5.629
+畫圖 1 赤道穿越東南亞群島 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH39&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+蘇門答臘島 | SUMATRA | 64 | 95.208 | 106.058 | -5.908 | 5.629
+婆羅洲 | BORNEO | 63 | 108.906 | 119.266 | -4.17 | 6.99
+斯里蘭卡 | SRI LANKA | 60 | 79.708 | 81.877 | 5.949 | 9.813

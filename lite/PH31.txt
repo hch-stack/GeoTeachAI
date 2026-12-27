@@ -1,0 +1,17 @@
+PH31 東南亞海峽與赤道
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH31.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH31 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH31.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH31.csv
+共 3 筆。第一列核對 麻六甲海峽 | Strait of Malacca | 90 | 95.451 | 103.505 | 0.686 | 8.344
+畫圖 1 東南亞海峽與赤道 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH31&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+麻六甲海峽 | Strait of Malacca | 90 | 95.451 | 103.505 | 0.686 | 8.344
+新加坡海峽 | Strait of Singapore | 91 | 103.375 | 104.489 | 1.048 | 1.624
+望加錫海峽 | Makassar Strait | 92 | 116.154 | 120.876 | -5.32 | 1.288

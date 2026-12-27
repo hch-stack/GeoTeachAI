@@ -1,0 +1,17 @@
+R24A 東亞山峰的地圖高程
+Natural Earth 5.0.0，1:1000 萬｜度、公尺
+僅限逐點比對過的七處中本題所列山峰。座標四捨五入至小數四位。高程採該版圖載值，非最新測高。選點為教學分類，原表標為山地，未提供火山活動狀態、年代或危險性。
+Natural Earth 5.0.0，1:10,000,000，高程點。地理教學AI 篩選、整理欄名及地名。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/R24A.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py R24A 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/R24A.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/R24A.csv
+共 3 筆。第一列核對 Fuji | 138.7309 | 35.3579 | 3776
+畫圖 1 東亞山峰的地圖高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=R24A&year=snapshot&chart=coordinates
+原圖名稱 | 經度 | 緯度 | 圖載高程公尺
+Fuji | 138.7309 | 35.3579 | 3776
+Tai Mo Shan | 114.12 | 22.41 | 957
+Taibai Shan | 107.7501 | 33.9501 | 3767

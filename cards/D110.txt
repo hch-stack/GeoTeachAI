@@ -1,5 +1,6 @@
 D110 受威脅高等植物
 https://data.worldbank.org/indicator/EN.HPT.THRD.NO
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/D110.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/D110.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/D110.json

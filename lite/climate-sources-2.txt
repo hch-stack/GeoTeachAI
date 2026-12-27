@@ -1,0 +1,25 @@
+氣候與大氣｜只列來源線索。需另向原站核對年份、授權與數值，不可當作已讀取。
+ZM61 巴西高原｜每日氣溫雙產品比對 https://hch-stack.github.io/GeoTeachAI/cards/ZM61.txt
+ZM68 墨累河流域｜每日氣溫雙產品比對 https://hch-stack.github.io/GeoTeachAI/cards/ZM68.txt
+EXT022 大西洋與太平洋｜熱帶氣旋活動 https://hch-stack.github.io/GeoTeachAI/cards/EXT022.txt
+EXT024 全球｜IBTrACS熱帶氣旋歷史路徑 https://hch-stack.github.io/GeoTeachAI/cards/EXT024.txt
+EXT025 赤道太平洋｜聖嬰海洋指數ONI https://hch-stack.github.io/GeoTeachAI/cards/EXT025.txt
+EXT029 全球｜地磁活動與極光帶 https://hch-stack.github.io/GeoTeachAI/cards/EXT029.txt
+EXT030 美國堪薩斯州｜格點天氣預報 https://hch-stack.github.io/GeoTeachAI/cards/EXT030.txt
+EXT036 日本東京｜分區天氣預報 https://hch-stack.github.io/GeoTeachAI/cards/EXT036.txt
+EXT038 西北太平洋｜颱風生成數統計 https://hch-stack.github.io/GeoTeachAI/cards/EXT038.txt
+EXT132 新加坡｜雨量站與時段降雨 https://hch-stack.github.io/GeoTeachAI/cards/EXT132.txt
+EXT134 香港｜分區降雨與氣溫 https://hch-stack.github.io/GeoTeachAI/cards/EXT134.txt
+EXT174 全球低中緯度｜CHIRPS降水估計 https://hch-stack.github.io/GeoTeachAI/cards/EXT174.txt
+EXT175 美國｜乾旱監測指標與地圖 https://hch-stack.github.io/GeoTeachAI/cards/EXT175.txt
+G-BH54004 改變樣框會改變城郊溫差嗎 https://hch-stack.github.io/GeoTeachAI/cards/G-BH54004.txt
+G-BH54005 高溫地表在樣區中占多少 https://hch-stack.github.io/GeoTeachAI/cards/G-BH54005.txt
+G-GE5116 颶風在一天內增強多少？ https://hch-stack.github.io/GeoTeachAI/cards/G-GE5116.txt
+G-GE5118 只讀固定時次會漏掉颶風峰值嗎？ https://hch-stack.github.io/GeoTeachAI/cards/G-GE5118.txt
+G-NC01 美國兩岸夏季雨量 https://hch-stack.github.io/GeoTeachAI/cards/G-NC01.txt
+G-NC02 三十年來的高溫日數 https://hch-stack.github.io/GeoTeachAI/cards/G-NC02.txt
+G-R185 雨量集中在少數日子嗎？ https://hch-stack.github.io/GeoTeachAI/cards/G-R185.txt
+G-TH5304 固定樣本追蹤城郊溫差 https://hch-stack.github.io/GeoTeachAI/cards/G-TH5304.txt
+G-W0801 凱米颱風中心氣壓 https://hch-stack.github.io/GeoTeachAI/cards/G-W0801.txt
+G-W0802 颱風風圈的四個方向 https://hch-stack.github.io/GeoTeachAI/cards/G-W0802.txt
+G-W0804 颱風何時靠近陸地？ https://hch-stack.github.io/GeoTeachAI/cards/G-W0804.txt

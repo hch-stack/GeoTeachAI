@@ -1,5 +1,6 @@
 C39 東南亞｜總生育率
 https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C39.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C39.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C39.json
 2024 年｜泰國、越南、菲律賓 · 每名婦女平均子女數

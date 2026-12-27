@@ -1,0 +1,13 @@
+世界銀行 WDI｜2010–2024 多年查詢，需連線。非固定數值，先核對各指標來源、版本、授權及回應頁數。
+先取經濟體名錄 https://api.worldbank.org/v2/country?format=json&per_page=400
+用名錄 id 對應 countryiso3code，去除 region.value 為 Aggregates 的彙總列。經濟體不等於主權國家。
+按代碼及年份配對，每地每年一列。列出未配對項，缺值不得補零。跨年比較使用共同有值樣本。相關不等於因果。
+時間序列可畫折線，成對指標用散布圖。自行用 Python 製圖時附來源、年份與限制。不可套用其他年份的網站畫圖連結。
+總人口（人） https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?format=json&per_page=20000&date=2010:2024
+都市人口占比（%），各地都市定義可能不同 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+人口密度（人／平方公里陸地） https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+森林占陸地面積（%），兩年相減用百分點 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+人均 GDP（當年美元），未調整物價 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD?format=json&per_page=20000&date=2010:2024
+二氧化碳排放，不含土地利用變化及林業（百萬公噸 CO₂ 當量）。換算每人公噸先乘一百萬，再除同年同地人口 https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.MT.CE.AR5?format=json&per_page=20000&date=2010:2024
+失業率（占勞動力 %，ILO 模型估計） https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+消費者物價通膨率（年增 %） https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?format=json&per_page=20000&date=2010:2024

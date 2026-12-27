@@ -1,0 +1,19 @@
+C68 東歐｜人口年成長率
+2024 年｜波蘭、羅馬尼亞、保加利亞｜%
+只比較所列三地，不代表整個區域。可為負值。排除區域合計和缺值。
+The World Bank: World Development Indicators: SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2010:2024
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C68.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C68 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C68.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C68.csv
+共 3 筆。第一列核對 波蘭 | POL | 2024 | -0.349832361234927 | %
+畫圖 1 東歐｜人口年成長率（%） · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C68&year=2024&chart=bar&top=3
+地區 | 代碼 | 年份 | 數值 | 單位
+波蘭 | POL | 2024 | -0.349832361234927 | %
+羅馬尼亞 | ROU | 2024 | -0.0316815967571854 | %
+保加利亞 | BGR | 2024 | -0.0803071609561488 | %

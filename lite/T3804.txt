@@ -1,0 +1,23 @@
+T3804 六都外籍勞工分類
+2023 年 11 月｜人
+原表僅選六都，人口基數不同，不能推論勞動參與率。
+臺中市政府勞工局，臺中市產業及社福外籍勞工人數，資料集 84911。GeoTeachAI 篩選、彙整與欄位整理。
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=caf6730e-efc1-4ea1-9ab3-1bb91bc26f34
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/T3804.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py T3804 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3804.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3804.csv
+共 6 筆。第一列核對 桃園市 | 112449 | 20263 | 5364 | 138076
+畫圖 1 2023 年 11 月｜六都外籍勞工 · 產業人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%94%A2%E6%A5%AD%E4%BA%BA%E6%95%B8
+畫圖 2 2023 年 11 月｜六都外籍勞工 · 社福人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%A4%BE%E7%A6%8F%E4%BA%BA%E6%95%B8
+畫圖 3 2023 年 11 月｜六都外籍勞工 · 白領人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%99%BD%E9%A0%98%E4%BA%BA%E6%95%B8
+畫圖 4 2023 年 11 月｜六都外籍勞工 · 總人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%B8%BD%E4%BA%BA%E6%95%B8
+城市 | 產業人數 | 社福人數 | 白領人數 | 總人數
+桃園市 | 112449 | 20263 | 5364 | 138076
+新北市 | 58464 | 38715 | 5546 | 102725
+臺中市 | 83860 | 24696 | 5385 | 113941
+臺南市 | 49587 | 14930 | 1907 | 66424
+高雄市 | 48406 | 20564 | 3628 | 72598
+臺北市 | 3000 | 37799 | 17819 | 58618

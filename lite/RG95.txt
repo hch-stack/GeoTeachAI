@@ -1,0 +1,45 @@
+RG95 美拉尼西亞｜供電與連網
+巴布亞紐幾內亞、索羅門群島、萬那杜｜2010–2015，共同有值 6 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG95.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG95 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG95.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG95.csv
+共 18 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 19.5 | 1.28
+畫圖 1 巴布亞紐幾內亞｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=PNG&metric=EG.ELC.ACCS.ZS
+畫圖 2 巴布亞紐幾內亞｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=PNG&metric=IT.NET.USER.ZS
+畫圖 3 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=scatter&country=PNG
+畫圖 4 索羅門群島｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=SLB&metric=EG.ELC.ACCS.ZS
+畫圖 5 索羅門群島｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=SLB&metric=IT.NET.USER.ZS
+畫圖 6 索羅門群島｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=scatter&country=SLB
+畫圖 7 萬那杜｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=VUT&metric=EG.ELC.ACCS.ZS
+畫圖 8 萬那杜｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=VUT&metric=IT.NET.USER.ZS
+畫圖 9 萬那杜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=scatter&country=VUT
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 使用網際網路人口占比（%）
+巴布亞紐幾內亞 | PNG | 2010 | 19.5 | 1.28
+巴布亞紐幾內亞 | PNG | 2011 | 17.3 | 2.0
+巴布亞紐幾內亞 | PNG | 2012 | 17.5 | 3.5
+巴布亞紐幾內亞 | PNG | 2013 | 17.8 | 5.099999905
+巴布亞紐幾內亞 | PNG | 2014 | 18.1 | 6.5
+巴布亞紐幾內亞 | PNG | 2015 | 18.4 | 7.900000095
+索羅門群島 | SLB | 2010 | 35.4 | 5.0
+索羅門群島 | SLB | 2011 | 39.1 | 6.0
+索羅門群島 | SLB | 2012 | 42.9 | 6.997399807
+索羅門群島 | SLB | 2013 | 44.7 | 8.0
+索羅門群島 | SLB | 2014 | 50.5 | 9.0
+索羅門群島 | SLB | 2015 | 55.1 | 10.00049973
+萬那杜 | VUT | 2010 | 44.1 | 8.0
+萬那杜 | VUT | 2011 | 42.0 | 9.199999809
+萬那杜 | VUT | 2012 | 43.9 | 10.59799957
+萬那杜 | VUT | 2013 | 31.7 | 11.30000019
+萬那杜 | VUT | 2014 | 49.1 | 18.79999924
+萬那杜 | VUT | 2015 | 52.3 | 22.35140038

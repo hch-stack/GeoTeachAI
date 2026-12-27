@@ -1,0 +1,72 @@
+RG102 大洋洲｜自然增減
+巴布亞紐幾內亞、萬那杜、索羅門群島｜2010–2024，共同有值 15 年｜‰、‰
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。粗出生率：SP.DYN.CBRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。粗死亡率：SP.DYN.CDRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。
+The World Bank: World Development Indicators: SP.DYN.CBRT.IN Birth rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division | SP.DYN.CDRT.IN Death rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.CBRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.CDRT.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG102.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG102 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG102.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG102.csv
+共 45 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 30.734 | 7.285
+畫圖 1 巴布亞紐幾內亞｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CBRT.IN
+畫圖 2 巴布亞紐幾內亞｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CDRT.IN
+畫圖 3 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=PNG
+畫圖 4 索羅門群島｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=SLB&metric=SP.DYN.CBRT.IN
+畫圖 5 索羅門群島｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=SLB&metric=SP.DYN.CDRT.IN
+畫圖 6 索羅門群島｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=SLB
+畫圖 7 萬那杜｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=VUT&metric=SP.DYN.CBRT.IN
+畫圖 8 萬那杜｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=VUT&metric=SP.DYN.CDRT.IN
+畫圖 9 萬那杜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=VUT
+經濟體 | 代碼 | 年份 | 粗出生率（‰） | 粗死亡率（‰）
+巴布亞紐幾內亞 | PNG | 2010 | 30.734 | 7.285
+巴布亞紐幾內亞 | PNG | 2011 | 30.304 | 7.167
+巴布亞紐幾內亞 | PNG | 2012 | 29.802 | 7.076
+巴布亞紐幾內亞 | PNG | 2013 | 29.354 | 6.977
+巴布亞紐幾內亞 | PNG | 2014 | 28.899 | 6.89
+巴布亞紐幾內亞 | PNG | 2015 | 28.375 | 6.804
+巴布亞紐幾內亞 | PNG | 2016 | 27.865 | 6.744
+巴布亞紐幾內亞 | PNG | 2017 | 27.361 | 6.692
+巴布亞紐幾內亞 | PNG | 2018 | 26.956 | 6.661
+巴布亞紐幾內亞 | PNG | 2019 | 26.466 | 6.624
+巴布亞紐幾內亞 | PNG | 2020 | 26.092 | 6.824
+巴布亞紐幾內亞 | PNG | 2021 | 25.582 | 7.229
+巴布亞紐幾內亞 | PNG | 2022 | 25.16 | 6.846
+巴布亞紐幾內亞 | PNG | 2023 | 24.576 | 6.516
+巴布亞紐幾內亞 | PNG | 2024 | 24.291 | 6.554
+萬那杜 | VUT | 2010 | 32.951 | 5.468
+萬那杜 | VUT | 2011 | 33.094 | 5.513
+萬那杜 | VUT | 2012 | 33.172 | 5.539
+萬那杜 | VUT | 2013 | 33.235 | 5.586
+萬那杜 | VUT | 2014 | 33.085 | 5.638
+萬那杜 | VUT | 2015 | 32.788 | 5.654
+萬那杜 | VUT | 2016 | 32.506 | 5.621
+萬那杜 | VUT | 2017 | 32.083 | 5.619
+萬那杜 | VUT | 2018 | 31.429 | 5.56
+萬那杜 | VUT | 2019 | 30.717 | 5.494
+萬那杜 | VUT | 2020 | 29.941 | 5.739
+萬那杜 | VUT | 2021 | 29.334 | 5.797
+萬那杜 | VUT | 2022 | 28.673 | 5.167
+萬那杜 | VUT | 2023 | 28.05 | 5.083
+萬那杜 | VUT | 2024 | 27.651 | 5.018
+索羅門群島 | SLB | 2010 | 33.203 | 5.802
+索羅門群島 | SLB | 2011 | 32.962 | 5.663
+索羅門群島 | SLB | 2012 | 32.734 | 5.564
+索羅門群島 | SLB | 2013 | 32.486 | 5.529
+索羅門群島 | SLB | 2014 | 32.554 | 5.56
+索羅門群島 | SLB | 2015 | 31.895 | 5.451
+索羅門群島 | SLB | 2016 | 31.137 | 5.431
+索羅門群島 | SLB | 2017 | 30.083 | 5.44
+索羅門群島 | SLB | 2018 | 29.147 | 5.47
+索羅門群島 | SLB | 2019 | 28.413 | 5.547
+索羅門群島 | SLB | 2020 | 27.966 | 5.82
+索羅門群島 | SLB | 2021 | 27.699 | 5.898
+索羅門群島 | SLB | 2022 | 27.283 | 5.194
+索羅門群島 | SLB | 2023 | 26.935 | 5.141
+索羅門群島 | SLB | 2024 | 26.707 | 5.083

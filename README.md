@@ -1,5 +1,7 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
+[主題文字目錄](https://hch-stack.github.io/GeoTeachAI/lite/index.json) · [世界銀行跨年資料](https://hch-stack.github.io/GeoTeachAI/lite/world-series.txt) · [精簡製圖程式](https://hch-stack.github.io/GeoTeachAI/draw.py) 搭配 [chart.py](https://hch-stack.github.io/GeoTeachAI/chart.py)
+
 教師先貼 https://hch-stack.github.io/GeoTeachAI/ready.txt 和問題。若無法在對話畫圖，請 AI 提供相符的畫圖連結。
 [純文字製圖入口](https://hch-stack.github.io/GeoTeachAI/ready.txt)
 

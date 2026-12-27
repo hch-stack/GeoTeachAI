@@ -1,0 +1,12 @@
+R3901 巴西人口普查各聯邦單位
+2022｜人
+IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。第二入口 SIDRA 與主入口同源，跳過欄名列，依 D1C 去重，加總 V，州排名排除 53。
+IBGE · 4714 / 93
+僅連線查詢，未收錄原始列。轉載前向 IBGE 核對條款。
+來源 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
+來源 https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/R3901.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py R3901 圖號。無法執行時只給相符的畫圖網址。
+需連線查詢，預期 27 個單位，未取值不得排名。使用 python draw.py R3901 1 或畫圖網址。
+畫圖 1 巴西｜2022 普查人口前五州 bar  https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar

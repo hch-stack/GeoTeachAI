@@ -1,0 +1,72 @@
+RG70 南美太平洋沿岸｜外貿結構
+哥倫比亞、厄瓜多、秘魯｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。商品服務進口占GDP：含服務，可能超過100%。排除區域合計和缺值。
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NE.IMP.GNFS.ZS Imports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG70.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG70 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG70.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG70.csv
+共 45 筆。第一列核對 哥倫比亞 | COL | 2010 | 16.3408447597691 | 17.923758408999
+畫圖 1 哥倫比亞｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=line&country=COL&metric=NE.EXP.GNFS.ZS
+畫圖 2 哥倫比亞｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=line&country=COL&metric=NE.IMP.GNFS.ZS
+畫圖 3 哥倫比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=scatter&country=COL
+畫圖 4 厄瓜多｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=line&country=ECU&metric=NE.EXP.GNFS.ZS
+畫圖 5 厄瓜多｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=line&country=ECU&metric=NE.IMP.GNFS.ZS
+畫圖 6 厄瓜多｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=scatter&country=ECU
+畫圖 7 秘魯｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=line&country=PER&metric=NE.EXP.GNFS.ZS
+畫圖 8 秘魯｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=line&country=PER&metric=NE.IMP.GNFS.ZS
+畫圖 9 秘魯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG70&year=2010-2024&chart=scatter&country=PER
+經濟體 | 代碼 | 年份 | 商品服務出口占GDP（%） | 商品服務進口占GDP（%）
+哥倫比亞 | COL | 2010 | 16.3408447597691 | 17.923758408999
+哥倫比亞 | COL | 2011 | 19.2765050733171 | 20.1939184812196
+哥倫比亞 | COL | 2012 | 18.8112052836654 | 20.0239457350035
+哥倫比亞 | COL | 2013 | 18.0864397214368 | 19.9002090764088
+哥倫比亞 | COL | 2014 | 16.6347491096509 | 20.8527165314594
+哥倫比亞 | COL | 2015 | 15.6502115094968 | 22.7105526089485
+哥倫比亞 | COL | 2016 | 14.7171392781975 | 21.4855137060045
+哥倫比亞 | COL | 2017 | 15.1452897484005 | 20.1376251940583
+哥倫比亞 | COL | 2018 | 15.8997196775431 | 20.6350331193542
+哥倫比亞 | COL | 2019 | 15.8680386541241 | 21.6904953267149
+哥倫比亞 | COL | 2020 | 13.5222755593302 | 20.5332954086799
+哥倫比亞 | COL | 2021 | 16.1970059548864 | 23.8621404387264
+哥倫比亞 | COL | 2022 | 20.3883679938331 | 27.8942871185028
+哥倫比亞 | COL | 2023 | 17.8077746975806 | 22.3255418346774
+哥倫比亞 | COL | 2024 | 16.0804545104347 | 20.2375393681026
+厄瓜多 | ECU | 2010 | 32.4856951799135 | 33.2916897335927
+厄瓜多 | ECU | 2011 | 36.1133694393513 | 33.9223143131735
+厄瓜多 | ECU | 2012 | 34.8314108177156 | 32.1715182739742
+厄瓜多 | ECU | 2013 | 32.3752665078284 | 31.058033826413
+厄瓜多 | ECU | 2014 | 31.3550366940318 | 30.0713399277247
+厄瓜多 | ECU | 2015 | 22.754485726599 | 25.0735539811836
+厄瓜多 | ECU | 2016 | 20.53929115589 | 19.9952006437747
+厄瓜多 | ECU | 2017 | 21.4855873912769 | 22.1321359260048
+厄瓜多 | ECU | 2018 | 23.5438701347327 | 24.4654774807509
+厄瓜多 | ECU | 2019 | 24.0486345985713 | 24.0342148947594
+厄瓜多 | ECU | 2020 | 23.2835621642424 | 20.7057487735965
+厄瓜多 | ECU | 2021 | 27.0659755840025 | 26.1953000265705
+厄瓜多 | ECU | 2022 | 30.9252456928287 | 30.9555471259573
+厄瓜多 | ECU | 2023 | 28.649536821321 | 28.5131570051099
+厄瓜多 | ECU | 2024 | 30.4978780132278 | 26.9457668073473
+秘魯 | PER | 2010 | 27.8261641521747 | 23.8466447848286
+秘魯 | PER | 2011 | 30.5027597563889 | 25.4855205274718
+秘魯 | PER | 2012 | 27.4496143710972 | 25.1702808921321
+秘魯 | PER | 2013 | 24.8082994208508 | 24.9788430262935
+秘魯 | PER | 2014 | 22.6069703758151 | 24.2461507154749
+秘魯 | PER | 2015 | 21.2873252858958 | 23.875443403219
+秘魯 | PER | 2016 | 22.6003137409908 | 22.7885274554247
+秘魯 | PER | 2017 | 24.7198719746973 | 22.7936783872998
+秘魯 | PER | 2018 | 25.1921846722472 | 23.4392854994888
+秘魯 | PER | 2019 | 24.0390874349068 | 22.9044179405342
+秘魯 | PER | 2020 | 23.0114431429931 | 21.2345240547509
+秘魯 | PER | 2021 | 29.225876726221 | 26.1824464676564
+秘魯 | PER | 2022 | 28.8196452516984 | 28.4530550594954
+秘魯 | PER | 2023 | 27.1701618135233 | 23.736868907826
+秘魯 | PER | 2024 | 28.8839339520309 | 22.7972140350108

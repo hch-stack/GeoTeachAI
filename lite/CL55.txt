@@ -1,0 +1,41 @@
+CL55 澳洲｜西南與東南
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=144.96&latitude=-37.81&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL55.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL55 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL55.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL55.csv
+共 24 筆。第一列核對 伯斯 | 115.86 | -31.95 | 1 | 22.79 | 0.58
+畫圖 1 伯斯｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL55&year=2001-2025&chart=climate&place=%E4%BC%AF%E6%96%AF
+畫圖 2 墨爾本｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL55&year=2001-2025&chart=climate&place=%E5%A2%A8%E7%88%BE%E6%9C%AC
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+伯斯 | 115.86 | -31.95 | 1 | 22.79 | 0.58
+伯斯 | 115.86 | -31.95 | 2 | 23.36 | 0.59
+伯斯 | 115.86 | -31.95 | 3 | 22.53 | 0.64
+伯斯 | 115.86 | -31.95 | 4 | 20.38 | 1.14
+伯斯 | 115.86 | -31.95 | 5 | 18.43 | 2.71
+伯斯 | 115.86 | -31.95 | 6 | 16.72 | 3.78
+伯斯 | 115.86 | -31.95 | 7 | 15.67 | 4.14
+伯斯 | 115.86 | -31.95 | 8 | 15.58 | 3.43
+伯斯 | 115.86 | -31.95 | 9 | 15.8 | 2.32
+伯斯 | 115.86 | -31.95 | 10 | 17.25 | 1.04
+伯斯 | 115.86 | -31.95 | 11 | 19.31 | 0.83
+伯斯 | 115.86 | -31.95 | 12 | 21.21 | 0.39
+墨爾本 | 144.96 | -37.81 | 1 | 20.02 | 1.45
+墨爾本 | 144.96 | -37.81 | 2 | 19.87 | 1.75
+墨爾本 | 144.96 | -37.81 | 3 | 18.49 | 1.47
+墨爾本 | 144.96 | -37.81 | 4 | 15.58 | 2.03
+墨爾本 | 144.96 | -37.81 | 5 | 12.63 | 1.95
+墨爾本 | 144.96 | -37.81 | 6 | 10.31 | 2.15
+墨爾本 | 144.96 | -37.81 | 7 | 9.49 | 2.05
+墨爾本 | 144.96 | -37.81 | 8 | 9.89 | 2.25
+墨爾本 | 144.96 | -37.81 | 9 | 11.69 | 2.04
+墨爾本 | 144.96 | -37.81 | 10 | 13.85 | 1.98
+墨爾本 | 144.96 | -37.81 | 11 | 16.35 | 2.45
+墨爾本 | 144.96 | -37.81 | 12 | 18.14 | 1.94

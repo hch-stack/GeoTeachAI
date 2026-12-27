@@ -1,0 +1,50 @@
+臺灣地方｜先核對主題、地名與年期。開啟每張卡的文字檔，可讀統計、限制與製圖網址。
+C111 臺中市各區水稻面積與糙米產量 2025  https://hch-stack.github.io/GeoTeachAI/lite/C111.txt
+C45 臺北市蔬菜交易來源 2025 年  https://hch-stack.github.io/GeoTeachAI/lite/C45.txt
+C46 臺北市水果交易來源 2025 年  https://hch-stack.github.io/GeoTeachAI/lite/C46.txt
+C49 臺中市各區高齡人口比例 臺中市 29 區，2025 年底。年齡以 65 歲以上計。  https://hch-stack.github.io/GeoTeachAI/lite/C49.txt
+C54 臺中市有機農作物栽培 2025  https://hch-stack.github.io/GeoTeachAI/lite/C54.txt
+C56 臺灣地區國際商港貨物吞吐量 2025 年 12 月  https://hch-stack.github.io/GeoTeachAI/lite/C56.txt
+C57 臺灣地區國際商港貨櫃裝卸量 2025 年 12 月  https://hch-stack.github.io/GeoTeachAI/lite/C57.txt
+PH30 臺灣附近海域的相對位置 圖資 5.1.0，比例尺 1:50,000,000  https://hch-stack.github.io/GeoTeachAI/lite/PH30.txt
+RG08 臺灣鄰近市場｜東南亞貿易與工業 越南、泰國、馬來西亞｜2010–2024，共同有值 15 年  https://hch-stack.github.io/GeoTeachAI/lite/RG08.txt
+T04 臺北市工廠廠地 2011 至 2025  https://hch-stack.github.io/GeoTeachAI/lite/T04.txt
+T36104 臺灣368鄉鎮市區｜年末人口、面積及密度 2015 年底  https://hch-stack.github.io/GeoTeachAI/lite/T36104.txt
+T36109 臺灣368鄉鎮市區｜年末人口、面積及密度 2020 年底  https://hch-stack.github.io/GeoTeachAI/lite/T36109.txt
+T36114 臺灣368鄉鎮市區｜年末人口、面積及密度 2025 年底  https://hch-stack.github.io/GeoTeachAI/lite/T36114.txt
+T3802 臺中市都市計畫土地使用分區 2025 臺中主要(都市)計畫、豐潭雅神、大平霧、東勢都市計畫、大甲都市計畫、大甲(日南地區)都市計畫、后里都市計畫、新社都市計畫、外埔都市計畫、大安都市計畫、烏日大肚都市計畫、臺中市大坑風景特定區計畫、谷關風景特定區計畫、梨山風景特定區計畫、鐵砧山風景特定區計畫、中部科學工業園區台中基地附近特定區計畫、石岡水壩特定區計畫、臺中港特定區計畫 https://hch-stack.github.io/GeoTeachAI/lite/T3802.txt
+T3803 臺北市工廠登記數 1968–2025 年底  https://hch-stack.github.io/GeoTeachAI/lite/T3803.txt
+T3903 臺鐵車站位置 原表未列觀測日  https://hch-stack.github.io/GeoTeachAI/lite/T3903.txt
+FARMRICEC 2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARMRICEC.txt
+FARMRICET 2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARMRICET.txt
+FARM601C 2025 香蕉｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM601C.txt
+FARM601T 2025 香蕉｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM601T.txt
+FARM602C 2025 鳳梨｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM602C.txt
+FARM602T 2025 鳳梨｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM602T.txt
+FARM620C 2025 本地種芒果｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM620C.txt
+FARM620T 2025 本地種芒果｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM620T.txt
+FARM621C 2025 改良種芒果｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM621C.txt
+FARM621T 2025 改良種芒果｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM621T.txt
+FARM305C 2025 茶葉（茶）｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM305C.txt
+FARM305T 2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM305T.txt
+FARM419C 2025 甘藍｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM419C.txt
+FARM419T 2025 甘藍｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM419T.txt
+FARM001C 2025 硬質玉米｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM001C.txt
+FARM001T 2025 硬質玉米｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM001T.txt
+FARM002C 2025 食用玉米｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM002C.txt
+FARM002T 2025 食用玉米｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM002T.txt
+FARM201C 2025 甘藷｜各縣市的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM201C.txt
+FARM201T 2025 甘藷｜各鄉鎮市區的種植面積與收量 2025 年全年作  https://hch-stack.github.io/GeoTeachAI/lite/FARM201T.txt
+C08 12 月戶籍人口與 65 歲以上人數 2025 年底  https://hch-stack.github.io/GeoTeachAI/lite/C08.txt
+C41 縣市年末戶籍人口、0–14 歲及 65 歲以上 2017 年底  https://hch-stack.github.io/GeoTeachAI/lite/C41.txt
+C42 縣市年末戶籍人口、0–14 歲及 65 歲以上 2018–2020  https://hch-stack.github.io/GeoTeachAI/lite/C42.txt
+C06 各觀光據點逐月人次 2024  https://hch-stack.github.io/GeoTeachAI/lite/C06.txt
+C22 縣市自來水每人每日生活用水相對指數 2025  https://hch-stack.github.io/GeoTeachAI/lite/C22.txt
+C55 市區公車月運量與核定路線 2023-01 至 2025-04  https://hch-stack.github.io/GeoTeachAI/lite/C55.txt
+C58 歷年13處國家風景區全區遊客人次推估表 2025  https://hch-stack.github.io/GeoTeachAI/lite/C58.txt
+C66 22縣市戶籍遷入及遷出 2018-12  https://hch-stack.github.io/GeoTeachAI/lite/C66.txt
+G-NT04 同一天，四處的空氣微粒一樣多嗎？ 2024  https://hch-stack.github.io/GeoTeachAI/lite/G-NT04.txt
+T3804 六都外籍勞工分類 2023 年 11 月  https://hch-stack.github.io/GeoTeachAI/lite/T3804.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/taiwan-sources-1.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/taiwan-sources-2.txt
+另查來源，沒有本站數值 https://hch-stack.github.io/GeoTeachAI/lite/taiwan-sources-3.txt

@@ -1,0 +1,41 @@
+CL42 非洲西南｜沙漠岸與內陸
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.5&latitude=-22.96&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.08&latitude=-22.56&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL42.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL42 圖號。無法執行時只給相符的畫圖網址。
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL42.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL42.csv
+共 24 筆。第一列核對 鯨灣港 | 14.5 | -22.96 | 1 | 19.14 | 0.33
+畫圖 1 鯨灣港｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL42&year=2001-2025&chart=climate&place=%E9%AF%A8%E7%81%A3%E6%B8%AF
+畫圖 2 溫荷克｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL42&year=2001-2025&chart=climate&place=%E6%BA%AB%E8%8D%B7%E5%85%8B
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+鯨灣港 | 14.5 | -22.96 | 1 | 19.14 | 0.33
+鯨灣港 | 14.5 | -22.96 | 2 | 19.64 | 0.39
+鯨灣港 | 14.5 | -22.96 | 3 | 19.4 | 0.47
+鯨灣港 | 14.5 | -22.96 | 4 | 18.77 | 0.65
+鯨灣港 | 14.5 | -22.96 | 5 | 18.15 | 0.03
+鯨灣港 | 14.5 | -22.96 | 6 | 16.78 | 0.05
+鯨灣港 | 14.5 | -22.96 | 7 | 16.66 | 0.02
+鯨灣港 | 14.5 | -22.96 | 8 | 15.12 | 0.02
+鯨灣港 | 14.5 | -22.96 | 9 | 15.24 | 0.06
+鯨灣港 | 14.5 | -22.96 | 10 | 15.73 | 0.13
+鯨灣港 | 14.5 | -22.96 | 11 | 16.87 | 0.23
+鯨灣港 | 14.5 | -22.96 | 12 | 17.93 | 0.23
+溫荷克 | 17.08 | -22.56 | 1 | 24.05 | 2.9
+溫荷克 | 17.08 | -22.56 | 2 | 23.0 | 3.21
+溫荷克 | 17.08 | -22.56 | 3 | 21.58 | 2.7
+溫荷克 | 17.08 | -22.56 | 4 | 18.91 | 1.89
+溫荷克 | 17.08 | -22.56 | 5 | 15.57 | 0.19
+溫荷克 | 17.08 | -22.56 | 6 | 12.45 | 0.06
+溫荷克 | 17.08 | -22.56 | 7 | 12.31 | 0.02
+溫荷克 | 17.08 | -22.56 | 8 | 15.32 | 0.02
+溫荷克 | 17.08 | -22.56 | 9 | 19.51 | 0.15
+溫荷克 | 17.08 | -22.56 | 10 | 22.5 | 0.66
+溫荷克 | 17.08 | -22.56 | 11 | 23.43 | 1.12
+溫荷克 | 17.08 | -22.56 | 12 | 24.14 | 1.72

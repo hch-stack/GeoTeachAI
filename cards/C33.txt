@@ -1,5 +1,6 @@
 C33 東亞｜65 歲以上人口占比
 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/C33.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C33.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C33.json
 2024 年｜日本、韓國、中國 · %

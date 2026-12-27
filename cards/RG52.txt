@@ -1,6 +1,7 @@
 RG52 南部非洲｜服務與製造
 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+純文字資料與圖表 https://hch-stack.github.io/GeoTeachAI/lite/RG52.txt
 Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG52.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
