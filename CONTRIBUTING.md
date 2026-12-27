@@ -13,3 +13,19 @@
 修改來源後用 Python 3.11 以上執行 python build.py，再執行 python verify.py。若有 R3901 官方 JSON，可用 python verify.py 檔案路徑一併檢查版本。先查來源、授權、署名及內容，審核生成差異。撤回時須移除舊的靜態網頁、純文字、API 與快照，不能只從索引除名。
 
 線上版使用 home.part、style.css、studio.js、browse.js 及 chart.py。GeoTeachAI.html 與 tool.template 為第三輪下載版存檔。重建 geo 的投影座標需 pyshp、Shapely 2.1 以上與 pyproj，執行 python boundaries.py 來源目錄。見 README 的圖資說明。GitHub Pages 由 main 根目錄發佈，不可提交私人資料。
+
+## 第一次參與
+
+- 想回報錯誤或推薦資料，直接[開一則 Issue](https://github.com/hch-stack/GeoTeachAI/issues/new)。不必取得寫入權。
+- 想幫忙修正，按 Fork 複製專案，另外建立分支，改完送 Pull Request。請另一位維護者核對原始來源、數字、單位及授權。
+- 長期維護者可由擁有者在 Settings → Collaborators → Add people 邀請。個人倉庫協作者有寫入權，建議先以 Pull Request 合作。
+
+## 資料巡檢
+
+[GitHub Actions](https://github.com/hch-stack/GeoTeachAI/actions) 設計為每週一臺灣時間 06:17 排程，實際執行可能延遲。選取「GeoTeachAI 資料與網址檢查」後可按 Run workflow。若長期無活動，GitHub 可能暫停排程。
+
+- data 比對 api/verified.json 內的 WDI 已收錄年份、版本與數值，並檢查巴西人口案例。新增年份及其他機關數值仍須人工查核。
+- links 查資料卡來源、WMTS 服務目錄與原站、Natural Earth 原始界線網址。HTTP 成功只表示可以連線，請人工確認是否導向登入頁或內容已變更。
+- 任一項目待查會使該工作顯示紅色。從執行頁摘要查看前 25 項，下載 review-data 或 review-links 壓縮檔查看 results.csv，保留 14 天。檢查不會回寫資料。
+- 版本變更先查修訂說明。疑似失效請換時間重試，改網址前確認發布機關和資料內容。權限或限流勿直接刪除。複核後以 Pull Request 提交差異。
+- 本機也可執行 python monitor.py --scope data 或 python monitor.py --scope links。每次執行會覆寫本機 reports/results.csv，請先保存前一份報告。

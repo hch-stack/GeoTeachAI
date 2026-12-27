@@ -128,12 +128,12 @@ values={r[1]:float(r[3]) for r in S['C02']}
 assert len(values)==217 and set(values)-{f[0] for f in world}=={'XKX','GIB','CHI'}
 preview=chart.cartography(world,values,'fixed',world=True)[0].split('<rect')[0]
 P('world.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 75 970 515">'+preview+'</svg>')
-logo='<svg viewBox="0 0 40 40" aria-hidden="true"><circle fill="#08665e" cx="20" cy="20" r="19"/><g fill="none" stroke="#f1f8f1" stroke-width="1.5"><ellipse cx="20" cy="20" rx="9" ry="17"/><path d="M2 20h36M6 10q14 6 28 0M6 30q14-6 28 0"/></g><circle cx="30" cy="10" r="5" fill="#f7b55c"/></svg>'
+logo=P('logo.svg').read_text().strip()
 urls=[]
 def page(path,title,body,desc='查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。'):
  depth='../' if '/' in path else ''
  urls.append(site+('' if path=='index.html' else path))
- P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI/issues/new">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI/issues/new">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
 def badge(k):
  return {'csv':'可下載 · 可畫圖','live':'連線畫圖','source':'來源連結'}[D[k]['access']]
 def listing(keys,prefix=''):

@@ -1,3 +1,5 @@
+<img src="logo.svg" width="88" alt="GeoTeachAI">
+
 # 地理教學 AI · GeoTeachAI
 
 **[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,409 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
