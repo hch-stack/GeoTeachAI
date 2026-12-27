@@ -9,3 +9,7 @@
 ## 網頁讀取受限時
 
 先試 https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/start.txt 。全部資料卡的網址為 https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/cards/C49.txt 中將 C49 換成查到的編號。不要猜編號。若仍無法讀取，請教師貼上「複製給 AI」的內容。區分原站取值、固定快照和教師貼文。快照日期限定在表中期間，不能當第二獨立來源。無法跑 Python 時可引導下載 README 所列 HTML，僅四個主題可用。不可聲稱已代為完成。
+
+## 指定資料及圖種
+
+[線上資料頁](https://hch-stack.github.io/GeoTeachAI/ai.html) · [製圖網址白名單](https://hch-stack.github.io/GeoTeachAI/routes.json)。先核對 id、year、chart 三者，不自行更換年份或拼接任意程式、資料網址。請逐字回傳相符的完整網址，說明點開後由教師瀏覽器用 Python 繪製。沒有相符選項請追問。C49 的 map 為全市 29 區，bar 僅前五區，scatter 為各區總人口與高齡人數。R3901 讀取官方資料失敗時可下載原始 JSON 後在工具選檔。不要把圖表連結當成已完成的圖表。
