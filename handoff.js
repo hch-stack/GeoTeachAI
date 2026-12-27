@@ -68,7 +68,7 @@
     const stage = form.elements.stage.value
     el("personal").download = "GeoTeachAI-" + (stage === "不指定" ? "" : stage + "-") + "提問.txt"
     const base = 'https://hch-stack.github.io/GeoTeachAI/'
-    const readyURL = base + (packet ? 'api/ready/'+packet.card+'.json' : 'ready.txt?v=37')
+    const readyURL = base + (packet ? 'api/ready/'+packet.card+'.json' : 'ready.txt?v=37.1')
     const lightURL = packet ? base+'lite/'+packet.card+'.txt' : readyURL
     if (packet) el('readyFile').href = 'api/ready/'+packet.card+'.json'
     el('shortAsk').textContent = '請讀取 '+lightURL+'，核對資料後實際執行 Python 製圖，附來源、年份及限制。不能執行時請提供相符的瀏覽器製圖網址。'

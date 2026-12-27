@@ -89,11 +89,14 @@ def front(site,packets):
     pairs={r[1]:r for r in packets['C29']['rows']}
     with Path('inquiry/wind.csv').open(encoding='utf-8-sig') as f:
         wind=next(r for r in csv.DictReader(f) if r['站名']=='臺北' and r['1997年UTC月份']=='1')
-    intro=['跨資料查證 v37｜依提問選兩表，先列來源、年份、單位、缺值及共同範圍。網址不同不證明獨立。無法讀下一頁請下載「交給我的 AI」多份資料合併檔。',
+    rain=next(s for s in Path('inquiry/guide.txt').read_text().splitlines() if s.endswith('/Taiwan_precp.html'))
+    rice_map=next(r['url'] for r in packets['FARMRICEC']['routes'] if r['params']['metric']=='稻穀總產量')
+    example=' '.join(n[3:]+kg for n,_,_,kg in packets['FARMRICET']['rows'] if n.startswith('花蓮縣'))
+    intro=['跨資料查證 v37.1｜多表比較，先列來源、年份、單位、缺值及共同範圍。網址不同不證明獨立。無法讀下一頁請下載「交給我的 AI」多份資料合併檔。',
            '全庫組合與核對 '+LINK+'start.txt',
            '中央氣象署 C11 測站 1991–2020｜站名 緯度 海拔m 年均溫°C 12月 1月 2月 年降水mm（常年值，非預報，臺北曾遷站）',
            *[f"{a['name']} {a['y']} {a['station_m']} {a['氣溫_攝氏'][-1]} "+' '.join(str(a['降水量_毫米'][m]) for m in (11,0,1,12)) for a in stations if a['name'] in ('臺北','基隆','高雄','嘉義','阿里山','玉山')],
-           '25站 '+LINK+'stations.txt',
+           '雨量原表 '+rain, '25站 '+LINK+'stations.txt',
            f"臺灣冬季東北季風遇地形抬升，迎風面較易降水，西南部多背風。NOAA 臺北1997年1月 UTC {wind['共同筆數']}筆中東風{wind['東']}、東北風{wind['東北']}，單月單站不能證明兩地長期雨量成因。",site+'inquiry/wind.csv',
            packets['Q04']['credit']+'主流長km/流域km²，未註年，鹽水溪重複已排除。',
            ' '.join('/'.join(r) for r in packets['Q04']['rows'] if r[0] in ('高屏溪','濁水溪','淡水河','曾文溪')),packets['Q04']['routes'][0]['url'],
@@ -101,6 +104,8 @@ def front(site,packets):
            ' '.join(r[2]+'/'+r[1] for r in packets['ZE26']['rows'][::5]),packets['ZE26']['routes'][0]['url'],
            '2025 農糧署 FARMRICEC、FARMRICET 同源核算。縣市/實際種植公頃/稻穀公斤/鄉鎮加總公斤。只算一層，未列勿補零，無收穫面積，不算官方單產。',
            *[f'{n}/{ha}/{kg}/{totals.get(n,"缺")}' for n,_,ha,kg in rows],
+           '花蓮縣鄉鎮明細示例 kg '+example,
+           '未執行 Python 請貼縣市稻穀產量圖 '+rice_map,
            '各作物核對 '+LINK+'crops.txt',
            'C33＋C29 世界銀行 WDI 2024，代碼/65歲以上%/出生時平均餘命（歲）。可能共用聯合國人口估計，不算獨立。',
            ' '.join(f'{code}/{float(v):.5f}/{float(pairs[code][3]):.5f}' for _,code,year,v,_ in packets['C33']['rows'] if pairs[code][2]==year),
@@ -122,6 +127,10 @@ def compact(lines,site,packets):
     out=[]
     farm=[]
     for line in lines:
+        if line.startswith('畫圖 ') and any(h.endswith(' '+line[3:]) for h in head):
+            continue
+        if line.startswith('完整包 '):line='包 '+line[4:]
+        if line.startswith('畫圖 '):line='圖 '+line[3:]
         if line.startswith('FARM'):
             farm.append(line)
             key,title=line.split('｜')[0].split(' ',1)

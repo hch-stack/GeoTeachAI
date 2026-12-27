@@ -67,3 +67,15 @@ class MultiSource(unittest.TestCase):
         self.assertIn('基隆 25.133314 26.7 22.8 356.6 327.8 349.8 3589.7',entry)
         self.assertIn('高屏溪/171/3256.85',entry)
         self.assertIn('id="multi"',Path('handoff.html').read_text())
+
+    def test_short_reader(self):
+        text=Path('ready.txt').read_text()
+        first=text.encode()[:4096].decode('utf8','ignore')
+        self.assertIn('/Taiwan_precp.html',first)
+        rice=read('api/ready/FARMRICEC.json')
+        url=next(r['url'] for r in rice['routes'] if r['params']['metric']=='稻穀總產量')
+        self.assertIn(url,first)
+        self.assertEqual(1,text.count(url))
+        values=[(n[3:],kg) for n,_,_,kg in read('api/FARMRICET.json') if n.startswith('花蓮縣')]
+        self.assertIn(' '.join(n+kg for n,kg in values),first)
+        self.assertEqual(sum(int(kg) for _,kg in values),int(next(row[3] for row in rice['rows'] if row[0]=='花蓮縣')))
