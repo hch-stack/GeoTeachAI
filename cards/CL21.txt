@@ -1,6 +1,7 @@
 CL21 美國｜西岸夏乾與東岸濕熱
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-118.24&latitude=34.05&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-79.93&latitude=32.78&format=JSON
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL21.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL21.csv
 25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。

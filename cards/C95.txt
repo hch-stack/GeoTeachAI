@@ -1,5 +1,6 @@
 C95 北美與歐洲｜航空客運量
 https://data.worldbank.org/indicator/IS.AIR.PSGR
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C95.json
 2023 年｜美國、英國、法國 · 人次
 https://hch-stack.github.io/GeoTeachAI/samples/C95.csv
 只比較所列三地，不代表整個區域。依在當地註冊的航空公司計，非機場旅客總量

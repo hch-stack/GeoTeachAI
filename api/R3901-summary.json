@@ -1,0 +1,41 @@
+{
+  "card": "R3901",
+  "year": 2022,
+  "source": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D",
+  "credit": "IBGE · Censo Demográfico 2022 · SIDRA 4714 / 93 · GeoTeachAI 彙整",
+  "fields": [
+    "聯邦單位代碼首位",
+    "單位數",
+    "常住人口小計（人）"
+  ],
+  "rows": [
+    [
+      "1",
+      7,
+      17354884
+    ],
+    [
+      "2",
+      9,
+      54658515
+    ],
+    [
+      "3",
+      4,
+      84840113
+    ],
+    [
+      "4",
+      3,
+      29937706
+    ],
+    [
+      "5",
+      4,
+      16289538
+    ]
+  ],
+  "limit": "已核對版本的五組小計，含聯邦區。可加總複核，不能冒稱已讀取 27 筆原始資料或從小計推算州排名。州排名排除聯邦區 53。",
+  "python_chart": "https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar",
+  "preview": "https://hch-stack.github.io/GeoTeachAI/R3901.svg"
+}

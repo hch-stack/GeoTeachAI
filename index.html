@@ -31,7 +31,7 @@
 <details id="paste"><summary>或貼上資料，試用範例</summary><textarea id="rows" aria-label="自備 CSV"></textarea><button id="read">辨識欄位</button></details>
 <label>圖表類型<select id="type"></select></label><label id="level" hidden>地圖範圍<select id="scale"><option value="world">世界經濟體（ISO 三碼）</option><option value="county">臺灣縣市（完整名稱）</option><option value="town">臺灣鄉鎮市區（含縣市）</option></select></label><div id="fields" class="choice"></div>
 <label>資料來源與期間<input id="author" maxlength="42"></label><small id="explain"></small></div>
-<div id="fallback" hidden><label>若巴西官方網站連線失敗，可選取另存的 <a href="https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D" target="_blank" rel="noopener">IBGE JSON</a><input type="file" id="br" accept=".json"></label></div>
+<div id="fallback" hidden><label>若巴西官方網站連線失敗，可選取另存的 <a href="https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D" target="_blank" rel="noopener">IBGE JSON</a><input type="file" id="br" accept=".json"></label><p>沒有檔案？可<a href="R3901.svg">查看已核對版本的前五州圖</a>或<a href="api/R3901-summary.json">複核五組小計</a>。這兩份是既有成果，未即時更新。</p></div>
 <div class="actions"><button id="go">用 Python 製圖</button><button id="share" class="alt">複製製圖連結</button><a id="details">查看來源與資料</a></div>
 <div role="status" id="notice" class="box">正在準備…</div>
 <div class="plot"><img class="result" id="output" hidden alt="製圖結果"></div>

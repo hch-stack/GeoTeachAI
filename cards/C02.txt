@@ -1,5 +1,6 @@
 C02 65 歲以上人口占比
 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C02.json
 2022 年，217 個經濟體 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C02.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。按世界銀行經濟體分類排除彙總、無代碼及空值。各表涵蓋範圍不同，缺值不得補零。核對指標 SP.POP.65UP.TO.ZS。

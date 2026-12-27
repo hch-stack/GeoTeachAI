@@ -1,5 +1,6 @@
 C70 東南亞｜商品服務出口占GDP
 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C70.json
 2024 年｜新加坡、泰國、馬來西亞 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C70.csv
 只比較所列三地，不代表整個區域。含服務，可能超過100%。排除區域合計和缺值。

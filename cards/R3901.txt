@@ -1,5 +1,8 @@
 R3901 巴西人口普查各聯邦單位
 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
+原站無法讀取時，可加總五組小計，註明未逐筆讀取。
+https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json
+既有 Python 圖，非本次執行 https://hch-stack.github.io/GeoTeachAI/R3901.svg
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 巴西｜2022 普查人口前五州 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

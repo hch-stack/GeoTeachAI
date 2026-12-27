@@ -3,6 +3,7 @@ https://data.gov.tw/api/v2/rest/dataset/8410
 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/F6DC3228-CA65-4F0C-A2B1-39D18D6D29DA/download
 https://data.gov.tw/license
 核對原檔 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/F6DC3228-CA65-4F0C-A2B1-39D18D6D29DA/download
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T36109.json
 2020 年底 · 人、平方公里、人／平方公里
 https://hch-stack.github.io/GeoTeachAI/samples/T36109.csv
 依戶政司原表密度，早期數字已取整。用 2025 年界線按同名地區示意，不含東沙與南沙無人口值列，跨年須查界線及面積變動。

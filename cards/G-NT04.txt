@@ -2,6 +2,7 @@ G-NT04 同一天，四處的空氣微粒一樣多嗎？
 https://data.gov.tw/dataset/132063
 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/G-NT04.json
 2024 · 微克／立方公尺
 https://hch-stack.github.io/GeoTeachAI/samples/G-NT04.csv
 僅保留臺中四站同日都有記錄的人工採樣日，非每日連續測量。總懸浮微粒不等於 PM2.5。

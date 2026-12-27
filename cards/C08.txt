@@ -1,5 +1,6 @@
 C08 12 月戶籍人口與 65 歲以上人數
 https://data.gov.tw/dataset/77132
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C08.json
 2025 年底 · 人
 https://hch-stack.github.io/GeoTeachAI/samples/C08.csv
 ODRP014 同月份各四頁彙整。占比用高齡人數除以總人口。2025 與 C01 同源，跨年須核行政區。 C08 與 C49 所列臺中市 29 區同年人數重疊，不得相加。 臺中列與 C49 重疊。

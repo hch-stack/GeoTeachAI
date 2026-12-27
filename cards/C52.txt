@@ -1,6 +1,7 @@
 C52 燃料進口占比
 https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C52.json
 2022 年，164 個經濟體 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C52.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。以商品進口為分母，不含服務。

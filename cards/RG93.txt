@@ -3,6 +3,7 @@ https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/RG93.json
 哈薩克、吉爾吉斯、塔吉克｜2010–2024，共同有值 15 年 · %、%
 https://hch-stack.github.io/GeoTeachAI/samples/RG93.csv
 全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。商品服務進口占GDP：含服務，可能超過100%。排除區域合計和缺值。

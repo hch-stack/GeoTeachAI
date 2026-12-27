@@ -1,6 +1,7 @@
 T3903 臺鐵車站位置
 https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee
 核對原檔 https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T3903.json
 原表未列觀測日 · 度
 https://hch-stack.github.io/GeoTeachAI/samples/T3903.csv
 臺鐵站點參考位置，非月臺、出入口或實際步行路程。站碼請保留前導零。

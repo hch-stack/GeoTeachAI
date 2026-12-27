@@ -3,6 +3,7 @@ https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=6f1c0
 https://data.gov.tw/api/v2/rest/dataset/90725
 https://data.gov.tw/license
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=6f1c0634-05f1-4d5e-abf7-129a1b0d9a24
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T3802.json
 2025 · 公頃
 https://hch-stack.github.io/GeoTeachAI/samples/T3802.csv
 都市計畫分區面積，不能當成現況土地使用或直接相加所有層級。

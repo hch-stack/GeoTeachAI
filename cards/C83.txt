@@ -1,5 +1,6 @@
 C83 南美洲南部｜穀物單位面積產量
 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C83.json
 2024 年｜阿根廷、智利、烏拉圭 · 公斤／公頃
 https://hch-stack.github.io/GeoTeachAI/samples/C83.csv
 只比較所列三地，不代表整個區域。穀物合計，不能代替稻米單產，極值須核對分母與原供稿

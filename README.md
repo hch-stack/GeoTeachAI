@@ -7,11 +7,17 @@
 
 **[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,409 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
 
+### 直接讀取數值
+
+[完整表格目錄](https://hch-stack.github.io/GeoTeachAI/api/tables.json) 收錄 373 份 CSV 快照。依標題與期間開啟 packet，檢查 fields、rows、count 和 source，再用 routes 選擇圖表。只看目錄無法查證原始數值。
+
+巴西 2022 年普查 R3901 須[另查 IBGE 原始資料](https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D)。若無法讀取，請加總[已核對版本的五組小計](https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json)並說明限制。可查看[既有 Python 長條圖](https://hch-stack.github.io/GeoTeachAI/R3901.svg)。不可宣稱已逐筆取得原始值或親自執行 Python。
+
 ### [交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)
 
-1. 按「人口老化」，或寫下問題並選一張地圖。核對地區、年份和筆數，再選學段。未選地圖時，提問不含數值。
-2. 按「複製給我的 AI」並貼到自己的 AI。已選地圖會附上數值，AI 無須連網就能讀表。文字太長可上傳「完整提問檔」。不要輸入學生個資。
-3. 比對 AI 回覆的筆數和第一筆資料。AI 無法執行 Python 時，開啟製圖連結或按「直接用瀏覽器畫這張圖」，連網等候地圖出現，再按「下載圖表 SVG」。
+1. 按「人口老化」，或從資料卡按「帶入這份表格，交給我的 AI」，寫下問題，選擇圖表。核對地區、年份和筆數，再選學段。未選任何資料時，提問不含數值。
+2. 按「複製給我的 AI」並貼到自己的 AI。已選資料會附上數值，AI 無須連網就能讀表。文字太長可上傳「完整提問檔」。不要輸入學生個資。
+3. 比對 AI 回覆的筆數和第一筆資料。AI 無法執行 Python 時，開啟製圖連結或按「直接用瀏覽器畫圖」，連網等候地圖出現，再按「下載圖表 SVG」。
 4. 外部程式可從[地圖目錄](https://hch-stack.github.io/GeoTeachAI/api/maps.json)選取 packet，讀取欄名、篩選後的數值及計算方式。界線另由 boundary 提供，格式為專用繪圖座標。詳見[取用說明](START.md)。
 
 ### 先選用途

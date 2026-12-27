@@ -1,5 +1,6 @@
 C101 西非｜零至十四歲人口占比
 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C101.json
 2024 年｜奈及利亞、迦納、塞內加爾 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C101.csv
 只比較所列三地，不代表整個區域。含14歲

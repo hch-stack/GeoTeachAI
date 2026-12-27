@@ -1,5 +1,6 @@
 C13 西亞｜都市人口占比
 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C13.json
 2022 年｜沙烏地阿拉伯、約旦、土耳其 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C13.csv
 只比較所列三地，不代表整個區域。SP.URB.TOTL.IN.ZS。排除無代碼、彙總及缺值，各表比較須取交集。都市定義依各地。

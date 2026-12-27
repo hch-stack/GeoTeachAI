@@ -1,6 +1,7 @@
 PH23 西亞兩河的方位
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
 核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH23.json
 圖資 5.0.0，比例尺 1:50,000,000 · 度
 https://hch-stack.github.io/GeoTeachAI/samples/PH23.csv
 一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。

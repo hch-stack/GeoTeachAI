@@ -17,3 +17,11 @@
 - packet 內 fields 對應 rows，count 是篩選後筆數，csv 是原表，可能包含其他年份或地區。先引用一列原值，按 rule 計算，列出未配對代碼 unmatched。source 是來源網址，未另行讀取時須註明。
 - 能執行 Python 且能取得界線才自行出圖。依目錄 usage 使用經審閱的 chart.py，boundary 是專用繪圖座標，不能當經緯度。無法取得界線或執行 Python，請直接回傳資料包內完整 route.url。老師開啟後會自動用 Python 製圖，看到地圖再按「下載圖表 SVG」。不能回傳臆測的製圖網址。
 - 讀不到網站時，請老師到 https://hch-stack.github.io/GeoTeachAI/handoff.html 選一張地圖後重新複製，或上傳含資料的提問檔。只有一般提問檔時不可假設含有數值。
+
+## 讀取完整表格與統計圖
+
+先讀 https://hch-stack.github.io/GeoTeachAI/api/tables.json 或從資料卡的「讀取完整資料包」進入。依 tables 的 title、topic、period 選 packet。fields 對應每列 rows，數字以原始字串保存，計算前核對單位、欄位、缺漏與 count，再轉為數字。保留 source、credit、terms 與 limit。sha256 對應原始 CSV 位元組。相同來源的不同切片不能互相當作獨立證據。
+
+完整表格和單一圖表的範圍可能不同。只使用 routes 中指標、範圍、年份、圖種皆吻合的 url。製圖用 Python，無法執行時明說並提供網址。讀不到網址請教師從資料卡按「帶入這份表格，交給我的 AI」，選好圖表後複製或下載完整提問檔。
+
+巴西 R3901 需另讀官方 API。若原站無法連線，可讀 https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json ，只加總五組小計並標明未查原始 27 筆。前五州須排除聯邦區，不能從小計排名。可引用既有 Python 圖，不能當作本次實際出圖。

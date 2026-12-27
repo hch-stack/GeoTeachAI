@@ -1,5 +1,6 @@
 EQ01 全球顯著地震｜震源深度與規模
 https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/EQ01.json
 2026-12-26 23:07 UTC 產生的近一個月顯著事件清單，限 mww · 度、公里、矩震級 mww
 https://hch-stack.github.io/GeoTeachAI/samples/EQ01.csv
 滾動清單會更新。顯著事件經篩選，不能估計地震頻率或災損，規模不代表當地震度。

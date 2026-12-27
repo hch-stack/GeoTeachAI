@@ -1,6 +1,7 @@
 C36 人均國民所得（Atlas 法）
 https://data.worldbank.org/indicator/NY.GNP.PCAP.CD
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C36.json
 2019 年，202 個經濟體 · 當年美元
 https://hch-stack.github.io/GeoTeachAI/samples/C36.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。NY.GNP.PCAP.CD。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C05 重疊，勿重計。

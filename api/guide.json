@@ -6,6 +6,8 @@
     "verified": "https://hch-stack.github.io/GeoTeachAI/api/verified.json",
     "wmts": "https://hch-stack.github.io/GeoTeachAI/api/wmts.json",
     "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
+    "tables": "https://hch-stack.github.io/GeoTeachAI/api/tables.json",
+    "brazil_summary": "https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json",
     "maps": "https://hch-stack.github.io/GeoTeachAI/api/maps.json",
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",
     "lessons": "https://hch-stack.github.io/GeoTeachAI/api/lessons.json",

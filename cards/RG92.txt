@@ -3,6 +3,7 @@ https://data.worldbank.org/indicator/AG.YLD.CREL.KG
 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/RG92.json
 哈薩克、吉爾吉斯、烏茲別克｜2010–2024，共同有值 15 年 · 公斤／公頃、公斤／公頃可耕地
 https://hch-stack.github.io/GeoTeachAI/samples/RG92.csv
 全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。肥料施用強度：分母是可耕地，非總土地，極值須核對分母與原供稿。

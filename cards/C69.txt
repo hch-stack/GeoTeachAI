@@ -1,6 +1,7 @@
 C69 國內生產毛額
 https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C69.json
 2011 年，214 個經濟體 · 當期美元
 https://hch-stack.github.io/GeoTeachAI/samples/C69.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。未校正物價匯率。排除區域合計和缺值。

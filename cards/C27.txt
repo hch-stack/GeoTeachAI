@@ -1,5 +1,6 @@
 C27 中美洲｜農林漁業附加價值占 GDP
 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C27.json
 2024 年｜瓜地馬拉、哥斯大黎加、巴拿馬 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C27.csv
 只比較所列三地，不代表整個區域。NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。跨年比較請核對相同地區和口徑。
