@@ -2,6 +2,7 @@ T3804 六都外籍勞工分類
 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=caf6730e-efc1-4ea1-9ab3-1bb91bc26f34
 https://data.gov.tw/api/v2/rest/dataset/84911
 https://data.gov.tw/license
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/T3804.json
 核對原檔 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=caf6730e-efc1-4ea1-9ab3-1bb91bc26f34
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T3804.json
 2023 年 11 月 · 人

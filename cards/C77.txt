@@ -1,5 +1,6 @@
 C77 稻作種植家數依面積級距
 https://data.gov.tw/dataset/72640
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C77.json
 核對原檔 https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232442/mp01090a109.xml
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C77.json
 2020 年 · 家

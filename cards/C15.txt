@@ -1,5 +1,6 @@
 C15 大洋洲｜農林漁業附加價值占 GDP
 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C15.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C15.json
 2022 年｜澳洲、紐西蘭、斐濟 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C15.csv

@@ -170,7 +170,9 @@ def group(k):
   for gid,pat in [('climate','颶風|雨量|颱風|氣溫|高溫|氣候|溫差|降雨'),('water','流量|流域|海平面|海峽|湖泊|海岸|水庫'),('land','土石流|地震|震央|火山|板塊'),('people','人口|扶養|死亡率|出生率|都市化|難民|普查'),('economy','貨運|航空|觀光|旅遊|匯率|美元|貿易|工業|所得|通膨|消費者物價'),('livelihood','穀物|肥料|發電|作物|能源|用電|農業|電力'),('ecology','植被|植物|動物|空氣品質|森林'),('maps','經緯|底圖|投影|位置|製圖'),('culture','歷史|宗教|文化|經卷|憲章|中世紀|戰爭|戰鬥')]:
    if re.search(pat,D[k]['title']):return gid
  return tags[k]
-for k,d in D.items():d['browse']=group(k)
+for k,d in D.items():
+ d['browse']=group(k)
+ if k in routes:d['ready']=site+'api/ready/'+k+'.json'
 dump('api/cards.json',D)
 for t in idx['topics']:
  key=P(t['file']).stem;t['browse_page']=site+'topics/'+key+'.html'
@@ -184,6 +186,9 @@ extra['tables']=site+'api/tables.json'
 extra['brazil_summary']=site+'api/R3901-summary.json'
 import map_packets
 map_packets.publish(D,S,R,site,dump)
+import ready
+ready.publish(D,R,groups,site,dump)
+extra['ready']=site+'api/ready.json'
 import discovery
 featured=discovery.publish(D,groups,site,dump)
 extra['crops']=site+'api/crops.json'
@@ -253,6 +258,9 @@ for k,i in D.items():
  body+='<p>'+link('../participate.html?id='+k,'這張資料有問題？回報更正')+'</p>'
  if k in reverse:body+='<details><summary>對應課綱學習內容</summary>'+''.join('<p>'+link('../curriculum.html#'+code,code+' '+content)+'</p>' for code,content in reverse[k])+'</details>'
  msg=[k+' '+title,*i['links']]
+ if links:
+  msg.append('Python 資料包 '+i['ready'])
+  body+='<section class="panel"><h2>貼給 AI 畫圖</h2><p>複製網址，貼上後說明想畫什麼。若 AI 讀不到，請下載後上傳。</p><span hidden id="readyURL">'+i['ready']+'</span><button data-copy="readyURL">複製資料包網址</button>　<a download href="../api/ready/'+k+'.json">'+('下載含界線資料包' if any(r['geo'] for r in links) else '下載統計資料包' if k in S else '下載連線指引（需另取數值）')+'</a></section>'
  if 'provider' in i:
   note=i['provider']+' · '+discovery.LABELS[i['kind']]+' · 入口抽查 '+i['checked']
   msg.extend([note,i['limit'],i['terms']])
@@ -342,13 +350,14 @@ home=P('home.part').read_text().replace('@@TOTAL@@',f'{len(D):,}').replace('@@SO
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg.insert(1,'Python 製圖優先讀 '+extra['ready'])
 msg.insert(1,'2025 臺灣作物含界線 '+extra['crops'])
 msg.insert(1,'臺灣農業與農情查詢 '+extra['agriculture'])
 msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)

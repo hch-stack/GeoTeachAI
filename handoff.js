@@ -68,10 +68,14 @@
     const stage = form.elements.stage.value
     el("personal").download = "GeoTeachAI-" + (stage === "不指定" ? "" : stage + "-") + "提問.txt"
     const base = 'https://hch-stack.github.io/GeoTeachAI/'
-    el('shortAsk').textContent = (packet ? '請讀取資料包，核對筆數後用 Python 製圖，不能執行時只回傳相符的 route.url 或 routes 中的網址 ' + base + pick.value : '請閱讀 GeoTeachAI 首頁與 AI 使用說明 ' + base) + '\n教學對象　' + stage + '\n' + topic
+    const readyURL = base + (packet ? 'api/ready/'+packet.card+'.json' : 'api/ready.json')
+    if (packet) el('readyFile').href = 'api/ready/'+packet.card+'.json'
+    el('shortAsk').textContent = '請讀取 '+readyURL+'，核對資料後實際執行 Python 製圖，附來源、年份及限制。不能執行時請提供相符的瀏覽器製圖網址。'
+      + (route ? '\n指定圖表 '+route.title+' '+route.url : '') + '\n教學對象　'+stage+'\n'+topic
     el('request').value = `請以繁體中文協助地理教學，簡單說明，只有影響答案時才追問。
 教學對象　${stage}
 教學問題　${topic}
+Python 製圖入口（需要界線時讀取完整資料包）　${readyURL}
 分析偏好　${el('approach').value}，也讓我提出其他方法。
 希望成果　${el('goal').value}
 

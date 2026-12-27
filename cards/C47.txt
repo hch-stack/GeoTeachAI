@@ -1,5 +1,6 @@
 C47 水庫、河川、所在地與功能
 https://data.gov.tw/dataset/32726
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C47.json
 核對原檔 https://opendata.wra.gov.tw/api/v2/708a43b0-24dc-40b7-9ed2-fca6a291e7ae?sort=_importdate%20asc&format=JSON
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C47.json
 2025 · 項

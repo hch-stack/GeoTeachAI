@@ -1,5 +1,6 @@
 C81 中非｜森林占土地面積
 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C81.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C81.json
 2024 年｜喀麥隆、加彭、剛果民主共和國 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C81.csv

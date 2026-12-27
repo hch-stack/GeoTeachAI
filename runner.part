@@ -1,0 +1,54 @@
+from pathlib import Path
+from urllib.request import urlopen
+import sys
+
+SITE='https://hch-stack.github.io/GeoTeachAI/'
+
+def load_packet(key,raw):
+    if key not in PACKETS or hashlib.sha256(raw).hexdigest()!=PACKETS[key]:
+        raise ValueError('版本不一致或檔案不完整，請重新取得同版本的資料包與程式。')
+    packet=json.loads(raw)
+    if packet['card']!=key or (packet['access']=='snapshot' and len(packet['rows'])!=packet['count']):
+        raise ValueError('資料與卡號或筆數不符。')
+    return packet
+
+def plot(packet,number):
+    if not 1<=number<=len(packet['routes']):
+        raise ValueError('圖號不在資料包內。')
+    route=packet['routes'][number-1]
+    if packet['access']=='live':
+        for source in packet['source']:
+            try:
+                with urlopen(source,timeout=18) as response:
+                    return json.loads(render(route,response.read().decode(),{}))
+            except (OSError,ValueError,AssertionError,KeyError,TypeError,IndexError):
+                continue
+        raise ValueError('未取得相符的 IBGE 普查資料，停止製圖。')
+    shapes=packet['boundaries'][route['geo']]['shapes'] if route['geo'] else {}
+    return json.loads(render(route,'',shapes,packet['rows']))
+
+def main(args):
+    if not __debug__ or len(args) not in (1,2) or args[0] not in PACKETS:
+        raise SystemExit('請用一般 Python 模式及有效卡號，例如 python geoteach.py C49 1')
+    key=args[0]
+    local=Path(key+'.json')
+    if local.is_file():
+        raw=local.read_bytes()
+    else:
+        with urlopen(SITE+'api/ready/'+key+'.json',timeout=30) as response:
+            raw=response.read()
+    packet=load_packet(key,raw)
+    print(packet['period'],packet['unit'],packet['credit'],packet['limit'],packet['terms'],*packet['source'],sep='\n')
+    if len(args)==1:
+        for r in packet['routes']:
+            print(r['number'],r['title'],r['params']['chart'],r['url'])
+        return
+    number=int(args[1])
+    drawing,note,*optional_table=plot(packet,number)
+    route=packet['routes'][number-1]
+    out=Path(f'{key}-{number}.svg')
+    out.write_text(drawing,encoding='utf-8')
+    print(route['analysis'],route.get('rule',''),note,route['url'],out,sep='\n')
+
+if __name__=='__main__':
+    main(sys.argv[1:])

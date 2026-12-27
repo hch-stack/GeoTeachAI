@@ -1,5 +1,6 @@
 A3701 臺北附近格點30年高溫與強降水日數
 https://archive-api.open-meteo.com/v1/archive?latitude=25.04&longitude=121.51&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_max,precipitation_sum&models=era5&timezone=GMT&elevation=nan
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/A3701.json
 核對原檔 https://archive-api.open-meteo.com/v1/archive?latitude=25.04&longitude=121.51&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_max,precipitation_sum&models=era5&timezone=GMT&elevation=nan
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/A3701.json
 1991 至 2020 · 日

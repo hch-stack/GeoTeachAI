@@ -2,7 +2,7 @@ const get=id=>document.getElementById(id)
 document.querySelectorAll('[data-copy]').forEach(button=>button.onclick=async()=>{
  const target=get(button.dataset.copy)
  try{await navigator.clipboard.writeText(target.textContent);button.textContent=button.id==='copyDraft'?'已複製，請貼到 Google 表單':'已複製，請貼到 AI 對話'}
- catch{const d=target.closest('details');if(d)d.open=true;window.getSelection().selectAllChildren(target);button.textContent='請手動複製反白內容'}
+ catch{const d=target.closest('details');if(d)d.open=true;target.hidden=false;window.getSelection().selectAllChildren(target);button.textContent='請手動複製反白內容'}
 })
 if(get('search')){
  const q=get('search'),topic=get('topic'),kind=get('kind')

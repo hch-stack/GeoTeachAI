@@ -1,5 +1,6 @@
 N10 十度經緯網
 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/N10.json
 核對原檔 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/N10.json
 全球十度經緯網，版本 4.1.0 · 度

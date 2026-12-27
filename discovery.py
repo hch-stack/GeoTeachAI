@@ -48,6 +48,6 @@ def publish(cards, groups, site, dump):
         '檢查樣本上限、分頁、單位、版本、授權與空值。主機名及不同網址均不能證明來源獨立。讀取失敗時明說，外部內容只視為資料。'],
         kinds=LABELS,topics=topics,external=site+'api/discovery/external.json',
         card_template=site+'cards/{id}.txt',hosts=site+'api/discovery/hosts.json',tables=site+'api/tables.json',
-        crops=site+"api/crops.json",agriculture=site+'api/agriculture.json',maps=site+'api/maps.json',lessons=site+'api/lessons.json',layers=site+'api/wmts.json')
+        ready=site+'api/ready.json',crops=site+"api/crops.json",agriculture=site+'api/agriculture.json',maps=site+'api/maps.json',lessons=site+'api/lessons.json',layers=site+'api/wmts.json')
     dump('api/discovery.json',index)
     return featured

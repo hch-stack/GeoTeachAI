@@ -1,5 +1,6 @@
 D111 小學規定修業年數
 https://data.worldbank.org/indicator/SE.PRM.DURS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/D111.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/D111.json
 2022 年，210 個經濟體 · 年

@@ -1,6 +1,7 @@
 CL37 非洲之角｜內陸高地與紅海一側
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=38.76&latitude=9.03&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=43.15&latitude=11.59&format=JSON
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL37.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL37.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL37.csv

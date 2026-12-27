@@ -1,6 +1,7 @@
 CL49 中亞｜山前城市
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.6&latitude=42.87&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=68.78&latitude=38.56&format=JSON
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL49.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL49.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL49.csv

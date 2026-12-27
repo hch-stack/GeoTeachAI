@@ -1,5 +1,6 @@
 C53 南美洲｜永久作物用地占比
 https://data.worldbank.org/indicator/AG.LND.CROP.ZS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C53.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C53.json
 2022 年｜巴西、哥倫比亞、厄瓜多 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C53.csv

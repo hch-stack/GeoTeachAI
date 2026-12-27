@@ -1,5 +1,6 @@
 C04 南亞｜人口密度
 https://data.worldbank.org/indicator/EN.POP.DNST
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C04.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C04.json
 2022 年｜印度、孟加拉、巴基斯坦 · 人／平方公里陸地
 https://hch-stack.github.io/GeoTeachAI/samples/C04.csv

@@ -1,5 +1,6 @@
 C21 水庫三類用水結構
 https://data.gov.tw/dataset/32728
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C21.json
 核對原檔 https://opendata.wra.gov.tw/api/v2/43f3501e-c152-4774-ae8c-e2aa9efc1ad0?sort=_importdate%20asc&format=JSON
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C21.json
 2025 · %
