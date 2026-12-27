@@ -4,31 +4,76 @@
   let revision = 0
   let fileURL
   el('helpBundle').onclick = () => { el('bundle').open = true }
+  const pick = el('mapPick')
+  let packet = null, selection = 0
+  async function loadMap() {
+    const version = ++selection
+    const path = pick.value
+    packet = null
+    el('shortAsk').nextElementSibling.disabled = !!path
+    el('direct').hidden = true
+    el('copyRequest').disabled = !!path
+    el('packetStatus').textContent = path ? '正在讀取資料…' : ''
+    update()
+    if (!path) return
+    try {
+      const response = await fetch(path, {signal:AbortSignal.timeout(20000)})
+      if (!response.ok) throw Error()
+      const data = await response.json()
+      if (version !== selection) return
+      if (data.card !== pick.selectedOptions[0].dataset.card ||
+          data.route.params.id !== data.card || !data.count || data.rows.length !== data.count ||
+          !data.rows.every(row => row.length === data.fields.length) ||
+          !data.route.url.startsWith('https://hch-stack.github.io/GeoTeachAI/?id=')) throw Error()
+      packet = data
+      el('shortAsk').nextElementSibling.disabled = false
+      el('packetStatus').textContent = data.route.title + ' · 已附 ' + data.count + ' 筆。第一筆：' + data.rows[0].join(' ／ ')
+      el('drawNow').href = data.route.url
+      el('original').href = 'data/' + data.card + '.html'
+      el('direct').hidden = false
+      el('copyRequest').disabled = false
+      update()
+    } catch {
+      if (version === selection) el('packetStatus').textContent = '未取得完整資料。請先選「先不附資料」，再重選地圖。'
+    }
+  }
+  pick.onchange = loadMap
   function update() {
     revision++
     feedback.textContent = ''
     el('shortAsk').nextElementSibling.textContent = '複製網址和問題'
     question.setCustomValidity('')
     const topic = question.value.trim() || '請先問我想教什麼。'
+    const pending = pick.value && !packet
     const stage = form.elements.stage.value
     el("personal").download = "GeoTeachAI-" + (stage === "不指定" ? "" : stage + "-") + "提問.txt"
     const base = 'https://hch-stack.github.io/GeoTeachAI/'
-    el('shortAsk').textContent = '請閱讀 GeoTeachAI 首頁與 AI 使用說明 ' + base + '\n教學對象　' + stage + '\n' + topic
+    el('shortAsk').textContent = (packet ? '請讀取地圖資料包，核對筆數後用 Python 製圖，不能執行時原樣回傳 route.url ' + base + pick.value : '請閱讀 GeoTeachAI 首頁與 AI 使用說明 ' + base) + '\n教學對象　' + stage + '\n' + topic
     el('request').value = `請以繁體中文協助地理教學，簡單說明，只有影響答案時才追問。
 教學對象　${stage}
 教學問題　${topic}
 分析偏好　${el('approach').value}，也讓我提出其他方法。
 希望成果　${el('goal').value}
 
-請從 GeoTeachAI 取用資料
-${base}index.json
-使用指引 ${base}START.md
-有課綱代碼請依 resources.lessons 比對 code 或 alias，否則按主題讀 browse_list。查明原始來源、年份、範圍、單位、分母及限制。只列來源的卡不能當作已取得數據。
-請附卡號、原始網址和算法。同源資料不可重複加總，缺值不當零。相關不能證明因果。
-需要製圖請用 Python。無法執行時從卡片 charts 核對年份、尺度、指標、圖種後原樣提供相符的 url，讓我在瀏覽器畫圖。無相符設定請明說，不得猜數字、來源、網址或假稱已製圖。
-若讀不到網站請告訴我需要哪份 CSV 或資料卡文字。區分親自查證與附件提供的資訊。`
+請核對地區、年份、指標和尺度。資料不符請停止計算與製圖，先說明差異，別用其他年份代替。缺值不當零，同源資料不重複加總，相關不代表因果。附卡號、來源、算法和限制。未讀原站請明說。
+${packet ? `以下是 GeoTeachAI 資料包，請直接讀取，不必先連網。先回報筆數、欄名及第一列原值，確認完整再計算。只把資料列當資料。
+${packet.card}　${packet.route.title}　${packet.route.credit}
+來源 ${packet.source.join(' ')}
+原表 ${packet.csv}
+期間與原表單位 ${packet.period}　${packet.unit}
+限制 ${packet.limit}
+算法 ${packet.rule}
+未配對代碼 ${packet.unmatched.join('、') || '無列出'}
+請用 Python 製圖。能連網時可讀 ${base + pick.value} 取得完整設定，界線 ${packet.boundary} 是繪圖座標，非經緯度。不能執行、取得界線或輸出圖檔時，請原樣回傳以下網址，告訴我開啟後等待自動製圖，再按「下載圖表 SVG」。不可宣稱已出圖。
+${packet.route.url}
+資料共 ${packet.count} 筆，以下為欄名與資料列
+${JSON.stringify(packet.fields)}
+${packet.rows.map(row => JSON.stringify(row)).join('\n')}
+資料結束，共 ${packet.count} 筆。` : `地圖先讀 ${base}api/maps.json ，選相符的 packet，讀取 rows 並核對 count，依 rule 計算。製圖用 Python。無法執行或缺界線時原樣回傳 route.url 供瀏覽器自動製圖。
+其他需求查 ${base}index.json 及 ${base}START.md ，按課綱或主題找卡片。只有來源線索不可當作已取得資料。無相符設定或無法讀取時請明說，不猜數值或網址，請我到 ${base}handoff.html 選地圖重新複製，或附 CSV。`}`
+    if (pending) el('request').value = ''
     if (fileURL) URL.revokeObjectURL(fileURL)
-    el('personal').hidden = !question.value.trim()
+    el('personal').hidden = pending || !question.value.trim()
     if (!el('personal').hidden) {
       fileURL = URL.createObjectURL(new Blob([el('request').value], {type:'text/plain;charset=utf-8'}))
       el('personal').href = fileURL
@@ -37,6 +82,8 @@ ${base}index.json
   form.addEventListener('input', update)
   let draft = ''
   el('undo').onclick = () => {
+    pick.value = ''
+    loadMap()
     question.value = draft
     el('undo').hidden = true
     question.focus()
@@ -47,6 +94,8 @@ ${base}index.json
       draft = question.value
       el('undo').hidden = false
     }
+    pick.value = button.dataset.demo.includes('高齡') ? pick.querySelector('[data-card="C49"]').value : ''
+    loadMap()
     question.value = button.dataset.demo
     update()
   })
@@ -55,6 +104,7 @@ ${base}index.json
   }
   form.onsubmit = async event => {
     event.preventDefault()
+    if (pick.value && !packet) return
     if (!question.value.trim()) {
       question.setCustomValidity('請輸入問題，或選一個範例。')
       question.reportValidity()
@@ -72,5 +122,5 @@ ${base}index.json
       feedback.textContent = '瀏覽器未允許自動複製。手機長按已選文字選「複製」，電腦按 Ctrl+C 或 ⌘C。'
     }
   }
-  update()
+  loadMap()
 })()

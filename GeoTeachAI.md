@@ -10,3 +10,10 @@
 6. 回覆附卡號、原始來源、資料期間、算法和限制，分清已查證、附件提供與無法確認的部分。無法讀網頁時請教師附資料卡文字或 CSV，只有此說明檔時不可猜測數字、來源或連結。若附件足夠就據以計算，註明未連外查證。
 
 臺中市高齡人口範例限定 C49，2025 年底，29 區。靜態地圖及比率排序 https://hch-stack.github.io/GeoTeachAI/C49.svg 。同色不代表比例相等，請用 CSV 核算，不能推估其他年份。
+
+## 要畫地圖時優先走這條路
+
+- 已貼資料就先核對題目與資料包的年份、地區、指標、欄名及筆數。只拿到網址時，先讀 https://hch-stack.github.io/GeoTeachAI/api/maps.json ，選 maps 內相符的 packet 並讀取。沒有符合的地圖才回總目錄。缺資料不補零，不能用其他年份代替。
+- packet 內 fields 對應 rows，count 是篩選後筆數，csv 是原表，可能包含其他年份或地區。先引用一列原值，按 rule 計算，列出未配對代碼 unmatched。source 是來源網址，未另行讀取時須註明。
+- 能執行 Python 且能取得界線才自行出圖。依目錄 usage 使用經審閱的 chart.py，boundary 是專用繪圖座標，不能當經緯度。無法取得界線或執行 Python，請直接回傳資料包內完整 route.url。老師開啟後會自動用 Python 製圖，看到地圖再按「下載圖表 SVG」。不能回傳臆測的製圖網址。
+- 讀不到網站時，請老師到 https://hch-stack.github.io/GeoTeachAI/handoff.html 選一張地圖後重新複製，或上傳含資料的提問檔。只有一般提問檔時不可假設含有數值。

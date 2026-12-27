@@ -170,6 +170,9 @@ for t in idx['topics']:
  items=[d for k,d in D.items() if group(k)==key];t['browse_count']=len(items)
  dump('api/topic-'+key+'.json',items)
 extra={key:site+'api/'+key+'.json' for key in ['evidence','regions','comparison','verified','wmts','options']}
+import map_packets
+map_packets.publish(D,S,R,site,dump)
+extra['maps']=site+'api/maps.json'
 extra['start']=site+'START.md'
 extra['lessons']=site+'api/lessons.json'
 extra['curriculum']=site+'api/curriculum.json'
@@ -264,15 +267,24 @@ for k,i in D.items():
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
 page('participate.html','推薦資料與回報錯誤',P('participate.part').read_text())
 levels=''.join('<label><input type="radio" name="stage" value="'+level+'"'+(' checked' if level=='不指定' else '')+'>'+level+'</label>' for level in ['國小','國中','高中','不指定'])
-page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@LEVELS@@',levels))
+options=''
+maps=json.loads(P('api/maps.json').read_text())['maps']
+for region,label in [('districts','臺中市'),('county','臺灣縣市'),('town','臺灣鄉鎮市區'),('world','世界')]:
+ options+='<optgroup label="'+label+'">'
+ for m in maps:
+  if m['geo']==region:
+   options+=f'<option data-card="{m["id"]}" value="{esc(m["packet"].removeprefix(site))}">{m["id"]} · {esc(m["title"])}</option>'
+ options+='</optgroup>'
+page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
 for extension in ['md','txt']:
  P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
 home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 373 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
