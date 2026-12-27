@@ -33,3 +33,17 @@ class Check(HTMLParser):
   assert p.Path(u.path[12:] or 'index.html').exists(),u
 for file in [*p.Path('data').glob('*.html'),*p.Path('topics').glob('*.html'),*map(p.Path,['index.html','ai.html','charts.html','directory.html','compare.html','atlas.html','quick.html'])]:
  Check().feed(file.read_text())
+
+# Exercise all permissible RG periods, including gaps and the full original range.
+import itertools
+n=0
+for entry in read('api/charts'):
+ k=entry['params']['id']
+ if not k.startswith('RG'):continue
+ years=entry['meta']['years']
+ for a,b in itertools.combinations(years,2):
+  test=dict(entry,params={**entry['params'],'from':a,'to':b})
+  s,note,table=json.loads(chart.render(test,None,{},read('api/'+k)))
+  assert [r[0] for r in table]==[y for y in years if a<=y<=b] and et.fromstring(s).tag.endswith('svg')
+  n+=1
+print('PASS periods',n)
