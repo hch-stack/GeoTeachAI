@@ -1,5 +1,6 @@
 C76 農牧業八大類作物種植家數｜各縣市稻作、蔬菜、果樹種植家數及總家數，未分銷售收入
 https://data.gov.tw/dataset/72639
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C76.json
 核對原檔 https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232442/mp01089a109.xml
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C76.json
 2020 年 · 家

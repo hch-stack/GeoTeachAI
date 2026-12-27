@@ -1,5 +1,6 @@
 PH18 湖泊的同名圖形查核
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH18.json
 核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH18.json
 圖資 5.0.0，比例尺 1:50,000,000 · 度

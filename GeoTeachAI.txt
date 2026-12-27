@@ -1,5 +1,9 @@
 # GeoTeachAI 地理教學助手
 
+[AI 製圖入口](https://hch-stack.github.io/GeoTeachAI/api/ready.json) · [永久資料規範](https://github.com/hch-stack/GeoTeachAI/blob/main/AI-READY.md) · [Python 程式](https://hch-stack.github.io/GeoTeachAI/geoteach.py)
+
+先讀入口的 topics，再選相符的 packet。查核年期與單位，依 routes 的 number 用 Python 出圖。無法執行時原樣提供對應的 url。
+
 [2025 臺灣八種作物地圖](https://hch-stack.github.io/GeoTeachAI/crops.html) · [含界線資料包目錄](https://hch-stack.github.io/GeoTeachAI/api/crops.json) · [報表差異](https://hch-stack.github.io/GeoTeachAI/api/crop-audit.json)
 
 [臺灣農業資料](https://hch-stack.github.io/GeoTeachAI/agriculture.html) · [農情查詢 AI 目錄](https://hch-stack.github.io/GeoTeachAI/api/agriculture.json)

@@ -1,7 +1,7 @@
 <div id="handoff" class="narrow">
 <div class="kicker">GeoTeachAI　／　教師工具</div>
 <h1>交給我的 AI</h1>
-<p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
+<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/api/ready.json</span></p><p>貼到 AI 後，說明地區、年份與想畫的圖。AI 讀不到時，請選下方資料包下載再上傳。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
 <form class="panel" id="prepare">
 <label for="question">1　你想探討什麼？</label>
 <textarea id="question" rows="3" required maxlength="1500" placeholder="例如：臺中市哪一區的高齡人口比例最高？"></textarea>
@@ -11,13 +11,14 @@
 <select id="mapPick"><option value="">先不附資料，讓 AI 找來源</option>@@MAPS@@</select>
 <small>免費版 AI 讀不到網址也能用。清單前段是地圖，後段是完整表格。選好後會附上實際數值。也可以從<a href="directory.html?kind=csv">資料目錄</a>搜尋後帶入表格。請核對年份與地區。</small>
 <div hidden id="chartChoice"><label for="tableRoute">需要畫圖嗎？請核對年份和指標</label><select id="tableRoute"></select></div><p role="status" id="packetStatus"></p>
-<div id="direct" hidden><a class="btn" id="drawNow" target="_blank" rel="noopener">直接用瀏覽器畫圖 ↗</a>　<a id="original">核對資料卡</a></div>
+<div id="direct" hidden><a class="btn" id="drawNow" target="_blank" rel="noopener">直接用瀏覽器畫圖 ↗</a>　<a id="readyFile" download>下載給 AI 的資料包</a>　<a id="original">核對資料卡</a></div>
 <fieldset><legend>2　教學對象</legend><div class="actions">@@LEVELS@@</div></fieldset>
 <details><summary>更多設定</summary>
 <label for="approach">分析方式</label><select id="approach"><option>請推薦合適的方法，讓我選擇</option><option>請比較不同方法的結果和限制</option><option>依照我在問題中指定的方法，先確認是否適用</option></select>
 <label for="goal">希望得到的成果</label><select id="goal"><option>依需求建議成果</option><option>地圖與讀圖提示</option><option>統計圖表與算法</option><option>資料來源與下載方式</option></select>
 </details>
 <button type="submit" id="copyRequest">3　複製給我的 AI</button>
+<details><summary>只想貼網址和問題</summary><p>適合能讀網站的 AI。複製下方短版，貼到對話中。</p><pre id="shortAsk"></pre><button type="button" data-copy="shortAsk">複製網址和問題</button></details>
 <p id="feedback" role="status"></p>
 <p><a id="personal" download="GeoTeachAI-提問.txt" hidden>下載完整提問檔</a>　<a href="#bundle" id="helpBundle">查看啟動包與下載方式</a></p>
 <details id="preview"><summary>查看或手動複製提問</summary><textarea id="request" rows="10" readonly aria-label="完整提問"></textarea></details>
@@ -28,7 +29,7 @@
 <p><small>Muse 按鈕會開啟 Meta AI，實際可用模型依帳號與地區而定。</small></p><p>手機請長按輸入框選「貼上」。文字太長時，改上傳上方的「完整提問檔」。</p><p><strong>先核對</strong>　請看 AI 回覆的年份、筆數和第一筆數值是否符合資料卡。只有來源名稱，還不能當作已取得資料。</p><p><strong>再下載</strong>　AI 沒有出圖時，開啟它提供的製圖連結，或點上方「直接用瀏覽器畫圖」。保持連網，等待 Python 自動完成，看到地圖後按「下載圖表 SVG」。若載入失敗，請檢查網路再按「用 Python 製圖」。</p></section>
 <section class="panel">
 <h2>其他使用方式</h2>
-<details><summary>只想貼網址和問題</summary><p>適合能讀網站的 AI。複製下方短版，貼到對話中。</p><pre id="shortAsk"></pre><button data-copy="shortAsk">複製網址和問題</button></details>
+
 <details id="bundle"><summary>AI 讀不到網站？下載啟動包</summary>
 <p>請附上學段、地區、年份與問題，或用上方含學段的提問檔。把 <a href="GeoTeachAI.md" download>GeoTeachAI.md 啟動包</a> 和問題一起交給 AI。若不接受 .md，改用 <a download href="GeoTeachAI.txt">純文字版</a>。</p>
 <p>啟動包只有使用說明。上方選好表格後再下載「完整提問檔」，就會包含數值。無法連網時，請從<a href="directory.html?kind=csv">有表格的資料卡</a>下載 CSV 一起上傳。若不能上傳，請按卡片的「複製給 AI」，並補上需要的數值。</p>

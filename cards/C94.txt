@@ -1,5 +1,6 @@
 C94 貨櫃港口運量
 https://data.worldbank.org/indicator/IS.SHP.GOOD.TU
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C94.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C94.json
 2015 年，166 個經濟體 · TEU

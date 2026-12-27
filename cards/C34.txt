@@ -1,5 +1,6 @@
 C34 太平洋島國｜總人口
 https://data.worldbank.org/indicator/SP.POP.TOTL
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C34.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C34.json
 2024 年｜斐濟、東加、萬那杜 · 人
 https://hch-stack.github.io/GeoTeachAI/samples/C34.csv

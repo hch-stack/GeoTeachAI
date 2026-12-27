@@ -1,6 +1,7 @@
 RG35 美國｜服務業與製造業長期占比
 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG35.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 折線與散布圖可在原網址加 &from=起年&to=迄年，限 meta.years 內兩個遞增年份。
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/RG35.json

@@ -1,5 +1,6 @@
 PH04 瀑布與赤道距離
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH04.json
 核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH04.json
 圖資 5.0.0，比例尺 1:50,000,000 · 度

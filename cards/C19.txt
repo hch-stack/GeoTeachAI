@@ -1,5 +1,6 @@
 C19 東非｜可使用電力人口比例
 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C19.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C19.json
 2022 年｜肯亞、衣索比亞、坦尚尼亞 · %
 https://hch-stack.github.io/GeoTeachAI/samples/C19.csv

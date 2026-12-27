@@ -1,5 +1,6 @@
 PH09 東非高山與赤道
 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH09.json
 核對原檔 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/PH09.json
 圖資 5.0.0，比例尺 1:10,000,000 · 度、公尺

@@ -1,5 +1,6 @@
 C105 使用網際網路人口占比
 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C105.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C105.json
 2011 年，204 個經濟體 · %

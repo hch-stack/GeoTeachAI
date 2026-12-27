@@ -1,6 +1,7 @@
 CL55 澳洲｜西南與東南
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=144.96&latitude=-37.81&format=JSON
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL55.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL55.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL55.csv

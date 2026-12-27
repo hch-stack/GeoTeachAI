@@ -1,6 +1,7 @@
 CL34 跨洋｜南北半球的信風帶
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-157.86&latitude=21.31&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=166.46&latitude=-22.28&format=JSON
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL34.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL34.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL34.csv

@@ -1,5 +1,6 @@
 C88 礦石與金屬占商品出口
 https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C88.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C88.json
 2017 年，176 個經濟體 · %

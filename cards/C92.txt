@@ -1,5 +1,6 @@
 C92 人均用電量
 https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C92.json
 逐值比對 World Bank WDI · 2026-12-16 · https://hch-stack.github.io/GeoTeachAI/api/verified.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C92.json
 2014 年，150 個經濟體 · 度／人

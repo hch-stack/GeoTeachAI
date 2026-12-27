@@ -1,6 +1,7 @@
 G-GE5106 去除季節變化後的濃度
 https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
 https://gml.noaa.gov/ccgg/trends/
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/G-GE5106.json
 核對原檔 https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/G-GE5106.json
 1991 至 2025 · ppm

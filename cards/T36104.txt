@@ -2,6 +2,7 @@ T36104 臺灣368鄉鎮市區｜年末人口、面積及密度
 https://data.gov.tw/api/v2/rest/dataset/8410
 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/EC708E79-7160-4148-AB36-C055F4D55CC5/download
 https://data.gov.tw/license
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/T36104.json
 核對原檔 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/EC708E79-7160-4148-AB36-C055F4D55CC5/download
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T36104.json
 2015 年底 · 人、平方公里、人／平方公里

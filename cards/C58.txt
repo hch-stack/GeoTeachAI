@@ -1,5 +1,6 @@
 C58 歷年13處國家風景區全區遊客人次推估表
 https://data.gov.tw/dataset/8590
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C58.json
 核對原檔 https://media.taiwan.net.tw/od/01_PRD/%E6%AD%B7%E5%B9%B413%E8%99%95%E5%9C%8B%E5%AE%B6%E9%A2%A8%E6%99%AF%E5%8D%80%E5%85%A8%E5%8D%80%E9%81%8A%E5%AE%A2%E4%BA%BA%E6%AC%A1%E6%8E%A8%E4%BC%B0%E8%A1%A8.csv
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C58.json
 2025 · 人次

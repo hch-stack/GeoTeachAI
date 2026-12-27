@@ -1,5 +1,6 @@
 C57 臺灣地區國際商港貨櫃裝卸量
 https://data.gov.tw/dataset/8368
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C57.json
 核對原檔 https://www.twport.com.tw/fapi/opendata?id=13878
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C57.json
 2025 年 12 月 · TEU

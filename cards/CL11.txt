@@ -1,6 +1,7 @@
 CL11 北非｜海岸與撒哈拉
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=29.92&latitude=31.2&format=JSON
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.9&latitude=24.09&format=JSON
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL11.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/CL11.json
 2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度
 https://hch-stack.github.io/GeoTeachAI/samples/CL11.csv

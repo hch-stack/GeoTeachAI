@@ -49,14 +49,14 @@ def publish(cards, tables, routes, site, dump):
         slug = key+'-'+sha256(route['url'].encode()).hexdigest()[:10]
         path = folder/(slug+'.json')
         catalog.append(dict(id=key,title=route['title'],geo=geo,kind=params['chart'],packet=site+str(path)))
-        packet = dict(card=key,source=card['links'],csv=card['csv'],period=card['period'],
+        packet = dict(ready=card['ready'],card=key,source=card['links'],csv=card['csv'],period=card['period'],
                       unit=card['unit'],limit=card['limit'],terms=card['terms'],rule=rule,
                       boundary=site+boundary,unmatched=unmatched,route=route,
                       count=len(rows),fields=card['fields'],rows=rows)
         dump(path,packet)
     assert len(catalog)==len({m['packet'] for m in catalog})
     dump('api/maps.json',dict(
-        guide='按地區、指標、年與圖種選 packet。讀取後核對 fields、count 與 rows。灰色不代表零，勿虛構未配對地區。無法執行 Python 就原樣提供 route.url。',
+        ready=site+'api/ready.json',guide='按地區、指標、年與圖種選 packet。讀取後核對 fields、count 與 rows。灰色不代表零，勿虛構未配對地區。無法執行 Python 就原樣提供 route.url。',
         python=site+'chart.py',
         usage='Python 標準函式庫。先審閱 chart.py，再以 json.loads(chart.render(packet["route"], "", boundary_json, packet["rows"])) 取得 [SVG, 說明, 表格]。boundary_json 為 boundary 網址的 JSON 內容，使用繪圖座標，非 GeoJSON。只有網址不代表已取得數據。',
         maps=catalog))

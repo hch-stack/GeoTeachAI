@@ -1,6 +1,7 @@
 FARM001C 2025 硬質玉米｜各縣市的種植面積與收量
 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
 https://data.gov.tw/dataset/7302
+Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM001C.json
 含界線 https://hch-stack.github.io/GeoTeachAI/api/crops-county.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/FARM001C.json
 2025 年全年作 · 公頃、公斤
