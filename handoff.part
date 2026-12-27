@@ -1,12 +1,17 @@
 <div id="handoff" class="narrow">
 <div class="kicker">GeoTeachAI　／　教師工具</div>
 <h1>交給我的 AI</h1>
-<p>寫下想教的問題，我們幫你整理提問。複製後，到你慣用的 AI 貼上並送出。</p>
+<p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
 <form class="panel" id="prepare">
 <label for="question">1　你想探討什麼？</label>
 <textarea id="question" rows="3" required maxlength="1500" placeholder="例如：臺中市哪一區的高齡人口比例最高？"></textarea>
 <div class="actions"><small>試填範例</small><button type="button" class="chip" data-demo="2025 年底臺中市哪一區高齡人口比例最高？請提供各區比例地圖。">人口老化</button><button type="button" class="chip" data-demo="如何用臺灣中部的地形剖面圖，說明從西向東的高程變化？">臺灣地形</button><button id="undo" class="chip" type="button" hidden>復原原稿</button></div>
 <small>請勿填入學生姓名或住址。本站不會自動傳送問題。</small>
+<label for="mapPick">想畫地圖？選一份符合問題的資料</label>
+<select id="mapPick"><option value="">先不附資料，讓 AI 找來源</option>@@MAPS@@</select>
+<small>免費版 AI 讀不到網址也能用。選地圖後，提問會附上實際數值。請核對年份與地區。</small>
+<p role="status" id="packetStatus"></p>
+<div id="direct" hidden><a class="btn" id="drawNow" target="_blank" rel="noopener">直接用瀏覽器畫這張圖 ↗</a>　<a id="original">核對資料卡</a></div>
 <fieldset><legend>2　教學對象</legend><div class="actions">@@LEVELS@@</div></fieldset>
 <details><summary>更多設定</summary>
 <label for="approach">分析方式</label><select id="approach"><option>請推薦合適的方法，讓我選擇</option><option>請比較不同方法的結果和限制</option><option>依照我在問題中指定的方法，先確認是否適用</option></select>
@@ -14,13 +19,13 @@
 </details>
 <button type="submit" id="copyRequest">3　複製給我的 AI</button>
 <p id="feedback" role="status"></p>
-<p><a id="personal" download="GeoTeachAI-提問.txt" hidden>下載含問題與學段的提問檔</a>　<a href="#bundle" id="helpBundle">查看啟動包與下載方式</a></p>
+<p><a id="personal" download="GeoTeachAI-提問.txt" hidden>下載完整提問檔</a>　<a href="#bundle" id="helpBundle">查看啟動包與下載方式</a></p>
 <details id="preview"><summary>查看或手動複製提問</summary><textarea id="request" rows="10" readonly aria-label="完整提問"></textarea></details>
 </form>
 <noscript>請開啟 JavaScript 使用自動整理，或直接下載下方啟動包。</noscript>
-<section><h2>開啟你的 AI，貼上並送出</h2>
+<section><h2>貼到 AI 後，怎麼拿到地圖？</h2>
 <div class="actions"><a class="btn" href="https://chatgpt.com/" target="_blank" rel="noreferrer">ChatGPT ↗</a><a class="btn" href="https://claude.ai/" target="_blank" rel="noreferrer">Claude ↗</a><a class="btn" href="https://www.meta.ai/" target="_blank" rel="noreferrer">Muse（Meta AI）↗</a></div>
-<p><small>Muse 按鈕會開啟 Meta AI，實際可用模型依帳號與地區而定。</small></p><p>也可以貼到其他 AI。手機請長按對話輸入框，選「貼上」。</p></section>
+<p><small>Muse 按鈕會開啟 Meta AI，實際可用模型依帳號與地區而定。</small></p><p>手機請長按輸入框選「貼上」。文字太長時，改上傳上方的「完整提問檔」。</p><p><strong>先核對</strong>　請看 AI 回覆的年份、筆數和第一筆數值是否符合資料卡。只有來源名稱，還不能當作已取得資料。</p><p><strong>再下載</strong>　AI 沒有出圖時，開啟它提供的製圖連結，或點上方「直接用瀏覽器畫這張圖」。保持連網，等待 Python 自動完成，看到地圖後按「下載圖表 SVG」。若載入失敗，請檢查網路再按「用 Python 製圖」。</p></section>
 <section class="panel">
 <h2>其他使用方式</h2>
 <details><summary>只想貼網址和問題</summary><p>適合能讀網站的 AI。複製下方短版，貼到對話中。</p><pre id="shortAsk"></pre><button data-copy="shortAsk">複製網址和問題</button></details>
