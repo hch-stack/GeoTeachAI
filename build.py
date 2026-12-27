@@ -120,6 +120,7 @@ for t in idx['topics']:
  items=[d for k,d in D.items() if group(k)==key];t['browse_count']=len(items)
  dump('api/topic-'+key+'.json',items)
 extra={key:site+'api/'+key+'.json' for key in ['regions','comparison','verified','wmts','options']}
+extra['curriculum']=site+'api/curriculum.json'
 idx.update(resources=extra,scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))
 P('index.json').write_text(json.dumps(idx,ensure_ascii=False,indent=2)+'\n')
 # Render a lightweight world preview from the same joined observations
@@ -133,7 +134,7 @@ urls=[]
 def page(path,title,body,desc='查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。'):
  depth='../' if '/' in path else ''
  urls.append(site+('' if path=='index.html' else path))
- P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI/issues/new">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}curriculum.html">依課綱找</a><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="{depth}participate.html?type=suggest">推薦資料</a>　·　<a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
 def badge(k):
  return {'csv':'可下載 · 可畫圖','live':'連線畫圖','source':'來源連結'}[D[k]['access']]
 def listing(keys,prefix=''):
@@ -157,10 +158,14 @@ def options(values):
 filters='<div class="filters"><label>地名、主題或編號<input id="search" type="search" placeholder="例如 高齡、氣候或 C49"></label><label>主題<select id="topic"><option value="">全部主題</option>'+options(groups)+'</select></label><label>用途<select id="kind"><option value="">全部用途</option>'+options({'chart':'可以畫圖','csv':'有 CSV','source':'僅來源','live':'連線取值'})+'</select></label></div><output id="count" aria-live="polite"></output>'
 page('directory.html','地理資料總目錄','<h1>找地理資料</h1><p>共有 1,409 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
 page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　257 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+from syllabus import generate
+reverse=generate(D,site,page,link,dump)
 for k,i in D.items():
  links=[r for r in R if r['params']['id']==k]
  title=i['title'];desc=title+' · '+badge(k)
  body=f'<article class="narrow"><a class="trail" href="../topics/{group(k)}.html">← {groups[group(k)]}　/　{k}</a><h1>{esc(title)}</h1><span class="tag">{badge(k)}</span>　{esc(i.get("period","請至原站核對日期及範圍"))}'
+ body+='<p>'+link('../participate.html?id='+k,'這張資料有問題？回報更正')+'</p>'
+ if k in reverse:body+='<details><summary>對應課綱學習內容</summary>'+''.join('<p>'+link('../curriculum.html#'+code,code+' '+content)+'</p>' for code,content in reverse[k])+'</details>'
  msg=[k+' '+title,*i['links']]
  if k in verified:
   msg.append('逐值比對 World Bank WDI · '+verified[k]['version']+' · '+site+'api/verified.json')
@@ -195,6 +200,7 @@ for k,i in D.items():
   body+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
   desc=title+' · '+i['period']+' · '+i['unit']+' · CSV 與 Python 製圖'
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
+page('participate.html','推薦資料與回報錯誤',P('participate.part').read_text())
 home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
@@ -205,6 +211,8 @@ for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
  compare.extend([code+' '+row['title'],{'C49':'臺中 29 區。界線為 2025 年 10 月底，人口為 12 月底。分界 15、18、21、24%。','C08':'全臺 368 區或 22 縣市，先加總人數再算比例。分界 10、15、20、25%。界線 2025 年 10 月底。','C02':'世界銀行 217 個經濟體，214 筆配對，CHI、GIB、XKX 僅列原表。分界 10、15、20、25%。灰色不等於零。'}[code],D[code]['links'][0],row['url']])
 body+='<section class="panel"><h2>AI 讀不到網頁時</h2><p>以高齡人口為例，複製四張圖的來源、年份、分級和完整網址，貼到 AI 再提問。其他主題請從個別資料卡複製。</p><button data-copy="compare">複製高齡人口比較資料</button><details><summary>查看摘要與連結</summary><pre id="compare">'+esc('\n'.join(compare))+'</pre></details></section>'
+body+='<p>'+link('api/curriculum.json','依課綱學習內容查詢資料來源')+'</p>'
+msg.append('課綱對照 '+site+'api/curriculum.json')
 body+='<h2>第一層 · 選主題</h2><p>'+link('index.json','index.json')+'　'+link('api/guide.json','取用規則')+'　'+link('api/cards.json','完整資料卡')+'　'+link('catalog.csv','CSV 目錄')+'</p><ul>'
 for t in idx['topics']:body+='<li>'+link(t['browse_list'],t['topic']+' · '+str(t['browse_count']))+'　'+link(t['browse_page'],'網頁版')+'</li>'
 body+='</ul><h2>第二層 · 查原始來源與限制</h2><p>卡片內 access 為 source 時請回原站，csv 可取固定快照，live 須連網。無法取值請說明。</p>'

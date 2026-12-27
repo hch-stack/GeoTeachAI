@@ -2,6 +2,8 @@
 
 # 地理教學 AI · GeoTeachAI
 
+[推薦資料](https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest) · [回報錯誤或更正](https://forms.gle/mjpzQpvxg2ZSvfqYA) · [共同維護與審查制度](CONTRIBUTING.md)
+
 **[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,409 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
 
 ### 先選用途
@@ -62,3 +64,7 @@ AI 請先讀 [取用說明](AI.md)。歡迎參考 [共同維護方式](CONTRIBUT
 - 新增 166 份 WDI 教學摘錄。依各 CSV 末欄保留世界銀行及上游署名和限制。選年、篩選經濟體及翻譯由 GeoTeachAI 整理。CC BY 4.0 及附加條款見表內。資料庫快照和世界銀行 API 同源，不能當作兩個獨立證據。
 - 以 Python 3 執行 `python crosscheck.py` 可重新連線檢查 WDI 及巴西普查案例。原站改版、修訂或未連線時須查明差異。執行 `python build.py` 更新網頁，再以 `python verify.py` 測試。另傳入巴西原始 JSON 檔路徑可驗證連線案例。
 - 下載版 1:10m 界線與製圖版 1:50m 用途不同。使用 Natural Earth 公眾領域資料。將 [目錄](api/regions.json) 的 adm1、adm0 原檔依序傳給 regions.py，需 pyshp 和 shapely 2。WMTS 僅收錄連線說明，權利歸各機構。大型影像不入庫。
+
+### 依課綱找資料
+
+從 [學習內容](https://hch-stack.github.io/GeoTeachAI/curriculum.html) 選學段與主題，輸入「人口」或「地Ad-IV-2」即可查看參考卡、原站、課綱頁碼及可用的試算表。國小中高年級社會、國中地理及普通高中地理合計 280 條。教材配對由本站整理，僅供教學參考。未配對的條目也可推薦資料。

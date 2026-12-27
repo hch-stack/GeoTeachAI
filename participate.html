@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>推薦資料與回報錯誤｜地理教學 AI</title><meta name="description" content="查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="canonical" href="https://hch-stack.github.io/GeoTeachAI/participate.html"><link rel="stylesheet" href="style.css"><header><nav><a class="brand" href="./"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="GeoTeachAI">
+  <rect width="1024" height="1024" rx="260" fill="#2d5035"/>
+  <path d="M311 249V778 M711 249V778 M311 546L462 447 579 581 711 509" fill="none" stroke="#e9f1de" stroke-width="101" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="curriculum.html">依課綱找</a><a href="directory.html">找資料</a><a href="charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="ai.html">AI 入口</a></div></nav></header><main><article class="narrow">
+<a class="trail" href="./">← 回首頁</a>
+<h1>一起把地理資料做得更準確</h1>
+<p>不用寫程式，也不用 GitHub 帳號。你可以用暱稱，請勿提供學生姓名、住址或私人檔案。</p>
+<section class="panel">
+<h2>1　想告訴我們什麼？</h2>
+<form id="contribute">
+<label>我要<select id="purpose"><option value="report">回報錯誤或失效網址</option><option value="suggest">推薦一份新資料</option></select></label>
+<label><span id="subjectLabel">資料卡編號或名稱</span><input id="subject" maxlength="140" required placeholder="例如 C08 或臺灣高齡人口"></label>
+<label><span id="sourceLabel">可供核對的原始網址（選填）</span><input id="source" type="url" pattern="https?://.+" maxlength="1000" placeholder="https://" title="請填入完整的公開網址"></label>
+<label><span id="explainLabel">哪裡有問題？</span><textarea id="reason" rows="3" required maxlength="1200" placeholder="例如地圖標的是 2025 年，但表格寫 2024 年"></textarea></label>
+<button>整理成可貼上的文字</button>
+</form>
+</section>
+<section class="panel" id="send" hidden>
+<h2>2　複製文字，到 Google 表單送出</h2>
+<pre id="draft"></pre><button data-copy="draft" id="copyDraft">複製內容</button>
+<p>打開表單，填入姓名或暱稱，把內容貼在「資料錯誤/更正回報」欄，最後按送出。推薦資料也使用這一欄。</p>
+<a class="btn" href="https://forms.gle/mjpzQpvxg2ZSvfqYA" target="_blank" rel="noopener noreferrer">開啟 Google 表單 ↗</a>
+</section>
+<p>這裡只在裝置上整理文字。你也可以<a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">直接填寫回報表單</a>。請不要貼入含登入資訊的網址。</p>
+<details><summary>送出後會怎麼處理？</summary><p>維護者會核對原始機關、年份、數值及使用授權。資料經第二人複核後再更新。收到推薦不代表已收錄。</p>
+<p>有 GitHub 帳號也可<a href="https://github.com/hch-stack/GeoTeachAI/issues/new/choose">公開提出建議</a>。請勿附個資。</p></details>
+</article><script defer src="participate.js"></script>
+</main><footer>GeoTeachAI　·　<a href="ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="participate.html?type=suggest">推薦資料</a>　·　<a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="browse.js"></script></html>

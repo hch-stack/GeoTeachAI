@@ -31,7 +31,7 @@ class Check(HTMLParser):
   assert u.path.startswith('/GeoTeachAI/'),u
   if 'custom=1' in u.query:assert u.path=='/GeoTeachAI/',file
   assert p.Path(u.path[12:] or 'index.html').exists(),u
-for file in [*p.Path('data').glob('*.html'),*p.Path('topics').glob('*.html'),*map(p.Path,['index.html','ai.html','charts.html','directory.html','compare.html','atlas.html','quick.html'])]:
+for file in [*p.Path('data').glob('*.html'),*p.Path('topics').glob('*.html'),*map(p.Path,['index.html','ai.html','charts.html','directory.html','compare.html','atlas.html','quick.html','participate.html','curriculum.html'])]:
  Check().feed(file.read_text())
 
 # Exercise all permissible RG periods, including gaps and the full original range.

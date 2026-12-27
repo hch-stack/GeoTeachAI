@@ -29,3 +29,25 @@
 - 任一項目待查會使該工作顯示紅色。從執行頁摘要查看前 25 項，下載 review-data 或 review-links 壓縮檔查看 results.csv，保留 14 天。檢查不會回寫資料。
 - 版本變更先查修訂說明。疑似失效請換時間重試，改網址前確認發布機關和資料內容。權限或限流勿直接刪除。複核後以 Pull Request 提交差異。
 - 本機也可執行 python monitor.py --scope data 或 python monitor.py --scope links。每次執行會覆寫本機 reports/results.csv，請先保存前一份報告。
+
+## GeoTeachAI 多人協作與資料審查制度
+
+### 教師怎麼參與
+
+[推薦資料](https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest) 或 [回報更正](https://forms.gle/mjpzQpvxg2ZSvfqYA) 都不用 GitHub 帳號。也可以從資料卡按「這張資料有問題？」帶入卡號。網站只整理文字，請自行貼入 Google 表單並送出。推薦時請保留「推薦」字樣。表單由管理者收件，GitHub 不會自動取得回覆。
+
+### 收件、複核與發布
+
+1. 表單管理者先檢查是否重複。只將去除姓名、聯絡方式和敏感位置的問題摘要交給維護者。不公開表單回覆或附件。涉及個資或侵權，先停止散布相關內容並通知管理者。
+2. 維護者填寫[標準審查表](.github/pull_request_template.md)，註明原始資料與授權依據。來源無法核對就退回待查，未確認再散布權時只列合法來源連結。若需重新計算，記錄原值和算法。
+3. 從分支送出修改。GitHub 以唯讀權限執行 GeoTeachAI quality，檢查公開網址格式、CSV 欄位、重複列、署名、數值格式、容量及網站重建結果，並測試製圖。首次參與的外部貢獻者可能需要維護者核准執行。不要把密碼或 API 金鑰交給測試。
+4. 由非作者的維護者核對原始機關、年份、分子分母、圖例、下載資料與 AI 引用，記錄可重現的查核結果。版本或口徑不同時保留差異，不以平均數取代。核准、要求修正或退回待查，三者擇一。自動通過不代表知識正確。
+5. 通過檢查與至少一位獨立審查者核准才合併。發布後重開資料卡和下載連結驗證，再結案。發現錯誤時以 Revert 提交回復並重新驗證。
+
+### 管理者設定
+
+[檢查主分支規則](https://github.com/hch-stack/GeoTeachAI/settings/rules)。倉庫內的 [main-review.json](.github/main-review.json) 只是規則範本。若尚未啟用，至 Settings → Rules → Rulesets → New ruleset → Import a ruleset，匯入 JSON 並確認 Active，指定 main、至少 1 人核准、更新後重審、所有討論已解決、GeoTeachAI quality 通過，以及禁止強制推送和刪除。啟用前請安排另一位有寫入權的維護者，作者不能核准自己的修改。若教師從自己的 Fork 送件，倉庫擁有者可負責核准。
+
+## 維護課綱
+
+編輯 curriculum.json 的 ids，先核對國教院官方 PDF、課綱代碼、頁碼與學習內容，再確認卡號已公開並列出仍需查證的 gap。不可把本站配對標示為官方推薦。原始檔改版須重核指紋與頁碼偏移。執行 python build.py 及 python quality.py，送交第二人複核。
