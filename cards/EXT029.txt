@@ -1,0 +1,6 @@
+EXT029 全球｜地磁活動與極光帶
+https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json
+NOAA SWPC · 可讀 JSON · 入口抽查 2026-12-27
+time_tag 和 Kp 為行星尺度地磁活動，不能單獨預測某地可見極光。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

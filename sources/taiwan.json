@@ -1264,5 +1264,831 @@
   "links": [
    "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=120.5&lat=23.5&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean"
   ]
+ },
+ {
+  "id": "EXT065",
+  "title": "臺灣｜三維災害潛勢地圖",
+  "links": [
+   "https://dmap.ncdr.nat.gov.tw/"
+  ],
+  "provider": "國家災害防救科技中心",
+  "kind": "map",
+  "checked": "2026-12-27",
+  "limit": "選定圖層與模擬情境。潛勢不是實際災損或即時警報。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT066",
+  "title": "臺灣｜戶籍人口統計原表",
+  "links": [
+   "https://www.ris.gov.tw/app/portal/346"
+  ],
+  "provider": "內政部戶政司",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查統計年月、行政區與年齡分組。戶籍不等同常住人口。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT069",
+  "title": "臺灣｜地質雲地質圖層",
+  "links": [
+   "https://www.geologycloud.tw/"
+  ],
+  "provider": "地質雲",
+  "kind": "map",
+  "checked": "2026-12-27",
+  "limit": "核對圖幅、比例尺與製圖年代，不用概略地質圖判定單一基地安全。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT072",
+  "title": "臺灣｜物種觀察紀錄與分布",
+  "links": [
+   "https://www.tbn.org.tw/"
+  ],
+  "provider": "臺灣生物多樣性網絡",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "觀察數受調查努力影響，敏感物種不得反推精確位置。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT073",
+  "title": "臺灣｜本土物種與學名對照",
+  "links": [
+   "https://taicol.tw/zh-hant"
+  ],
+  "provider": "臺灣物種名錄TaiCOL",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "核對接受名與異名，名錄不能證明特定地點有觀測。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT080",
+  "title": "臺灣｜歷史文化地圖",
+  "links": [
+   "https://thcts.sinica.edu.tw/"
+  ],
+  "provider": "中央研究院",
+  "kind": "map",
+  "checked": "2026-12-27",
+  "limit": "逐層核對年代和史料出處，歷史地名不直接對應現代行政區。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT138",
+  "title": "臺灣｜農村發展與坡地水保",
+  "links": [
+   "https://www.ardswc.gov.tw/"
+  ],
+  "provider": "農業部農村發展及水土保持署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查專題報告與適用區域，防災案例不代表全部坡地。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT139",
+  "title": "臺灣｜流域治理與水資源",
+  "links": [
+   "https://www.wra.gov.tw/"
+  ],
+  "provider": "經濟部水利署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查流域、日期、蓄水量及容量定義，不能直接用蓄水率加總。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "AG200",
+  "title": "臺灣農情資源網｜農情報告資源網",
+  "links": [
+   "https://agr.afa.gov.tw/afa/afa_frame.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "一般作物與稻作分開查。先選民國年、期作及地區。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。"
+ },
+ {
+  "id": "AG318",
+  "title": "臺灣農情預測｜產期與預估供應",
+  "links": [
+   "https://www.afa.gov.tw/cht/index.php?code=list&ids=892"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "預測發布期和實際收穫期可能不同，不能把預測當實收。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。"
+ },
+ {
+  "id": "AG319",
+  "title": "臺灣農業天然災害救助專區",
+  "links": [
+   "https://www.afa.gov.tw/cht/index.php?code=list&ids=636"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "救助公告不代表實際受災面積、總損失或所有受災戶。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。"
+ },
+ {
+  "id": "AG320",
+  "title": "臺灣農產品批發市場交易行情",
+  "links": [
+   "https://amis.afa.gov.tw/main/Main.aspx"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "按交易日期、品項、批發市場查詢。市場交易量與價格不能當作產地產量與農民所得。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。"
+ },
+ {
+  "id": "AG300",
+  "title": "農情調查｜鄉鎮單一作物規模",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcroptown_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年全年作 · 雲林縣各鄉鎮香蕉",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcroptown.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "601",
+    "corn001": "03",
+    "item": "03",
+    "city": "0009"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG301",
+  "title": "農情調查｜縣市單一作物規模",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年全年作 · 全臺各縣市香蕉",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "601",
+    "corn001": "03",
+    "item": "03",
+    "city": "00"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG302",
+  "title": "農情調查｜各類作物種植面積排名",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgprodmea_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "作物類別與個別作物不可重複加總。先查原表單位，部分菇類不以公頃計。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年 · 各縣市果品類面積",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgprodmeacity.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "item": "03",
+    "city_town": "city"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG303",
+  "title": "農情調查｜各類作物產量排名",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgprodmeaqty_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "作物類別與個別作物不可重複加總。先查原表單位，部分菇類不以公頃計。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年 · 各縣市果品類收量",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgprodmeaqtycity.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "item": "03",
+    "city_town": "city"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG304",
+  "title": "農情調查｜單一作物同期比較查詢",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcomp_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "113 與 114 年全年作 · 雲林縣甘藍同期比較",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcropcomp.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "isPrint": "",
+    "crop": "419",
+    "corn001": "02",
+    "item": "03",
+    "accountingyearS": "113",
+    "accountingyearE": "114",
+    "ctype": "1",
+    "city": "0009",
+    "town": "00",
+    "type": "1"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG305",
+  "title": "農情調查｜單一作物規模排名-按種植面積",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年全年作 · 縣市香蕉面積排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcropmeaqty.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "601",
+    "corn001": "03",
+    "item": "03",
+    "city_town": "city",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG306",
+  "title": "農情調查｜單一作物規模排名-按產量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropsigqty_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年全年作 · 縣市香蕉收量排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcropsigqty.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "601",
+    "corn001": "03",
+    "item": "03",
+    "city_town": "city",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG307",
+  "title": "農情調查｜單一年度作物種植面積排名-依作物類別",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgprodcrop_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "作物類別與個別作物不可重複加總。先查原表單位，部分菇類不以公頃計。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年 · 雲林縣各類作物面積",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgprodcropcity.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "city_town": "city",
+    "city": "0009",
+    "town": "00"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG308",
+  "title": "農情調查｜單一年度作物產量排名-依作物類別",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgprodcropqty_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "作物類別與個別作物不可重複加總。先查原表單位，部分菇類不以公頃計。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年 · 雲林縣各類作物產量",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgprodcropqtycity.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "city_town": "city",
+    "city": "0009",
+    "town": "00"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG309",
+  "title": "農情調查｜全鄉鎮單一作物規模排名-按種植面積",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年全年作 · 全臺鄉鎮香蕉面積排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "601",
+    "corn001": "03",
+    "item": "03",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG310",
+  "title": "農情調查｜全鄉鎮單一作物規模排名-按產量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmea_all_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年全年作 · 全臺鄉鎮香蕉收量排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgcropmea_all.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "601",
+    "corn001": "03",
+    "item": "03",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG311",
+  "title": "農情調查｜鄉鎮稻作查詢",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricetown_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。114 年一期作稉稻的面積合計在不同報表間有差異，未釐清前勿混用。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年一期作 · 雲林縣鄉鎮稉稻",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgricetown.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "C01",
+    "item": "01",
+    "city": "0009"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG312",
+  "title": "農情調查｜縣市稻作查詢",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricecity_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。114 年一期作稉稻的面積合計在不同報表間有差異，未釐清前勿混用。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年一期作 · 全臺各縣市稉稻",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "C01",
+    "item": "01",
+    "city": "00"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG313",
+  "title": "農情調查｜各項稻作同期比較查詢",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricecomp_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "113 與 114 年一期作 · 雲林縣稉稻同期比較",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgricecomp.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "isPrint": "",
+    "crop": "C01",
+    "item": "01",
+    "accountingyearS": "113",
+    "accountingyearE": "114",
+    "ctype": "1",
+    "city": "0009",
+    "town": "00"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG314",
+  "title": "農情調查｜各項稻作產量排序查詢",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricesigqty_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。114 年一期作稉稻的面積合計在不同報表間有差異，未釐清前勿混用。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年一期作 · 各縣市稉稻產量排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgricesigqty.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "C01",
+    "item": "01",
+    "city_town": "city",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG315",
+  "title": "農情調查｜各項稻作規模別排序查詢",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricemeaqty_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。114 年一期作稉稻的面積合計在不同報表間有差異，未釐清前勿混用。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年一期作 · 各縣市稉稻規模排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgricemeaqty.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "C01",
+    "item": "01",
+    "city_town": "city",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG316",
+  "title": "農情調查｜各項稻作規模別排序查詢(全部鄉鎮)",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricemeaqty_all_cond.jsp"
+  ],
+  "provider": "農業部農糧署",
+  "kind": "form",
+  "checked": "2026-12-27",
+  "limit": "稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。114 年一期作稉稻的面積合計在不同報表間有差異，未釐清前勿混用。",
+  "terms": "原站公開查詢。轉製與再散布請核對使用規定。",
+  "example": {
+   "label": "114 年一期作 · 全臺鄉鎮稉稻規模排名",
+   "method": "POST",
+   "url": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+   "encoding": "application/x-www-form-urlencoded",
+   "params": {
+    "accountingyear": "114",
+    "isPrint": "",
+    "crop": "C01",
+    "item": "01",
+    "desc_asc": "desc"
+   },
+   "returns": "HTML"
+  }
+ },
+ {
+  "id": "AG403",
+  "title": "臺北市農情調查｜分區果品面積與產量",
+  "links": [
+   "https://data.taipei/api/dataset/bdf63e66-1d96-459c-bb6d-48ec6209dcf8/resource/84938afa-1216-49ad-b746-09dd187aac71/download",
+   "https://data.gov.tw/dataset/121529"
+  ],
+  "provider": "臺北市政府產業發展局",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "按作物和行政區分層，總計不可重複加總。檔內無年欄，先查該資源年份。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "CSV"
+ },
+ {
+  "id": "AG409",
+  "title": "臺南市農產面積及產量",
+  "links": [
+   "https://soa.tainan.gov.tw/Api/Service/Get/c26e9c10-ac94-471a-aaae-a667d188ef4e",
+   "https://data.gov.tw/dataset/52989"
+  ],
+  "provider": "臺南市政府農業局",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "讀取 data，年度欄可能帶有隱藏字元。種植面積不是收穫面積。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "JSON"
+ },
+ {
+  "id": "AG410",
+  "title": "全臺縣市農產作物產量",
+  "links": [
+   "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS8zOTE5NC8zZDA5N2Y4OS1mNzNjLTQ0ZDItYmIwOC03YmQ3NDI0OTEyNTMuY3N2&n=5Zyw5pa55Ym155Sf6LOH5paZ5bqrX%2bi%2bsueUouS9nOeJqeeUoumHjy5jc3Y%3d&icon=.csv",
+   "https://data.gov.tw/dataset/113776"
+  ],
+  "provider": "國家發展委員會",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "稻作、雜糧、特作、蔬菜和果實以公噸計。檔內無年欄，不能當最新值。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "CSV"
+ },
+ {
+  "id": "AG411",
+  "title": "全臺縣市作物結構及收穫面積",
+  "links": [
+   "https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS8zOTE5Ni84NGE5OTc3YS1jZDA1LTQ0MjctYTQ1MS1jYTg4ZDJhNmIxNTMuY3N2&n=5Zyw5pa55Ym155Sf6LOH5paZ5bqrX%2bi%2bsueUouWPiuS9nOeJqee1kOaniy5jc3Y%3d&icon=.csv",
+   "https://data.gov.tw/dataset/113774"
+  ],
+  "provider": "國家發展委員會",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "收穫面積用公頃，產量用公噸。先核對年份，不與產量表重複加總。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "CSV"
+ },
+ {
+  "id": "AG412",
+  "title": "臺中市各區雜糧生產",
+  "links": [
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7f177572-fd99-4974-830d-f35973b958a9",
+   "https://data.gov.tw/dataset/91786"
+  ],
+  "provider": "臺中市政府農業局",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "依地區、項目、欄位名稱和統計期篩選，分開面積和產量。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "JSON"
+ },
+ {
+  "id": "AG416",
+  "title": "臺中市各區花卉生產",
+  "links": [
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=4269e7a6-8fd4-4f4d-9f9e-a6c2a772ebab",
+   "https://data.gov.tw/dataset/91790"
+  ],
+  "provider": "臺中市政府農業局",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "核對花卉類型及各項目單位，不將不同計量單位相加。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "JSON"
+ },
+ {
+  "id": "AG417",
+  "title": "桃園市107年農產面積及產量",
+  "links": [
+   "https://opendata.tycg.gov.tw/api/dataset/4a4159d2-3d50-4b24-b3c3-547e015ae504/resource/940c9ca9-fe7e-4cb7-b23b-511c4d148c85/download",
+   "https://data.gov.tw/dataset/105746"
+  ],
+  "provider": "桃園市政府農業局",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "使用繁體中文 Big5 編碼，民國107年為2018年，預估與實際收量須分開。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "CSV"
+ },
+ {
+  "id": "AG419",
+  "title": "臺灣104年農牧戶稻作規模",
+  "links": [
+   "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231812/MP01022.xml",
+   "https://data.gov.tw/dataset/72572"
+  ],
+  "provider": "行政院主計總處",
+  "kind": "xml",
+  "checked": "2026-12-27",
+  "limit": "統計家數按稻作面積分組，不能換算成實際稻田面積。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "XML"
+ },
+ {
+  "id": "AG420",
+  "title": "臺灣104年農牧場作物種植情形",
+  "links": [
+   "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231809/MP01061.xml",
+   "https://data.gov.tw/dataset/72611"
+  ],
+  "provider": "行政院主計總處",
+  "kind": "xml",
+  "checked": "2026-12-27",
+  "limit": "調查對象是農牧場，與農牧戶定義不同。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "XML"
+ },
+ {
+  "id": "AG421",
+  "title": "臺灣104年農牧戶作物種植情形",
+  "links": [
+   "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231812/MP01031.xml",
+   "https://data.gov.tw/dataset/72581"
+  ],
+  "provider": "行政院主計總處",
+  "kind": "xml",
+  "checked": "2026-12-27",
+  "limit": "同一戶可能種植多種作物，分類家數不宜直接相加。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "XML"
+ },
+ {
+  "id": "AG423",
+  "title": "臺南白河區蓮子作物分布",
+  "links": [
+   "https://data.tainan.gov.tw/Resource/b186dc65-d9ec-45ac-adab-f499d3e689dc?fileId=1f9061a8-3c75-4ea8-844d-68665143519f&importFileType=ShapeFile&handler=DLGisFile",
+   "https://data.gov.tw/dataset/100203"
+  ],
+  "provider": "臺南市政府農業局",
+  "kind": "vector",
+  "checked": "2026-12-27",
+  "limit": "民國105年衛星影像判釋，使用前核對投影與圖層，不能代表當前產量。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "GIS"
+ },
+ {
+  "id": "AG424",
+  "title": "臺南白河區香蕉作物分布",
+  "links": [
+   "https://data.tainan.gov.tw/Resource/b32cda27-4513-4b41-a025-86e8d6d4ea14?fileId=6b856f98-e3f4-4d43-82d2-13624213113f&importFileType=ShapeFile&handler=DLGisFile",
+   "https://data.gov.tw/dataset/100204"
+  ],
+  "provider": "臺南市政府農業局",
+  "kind": "vector",
+  "checked": "2026-12-27",
+  "limit": "民國105年衛星影像判釋，作物分布不能直接當作收穫面積。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "GIS"
+ },
+ {
+  "id": "AG425",
+  "title": "臺南白河區二期稻米分布",
+  "links": [
+   "https://data.tainan.gov.tw/Resource/cd86380b-8452-4878-b87b-b6504782d255?fileId=bb37552d-2d7b-43c3-a656-535223546a62&importFileType=ShapeFile&handler=DLGisFile",
+   "https://data.gov.tw/dataset/100205"
+  ],
+  "provider": "臺南市政府農業局",
+  "kind": "vector",
+  "checked": "2026-12-27",
+  "limit": "民國105年二期衛星影像判釋，不直接外推全年稻作。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "GIS"
+ },
+ {
+  "id": "AG426",
+  "title": "臺北市各區主要果實種植面積及產量",
+  "links": [
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014304&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1",
+   "https://data.gov.tw/dataset/138151"
+  ],
+  "provider": "臺北市政府主計處",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "依統計期與行政區篩選，公頃和公斤分開處理。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "CSV"
+ },
+ {
+  "id": "AG427",
+  "title": "臺北市各區特用作物種植面積及產量",
+  "links": [
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014202&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1",
+   "https://data.gov.tw/dataset/138153"
+  ],
+  "provider": "臺北市政府主計處",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "依統計期與特用作物別比較，例如茶。行政區合計勿與明細相加。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "CSV"
+ },
+ {
+  "id": "AG428",
+  "title": "高雄市鳥松區農作物生產報告",
+  "links": [
+   "https://openapi.kcg.gov.tw/Api/Service/Get/10eae163-5dac-45ed-a348-49f814feba2e",
+   "https://data.gov.tw/dataset/166414"
+  ],
+  "provider": "高雄市鳥松區公所",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "讀取 data，橫線不視為零，請回資料集確認年度與欄位單位。",
+  "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
+  "format": "JSON"
  }
 ]

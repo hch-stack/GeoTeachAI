@@ -1,0 +1,8 @@
+AG412 臺中市各區雜糧生產
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7f177572-fd99-4974-830d-f35973b958a9
+https://data.gov.tw/dataset/91786
+臺中市政府農業局 · 可讀 JSON · 入口抽查 2026-12-27
+依地區、項目、欄位名稱和統計期篩選，分開面積和產量。
+政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

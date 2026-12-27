@@ -1,0 +1,8 @@
+AG303 農情調查｜各類作物產量排名
+https://agr.afa.gov.tw/afa/pgprodmeaqty_cond.jsp
+農業部農糧署 · 農情查詢表 · 入口抽查 2026-12-27
+作物類別與個別作物不可重複加總。先查原表單位，部分菇類不以公頃計。
+原站公開查詢。轉製與再散布請核對使用規定。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+僅在題意相符時使用實測表單範例，核對原表欄位，取不到請老師下載。{"label": "114 年 · 各縣市果品類收量", "method": "POST", "url": "https://agr.afa.gov.tw/afa/pgprodmeaqtycity.jsp", "encoding": "application/x-www-form-urlencoded", "params": {"accountingyear": "114", "isPrint": "", "item": "03", "city_town": "city"}, "returns": "HTML"}
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

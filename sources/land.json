@@ -949,5 +949,101 @@
   "links": [
    "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=144.0&lat=-35.0&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean"
   ]
+ },
+ {
+  "id": "EXT019",
+  "title": "全球｜自然事件位置與時間",
+  "links": [
+   "https://eonet.gsfc.nasa.gov/api/v3/events?limit=5"
+  ],
+  "provider": "NASA EONET",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "events 僅五例，geometry 可能含多個日期，位置數不是事件數。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT020",
+  "title": "全球｜地震警報與災害風險",
+  "links": [
+   "https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ"
+  ],
+  "provider": "GDACS",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "依 features.properties 的 eventid 與 episodeid 辨別更新，警報級別不是規模。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT035",
+  "title": "全球｜地震震央深度與規模",
+  "links": [
+   "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&limit=5"
+  ],
+  "provider": "EMSC",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "features 僅五筆，核對時間、規模種類與深度。跨目錄要去重。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT049",
+  "title": "全球｜Randolph冰川邊界清冊",
+  "links": [
+   "https://www.glims.org/RGI/"
+  ],
+  "provider": "GLIMS",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "核對版本及影像年代，面積邊界不是年度質量平衡。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT149",
+  "title": "全球｜IU地震測站網",
+  "links": [
+   "https://service.iris.edu/fdsnws/station/1/query?net=IU&level=station&format=text"
+  ],
+  "provider": "IRIS",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "依站碼、座標與啟用日期篩選。測站不等於震央。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT152",
+  "title": "全球｜地震公報與震源目錄",
+  "links": [
+   "https://www.isc.ac.uk/iscbulletin/"
+  ],
+  "provider": "國際地震中心",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "區分複核與未複核事件，跨來源核對震源時間與規模類型。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT155",
+  "title": "全球｜板塊運動與古地理重建",
+  "links": [
+   "https://www.earthbyte.org/"
+  ],
+  "provider": "雪梨大學EarthByte",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "先找模型版本、時間與參考架構，重建結果不是直接觀測。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT156",
+  "title": "全球｜地形高程與光達資料",
+  "links": [
+   "https://www.opentopography.org/"
+  ],
+  "provider": "OpenTopography",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "核對解析度、高程基準與使用權限，部分服務需帳號。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

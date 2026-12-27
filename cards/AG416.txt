@@ -1,0 +1,8 @@
+AG416 臺中市各區花卉生產
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=4269e7a6-8fd4-4f4d-9f9e-a6c2a772ebab
+https://data.gov.tw/dataset/91790
+臺中市政府農業局 · 可讀 JSON · 入口抽查 2026-12-27
+核對花卉類型及各項目單位，不將不同計量單位相加。
+政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -94,7 +94,7 @@ ${route.url}` : '需要圖表時請用 Python。無法執行時請查資料包 r
 ${JSON.stringify(packet.fields)}
 ${packet.rows.map(row => JSON.stringify(row)).join('\n')}
 資料結束，共 ${packet.count} 筆。` : `地圖先讀 ${base}api/maps.json ，選相符的 packet，讀取 rows 並核對 count，依 rule 計算。製圖用 Python。無法執行或缺界線時原樣回傳 route.url 供瀏覽器自動製圖。
-其他統計表格先查 ${base}api/tables.json ，依題意讀取 packet。其他需求查 ${base}index.json 及 ${base}START.md ，按課綱或主題找卡片。只有來源線索不可當作已取得資料。無相符設定或無法讀取時請明說，不猜數值或網址，請我到 ${base}handoff.html 選資料重新複製，或附 CSV。`}`
+臺灣農業先讀 ${base}api/agriculture.json ，區分期作與年度、稻穀與糙米。其他統計表格先查 ${base}api/tables.json ，依題意讀取 packet。找原始來源先查 ${base}api/discovery.json ，依主題讀取分頁，核對原站與限制。其他需求查 ${base}index.json 及 ${base}START.md ，按課綱或主題找卡片。只有來源線索不可當作已取得資料。無相符設定或無法讀取時請明說，不猜數值或網址，請我到 ${base}handoff.html 選資料重新複製，或附 CSV。`}`
     if (pending) el('request').value = ''
     if (fileURL) URL.revokeObjectURL(fileURL)
     el('personal').hidden = pending || !question.value.trim()

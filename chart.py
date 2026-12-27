@@ -133,6 +133,10 @@ def special(kind,rows,opts):
 def draw(mode,raw):
  d=json.loads(raw)
  if mode=="R3901":
+  if isinstance(d,list) and len(d)==28 and 'D1C' in d[0]:
+   assert all(r['NC']=='3' and r['D2C']=='93' and r['D3C']=='2022' and r['MN']=='Pessoas' for r in d[1:])
+   series=[dict(localidade=dict(id=r['D1C'],nome=r['D1N']),serie={'2022':r['V']}) for r in d[1:]]
+   d=[dict(id='93',unidade='Pessoas',resultados=[dict(series=series)])]
   a,=d
   assert a['id']=='93' and a['unidade']=='Pessoas'
   b,=a['resultados']

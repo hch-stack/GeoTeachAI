@@ -1,0 +1,8 @@
+AG313 農情調查｜各項稻作同期比較查詢
+https://agr.afa.gov.tw/afa/pgricecomp_cond.jsp
+農業部農糧署 · 農情查詢表 · 入口抽查 2026-12-27
+稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。
+原站公開查詢。轉製與再散布請核對使用規定。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+僅在題意相符時使用實測表單範例，核對原表欄位，取不到請老師下載。{"label": "113 與 114 年一期作 · 雲林縣稉稻同期比較", "method": "POST", "url": "https://agr.afa.gov.tw/afa/pgricecomp.jsp", "encoding": "application/x-www-form-urlencoded", "params": {"isPrint": "", "crop": "C01", "item": "01", "accountingyearS": "113", "accountingyearE": "114", "ctype": "1", "city": "0009", "town": "00"}, "returns": "HTML"}
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

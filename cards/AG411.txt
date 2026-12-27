@@ -1,0 +1,8 @@
+AG411 全臺縣市作物結構及收穫面積
+https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS8zOTE5Ni84NGE5OTc3YS1jZDA1LTQ0MjctYTQ1MS1jYTg4ZDJhNmIxNTMuY3N2&n=5Zyw5pa55Ym155Sf6LOH5paZ5bqrX%2bi%2bsueUouWPiuS9nOeJqee1kOaniy5jc3Y%3d&icon=.csv
+https://data.gov.tw/dataset/113774
+國家發展委員會 · 可讀文字表 · 入口抽查 2026-12-27
+收穫面積用公頃，產量用公噸。先核對年份，不與產量表重複加總。
+政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

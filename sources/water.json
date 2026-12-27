@@ -411,5 +411,137 @@
   "links": [
    "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D,V%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D,SST%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D,N%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D"
   ]
+ },
+ {
+  "id": "EXT021",
+  "title": "太平洋｜51001浮標風浪與海溫",
+  "links": [
+   "https://www.ndbc.noaa.gov/data/realtime2/51001.txt"
+  ],
+  "provider": "NOAA NDBC",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "前兩列是欄名和單位。核對 WVHT、WTMP 與時間，MM 代表缺值。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT026",
+  "title": "太平洋｜Niño3.4月海表溫度",
+  "links": [
+   "https://psl.noaa.gov/data/correlation/nina34.data"
+  ],
+  "provider": "NOAA PSL",
+  "kind": "text",
+  "checked": "2026-12-27",
+  "limit": "每年十二欄，排除 -99.99。這是海溫，與三個月距平指數不同。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT027",
+  "title": "全球｜珊瑚白化累積熱壓力",
+  "links": [
+   "https://coralreefwatch.noaa.gov/product/5km/index_5km_dhw.php"
+  ],
+  "provider": "NOAA Coral Reef Watch",
+  "kind": "guide",
+  "checked": "2026-12-27",
+  "limit": "查 5 公里 DHW 產品，熱壓力不等於實際白化比例。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT031",
+  "title": "英格蘭｜水文站點與河流",
+  "links": [
+   "https://environment.data.gov.uk/flood-monitoring/id/stations?_limit=5"
+  ],
+  "provider": "英格蘭環境署",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "items 僅五站，查站碼與 measures 再取測值，不以站點推論淹水。",
+  "terms": "Open Government Licence v3.0，依原站 meta.licence 署名。"
+ },
+ {
+  "id": "EXT032",
+  "title": "加拿大｜水文測站空間分布",
+  "links": [
+   "https://api.weather.gc.ca/collections/hydrometric-stations/items?limit=5&f=json"
+  ],
+  "provider": "加拿大環境與氣候變遷部",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "features 僅五站，依測站代碼找流量，位置不是流量值。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT041",
+  "title": "全球｜HydroBASINS分級集水區",
+  "links": [
+   "https://www.hydrosheds.org/products/hydrobasins"
+  ],
+  "provider": "HydroSHEDS",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "選流域層級與洲別後下載。不同階層彼此包含，不重複計算面積。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT048",
+  "title": "全球｜淡水水質監測資料入口",
+  "links": [
+   "https://www.gemstat.org/"
+  ],
+  "provider": "UNEP GEMStat",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查站點、採樣時間與檢測單位，取得完整資料可能另有申請條件。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT051",
+  "title": "全球｜衛星地表水體變遷",
+  "links": [
+   "https://global-surface-water.appspot.com/download"
+  ],
+  "provider": "歐盟聯合研究中心",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "依圖幅、期間選產品。水面出現頻率不是水深。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT157",
+  "title": "全球｜海底地形與水深格網",
+  "links": [
+   "https://www.gebco.net/data-products/gridded-bathymetry-data"
+  ],
+  "provider": "GEBCO",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "確認版本、格距與垂直基準，插值結果不適合航海。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT159",
+  "title": "全球｜世界海洋圖集溫鹽分布",
+  "links": [
+   "https://www.ncei.noaa.gov/products/world-ocean-atlas"
+  ],
+  "provider": "NOAA NCEI",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查深度層、季節與平均期間，氣候態非即時海況。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT162",
+  "title": "全球｜剖面浮標溫鹽觀測",
+  "links": [
+   "https://argo.ucsd.edu/data/"
+  ],
+  "provider": "Argo",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "依浮標、剖面與深度選值，先查品質旗標及校正狀態。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

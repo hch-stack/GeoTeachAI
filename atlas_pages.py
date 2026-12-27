@@ -25,7 +25,7 @@ body+='<h2>同一年，為什麼人口數不同？</h2><section class="panel"><h
 for j,k in enumerate(['IBGE','WDI']):body+='<p>'+link(contrast['links'][j],k+' 原始資料')+f'　{contrast[k]:,} 人</p>'
 body+=f'<p>兩者相差 {contrast["difference"]:,} 人。'+esc(contrast['note'])+'</p><p>'+link('data/R3901.html','查普查資料')+'　'+link('api/comparison.json','比對紀錄')+'　'+link('api/verified.json','世界銀行查核清單')+'</p></section>'
 page('compare.html','世界指標、跨年與跨來源比較',body)
-quick=['GeoTeachAI 地理教學 AI · 11 類共 1,409 卡，373 份 CSV。完整目錄 '+site+'index.json','只引用下列已列明的值。請附卡號與原始來源，說明是否親自讀到原站。無法執行 Python 時提供完整連結。']
+quick=[f'GeoTeachAI 地理教學 AI · 11 類共 {len(D):,} 卡，373 份 CSV。完整目錄 '+site+'index.json','只引用下列已列明的值。請附卡號與原始來源，說明是否親自讀到原站。無法執行 Python 時提供完整連結。']
 for k in ['C02','C08','C49','C31','C75','C110','C05','RG01']:
  d=D[k]
  quick.extend([k+' · '+d['title']+' · '+d['period'],d['links'][0],d['csv']])

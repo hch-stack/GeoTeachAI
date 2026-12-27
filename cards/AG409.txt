@@ -1,0 +1,8 @@
+AG409 臺南市農產面積及產量
+https://soa.tainan.gov.tw/Api/Service/Get/c26e9c10-ac94-471a-aaae-a667d188ef4e
+https://data.gov.tw/dataset/52989
+臺南市政府農業局 · 可讀 JSON · 入口抽查 2026-12-27
+讀取 data，年度欄可能帶有隱藏字元。種植面積不是收穫面積。
+政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -825,7 +825,8 @@
   "id": "R3901",
   "title": "巴西人口普查各聯邦單位",
   "links": [
-   "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D"
+   "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D",
+   "https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022"
   ]
  },
  {
@@ -1122,5 +1123,161 @@
    "https://api.worldbank.org/v2/country?per_page=400&format=json",
    "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
   ]
+ },
+ {
+  "id": "EXT000",
+  "title": "美國｜2020普查人口族群分類",
+  "links": [
+   "https://api.census.gov/data/2020/dec/pl/groups/P1.json"
+  ],
+  "provider": "美國人口普查局",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "variables 是 P1 題組欄位說明，非人口數。分類依美國普查定義。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT002",
+  "title": "挪威｜區域年齡與性別人口表",
+  "links": [
+   "https://data.ssb.no/api/v0/en/table/07459"
+  ],
+  "provider": "挪威統計局",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "07459 的 variables 為查詢維度，須再選區域與年度。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT003",
+  "title": "瑞典｜地區人口與婚姻狀態",
+  "links": [
+   "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy"
+  ],
+  "provider": "瑞典統計局",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "variables 為維度。按年齡、性別與地區取值，總計不能與細項相加。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT008",
+  "title": "歐洲｜2023年元旦人口",
+  "links": [
+   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?lang=en&age=TOTAL&sex=T&time=2023"
+  ],
+  "provider": "Eurostat",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "依 id、size 與 dimension.geo 解讀 value，排除跨國合計並核對 status。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT015",
+  "title": "全球｜2023年難民與境內流離失所者",
+  "links": [
+   "https://api.unhcr.org/population/v1/population/?year=2023&limit=5"
+  ],
+  "provider": "UNHCR",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "items 為彙總，refugees 與 idps 定義不同，不能據此推斷雙邊遷移。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT016",
+  "title": "全球｜出生時平均預期壽命",
+  "links": [
+   "https://ghoapi.azureedge.net/api/WHOSIS_000001?$top=5"
+  ],
+  "provider": "WHO",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "value 僅五筆，核對 SpatialDim、TimeDim、Dim1、NumericValue 和上下界。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT113",
+  "title": "墨西哥｜人口結構與人口統計",
+  "links": [
+   "https://www.inegi.org.mx/temas/estructura/"
+  ],
+  "provider": "墨西哥INEGI",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查人口普查或調查年份，先核對州、市鎮尺度與年齡分組。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT117",
+  "title": "紐西蘭｜人口與遷移統計",
+  "links": [
+   "https://www.stats.govt.nz/topics/population/"
+  ],
+  "provider": "紐西蘭統計局",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "區分普查、常住人口估計和移民流量，注意統計年度。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT123",
+  "title": "烏干達｜人口普查與地區資料",
+  "links": [
+   "https://www.ubos.org/"
+  ],
+  "provider": "烏干達統計局",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "確認普查年度和行政區調整，報告入口不等於已取得數值。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT125",
+  "title": "坦尚尼亞｜人口與社經統計",
+  "links": [
+   "https://www.nbs.go.tz/"
+  ],
+  "provider": "坦尚尼亞國家統計局",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "核對統計範圍是否含桑吉巴，再比較人口與經濟資料。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT126",
+  "title": "沙烏地阿拉伯｜人口與勞動統計",
+  "links": [
+   "https://www.stats.gov.sa/en"
+  ],
+  "provider": "沙烏地阿拉伯統計總局",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "注意公民與全體居民口徑、勞動年齡及季度。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT129",
+  "title": "吉爾吉斯｜區域人口與遷徙",
+  "links": [
+   "https://www.stat.gov.kg/en/"
+  ],
+  "provider": "吉爾吉斯國家統計委員會",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "區分常住人口、遷入及淨遷移，確認年份及行政區版本。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT133",
+  "title": "馬來西亞｜州別人口年齡與族群",
+  "links": [
+   "https://api.data.gov.my/data-catalogue?id=population_state&limit=5"
+  ],
+  "provider": "馬來西亞統計局",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "僅五筆，核對人口單位和 date。overall 與分組不能重複加總。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

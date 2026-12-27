@@ -36,7 +36,7 @@ async function run(){
  status('啟動瀏覽器內的 Python，首次載入需要一些時間…')
  const py=await python()
  if(token!==serial)return
- let r=current,raw='',rows=[],geo={}
+ let r=current,raw='',rows=[],geo={},origin=''
  if(own){
   const type=$('type').value,credit=$('author').value.trim(),cols=[...$('fields').querySelectorAll('select')].map(s=>+s.value)
   if(!table||!credit||new Set(cols).size!==cols.length)throw Error('請選擇不同欄位並填寫來源、期間。')
@@ -53,7 +53,20 @@ async function run(){
   if(id==='R3901'){
    const file=$('br').files[0]
    if(file&&file.size>1e6)throw Error('請選取 IBGE 原始 JSON。')
-   raw=file?await file.text():await request($('fallback').querySelector('a').href,false)
+   if(file){raw=await file.text(); origin='自備檔案。'}
+   else {
+    try {
+     const response=await fetch($('fallback').querySelector('a').href,{signal:AbortSignal.timeout(10000)})
+     if(!response.ok)throw Error()
+     raw=await response.text()
+     origin='IBGE 官方服務。'
+    } catch {
+     if(token!==serial)return
+     status('正在改查同一機構的 SIDRA 服務…')
+     raw=await request($('sidra').href,false)
+     origin='IBGE SIDRA 備援。'
+    }
+   }
   }else [rows,geo]=await Promise.all([request('api/'+id+'.json'),r.geo?request(r.geo==='districts'?'districts.json':'geo/'+r.geo+'.json'):{}])
  }
  if(token!==serial)return
@@ -62,7 +75,7 @@ async function run(){
  if(token!==serial)return
  $('output').src=$('save').href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
  $('output').alt=r.title;$('save').download=r.params.id+'-'+r.params.chart+'.svg'
- $('output').hidden=$('save').hidden=false;status(note);showRows(items)
+ $('output').hidden=$('save').hidden=false;status(origin+note);showRows(items)
  }catch(e){
  if(token!==serial)return
  console.warn(e);status(e.name==='Error'?e.message:own&&$('type').value==='map'?'請確認地區與所選範圍一致、沒有重複、百分比在 0 至 100 之間，且不要輸入 % 符號。':own?'請確認值為有限數字、沒有空白，折線圖第一欄須遞增，長條圖不接受負值或重複名稱。':'無法完成製圖。請查看資料來源及版本，未核實不會出圖。',true)

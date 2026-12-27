@@ -1,17 +1,28 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
 # 地理教學 AI · GeoTeachAI
+
+[臺灣農業資料](https://hch-stack.github.io/GeoTeachAI/agriculture.html) · [農情查詢 AI 目錄](https://hch-stack.github.io/GeoTeachAI/api/agriculture.json)
+
+臺灣農業先按 groups.task 選資料。農糧署農情報告資源網提供作物、稻作與縣市、鄉鎮查詢。先核對期作與作物代碼，依 example 讀取原站報表。無法送出表單時請老師下載，不把查詢頁當數值。先讀 warning，勿混用合計有差異的表格。
+
 作者 **HgeoH**　·　[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)
 
 [推薦資料](https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest) · [回報錯誤或更正](https://forms.gle/mjpzQpvxg2ZSvfqYA) · [共同維護與審查制度](CONTRIBUTING.md)
 
-**[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,409 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
+**[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,519 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
+
+### 依主題找資料來源
+
+[外部來源選單](https://hch-stack.github.io/GeoTeachAI/external.html) · [AI 分頁目錄](https://hch-stack.github.io/GeoTeachAI/api/discovery.json) · [主機名與卡號對照](https://hch-stack.github.io/GeoTeachAI/api/discovery/hosts.json)
+
+先按主題選頁，每頁最多 32 張卡。不同主機或 API 可能屬於同一上游。網站可開啟不代表可自由轉載或已取得所有資料。
 
 ### 直接讀取數值
 
 [完整表格目錄](https://hch-stack.github.io/GeoTeachAI/api/tables.json) 收錄 373 份 CSV 快照。依標題與期間開啟 packet，檢查 fields、rows、count 和 source，再用 routes 選擇圖表。只看目錄無法查證原始數值。
 
-巴西 2022 年普查 R3901 須[另查 IBGE 原始資料](https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D)。若無法讀取，請加總[已核對版本的五組小計](https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json)並說明限制。可查看[既有 Python 長條圖](https://hch-stack.github.io/GeoTeachAI/R3901.svg)。不可宣稱已逐筆取得原始值或親自執行 Python。
+巴西 2022 年普查 R3901 須[另查 IBGE 原始資料](https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D)。第一個入口失效時請讀[同機構 SIDRA 備援](https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022)，跳過欄名列，依 D1C 核對 27 個單位並加總 V，州排名排除 53。若仍無法讀取，請加總[已核對版本的五組小計](https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json)並說明限制。可查看[既有 Python 長條圖](https://hch-stack.github.io/GeoTeachAI/R3901.svg)。不可宣稱已逐筆取得原始值或親自執行 Python。
 
 ### [交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)
 
@@ -22,7 +33,7 @@
 
 ### 先選用途
 
-- [教師資料目錄](https://hch-stack.github.io/GeoTeachAI/directory.html) 有 11 個主題，可用地名、指標及用途篩選 1,409 張卡。1,035 張只列來源，373 張有固定 CSV，1 張查詢巴西官方服務。卡片數不等於獨立機構數。
+- [教師資料目錄](https://hch-stack.github.io/GeoTeachAI/directory.html) 有 11 個主題，可用地名、指標及用途篩選 1,519 張卡。1,145 張只列來源，373 張有固定 CSV，1 張查詢巴西官方服務。卡片數不等於獨立機構數。
 - [可製圖清單](https://hch-stack.github.io/GeoTeachAI/charts.html) 可選年份、尺度或圖種。點選後由瀏覽器執行 Python，首次需連線載入 Pyodide。完成後可下載 SVG。
 - [自備 Excel 或 CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1) 限 2 MB、500 筆、30 欄，取第一張工作表。日期建議改為年份，百分比轉為 0 至 100 數值。地圖須用 ISO 三碼或臺灣完整行政區名。請核對原始值、來源與期間。
 - [AI 與程式入口](https://hch-stack.github.io/GeoTeachAI/ai.html) 提供主題、來源、欄位、原始連結及 [1,499 組可用設定](api/charts.json)。AI 若無法讀取網站，打開資料卡「複製給 AI」。本庫無付費 AI 服務。原站另有使用條款。
@@ -45,7 +56,7 @@
 
 > 請先讀 https://hch-stack.github.io/GeoTeachAI/ai.html ，查核資料卡、原始機關、時間和單位。需要製圖時請用 Python，無法執行請從 https://hch-stack.github.io/GeoTeachAI/api/charts.json 原樣提供符合的製圖網址。資料不足請明說，不要猜。我的問題是臺中市哪些區高齡人口比例較高？
 
-若 AI 讀不到網頁，請用線上工具搜尋主題，按「複製給 AI」，再補上問題。也能直接貼 [純文字入口](start.txt) 的內容。[完整索引](index.json) 含 11 類來源線索。1,409 筆線索中有 373 份固定快照，另有巴西官方即時取值。快照並非獨立來源，請保留 CSV 完整署名、限制與授權。
+若 AI 讀不到網頁，請用線上工具搜尋主題，按「複製給 AI」，再補上問題。也能直接貼 [純文字入口](start.txt) 的內容。[完整索引](index.json) 含 11 類來源線索。1,519 筆線索中有 373 份固定快照，另有巴西官方即時取值。快照並非獨立來源，請保留 CSV 完整署名、限制與授權。
 
 ### 臺中市教學地圖
 
@@ -68,7 +79,7 @@
 
 ## 資料範圍與查證
 
-本版提供 1,409 筆查找線索，按標題初步分類。同一來源可能對應好幾個問題。索引本身沒有觀測值。另附 373 份固定統計快照，請保留各 CSV 所列的完整署名、授權及限制。快照與原站同源。本庫未保證所有連結均可直接下載、持續免費或允許轉載。遇到機關改版、登入要求或授權不明，請查閱原站規定。
+本版提供 1,519 筆查找線索，按標題初步分類。同一來源可能對應好幾個問題。索引本身沒有觀測值。另附 373 份固定統計快照，請保留各 CSV 所列的完整署名、授權及限制。快照與原站同源。本庫未保證所有連結均可直接下載、持續免費或允許轉載。遇到機關改版、登入要求或授權不明，請查閱原站規定。
 
 AI 請先讀 [取用說明](AI.md)。歡迎參考 [共同維護方式](CONTRIBUTING.md) 協助勘誤。
 
