@@ -29,3 +29,7 @@ python geoteach.py C49 1
 ## 維護與驗收
 
 修改來源、CSV、chart.py、ready.py 或 runner.part 後，執行 python build.py 重建。不可手改 geoteach.py 和 api/ready。執行 python -m unittest discover、python quality.py 及 python verify.py。審查者另須實際核對來源、授權、單位及分析適用性，自動測試只驗證資料一致性和可重現性。
+
+## 訪客模式與讀取限制
+
+入口的 quick 由原表產生，控制在 32,000 位元組內，方便無法持續開啟下層網址的 AI 閱讀。rows 是指定卡片的完整數值列。農業最高值保留並列，巴西小計僅供加總，兩者都不可當作完整原表。統計表本身沒有界線時，須另查 packet 的 boundaries。未讀取界線不得聲稱已驗證位置。各主題的 table 指向較小的統計檔，連線資料則留空。若網址無法取用，教師仍可上傳原始資料包。
