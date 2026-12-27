@@ -1,0 +1,38 @@
+{
+ "id": "G-GE5104",
+ "title": "年距平從哪個月起算？",
+ "sources": [
+  "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+  "https://data.giss.nasa.gov/gistemp/"
+ ],
+ "hosts": [
+  "data.giss.nasa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "英國氣象局 HadCRUT5 · 產品不同，原始獨立性未證。重設共同基期及年度起算月後比較距平。南北半球與高緯區須分開並做面積加權。",
+ "leads_not_proof": [
+  "https://www.metoffice.gov.uk/hadobs/hadcrut5/",
+  "https://data.giss.nasa.gov/gistemp/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.metoffice.gov.uk/hadobs/hadcrut5/",
+  "provider": "英國氣象局 HadCRUT5",
+  "scope": "重設共同基期及年度起算月後比較距平。南北半球與高緯區須分開並做面積加權。",
+  "checked": true,
+  "evidence_urls": [
+   "https://data.giss.nasa.gov/gistemp/",
+   "https://www.metoffice.gov.uk/hadobs/hadcrut5/"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "GISTEMP v4 使用 GHCN v4 和 ERSST v5，HadCRUT5 使用 CRUTEM5 和 HadSST4。分析分開，測站和船舶觀測可能重疊。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

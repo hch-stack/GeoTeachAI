@@ -1,0 +1,36 @@
+{
+ "id": "G-A03",
+ "title": "全球城市位置",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_populated_places.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GeoNames · 可能共用資料，待追溯。已讀 GeoNames 地名下載目錄。以地名、要素類別及地區配對座標，避免同名誤配；須追查共用地名上游。",
+ "leads_not_proof": [
+  "https://download.geonames.org/export/dump/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://download.geonames.org/export/dump/",
+  "provider": "GeoNames",
+  "scope": "已讀 GeoNames 地名下載目錄。以地名、要素類別及地區配對座標，避免同名誤配；須追查共用地名上游。",
+  "checked": true,
+  "evidence_urls": [
+   "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_populated_places.zip",
+   "https://download.geonames.org/export/dump/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "兩套地名庫可能互相引用，須查單一地名的原始位置記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

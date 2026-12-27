@@ -1,0 +1,33 @@
+{
+ "id": "C08",
+ "title": "12 月戶籍人口與 65 歲以上人數",
+ "sources": [
+  "https://data.gov.tw/dataset/77132"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "77132": "戶政司"
+ },
+ "wdi": {},
+ "period": "2025 年底",
+ "unit": "人",
+ "status": "同源核算",
+ "independence": "未確認",
+ "next_check": "同為戶政司，僅比 2025 年底總人口，未驗證高齡人數。",
+ "leads_not_proof": [
+  "https://hch-stack.github.io/GeoTeachAI/api/C08.json",
+  "https://hch-stack.github.io/GeoTeachAI/api/T36114.json"
+ ],
+ "evidence": {
+  "cards": [
+   "C08",
+   "T36114"
+  ],
+  "matched": 368,
+  "unmatched": [],
+  "population_discrepancy": []
+ },
+ "layers": []
+}

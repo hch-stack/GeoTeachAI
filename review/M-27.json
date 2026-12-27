@@ -1,0 +1,36 @@
+{
+ "id": "M-27",
+ "title": "地震規模和震度",
+ "sources": [
+  "https://scweb.cwa.gov.tw/"
+ ],
+ "hosts": [
+  "scweb.cwa.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USGS · 可能共用資料，待追溯。比對感震回報與震度，與臺灣震度分級不同；不作防震操作規範。",
+ "leads_not_proof": [
+  "https://earthquake.usgs.gov/data/dyfi/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://earthquake.usgs.gov/data/dyfi/",
+  "provider": "USGS",
+  "scope": "比對感震回報與震度，與臺灣震度分級不同；不作防震操作規範。",
+  "checked": true,
+  "evidence_urls": [
+   "https://scweb.cwa.gov.tw/",
+   "https://earthquake.usgs.gov/data/dyfi/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "須查事件解算機構、首選震源與測站到時清單，目錄間可能轉載或共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

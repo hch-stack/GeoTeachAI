@@ -1,0 +1,38 @@
+{
+ "id": "ZE04",
+ "title": "馬里亞納海溝｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=12.0,139.00000|12.0,139.27500|12.0,139.55000|12.0,139.82500|12.0,140.10000|12.0,140.37500|12.0,140.65000|12.0,140.92500|12.0,141.20000|12.0,141.47500|12.0,141.75000|12.0,142.02500|12.0,142.30000|12.0,142.57500|12.0,142.85000|12.0,143.12500|12.0,143.40000|12.0,143.67500|12.0,143.95000|12.0,144.22500|12.0,144.50000|12.0,144.77500|12.0,145.05000|12.0,145.32500|12.0,145.60000|12.0,145.87500|12.0,146.15000|12.0,146.42500|12.0,146.70000|12.0,146.97500|12.0,147.25000|12.0,147.52500|12.0,147.80000|12.0,148.07500|12.0,148.35000|12.0,148.62500|12.0,148.90000|12.0,149.17500|12.0,149.45000|12.0,149.72500|12.0,150.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（144.5°, 12.0°）。ETOPO1 -9971 m，ETOPO 2022 最近格心 -10511.0 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6120][19470]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6120][19470]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（144.5°, 12.0°）。ETOPO1 -9971 m，ETOPO 2022 最近格心 -10511.0 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

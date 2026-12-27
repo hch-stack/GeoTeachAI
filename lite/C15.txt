@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C15.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C15.csv
 共 3 筆。第一列核對 澳洲 | AUS | 2022 | 2.65480799539006 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C15.json
 畫圖 1 大洋洲｜農林漁業附加價值占 GDP · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=C15&year=2022&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 澳洲 | AUS | 2022 | 2.65480799539006 | %

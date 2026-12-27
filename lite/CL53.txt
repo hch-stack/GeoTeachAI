@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL53.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL53.csv
 共 24 筆。第一列核對 維拉港 | 168.32 | -17.73 | 1 | 27.66 | 6.35
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL53.json
 畫圖 1 維拉港｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL53&year=2001-2025&chart=climate&place=%E7%B6%AD%E6%8B%89%E6%B8%AF
 畫圖 2 荷尼阿拉｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL53&year=2001-2025&chart=climate&place=%E8%8D%B7%E5%B0%BC%E9%98%BF%E6%8B%89
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

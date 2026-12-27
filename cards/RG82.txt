@@ -16,3 +16,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/RG82.csv
 巴西｜零至十四歲人口占比（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=BRA&metric=SP.POP.0014.TO.ZS
 https://hch-stack.github.io/GeoTeachAI/api/RG82-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/RG82.json

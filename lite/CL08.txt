@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL08.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL08.csv
 共 24 筆。第一列核對 德里 | 77.21 | 28.61 | 1 | 13.61 | 0.53
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL08.json
 畫圖 1 德里｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL08&year=2001-2025&chart=climate&place=%E5%BE%B7%E9%87%8C
 畫圖 2 加爾各答｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL08&year=2001-2025&chart=climate&place=%E5%8A%A0%E7%88%BE%E5%90%84%E7%AD%94
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

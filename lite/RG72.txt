@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG72.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG72.csv
 共 36 筆。第一列核對 智利 | CHL | 2010 | 11.317663311545 | 9.88717359213424
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG72.json
 畫圖 1 智利｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=CHL&metric=NY.GDP.MINR.RT.ZS
 畫圖 2 智利｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=CHL&metric=NV.IND.MANF.ZS
 畫圖 3 智利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=scatter&country=CHL

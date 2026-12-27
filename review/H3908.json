@@ -1,0 +1,35 @@
+{
+ "id": "H3908",
+ "title": "定期航運連通性",
+ "sources": [
+  "https://unctadstat.unctad.org/datacentre/dataviewer/US.LSCI"
+ ],
+ "hosts": [
+  "unctadstat.unctad.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 同源或同系列。核對航運連通性年度及基期；可能直接採用 UNCTAD。",
+ "leads_not_proof": [
+  "https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ",
+  "provider": "世界銀行 WDI",
+  "scope": "核對航運連通性年度及基期；可能直接採用 UNCTAD。",
+  "checked": true,
+  "evidence_urls": [
+   "https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "世界銀行此項指標明列來源為 UNCTAD，屬轉載。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

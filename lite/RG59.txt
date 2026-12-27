@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG59.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG59.csv
 共 36 筆。第一列核對 加彭 | GAB | 2010 | 33.5096734280311 | 30.8276344945018
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG59.json
 畫圖 1 安哥拉｜石油租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG59&year=2010-2021&chart=line&country=AGO&metric=NY.GDP.PETR.RT.ZS
 畫圖 2 安哥拉｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG59&year=2010-2021&chart=line&country=AGO&metric=NV.SRV.TOTL.ZS
 畫圖 3 安哥拉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG59&year=2010-2021&chart=scatter&country=AGO

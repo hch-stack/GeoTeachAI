@@ -1,0 +1,38 @@
+{
+ "id": "CU10",
+ "title": "美國黃豆加工",
+ "sources": [
+  "https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-animal-food-and-beyond"
+ ],
+ "hosts": [
+  "www.fda.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "FAOSTAT · 上游待核。按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。",
+ "leads_not_proof": [
+  "https://bulks-faostat.fao.org/production/datasets_E.json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://bulks-faostat.fao.org/production/datasets_E.json",
+  "provider": "FAOSTAT",
+  "scope": "按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。",
+  "checked": true,
+  "original_url": "https://www.fao.org/faostat/en/#data",
+  "original_http": "200",
+  "original_result": "僅前端框架",
+  "evidence": "讀到 QCL 作物及畜牧資料集與 FBS 食物平衡表下載清單，未取國別數值。",
+  "relation": "上游待核",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "上游待核",
+  "reason": "讀到 QCL 作物及畜牧資料集與 FBS 食物平衡表下載清單，未取國別數值。"
+ },
+ "origin_status": "上游待核"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "G-R085",
+ "title": "五年前居住地",
+ "sources": [
+  "https://www.stats.govt.nz/places/nz/new-zealand/",
+  "https://www.stats.govt.nz/about-us/copyright/"
+ ],
+ "hosts": [
+  "www.stats.govt.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "紐西蘭研究資料庫 Figure.NZ · 可能共用資料，待追溯。比對五年前居住地的區域表，通常轉載紐西蘭統計局。",
+ "leads_not_proof": [
+  "https://figure.nz/",
+  "https://www.stats.govt.nz/about-us/copyright/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://figure.nz/",
+  "provider": "紐西蘭研究資料庫 Figure.NZ",
+  "scope": "比對五年前居住地的區域表，通常轉載紐西蘭統計局。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.stats.govt.nz/places/nz/new-zealand/",
+   "https://figure.nz/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

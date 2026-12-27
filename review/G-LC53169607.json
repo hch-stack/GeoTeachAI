@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53169607",
+ "title": "新竹縣立案補習班名冊",
+ "sources": [
+  "https://data.gov.tw/dataset/169607",
+  "https://ws.hsinchu.gov.tw/001/Upload/1/opendata/8774/2560/0361613d-d1be-438a-8fe5-6a67dd915a30.xlsx"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ws.hsinchu.gov.tw"
+ ],
+ "provider": {
+  "169607": "新竹縣政府教育局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/169607"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -2,3 +2,4 @@ G-WD5319 初等教育年數（年）
 https://data.worldbank.org/indicator/SE.PRM.DURS
 https://api.worldbank.org/v2/country/all/indicator/SE.PRM.DURS?date=2022&format=json&per_page=400
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查原始史料或普查問卷。保留自我認同、調查語言及年代。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/G-WD5319.json

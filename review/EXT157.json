@@ -1,0 +1,36 @@
+{
+ "id": "EXT157",
+ "title": "全球｜海底地形與水深格網",
+ "sources": [
+  "https://www.gebco.net/data-products/gridded-bathymetry-data"
+ ],
+ "hosts": [
+  "www.gebco.net"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA NCEI ETOPO · 產品不同，原始獨立性未證。比對海床高度、格心與垂直基準，可能共用測深。",
+ "leads_not_proof": [
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+  "provider": "NOAA NCEI ETOPO",
+  "scope": "比對海床高度、格心與垂直基準，可能共用測深。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.gebco.net/data-products/gridded-bathymetry-data",
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "不同地形衍生產品，未排除共享高程、河網或測深。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

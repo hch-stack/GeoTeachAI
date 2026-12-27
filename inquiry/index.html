@@ -1,0 +1,168 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>地理探究資料｜GeoTeachAI</title><style>
+    body{font:17px/1.8 system-ui;background:#f6f8f2;color:#1c3c30;max-width:840px;margin:auto;padding:4vw}a{color:#185f57;text-underline-offset:4px}details{padding:16px;background:white;border-radius:12px;margin:12px 0}summary{cursor:pointer;font-weight:bold}p{overflow-wrap:anywhere}img{width:100%}a{display:inline-block;margin-right:1em}h1{line-height:1.2}small{color:#57655c}</style><a href="../index.html">地理教學 AI</a><small>HgeoH</small><h1>從地理問題找資料</h1><p>點開主題，先看資料能回答什麼，再下載表格或圖片。要交給 AI，請複製下方的文字目錄網址。</p><a href="guide.txt">文字目錄</a><a href="index.json">程式用目錄</a><a href="#global">世界銀行跨年查詢</a>
+<details><summary>臺灣落花生與芒果｜2021–2025</summary><p>2025 落花生收量雲林 35,007,453、彰化 7,423,920 公斤。臺南本地種與改良種芒果合計依年為 82,761,171、45,544,906、87,926,997、61,914,224、43,981,459 公斤，沒有逐年增加。</p><p>農糧署全年作。以縣市表畫折線，鄉鎮另查。同名作物只取一個尺度。查詢民國 110–114 年，102 落花生、620 本地種、621 改良種。 縣市名與鄉鎮名已統一台、臺用字。</p>
+<a download href="county.csv">下載 county.csv</a>
+<a download href="town.csv">下載 town.csv</a>
+<a download href="audit.csv">下載 audit.csv</a>
+<img src="mango.png" loading="lazy" alt="臺灣落花生與芒果｜2021–2025">
+<a download href="mango.png">下載 mango.png</a>
+<p><strong>如何查證</strong>　同源內部核對。縣市減鄉鎮合計差額最多 3 公斤，保留差值，差因不明。未列不補零。</p><a href="1.txt">交給 AI 的文字</a>
+<a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">來源 1 · agr.afa.gov.tw</a>
+<a href="https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp">來源 2 · agr.afa.gov.tw</a>
+<a href="https://data.gov.tw/dataset/7302">來源 3 · data.gov.tw</a>
+<p><small>政府資料開放授權條款第 1 版 https://data.gov.tw/license 請標明機關、資料名與整理方式。</small></p></details>
+<details><summary>豬與乳牛｜2020 全國普查及縣市查詢</summary><p>主計總處 2020 農林漁牧業普查有 91,884 頭產乳牛、41,441 頭未產乳牛。只有全國資料。縣市 API 本輪逾時，不可推斷屏東、宜蘭或縣市排名。</p><p>先向農業部查 36351 同年度、同類別、頭數，確認調查日與範圍。乳牛和產乳牛分開，不能改用牛乳產量。</p>
+<a download href="livestock.csv">下載 livestock.csv</a>
+<p><strong>如何查證</strong>　17489 僅核對產乳牛。兩組農業部資料上游可能相同。普查與行政統計須先查定義，未完成獨立比對。</p><a href="2.txt">交給 AI 的文字</a>
+<a href="https://data.gov.tw/dataset/72655">來源 1 · data.gov.tw</a>
+<a href="https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232481/mp01105a109.xml">來源 2 · ws.dgbas.gov.tw</a>
+<a href="https://data.moa.gov.tw/service/opendata/agrstatUnit.aspx?item_code=CD0120&amp;dimension_group_code_1=XX11&amp;dimension_group_code_2=CD01&amp;IsTransData=1&amp;UnitId=566">來源 3 · data.moa.gov.tw</a>
+<a href="https://data.moa.gov.tw/Service/OpenData/DataFileService.aspx?UnitId=278&amp;IsTransData=1">來源 4 · data.moa.gov.tw</a>
+<a href="https://data.gov.tw/dataset/36351">來源 5 · data.gov.tw</a>
+<a href="https://data.gov.tw/dataset/17489">來源 6 · data.gov.tw</a>
+<p><small>政府資料開放授權條款第 1 版 https://data.gov.tw/license 請標明機關、資料名與整理方式。</small></p></details>
+<details><summary>臺灣 25 站｜降雨日數、雨量、氣溫及風速</summary><p>中央氣象署 1991–2020 年 12、1、2 月平均雨日合計，基隆 57.0 天、高雄 9.2 天。基隆較常需要雨具。</p><p>降水達 0.1 毫米的日數才算雨日。只能比較平均頻率，不預報出遊日。新竹為 1992–2020，按期間分組。</p>
+<a download href="normal.csv">下載 normal.csv</a>
+<p><strong>如何查證</strong>　可向 https://codis.cwa.gov.tw/StationData 以同站逐日值重算，屬同源，不拿格網估計冒充測站。</p><a href="3.txt">交給 AI 的文字</a>
+<a href="https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html">來源 1 · www.cwa.gov.tw</a>
+<a href="https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_precpday.html">來源 2 · www.cwa.gov.tw</a>
+<a href="https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_precp.html">來源 3 · www.cwa.gov.tw</a>
+<a href="https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_tx.html">來源 4 · www.cwa.gov.tw</a>
+<a href="https://www.cwa.gov.tw/V8/C/C/Statistics/MonthlyMean/MOD/Taiwan_ws.html">來源 5 · www.cwa.gov.tw</a>
+<p><small>中央氣象署月平均資料，引用請註明來源、統計期間及測站。依 https://www.cwa.gov.tw/V8/C/information.html 註明出處，不代表機關認可。</small></p></details>
+<details><summary>澎湖與臺北｜同年風速和風向</summary><p>NOAA NCEI 全球逐時資料 1997 年兩站共同 2,707 個時刻。平均風速澎湖 4.046、臺北 2.621 公尺／秒。最多風向是東北、東。</p><p>按 UTC 時戳配對。WND 風速品質碼 1 且非 9999，除 10。來向品質碼 1、1–360 度且非靜風，劃八方位，其餘未分類。各時刻等權，非連續逐小時或近期現況。 可在 NOAA 全球逐時資料網址改年份，查站史確認有效年份後再取檔。</p>
+<a download href="wind.csv">下載 wind.csv</a>
+<p><strong>如何查證</strong>　氣象署同期涵蓋的 30 年常年平均 4.1、2.6，排序一致。時間不同且可能共享觀測，不算獨立數值驗證。</p><a href="4.txt">交給 AI 的文字</a>
+<a href="https://noaa-global-hourly-pds.s3.amazonaws.com/1997/46735099999.csv">來源 1 · noaa-global-hourly-pds.s3.amazonaws.com</a>
+<a href="https://noaa-global-hourly-pds.s3.amazonaws.com/1997/46692099999.csv">來源 2 · noaa-global-hourly-pds.s3.amazonaws.com</a>
+<a href="https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv">來源 3 · www.ncei.noaa.gov</a>
+<a href="https://www.ncei.noaa.gov/pub/data/noaa/isd-format-document.pdf">來源 4 · www.ncei.noaa.gov</a>
+<p><small>NOAA NCEI ISD，按共同時刻另行統計。</small></p></details>
+<details><summary>臺灣河川｜從源頭到出海口</summary><p>打開水利署重要河川圖，點中部，沿濁水溪由合歡山主峰與東峰之間，追到彰化大城與雲林麥寮之間的河口。</p><p>疊圖先區分流域面與河道線。水利署流域壓縮檔為 TWD97 TM2 121，先轉成相同坐標再套疊。</p>
+<p><strong>如何查證</strong>　查水利署文字與地圖。地形須另取高程資料，勿從流域邊界推測流向。</p><a href="5.txt">交給 AI 的文字</a>
+<a href="https://www.wra.gov.tw/cp.aspx?n=3257&amp;dn=3258">來源 1 · www.wra.gov.tw</a>
+<a href="https://www.wra.gov.tw/cp.aspx?n=3281&amp;dn=3282">來源 2 · www.wra.gov.tw</a>
+<a href="https://data.gov.tw/dataset/9823">來源 3 · data.gov.tw</a>
+<a href="https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&amp;filetype=SHP">來源 4 · gic.wra.gov.tw</a>
+<a href="https://data.gov.tw/dataset/35430">來源 5 · data.gov.tw</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>地形與季風｜孟加拉洪災</summary><p>讀圖題：達卡所在區域有哪些條件可能增加汛期積水？參考答案：多條河道通過低平地區，達卡格網 7 月日均降水 13.04 毫米，1 月 0.32 毫米，季風雨季降水集中時可能增加河川負荷。</p><p>對照圖例找低地和河道，再讀 NASA POWER 2001–2025 月平均每日降水。同一點不代表整個集水區。</p>
+<img src="bd.png" loading="lazy" alt="地形與季風｜孟加拉洪災">
+<a download href="bd.png">下載 bd.png</a>
+<p><strong>如何查證</strong>　欲確認某次淹水需另查同日雨量、上游流量、潮位與淹水影像。GPM 僅為待核對產品。</p><a href="6.txt">交給 AI 的文字</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6660:2:7020][16020:2:16320]">來源 1 · www.ngdc.noaa.gov</a>
+<a href="https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson">來源 2 · raw.githubusercontent.com</a>
+<a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,T2M&amp;community=AG&amp;longitude=90.41&amp;latitude=23.81&amp;start=2001&amp;end=2025&amp;format=JSON">來源 3 · power.larc.nasa.gov</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/lite/PH22.txt">來源 4 · hch-stack.github.io</a>
+<a href="https://gpm.nasa.gov/data/directory">來源 5 · gpm.nasa.gov</a>
+<p><small>NOAA NCEI ETOPO 2022 60 角秒地表高程，Natural Earth 公眾領域。圖為經緯度抽樣，勿用作精密測量。 NASA POWER / MERRA-2。</small></p></details>
+<details><summary>澳洲｜東部高地及內陸</summary><p>沿海較接近水汽來源，潮濕氣流向山地抬升時易形成迎風雨，內陸距海遠。地形是因素之一。</p><p>以 CL28 兩地月資料配合澳洲氣象局雨量圖及風花圖，先查當季風向，再判讀迎背風。</p>
+<img src="aus.png" loading="lazy" alt="澳洲｜東部高地及內陸">
+<a download href="aus.png">下載 aus.png</a>
+<p><strong>如何查證</strong>　尚未逐月核對兩站風向，不能直接斷言全年盛行風或單一成因。</p><a href="7.txt">交給 AI 的文字</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3060:10:4800][17520:10:20100]">來源 1 · www.ngdc.noaa.gov</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/lite/CL28.txt">來源 2 · hch-stack.github.io</a>
+<a href="https://www.bom.gov.au/climate/maps/averages/rainfall/">來源 3 · www.bom.gov.au</a>
+<a href="https://www.bom.gov.au/climate/averages/wind/IDCJCM0021_wind_roses.shtml">來源 4 · www.bom.gov.au</a>
+<p><small>NOAA NCEI ETOPO 2022 60 角秒地表高程，Natural Earth 公眾領域。圖為經緯度抽樣，勿用作精密測量。</small></p></details>
+<details><summary>南美洲｜首都海拔</summary><p>12 國 13 點中，哥倫比亞波哥大、厄瓜多基多及波利維亞蘇克雷、拉巴斯超過 2,000 公尺。蘇克雷為憲定首都，拉巴斯為政府所在地，國家只計一次。</p><p>Natural Earth Admin-0 capital 座標取四位小數。用 ETOPO 原始格網取所在地像元，勿由抽稀底圖讀高度。</p>
+<a download href="capital.csv">下載 capital.csv</a>
+<img src="south.png" loading="lazy" alt="南美洲｜首都海拔">
+<a download href="south.png">下載 south.png</a>
+<p><strong>如何查證</strong>　與 Open-Meteo 的 Copernicus DEM GLO-90 比較，13 點門檻判定相同。地形產品可能共用原始資料，取樣差異須列出，並非城市平均。 GLO-90 資料透過 Open-Meteo 取得，與 ETOPO 比較時須列明兩者解析度。</p><a href="8.txt">交給 AI 的文字</a>
+<a href="https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places_simple.geojson">來源 1 · raw.githubusercontent.com</a>
+<a href="https://api.open-meteo.com/v1/elevation?latitude=-34.9054,6.802,5.835,-25.2907,-0.213,-19.041,-16.496,-15.7814,10.5029,-12.0461,-34.6107,4.5984,-33.4402&amp;longitude=-56.1868,-58.167,-55.167,-57.6258,-78.502,-65.2595,-68.1519,-47.918,-66.919,-77.052,-58.4325,-74.0853,-70.6505">來源 2 · api.open-meteo.com</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[1980:15:6210][5880:15:9000]">來源 3 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3305][7428]">來源 4 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5808][7309]">來源 5 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5750][7489]">來源 6 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3882][7342]">來源 7 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5387][6089]">來源 8 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4257][6884]">來源 9 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4410][6710]">來源 10 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4453][7924]">來源 11 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6030][6784]">來源 12 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4677][6176]">來源 13 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3323][7294]">來源 14 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[5675][6354]">來源 15 · www.ngdc.noaa.gov</a>
+<a href="https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[3393][6560]">來源 16 · www.ngdc.noaa.gov</a>
+<p><small>NOAA NCEI ETOPO 2022 60 角秒地表高程，Natural Earth 公眾領域。圖為經緯度抽樣，勿用作精密測量。 Open-Meteo / Copernicus DEM，標示來源 https://open-meteo.com/en/docs/elevation-api</small></p></details>
+<details><summary>地震、智利與板塊｜2024 全年及單日</summary><p>2024 規模 ≥6 有 72/99 起距邊界不足 100 公里。2026-12-26 UTC 規模 ≥5 為 4/4。智利附近納斯卡板塊隱沒到南美板塊下方，斷層滑動可引發地震。</p><p>以 USGS 查 UTC 起日含、次日不含，排除非地震。將震央投至最近球面短弧或端點，地球半徑 6371.0088 公里。不以經緯度平面距離換算。問昨天須依指定時區重查，不得沿用範例。</p>
+<a download href="eq24.csv">下載 eq24.csv</a>
+<img src="eq24.png" loading="lazy" alt="地震、智利與板塊｜2024 全年及單日">
+<a download href="eq24.png">下載 eq24.png</a>
+<a download href="usgs.csv">下載 usgs.csv</a>
+<img src="usgs.png" loading="lazy" alt="地震、智利與板塊｜2024 全年及單日">
+<a download href="usgs.png">下載 usgs.png</a>
+<p><strong>如何查證</strong>　USGS 智利 2010 事件 general-text 解釋構造機制。這是互補證據，震央鄰近不代表因果。勿預測地震。</p><a href="9.txt">交給 AI 的文字</a>
+<a href="https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&amp;starttime=2024-01-01&amp;endtime=2025-01-01&amp;minmagnitude=6">來源 1 · earthquake.usgs.gov</a>
+<a href="https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&amp;starttime=2026-12-26&amp;endtime=2026-12-27&amp;minmagnitude=5">來源 2 · earthquake.usgs.gov</a>
+<a href="https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json">來源 3 · raw.githubusercontent.com</a>
+<a href="https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&amp;eventid=official20100227063411530_30">來源 4 · earthquake.usgs.gov</a>
+<p><small>USGS ComCat、Natural Earth、Peter Bird 2003 PB2002 / Hugo Ahlenius, Nordpil (fraxen) 邊界整理，ODC-By 1.0 https://opendatacommons.org/licenses/by/1-0/</small></p></details>
+<details><summary>非洲｜赤道與沙漠</summary><p>基桑加尼與亞斯文一月平均每日降水分別為 2.15、0.01 毫米。赤道附近濕空氣上升冷卻易凝結，副熱帶下沉空氣增溫，較不易形成雲雨。</p><p>比較全年各月，兩地只能示例，不能當盆地和沙漠的面平均。</p>
+<img src="africa.png" loading="lazy" alt="非洲｜赤道與沙漠">
+<a download href="africa.png">下載 africa.png</a>
+<p><strong>如何查證</strong>　比較兩地逐月日均降水，對照 NOAA 環流示意。這是兩點比較圖，沒有推算整區降水。</p><a href="10.txt">交給 AI 的文字</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/lite/CL14.txt">來源 1 · hch-stack.github.io</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/lite/CL11.txt">來源 2 · hch-stack.github.io</a>
+<a href="https://www.noaa.gov/jetstream/global/global-atmospheric-circulations">來源 3 · www.noaa.gov</a>
+<p><small>NASA POWER / MERRA-2，Natural Earth 公眾領域。環流原圖依 NOAA 條款。</small></p></details>
+<details><summary>美國｜龍捲風</summary><p>近地面暖濕空氣往上升，若上方較冷，大氣可能不穩定。風速或風向隨高度改變，強雷雨的上升氣流可能旋轉。只有冷暖空氣相遇，不保證有龍捲風。</p><p>分清形成條件與發生頻率。</p>
+<p><strong>如何查證</strong>　兩項同屬 NOAA，解釋一般機制。地區頻率還需要事件統計。</p><a href="11.txt">交給 AI 的文字</a>
+<a href="https://www.noaa.gov/education/resource-collections/weather-atmosphere/tornadoes">來源 1 · www.noaa.gov</a>
+<a href="https://www.nesdis.noaa.gov/our-environment/severe-weather/tornadoes">來源 2 · www.nesdis.noaa.gov</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>印尼火點與霾害、鹹海縮小</summary><p>NASA 有火點及鹹海影像。火點不能辨別起火者，鹹海水域變化與灌溉引水有關。</p><p>分開查土地利用、風場和空氣品質。水域面積比較須同季、等面積且涵蓋同一範圍。</p>
+<p><strong>如何查證</strong>　未取得可靠的油棕歸因證據或同口徑兩年湖面數字，不從圖片猜面積。</p><a href="12.txt">交給 AI 的文字</a>
+<a href="https://firms.modaps.eosdis.nasa.gov/">來源 1 · firms.modaps.eosdis.nasa.gov</a>
+<a href="https://earthobservatory.nasa.gov/world-of-change/AralSea">來源 2 · earthobservatory.nasa.gov</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>臺北捷運｜分時旅次</summary><p>北捷清單至 2026 年 11 月，最新完整季度為 7–9 月。月份檔受阻，未算排名。</p><p>先問平日是否扣國定假日與尖峰區間，再確認分時欄為進站還是出站時間。依進站時間彙整的 OD 無法直接算同小時實際淨流入。</p>
+<p><strong>如何查證</strong>　另核對總進出量。步行十分鐘須有出入口及可通行路網，不能用圓形代替。</p><a href="13.txt">交給 AI 的文字</a>
+<a href="https://data.gov.tw/dataset/128506">來源 1 · data.gov.tw</a>
+<a href="https://data.taipei/api/dataset/63f31c7e-7fc3-418b-bd82-b95158755b4d/resource/eb481f58-1238-4cff-8caa-fa7bb20cb4f4/download">來源 2 · data.taipei</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>中東石油｜產量與消費</summary><p>OWID 2024 石油供需有缺值，不能做全區排名。</p><p>先列國家範圍，再按年檢查 oil_production、oil_consumption 同為 TWh，列缺漏國，差值不等同出口。</p>
+<p><strong>如何查證</strong>　資料及欄位表來自同一整理者，需追溯 Energy Institute。</p><a href="14.txt">交給 AI 的文字</a>
+<a href="https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv">來源 1 · raw.githubusercontent.com</a>
+<a href="https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-codebook.csv">來源 2 · raw.githubusercontent.com</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<h2 id="global">世界銀行跨年查詢</h2>
+<details><summary>世界銀行 2000–2024｜穀物單產 kg/ha</summary><p>實讀 6650 列，含區域與缺值。有效數值 5623 列，須連線重新確認。</p><p>依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。</p>
+<p><strong>如何查證</strong>　核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。</p><a href="15.txt">交給 AI 的文字</a>
+<a href="https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&amp;per_page=20000&amp;date=2000:2024">來源 1 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">來源 2 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json">來源 3 · api.worldbank.org</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>世界銀行 2000–2024｜可耕地占土地 %</summary><p>實讀 6650 列，含區域與缺值。有效數值 6264 列，須連線重新確認。</p><p>依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。</p>
+<p><strong>如何查證</strong>　核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。</p><a href="16.txt">交給 AI 的文字</a>
+<a href="https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&amp;per_page=20000&amp;date=2000:2024">來源 1 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">來源 2 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json">來源 3 · api.worldbank.org</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>世界銀行 2000–2024｜灌溉農地占農地 %</summary><p>實讀 6650 列，含區域與缺值。有效數值 1339 列，須連線重新確認。</p><p>依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。</p>
+<p><strong>如何查證</strong>　核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。</p><a href="17.txt">交給 AI 的文字</a>
+<a href="https://api.worldbank.org/v2/country/all/indicator/AG.LND.IRIG.AG.ZS?format=json&amp;per_page=20000&amp;date=2000:2024">來源 1 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">來源 2 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/indicator/AG.LND.IRIG.AG.ZS?format=json">來源 3 · api.worldbank.org</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>世界銀行 2000–2024｜再生能源占最終能源消費 %</summary><p>實讀 6650 列，含區域與缺值。有效數值 5710 列，須連線重新確認。</p><p>依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。</p>
+<p><strong>如何查證</strong>　核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。</p><a href="18.txt">交給 AI 的文字</a>
+<a href="https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&amp;per_page=20000&amp;date=2000:2024">來源 1 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">來源 2 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/indicator/EG.FEC.RNEW.ZS?format=json">來源 3 · api.worldbank.org</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>世界銀行 2000–2024｜人均用電 kWh</summary><p>實讀 6650 列，含區域與缺值。有效數值 4835 列，須連線重新確認。</p><p>依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。</p>
+<p><strong>如何查證</strong>　核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。</p><a href="19.txt">交給 AI 的文字</a>
+<a href="https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&amp;per_page=20000&amp;date=2000:2024">來源 1 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">來源 2 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/indicator/EG.USE.ELEC.KH.PC?format=json">來源 3 · api.worldbank.org</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+<details><summary>世界銀行 2000–2024｜年淡水取用量 十億立方公尺</summary><p>實讀 6650 列，含區域與缺值。有效數值 4481 列，須連線重新確認。</p><p>依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。</p>
+<p><strong>如何查證</strong>　核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。</p><a href="20.txt">交給 AI 的文字</a>
+<a href="https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWTL.K3?format=json&amp;per_page=20000&amp;date=2000:2024">來源 1 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/country?format=json&amp;per_page=400">來源 2 · api.worldbank.org</a>
+<a href="https://api.worldbank.org/v2/indicator/ER.H2O.FWTL.K3?format=json">來源 3 · api.worldbank.org</a>
+<p><small>外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。</small></p></details>
+</html>

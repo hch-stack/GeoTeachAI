@@ -1,0 +1,27 @@
+{
+ "id": "B37015",
+ "title": "生物紀錄分布｜Microbial Community Database (MiCoDa). A curated global 16S rRNA gene amplicon dataset from all environments",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=6d504df4-2037-45b0-a61b-1e74dcafa4eb&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/ver9ne",
+  "https://www.gbif.org/dataset/6d504df4-2037-45b0-a61b-1e74dcafa4eb"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/ver9ne",
+  "https://www.gbif.org/dataset/6d504df4-2037-45b0-a61b-1e74dcafa4eb"
+ ],
+ "evidence": null,
+ "layers": []
+}

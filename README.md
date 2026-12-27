@@ -1,5 +1,9 @@
 <img src="logo.svg" width="88" alt="GeoTeachAI">
 
+[用瀏覽器畫地震與火山地圖](https://hch-stack.github.io/GeoTeachAI/spatial/lab.html) · [28 組統計與製圖連結](https://hch-stack.github.io/GeoTeachAI/spatial/summary.txt) · [獨立觀測案例](review/independent.md)
+
+選事件、時段與距離就能先看比例。按「用 Python 畫地圖」，瀏覽器會依逐筆距離重新分類。結果一致才可下載。若 AI 引用預先統計，應註明使用本站結果，附上同條件連結。資料維護者執行 `python build.py` 可由原圖層重算球面距離。
+
 [主題文字目錄](https://hch-stack.github.io/GeoTeachAI/lite/index.json) · [世界銀行跨年資料](https://hch-stack.github.io/GeoTeachAI/lite/world-series.txt) · [精簡製圖程式](https://hch-stack.github.io/GeoTeachAI/draw.py) 搭配 [chart.py](https://hch-stack.github.io/GeoTeachAI/chart.py)
 
 教師先貼 https://hch-stack.github.io/GeoTeachAI/ready.txt 和問題。若無法在對話畫圖，請 AI 提供相符的畫圖連結。

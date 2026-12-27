@@ -1,0 +1,38 @@
+{
+ "id": "M-35",
+ "title": "交通可達性與通勤",
+ "sources": [
+  "https://www.thsrc.com.tw/"
+ ],
+ "hosts": [
+  "www.thsrc.com.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "臺鐵公司 · 可能同源。核對站碼、班次與時間版本；可能同源，部分查詢需註冊。",
+ "leads_not_proof": [
+  "https://www.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1000"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1000",
+  "provider": "臺鐵公司",
+  "scope": "核對站碼、班次與時間版本；可能同源，部分查詢需註冊。",
+  "checked": true,
+  "original_url": "https://tdx.transportdata.tw/",
+  "original_http": "200",
+  "original_result": "僅前端框架，另測站點 API 需金鑰",
+  "evidence": "臺北站資訊及臺鐵高鐵轉乘查詢入口。未讀到指定日高鐵班次，高鐵班次可能來自原業者。",
+  "relation": "可能同源",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同源",
+  "reason": "臺北站資訊及臺鐵高鐵轉乘查詢入口。未讀到指定日高鐵班次，高鐵班次可能來自原業者。"
+ },
+ "origin_status": "可能同源"
+}

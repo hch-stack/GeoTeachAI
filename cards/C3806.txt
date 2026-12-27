@@ -1,3 +1,4 @@
 C3806 日本每日外匯行情
 https://www.boj.or.jp/en/statistics/market/forex/fxdaily/index.htm
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C3806.json

@@ -1,0 +1,27 @@
+{
+ "id": "RG18",
+ "title": "西亞｜乾燥區內部淡水與城市",
+ "sources": [
+  "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+  "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "ER.H2O.INTR.PC": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529",
+  "SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division"
+ },
+ "period": "約旦、以色列、沙烏地阿拉伯｜2010–2021，共同有值 12 年",
+ "unit": "立方公尺／人、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/ER.H2O.INTR.PC?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

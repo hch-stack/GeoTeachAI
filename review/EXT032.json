@@ -1,0 +1,36 @@
+{
+ "id": "EXT032",
+ "title": "加拿大｜水文測站空間分布",
+ "sources": [
+  "https://api.weather.gc.ca/collections/hydrometric-stations/items?limit=5&f=json"
+ ],
+ "hosts": [
+  "api.weather.gc.ca"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "全球逕流資料中心 GRDC · 可能共用資料，待追溯。依站號、流域與水文年比對流量或站址。可能沿用國家原始觀測，下載另核。",
+ "leads_not_proof": [
+  "https://grdc.bafg.de/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://grdc.bafg.de/",
+  "provider": "全球逕流資料中心 GRDC",
+  "scope": "依站號、流域與水文年比對流量或站址。可能沿用國家原始觀測，下載另核。",
+  "checked": true,
+  "evidence_urls": [
+   "https://api.weather.gc.ca/collections/hydrometric-stations/items?limit=5&f=json",
+   "https://grdc.bafg.de/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同一環境量可由共用站網、測站或清冊衍生，需逐站、逐期或逐版核對出處。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -1,0 +1,26 @@
+{
+ "id": "AG409",
+ "title": "臺南市農產面積及產量",
+ "sources": [
+  "https://soa.tainan.gov.tw/Api/Service/Get/c26e9c10-ac94-471a-aaae-a667d188ef4e",
+  "https://data.gov.tw/dataset/52989"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "soa.tainan.gov.tw"
+ ],
+ "provider": {
+  "52989": "臺南市政府農業局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/52989"
+ ],
+ "evidence": null,
+ "layers": []
+}

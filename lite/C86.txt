@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C86.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C86.csv
 共 212 筆。第一列核對 荷屬阿魯巴 | ABW | 2014 | 0.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C86.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 XKX
 畫圖 1 礦產租占GDP（%） · 2014 map world https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=map&method=quantile

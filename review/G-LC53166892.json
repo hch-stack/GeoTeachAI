@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53166892",
+ "title": "臺北市河濱公園自行車道里程牌",
+ "sources": [
+  "https://data.gov.tw/dataset/166892",
+  "https://data.taipei/api/dataset/11882f4b-a41c-447a-b7cf-aec61bd4aac7/resource/3e0fd8fb-1079-4b5a-8344-c73b0ecc600a/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.taipei"
+ ],
+ "provider": {
+  "166892": "臺北市政府工務局水利工程處"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/166892"
+ ],
+ "evidence": null,
+ "layers": []
+}

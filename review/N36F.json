@@ -1,0 +1,38 @@
+{
+ "id": "N36F",
+ "title": "全球參考冰川的年度質量平衡",
+ "sources": [
+  "https://wgms.ch/global-glacier-state/",
+  "https://wgms.ch/data/faq/mb_ref.csv?db=2026-02-10"
+ ],
+ "hosts": [
+  "wgms.ch"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus 氣候服務 · 可能共用資料，待追溯。查冰川質量平衡綜合報告，可能引用 WGMS，須核對年度與樣本。",
+ "leads_not_proof": [
+  "https://climate.copernicus.eu/",
+  "https://wgms.ch/data/faq/mb_ref.csv?db=2026-02-10"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://climate.copernicus.eu/",
+  "provider": "Copernicus 氣候服務",
+  "scope": "查冰川質量平衡綜合報告，可能引用 WGMS，須核對年度與樣本。",
+  "checked": true,
+  "evidence_urls": [
+   "https://wgms.ch/global-glacier-state/",
+   "https://climate.copernicus.eu/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同一環境量可由共用站網、測站或清冊衍生，需逐站、逐期或逐版核對出處。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "ZE03",
+ "title": "日本海溝｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=38.0,137.00000|38.0,137.27500|38.0,137.55000|38.0,137.82500|38.0,138.10000|38.0,138.37500|38.0,138.65000|38.0,138.92500|38.0,139.20000|38.0,139.47500|38.0,139.75000|38.0,140.02500|38.0,140.30000|38.0,140.57500|38.0,140.85000|38.0,141.12500|38.0,141.40000|38.0,141.67500|38.0,141.95000|38.0,142.22500|38.0,142.50000|38.0,142.77500|38.0,143.05000|38.0,143.32500|38.0,143.60000|38.0,143.87500|38.0,144.15000|38.0,144.42500|38.0,144.70000|38.0,144.97500|38.0,145.25000|38.0,145.52500|38.0,145.80000|38.0,146.07500|38.0,146.35000|38.0,146.62500|38.0,146.90000|38.0,147.17500|38.0,147.45000|38.0,147.72500|38.0,148.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（142.5°, 38.0°）。ETOPO1 -1096 m，ETOPO 2022 最近格心 -1118.7 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7680][19350]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7680][19350]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（142.5°, 38.0°）。ETOPO1 -1096 m，ETOPO 2022 最近格心 -1118.7 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

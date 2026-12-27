@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C68.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C68.csv
 共 3 筆。第一列核對 波蘭 | POL | 2024 | -0.349832361234927 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C68.json
 畫圖 1 東歐｜人口年成長率（%） · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C68&year=2024&chart=bar&top=3
 地區 | 代碼 | 年份 | 數值 | 單位
 波蘭 | POL | 2024 | -0.349832361234927 | %

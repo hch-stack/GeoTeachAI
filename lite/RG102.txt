@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG102.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG102.csv
 共 45 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 30.734 | 7.285
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG102.json
 畫圖 1 巴布亞紐幾內亞｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CBRT.IN
 畫圖 2 巴布亞紐幾內亞｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CDRT.IN
 畫圖 3 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=PNG

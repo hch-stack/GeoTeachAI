@@ -1,0 +1,38 @@
+{
+ "id": "ZE05",
+ "title": "巽他海溝｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=-10.0,100.00000|-10.0,100.45000|-10.0,100.90000|-10.0,101.35000|-10.0,101.80000|-10.0,102.25000|-10.0,102.70000|-10.0,103.15000|-10.0,103.60000|-10.0,104.05000|-10.0,104.50000|-10.0,104.95000|-10.0,105.40000|-10.0,105.85000|-10.0,106.30000|-10.0,106.75000|-10.0,107.20000|-10.0,107.65000|-10.0,108.10000|-10.0,108.55000|-10.0,109.00000|-10.0,109.45000|-10.0,109.90000|-10.0,110.35000|-10.0,110.80000|-10.0,111.25000|-10.0,111.70000|-10.0,112.15000|-10.0,112.60000|-10.0,113.05000|-10.0,113.50000|-10.0,113.95000|-10.0,114.40000|-10.0,114.85000|-10.0,115.30000|-10.0,115.75000|-10.0,116.20000|-10.0,116.65000|-10.0,117.10000|-10.0,117.55000|-10.0,118.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（109.0°, -10.0°）。ETOPO1 -5301 m，ETOPO 2022 最近格心 -4792.1 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4800][17340]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[4800][17340]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（109.0°, -10.0°）。ETOPO1 -5301 m，ETOPO 2022 最近格心 -4792.1 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

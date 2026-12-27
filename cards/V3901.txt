@@ -6,3 +6,4 @@ https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_lakes.zip
 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip
 https://www.naturalearthdata.com/about/terms-of-use/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另找有測繪年代的原圖。核對座標、比例尺、界線版本和授權。 https://hch-stack.github.io/GeoTeachAI/review/V3901.json

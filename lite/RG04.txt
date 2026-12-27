@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG04.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG04.csv
 共 15 筆。第一列核對 中國 | CHN | 2010 | 31.074895642348 | 45.126871988843
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG04.json
 畫圖 1 中國｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=line&country=CHN&metric=NV.IND.MANF.ZS
 畫圖 2 中國｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=line&country=CHN&metric=NV.SRV.TOTL.ZS
 畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=scatter&country=CHN

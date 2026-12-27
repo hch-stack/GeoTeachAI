@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG07.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG07.csv
 共 30 筆。第一列核對 日本 | JPN | 2010 | 57.4033595360909 | 63.5310455900648
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG07.json
 畫圖 1 日本｜總扶養比（每百名15至64歲人口） line  https://hch-stack.github.io/GeoTeachAI/?id=RG07&year=2010-2024&chart=line&country=JPN&metric=SP.POP.DPND
 畫圖 2 日本｜十五至六十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG07&year=2010-2024&chart=line&country=JPN&metric=SP.POP.1564.TO.ZS
 畫圖 3 日本｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG07&year=2010-2024&chart=scatter&country=JPN

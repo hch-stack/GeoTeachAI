@@ -1,0 +1,38 @@
+{
+ "id": "CU14",
+ "title": "RCEP 與區域合作",
+ "sources": [
+  "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force",
+  "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/regional-comprehensive-economic-partnership-rcep"
+ ],
+ "hosts": [
+  "www.mfat.govt.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界貿易組織 · 僅補充背景或方法。核對區域協定締約方及生效日期，注意各方日期差異。",
+ "leads_not_proof": [
+  "https://rtais.wto.org/",
+  "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/regional-comprehensive-economic-partnership-rcep"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://rtais.wto.org/",
+  "provider": "世界貿易組織",
+  "scope": "核對區域協定締約方及生效日期，注意各方日期差異。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force",
+   "https://rtais.wto.org/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

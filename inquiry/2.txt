@@ -1,0 +1,13 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+豬與乳牛｜2020 全國普查及縣市查詢
+主計總處 2020 農林漁牧業普查有 91,884 頭產乳牛、41,441 頭未產乳牛。只有全國資料。縣市 API 本輪逾時，不可推斷屏東、宜蘭或縣市排名。
+先向農業部查 36351 同年度、同類別、頭數，確認調查日與範圍。乳牛和產乳牛分開，不能改用牛乳產量。
+17489 僅核對產乳牛。兩組農業部資料上游可能相同。普查與行政統計須先查定義，未完成獨立比對。
+https://hch-stack.github.io/GeoTeachAI/inquiry/livestock.csv
+https://data.gov.tw/dataset/72655
+https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/232481/mp01105a109.xml
+https://data.moa.gov.tw/service/opendata/agrstatUnit.aspx?item_code=CD0120&dimension_group_code_1=XX11&dimension_group_code_2=CD01&IsTransData=1&UnitId=566
+https://data.moa.gov.tw/Service/OpenData/DataFileService.aspx?UnitId=278&IsTransData=1
+https://data.gov.tw/dataset/36351
+https://data.gov.tw/dataset/17489
+政府資料開放授權條款第 1 版 https://data.gov.tw/license 請標明機關、資料名與整理方式。

@@ -16,3 +16,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/T3802.csv
 2025 年｜東勢都市計畫 · 計畫分區面積（公頃） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E6%9D%B1%E5%8B%A2%E9%83%BD%E5%B8%82%E8%A8%88%E7%95%AB
 https://hch-stack.github.io/GeoTeachAI/api/T3802-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/T3802.json

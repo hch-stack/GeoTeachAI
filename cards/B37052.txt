@@ -3,3 +3,4 @@ https://api.gbif.org/v1/occurrence/search?datasetKey=46293000-ddd1-4c32-a1e7-b5e
 https://doi.org/10.15468/u35j52
 https://www.gbif.org/dataset/46293000-ddd1-4c32-a1e7-b5e793223ecd
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。 https://hch-stack.github.io/GeoTeachAI/review/B37052.json

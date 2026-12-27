@@ -6,3 +6,4 @@ https://agr.afa.gov.tw/afa/pgprodmeaqty_cond.jsp
 臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
 僅在題意相符時使用實測表單範例，核對原表欄位，取不到請老師下載。{"label": "114 年 · 各縣市果品類收量", "method": "POST", "url": "https://agr.afa.gov.tw/afa/pgprodmeaqtycity.jsp", "encoding": "application/x-www-form-urlencoded", "params": {"accountingyear": "114", "isPrint": "", "item": "03", "city_town": "city"}, "returns": "HTML"}
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。 https://hch-stack.github.io/GeoTeachAI/review/AG303.json

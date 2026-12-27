@@ -1,0 +1,40 @@
+GeoTeachAI 全球事件與板塊邊界｜請標示本站預先統計，勿宣稱自行執行。
+球面半徑 6371.0088 km，事件位置到 PB2002 最近線段，含門檻，以未四捨五入距離計。
+規模至少 6 的地震按 UTC，使用震央不計深度。重大噴發為歷史紀錄子集，重複噴發分次計，不是火山座數。距離不證明成因。
+原始資料、署名與限制 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+逐筆資料 https://hch-stack.github.io/GeoTeachAI/spatial/results.json
+選相同題目與門檻的連結給教師，按鈕會用 Python 重新分類繪圖。
+
+規模 ≥ 6 地震 · USGS ComCat 事件事實，公眾領域
+https://hch-stack.github.io/GeoTeachAI/spatial/quakes-distance.csv
+2020–2024 UTC ≤50 km　280/651 起（43.01%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=all&km=50
+2020–2024 UTC ≤100 km　427/651 起（65.59%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=all&km=100
+2020–2024 UTC ≤200 km　542/651 起（83.26%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=all&km=200
+2020–2024 UTC ≤500 km　625/651 起（96.01%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=all&km=500
+2020 ≤50 km　48/121 起（39.67%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2020&km=50
+2020 ≤100 km　75/121 起（61.98%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2020&km=100
+2020 ≤200 km　101/121 起（83.47%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2020&km=200
+2020 ≤500 km　113/121 起（93.39%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2020&km=500
+2021 ≤50 km　77/157 起（49.04%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2021&km=50
+2021 ≤100 km　114/157 起（72.61%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2021&km=100
+2021 ≤200 km　135/157 起（85.99%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2021&km=200
+2021 ≤500 km　155/157 起（98.73%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2021&km=500
+2022 ≤50 km　52/127 起（40.94%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2022&km=50
+2022 ≤100 km　77/127 起（60.63%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2022&km=100
+2022 ≤200 km　106/127 起（83.46%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2022&km=200
+2022 ≤500 km　124/127 起（97.64%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2022&km=500
+2023 ≤50 km　61/147 起（41.50%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2023&km=50
+2023 ≤100 km　89/147 起（60.54%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2023&km=100
+2023 ≤200 km　114/147 起（77.55%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2023&km=200
+2023 ≤500 km　138/147 起（93.88%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2023&km=500
+2024 ≤50 km　42/99 起（42.42%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2024&km=50
+2024 ≤100 km　72/99 起（72.73%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2024&km=100
+2024 ≤200 km　86/99 起（86.87%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2024&km=200
+2024 ≤500 km　95/99 起（95.96%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=2024&km=500
+
+重大火山噴發 · NOAA NCEI Global Significant Volcanic Eruptions Database，地點與事件事實摘錄。
+https://hch-stack.github.io/GeoTeachAI/spatial/volcano-distance.csv
+1900–2024 ≤50 km　95/436 起（21.79%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=volcano&year=all&km=50
+1900–2024 ≤100 km　158/436 起（36.24%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=volcano&year=all&km=100
+1900–2024 ≤200 km　258/436 起（59.17%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=volcano&year=all&km=200
+1900–2024 ≤500 km　407/436 起（93.35%） https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=volcano&year=all&km=500

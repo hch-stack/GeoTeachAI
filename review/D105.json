@@ -1,0 +1,24 @@
+{
+ "id": "D105",
+ "title": "購買力平價人均GDP",
+ "sources": [
+  "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NY.GDP.PCAP.PP.CD": "International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP’s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;\nThe Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat;\nThe OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-explorer.oecd.org/, publisher: OECD;\nStaff estimates, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nWorld Economic Outlook database, International Monetary Fund (IMF)"
+ },
+ "period": "2022 年，199 個經濟體",
+ "unit": "當年國際元",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.PP.CD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53121191",
+ "title": "臺北市營業場所衛生優良自主管理分級認證業者名冊【旅館業】",
+ "sources": [
+  "https://data.gov.tw/dataset/121191",
+  "https://data.taipei/api/dataset/38d691f2-3755-44e3-8aec-558703af5403/resource/a78e318b-3553-417f-bc55-e816e909af30/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.taipei"
+ ],
+ "provider": {
+  "121191": "臺北市政府衛生局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/121191"
+ ],
+ "evidence": null,
+ "layers": []
+}

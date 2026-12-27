@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG90.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG90.csv
 共 45 筆。第一列核對 哈薩克 | KAZ | 2010 | 54.2054127497102 | 1.46076312441649
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG90.json
 畫圖 1 哈薩克｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=KAZ&metric=SP.URB.TOTL.IN.ZS
 畫圖 2 哈薩克｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=KAZ&metric=SP.URB.GROW
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=scatter&country=KAZ

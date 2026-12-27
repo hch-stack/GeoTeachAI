@@ -1,0 +1,26 @@
+{
+ "id": "D3801",
+ "title": "加拿大年中人口（人）",
+ "sources": [
+  "https://www150.statcan.gc.ca/n1/tbl/csv/17100009-eng.zip",
+  "https://api.worldbank.org/v2/country/CAN;USA;GBR;JPN;AUS;NZL;FRA;DEU;ITA;ESP/indicator/SP.POP.TOTL?date=2020:2024&format=json&per_page=100"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "www150.statcan.gc.ca"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.POP.TOTL": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

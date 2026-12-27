@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG12.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG12.csv
 共 30 筆。第一列核對 印尼 | IDN | 2010 | 94.2 | 10.92
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG12.json
 畫圖 1 印尼｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=IDN&metric=EG.ELC.ACCS.ZS
 畫圖 2 印尼｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=IDN&metric=IT.NET.USER.ZS
 畫圖 3 印尼｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=scatter&country=IDN

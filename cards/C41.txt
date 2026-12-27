@@ -36,3 +36,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C41.csv
 臺灣 22 縣市｜2017 年底總人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=symbol&metric=total&scale=county
 臺灣 22 縣市｜2017 年底65 歲以上人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=symbol&metric=age65&scale=county
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C41.json

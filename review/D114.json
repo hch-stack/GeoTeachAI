@@ -1,0 +1,24 @@
+{
+ "id": "D114",
+ "title": "高科技產品占製造品出口",
+ "sources": [
+  "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "TX.VAL.TECH.MF.ZS": "Comtrade database, United Nations (UN), uri: comtrade.un.org, publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB), uri: https://wits.worldbank.org/"
+ },
+ "period": "2022 年，164 個經濟體",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

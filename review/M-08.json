@@ -1,0 +1,36 @@
+{
+ "id": "M-08",
+ "title": "洋流與海岸氣候",
+ "sources": [
+  "https://oceanservice.noaa.gov/facts/current.html"
+ ],
+ "hosts": [
+  "oceanservice.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA AOML · 僅補充背景或方法。可比較海流或海表溫度背景，浮標多年平均不等於單站實況、風浪或深層剖面。",
+ "leads_not_proof": [
+  "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json",
+  "provider": "NOAA AOML",
+  "scope": "可比較海流或海表溫度背景，浮標多年平均不等於單站實況、風浪或深層剖面。",
+  "checked": true,
+  "evidence_urls": [
+   "https://oceanservice.noaa.gov/facts/current.html",
+   "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

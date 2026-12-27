@@ -1,0 +1,26 @@
+{
+ "id": "G-W1804",
+ "title": "12 至 23 個月幼兒麻疹疫苗接種率（%）",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/SH.IMM.MEAS?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/SH.IMM.MEAS"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SH.IMM.MEAS": "World Health Organization (WHO), uri: http://www.who.int/immunization/monitoring_surveillance/en/;\nUN Children's Fund (UNICEF), uri: https://data.unicef.org/topic/child-health/immunization/"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SH.IMM.MEAS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

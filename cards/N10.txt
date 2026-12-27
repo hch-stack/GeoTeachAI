@@ -10,3 +10,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/N10.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 十度經緯網 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=N10&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 PROJ · 僅補充背景或方法。已讀 PROJ 等距圓柱投影定義，以相同基準重建經緯網。此為方法核對，非第二個觀測資料集。 https://hch-stack.github.io/GeoTeachAI/review/N10.json

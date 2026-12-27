@@ -1,0 +1,27 @@
+{
+ "id": "B37035",
+ "title": "生物紀錄分布｜The New York Botanical Garden Herbarium (NY)",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=d415c253-4d61-4459-9d25-4015b9084fb0&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/6e8nje",
+  "https://www.gbif.org/dataset/d415c253-4d61-4459-9d25-4015b9084fb0"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/6e8nje",
+  "https://www.gbif.org/dataset/d415c253-4d61-4459-9d25-4015b9084fb0"
+ ],
+ "evidence": null,
+ "layers": []
+}

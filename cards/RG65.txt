@@ -16,3 +16,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/RG65.csv
 尚比亞｜實質 GDP 年增率（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZMB&metric=NY.GDP.MKTP.KD.ZG
 https://hch-stack.github.io/GeoTeachAI/api/RG65-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/RG65.json

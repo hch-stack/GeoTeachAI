@@ -1,0 +1,27 @@
+{
+ "id": "B37008",
+ "title": "生物紀錄分布｜INPN - Données flore des CBN agrégées par la FCBN",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/omae84",
+  "https://www.gbif.org/dataset/75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/omae84",
+  "https://www.gbif.org/dataset/75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d"
+ ],
+ "evidence": null,
+ "layers": []
+}

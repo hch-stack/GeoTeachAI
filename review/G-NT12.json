@@ -1,0 +1,26 @@
+{
+ "id": "G-NT12",
+ "title": "就業者的服務業占比",
+ "sources": [
+  "https://data.gov.tw/dataset/125849",
+  "https://data.ntpc.gov.tw/api/datasets/c839a9a7-3a90-48a5-8a55-467399e1fb11/csv/file"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.ntpc.gov.tw"
+ ],
+ "provider": {
+  "125849": "新北市政府主計處"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/125849"
+ ],
+ "evidence": null,
+ "layers": []
+}

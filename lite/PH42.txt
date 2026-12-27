@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH42.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH42.csv
 共 2 筆。第一列核對 加勒比海 | Caribbean Sea | 14 | -88.349 | -59.209 | 8.494 | 22.689
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH42.json
 畫圖 1 加勒比海與墨西哥灣 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH42&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
 加勒比海 | Caribbean Sea | 14 | -88.349 | -59.209 | 8.494 | 22.689

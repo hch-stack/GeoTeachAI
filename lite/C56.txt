@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C56.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C56.csv
 共 7 筆。第一列核對 202512 | 基隆港 | 1442983 | 879530 | 220840 | 342613
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C56.json
 畫圖 1 2025-12｜臺灣地區國際商港貨物吞吐量 · 總量（公噸） bar  https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E7%B8%BD%E9%87%8F
 畫圖 2 2025-12｜臺灣地區國際商港貨物吞吐量 · 進口（公噸） bar  https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E9%80%B2%E5%8F%A3
 畫圖 3 2025-12｜臺灣地區國際商港貨物吞吐量 · 出口（公噸） bar  https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E5%87%BA%E5%8F%A3

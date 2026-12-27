@@ -5,3 +5,4 @@ https://agr.afa.gov.tw/afa/afa_frame.jsp
 原站公開查詢。轉製與再散布請核對使用規定。
 臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。 https://hch-stack.github.io/GeoTeachAI/review/AG200.json

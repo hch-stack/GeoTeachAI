@@ -14,3 +14,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH25.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 南北美洲山系的方向 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH25&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。 https://hch-stack.github.io/GeoTeachAI/review/PH25.json

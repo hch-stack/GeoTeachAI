@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C27.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C27.csv
 共 3 筆。第一列核對 瓜地馬拉 | GTM | 2024 | 9.65806187585066 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C27.json
 畫圖 1 中美洲｜農林漁業附加價值占 GDP · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C27&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 瓜地馬拉 | GTM | 2024 | 9.65806187585066 | %

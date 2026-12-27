@@ -1,0 +1,24 @@
+{
+ "id": "CU33",
+ "title": "毛利採集工具與土地關係",
+ "sources": [
+  "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori",
+  "https://www.maorilandcourt.govt.nz/en/maori-land/"
+ ],
+ "hosts": [
+  "www.maorilandcourt.govt.nz",
+  "www.tepapa.govt.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://www.maorilandcourt.govt.nz/en/maori-land/"
+ ],
+ "evidence": null,
+ "layers": []
+}

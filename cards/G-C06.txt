@@ -2,3 +2,4 @@ G-C06 臺灣附近凱米颱風路徑與風速
 https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
 https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 https://hch-stack.github.io/GeoTeachAI/review/G-C06.json

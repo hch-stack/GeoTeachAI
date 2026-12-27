@@ -1,0 +1,26 @@
+{
+ "id": "G-WB5100",
+ "title": "肥料消耗量相對生產量（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.CON.FERT.PT.ZS",
+  "https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.PT.ZS?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.CON.FERT.PT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.CON.FERT.PT.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

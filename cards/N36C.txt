@@ -1,3 +1,5 @@
 N36C 全球板塊邊界與來源追蹤
 https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 USGS · 僅補充背景或方法。2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。 https://hch-stack.github.io/GeoTeachAI/review/N36C.json
+可搭配圖層 plates、quakes https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

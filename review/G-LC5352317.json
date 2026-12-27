@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5352317",
+ "title": "嘉義市公有路外停車場資訊",
+ "sources": [
+  "https://data.gov.tw/dataset/52317",
+  "https://data.chiayi.gov.tw/opendata/api/getResource?oid=d206db33-3ae7-489e-b709-5555222fb767&rid=4e0c8e01-9844-4da6-991b-a3382b51b71b"
+ ],
+ "hosts": [
+  "data.chiayi.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "52317": "嘉義市政府"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/52317"
+ ],
+ "evidence": null,
+ "layers": []
+}

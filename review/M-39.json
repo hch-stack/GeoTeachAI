@@ -1,0 +1,36 @@
+{
+ "id": "M-39",
+ "title": "疾病分布與人口分母",
+ "sources": [
+  "https://www.who.int/data/gho"
+ ],
+ "hosts": [
+  "www.who.int"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界衛生組織 · 可能共用資料，待追溯。核對病例定義及人口分母；不保證提供臺灣分區資料。",
+ "leads_not_proof": [
+  "https://data.who.int/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.who.int/",
+  "provider": "世界衛生組織",
+  "scope": "核對病例定義及人口分母；不保證提供臺灣分區資料。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.who.int/data/gho",
+   "https://data.who.int/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "機關、協作網絡或底層產品重疊，不能單憑入口差異判為獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -12,3 +12,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/D112.csv
 中等教育規定修業年數（年） · 2022 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=D112&year=2022&chart=bar&top=5
 中等教育規定修業年數（年） · 2022 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=D112&year=2022&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查原始史料或普查問卷。保留自我認同、調查語言及年代。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/D112.json

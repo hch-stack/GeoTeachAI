@@ -2,3 +2,4 @@ G-Y096 出口數量指數
 https://api.worldbank.org/v2/country/all/indicator/TX.QTY.MRCH.XD.WD?date=2022&format=json&per_page=400
 https://data.worldbank.org/indicator/TX.QTY.MRCH.XD.WD
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/G-Y096.json

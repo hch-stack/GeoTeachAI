@@ -12,3 +12,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/FARM620T.csv
 2025 本地種芒果｜各鄉鎮市區種植面積（公頃） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM620T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 2025 本地種芒果｜各鄉鎮市區收量（公斤） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM620T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 同源核算 農糧署全年作縣市減鄉鎮合計，保留收量公斤差額。 https://hch-stack.github.io/GeoTeachAI/review/FARM620T.json

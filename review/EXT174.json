@@ -1,0 +1,36 @@
+{
+ "id": "EXT174",
+ "title": "全球低中緯度｜CHIRPS降水估計",
+ "sources": [
+  "https://www.chc.ucsb.edu/data/chirps"
+ ],
+ "hosts": [
+  "www.chc.ucsb.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NASA GPM · 產品不同，原始獨立性未證。選 IMERG 與相應站點或格網比較，對齊時區及累積時段，雨量站與衛星估計不等價。",
+ "leads_not_proof": [
+  "https://gpm.nasa.gov/data/directory"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://gpm.nasa.gov/data/directory",
+  "provider": "NASA GPM",
+  "scope": "選 IMERG 與相應站點或格網比較，對齊時區及累積時段，雨量站與衛星估計不等價。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.chc.ucsb.edu/data/chirps",
+   "https://gpm.nasa.gov/data/directory"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "IMERG 與原產品不同，但部分版本使用雨量站校正，需排除站點和衛星重疊。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

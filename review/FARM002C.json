@@ -1,0 +1,47 @@
+{
+ "id": "FARM002C",
+ "title": "2025 食用玉米｜各縣市的種植面積與收量",
+ "sources": [
+  "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+  "https://data.gov.tw/dataset/7302"
+ ],
+ "hosts": [
+  "agr.afa.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "7302": "農業部"
+ },
+ "wdi": {},
+ "period": "2025 年全年作",
+ "unit": "公頃、公斤",
+ "status": "同源核算",
+ "independence": "未確認",
+ "next_check": "農糧署全年作縣市減鄉鎮合計，保留收量公斤差額。",
+ "leads_not_proof": [
+  "https://hch-stack.github.io/GeoTeachAI/api/FARM002C.json",
+  "https://hch-stack.github.io/GeoTeachAI/api/FARM002T.json"
+ ],
+ "evidence": {
+  "cards": [
+   "FARM002C",
+   "FARM002T"
+  ],
+  "matched": 21,
+  "unmatched": [],
+  "county_minus_towns_kg": {
+   "屏東縣": 1,
+   "彰化縣": 2,
+   "新北市": -2,
+   "新竹縣": -2,
+   "臺北市": -1,
+   "臺南市": 2,
+   "臺東縣": -1,
+   "花蓮縣": 1,
+   "苗栗縣": 1,
+   "金門縣": 1,
+   "雲林縣": -2
+  }
+ },
+ "layers": []
+}

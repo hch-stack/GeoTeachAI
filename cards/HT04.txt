@@ -38,3 +38,4 @@ Mount Anglem | 167.9199142377253 | -46.740060106888265 | 980.0
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 澳洲至西南太平洋｜山峰位置與高程 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=HT04&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 27 個格點。差距最大處為 Mount Tabwemasana，圖載 1877 m、格點 1069 m。概化位置非精確地貌點，勿用格網逕改標高。 https://hch-stack.github.io/GeoTeachAI/review/HT04.json

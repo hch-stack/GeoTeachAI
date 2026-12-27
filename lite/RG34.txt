@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG34.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG34.csv
 共 15 筆。第一列核對 美國 | USA | 2010 | 80.6997744673366 | 44.4957815341026
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG34.json
 畫圖 1 美國｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG34&year=2010-2024&chart=line&country=USA&metric=SP.URB.TOTL.IN.ZS
 畫圖 2 美國｜百萬以上城市人口占全體人口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG34&year=2010-2024&chart=line&country=USA&metric=EN.URB.MCTY.TL.ZS
 畫圖 3 美國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG34&year=2010-2024&chart=scatter&country=USA

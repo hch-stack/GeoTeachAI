@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG80.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG80.csv
 共 45 筆。第一列核對 巴拿馬 | PAN | 2010 | 145.44871880643 | 73.3921339940699
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG80.json
 畫圖 1 哥倫比亞｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=COL&metric=NE.TRD.GNFS.ZS
 畫圖 2 哥倫比亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=COL&metric=NV.SRV.TOTL.ZS
 畫圖 3 哥倫比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=COL

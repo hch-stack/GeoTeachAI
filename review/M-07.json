@@ -1,0 +1,36 @@
+{
+ "id": "M-07",
+ "title": "地軸傾斜與四季",
+ "sources": [
+  "https://spaceplace.nasa.gov/seasons/en/"
+ ],
+ "hosts": [
+  "spaceplace.nasa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA · 僅補充背景或方法。核對地軸傾斜與季節，區分氣象季節及天文季節。",
+ "leads_not_proof": [
+  "https://www.weather.gov/cle/seasons"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.weather.gov/cle/seasons",
+  "provider": "NOAA",
+  "scope": "核對地軸傾斜與季節，區分氣象季節及天文季節。",
+  "checked": true,
+  "evidence_urls": [
+   "https://spaceplace.nasa.gov/seasons/en/",
+   "https://www.weather.gov/cle/seasons"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

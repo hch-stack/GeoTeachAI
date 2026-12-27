@@ -1,0 +1,24 @@
+{
+ "id": "C78",
+ "title": "可耕作地面積依主要灌溉水源",
+ "sources": [
+  "https://data.gov.tw/dataset/72659"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "72659": "行政院主計總處"
+ },
+ "wdi": {},
+ "period": "2020 年",
+ "unit": "公頃",
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/72659"
+ ],
+ "evidence": null,
+ "layers": []
+}

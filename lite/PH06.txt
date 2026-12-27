@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH06.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH06.csv
 共 3 筆。第一列核對 莫里斯傑瑟普角 | Cape Morris Jesup | 62 | -32.4915 | 83.6263
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH06.json
 畫圖 1 北極圈附近的島與岬 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH06&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 經度 | 緯度
 莫里斯傑瑟普角 | Cape Morris Jesup | 62 | -32.4915 | 83.6263

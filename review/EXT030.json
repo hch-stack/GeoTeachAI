@@ -1,0 +1,36 @@
+{
+ "id": "EXT030",
+ "title": "美國堪薩斯州｜格點天氣預報",
+ "sources": [
+  "https://api.weather.gov/gridpoints/TOP/31,80/forecast"
+ ],
+ "hosts": [
+  "api.weather.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open-Meteo · 尚未定位對應資料。核對同座標及起報時間的短期預報。模型可能共用上游，預報不是實況。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/docs"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://open-meteo.com/en/docs",
+  "provider": "Open-Meteo",
+  "scope": "核對同座標及起報時間的短期預報。模型可能共用上游，預報不是實況。",
+  "checked": true,
+  "evidence_urls": [
+   "https://api.weather.gov/gridpoints/TOP/31,80/forecast",
+   "https://open-meteo.com/en/docs"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "須先指定原模型、候選模型與版本，平台名稱不足以認定上游不同。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "H3806",
+ "title": "臺灣原住民族自稱與文化",
+ "sources": [
+  "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html"
+ ],
+ "hosts": [
+  "www.cip.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Glottolog · 互補。比對族語稱名與語別，不將語別當行政族別或文化邊界。",
+ "leads_not_proof": [
+  "https://glottolog.org/resource/languoid/id/amis1246"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://glottolog.org/resource/languoid/id/amis1246",
+  "provider": "Glottolog",
+  "scope": "比對族語稱名與語別，不將語別當行政族別或文化邊界。",
+  "checked": true,
+  "original_url": "https://www.ilrdf.org.tw/",
+  "original_http": "503",
+  "original_result": "上游連線失敗",
+  "evidence": "Amis 語條目含語言分類參考文獻及分布國別，僅示範一種語言。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "Amis 語條目含語言分類參考文獻及分布國別，僅示範一種語言。"
+ },
+ "origin_status": "互補"
+}

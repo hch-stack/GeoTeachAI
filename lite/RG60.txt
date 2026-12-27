@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG60.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG60.csv
 共 45 筆。第一列核對 尚比亞 | ZMB | 2010 | 92.6272354636416 | 5.359
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG60.json
 畫圖 1 馬拉威｜總扶養比（每百名15至64歲人口） line  https://hch-stack.github.io/GeoTeachAI/?id=RG60&year=2010-2024&chart=line&country=MWI&metric=SP.POP.DPND
 畫圖 2 馬拉威｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG60&year=2010-2024&chart=line&country=MWI&metric=SP.DYN.TFRT.IN
 畫圖 3 馬拉威｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG60&year=2010-2024&chart=scatter&country=MWI

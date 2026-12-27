@@ -1,3 +1,5 @@
 M-26 森林、草原與荒漠的過渡帶
 https://esa-worldcover.org/en
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Google／WRI Dynamic World · 產品不同，原始獨立性未證。比較同年土地覆蓋，分類表不同且可能都用 Sentinel-2。 https://hch-stack.github.io/GeoTeachAI/review/M-26.json
+可搭配圖層 cover https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

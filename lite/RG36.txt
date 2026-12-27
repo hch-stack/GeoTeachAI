@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG36.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG36.csv
 共 45 筆。第一列核對 墨西哥 | MEX | 2010 | 29.0174601175767 | 74.5419325570049
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG36.json
 畫圖 1 加拿大｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=CAN&metric=NE.EXP.GNFS.ZS
 畫圖 2 加拿大｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=CAN&metric=TX.VAL.MANF.ZS.UN
 畫圖 3 加拿大｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=scatter&country=CAN

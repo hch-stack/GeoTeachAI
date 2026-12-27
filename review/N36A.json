@@ -1,0 +1,60 @@
+{
+ "id": "N36A",
+ "title": "全球岩性與地層年代｜跨洲樣點",
+ "sources": [
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=25.17&lng=121.55",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=23.47&lng=120.96",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=27.99&lng=86.92",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-3.07&lng=37.35",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=63.63&lng=-19.1",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=19.42&lng=-155.28",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=37.75&lng=15",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-25.34&lng=131.03",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-32.5&lng=-70",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-33.96&lng=18.4",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=43.65&lng=-79.38",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-77.53&lng=166.6"
+ ],
+ "hosts": [
+  "macrostrat.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "OneGeology · 可能共用資料，待追溯。找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。",
+ "leads_not_proof": [
+  "https://onegeology.org/",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=23.47&lng=120.96",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=27.99&lng=86.92",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-3.07&lng=37.35",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=63.63&lng=-19.1",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=19.42&lng=-155.28",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=37.75&lng=15",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-25.34&lng=131.03",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-32.5&lng=-70",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-33.96&lng=18.4",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=43.65&lng=-79.38",
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=-77.53&lng=166.6"
+ ],
+ "evidence": null,
+ "layers": [
+  "geology"
+ ],
+ "candidate": {
+  "url": "https://onegeology.org/",
+  "provider": "OneGeology",
+  "scope": "找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。",
+  "checked": true,
+  "evidence_urls": [
+   "https://macrostrat.org/api/v2/geologic_units/map?lat=25.17&lng=121.55",
+   "https://onegeology.org/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -2,3 +2,4 @@ H3904 臺灣測站與空氣品質
 https://airtw.moenv.gov.tw/cht/Query/His_Data.aspx
 https://data.moenv.gov.tw/dataset/detail/AQX_P_432
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 https://hch-stack.github.io/GeoTeachAI/review/H3904.json

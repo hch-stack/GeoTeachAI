@@ -2,3 +2,4 @@ N3807 布雷斯特潮位站相對海面
 https://www.psmsl.org/data/obtaining/rlr.annual.data/1.rlrdata
 https://www.psmsl.org/data/obtaining/stations/1.php
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 夏威夷大學海面中心 · 可能共用資料，待追溯。核對站址、基準水位及潮位紀錄期間；可能共享潮位儀。 https://hch-stack.github.io/GeoTeachAI/review/N3807.json

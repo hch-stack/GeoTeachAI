@@ -1,0 +1,36 @@
+{
+ "id": "M-33",
+ "title": "農業區位與市場距離",
+ "sources": [
+  "https://www.fao.org/faostat/en/#data/QCL"
+ ],
+ "hosts": [
+  "www.fao.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 · 可能共用資料，待追溯。搜尋交通可達性與市場距離，區分道路時間、直線距離及實際成本。",
+ "leads_not_proof": [
+  "https://datacatalog.worldbank.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://datacatalog.worldbank.org/",
+  "provider": "世界銀行",
+  "scope": "搜尋交通可達性與市場距離，區分道路時間、直線距離及實際成本。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.fao.org/faostat/en/#data/QCL",
+   "https://datacatalog.worldbank.org/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "國際彙編可能取自同一國家或產業報表，需定位指標、原報送機關與修訂批次。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

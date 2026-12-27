@@ -1,0 +1,27 @@
+{
+ "id": "RG77",
+ "title": "加勒比海島國｜人口稠密與都市化",
+ "sources": [
+  "https://data.worldbank.org/indicator/EN.POP.DNST",
+  "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)",
+  "SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division"
+ },
+ "period": "巴哈馬、巴貝多、千里達及托巴哥｜2010–2024，共同有值 15 年",
+ "unit": "人／平方公里陸地、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

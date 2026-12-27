@@ -4,3 +4,4 @@ Fraunhofer ISE · 可讀 JSON · 入口抽查 2026-12-27
 依 unix_seconds 對齊 production_types，核對量綱與時區。功率不能直接當電量。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Ember · 可能共用資料，待追溯。核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。 https://hch-stack.github.io/GeoTeachAI/review/EXT102.json

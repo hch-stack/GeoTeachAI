@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG68.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG68.csv
 共 45 筆。第一列核對 尼加拉瓜 | NIC | 2010 | 80.1 | 10.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG68.json
 畫圖 1 哥斯大黎加｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=CRI&metric=EG.ELC.ACCS.ZS
 畫圖 2 哥斯大黎加｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=CRI&metric=IT.NET.USER.ZS
 畫圖 3 哥斯大黎加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=scatter&country=CRI

@@ -1,0 +1,24 @@
+{
+ "id": "Q04",
+ "title": "主要流域基本資料",
+ "sources": [
+  "https://data.gov.tw/dataset/167897"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "167897": "經濟部水利署"
+ },
+ "wdi": {},
+ "period": "原表未指定觀測年",
+ "unit": "公里、平方公里",
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/167897"
+ ],
+ "evidence": null,
+ "layers": []
+}

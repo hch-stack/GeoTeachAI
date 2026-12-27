@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG29.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG29.csv
 共 45 筆。第一列核對 義大利 | ITA | 2010 | 20.4589612100469 | 0.442226157086815
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG29.json
 畫圖 1 希臘｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG29&year=2010-2024&chart=line&country=GRC&metric=SP.POP.65UP.TO.ZS
 畫圖 2 希臘｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG29&year=2010-2024&chart=line&country=GRC&metric=SP.POP.GROW
 畫圖 3 希臘｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG29&year=2010-2024&chart=scatter&country=GRC

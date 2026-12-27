@@ -1,0 +1,43 @@
+{
+ "id": "G-GE5106",
+ "title": "去除季節變化後的濃度",
+ "sources": [
+  "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt",
+  "https://gml.noaa.gov/ccgg/trends/"
+ ],
+ "hosts": [
+  "gml.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "1991 至 2025",
+ "unit": "ppm",
+ "status": "獨立觀測，處理方法有別",
+ "independence": "兩套觀測計畫，限已配對時段",
+ "next_check": "茂納羅亞 NOAA 與 Scripps，1991–2025 配對 411 個月。1 月去季節值僅 34 組，方法不完全相同。不可合併取平均。https://hch-stack.github.io/GeoTeachAI/review/independent.json",
+ "leads_not_proof": [
+  "https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv",
+  "https://gml.noaa.gov/ccgg/trends/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv",
+  "provider": "Scripps CO₂ Program",
+  "scope": "限配對月份，去季節方法不同，數值未驗證為同口徑。",
+  "checked": true,
+  "original_url": "https://scrippsco2.ucsd.edu/data/atmospheric_co2/",
+  "original_http": "404",
+  "original_result": "找不到頁面",
+  "evidence": "MLO 月表 CSV 第 5 欄為月濃度、第 6 欄去季節；注意 2022 年 12 月起暫移站、缺值與儀器校正。",
+  "relation": "同站不同計畫，觀測期待核",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "獨立觀測，處理方法有別",
+  "reason": "同站兩機構各自量測，1991–2025 已配對 411 個月。",
+  "independent_observation_programs": true,
+  "comparison": "https://hch-stack.github.io/GeoTeachAI/review/independent.json"
+ },
+ "origin_status": "獨立觀測，處理方法有別",
+ "comparison": "https://hch-stack.github.io/GeoTeachAI/review/independent.json"
+}

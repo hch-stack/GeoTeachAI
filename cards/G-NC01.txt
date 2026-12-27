@@ -4,3 +4,4 @@ https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv
 https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf
 https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀舊金山、邁阿密機場附近 2023 年夏季每日格網降水。須重查 1991–2020 年並對齊地方日界才能比較常年值。 https://hch-stack.github.io/GeoTeachAI/review/G-NC01.json

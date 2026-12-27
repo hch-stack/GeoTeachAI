@@ -1,0 +1,36 @@
+{
+ "id": "EXT008",
+ "title": "歐洲｜2023年元旦人口",
+ "sources": [
+  "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?lang=en&age=TOTAL&sex=T&time=2023"
+ ],
+ "hosts": [
+  "ec.europa.eu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "聯合國人口司 · 可能共用資料，待追溯。核對國家人口估計，區分年初和年中。",
+ "leads_not_proof": [
+  "https://population.un.org/wpp/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://population.un.org/wpp/",
+  "provider": "聯合國人口司",
+  "scope": "核對國家人口估計，區分年初和年中。",
+  "checked": true,
+  "evidence_urls": [
+   "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?lang=en&age=TOTAL&sex=T&time=2023",
+   "https://population.un.org/wpp/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL52.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL52.csv
 共 24 筆。第一列核對 莫士比港 | 147.18 | -9.44 | 1 | 28.12 | 7.45
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL52.json
 畫圖 1 莫士比港｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL52&year=2001-2025&chart=climate&place=%E8%8E%AB%E5%A3%AB%E6%AF%94%E6%B8%AF
 畫圖 2 馬當｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL52&year=2001-2025&chart=climate&place=%E9%A6%AC%E7%95%B6
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

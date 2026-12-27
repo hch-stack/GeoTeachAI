@@ -1,0 +1,24 @@
+{
+ "id": "D113",
+ "title": "畜產生產指數",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.PRD.LVSK.XD"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.PRD.LVSK.XD": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": "2022 年，194 個經濟體",
+ "unit": "2014至2016平均為100",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.PRD.LVSK.XD?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

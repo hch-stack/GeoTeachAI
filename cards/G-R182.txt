@@ -3,3 +3,4 @@ https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly
 https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt
 https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Open-Meteo · 產品不同，原始獨立性未證。已查歷史天氣查詢頁，請查同地日期的 snow_depth 及單位；積雪深度不等於降雪量，格網與站值不直接替代。 https://hch-stack.github.io/GeoTeachAI/review/G-R182.json

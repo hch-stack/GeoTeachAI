@@ -1,0 +1,27 @@
+{
+ "id": "T3905",
+ "title": "縣市出生與死亡登記",
+ "sources": [
+  "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/7930741D-4019-420F-89C8-0CAD6983051A/download",
+  "https://data.gov.tw/api/v2/rest/dataset/77140",
+  "https://data.gov.tw/license"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opdadm.moi.gov.tw"
+ ],
+ "provider": {
+  "77140": "戶政司"
+ },
+ "wdi": {},
+ "period": "2018 年 4 月",
+ "unit": "人",
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/77140"
+ ],
+ "evidence": null,
+ "layers": []
+}

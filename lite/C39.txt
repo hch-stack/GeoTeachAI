@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C39.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C39.csv
 共 3 筆。第一列核對 泰國 | THA | 2024 | 1.204 | 每名婦女平均子女數
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C39.json
 畫圖 1 東南亞｜總生育率 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C39&year=2024&chart=bar
 地區 | 代碼 | 年份 | 數值 | 單位
 泰國 | THA | 2024 | 1.204 | 每名婦女平均子女數

@@ -1,0 +1,41 @@
+{
+ "id": "G-NC01",
+ "title": "美國兩岸夏季雨量",
+ "sources": [
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023234.csv",
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv",
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620"
+ ],
+ "hosts": [
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀舊金山、邁阿密機場附近 2023 年夏季每日格網降水。須重查 1991–2020 年並對齊地方日界才能比較常年值。",
+ "leads_not_proof": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=37.62,25.79&longitude=-122.38,-80.32&start_date=2023-06-01&end_date=2023-08-31&daily=precipitation_sum&timezone=GMT&models=era5",
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv",
+  "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf",
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=37.62,25.79&longitude=-122.38,-80.32&start_date=2023-06-01&end_date=2023-08-31&daily=precipitation_sum&timezone=GMT&models=era5",
+  "provider": "Open-Meteo-ERA5",
+  "scope": "已讀舊金山、邁阿密機場附近 2023 年夏季每日格網降水。須重查 1991–2020 年並對齊地方日界才能比較常年值。",
+  "checked": true,
+  "evidence_urls": [
+   "https://open-meteo.com/en/docs/historical-weather-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "格網與站點是不同產品，未查明站點是否參與同化。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

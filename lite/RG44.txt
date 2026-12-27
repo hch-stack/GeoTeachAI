@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG44.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG44.csv
 共 45 筆。第一列核對 日本 | JPN | 2010 | 23.0980258847984 | 9.5
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG44.json
 畫圖 1 法國｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG44&year=2010-2024&chart=line&country=FRA&metric=SP.POP.65UP.TO.ZS
 畫圖 2 法國｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG44&year=2010-2024&chart=line&country=FRA&metric=SP.DYN.CDRT.IN
 畫圖 3 法國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG44&year=2010-2024&chart=scatter&country=FRA

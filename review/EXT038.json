@@ -1,0 +1,35 @@
+{
+ "id": "EXT038",
+ "title": "西北太平洋｜颱風生成數統計",
+ "sources": [
+  "https://www.data.jma.go.jp/yoho/typhoon/statistics/generation/generation.html"
+ ],
+ "hosts": [
+  "www.data.jma.go.jp"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA NCEI IBTrACS · 可能共用資料，待追溯。按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。",
+ "leads_not_proof": [
+  "https://www.ncei.noaa.gov/products/international-best-track-archive"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.ncei.noaa.gov/products/international-best-track-archive",
+  "provider": "NOAA NCEI IBTrACS",
+  "scope": "按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/international-best-track-archive"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "IBTrACS 收錄美國及日本官方最佳路徑。須逐事件排除同機構欄位，轉引原值不能認作獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG89.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG89.csv
 共 20 筆。第一列核對 哈薩克 | KAZ | 2010 | 14.3876480168855 | 40.6024221199984
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG89.json
 畫圖 1 哈薩克｜石油租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=KAZ&metric=NY.GDP.PETR.RT.ZS
 畫圖 2 哈薩克｜工業含營造業增加值占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=KAZ&metric=NV.IND.TOTL.ZS
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=scatter&country=KAZ

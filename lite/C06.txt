@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C06.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C06.csv
 共 12 筆。第一列核對 1 | 15371 | 7313 | 159124 | 52481
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C06.json
 畫圖 1 2024｜鵝鑾鼻公園逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E9%B5%9D%E9%91%BE%E9%BC%BB%E5%85%AC%E5%9C%92
 畫圖 2 2024｜貓鼻頭公園逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E8%B2%93%E9%BC%BB%E9%A0%AD%E5%85%AC%E5%9C%92
 畫圖 3 2024｜國立故宮博物院逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2

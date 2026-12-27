@@ -10,3 +10,4 @@ https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 巴西｜2022 普查人口前五州 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 口徑不同 IBGE 2022 常住人口普查加總含聯邦區。WDI 為年中人口估計。兩者時間與方法不同，來源可能共享普查基礎。差值為 WDI 減普查，不能當成人口成長、普查漏計或互相替代。 https://hch-stack.github.io/GeoTeachAI/review/R3901.json

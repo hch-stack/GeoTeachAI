@@ -1,0 +1,24 @@
+{
+ "id": "C107",
+ "title": "北非｜農業取水占淡水取水",
+ "sources": [
+  "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "ER.H2O.FWAG.ZS": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529"
+ },
+ "period": "2022 年｜埃及、摩洛哥、突尼西亞",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/ER.H2O.FWAG.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

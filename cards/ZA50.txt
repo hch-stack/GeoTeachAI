@@ -1,3 +1,4 @@
 ZA50 加拿大草原｜地表氣候、輻射與風
 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-106.0&latitude=51.0&format=JSON
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。 https://hch-stack.github.io/GeoTeachAI/review/ZA50.json

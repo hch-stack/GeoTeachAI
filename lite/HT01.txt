@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/HT01.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/HT01.csv
 共 22 筆。第一列核對 Loolmalasin | 35.83953689203574 | -3.0426744359581335 | 3682.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/HT01.json
 畫圖 1 東非｜山峰位置與高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=HT01&year=snapshot&chart=coordinates
 圖載山名 | 經度 | 緯度 | 圖載高程公尺
 Loolmalasin | 35.83953689203574 | -3.0426744359581335 | 3682.0

@@ -1,0 +1,36 @@
+{
+ "id": "PH37",
+ "title": "阿爾卑斯到喜馬拉雅山脈",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "圖資 5.0.0，比例尺 1:50,000,000",
+ "unit": "度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。",
+ "leads_not_proof": [
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+  "provider": "NOAA-NCEI",
+  "scope": "已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。",
+  "checked": true,
+  "evidence_urls": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip",
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

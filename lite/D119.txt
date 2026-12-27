@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/D119.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/D119.csv
 共 195 筆。第一列核對 荷屬阿魯巴 | ABW | 2022 | 7.45941898191602
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/D119.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 XKX
 畫圖 1 外人直接投資淨流入占GDP（%） · 2022 map world https://hch-stack.github.io/GeoTeachAI/?id=D119&year=2022&chart=map&method=quantile

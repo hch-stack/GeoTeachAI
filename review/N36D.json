@@ -1,0 +1,29 @@
+{
+ "id": "N36D",
+ "title": "全球全新世火山｜岩性與地貌",
+ "sources": [
+  "https://volcano.si.edu/volcanolist_holocene.cfm",
+  "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type",
+  "https://volcano.si.edu/volcanolist_countries.cfm?country=Japan"
+ ],
+ "hosts": [
+  "volcano.si.edu",
+  "webservices.volcano.si.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type",
+  "https://volcano.si.edu/volcanolist_countries.cfm?country=Japan"
+ ],
+ "evidence": null,
+ "layers": [
+  "volcano",
+  "plates"
+ ]
+}

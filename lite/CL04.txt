@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL04.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL04.csv
 共 24 筆。第一列核對 首爾 | 126.98 | 37.57 | 1 | -3.3 | 0.64
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL04.json
 畫圖 1 首爾｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL04&year=2001-2025&chart=climate&place=%E9%A6%96%E7%88%BE
 畫圖 2 仙台｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL04&year=2001-2025&chart=climate&place=%E4%BB%99%E5%8F%B0
 樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米

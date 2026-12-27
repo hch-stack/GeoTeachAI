@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C18.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C18.csv
 共 121 筆。第一列核對 阿富汗 | AFG | 2022 | 10.9857299525699
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C18.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 畫圖 1 百萬以上城市人口占全體人口（%） · 2022 map world https://hch-stack.github.io/GeoTeachAI/?id=C18&year=2022&chart=map&method=quantile
 畫圖 2 百萬以上城市人口占全體人口（%） · 2022 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C18&year=2022&chart=bar&top=5

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG84.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG84.csv
 共 75 筆。第一列核對 哈薩克 | KAZ | 2010 | 22.615 | 8.926
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG84.json
 畫圖 1 哈薩克｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=KAZ&metric=SP.DYN.CBRT.IN
 畫圖 2 哈薩克｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=KAZ&metric=SP.DYN.CDRT.IN
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=scatter&country=KAZ

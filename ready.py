@@ -145,5 +145,5 @@ def text_entry(site):
                           '畫圖 '+q['scope']+' '+q['plot']])
         lines.extend(['來源 '+' '.join(q['source']),'完整包 '+q['packet']])
     lines.append('')
-    lines.extend(t['topic']+' '+str(t['count'])+' 份 '+t['url'] for t in index['topics'])
+    lines.append('各主題 JSON 清單見頁首完整目錄。')
     Path('ready.txt').write_text('\n'.join(x.rstrip() for x in lines)+'\n')

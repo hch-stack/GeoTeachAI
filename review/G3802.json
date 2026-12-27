@@ -1,0 +1,36 @@
+{
+ "id": "G3802",
+ "title": "群眾地圖授權",
+ "sources": [
+  "https://www.openstreetmap.org/copyright"
+ ],
+ "hosts": [
+  "www.openstreetmap.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open Data Commons · 僅補充背景或方法。核對授權原文與再利用義務，無法驗證個別編輯者身分。",
+ "leads_not_proof": [
+  "https://opendatacommons.org/licenses/odbl/1-0/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "provider": "Open Data Commons",
+  "scope": "核對授權原文與再利用義務，無法驗證個別編輯者身分。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.openstreetmap.org/copyright",
+   "https://opendatacommons.org/licenses/odbl/1-0/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

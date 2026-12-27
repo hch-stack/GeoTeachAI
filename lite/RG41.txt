@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG41.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG41.csv
 共 30 筆。第一列核對 巴拿馬 | PAN | 2010 | 5590685.0 | 145.44871880643
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG41.json
 畫圖 1 哥斯大黎加｜貨櫃港口運量（TEU） line  https://hch-stack.github.io/GeoTeachAI/?id=RG41&year=2010-2024&chart=line&country=CRI&metric=IS.SHP.GOOD.TU
 畫圖 2 哥斯大黎加｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG41&year=2010-2024&chart=line&country=CRI&metric=NE.TRD.GNFS.ZS
 畫圖 3 哥斯大黎加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG41&year=2010-2024&chart=scatter&country=CRI

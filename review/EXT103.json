@@ -1,0 +1,36 @@
+{
+ "id": "EXT103",
+ "title": "美國｜發電燃料與能源統計",
+ "sources": [
+  "https://www.eia.gov/opendata/"
+ ],
+ "hosts": [
+  "www.eia.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Ember · 可能共用資料，待追溯。核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。",
+ "leads_not_proof": [
+  "https://ember-energy.org/data/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://ember-energy.org/data/",
+  "provider": "Ember",
+  "scope": "核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.eia.gov/opendata/",
+   "https://ember-energy.org/data/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "國際彙編可能取自同一國家或產業報表，需定位指標、原報送機關與修訂批次。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

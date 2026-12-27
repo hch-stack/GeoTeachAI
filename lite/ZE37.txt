@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE37.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE37.csv
 共 41 筆。第一列核對 0 | 106.0 | -90.0 | 37.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE37.json
 畫圖 1 阿帕拉契山 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE37&year=snapshot&chart=line
 距起點公里 | 高程公尺 | 經度 | 緯度
 0 | 106.0 | -90.0 | 37.0

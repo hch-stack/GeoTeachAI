@@ -1,0 +1,38 @@
+{
+ "id": "EXT027",
+ "title": "全球｜珊瑚白化累積熱壓力",
+ "sources": [
+  "https://coralreefwatch.noaa.gov/product/5km/index_5km_dhw.php"
+ ],
+ "hosts": [
+  "coralreefwatch.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus Marine · 互補。比較海表溫度、海流或剖面，須核對深度、解析度與觀測來源。熱壓力還需明定基準。",
+ "leads_not_proof": [
+  "https://data.marine.copernicus.eu/product/SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001/description"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.marine.copernicus.eu/product/SST_GLO_SST_L4_NRT_OBSERVATIONS_010_001/description",
+  "provider": "Copernicus Marine",
+  "scope": "比較海表溫度、海流或剖面，須核對深度、解析度與觀測來源。熱壓力還需明定基準。",
+  "checked": true,
+  "original_url": "https://marine.copernicus.eu/",
+  "original_http": "200",
+  "original_result": "需 JS 及 Cookie",
+  "evidence": "OSTIA 全球海表溫度及海冰分析產品說明，未取格網。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "OSTIA 全球海表溫度及海冰分析產品說明，未取格網。"
+ },
+ "origin_status": "互補"
+}

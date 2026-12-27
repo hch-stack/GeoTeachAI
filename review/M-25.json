@@ -1,0 +1,36 @@
+{
+ "id": "M-25",
+ "title": "水循環與地下水補注",
+ "sources": [
+  "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+ ],
+ "hosts": [
+  "www.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "FAO AQUASTAT · 僅補充背景或方法。查地表水、地下水及補注量定義，國家匯總不能代替站點。",
+ "leads_not_proof": [
+  "https://www.fao.org/aquastat/en/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.fao.org/aquastat/en/",
+  "provider": "FAO AQUASTAT",
+  "scope": "查地表水、地下水及補注量定義，國家匯總不能代替站點。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle",
+   "https://www.fao.org/aquastat/en/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

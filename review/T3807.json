@@ -1,0 +1,36 @@
+{
+ "id": "T3807",
+ "title": "臺灣活動斷層線段",
+ "sources": [
+  "https://www.geologycloud.tw/api/v1/zh-tw/ActiveFault?t=.json&all=true"
+ ],
+ "hosts": [
+  "www.geologycloud.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "中央氣象署地震測報中心 · 僅補充背景或方法。依臺灣時間及事件位置查震度、震源與破裂背景，震央無法單獨確認斷層。",
+ "leads_not_proof": [
+  "https://scweb.cwa.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://scweb.cwa.gov.tw/",
+  "provider": "中央氣象署地震測報中心",
+  "scope": "依臺灣時間及事件位置查震度、震源與破裂背景，震央無法單獨確認斷層。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.geologycloud.tw/api/v1/zh-tw/ActiveFault?t=.json&all=true",
+   "https://scweb.cwa.gov.tw/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "單一地質或災害事件不能核實整套空間圖資、歷史圖像或防災指引。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

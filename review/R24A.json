@@ -1,0 +1,70 @@
+{
+ "id": "R24A",
+ "title": "東亞山峰的地圖高程",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "Natural Earth 5.0.0，1:1000 萬",
+ "unit": "度、公尺",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 3 個格點。差距最大處為 Taibai Shan，圖載 3767 m、格點 3527 m。概化位置非精確地貌點，勿用格網逕改標高。",
+ "leads_not_proof": [
+  "https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501"
+ ],
+ "evidence": [
+  {
+   "card": "R24A",
+   "name": "Fuji",
+   "lon": 138.7309,
+   "lat": 35.3579,
+   "NaturalEarth_m": 3776.0,
+   "GLO90_m": 3645.0,
+   "difference_m": -131.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  },
+  {
+   "card": "R24A",
+   "name": "Tai Mo Shan",
+   "lon": 114.12,
+   "lat": 22.41,
+   "NaturalEarth_m": 957.0,
+   "GLO90_m": 765.0,
+   "difference_m": -192.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  },
+  {
+   "card": "R24A",
+   "name": "Taibai Shan",
+   "lon": 107.7501,
+   "lat": 33.9501,
+   "NaturalEarth_m": 3767.0,
+   "GLO90_m": 3527.0,
+   "difference_m": -240.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  }
+ ],
+ "layers": [],
+ "candidate": {
+  "url": "https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501",
+  "provider": "Copernicus GLO-90（經 Open-Meteo）",
+  "scope": "依卡片點序讀取 3 個格點。差距最大處為 Taibai Shan，圖載 3767 m、格點 3527 m。概化位置非精確地貌點，勿用格網逕改標高。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-geography-regions/",
+   "https://open-meteo.com/en/docs/elevation-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "Natural Earth 地名高程點與 Copernicus DEM 為不同產品。原標註採用的高程依據仍待追溯，山峰標高和像元表面高程不同。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

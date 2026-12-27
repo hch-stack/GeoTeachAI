@@ -1,0 +1,36 @@
+{
+ "id": "EXT043",
+ "title": "北大西洋｜大西洋黑鮪出現紀錄",
+ "sources": [
+  "https://api.obis.org/v3/occurrence?scientificname=Thunnus%20thynnus&size=5"
+ ],
+ "hosts": [
+  "api.obis.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "GBIF · 可能共用資料，待追溯。核對鮪屬分類與觀察紀錄，留意與 WoRMS 或 OBIS 同源。",
+ "leads_not_proof": [
+  "https://api.gbif.org/v1/species/search?q=Thunnus&limit=1"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.gbif.org/v1/species/search?q=Thunnus&limit=1",
+  "provider": "GBIF",
+  "scope": "核對鮪屬分類與觀察紀錄，留意與 WoRMS 或 OBIS 同源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://api.obis.org/v3/occurrence?scientificname=Thunnus%20thynnus&size=5",
+   "https://api.gbif.org/v1/species/search?q=Thunnus&limit=1"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

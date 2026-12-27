@@ -1,0 +1,12 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+地形與季風｜孟加拉洪災
+讀圖題：達卡所在區域有哪些條件可能增加汛期積水？參考答案：多條河道通過低平地區，達卡格網 7 月日均降水 13.04 毫米，1 月 0.32 毫米，季風雨季降水集中時可能增加河川負荷。
+對照圖例找低地和河道，再讀 NASA POWER 2001–2025 月平均每日降水。同一點不代表整個集水區。
+欲確認某次淹水需另查同日雨量、上游流量、潮位與淹水影像。GPM 僅為待核對產品。
+https://hch-stack.github.io/GeoTeachAI/inquiry/bd.png
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6660:2:7020][16020:2:16320]
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_rivers_lake_centerlines.geojson
+https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=PRECTOTCORR,T2M&community=AG&longitude=90.41&latitude=23.81&start=2001&end=2025&format=JSON
+https://hch-stack.github.io/GeoTeachAI/lite/PH22.txt
+https://gpm.nasa.gov/data/directory
+NOAA NCEI ETOPO 2022 60 角秒地表高程，Natural Earth 公眾領域。圖為經緯度抽樣，勿用作精密測量。 NASA POWER / MERRA-2。

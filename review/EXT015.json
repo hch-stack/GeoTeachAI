@@ -1,0 +1,36 @@
+{
+ "id": "EXT015",
+ "title": "全球｜2023年難民與境內流離失所者",
+ "sources": [
+  "https://api.unhcr.org/population/v1/population/?year=2023&limit=5"
+ ],
+ "hosts": [
+  "api.unhcr.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "境內流離失所監測中心 · 可能共用資料，待追溯。核對境內流離失所者期末人數與年度新增，不等同跨境難民。",
+ "leads_not_proof": [
+  "https://www.internal-displacement.org/database/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.internal-displacement.org/database/",
+  "provider": "境內流離失所監測中心",
+  "scope": "核對境內流離失所者期末人數與年度新增，不等同跨境難民。",
+  "checked": true,
+  "evidence_urls": [
+   "https://api.unhcr.org/population/v1/population/?year=2023&limit=5",
+   "https://www.internal-displacement.org/database/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

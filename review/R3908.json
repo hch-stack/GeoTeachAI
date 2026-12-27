@@ -1,0 +1,38 @@
+{
+ "id": "R3908",
+ "title": "美國基改作物種植占比",
+ "sources": [
+  "https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-animal-food-and-beyond"
+ ],
+ "hosts": [
+  "www.fda.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USDA 生技問答 · 可能同源。比對作物、性狀與年度採用率。採用率不能證明抗蟲造成產量變化。",
+ "leads_not_proof": [
+  "https://www.usda.gov/topics/biotechnology/biotechnology-frequently-asked-questions-faqs"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.usda.gov/topics/biotechnology/biotechnology-frequently-asked-questions-faqs",
+  "provider": "USDA 生技問答",
+  "scope": "比對作物、性狀與年度採用率。採用率不能證明抗蟲造成產量變化。",
+  "checked": true,
+  "original_url": "https://www.ers.usda.gov/data-products/adoption-of-genetically-engineered-crops-in-the-united-states/recent-trends-in-ge-adoption",
+  "original_http": "403",
+  "original_result": "存取遭拒",
+  "evidence": "引用 NASS 2012 資料，玉米生技種植占比約 88%，不能直接核對其他年份或單一性狀。",
+  "relation": "可能同源",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同源",
+  "reason": "引用 NASS 2012 資料，玉米生技種植占比約 88%，不能直接核對其他年份或單一性狀。"
+ },
+ "origin_status": "可能同源"
+}

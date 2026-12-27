@@ -1,0 +1,24 @@
+{
+ "id": "G-C06",
+ "title": "臺灣附近凱米颱風路徑與風速",
+ "sources": [
+  "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+  "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+ ],
+ "hosts": [
+  "developers.google.com",
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。",
+ "leads_not_proof": [
+  "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+ ],
+ "evidence": null,
+ "layers": []
+}

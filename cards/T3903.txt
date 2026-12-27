@@ -10,3 +10,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/T3903.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 臺鐵站點經緯度 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=T3903&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 臺鐵 · 可能共用資料，待追溯。核對站名及時刻，同一營運機關，不能直接核實無障礙步行時間。 https://hch-stack.github.io/GeoTeachAI/review/T3903.json

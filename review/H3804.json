@@ -1,0 +1,38 @@
+{
+ "id": "H3804",
+ "title": "路易斯安那購地條約",
+ "sources": [
+  "https://www.archives.gov/milestone-documents/louisiana-purchase-treaty"
+ ],
+ "hosts": [
+  "www.archives.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Britannica · 可能同源。查領土變遷的歷史圖件，圖繪年代不等於條約日期。",
+ "leads_not_proof": [
+  "https://www.britannica.com/event/Louisiana-Purchase"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.britannica.com/event/Louisiana-Purchase",
+  "provider": "Britannica",
+  "scope": "查領土變遷的歷史圖件，圖繪年代不等於條約日期。",
+  "checked": true,
+  "original_url": "https://www.loc.gov/maps/?fo=json",
+  "original_http": "403",
+  "original_result": "需前端驗證",
+  "evidence": "路易斯安那購地的範圍與 1803 年條約回填日期、簽署日期之別，並引用美國國家檔案館。",
+  "relation": "可能同源",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同源",
+  "reason": "路易斯安那購地的範圍與 1803 年條約回填日期、簽署日期之別，並引用美國國家檔案館。"
+ },
+ "origin_status": "可能同源"
+}

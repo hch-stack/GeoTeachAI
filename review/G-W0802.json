@@ -1,0 +1,28 @@
+{
+ "id": "G-W0802",
+ "title": "颱風風圈的四個方向",
+ "sources": [
+  "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+  "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+  "https://www.ncei.noaa.gov/products/international-best-track-archive",
+  "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+ ],
+ "hosts": [
+  "developers.google.com",
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+  "https://www.ncei.noaa.gov/products/international-best-track-archive",
+  "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -16,6 +16,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/FARM001C.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/FARM001C.csv
 共 14 筆。第一列核對 宜蘭縣 | 10002 | 3.13 | 9703
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/FARM001C.json
 配對 按代碼及全名配對，圓面積代表第3欄種植面積。灰色未列，不得填零。
 配對 按代碼及全名配對，圓面積代表第4欄收量。灰色未列，不得填零。
 畫圖 1 2025 硬質玉米｜各縣市種植面積（公頃） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARM001C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county

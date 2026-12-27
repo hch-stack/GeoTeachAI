@@ -1,0 +1,37 @@
+{
+ "id": "PH18",
+ "title": "湖泊的同名圖形查核",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "圖資 5.0.0，比例尺 1:50,000,000",
+ "unit": "度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroLAKES 資料說明，依座標辨識湖泊、核對圖形及面積計算方式。時期、岸線簡化與共用上游待查。",
+ "leads_not_proof": [
+  "https://www.hydrosheds.org/products/hydrolakes"
+ ],
+ "evidence": null,
+ "layers": [
+  "lakes"
+ ],
+ "candidate": {
+  "url": "https://www.hydrosheds.org/products/hydrolakes",
+  "provider": "HydroSHEDS",
+  "scope": "已讀 HydroLAKES 資料說明，依座標辨識湖泊、核對圖形及面積計算方式。時期、岸線簡化與共用上游待查。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.hydrosheds.org/products/hydrosheds"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "Natural Earth 與 HydroSHEDS 的製圖目的不同。須確認對應水體、河段及原始圖源，河線不能直接核實湖面。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

@@ -15,3 +15,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH09.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 東非高山與赤道 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH09&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 4 個格點。差距最大處為 肯亞山，圖載 5199 m、格點 4620 m。概化位置非精確地貌點，勿用格網逕改標高。 https://hch-stack.github.io/GeoTeachAI/review/PH09.json

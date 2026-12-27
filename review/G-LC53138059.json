@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53138059",
+ "title": "宜蘭縣勞工一般、特殊、巡迴體格及健康檢查指定醫院",
+ "sources": [
+  "https://data.gov.tw/dataset/138059",
+  "https://opendataap2.e-land.gov.tw/./resource/files/2021-03-08/55c500a846c26b614d18a4248a456578.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opendataap2.e-land.gov.tw"
+ ],
+ "provider": {
+  "138059": "宜蘭縣政府"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/138059"
+ ],
+ "evidence": null,
+ "layers": []
+}

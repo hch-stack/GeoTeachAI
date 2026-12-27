@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53123996",
+ "title": "新北市合法民宿名冊",
+ "sources": [
+  "https://data.gov.tw/dataset/123996",
+  "https://data.ntpc.gov.tw/api/datasets/137e071b-f315-43bb-adc8-90fafa014c4a/csv/file"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.ntpc.gov.tw"
+ ],
+ "provider": {
+  "123996": "新北市政府觀光旅遊局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/123996"
+ ],
+ "evidence": null,
+ "layers": []
+}

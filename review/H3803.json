@@ -1,0 +1,24 @@
+{
+ "id": "H3803",
+ "title": "懷唐伊條約兩種語文",
+ "sources": [
+  "https://www.waitangitribunal.govt.nz/en/about/the-treaty/maori-and-english-versions",
+  "https://nzhistory.govt.nz/politics/treaty/read-the-treaty/english-text"
+ ],
+ "hosts": [
+  "nzhistory.govt.nz",
+  "www.waitangitribunal.govt.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查原始史料或普查問卷。保留自我認同、調查語言及年代。",
+ "leads_not_proof": [
+  "https://nzhistory.govt.nz/politics/treaty/read-the-treaty/english-text"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,24 @@
+{
+ "id": "G-GE5110",
+ "title": "單日通過測站的水量",
+ "sources": [
+  "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=01646500&startDT=2024-01-01&endDT=2024-12-31&parameterCd=00060",
+  "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/"
+ ],
+ "hosts": [
+  "waterdata.usgs.gov",
+  "waterservices.usgs.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,3 +1,5 @@
 ZO11 挪威海｜浮標海流與海溫
 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D,V%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D,SST%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D,N%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Copernicus-Marine · 產品不同，原始獨立性未證。已讀全球海洋物理再分析產品說明。另取同海域表層東向、北向分量及海溫，模式不能驗證浮標觀測密度；需核對年月、格點、深度及共享觀測。未讀區域數值。 https://hch-stack.github.io/GeoTeachAI/review/ZO11.json
+可搭配圖層 ocean https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

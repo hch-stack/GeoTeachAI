@@ -1,0 +1,13 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+臺灣落花生與芒果｜2021–2025
+2025 落花生收量雲林 35,007,453、彰化 7,423,920 公斤。臺南本地種與改良種芒果合計依年為 82,761,171、45,544,906、87,926,997、61,914,224、43,981,459 公斤，沒有逐年增加。
+農糧署全年作。以縣市表畫折線，鄉鎮另查。同名作物只取一個尺度。查詢民國 110–114 年，102 落花生、620 本地種、621 改良種。 縣市名與鄉鎮名已統一台、臺用字。
+同源內部核對。縣市減鄉鎮合計差額最多 3 公斤，保留差值，差因不明。未列不補零。
+https://hch-stack.github.io/GeoTeachAI/inquiry/county.csv
+https://hch-stack.github.io/GeoTeachAI/inquiry/town.csv
+https://hch-stack.github.io/GeoTeachAI/inquiry/audit.csv
+https://hch-stack.github.io/GeoTeachAI/inquiry/mango.png
+https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+https://data.gov.tw/dataset/7302
+政府資料開放授權條款第 1 版 https://data.gov.tw/license 請標明機關、資料名與整理方式。

@@ -12,3 +12,5 @@ https://macrostrat.org/api/v2/geologic_units/map?lat=-33.96&lng=18.4
 https://macrostrat.org/api/v2/geologic_units/map?lat=43.65&lng=-79.38
 https://macrostrat.org/api/v2/geologic_units/map?lat=-77.53&lng=166.6
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 OneGeology · 可能共用資料，待追溯。找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。 https://hch-stack.github.io/GeoTeachAI/review/N36A.json
+可搭配圖層 geology https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

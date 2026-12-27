@@ -1,0 +1,38 @@
+{
+ "id": "EXT057",
+ "title": "全球｜歷史地圖典藏",
+ "sources": [
+  "https://www.davidrumsey.com/"
+ ],
+ "hosts": [
+  "www.davidrumsey.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "德州大學奧斯汀分校 PCL · 可能同圖版。查領土變遷的歷史圖件，圖繪年代不等於條約日期。",
+ "leads_not_proof": [
+  "https://maps.lib.utexas.edu/maps/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://maps.lib.utexas.edu/maps/",
+  "provider": "德州大學奧斯汀分校 PCL",
+  "scope": "查領土變遷的歷史圖件，圖繪年代不等於條約日期。",
+  "checked": true,
+  "original_url": "https://www.loc.gov/maps/?fo=json",
+  "original_http": "403",
+  "original_result": "需前端驗證",
+  "evidence": "讀到按地區分類的全球地圖館藏目錄，未逐幅下載。",
+  "relation": "可能同圖版",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同圖版",
+  "reason": "讀到按地區分類的全球地圖館藏目錄，未逐幅下載。"
+ },
+ "origin_status": "可能同圖版"
+}

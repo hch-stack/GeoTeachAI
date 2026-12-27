@@ -1,0 +1,24 @@
+{
+ "id": "D110",
+ "title": "受威脅高等植物",
+ "sources": [
+  "https://data.worldbank.org/indicator/EN.HPT.THRD.NO"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.HPT.THRD.NO": "The IUCN Red List of Threatened Species, UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.iucnredlist.org/;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.iucnredlist.org/"
+ },
+ "period": "2022 年，215 個經濟體",
+ "unit": "種",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.HPT.THRD.NO?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

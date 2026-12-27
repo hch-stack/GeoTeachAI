@@ -1,0 +1,36 @@
+{
+ "id": "PH35",
+ "title": "印度半島兩側的海域",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "圖資 5.1.0，比例尺 1:50,000,000",
+ "unit": "度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。",
+ "leads_not_proof": [
+  "https://www.marineregions.org/gazetteer.php"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.marineregions.org/gazetteer.php",
+  "provider": "VLIZ",
+  "scope": "已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。",
+  "checked": true,
+  "evidence_urls": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip",
+   "https://www.marineregions.org/gazetteer.php"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "先定位同名海域及所用界線版本，再核實兩者是否皆參照同一海域劃分。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

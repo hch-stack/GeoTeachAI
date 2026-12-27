@@ -3,3 +3,4 @@ https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_5
 https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/Q/QM/2025/3/S2B_50QQM_20250323_0_L2A/SCL.tif
 https://dataspace.copernicus.eu/terms-and-conditions
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 https://hch-stack.github.io/GeoTeachAI/review/G-SAT52004.json

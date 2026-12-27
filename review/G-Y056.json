@@ -1,0 +1,26 @@
+{
+ "id": "G-Y056",
+ "title": "逾百萬人口都市群人口占總人口比（%）",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/EN.URB.MCTY.TL.ZS?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.URB.MCTY.TL.ZS": "World Urbanization Prospects 2018, United Nations (UN), uri: https://population.un.org/wup/, publisher: UN Population Division, date published: 2018"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.URB.MCTY.TL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

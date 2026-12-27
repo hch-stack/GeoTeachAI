@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH32.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH32.csv
 共 4 筆。第一列核對 波斯灣 | Persian Gulf | 24 | 47.722 | 57.204 | 23.971 | 30.51
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH32.json
 畫圖 1 西亞航線與海域位置 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH32&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
 波斯灣 | Persian Gulf | 24 | 47.722 | 57.204 | 23.971 | 30.51

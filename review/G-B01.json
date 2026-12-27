@@ -1,0 +1,26 @@
+{
+ "id": "G-B01",
+ "title": "20 公尺高程格網",
+ "sources": [
+  "https://data.gov.tw/dataset/35430",
+  "https://github.com/iche21-png/tw-moi-open-data-mirror/releases/download/tgos-2025-pin/moi-dtm-20m-2025.zip"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "github.com"
+ ],
+ "provider": {
+  "35430": "地政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/35430"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,3 +1,4 @@
 PH44 北美板塊邊界的空值
 https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Britannica · 互補。核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。 https://hch-stack.github.io/GeoTeachAI/review/PH44.json

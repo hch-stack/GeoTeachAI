@@ -36,3 +36,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C76.csv
 2020｜各縣市作物種植家數 · 蔬菜（家） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E8%94%AC%E8%8F%9C
 2020｜各縣市作物種植家數 · 果樹（家） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E6%9E%9C%E6%A8%B9
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查野外調查或不同遙測產品。記錄數不能代替族群數。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/C76.json

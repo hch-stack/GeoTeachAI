@@ -6,3 +6,4 @@ https://data.gov.tw/dataset/105746
 政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。
 臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已辨認提供機關 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/AG417.json

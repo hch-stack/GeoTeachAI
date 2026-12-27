@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG94.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG94.csv
 共 45 筆。第一列核對 薩摩亞 | WSM | 2010 | 38.440078229222 | 4.88155525910192
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG94.json
 畫圖 1 斐濟｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=FJI&metric=SP.POP.0014.TO.ZS
 畫圖 2 斐濟｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=FJI&metric=SP.POP.65UP.TO.ZS
 畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=scatter&country=FJI

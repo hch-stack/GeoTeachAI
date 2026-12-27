@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C43.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C43.csv
 共 174 筆。第一列核對 2025 | 臺中市豐原區 | 甘藍 | 0.36 | 0.36 | 15600.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C43.json
 畫圖 1 2025｜臺中市蔬菜生產 · 甘藍生產公斤 bar  https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E7%94%98%E8%97%8D
 畫圖 2 2025｜臺中市蔬菜生產 · 竹筍生產公斤 bar  https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E7%AB%B9%E7%AD%8D
 畫圖 3 2025｜臺中市蔬菜生產 · 芋生產公斤 bar  https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%8A%8B

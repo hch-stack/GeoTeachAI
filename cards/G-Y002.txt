@@ -2,3 +2,4 @@ G-Y002 人均可耕地
 https://data.worldbank.org/indicator/AG.LND.ARBL.HA.PC
 https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.HA.PC?date=2022&format=json&per_page=400
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/G-Y002.json

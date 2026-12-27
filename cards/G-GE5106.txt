@@ -11,3 +11,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/G-GE5106.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 1991 至 2025｜茂納羅亞序列每年1月去季節化 CO₂（ppm） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=G-GE5106&year=1991-2025&chart=line
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 獨立觀測，處理方法有別 茂納羅亞 NOAA 與 Scripps，1991–2025 配對 411 個月。1 月去季節值僅 34 組，方法不完全相同。不可合併取平均。https://hch-stack.github.io/GeoTeachAI/review/independent.json https://hch-stack.github.io/GeoTeachAI/review/G-GE5106.json

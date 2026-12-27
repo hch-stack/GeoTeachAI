@@ -1,0 +1,36 @@
+{
+ "id": "CU11",
+ "title": "供應鏈中的食安風險",
+ "sources": [
+  "https://www.cdc.gov/food-safety/foods/index.html"
+ ],
+ "hosts": [
+  "www.cdc.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "WHO · 僅補充背景或方法。比較食安暴露途徑和事件定義，不推定特定供應商有責。",
+ "leads_not_proof": [
+  "https://www.who.int/health-topics/food-safety"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.who.int/health-topics/food-safety",
+  "provider": "WHO",
+  "scope": "比較食安暴露途徑和事件定義，不推定特定供應商有責。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.cdc.gov/food-safety/foods/index.html",
+   "https://www.who.int/health-topics/food-safety"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

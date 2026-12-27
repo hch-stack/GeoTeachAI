@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C92.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C92.csv
 共 150 筆。第一列核對 安哥拉 | AGO | 2014 | 310.374128214116
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C92.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 GIB、XKX
 畫圖 1 人均用電量（度／人） · 2014 map world https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=map&method=quantile

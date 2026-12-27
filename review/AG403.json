@@ -1,0 +1,26 @@
+{
+ "id": "AG403",
+ "title": "臺北市農情調查｜分區果品面積與產量",
+ "sources": [
+  "https://data.taipei/api/dataset/bdf63e66-1d96-459c-bb6d-48ec6209dcf8/resource/84938afa-1216-49ad-b746-09dd187aac71/download",
+  "https://data.gov.tw/dataset/121529"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.taipei"
+ ],
+ "provider": {
+  "121529": "臺北市政府產業發展局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/121529"
+ ],
+ "evidence": null,
+ "layers": []
+}

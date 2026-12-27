@@ -1,0 +1,59 @@
+{
+ "id": "PH08",
+ "title": "喜馬拉雅與喀喇崑崙的高峰",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "圖資 5.0.0，比例尺 1:10,000,000",
+ "unit": "度、公尺",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 2 個格點。差距最大處為 聖母峰，圖載 8848 m、格點 6220 m。概化位置非精確地貌點，勿用格網逕改標高。",
+ "leads_not_proof": [
+  "https://api.open-meteo.com/v1/elevation?latitude=27.9805,35.8824&longitude=86.8806,76.5132"
+ ],
+ "evidence": [
+  {
+   "card": "PH08",
+   "name": "聖母峰",
+   "lon": 86.8806,
+   "lat": 27.9805,
+   "NaturalEarth_m": 8848.0,
+   "GLO90_m": 6220.0,
+   "difference_m": -2628.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=27.9805,35.8824&longitude=86.8806,76.5132",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  },
+  {
+   "card": "PH08",
+   "name": "喬戈里峰",
+   "lon": 76.5132,
+   "lat": 35.8824,
+   "NaturalEarth_m": 8611.0,
+   "GLO90_m": 8470.0,
+   "difference_m": -141.0,
+   "url": "https://api.open-meteo.com/v1/elevation?latitude=27.9805,35.8824&longitude=86.8806,76.5132",
+   "warning": "圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"
+  }
+ ],
+ "layers": [],
+ "candidate": {
+  "url": "https://api.open-meteo.com/v1/elevation?latitude=27.9805,35.8824&longitude=86.8806,76.5132",
+  "provider": "Copernicus GLO-90（經 Open-Meteo）",
+  "scope": "依卡片點序讀取 2 個格點。差距最大處為 聖母峰，圖載 8848 m、格點 6220 m。概化位置非精確地貌點，勿用格網逕改標高。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-geography-regions/",
+   "https://open-meteo.com/en/docs/elevation-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "Natural Earth 地名高程點與 Copernicus DEM 為不同產品。原標註採用的高程依據仍待追溯，山峰標高和像元表面高程不同。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

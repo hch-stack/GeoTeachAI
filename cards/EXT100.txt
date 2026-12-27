@@ -4,3 +4,4 @@ Energinet · 可讀 JSON · 入口抽查 2026-12-27
 records 限五筆歷史資料，區分 PriceArea、HourUTC 和幣別。非家庭電價。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Fraunhofer Energy-Charts 經 SMARD · 可能同一市場清算。依市場區、日前時段與時區核對電價，部分資料需註冊或同源。 https://hch-stack.github.io/GeoTeachAI/review/EXT100.json

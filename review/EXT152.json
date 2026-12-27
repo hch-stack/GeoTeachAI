@@ -1,0 +1,36 @@
+{
+ "id": "EXT152",
+ "title": "全球｜地震公報與震源目錄",
+ "sources": [
+  "https://www.isc.ac.uk/iscbulletin/"
+ ],
+ "hosts": [
+  "www.isc.ac.uk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USGS ComCat · 可能共用資料，待追溯。限地震事件的時間、位置與規模。警報層級無法靠規模獨立確認，可能共用震源。",
+ "leads_not_proof": [
+  "https://earthquake.usgs.gov/fdsnws/event/1/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+  "provider": "USGS ComCat",
+  "scope": "限地震事件的時間、位置與規模。警報層級無法靠規模獨立確認，可能共用震源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.isc.ac.uk/iscbulletin/",
+   "https://earthquake.usgs.gov/fdsnws/event/1/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "須查事件解算機構、首選震源與測站到時清單，目錄間可能轉載或共用測站。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

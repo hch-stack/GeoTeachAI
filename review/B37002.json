@@ -1,0 +1,27 @@
+{
+ "id": "B37002",
+ "title": "生物紀錄分布｜Norwegian Species Observation Service",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=b124e1e0-4755-430f-9eab-894f25a9b59c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/zjbzel",
+  "https://www.gbif.org/dataset/b124e1e0-4755-430f-9eab-894f25a9b59c"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/zjbzel",
+  "https://www.gbif.org/dataset/b124e1e0-4755-430f-9eab-894f25a9b59c"
+ ],
+ "evidence": null,
+ "layers": []
+}

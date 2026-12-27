@@ -1,0 +1,36 @@
+{
+ "id": "M-11",
+ "title": "主題地圖如何呈現國界",
+ "sources": [
+  "https://www.un.org/geospatial/mapsgeo"
+ ],
+ "hosts": [
+  "www.un.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "geoBoundaries · 僅補充背景或方法。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。",
+ "leads_not_proof": [
+  "https://www.geoboundaries.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.geoboundaries.org/",
+  "provider": "geoBoundaries",
+  "scope": "核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.un.org/geospatial/mapsgeo",
+   "https://www.geoboundaries.org/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

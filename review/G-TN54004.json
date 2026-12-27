@@ -1,0 +1,29 @@
+{
+ "id": "G-TN54004",
+ "title": "臺鐵車站的單車註記",
+ "sources": [
+  "https://data.gov.tw/dataset/33425",
+  "https://data.gov.tw/dataset/8410",
+  "https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ods.railway.gov.tw"
+ ],
+ "provider": {
+  "33425": "國營臺灣鐵路股份有限公司",
+  "8410": "戶政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/33425",
+  "https://data.gov.tw/api/v2/rest/dataset/8410"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,26 @@
+{
+ "id": "G-Y046",
+ "title": "PM2.5 年均暴露（微克／立方公尺）",
+ "sources": [
+  "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+  "https://api.worldbank.org/v2/country/all/indicator/EN.ATM.PM25.MC.M3?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.ATM.PM25.MC.M3": "Global Burden of Disease Study 2023 (GBD 2023) Air Pollution Exposure Estimates and Risk Curves 1990-2023, GBD Collaborator Network, uri: https://ghdx.healthdata.org/record/ihme-data/gbd-2023-air-pollution-exposure-estimates-1990-2023, note: Need to create account to retrieve data., publisher: Institute for Health Metrics and Evaluation (IHME), date accessed: 2026-04-03, date published: 2026-01-23"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.ATM.PM25.MC.M3?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

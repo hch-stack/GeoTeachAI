@@ -1,0 +1,31 @@
+{
+ "id": "G-SG48",
+ "title": "表土中的砂、粉砂與黏土",
+ "sources": [
+  "https://www.isric.org/explore/soilgrids",
+  "https://docs.isric.org/globaldata/soilgrids/SoilGrids_faqs_01.html",
+  "https://files.isric.org/soilgrids/latest/data/sand/sand_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif",
+  "https://files.isric.org/soilgrids/latest/data/silt/silt_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif",
+  "https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif"
+ ],
+ "hosts": [
+  "docs.isric.org",
+  "files.isric.org",
+  "www.isric.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://docs.isric.org/globaldata/soilgrids/SoilGrids_faqs_01.html",
+  "https://files.isric.org/soilgrids/latest/data/sand/sand_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif",
+  "https://files.isric.org/soilgrids/latest/data/silt/silt_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif",
+  "https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif"
+ ],
+ "evidence": null,
+ "layers": []
+}

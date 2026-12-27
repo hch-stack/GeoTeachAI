@@ -1,0 +1,36 @@
+{
+ "id": "EXT016",
+ "title": "全球｜出生時平均預期壽命",
+ "sources": [
+  "https://ghoapi.azureedge.net/api/WHOSIS_000001?$top=5"
+ ],
+ "hosts": [
+  "ghoapi.azureedge.net"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 可能共用資料，待追溯。按性別與同年核對出生時預期壽命，可能共享基礎資料。",
+ "leads_not_proof": [
+  "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.worldbank.org/indicator/SP.DYN.LE00.IN",
+  "provider": "世界銀行 WDI",
+  "scope": "按性別與同年核對出生時預期壽命，可能共享基礎資料。",
+  "checked": true,
+  "evidence_urls": [
+   "https://ghoapi.azureedge.net/api/WHOSIS_000001?$top=5",
+   "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "預期壽命估算可能共用人口、出生與死亡登記，應逐國查死亡表。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

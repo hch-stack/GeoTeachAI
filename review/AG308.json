@@ -1,0 +1,36 @@
+{
+ "id": "AG308",
+ "title": "農情調查｜單一年度作物產量排名-依作物類別",
+ "sources": [
+  "https://agr.afa.gov.tw/afa/pgprodcropqty_cond.jsp"
+ ],
+ "hosts": [
+  "agr.afa.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/7302"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.gov.tw/api/v2/rest/dataset/7302",
+  "provider": "農業部",
+  "scope": "已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。",
+  "checked": true,
+  "evidence_urls": [
+   "https://agr.afa.gov.tw/afa/pgprodcropqty_cond.jsp",
+   "https://data.gov.tw/api/v2/rest/dataset/7302"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同屬農政統計體系，需核對調查表號、原始填報單位及修訂批次，不能把公告和開放平台當成兩次調查。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

@@ -12,6 +12,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C97.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C97.csv
 共 81 筆。第一列核對 阿爾巴尼亞 | ALB | 2010 | 66.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C97.json
 畫圖 1 鐵路貨運周轉量（百萬噸公里） · 2010 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C97&year=2010&chart=bar&top=5
 畫圖 2 鐵路貨運周轉量（百萬噸公里） · 2010 · 有值前10名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C97&year=2010&chart=bar&top=10
 經濟體 | 代碼 | 年份 | 數值

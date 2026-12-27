@@ -1,0 +1,24 @@
+{
+ "id": "H3805",
+ "title": "臺灣歷史地圖與地方史料",
+ "sources": [
+  "https://gissrv4.sinica.edu.tw/gis/twhgis/",
+  "https://www.th.gov.tw/"
+ ],
+ "hosts": [
+  "gissrv4.sinica.edu.tw",
+  "www.th.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。",
+ "leads_not_proof": [
+  "https://www.th.gov.tw/"
+ ],
+ "evidence": null,
+ "layers": []
+}

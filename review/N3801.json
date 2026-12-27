@@ -1,0 +1,24 @@
+{
+ "id": "N3801",
+ "title": "大峽谷附近地質單元",
+ "sources": [
+  "https://macrostrat.org/api/v2/geologic_units/map?lat=36.05&lng=-112.14",
+  "https://www.nps.gov/grca/learn/nature/geologicformations.htm"
+ ],
+ "hosts": [
+  "macrostrat.org",
+  "www.nps.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。",
+ "leads_not_proof": [
+  "https://www.nps.gov/grca/learn/nature/geologicformations.htm"
+ ],
+ "evidence": null,
+ "layers": []
+}

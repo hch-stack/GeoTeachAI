@@ -1,0 +1,38 @@
+{
+ "id": "H36B",
+ "title": "世界宗教組成估計與移動",
+ "sources": [
+  "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+  "https://www.pewresearch.org/dataset/dataset-of-global-religious-composition-estimates-for-2010-and-2020/"
+ ],
+ "hosts": [
+  "www.pewresearch.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "聯合國統計司 · 可能共用資料，待追溯。以國家普查宗教及族群欄位核對，年度和分類不一，未必涵蓋所有國家。",
+ "leads_not_proof": [
+  "https://unstats.un.org/unsd/demographic-social/products/dyb/",
+  "https://www.pewresearch.org/dataset/dataset-of-global-religious-composition-estimates-for-2010-and-2020/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://unstats.un.org/unsd/demographic-social/products/dyb/",
+  "provider": "聯合國統計司",
+  "scope": "以國家普查宗教及族群欄位核對，年度和分類不一，未必涵蓋所有國家。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/",
+   "https://unstats.un.org/unsd/demographic-social/products/dyb/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

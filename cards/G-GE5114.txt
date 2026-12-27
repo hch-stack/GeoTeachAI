@@ -2,3 +2,4 @@ G-GE5114 震央位置有多精確？
 https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6
 https://earthquake.usgs.gov/data/comcat/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 GFZ GEOFON · 可能共用資料，待追溯。示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。 https://hch-stack.github.io/GeoTeachAI/review/G-GE5114.json

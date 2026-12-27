@@ -3,3 +3,4 @@ https://api.opentopodata.org/v1/etopo1?locations=36,-115|36,-114|36,-113|36,-112
 https://api.opentopodata.org/v1/srtm90m?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110
 https://www.ncei.noaa.gov/products/etopo-global-relief-model
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 https://hch-stack.github.io/GeoTeachAI/review/N3802.json

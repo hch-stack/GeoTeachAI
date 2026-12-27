@@ -1,0 +1,38 @@
+{
+ "id": "ZE10",
+ "title": "中美洲海溝｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=13.0,-98.00000|13.0,-97.60000|13.0,-97.20000|13.0,-96.80000|13.0,-96.40000|13.0,-96.00000|13.0,-95.60000|13.0,-95.20000|13.0,-94.80000|13.0,-94.40000|13.0,-94.00000|13.0,-93.60000|13.0,-93.20000|13.0,-92.80000|13.0,-92.40000|13.0,-92.00000|13.0,-91.60000|13.0,-91.20000|13.0,-90.80000|13.0,-90.40000|13.0,-90.00000|13.0,-89.60000|13.0,-89.20000|13.0,-88.80000|13.0,-88.40000|13.0,-88.00000|13.0,-87.60000|13.0,-87.20000|13.0,-86.80000|13.0,-86.40000|13.0,-86.00000|13.0,-85.60000|13.0,-85.20000|13.0,-84.80000|13.0,-84.40000|13.0,-84.00000|13.0,-83.60000|13.0,-83.20000|13.0,-82.80000|13.0,-82.40000|13.0,-82.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（-90.0°, 13.0°）。ETOPO1 -978 m，ETOPO 2022 最近格心 -784.3 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6180][5400]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6180][5400]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（-90.0°, 13.0°）。ETOPO1 -978 m，ETOPO 2022 最近格心 -784.3 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

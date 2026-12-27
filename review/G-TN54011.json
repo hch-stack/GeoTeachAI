@@ -1,0 +1,32 @@
+{
+ "id": "G-TN54011",
+ "title": "郵政據點和無障礙公廁",
+ "sources": [
+  "https://data.gov.tw/dataset/5950",
+  "https://data.gov.tw/dataset/59744",
+  "https://data.gov.tw/dataset/8410",
+  "https://vipmbr.cpc.com.tw/CPCSTN/Accessibletoilets.asmx/getAccessibletoiletsData_XML"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "vipmbr.cpc.com.tw"
+ ],
+ "provider": {
+  "5950": "中華郵政股份有限公司",
+  "59744": "台灣中油股份有限公司",
+  "8410": "戶政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/5950",
+  "https://data.gov.tw/api/v2/rest/dataset/59744",
+  "https://data.gov.tw/api/v2/rest/dataset/8410"
+ ],
+ "evidence": null,
+ "layers": []
+}

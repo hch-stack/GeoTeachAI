@@ -189,8 +189,22 @@ map_packets.publish(D,S,R,site,dump)
 import ready
 ready.publish(D,R,groups,site,dump)
 ready.text_entry(site)
+import review_cards
+review_info=review_cards.publish(D,site)
+extra["review"]=site+"review/index.json"
+extra["spatial"]=site+"spatial/README.txt"
+extra["methods"]=site+"spatial/methods.json"
+extra["second"]=site+"review/second.json"
+import inquiry_pages
+inquiry_pages.publish(site)
+extra["inquiry"]=site+"inquiry/index.json"
+import precompute
+precompute.publish(site)
+extra['spatial_summary']=site+'spatial/summary.txt'
+extra['spatial_lab']=site+'spatial/lab.html'
+extra['independent_observations']=site+'review/independent.json'
 import light
-topic_buttons=light.publish(D,groups,site,dump)
+topic_buttons='<p><a href="spatial/lab.html">用 Python 畫地震與火山地圖</a>　<a href="spatial/index.html">組合地形、氣候、河川與地震</a>　<a href="review/catalog.csv">查核清單</a></p><p><a href="inquiry/index.html">從地理問題找資料與查證方法</a></p>'+light.publish(D,groups,site,dump)
 extra["light"]=site+"lite/index.json"
 extra["ready_text"]=site+"ready.txt"
 extra['ready']=site+'api/ready.json'
@@ -320,6 +334,12 @@ for k,i in D.items():
   if k in S:body+=f'<a class="btn" href="../samples/{k}.csv" download>下載 CSV · {len(S[k])} 筆</a>'
   body+='</section>'
  msg.append('請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。')
+ status,advice,layers=review_info[k]
+ msg.append('來源查證 · '+status+' '+advice+' '+site+'review/'+k+'.json')
+ body+='<details><summary>如何查證？ '+esc(status)+'</summary><p>'+esc(advice)+'</p><a href="../review/'+k+'.json">查看查證紀錄</a></details>'
+ if layers:
+  msg.append('可搭配圖層 '+'、'.join(layers)+' '+site+'spatial/README.txt')
+  body+='<p><a href="../spatial/index.html">空間分析 · '+esc('、'.join(layers))+'</a></p>'
  P('cards/'+k+'.txt').write_text('\n'.join(msg)+'\n')
  body+='<section class="panel"><h2>來源與使用方式</h2><p>'+esc(i.get('limit','請開啟原站確認資料定義及可否下載或轉載。'))+'</p><ol>'+''.join('<li>'+link(u,u)+'</li>' for u in i['links'])+'</ol>'
  if k in S:body+='<p>'+esc(i['terms'])+'</p><small>'+esc(rows_credit:=list(csv.reader(open('samples/'+k+'.csv',encoding='utf-8-sig')))[1][-1])+'</small>'
@@ -363,7 +383,7 @@ msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="ready.txt">純文字入口</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)

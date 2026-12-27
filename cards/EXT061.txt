@@ -4,3 +4,4 @@ https://data.humdata.org/api/3/action/package_show?id=cod-ab-ken
 result.resources 列出不同檔案，確認行政層級與版本再下載。
 HDX 標示 CC BY-IGO，仍須查所選版本與資源條件。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 geoBoundaries · 可能共用資料，待追溯。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。 https://hch-stack.github.io/GeoTeachAI/review/EXT061.json

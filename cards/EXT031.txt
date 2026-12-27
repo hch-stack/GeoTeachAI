@@ -4,3 +4,4 @@ https://environment.data.gov.uk/flood-monitoring/id/stations?_limit=5
 items 僅五站，查站碼與 measures 再取測值，不以站點推論淹水。
 Open Government Licence v3.0，依原站 meta.licence 署名。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 全球逕流資料中心 GRDC · 可能共用資料，待追溯。依站號、流域與水文年比對流量或站址。可能沿用國家原始觀測，下載另核。 https://hch-stack.github.io/GeoTeachAI/review/EXT031.json

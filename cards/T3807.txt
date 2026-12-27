@@ -1,3 +1,4 @@
 T3807 臺灣活動斷層線段
 https://www.geologycloud.tw/api/v1/zh-tw/ActiveFault?t=.json&all=true
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 中央氣象署地震測報中心 · 僅補充背景或方法。依臺灣時間及事件位置查震度、震源與破裂背景，震央無法單獨確認斷層。 https://hch-stack.github.io/GeoTeachAI/review/T3807.json

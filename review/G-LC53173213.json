@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53173213",
+ "title": "苗栗縣合法旅館民宿",
+ "sources": [
+  "https://data.gov.tw/dataset/173213",
+  "https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTg3MC85NjlhZDg1MS0wZjMwLTQyNDMtOGY4OC03Mzc5MzAzYzFlNzMuY3N2&n=6IuX5qCX57ij5ZCI5rOV5peF6aSo5rCR5a6%2fLmNzdg%3d%3d&icon=.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "webws.miaoli.gov.tw"
+ ],
+ "provider": {
+  "173213": "苗栗縣政府文化觀光局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/173213"
+ ],
+ "evidence": null,
+ "layers": []
+}

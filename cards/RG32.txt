@@ -27,3 +27,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/RG32.csv
 俄羅斯｜石油租占GDP（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG32&year=2010-2021&chart=line&country=RUS&metric=NY.GDP.PETR.RT.ZS
 俄羅斯｜雙指標逐年比較 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=RG32&year=2010-2021&chart=scatter&country=RUS
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/RG32.json

@@ -13,6 +13,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/T36114.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/T36114.csv
 共 368 筆。第一列核對 新北市板橋區 | 549762 | 23.1373 | 23760.85369
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T36114.json
 配對 依行政區全名配對，第 4 欄為每平方公里人口。
 畫圖 1 2025 年底｜臺灣鄉鎮市區人口密度（人／平方公里） map town https://hch-stack.github.io/GeoTeachAI/?id=T36114&year=2025&chart=map&method=quantile&scale=town
 行政區 | 年底人口 | 面積平方公里 | 人口密度

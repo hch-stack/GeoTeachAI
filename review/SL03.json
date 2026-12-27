@@ -1,0 +1,37 @@
+{
+ "id": "SL03",
+ "title": "奧克拉荷馬斯蒂爾沃特附近｜土壤水熱日變化",
+ "sources": [
+  "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-OK_Stillwater_5_WNW.txt",
+  "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt"
+ ],
+ "hosts": [
+  "www.ncei.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Open-Meteo · 產品不同，原始獨立性未證。已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/docs/historical-weather-api",
+  "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://open-meteo.com/en/docs/historical-weather-api",
+  "provider": "Open-Meteo",
+  "scope": "已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。",
+  "checked": true,
+  "evidence_urls": [
+   "https://open-meteo.com/en/docs/historical-weather-api"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "地面紀錄與再分析格網分屬不同產品，未確認同化依賴、深度或觀測時段。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

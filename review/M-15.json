@@ -1,0 +1,36 @@
+{
+ "id": "M-15",
+ "title": "選擇地圖的分析方式",
+ "sources": [
+  "https://docs.qgis.org/3.40/en/docs/training_manual/vector_analysis/basic_analysis.html"
+ ],
+ "hosts": [
+  "docs.qgis.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Esri ArcGIS Pro · 僅補充背景或方法。比較分析原理及參數。只讀公開文件，不要求付費軟體。",
+ "leads_not_proof": [
+  "https://pro.arcgis.com/en/pro-app/latest/tool-reference/main/arcgis-pro-tool-reference.htm"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://pro.arcgis.com/en/pro-app/latest/tool-reference/main/arcgis-pro-tool-reference.htm",
+  "provider": "Esri ArcGIS Pro",
+  "scope": "比較分析原理及參數。只讀公開文件，不要求付費軟體。",
+  "checked": true,
+  "evidence_urls": [
+   "https://docs.qgis.org/3.40/en/docs/training_manual/vector_analysis/basic_analysis.html",
+   "https://pro.arcgis.com/en/pro-app/latest/tool-reference/main/arcgis-pro-tool-reference.htm"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

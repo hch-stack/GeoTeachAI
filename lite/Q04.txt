@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/Q04.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/Q04.csv
 共 25 筆。第一列核對 淡水河 | 158.7 | 2726
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/Q04.json
 畫圖 1 水利署｜主流長度與流域面積 · 原表未指定觀測年 scatter  https://hch-stack.github.io/GeoTeachAI/?id=Q04&year=undated&chart=scatter
 河川 | 主流長度公里 | 流域面積平方公里
 淡水河 | 158.7 | 2726

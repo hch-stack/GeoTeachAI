@@ -1,3 +1,4 @@
 P02 赤道太平洋四海區月海溫
 https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 澳洲氣象局 · 可能共用資料，待追溯。比對太平洋海溫距平，核對區域、移動平均和基期，不混用各國聖嬰門檻。 https://hch-stack.github.io/GeoTeachAI/review/P02.json

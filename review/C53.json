@@ -1,0 +1,24 @@
+{
+ "id": "C53",
+ "title": "南美洲｜永久作物用地占比",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.LND.CROP.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.LND.CROP.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": "2022 年｜巴西、哥倫比亞、厄瓜多",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.LND.CROP.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

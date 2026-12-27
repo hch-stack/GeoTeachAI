@@ -16,3 +16,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/RG21.csv
 尼日｜農業用地占土地面積（%） · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=NER&metric=AG.LND.AGRI.ZS
 https://hch-stack.github.io/GeoTeachAI/api/RG21-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/RG21.json

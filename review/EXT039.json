@@ -1,0 +1,36 @@
+{
+ "id": "EXT039",
+ "title": "日本｜地形與歷史航照圖磚",
+ "sources": [
+  "https://maps.gsi.go.jp/development/ichiran.html"
+ ],
+ "hosts": [
+  "maps.gsi.go.jp"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "日本國立國會圖書館 · 尚未定位對應資料。以舊圖核對地名年代，館藏影像不保證提供圖磚。",
+ "leads_not_proof": [
+  "https://dl.ndl.go.jp/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://dl.ndl.go.jp/",
+  "provider": "日本國立國會圖書館",
+  "scope": "以舊圖核對地名年代，館藏影像不保證提供圖磚。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.gsi.go.jp/development/ichiran.html",
+   "https://dl.ndl.go.jp/"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未定位可對照的具體圖幅、藏品或原始測量。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

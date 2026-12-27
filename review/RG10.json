@@ -1,0 +1,27 @@
+{
+ "id": "RG10",
+ "title": "南亞｜人均 GDP 與人口成長",
+ "sources": [
+  "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD",
+  "https://data.worldbank.org/indicator/SP.POP.GROW"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NY.GDP.PCAP.CD": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+  "SP.POP.GROW": "World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from total population;\nPopulation and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division"
+ },
+ "period": "印度、巴基斯坦、孟加拉｜2010–2024，共同有值 15 年",
+ "unit": "當年美元、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.CD?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

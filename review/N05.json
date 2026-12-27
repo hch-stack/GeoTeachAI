@@ -1,0 +1,36 @@
+{
+ "id": "N05",
+ "title": "赤道太平洋海溫距平 ONI",
+ "sources": [
+  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php"
+ ],
+ "hosts": [
+  "www.cpc.ncep.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "澳洲氣象局 · 可能共用資料，待追溯。比對太平洋海溫距平，核對區域、移動平均和基期，不混用各國聖嬰門檻。",
+ "leads_not_proof": [
+  "https://www.bom.gov.au/climate/enso/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.bom.gov.au/climate/enso/",
+  "provider": "澳洲氣象局",
+  "scope": "比對太平洋海溫距平，核對區域、移動平均和基期，不混用各國聖嬰門檻。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php",
+   "https://www.bom.gov.au/climate/enso/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同一環境量可由共用站網、測站或清冊衍生，需逐站、逐期或逐版核對出處。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

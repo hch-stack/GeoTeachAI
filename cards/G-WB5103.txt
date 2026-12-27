@@ -2,3 +2,4 @@ G-WB5103 森林面積（平方公里）
 https://data.worldbank.org/indicator/AG.LND.FRST.K2
 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.K2?date=2022&format=json&per_page=400
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/G-WB5103.json

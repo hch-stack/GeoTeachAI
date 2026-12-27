@@ -1,0 +1,24 @@
+{
+ "id": "G-GE5108",
+ "title": "圖層中的八千公尺山峰分布",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md"
+ ],
+ "hosts": [
+  "github.com",
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另找有測繪年代的原圖。核對座標、比例尺、界線版本和授權。",
+ "leads_not_proof": [
+  "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md"
+ ],
+ "evidence": null,
+ "layers": []
+}

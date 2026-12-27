@@ -1,0 +1,26 @@
+{
+ "id": "G-W1405",
+ "title": "貨櫃港吞吐量（20 呎標準櫃）",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/IS.SHP.GOOD.TU?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/IS.SHP.GOOD.TU"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "IS.SHP.GOOD.TU": "UN Conference on Trade and Development (UNCTAD), uri: http://unctad.org/en/Pages/statistics.aspx"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/IS.SHP.GOOD.TU?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

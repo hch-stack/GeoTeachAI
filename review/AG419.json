@@ -1,0 +1,26 @@
+{
+ "id": "AG419",
+ "title": "臺灣104年農牧戶稻作規模",
+ "sources": [
+  "https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231812/MP01022.xml",
+  "https://data.gov.tw/dataset/72572"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "ws.dgbas.gov.tw"
+ ],
+ "provider": {
+  "72572": "行政院主計總處"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/72572"
+ ],
+ "evidence": null,
+ "layers": []
+}

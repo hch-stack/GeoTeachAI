@@ -1,0 +1,36 @@
+{
+ "id": "CU16",
+ "title": "紐西蘭北島褐奇異鳥",
+ "sources": [
+  "https://www.nzbirdsonline.org.nz/species/north-island-brown-kiwi"
+ ],
+ "hosts": [
+  "www.nzbirdsonline.org.nz"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "紐西蘭保育部 · 尚未定位對應資料。核對鳥種棲地與分布，不能代替族群數。",
+ "leads_not_proof": [
+  "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/",
+  "provider": "紐西蘭保育部",
+  "scope": "核對鳥種棲地與分布，不能代替族群數。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.nzbirdsonline.org.nz/species/north-island-brown-kiwi",
+   "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kiwi/"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "未找到同一物件、時段或查詢對象的原始記錄，需先比對識別碼和資料出處。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

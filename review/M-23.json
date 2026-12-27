@@ -1,0 +1,36 @@
+{
+ "id": "M-23",
+ "title": "海岸侵蝕與堆積",
+ "sources": [
+  "https://maps.nlsc.gov.tw/"
+ ],
+ "hosts": [
+  "maps.nlsc.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "水利署 · 僅補充背景或方法。以濁水溪入海口核對海岸位置，仍需多時相海岸線才可量測侵蝕與堆積。",
+ "leads_not_proof": [
+  "https://www.wra.gov.tw/cp.aspx?n=3281&dn=3282"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.wra.gov.tw/cp.aspx?n=3281&dn=3282",
+  "provider": "水利署",
+  "scope": "以濁水溪入海口核對海岸位置，仍需多時相海岸線才可量測侵蝕與堆積。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.nlsc.gov.tw/",
+   "https://www.wra.gov.tw/cp.aspx?n=3281&dn=3282"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

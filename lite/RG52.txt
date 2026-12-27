@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG52.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG52.csv
 共 45 筆。第一列核對 納米比亞 | NAM | 2010 | 53.9557685578527 | 12.2993867891641
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG52.json
 畫圖 1 波札那｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=line&country=BWA&metric=NV.SRV.TOTL.ZS
 畫圖 2 波札那｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=line&country=BWA&metric=NV.IND.MANF.ZS
 畫圖 3 波札那｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG52&year=2010-2024&chart=scatter&country=BWA

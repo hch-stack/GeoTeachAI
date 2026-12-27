@@ -13,3 +13,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH42.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 加勒比海與墨西哥灣 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH42&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。 https://hch-stack.github.io/GeoTeachAI/review/PH42.json

@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5343828",
+ "title": "高雄市消防分隊駐地位置圖",
+ "sources": [
+  "https://data.gov.tw/dataset/43828",
+  "https://openapi.kcg.gov.tw/Api/Service/Get/f8da8ad2-fae4-4d50-bf3b-cbbd83010032"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "openapi.kcg.gov.tw"
+ ],
+ "provider": {
+  "43828": "高雄市政府消防局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/43828"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -12,3 +12,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/C29.csv
 出生時平均餘命（歲） · 2024 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C29&year=2024&chart=bar&top=5
 出生時平均餘命（歲） · 2024 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C29&year=2024&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 已追溯指標上游 另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。 https://hch-stack.github.io/GeoTeachAI/review/C29.json

@@ -2,3 +2,4 @@ P3902 一歐元兌美元雙機構報價
 https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm
 https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 聯準會連線受阻。只有歐洲央行資料，無法完成每日匯率比對。 https://hch-stack.github.io/GeoTeachAI/review/P3902.json

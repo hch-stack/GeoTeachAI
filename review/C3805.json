@@ -1,0 +1,24 @@
+{
+ "id": "C3805",
+ "title": "巴西 Selic 日利率",
+ "sources": [
+  "https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados?formato=json&dataInicial=01/01/2024&dataFinal=31/01/2024",
+  "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic"
+ ],
+ "hosts": [
+  "api.bcb.gov.br",
+  "dadosabertos.bcb.gov.br"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic"
+ ],
+ "evidence": null,
+ "layers": []
+}

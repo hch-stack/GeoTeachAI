@@ -1,0 +1,24 @@
+{
+ "id": "G-GE5107",
+ "title": "低於海平面的點都標為窪地嗎？",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+  "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md"
+ ],
+ "hosts": [
+  "github.com",
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md"
+ ],
+ "evidence": null,
+ "layers": []
+}

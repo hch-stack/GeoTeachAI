@@ -1,0 +1,26 @@
+{
+ "id": "G-G5017",
+ "title": "總失業率（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+  "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SL.UEM.TOTL.ZS": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SL.UEM.TOTL.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

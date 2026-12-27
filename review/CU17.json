@@ -1,0 +1,24 @@
+{
+ "id": "CU17",
+ "title": "美國棉花與英國工廠",
+ "sources": [
+  "https://www.metmuseum.org/essays/industrialization-and-conflict-in-america-1840-1875",
+  "https://www.legislation.gov.uk/ukpga/Will4/3-4/103/enacted"
+ ],
+ "hosts": [
+  "www.legislation.gov.uk",
+  "www.metmuseum.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://www.legislation.gov.uk/ukpga/Will4/3-4/103/enacted"
+ ],
+ "evidence": null,
+ "layers": []
+}

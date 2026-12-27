@@ -3,3 +3,4 @@ https://archive-api.open-meteo.com/v1/archive?latitude=-3.12&longitude=-60.02&st
 https://archive-api.open-meteo.com/v1/archive?latitude=48.85&longitude=2.35&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT
 https://open-meteo.com/en/terms
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查氣象站或不同再分析產品。核對時區、海拔及累計方式。 https://hch-stack.github.io/GeoTeachAI/review/G-NG02.json

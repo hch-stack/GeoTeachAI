@@ -1,3 +1,4 @@
 T3805 行政界線及國土利用現況 WMTS 目錄
 https://maps.nlsc.gov.tw/S_Maps/wmts?SERVICE=WMTS&REQUEST=GetCapabilities
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Google／WRI Dynamic World · 僅補充背景或方法。用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。 https://hch-stack.github.io/GeoTeachAI/review/T3805.json

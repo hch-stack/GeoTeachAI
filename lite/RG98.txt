@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG98.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG98.csv
 共 45 筆。第一列核對 密克羅尼西亞 | FSM | 2010 | 153.628571428571 | 22.2903529875138
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG98.json
 畫圖 1 密克羅尼西亞｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=FSM&metric=EN.POP.DNST
 畫圖 2 密克羅尼西亞｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=FSM&metric=SP.URB.TOTL.IN.ZS
 畫圖 3 密克羅尼西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=FSM

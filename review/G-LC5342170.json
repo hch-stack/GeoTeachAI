@@ -1,0 +1,26 @@
+{
+ "id": "G-LC5342170",
+ "title": "宜蘭縣旅館名冊",
+ "sources": [
+  "https://data.gov.tw/dataset/42170",
+  "https://opendataap2.e-land.gov.tw/./resource/files/2024-12-09/acdcfaaa55c3cda1af3eeea21298235d.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opendataap2.e-land.gov.tw"
+ ],
+ "provider": {
+  "42170": "宜蘭縣政府"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/42170"
+ ],
+ "evidence": null,
+ "layers": []
+}

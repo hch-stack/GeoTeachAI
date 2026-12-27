@@ -1,0 +1,36 @@
+{
+ "id": "G-A04",
+ "title": "世界國界與代碼",
+ "sources": [
+  "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip"
+ ],
+ "hosts": [
+  "naturalearth.s3.amazonaws.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "聯合國統計司 · 僅補充背景或方法。已讀聯合國 M49 統計區域及國碼表。可核名稱及代碼，無法核對國界線或主權歸屬。",
+ "leads_not_proof": [
+  "https://unstats.un.org/unsd/methodology/m49/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://unstats.un.org/unsd/methodology/m49/",
+  "provider": "聯合國統計司",
+  "scope": "已讀聯合國 M49 統計區域及國碼表。可核名稱及代碼，無法核對國界線或主權歸屬。",
+  "checked": true,
+  "evidence_urls": [
+   "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+   "https://unstats.un.org/unsd/methodology/m49/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

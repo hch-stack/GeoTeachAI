@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/D105.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/D105.csv
 共 199 筆。第一列核對 荷屬阿魯巴 | ABW | 2022 | 41863.3445465028
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/D105.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 XKX
 畫圖 1 購買力平價人均GDP（當年國際元） · 2022 map world https://hch-stack.github.io/GeoTeachAI/?id=D105&year=2022&chart=map&method=quantile

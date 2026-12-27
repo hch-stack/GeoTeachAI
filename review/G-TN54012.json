@@ -1,0 +1,33 @@
+{
+ "id": "G-TN54012",
+ "title": "農產品整理與批發市場業",
+ "sources": [
+  "https://data.gov.tw/dataset/102672",
+  "https://data.gov.tw/dataset/45640",
+  "https://data.gov.tw/dataset/8410",
+  "https://data.gcis.nat.gov.tw/od/file?oid=FA8E2373-C532-4427-9D7C-A85F94CBE37F",
+  "https://data.gcis.nat.gov.tw/od/file?oid=F538E818-1BED-4B62-B9CE-ACC67E9EA254"
+ ],
+ "hosts": [
+  "data.gcis.nat.gov.tw",
+  "data.gov.tw"
+ ],
+ "provider": {
+  "102672": "經濟部商業發展署",
+  "45640": "經濟部商業發展署",
+  "8410": "戶政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/102672",
+  "https://data.gov.tw/api/v2/rest/dataset/45640",
+  "https://data.gov.tw/api/v2/rest/dataset/8410"
+ ],
+ "evidence": null,
+ "layers": []
+}

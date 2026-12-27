@@ -1,0 +1,26 @@
+{
+ "id": "G-WB5124",
+ "title": "中度或重度糧食不安全盛行率（%）",
+ "sources": [
+  "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS",
+  "https://api.worldbank.org/v2/country/all/indicator/SN.ITK.MSFI.ZS?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SN.ITK.MSFI.ZS": "Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SN.ITK.MSFI.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

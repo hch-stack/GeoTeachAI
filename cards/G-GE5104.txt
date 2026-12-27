@@ -2,3 +2,4 @@ G-GE5104 年距平從哪個月起算？
 https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv
 https://data.giss.nasa.gov/gistemp/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 英國氣象局 HadCRUT5 · 產品不同，原始獨立性未證。重設共同基期及年度起算月後比較距平。南北半球與高緯區須分開並做面積加權。 https://hch-stack.github.io/GeoTeachAI/review/G-GE5104.json

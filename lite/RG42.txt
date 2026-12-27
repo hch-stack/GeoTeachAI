@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG42.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG42.csv
 共 45 筆。第一列核對 牙買加 | JAM | 2010 | -13248.0 | 67.0677907673724
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG42.json
 畫圖 1 多明尼加共和國｜淨移民人數（人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG42&year=2010-2024&chart=line&country=DOM&metric=SM.POP.NETM
 畫圖 2 多明尼加共和國｜十五至六十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG42&year=2010-2024&chart=line&country=DOM&metric=SP.POP.1564.TO.ZS
 畫圖 3 多明尼加共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG42&year=2010-2024&chart=scatter&country=DOM

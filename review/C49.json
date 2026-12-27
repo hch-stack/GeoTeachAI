@@ -1,0 +1,34 @@
+{
+ "id": "C49",
+ "title": "臺中市各區高齡人口比例",
+ "sources": [
+  "https://data.gov.tw/dataset/77132",
+  "https://data.gov.tw/api/v2/rest/dataset/77132"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "77132": "戶政司"
+ },
+ "wdi": {},
+ "period": "臺中市 29 區，2025 年底。年齡以 65 歲以上計。",
+ "unit": "人，比例須另算成百分比",
+ "status": "同源核算",
+ "independence": "未確認",
+ "next_check": "同為戶政司，僅比 2025 年底總人口，未驗證高齡人數。",
+ "leads_not_proof": [
+  "https://hch-stack.github.io/GeoTeachAI/api/C49.json",
+  "https://hch-stack.github.io/GeoTeachAI/api/T36114.json"
+ ],
+ "evidence": {
+  "cards": [
+   "C49",
+   "T36114"
+  ],
+  "matched": 29,
+  "unmatched": [],
+  "population_discrepancy": []
+ },
+ "layers": []
+}

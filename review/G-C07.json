@@ -1,0 +1,24 @@
+{
+ "id": "G-C07",
+ "title": "日照時數與相對濕度",
+ "sources": [
+  "https://archive-api.open-meteo.com/v1/archive?latitude=24.16&longitude=120.64&start_date=2024-01-01&end_date=2024-01-03&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,surface_pressure,et0_fao_evapotranspiration&daily=sunshine_duration&timezone=Asia%2FTaipei",
+  "https://open-meteo.com/en/terms"
+ ],
+ "hosts": [
+  "archive-api.open-meteo.com",
+  "open-meteo.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查氣象站或不同再分析產品。核對時區、海拔及累計方式。",
+ "leads_not_proof": [
+  "https://open-meteo.com/en/terms"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -16,6 +16,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C90.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C90.csv
 共 204 筆。第一列核對 荷屬阿魯巴 | ABW | 2015 | 12.4688254381031
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C90.json
 配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
 未配對 XKX
 畫圖 1 工業含營造業增加值占GDP（%） · 2015 map world https://hch-stack.github.io/GeoTeachAI/?id=C90&year=2015&chart=map&method=quantile

@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C55.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C55.csv
 共 28 筆。第一列核對 2023-01 | 6330864 | 240
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C55.json
 畫圖 1 2023-01 至 2025-04｜臺中市公車月運量（人次） line  https://hch-stack.github.io/GeoTeachAI/?id=C55&year=2023-01-2025-04&chart=line&metric=%E6%9C%88%E9%81%8B%E9%87%8F%E4%BA%BA%E6%AC%A1
 畫圖 2 2023-01 至 2025-04｜臺中市公車核定路線數（條） line  https://hch-stack.github.io/GeoTeachAI/?id=C55&year=2023-01-2025-04&chart=line&metric=%E6%A0%B8%E5%AE%9A%E8%B7%AF%E7%B7%9A%E6%95%B8
 年月 | 月運量人次 | 核定路線數

@@ -3,3 +3,5 @@ https://rgidata.org/user_guide/_downloads/2b96e230cfac68c479a609f64e01cbc6/RGI20
 https://rgidata.org/user_guide/regions/overview.html
 https://nsidc.org/data/nsidc-0770/versions/7
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 https://hch-stack.github.io/GeoTeachAI/review/N36E.json
+可搭配圖層 ice https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

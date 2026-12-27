@@ -1,0 +1,30 @@
+{
+ "id": "G-TH5308",
+ "title": "跨街區比較高樓占比",
+ "sources": [
+  "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.759%2C-73.990%2C40.751%2C-73.980%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+  "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.719%2C-73.960%2C40.711%2C-73.950%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+  "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+  "https://data.cityofnewyork.us/d/5zhs-2jue",
+  "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md"
+ ],
+ "hosts": [
+  "data.cityofnewyork.us",
+  "github.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.719%2C-73.960%2C40.711%2C-73.950%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+  "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+  "https://data.cityofnewyork.us/d/5zhs-2jue",
+  "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md"
+ ],
+ "evidence": null,
+ "layers": []
+}

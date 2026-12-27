@@ -1,0 +1,35 @@
+{
+ "id": "M-29",
+ "title": "人口轉型與自然增加",
+ "sources": [
+  "https://population.un.org/wpp/"
+ ],
+ "hosts": [
+  "population.un.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 可能共用資料，待追溯。核對年齡、出生及死亡指標，可能轉載聯合國估計。",
+ "leads_not_proof": [
+  "https://data.worldbank.org/topic/health"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.worldbank.org/topic/health",
+  "provider": "世界銀行 WDI",
+  "scope": "核對年齡、出生及死亡指標，可能轉載聯合國估計。",
+  "checked": true,
+  "evidence_urls": [
+   "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/SP.POP.TOTL"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "世界銀行人口資料可能取自聯合國 WPP。未定位到要核對的細項指標，須逐欄查來源。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

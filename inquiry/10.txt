@@ -1,0 +1,10 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+非洲｜赤道與沙漠
+基桑加尼與亞斯文一月平均每日降水分別為 2.15、0.01 毫米。赤道附近濕空氣上升冷卻易凝結，副熱帶下沉空氣增溫，較不易形成雲雨。
+比較全年各月，兩地只能示例，不能當盆地和沙漠的面平均。
+比較兩地逐月日均降水，對照 NOAA 環流示意。這是兩點比較圖，沒有推算整區降水。
+https://hch-stack.github.io/GeoTeachAI/inquiry/africa.png
+https://hch-stack.github.io/GeoTeachAI/lite/CL14.txt
+https://hch-stack.github.io/GeoTeachAI/lite/CL11.txt
+https://www.noaa.gov/jetstream/global/global-atmospheric-circulations
+NASA POWER / MERRA-2，Natural Earth 公眾領域。環流原圖依 NOAA 條款。

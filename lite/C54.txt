@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C54.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C54.csv
 共 58 筆。第一列核對 臺中市中區 | 2025 | 有機農作物 | 戶 | 0.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C54.json
 畫圖 1 2025｜臺中市有機農作物 · 戶 bar  https://hch-stack.github.io/GeoTeachAI/?id=C54&year=2025&chart=bar&metric=%E6%88%B6
 畫圖 2 2025｜臺中市有機農作物 · 公頃 bar  https://hch-stack.github.io/GeoTeachAI/?id=C54&year=2025&chart=bar&metric=%E5%85%AC%E9%A0%83
 臺中行政區 | 年 | 項目 | 單位 | 數值

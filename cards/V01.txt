@@ -15,3 +15,5 @@ Mauna Kea | -155.4681 | 19.8205 | 4205
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 火山位置判讀｜日本、義大利與夏威夷 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=V01&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Smithsonian-GVP · 尚未定位對應資料。已讀 GVP 全新世火山表，另依火山編號核對火山位置。注意火山群與單一噴口差異。 https://hch-stack.github.io/GeoTeachAI/review/V01.json
+可搭配圖層 volcano、plates https://hch-stack.github.io/GeoTeachAI/spatial/README.txt

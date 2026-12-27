@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG50.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG50.csv
 共 45 筆。第一列核對 尼日 | NER | 2010 | 13.6 | 0.829999983
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG50.json
 畫圖 1 馬利｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=MLI&metric=EG.ELC.ACCS.ZS
 畫圖 2 馬利｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=MLI&metric=IT.NET.USER.ZS
 畫圖 3 馬利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=scatter&country=MLI

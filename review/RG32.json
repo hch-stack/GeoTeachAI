@@ -1,0 +1,27 @@
+{
+ "id": "RG32",
+ "title": "俄羅斯｜礦產與石油租",
+ "sources": [
+  "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+  "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NY.GDP.MINR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.",
+  "NY.GDP.PETR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations."
+ },
+ "period": "俄羅斯｜2010–2021，共同有值 12 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NY.GDP.MINR.RT.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/NY.GDP.PETR.RT.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

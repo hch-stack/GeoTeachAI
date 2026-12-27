@@ -1,0 +1,26 @@
+{
+ "id": "G-Y022",
+ "title": "受威脅高等植物種數",
+ "sources": [
+  "https://data.worldbank.org/indicator/EN.HPT.THRD.NO",
+  "https://api.worldbank.org/v2/country/all/indicator/EN.HPT.THRD.NO?date=2022&format=json&per_page=400"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EN.HPT.THRD.NO": "The IUCN Red List of Threatened Species, UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.iucnredlist.org/;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.iucnredlist.org/"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EN.HPT.THRD.NO?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

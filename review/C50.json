@@ -1,0 +1,24 @@
+{
+ "id": "C50",
+ "title": "每百名 15 至 64 歲人口對應的高齡人數",
+ "sources": [
+  "https://data.worldbank.org/indicator/SP.POP.DPND.OL"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SP.POP.DPND.OL": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStaff estimates, World Bank (WB)"
+ },
+ "period": "2022 年，217 個經濟體",
+ "unit": "每百人",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SP.POP.DPND.OL?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

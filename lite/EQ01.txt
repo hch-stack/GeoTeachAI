@@ -14,6 +14,7 @@ Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/EQ01.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/EQ01.csv
 共 7 筆。第一列核對 us7000u7bn | 2026-12-19T21:36:22.332000+00:00 | 34 km ESE of Erciş, Turkey | 43.7259 | 38.91 | 10 | 5.8 | https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/EQ01.json
 配對 依震央經緯度定位，每列一事件，非全部地震。
 畫圖 1 全球顯著地震｜2026-12-26 UTC 近一個月摘錄 points world https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=points
 畫圖 2 震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=500

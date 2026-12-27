@@ -1,0 +1,26 @@
+{
+ "id": "G-W1102",
+ "title": "每十萬名成人的商業銀行分行數",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/FB.CBK.BRCH.P5?date=2022&format=json&per_page=400",
+  "https://data.worldbank.org/indicator/FB.CBK.BRCH.P5"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "FB.CBK.BRCH.P5": "Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF.STA:FAS"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/FB.CBK.BRCH.P5?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

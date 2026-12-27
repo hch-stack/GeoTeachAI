@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG06.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG06.csv
 共 45 筆。第一列核對 中國 | CHN | 2010 | 10.5916903885952 | 2943.58995443689
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG06.json
 畫圖 1 中國｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=NY.GDP.MKTP.KD.ZG
 畫圖 2 中國｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=EG.USE.ELEC.KH.PC
 畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=CHN

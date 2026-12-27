@@ -1,0 +1,36 @@
+{
+ "id": "R3909",
+ "title": "美國各郡空氣品質年度統計",
+ "sources": [
+  "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2023.zip"
+ ],
+ "hosts": [
+  "aqs.epa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "AirNow · 可能共用資料，待追溯。核對監測站與污染物，近即時數值非年度審定統計，部分上游相同。",
+ "leads_not_proof": [
+  "https://www.airnow.gov/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.airnow.gov/",
+  "provider": "AirNow",
+  "scope": "核對監測站與污染物，近即時數值非年度審定統計，部分上游相同。",
+  "checked": true,
+  "evidence_urls": [
+   "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2023.zip",
+   "https://www.airnow.gov/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "同一環境量可由共用站網、測站或清冊衍生，需逐站、逐期或逐版核對出處。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

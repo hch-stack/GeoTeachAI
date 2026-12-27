@@ -1,0 +1,38 @@
+{
+ "id": "M-26",
+ "title": "森林、草原與荒漠的過渡帶",
+ "sources": [
+  "https://esa-worldcover.org/en"
+ ],
+ "hosts": [
+  "esa-worldcover.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Google／WRI Dynamic World · 產品不同，原始獨立性未證。比較同年土地覆蓋，分類表不同且可能都用 Sentinel-2。",
+ "leads_not_proof": [
+  "https://dynamicworld.app/"
+ ],
+ "evidence": null,
+ "layers": [
+  "cover"
+ ],
+ "candidate": {
+  "url": "https://dynamicworld.app/",
+  "provider": "Google／WRI Dynamic World",
+  "scope": "比較同年土地覆蓋，分類表不同且可能都用 Sentinel-2。",
+  "checked": true,
+  "evidence_urls": [
+   "https://developers.google.com/earth-engine/datasets/catalog/ESA_WorldCover_v200",
+   "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "ESA WorldCover 2021 和 Dynamic World 都使用 Sentinel-2。分類流程不同，無法當作第二套獨立影像。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

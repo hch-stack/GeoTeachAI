@@ -1,0 +1,36 @@
+{
+ "id": "M-09",
+ "title": "世界語言與文化保存",
+ "sources": [
+  "https://www.unesco.org/en/decades/indigenous-languages"
+ ],
+ "hosts": [
+  "www.unesco.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Glottolog 語言與語系目錄 · 僅補充背景或方法。比對語言代碼與名稱，語系歸屬不代表人口或保存狀態。",
+ "leads_not_proof": [
+  "https://glottolog.org/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://glottolog.org/",
+  "provider": "Glottolog 語言與語系目錄",
+  "scope": "比對語言代碼與名稱，語系歸屬不代表人口或保存狀態。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.unesco.org/en/decades/indigenous-languages",
+   "https://glottolog.org/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "用於核對語意、背景或運算方法，未對應到同一實證記錄。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

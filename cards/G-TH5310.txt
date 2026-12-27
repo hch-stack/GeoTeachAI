@@ -4,3 +4,4 @@ https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheigh
 https://data.cityofnewyork.us/d/5zhs-2jue
 https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 https://hch-stack.github.io/GeoTeachAI/review/G-TH5310.json

@@ -1,0 +1,27 @@
+{
+ "id": "RG09",
+ "title": "中南半島｜穀物單產和肥料",
+ "sources": [
+  "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+  "https://data.worldbank.org/indicator/AG.CON.FERT.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)",
+  "AG.CON.FERT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"
+ },
+ "period": "泰國、越南、柬埔寨｜2010–2024，共同有值 15 年",
+ "unit": "公斤／公頃、公斤／公頃可耕地",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json",
+  "https://api.worldbank.org/v2/indicator/AG.CON.FERT.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

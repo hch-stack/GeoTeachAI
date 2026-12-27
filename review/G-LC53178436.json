@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53178436",
+ "title": "臺北市立圖書館入館人數及借閱冊數一覽表",
+ "sources": [
+  "https://data.gov.tw/dataset/178436",
+  "https://data.taipei/api/dataset/b0cb16e2-4c9e-4829-afd0-6267c7dde3dc/resource/5261d7f1-8d53-46a4-a6e6-0325fd9a6eb5/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.taipei"
+ ],
+ "provider": {
+  "178436": "臺北市政府教育局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/178436"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,24 @@
+{
+ "id": "CU21",
+ "title": "黃金海岸的木材與運輸",
+ "sources": [
+  "https://api.parliament.uk/historic-hansard/commons/1947/nov/06/overseas-resources-development-bill",
+  "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/6/enacted"
+ ],
+ "hosts": [
+  "api.parliament.uk",
+  "www.legislation.gov.uk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/6/enacted"
+ ],
+ "evidence": null,
+ "layers": []
+}

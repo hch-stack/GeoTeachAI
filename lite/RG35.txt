@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG35.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG35.csv
 共 15 筆。第一列核對 美國 | USA | 2010 | 76.3795079411077 | 11.7984146557263
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG35.json
 畫圖 1 美國｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG35&year=2010-2024&chart=line&country=USA&metric=NV.SRV.TOTL.ZS
 畫圖 2 美國｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG35&year=2010-2024&chart=line&country=USA&metric=NV.IND.MANF.ZS
 畫圖 3 美國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG35&year=2010-2024&chart=scatter&country=USA

@@ -1,0 +1,38 @@
+{
+ "id": "EXT100",
+ "title": "歐洲｜區域批發電價",
+ "sources": [
+  "https://api.energidataservice.dk/dataset/Elspotprices?limit=5"
+ ],
+ "hosts": [
+  "api.energidataservice.dk"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Fraunhofer Energy-Charts 經 SMARD · 可能同一市場清算。依市場區、日前時段與時區核對電價，部分資料需註冊或同源。",
+ "leads_not_proof": [
+  "https://api.energy-charts.info/price?bzn=DK1&start=2024-01-01&end=2024-01-02"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.energy-charts.info/price?bzn=DK1&start=2024-01-01&end=2024-01-02",
+  "provider": "Fraunhofer Energy-Charts 經 SMARD",
+  "scope": "依市場區、日前時段與時區核對電價，部分資料需註冊或同源。",
+  "checked": true,
+  "original_url": "https://transparency.entsoe.eu/",
+  "original_http": "200",
+  "original_result": "錯誤提示頁",
+  "evidence": "丹麥 DK1 2024 年 1 月 1 至 2 日 48 個時間戳及電價，EUR/MWh。",
+  "relation": "可能同一市場清算",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同一市場清算",
+  "reason": "丹麥 DK1 2024 年 1 月 1 至 2 日 48 個時間戳及電價，EUR/MWh。"
+ },
+ "origin_status": "可能同一市場清算"
+}

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG27.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG27.csv
 共 48 筆。第一列核對 丹麥 | DNK | 2010 | 21.2 | 31.9833770778653
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG27.json
 畫圖 1 丹麥｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=DNK&metric=EG.FEC.RNEW.ZS
 畫圖 2 丹麥｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=DNK&metric=EG.ELC.RNEW.ZS
 畫圖 3 丹麥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=DNK

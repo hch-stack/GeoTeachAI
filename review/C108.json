@@ -1,0 +1,24 @@
+{
+ "id": "C108",
+ "title": "中亞｜人均內部可再生淡水資源",
+ "sources": [
+  "https://data.worldbank.org/indicator/ER.H2O.INTR.PC"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "ER.H2O.INTR.PC": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529"
+ },
+ "period": "2022 年｜哈薩克、烏茲別克、吉爾吉斯",
+ "unit": "立方公尺／人",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/ER.H2O.INTR.PC?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

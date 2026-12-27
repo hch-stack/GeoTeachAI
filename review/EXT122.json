@@ -1,0 +1,36 @@
+{
+ "id": "EXT122",
+ "title": "奈及利亞｜產業與國民所得",
+ "sources": [
+  "https://www.nigerianstat.gov.ng/"
+ ],
+ "hosts": [
+  "www.nigerianstat.gov.ng"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI · 可能共用資料，待追溯。當年美元 GDP 只可核對國家總量，不能代替分區、產業或不變價。",
+ "leads_not_proof": [
+  "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+  "provider": "世界銀行 WDI",
+  "scope": "當年美元 GDP 只可核對國家總量，不能代替分區、產業或不變價。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.nigerianstat.gov.ng/",
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "WDI 經濟數據可能由各國統計機關報送，分區數值也無法由國家總額反推。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

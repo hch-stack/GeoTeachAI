@@ -1,0 +1,27 @@
+{
+ "id": "RG42",
+ "title": "加勒比海｜遷移與人口結構",
+ "sources": [
+  "https://data.worldbank.org/indicator/SM.POP.NETM",
+  "https://data.worldbank.org/indicator/SP.POP.1564.TO.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "SM.POP.NETM": "World Population Prospects, United Nations (UN), publisher: UN Population Division",
+  "SP.POP.1564.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"
+ },
+ "period": "牙買加、多明尼加共和國、海地｜2010–2024，共同有值 15 年",
+ "unit": "人、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/SM.POP.NETM?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.POP.1564.TO.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,36 @@
+{
+ "id": "EXT048",
+ "title": "全球｜淡水水質監測資料入口",
+ "sources": [
+  "https://www.gemstat.org/"
+ ],
+ "hosts": [
+  "www.gemstat.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Water Quality Portal · 可能共用資料，待追溯。美國範圍內比較水質測站、檢測項目與單位，非全球替代。",
+ "leads_not_proof": [
+  "https://www.waterqualitydata.us/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.waterqualitydata.us/",
+  "provider": "Water Quality Portal",
+  "scope": "美國範圍內比較水質測站、檢測項目與單位，非全球替代。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.gemstat.org/",
+   "https://www.waterqualitydata.us/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

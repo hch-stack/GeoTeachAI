@@ -1,3 +1,4 @@
 T36H 地質雲溫泉露頭與溫度
 https://www.geologycloud.tw/api/v1/zh-tw/HotSpring?t=.json&all=true
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 經濟部地質調查及礦業管理中心 · 可能共用資料，待追溯。從原機關核對地質圖版本與溫泉調查。可能是同一上游。 https://hch-stack.github.io/GeoTeachAI/review/T36H.json

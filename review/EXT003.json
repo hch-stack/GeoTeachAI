@@ -1,0 +1,36 @@
+{
+ "id": "EXT003",
+ "title": "瑞典｜地區人口與婚姻狀態",
+ "sources": [
+  "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy"
+ ],
+ "hosts": [
+  "api.scb.se"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Eurostat · 可能共用資料，待追溯。核對年齡、性別與婚姻定義，可能由各國統計局供數；細區未必可比。",
+ "leads_not_proof": [
+  "https://ec.europa.eu/eurostat/web/population-demography"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://ec.europa.eu/eurostat/web/population-demography",
+  "provider": "Eurostat",
+  "scope": "核對年齡、性別與婚姻定義，可能由各國統計局供數；細區未必可比。",
+  "checked": true,
+  "evidence_urls": [
+   "https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy",
+   "https://ec.europa.eu/eurostat/web/population-demography"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "彙編或研究可能轉引相同普查或行政紀錄，須核對原表與受訪群體。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

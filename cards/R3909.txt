@@ -1,3 +1,4 @@
 R3909 美國各郡空氣品質年度統計
 https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2023.zip
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 AirNow · 可能共用資料，待追溯。核對監測站與污染物，近即時數值非年度審定統計，部分上游相同。 https://hch-stack.github.io/GeoTeachAI/review/R3909.json

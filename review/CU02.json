@@ -1,0 +1,38 @@
+{
+ "id": "CU02",
+ "title": "江蘇與內蒙古的人口分布",
+ "sources": [
+  "https://www.stats.gov.cn/english/PressRelease/202105/t20210510_1817188.html"
+ ],
+ "hosts": [
+  "www.stats.gov.cn"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "歐盟 JRC 經 Earth Engine 目錄 · 可能同源。比對聚落、建成區與人口格網。可能使用普查，不代表實際通勤圈。",
+ "leads_not_proof": [
+  "https://developers.google.com/earth-engine/datasets/catalog/JRC_GHSL_P2023A_GHS_POP"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://developers.google.com/earth-engine/datasets/catalog/JRC_GHSL_P2023A_GHS_POP",
+  "provider": "歐盟 JRC 經 Earth Engine 目錄",
+  "scope": "比對聚落、建成區與人口格網。可能使用普查，不代表實際通勤圈。",
+  "checked": true,
+  "original_url": "https://human-settlement.emergency.copernicus.eu/",
+  "original_http": "200",
+  "original_result": "服務暫停頁",
+  "evidence": "GHS-POP P2023A 說明明列 GPW v4.11 人口由普查或行政單位分配到格網。",
+  "relation": "可能同源",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能同源",
+  "reason": "GHS-POP P2023A 說明明列 GPW v4.11 人口由普查或行政單位分配到格網。"
+ },
+ "origin_status": "可能同源"
+}

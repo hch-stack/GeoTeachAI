@@ -1,0 +1,36 @@
+{
+ "id": "R3902",
+ "title": "秘魯月平均匯率",
+ "sources": [
+  "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01246PM/json/2023-1/2024-12"
+ ],
+ "hosts": [
+  "estadisticas.bcrp.gob.pe"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/country/PER/indicator/PA.NUS.FCRF?format=json"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://api.worldbank.org/v2/country/PER/indicator/PA.NUS.FCRF?format=json",
+  "provider": "世界銀行 WDI／IMF",
+  "scope": "只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01246PM/json/2023-1/2024-12",
+   "https://api.worldbank.org/v2/country/PER/indicator/PA.NUS.FCRF?format=json"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "IMF 可能沿用各央行匯率，年平均也無法核實特定日或月。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

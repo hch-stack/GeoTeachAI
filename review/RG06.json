@@ -1,0 +1,27 @@
+{
+ "id": "RG06",
+ "title": "東北亞｜經濟成長與用電",
+ "sources": [
+  "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+  "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NY.GDP.MKTP.KD.ZG": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+  "EG.USE.ELEC.KH.PC": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"
+ },
+ "period": "中國、日本、韓國｜2010–2024，共同有值 15 年",
+ "unit": "%、度／人",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json",
+  "https://api.worldbank.org/v2/indicator/EG.USE.ELEC.KH.PC?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

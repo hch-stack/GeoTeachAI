@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG39.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG39.csv
 共 45 筆。第一列核對 阿根廷 | ARG | 2010 | 90.9930051940977 | 1.24568014237339
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG39.json
 畫圖 1 阿根廷｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=ARG&metric=SP.URB.TOTL.IN.ZS
 畫圖 2 阿根廷｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=ARG&metric=SP.URB.GROW
 畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=scatter&country=ARG

@@ -1,0 +1,38 @@
+{
+ "id": "ZE01",
+ "title": "臺灣海峽至琉球海溝｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=24.0,117.00000|24.0,117.27500|24.0,117.55000|24.0,117.82500|24.0,118.10000|24.0,118.37500|24.0,118.65000|24.0,118.92500|24.0,119.20000|24.0,119.47500|24.0,119.75000|24.0,120.02500|24.0,120.30000|24.0,120.57500|24.0,120.85000|24.0,121.12500|24.0,121.40000|24.0,121.67500|24.0,121.95000|24.0,122.22500|24.0,122.50000|24.0,122.77500|24.0,123.05000|24.0,123.32500|24.0,123.60000|24.0,123.87500|24.0,124.15000|24.0,124.42500|24.0,124.70000|24.0,124.97500|24.0,125.25000|24.0,125.52500|24.0,125.80000|24.0,126.07500|24.0,126.35000|24.0,126.62500|24.0,126.90000|24.0,127.17500|24.0,127.45000|24.0,127.72500|24.0,128.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（122.5°, 24.0°）。ETOPO1 -3622 m，ETOPO 2022 最近格心 -3639.4 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6840][18150]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6840][18150]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（122.5°, 24.0°）。ETOPO1 -3622 m，ETOPO 2022 最近格心 -3639.4 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

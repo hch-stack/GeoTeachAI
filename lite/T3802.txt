@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3802.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3802.csv
 共 234 筆。第一列核對 臺中主要(都市)計畫_住宅區 | 3609.78
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T3802.json
 畫圖 1 2025 年｜臺中主要(都市)計畫 · 計畫分區面積（公頃） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E8%87%BA%E4%B8%AD%E4%B8%BB%E8%A6%81%28%E9%83%BD%E5%B8%82%29%E8%A8%88%E7%95%AB
 畫圖 2 2025 年｜豐潭雅神 · 計畫分區面積（公頃） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E8%B1%90%E6%BD%AD%E9%9B%85%E7%A5%9E
 畫圖 3 2025 年｜大平霧 · 計畫分區面積（公頃） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3802&year=2025&chart=bar&place=%E5%A4%A7%E5%B9%B3%E9%9C%A7

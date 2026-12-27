@@ -1,0 +1,24 @@
+{
+ "id": "CU25",
+ "title": "同一座山的不同名字",
+ "sources": [
+  "https://www.nps.gov/dena/learn/historyculture/denali-origins.htm",
+  "https://wiki.openstreetmap.org/wiki/Names"
+ ],
+ "hosts": [
+  "wiki.openstreetmap.org",
+  "www.nps.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。",
+ "leads_not_proof": [
+  "https://wiki.openstreetmap.org/wiki/Names"
+ ],
+ "evidence": null,
+ "layers": []
+}

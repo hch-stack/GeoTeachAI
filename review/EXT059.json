@@ -1,0 +1,38 @@
+{
+ "id": "EXT059",
+ "title": "全球｜政治制度與民主指標",
+ "sources": [
+  "https://v-dem.net/data/the-v-dem-dataset/"
+ ],
+ "hosts": [
+  "v-dem.net"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "International IDEA · 可能共用指標。比對民主指標構成與調查年份，部分底層資料可能共享。",
+ "leads_not_proof": [
+  "https://www.idea.int/democracytracker/gsod-indices"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.idea.int/democracytracker/gsod-indices",
+  "provider": "International IDEA",
+  "scope": "比對民主指標構成與調查年份，部分底層資料可能共享。",
+  "checked": true,
+  "original_url": "https://www.idea.int/gsod-indices/",
+  "original_http": "200",
+  "original_result": "維護頁",
+  "evidence": "GSoD 指標說明含 1975 年起、29 項民主指數及綜合變數。",
+  "relation": "可能共用指標",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "可能共用指標",
+  "reason": "GSoD 指標說明含 1975 年起、29 項民主指數及綜合變數。"
+ },
+ "origin_status": "可能共用指標"
+}

@@ -1,0 +1,38 @@
+{
+ "id": "H36A",
+ "title": "全球世界遺產｜類別、位置與登錄年",
+ "sources": [
+  "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d",
+  "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/"
+ ],
+ "hosts": [
+  "data.unesco.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "UNESCO 世界遺產中心 · 同源或同系列。依遺產編號、跨境登錄及年份比對，同機構不同入口。",
+ "leads_not_proof": [
+  "https://whc.unesco.org/en/list/",
+  "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://whc.unesco.org/en/list/",
+  "provider": "UNESCO 世界遺產中心",
+  "scope": "依遺產編號、跨境登錄及年份比對，同機構不同入口。",
+  "checked": true,
+  "evidence_urls": [
+   "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d",
+   "https://whc.unesco.org/en/list/"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "原機關資料集或清冊改由其他介面查詢，未提供另一套觀測。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

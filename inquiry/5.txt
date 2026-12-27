@@ -1,0 +1,11 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+臺灣河川｜從源頭到出海口
+打開水利署重要河川圖，點中部，沿濁水溪由合歡山主峰與東峰之間，追到彰化大城與雲林麥寮之間的河口。
+疊圖先區分流域面與河道線。水利署流域壓縮檔為 TWD97 TM2 121，先轉成相同坐標再套疊。
+查水利署文字與地圖。地形須另取高程資料，勿從流域邊界推測流向。
+https://www.wra.gov.tw/cp.aspx?n=3257&dn=3258
+https://www.wra.gov.tw/cp.aspx?n=3281&dn=3282
+https://data.gov.tw/dataset/9823
+https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=BASIN&filetype=SHP
+https://data.gov.tw/dataset/35430
+外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。

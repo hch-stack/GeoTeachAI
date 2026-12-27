@@ -1,0 +1,27 @@
+{
+ "id": "RG91",
+ "title": "中亞｜人均淡水與人口成長",
+ "sources": [
+  "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+  "https://data.worldbank.org/indicator/SP.POP.GROW"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "ER.H2O.INTR.PC": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529",
+  "SP.POP.GROW": "World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from total population;\nPopulation and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division"
+ },
+ "period": "塔吉克、烏茲別克、吉爾吉斯｜2010–2022，共同有值 13 年",
+ "unit": "立方公尺／人、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/ER.H2O.INTR.PC?format=json",
+  "https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -2,3 +2,4 @@ SL01 亞利桑那圖森附近｜土壤水熱日變化
 https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-AZ_Tucson_11_W.txt
 https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Open-Meteo · 產品不同，原始獨立性未證。已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。 https://hch-stack.github.io/GeoTeachAI/review/SL01.json

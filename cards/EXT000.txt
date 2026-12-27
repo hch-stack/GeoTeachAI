@@ -4,3 +4,4 @@ https://api.census.gov/data/2020/dec/pl/groups/P1.json
 variables 是 P1 題組欄位說明，非人口數。分類依美國普查定義。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 Pew Research Center · 可能共用資料，待追溯。比對族群自我認同及調查設計；問卷選項與普查可能不同，部分研究沿用普查。 https://hch-stack.github.io/GeoTeachAI/review/EXT000.json

@@ -4,3 +4,4 @@ https://apis.datos.gob.ar/georef/api/provincias
 provincias 含 id、nombre、centroide，中心點不是邊界或省會位置。
 僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 geoBoundaries · 可能共用資料，待追溯。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。 https://hch-stack.github.io/GeoTeachAI/review/EXT114.json

@@ -1,0 +1,36 @@
+{
+ "id": "EXT041",
+ "title": "全球｜HydroBASINS分級集水區",
+ "sources": [
+  "https://www.hydrosheds.org/products/hydrobasins"
+ ],
+ "hosts": [
+  "www.hydrosheds.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "東京大學 MERIT Hydro · 產品不同，原始獨立性未證。核對網格流向、河網與集水區，分級流域代碼不可直接互換。",
+ "leads_not_proof": [
+  "https://global-hydrodynamics.github.io/MERIT_Hydro/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://global-hydrodynamics.github.io/MERIT_Hydro/",
+  "provider": "東京大學 MERIT Hydro",
+  "scope": "核對網格流向、河網與集水區，分級流域代碼不可直接互換。",
+  "checked": true,
+  "evidence_urls": [
+   "https://www.hydrosheds.org/products/hydrobasins",
+   "https://global-hydrodynamics.github.io/MERIT_Hydro/"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "不同地形衍生產品，未排除共享高程、河網或測深。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

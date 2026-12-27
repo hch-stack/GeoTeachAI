@@ -1,0 +1,38 @@
+{
+ "id": "ZO05",
+ "title": "赤道東太平洋｜浮標海流與海溫",
+ "sources": [
+  "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D,V%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D,SST%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D,N%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D"
+ ],
+ "hosts": [
+  "erddap.aoml.noaa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Copernicus-Marine · 產品不同，原始獨立性未證。已讀全球海洋物理再分析產品說明。另取同海域表層東向、北向分量及海溫，模式不能驗證浮標觀測密度；需核對年月、格點、深度及共享觀測。未讀區域數值。",
+ "leads_not_proof": [
+  "https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description",
+  "https://marine.copernicus.eu/"
+ ],
+ "evidence": null,
+ "layers": [
+  "ocean"
+ ],
+ "candidate": {
+  "url": "https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description",
+  "provider": "Copernicus-Marine",
+  "scope": "已讀全球海洋物理再分析產品說明。另取同海域表層東向、北向分量及海溫，模式不能驗證浮標觀測密度；需核對年月、格點、深度及共享觀測。未讀區域數值。",
+  "checked": true,
+  "evidence_urls": [
+   "https://data.marine.copernicus.eu/product/GLOBAL_MULTIYEAR_PHY_001_030/description"
+  ],
+  "origin_status": "產品不同，原始獨立性未證",
+  "reason": "海洋再分析使用實測溫鹽、水面高度和海溫，不能排除與原卡共用觀測。須先清查同化清單與浮標識別碼。",
+  "independent_verified": false
+ },
+ "origin_status": "產品不同，原始獨立性未證"
+}

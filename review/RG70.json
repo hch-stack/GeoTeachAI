@@ -1,0 +1,27 @@
+{
+ "id": "RG70",
+ "title": "南美太平洋沿岸｜外貿結構",
+ "sources": [
+  "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+  "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)",
+  "NE.IMP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"
+ },
+ "period": "哥倫比亞、厄瓜多、秘魯｜2010–2024，共同有值 15 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

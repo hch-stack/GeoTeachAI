@@ -2,3 +2,4 @@ G-GE5105 二氧化碳濃度的年內起伏
 https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
 https://gml.noaa.gov/ccgg/trends/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 獨立觀測，處理方法有別 茂納羅亞 NOAA 與 Scripps，1991–2025 配對 411 個月。1 月去季節值僅 34 組，方法不完全相同。不可合併取平均。https://hch-stack.github.io/GeoTeachAI/review/independent.json https://hch-stack.github.io/GeoTeachAI/review/G-GE5105.json

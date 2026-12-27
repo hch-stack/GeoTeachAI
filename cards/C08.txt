@@ -37,3 +37,4 @@ ODRP014 同月份各四頁彙整。占比用高齡人數除以總人口。2025 �
 桃園市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82
 https://hch-stack.github.io/GeoTeachAI/api/C08-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 同源核算 同為戶政司，僅比 2025 年底總人口，未驗證高齡人數。 https://hch-stack.github.io/GeoTeachAI/review/C08.json

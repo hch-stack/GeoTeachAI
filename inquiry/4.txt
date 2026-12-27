@@ -1,0 +1,11 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+澎湖與臺北｜同年風速和風向
+NOAA NCEI 全球逐時資料 1997 年兩站共同 2,707 個時刻。平均風速澎湖 4.046、臺北 2.621 公尺／秒。最多風向是東北、東。
+按 UTC 時戳配對。WND 風速品質碼 1 且非 9999，除 10。來向品質碼 1、1–360 度且非靜風，劃八方位，其餘未分類。各時刻等權，非連續逐小時或近期現況。 可在 NOAA 全球逐時資料網址改年份，查站史確認有效年份後再取檔。
+氣象署同期涵蓋的 30 年常年平均 4.1、2.6，排序一致。時間不同且可能共享觀測，不算獨立數值驗證。
+https://hch-stack.github.io/GeoTeachAI/inquiry/wind.csv
+https://noaa-global-hourly-pds.s3.amazonaws.com/1997/46735099999.csv
+https://noaa-global-hourly-pds.s3.amazonaws.com/1997/46692099999.csv
+https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv
+https://www.ncei.noaa.gov/pub/data/noaa/isd-format-document.pdf
+NOAA NCEI ISD，按共同時刻另行統計。

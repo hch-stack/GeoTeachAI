@@ -1,0 +1,24 @@
+{
+ "id": "C19",
+ "title": "東非｜可使用電力人口比例",
+ "sources": [
+  "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023"
+ },
+ "period": "2022 年｜肯亞、衣索比亞、坦尚尼亞",
+ "unit": "%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

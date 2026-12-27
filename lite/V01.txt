@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/V01.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/V01.csv
 共 4 筆。第一列核對 Fuji | 138.7309 | 35.3579 | 3776
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/V01.json
 畫圖 1 火山位置判讀｜日本、義大利與夏威夷 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=V01&year=snapshot&chart=coordinates
 原圖名稱 | 經度 | 緯度 | 圖載高程公尺
 Fuji | 138.7309 | 35.3579 | 3776

@@ -1,0 +1,27 @@
+{
+ "id": "B37031",
+ "title": "生物紀錄分布｜The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=b5cdf794-8fa4-4a85-8b26-755d087bf531&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.15468/nc6rxy",
+  "https://www.gbif.org/dataset/b5cdf794-8fa4-4a85-8b26-755d087bf531"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.15468/nc6rxy",
+  "https://www.gbif.org/dataset/b5cdf794-8fa4-4a85-8b26-755d087bf531"
+ ],
+ "evidence": null,
+ "layers": []
+}

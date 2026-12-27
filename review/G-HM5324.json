@@ -1,0 +1,40 @@
+{
+ "id": "G-HM5324",
+ "title": "倫敦泰晤士河碼頭帶",
+ "sources": [
+  "https://maps.lib.utexas.edu/maps/historical/thames_river_1882.jpg",
+  "https://maps.lib.utexas.edu/maps/historical/history_europe.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "hosts": [
+  "maps.lib.utexas.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Thames 1882」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。",
+ "leads_not_proof": [
+  "https://www.davidrumsey.com/",
+  "https://maps.lib.utexas.edu/maps/historical/history_europe.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.davidrumsey.com/",
+  "provider": "David-Rumsey",
+  "scope": "已讀典藏入口，以「Thames 1882」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.lib.utexas.edu/maps/historical/thames_river_1882.jpg",
+   "https://www.davidrumsey.com/"
+  ],
+  "origin_status": "尚未定位對應資料",
+  "reason": "只有不同館藏入口，尚未比對圖版作者、印次、資料採集者及統計底表。",
+  "independent_verified": false
+ },
+ "origin_status": "尚未定位對應資料"
+}

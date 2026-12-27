@@ -14,3 +14,4 @@ https://hch-stack.github.io/GeoTeachAI/samples/PH05.csv
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 太平洋島嶼跨越一百八十度經線 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH05&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 GSHHG · 產品不同，原始獨立性未證。已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。 https://hch-stack.github.io/GeoTeachAI/review/PH05.json

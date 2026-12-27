@@ -1,0 +1,26 @@
+{
+ "id": "AG428",
+ "title": "高雄市鳥松區農作物生產報告",
+ "sources": [
+  "https://openapi.kcg.gov.tw/Api/Service/Get/10eae163-5dac-45ed-a348-49f814feba2e",
+  "https://data.gov.tw/dataset/166414"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "openapi.kcg.gov.tw"
+ ],
+ "provider": {
+  "166414": "高雄市鳥松區公所"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/166414"
+ ],
+ "evidence": null,
+ "layers": []
+}

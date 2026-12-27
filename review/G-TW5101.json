@@ -1,0 +1,30 @@
+{
+ "id": "G-TW5101",
+ "title": "每百名幼兒對應的嬰兒數",
+ "sources": [
+  "https://data.gov.tw/dataset/8410",
+  "https://data.gov.tw/dataset/77132",
+  "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download",
+  "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "opdadm.moi.gov.tw"
+ ],
+ "provider": {
+  "8410": "戶政司",
+  "77132": "戶政司"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/8410",
+  "https://data.gov.tw/api/v2/rest/dataset/77132"
+ ],
+ "evidence": null,
+ "layers": []
+}

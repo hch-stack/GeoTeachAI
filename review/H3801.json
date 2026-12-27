@@ -1,0 +1,26 @@
+{
+ "id": "H3801",
+ "title": "南島語族語言參考點",
+ "sources": [
+  "https://raw.githubusercontent.com/cldf-datasets/wals/master/cldf/languages.csv",
+  "https://raw.githubusercontent.com/cldf-datasets/wals/master/LICENSE",
+  "https://wals.info/languoid"
+ ],
+ "hosts": [
+  "raw.githubusercontent.com",
+  "wals.info"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查原始史料或普查問卷。保留自我認同、調查語言及年代。",
+ "leads_not_proof": [
+  "https://raw.githubusercontent.com/cldf-datasets/wals/master/LICENSE",
+  "https://wals.info/languoid"
+ ],
+ "evidence": null,
+ "layers": []
+}

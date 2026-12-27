@@ -2,3 +2,4 @@ H36A 全球世界遺產｜類別、位置與登錄年
 https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d
 https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 候選可讀，仍待比對 UNESCO 世界遺產中心 · 同源或同系列。依遺產編號、跨境登錄及年份比對，同機構不同入口。 https://hch-stack.github.io/GeoTeachAI/review/H36A.json

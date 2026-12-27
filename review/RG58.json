@@ -1,0 +1,27 @@
+{
+ "id": "RG58",
+ "title": "西非沿岸｜農業與製造",
+ "sources": [
+  "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+  "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)",
+  "NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"
+ },
+ "period": "塞內加爾、甘比亞、幾內亞比索｜2010–2024，共同有值 15 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG99.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG99.csv
 共 30 筆。第一列核對 澳洲 | AUS | 2010 | 81.6951219512195 | 13.529289383836
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG99.json
 畫圖 1 澳洲｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG99&year=2010-2024&chart=line&country=AUS&metric=SP.DYN.LE00.IN
 畫圖 2 澳洲｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG99&year=2010-2024&chart=line&country=AUS&metric=SP.POP.65UP.TO.ZS
 畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG99&year=2010-2024&chart=scatter&country=AUS

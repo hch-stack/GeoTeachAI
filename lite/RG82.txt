@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG82.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG82.csv
 共 45 筆。第一列核對 墨西哥 | MEX | 2010 | 29.7720329865474 | 6.09750132223508
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG82.json
 畫圖 1 阿根廷｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=ARG&metric=SP.POP.0014.TO.ZS
 畫圖 2 阿根廷｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=ARG&metric=SP.POP.65UP.TO.ZS
 畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=ARG

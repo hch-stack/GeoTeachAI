@@ -1,0 +1,36 @@
+{
+ "id": "EXT051",
+ "title": "全球｜衛星地表水體變遷",
+ "sources": [
+  "https://global-surface-water.appspot.com/download"
+ ],
+ "hosts": [
+  "global-surface-water.appspot.com"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Google／WRI Dynamic World · 觀測平台不同，限特定變數。核對同季水體分類，須限制共同年份與空間解析度。",
+ "leads_not_proof": [
+  "https://dynamicworld.app/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://dynamicworld.app/",
+  "provider": "Google／WRI Dynamic World",
+  "scope": "核對同季水體分類，須限制共同年份與空間解析度。",
+  "checked": true,
+  "evidence_urls": [
+   "https://developers.google.com/earth-engine/datasets/catalog/JRC_GSW1_4_GlobalSurfaceWater",
+   "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+  ],
+  "origin_status": "觀測平台不同，限特定變數",
+  "reason": "JRC 水體來自 Landsat 5/7/8，Dynamic World 來自 Sentinel-2。只有水面判讀的影像取得平台可分開，非獨立驗證分類真值。限 2015 年中至 2021 年同時段，另核雲遮與尺度。",
+  "independent_verified": false
+ },
+ "origin_status": "觀測平台不同，限特定變數"
+}

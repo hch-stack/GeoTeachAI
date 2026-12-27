@@ -1,0 +1,27 @@
+{
+ "id": "B37072",
+ "title": "生物紀錄分布｜ICMBio | Dados de ocorrência de espécies do Sistema de Autorização e Informações de Biodiversidade (SISBio) do ICMBio",
+ "sources": [
+  "https://api.gbif.org/v1/occurrence/search?datasetKey=ffe38a37-d659-4b1a-a935-5a5264e3cc0a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300",
+  "https://doi.org/10.71819/wrldzz",
+  "https://www.gbif.org/dataset/ffe38a37-d659-4b1a-a935-5a5264e3cc0a"
+ ],
+ "hosts": [
+  "api.gbif.org",
+  "doi.org",
+  "www.gbif.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。",
+ "leads_not_proof": [
+  "https://doi.org/10.71819/wrldzz",
+  "https://www.gbif.org/dataset/ffe38a37-d659-4b1a-a935-5a5264e3cc0a"
+ ],
+ "evidence": null,
+ "layers": []
+}

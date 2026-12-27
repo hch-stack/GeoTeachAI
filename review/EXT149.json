@@ -1,0 +1,36 @@
+{
+ "id": "EXT149",
+ "title": "全球｜IU地震測站網",
+ "sources": [
+  "https://service.iris.edu/fdsnws/station/1/query?net=IU&level=station&format=text"
+ ],
+ "hosts": [
+  "service.iris.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "國際地震中心 · 可能共用資料，待追溯。依測站碼與啟用期比對站址，註冊紀錄不保證即時可用。",
+ "leads_not_proof": [
+  "https://www.isc.ac.uk/registries/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://www.isc.ac.uk/registries/",
+  "provider": "國際地震中心",
+  "scope": "依測站碼與啟用期比對站址，註冊紀錄不保證即時可用。",
+  "checked": true,
+  "evidence_urls": [
+   "https://service.iris.edu/fdsnws/station/1/query?net=IU&level=station&format=text",
+   "https://www.isc.ac.uk/registries/"
+  ],
+  "origin_status": "可能共用資料，待追溯",
+  "reason": "聚合服務可能共用同一提供者。應追查紀錄識別碼、底圖、發布者及版本。",
+  "independent_verified": false
+ },
+ "origin_status": "可能共用資料，待追溯"
+}

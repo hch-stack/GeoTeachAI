@@ -1,0 +1,27 @@
+{
+ "id": "RG26",
+ "title": "南部非洲｜礦產租和礦石出口",
+ "sources": [
+  "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+  "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN"
+ ],
+ "hosts": [
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "NY.GDP.MINR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.",
+  "TX.VAL.MMTL.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"
+ },
+ "period": "南非、波札那、納米比亞｜2010–2021，共同有值 12 年",
+ "unit": "%、%",
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/NY.GDP.MINR.RT.ZS?format=json",
+  "https://api.worldbank.org/v2/indicator/TX.VAL.MMTL.ZS.UN?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

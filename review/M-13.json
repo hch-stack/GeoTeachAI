@@ -1,0 +1,36 @@
+{
+ "id": "M-13",
+ "title": "校園田野調查與地圖標記",
+ "sources": [
+  "https://maps.nlsc.gov.tw/"
+ ],
+ "hosts": [
+  "maps.nlsc.gov.tw"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Google／WRI Dynamic World · 僅補充背景或方法。用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。",
+ "leads_not_proof": [
+  "https://dynamicworld.app/"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://dynamicworld.app/",
+  "provider": "Google／WRI Dynamic World",
+  "scope": "用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.nlsc.gov.tw/",
+   "https://dynamicworld.app/"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "補充另一空間或統計變數，不能直接驗證原題現象、範圍或圖層規格。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

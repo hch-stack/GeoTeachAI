@@ -1,0 +1,26 @@
+{
+ "id": "AG423",
+ "title": "臺南白河區蓮子作物分布",
+ "sources": [
+  "https://data.tainan.gov.tw/Resource/b186dc65-d9ec-45ac-adab-f499d3e689dc?fileId=1f9061a8-3c75-4ea8-844d-68665143519f&importFileType=ShapeFile&handler=DLGisFile",
+  "https://data.gov.tw/dataset/100203"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "data.tainan.gov.tw"
+ ],
+ "provider": {
+  "100203": "臺南市政府農業局"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/100203"
+ ],
+ "evidence": null,
+ "layers": []
+}

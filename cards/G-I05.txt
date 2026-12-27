@@ -2,3 +2,4 @@ G-I05 加勒比海貝里爾颶風路徑與風速
 https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
 https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
+來源查證 · 多站待判定 另查氣象站或不同再分析產品。核對時區、海拔及累計方式。 https://hch-stack.github.io/GeoTeachAI/review/G-I05.json

@@ -1,0 +1,27 @@
+{
+ "id": "N3803",
+ "title": "肯亞、臺灣、法國、美國土壤樣點",
+ "sources": [
+  "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=36.3&lat=-0.6&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean",
+  "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=120.5&lat=23.5&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean",
+  "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=2.5&lat=48.5&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean",
+  "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-93&lat=42&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean",
+  "https://isric.org/explore/soilgrids"
+ ],
+ "hosts": [
+  "isric.org",
+  "rest.isric.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "多站待判定",
+ "independence": "未確認",
+ "next_check": "另查實測土壤剖面，同地點同深度配對。檢查 SoilGrids 倍率及模型誤差。",
+ "leads_not_proof": [
+  "https://www.isric.org/explore/wosis"
+ ],
+ "evidence": null,
+ "layers": []
+}

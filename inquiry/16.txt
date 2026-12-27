@@ -1,0 +1,9 @@
+先核對地區、時間、指標、單位與原始提供者。找到網址後實際讀值，列出缺漏。第二來源若轉載同一調查，只算同源核對。不同定義不得取平均。數值不合時並列原值、版本與差額，無法判斷就保留問題。製圖請使用 Python。
+世界銀行 2000–2024｜可耕地占土地 %
+實讀 6650 列，含區域與缺值。有效數值 6264 列，須連線重新確認。
+依經濟體名冊排除 Aggregates，以 countryiso3code 和 date 配對，只比較共同有值年。占比差用百分點。
+核對 sourceOrganization，再向國家統計局或主管機關查相同定義。原始提供者與 WDI 轉載不能當獨立驗證。
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&per_page=20000&date=2000:2024
+https://api.worldbank.org/v2/country?format=json&per_page=400
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+外部資料依原站條款，僅提供查詢或教學解讀，不轉授原圖。

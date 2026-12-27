@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG18.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG18.csv
 共 36 筆。第一列核對 約旦 | JOR | 2010 | 93.462516254872 | 82.2601083887084
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG18.json
 畫圖 1 以色列｜人均內部可再生淡水資源（立方公尺／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=ER.H2O.INTR.PC
 畫圖 2 以色列｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=SP.URB.TOTL.IN.ZS
 畫圖 3 以色列｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=ISR

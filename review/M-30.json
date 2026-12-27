@@ -1,0 +1,38 @@
+{
+ "id": "M-30",
+ "title": "都市熱島與地表溫度",
+ "sources": [
+  "https://www.epa.gov/heatislands"
+ ],
+ "hosts": [
+  "www.epa.gov"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "USGS Landsat 經 Earth Engine 目錄 · 互補。查同日影像、地表溫度或水體分類。雲量與衛星過境時間會影響判讀。",
+ "leads_not_proof": [
+  "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2",
+  "provider": "USGS Landsat 經 Earth Engine 目錄",
+  "scope": "查同日影像、地表溫度或水體分類。雲量與衛星過境時間會影響判讀。",
+  "checked": true,
+  "original_url": "https://www.usgs.gov/landsat-missions",
+  "original_http": "403",
+  "original_result": "存取遭拒",
+  "evidence": "Landsat 8 C2 L2 地表溫度 ST_B10 縮放值 0.00341802、偏移 149 K。",
+  "relation": "互補",
+  "http": 200,
+  "independent_verified": false,
+  "origin_status": "互補",
+  "reason": "Landsat 8 C2 L2 地表溫度 ST_B10 縮放值 0.00341802、偏移 149 K。"
+ },
+ "origin_status": "互補"
+}

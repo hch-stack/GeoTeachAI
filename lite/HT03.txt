@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/HT03.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/HT03.csv
 共 14 筆。第一列核對 Pik Talghar | 77.33121930379156 | 43.10547019428932 | 4979.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/HT03.json
 畫圖 1 中亞至南亞山地｜山峰位置與高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=HT03&year=snapshot&chart=coordinates
 圖載山名 | 經度 | 緯度 | 圖載高程公尺
 Pik Talghar | 77.33121930379156 | 43.10547019428932 | 4979.0

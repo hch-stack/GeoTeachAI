@@ -15,6 +15,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG92.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG92.csv
 共 45 筆。第一列核對 哈薩克 | KAZ | 2010 | 804.1 | 2.04603295239822
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG92.json
 畫圖 1 哈薩克｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.YLD.CREL.KG
 畫圖 2 哈薩克｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.CON.FERT.ZS
 畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=KAZ

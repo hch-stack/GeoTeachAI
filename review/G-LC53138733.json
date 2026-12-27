@@ -1,0 +1,26 @@
+{
+ "id": "G-LC53138733",
+ "title": "屏東縣公民營登記有案路外停車場",
+ "sources": [
+  "https://data.gov.tw/dataset/138733",
+  "https://www-ws.pthg.gov.tw/Upload/2015pthg/0/relfile/0/0/0a83a598-d9a2-4a00-814c-9c255ea02ae9.csv"
+ ],
+ "hosts": [
+  "data.gov.tw",
+  "www-ws.pthg.gov.tw"
+ ],
+ "provider": {
+  "138733": "屏東縣政府交通旅遊處"
+ },
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/138733"
+ ],
+ "evidence": null,
+ "layers": []
+}

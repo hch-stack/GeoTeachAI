@@ -1,0 +1,24 @@
+{
+ "id": "C47",
+ "title": "水庫、河川、所在地與功能",
+ "sources": [
+  "https://data.gov.tw/dataset/32726"
+ ],
+ "hosts": [
+  "data.gov.tw"
+ ],
+ "provider": {
+  "32726": "經濟部水利署"
+ },
+ "wdi": {},
+ "period": "2025",
+ "unit": "項",
+ "status": "已辨認提供機關",
+ "independence": "未確認",
+ "next_check": "另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 資料平台、原表和同機關轉載仍可能同源。",
+ "leads_not_proof": [
+  "https://data.gov.tw/api/v2/rest/dataset/32726"
+ ],
+ "evidence": null,
+ "layers": []
+}

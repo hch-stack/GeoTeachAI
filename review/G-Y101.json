@@ -1,0 +1,26 @@
+{
+ "id": "G-Y101",
+ "title": "製成品出口占比",
+ "sources": [
+  "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MANF.ZS.UN?date=2022&format=json&per_page=345",
+  "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN"
+ ],
+ "hosts": [
+  "api.worldbank.org",
+  "data.worldbank.org"
+ ],
+ "provider": {},
+ "wdi": {
+  "TX.VAL.MANF.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"
+ },
+ "period": null,
+ "unit": null,
+ "status": "已追溯指標上游",
+ "independence": "未確認",
+ "next_check": "另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。",
+ "leads_not_proof": [
+  "https://api.worldbank.org/v2/indicator/TX.VAL.MANF.ZS.UN?format=json"
+ ],
+ "evidence": null,
+ "layers": []
+}

@@ -1,0 +1,38 @@
+{
+ "id": "ZE15",
+ "title": "孟加拉灣｜地形與海底剖面",
+ "sources": [
+  "https://api.opentopodata.org/v1/etopo1?locations=15.0,75.00000|15.0,75.62500|15.0,76.25000|15.0,76.87500|15.0,77.50000|15.0,78.12500|15.0,78.75000|15.0,79.37500|15.0,80.00000|15.0,80.62500|15.0,81.25000|15.0,81.87500|15.0,82.50000|15.0,83.12500|15.0,83.75000|15.0,84.37500|15.0,85.00000|15.0,85.62500|15.0,86.25000|15.0,86.87500|15.0,87.50000|15.0,88.12500|15.0,88.75000|15.0,89.37500|15.0,90.00000|15.0,90.62500|15.0,91.25000|15.0,91.87500|15.0,92.50000|15.0,93.12500|15.0,93.75000|15.0,94.37500|15.0,95.00000|15.0,95.62500|15.0,96.25000|15.0,96.87500|15.0,97.50000|15.0,98.12500|15.0,98.75000|15.0,99.37500|15.0,100.00000"
+ ],
+ "hosts": [
+  "api.opentopodata.org"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": "ETOPO1（2009 版）",
+ "unit": "公里、公尺、度",
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（87.5°, 15.0°）。ETOPO1 -2846 m，ETOPO 2022 最近格心 -2840.6 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+ "leads_not_proof": [
+  "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6300][16050]",
+  "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+ ],
+ "evidence": null,
+ "layers": [
+  "profiles"
+ ],
+ "candidate": {
+  "url": "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6300][16050]",
+  "provider": "NOAA ETOPO 2022",
+  "checked": true,
+  "scope": "僅比剖面第 21 點（87.5°, 15.0°）。ETOPO1 -2846 m，ETOPO 2022 最近格心 -2840.6 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。",
+  "evidence_urls": [
+   "https://www.ncei.noaa.gov/products/etopo-global-relief-model"
+  ],
+  "origin_status": "同源或同系列",
+  "reason": "ETOPO1 與 ETOPO 2022 為同一系列的跨版核查，底層水深和陸地高程並未證明獨立。",
+  "independent_verified": false
+ },
+ "origin_status": "同源或同系列"
+}

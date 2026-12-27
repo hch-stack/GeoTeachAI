@@ -1,0 +1,40 @@
+{
+ "id": "G-HM5318",
+ "title": "淺間山噴發的歷史圖像",
+ "sources": [
+  "https://maps.lib.utexas.edu/maps/historical/titsingh_sinano.jpg",
+  "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "hosts": [
+  "maps.lib.utexas.edu"
+ ],
+ "provider": {},
+ "wdi": {},
+ "period": null,
+ "unit": null,
+ "status": "候選可讀，仍待比對",
+ "independence": "未確認",
+ "next_check": "Smithsonian-GVP · 僅補充背景或方法。GVP 明載淺間山 1783 年噴發，供查事件年及位置。不能由事件存在推定古圖中火山灰、岩流及損害範圍正確。",
+ "leads_not_proof": [
+  "https://volcano.si.edu/volcano.cfm?vn=283110",
+  "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+  "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+ ],
+ "evidence": null,
+ "layers": [],
+ "candidate": {
+  "url": "https://volcano.si.edu/volcano.cfm?vn=283110",
+  "provider": "Smithsonian-GVP",
+  "scope": "GVP 明載淺間山 1783 年噴發，供查事件年及位置。不能由事件存在推定古圖中火山灰、岩流及損害範圍正確。",
+  "checked": true,
+  "evidence_urls": [
+   "https://maps.lib.utexas.edu/maps/historical/titsingh_sinano.jpg",
+   "https://volcano.si.edu/volcano.cfm?vn=283110"
+  ],
+  "origin_status": "僅補充背景或方法",
+  "reason": "單一地質或災害事件不能核實整套空間圖資、歷史圖像或防災指引。",
+  "independent_verified": false
+ },
+ "origin_status": "僅補充背景或方法"
+}

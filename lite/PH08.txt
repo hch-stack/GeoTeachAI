@@ -10,6 +10,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH08.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH08.csv
 共 2 筆。第一列核對 聖母峰 | Mount Everest | 237 | 86.8806 | 27.9805 | 8848.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH08.json
 畫圖 1 喜馬拉雅與喀喇崑崙的高峰 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH08&year=snapshot&chart=coordinates
 地名 | 原名 | 索引 | 經度 | 緯度 | 圖載高程公尺
 聖母峰 | Mount Everest | 237 | 86.8806 | 27.9805 | 8848.0
