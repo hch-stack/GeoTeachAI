@@ -1,4 +1,11 @@
 C03 日本與韓國的總人口
 https://data.worldbank.org/indicator/SP.POP.TOTL
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C03.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年全國年中人口估計。 · 人
+https://hch-stack.github.io/GeoTeachAI/samples/C03.csv
+按世界銀行經濟體分類排除彙總、無代碼及空值。各表涵蓋範圍不同，缺值不得補零。核對指標 SP.POP.TOTL。
+地區 | 地區碼 | 年份 | 總人口_人
+日本 | JPN | 2022 | 125124989
+韓國 | KOR | 2022 | 51672569
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+日本與韓國的總人口 · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C03&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

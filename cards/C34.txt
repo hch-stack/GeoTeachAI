@@ -1,4 +1,12 @@
 C34 太平洋島國｜總人口
 https://data.worldbank.org/indicator/SP.POP.TOTL
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C34.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2024 年｜斐濟、東加、萬那杜 · 人
+https://hch-stack.github.io/GeoTeachAI/samples/C34.csv
+只比較所列三地，不代表整個區域。SP.POP.TOTL。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。跨年比較請核對相同地區和口徑。
+地區 | 代碼 | 年份 | 數值 | 單位
+斐濟 | FJI | 2024 | 928784.0 | 人
+東加 | TON | 2024 | 104175.0 | 人
+萬那杜 | VUT | 2024 | 327777.0 | 人
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+太平洋島國｜總人口 · 2024 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C34&year=2024&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

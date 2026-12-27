@@ -1,4 +1,12 @@
 C15 大洋洲｜農林漁業附加價值占 GDP
 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C15.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年｜澳洲、紐西蘭、斐濟 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C15.csv
+只比較所列三地，不代表整個區域。NV.AGR.TOTL.ZS。排除無代碼、彙總及缺值，各表比較須取交集。
+地區 | 代碼 | 年份 | 數值 | 單位
+澳洲 | AUS | 2022 | 2.65480799539006 | %
+紐西蘭 | NZL | 2022 | 4.57625698536786 | %
+斐濟 | FJI | 2022 | 14.1933493908723 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+大洋洲｜農林漁業附加價值占 GDP · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C15&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

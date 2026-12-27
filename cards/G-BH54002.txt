@@ -3,5 +3,4 @@ https://api.openstreetmap.org/api/0.6/map.json?bbox=121.558,25.030,121.570,25.04
 https://wiki.openstreetmap.org/wiki/Key:height
 https://wiki.openstreetmap.org/wiki/Key:building:levels
 https://www.openstreetmap.org/copyright
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

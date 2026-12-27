@@ -1,4 +1,12 @@
 C74 東南亞｜再生能源發電占總發電
 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C74.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2021 年｜印尼、馬來西亞、菲律賓 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C74.csv
+只比較所列三地，不代表整個區域。分母為發電量。排除區域合計和缺值。
+地區 | 代碼 | 年份 | 數值 | 單位
+印尼 | IDN | 2021 | 15.4607636838472 | %
+馬來西亞 | MYS | 2021 | 16.9995110757999 | %
+菲律賓 | PHL | 2021 | 22.6363285151612 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+東南亞｜再生能源發電占總發電 · 2021 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C74&year=2021&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -1,5 +1,4 @@
 C3805 巴西 Selic 日利率
 https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados?formato=json&dataInicial=01/01/2024&dataFinal=31/01/2024
 https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

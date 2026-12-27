@@ -1,4 +1,12 @@
 C14 西亞｜人均 GDP
 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C14.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年｜卡達、阿曼、沙烏地阿拉伯 · 當年美元
+https://hch-stack.github.io/GeoTeachAI/samples/C14.csv
+只比較所列三地，不代表整個區域。NY.GDP.PCAP.CD。排除無代碼、彙總及缺值，各表比較須取交集。
+地區 | 代碼 | 年份 | 數值 | 單位
+卡達 | QAT | 2022 | 81088.8498527754 | 當年美元
+阿曼 | OMN | 2022 | 23223.5829405935 | 當年美元
+沙烏地阿拉伯 | SAU | 2022 | 38510.2276211037 | 當年美元
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+西亞｜人均 GDP · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C14&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

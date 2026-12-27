@@ -1,5 +1,4 @@
 ZM13 湄公河三角洲｜每日氣溫雙產品比對
 https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=105.5&latitude=10.0&start=20230101&end=20231231&time-standard=UTC&format=JSON
 https://archive-api.open-meteo.com/v1/archive?latitude=10.0&longitude=105.5&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -1,4 +1,12 @@
 D116 跨洲比較｜女性上網比例
 https://data.worldbank.org/indicator/IT.NET.USER.FE.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/D116.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年｜日本、巴西、加拿大 · 女性人口百分比
+https://hch-stack.github.io/GeoTeachAI/samples/D116.csv
+只比較所列三地，不代表整個區域。僅納入世界銀行經濟體清單中有值的地區，缺項不得補零。
+地區 | 代碼 | 年份 | 數值 | 單位
+日本 | JPN | 2022 | 82.1327889569 | 女性人口百分比
+巴西 | BRA | 2022 | 81.1464946387 | 女性人口百分比
+加拿大 | CAN | 2022 | 94 | 女性人口百分比
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+跨洲比較｜女性上網比例 · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=D116&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

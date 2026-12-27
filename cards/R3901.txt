@@ -1,4 +1,5 @@
 R3901 巴西人口普查各聯邦單位
 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
-IBGE 4714，變數 93，2022 年常住人口（人）。確認 26 州與聯邦區各一次。若無法讀取，下載官方 JSON 後用工具開啟。
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+巴西｜2022 普查人口前五州 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

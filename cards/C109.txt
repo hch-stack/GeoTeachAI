@@ -1,4 +1,12 @@
 C109 加勒比海｜海拔低於五公尺地區人口占比
 https://data.worldbank.org/indicator/EN.POP.EL5M.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C109.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2015 年｜牙買加、多明尼加共和國、海地 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C109.csv
+只比較所列三地，不代表整個區域。非淹水預測
+地區 | 代碼 | 年份 | 數值 | 單位
+牙買加 | JAM | 2015 | 9.15485047135585 | %
+多明尼加共和國 | DOM | 2015 | 1.84398033192546 | %
+海地 | HTI | 2015 | 4.07394014873398 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+加勒比海｜海拔低於五公尺地區人口占比 · 2015 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C109&year=2015&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

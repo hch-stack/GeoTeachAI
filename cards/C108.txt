@@ -1,4 +1,12 @@
 C108 中亞｜人均內部可再生淡水資源
 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C108.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年｜哈薩克、烏茲別克、吉爾吉斯 · 立方公尺／人
+https://hch-stack.github.io/GeoTeachAI/samples/C108.csv
+只比較所列三地，不代表整個區域。不含跨境流入，不代表可供飲用水
+地區 | 代碼 | 年份 | 數值 | 單位
+哈薩克 | KAZ | 2022 | 3211.94189514754 | 立方公尺／人
+烏茲別克 | UZB | 2022 | 467.672831084959 | 立方公尺／人
+吉爾吉斯 | KGZ | 2022 | 7014.83250707505 | 立方公尺／人
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+中亞｜人均內部可再生淡水資源 · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C108&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

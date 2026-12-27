@@ -1,5 +1,4 @@
 P3902 一歐元兌美元雙機構報價
 https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm
 https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

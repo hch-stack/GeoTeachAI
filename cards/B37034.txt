@@ -2,5 +2,4 @@ B37034 生物紀錄分布｜Southern African Bird Atlas Project
 https://api.gbif.org/v1/occurrence/search?datasetKey=282d0ccb-4fa0-40f9-8593-105c77e88417&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
 https://doi.org/10.15468/ry4ux6
 https://www.gbif.org/dataset/282d0ccb-4fa0-40f9-8593-105c77e88417
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

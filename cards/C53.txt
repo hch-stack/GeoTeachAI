@@ -1,4 +1,12 @@
 C53 南美洲｜永久作物用地占比
 https://data.worldbank.org/indicator/AG.LND.CROP.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C53.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年｜巴西、哥倫比亞、厄瓜多 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C53.csv
+只比較所列三地，不代表整個區域。永久作物用地占土地面積，不含永久草場。
+地區 | 代碼 | 年份 | 數值 | 單位
+巴西 | BRA | 2022 | 0.927957655650659 | %
+哥倫比亞 | COL | 2022 | 2.19011266336187 | %
+厄瓜多 | ECU | 2022 | 5.50008052826542 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+南美洲｜永久作物用地占比 · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C53&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

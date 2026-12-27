@@ -2,5 +2,4 @@ B37056 生物紀錄分布｜Data set: Only-presence data for wild ungulates and 
 https://api.gbif.org/v1/occurrence/search?datasetKey=7d0fc7c6-2b5a-45ee-ab93-dadc06c30ffa&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
 https://doi.org/10.15470/lve3wn
 https://www.gbif.org/dataset/7d0fc7c6-2b5a-45ee-ab93-dadc06c30ffa
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

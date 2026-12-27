@@ -3,5 +3,4 @@ https://www.worldbank.org/en/publication/worldwide-governance-indicators
 https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ.EST?date=2022&format=json&per_page=400
 https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators
 https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ.SE?date=2022&format=json&per_page=400
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

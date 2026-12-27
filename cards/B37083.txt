@@ -2,5 +2,4 @@ B37083 生物紀錄分布｜National Herbarium of Victoria (MEL) AVH data
 https://api.gbif.org/v1/occurrence/search?datasetKey=4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
 https://doi.org/10.15468/rhzrxw
 https://www.gbif.org/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

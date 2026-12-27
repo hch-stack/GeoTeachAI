@@ -1,54 +1,31 @@
-GeoTeachAI｜index.json｜11 類，1409 筆來源線索。索引筆數不可作為觀測值。
-
-
-https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/index.json
-
-https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/catalog.csv
-
-每筆獨立網址為 https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/cards/編號.txt
-
-先核對原站、地區、時間、單位及授權。無法查證時說明限制。未執行 Python 不可聲稱已製圖。
-
-C49 臺中市各區高齡人口比例
-https://data.gov.tw/dataset/77132
-https://data.gov.tw/api/v2/rest/dataset/77132
-同區同月底 65 歲以上人口合計 ÷ 同區總人口 × 100%。不可平均村里比率。固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C49.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-M-08 洋流與海岸氣候
-https://oceanservice.noaa.gov/facts/current.html
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-N36C 全球板塊邊界與來源追蹤
-https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-N36D 全球全新世火山｜岩性與地貌
-https://volcano.si.edu/volcanolist_holocene.cfm
-https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type
-https://volcano.si.edu/volcanolist_countries.cfm?country=Japan
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-N36F 全球參考冰川的年度質量平衡
-https://wgms.ch/global-glacier-state/
-https://wgms.ch/data/faq/mb_ref.csv?db=2026-02-10
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-C03 日本與韓國的總人口
-https://data.worldbank.org/indicator/SP.POP.TOTL
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C03.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-C04 南亞｜人口密度
-https://data.worldbank.org/indicator/EN.POP.DNST
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C04.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
-
-R3901 巴西人口普查各聯邦單位
-https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
-IBGE 4714，變數 93，2022 年常住人口（人）。確認 26 州與聯邦區各一次。若無法讀取，下載官方 JSON 後用工具開啟。
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 91 份 CSV · 1 組連線取值。
+先讀 https://hch-stack.github.io/GeoTeachAI/index.json
+程式取用 https://hch-stack.github.io/GeoTeachAI/api/guide.json
+全部指定製圖網址 https://hch-stack.github.io/GeoTeachAI/api/charts.json
+請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，不能推測年份、數值或宣稱已執行。
+C02 65 歲以上人口占比 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS https://hch-stack.github.io/GeoTeachAI/data/C02.html
+C08 12 月戶籍人口與 65 歲以上人數 https://data.gov.tw/dataset/77132 https://hch-stack.github.io/GeoTeachAI/data/C08.html
+C49 臺中市各區高齡人口比例 https://data.gov.tw/dataset/77132 https://hch-stack.github.io/GeoTeachAI/data/C49.html
+R3901 巴西人口普查各聯邦單位 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D https://hch-stack.github.io/GeoTeachAI/data/R3901.html
+N36C 全球板塊邊界與來源追蹤 https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json https://hch-stack.github.io/GeoTeachAI/data/N36C.html
+N36D 全球全新世火山｜岩性與地貌 https://volcano.si.edu/volcanolist_holocene.cfm https://hch-stack.github.io/GeoTeachAI/data/N36D.html
+N36F 全球參考冰川的年度質量平衡 https://wgms.ch/global-glacier-state/ https://hch-stack.github.io/GeoTeachAI/data/N36F.html
+M-08 洋流與海岸氣候 https://oceanservice.noaa.gov/facts/current.html https://hch-stack.github.io/GeoTeachAI/data/M-08.html
+世界各經濟體｜2022 年 65 歲以上人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C02&year=2022&chart=map&method=fixed
+世界各經濟體｜2022 年 65 歲以上人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C02&year=2022&chart=map&method=quantile
+臺灣 22 縣市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=county
+臺灣 22 縣市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=county
+臺灣 22 縣市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=county
+臺灣 22 縣市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=county
+臺灣 368 鄉鎮市區｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town
+臺中市｜2025 年底高齡人口比例 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=map
+臺中市｜2025 年底高齡人口比例前五區 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=bar
+臺中市｜2025 年底總人口與高齡人數 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=scatter
+巴西｜2022 普查人口前五州 https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar
+新潟｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL01&year=2001-2025&chart=climate&place=%E6%96%B0%E6%BD%9F
+東京｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL01&year=2001-2025&chart=climate&place=%E6%9D%B1%E4%BA%AC
+全球顯著地震｜2026-12-26 UTC 近一個月摘錄 https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=points
+震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 500 km https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=500
+震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 2000 km https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=2000
+震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 5000 km https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=5000
+震央附近的顯著事件｜2026-12-26 快照 · us7000u727 · 500 km https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u727&km=500

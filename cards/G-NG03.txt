@@ -2,5 +2,4 @@ G-NG03 熱帶雨林與乾燥區的降水
 https://archive-api.open-meteo.com/v1/archive?latitude=-3.12&longitude=-60.02&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT
 https://archive-api.open-meteo.com/v1/archive?latitude=30.04&longitude=31.24&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT
 https://open-meteo.com/en/terms
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

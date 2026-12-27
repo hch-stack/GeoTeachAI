@@ -1,0 +1,33 @@
+<div id="home">
+<div class="hero">
+<div><div class="kicker">地理資料庫　／　教師入口</div>
+<h1>想找哪一份地理資料？</h1>
+<p>從臺灣到世界，查原始來源、下載資料，或用瀏覽器直接畫圖。</p>
+<form action="directory.html"><input name="q" aria-label="搜尋資料" placeholder="試試高齡人口、地震或新潟"><button>搜尋</button></form>
+<p><small>熱門搜尋　<a href="directory.html?q=高齡">高齡人口</a>　<a href="topics/climate.html">氣候</a>　<a href="topics/land.html">地質與災害</a></small></p></div>
+<figure><a href="@@WORLD@@"><img src="world.svg" alt="世界各經濟體 65 歲以上人口比例，深色較高">2022 世界高齡人口比例　低 <span class="legend"></span> 高　<span style="white-space:nowrap">查看地圖 ↗</span></a><br><small>世界銀行 · Natural Earth　灰色為未配對</small></figure></div>
+<section><div class="row"><h2>從一個問題開始</h2><a href="charts.html">全部可製圖資料 →</a></div>
+<div class="grid">
+<a class="card" href="@@TW@@"><span class="tag">臺灣 · 分級設色圖</span><b>哪些縣市高齡人口比例較高？</b><small>2025 年底 · 可切換到鄉鎮市區</small></a>
+<a class="card" href="@@CL@@"><span class="tag orange">世界 · 氣候圖</span><b>新潟的冬季有多少降水？</b><small>2001–2025 年 · 溫度與降水</small></a>
+<a class="card" href="@@EQ@@"><span class="tag">自然災害 · 點位分布圖</span><b>顯著地震的震央分布在哪裡？</b><small>USGS 歷史快照 · 可改做範圍計數</small></a>
+</div></section>
+<section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 1,409 張 →</a></div>
+<p class="muted">1,317 張提供來源，91 張附可下載的統計表，1 張連線取得原始數據。</p>
+<div class="grid">@@TOPICS@@</div></section>
+<section class="panel"><h2>把資料交給自己的 AI</h2><p>先貼 <a href="ai.html">AI 入口</a> 和問題。若 AI 看不到網頁，打開資料卡按「複製給 AI」，把內容貼到對話裡。</p><button data-copy="ask">複製提問範例</button><pre id="ask">請從 https://hch-stack.github.io/GeoTeachAI/ai.html 找臺灣各縣市的高齡人口比例。請列明資料來源、年份和算法。請用 Python 製圖，若無法執行，直接提供資料卡列出的縣市地圖連結。無法查證請說明。</pre></section>
+</div>
+<div id="studio" hidden>
+<a class="trail" href="charts.html">← 可製圖資料</a><h1 id="title">準備製圖</h1>
+<div class="panel"><div id="options" class="choice"></div>
+<div id="local" hidden><label>選擇 Excel（.xlsx）或 CSV 檔<input id="file" type="file" accept=".xlsx,.csv"></label><p class="muted">使用第一張工作表，第一列為欄名。最多 500 列、30 欄，檔案上限 2 MB。請將公式先貼成值。檔案只在本機處理，請勿放個資。</p>
+<details id="paste"><summary>或貼上資料，試用範例</summary><textarea id="rows" aria-label="自備 CSV"></textarea><button id="read">辨識欄位</button></details>
+<label>圖表類型<select id="type"></select></label><label id="level" hidden>地圖範圍<select id="scale"><option value="world">世界經濟體（ISO 三碼）</option><option value="county">臺灣縣市（完整名稱）</option><option value="town">臺灣鄉鎮市區（含縣市）</option></select></label><div id="fields" class="choice"></div>
+<label>資料來源與期間<input id="author" maxlength="42"></label><small id="explain"></small></div>
+<div id="fallback" hidden><label>若巴西官方網站連線失敗，可選取另存的 <a href="@@IBGE@@" target="_blank" rel="noopener">IBGE JSON</a><input type="file" id="br" accept=".json"></label></div>
+<div class="actions"><button id="go">用 Python 製圖</button><button id="share" class="alt">複製製圖連結</button><a id="details">查看來源與資料</a></div>
+<div role="status" id="notice" class="box">正在準備…</div>
+<div class="plot"><img class="result" id="output" hidden alt="製圖結果"></div>
+<div class="actions"><a id="save" hidden class="btn" download>下載圖表 SVG</a><a id="csv" hidden>下載資料 CSV</a></div>
+<details><summary>處理過程</summary><p id="process"></p><p>首次載入會從 jsDelivr 取得 Python。完成後下載的是向量圖。手機可在圖表上左右滑動。<a href="chart.py">查看 Python 程式</a></p></details>
+<div id="values"></div></div></div><script type="module" src="studio.js"></script>

@@ -1,5 +1,4 @@
 G-WB5131 溫室氣體排放不含土地利用變化與林業（百萬公噸CO₂當量）
 https://data.worldbank.org/indicator/EN.GHG.ALL.MT.CE.AR5
 https://api.worldbank.org/v2/country/all/indicator/EN.GHG.ALL.MT.CE.AR5?date=2022&format=json&per_page=400
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

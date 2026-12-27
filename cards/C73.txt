@@ -1,4 +1,12 @@
 C73 北歐｜再生能源占最終能源消費
 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C73.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2021 年｜瑞典、芬蘭、挪威 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C73.csv
+只比較所列三地，不代表整個區域。分母為最終能源消費。排除區域合計和缺值。
+地區 | 代碼 | 年份 | 數值 | 單位
+瑞典 | SWE | 2021 | 57.9 | %
+芬蘭 | FIN | 2021 | 50.2 | %
+挪威 | NOR | 2021 | 61.4 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+北歐｜再生能源占最終能源消費 · 2021 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C73&year=2021&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

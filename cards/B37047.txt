@@ -2,5 +2,4 @@ B37047 生物紀錄分布｜PLADIAS.SK dataset: Complex information and monitori
 https://api.gbif.org/v1/occurrence/search?datasetKey=a7bdcc19-4550-4596-aa85-a9a46a77ae45&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
 https://doi.org/10.15468/hvm7k8
 https://www.gbif.org/dataset/a7bdcc19-4550-4596-aa85-a9a46a77ae45
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

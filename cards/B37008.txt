@@ -2,5 +2,4 @@ B37008 生物紀錄分布｜INPN - Données flore des CBN agrégées par la FCBN
 https://api.gbif.org/v1/occurrence/search?datasetKey=75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
 https://doi.org/10.15468/omae84
 https://www.gbif.org/dataset/75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

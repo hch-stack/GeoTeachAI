@@ -1,5 +1,4 @@
 G-W1402 鐵路延人公里
 https://api.worldbank.org/v2/country/all/indicator/IS.RRS.PASG.KM?date=2011&format=json&per_page=400
 https://data.worldbank.org/indicator/IS.RRS.PASG.KM
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

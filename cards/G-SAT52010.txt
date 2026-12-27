@@ -2,5 +2,4 @@ G-SAT52010 花蓮雲影周邊需要留多少緩衝
 https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51QUG_20240214_0_L2A
 https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/Q/UG/2024/2/S2B_51QUG_20240214_0_L2A/SCL.tif
 https://dataspace.copernicus.eu/terms-and-conditions
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -1,5 +1,4 @@
 W3706 營養不足盛行率%
 https://api.worldbank.org/v2/country/all/indicator/SN.ITK.DEFC.ZS?format=json&date=2010:2024&per_page=5000
 https://api.worldbank.org/v2/indicator/SN.ITK.DEFC.ZS?format=json
-
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

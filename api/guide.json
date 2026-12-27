@@ -1,0 +1,112 @@
+{
+  "start": "https://hch-stack.github.io/GeoTeachAI/index.json",
+  "topics": [
+    {
+      "topic": "臺灣地方",
+      "count": 156,
+      "file": "sources/taiwan.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/taiwan.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-taiwan.json",
+      "browse_count": 158
+    },
+    {
+      "topic": "氣候與大氣",
+      "count": 105,
+      "file": "sources/climate.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/climate.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-climate.json",
+      "browse_count": 158
+    },
+    {
+      "topic": "地形、地質與災害",
+      "count": 125,
+      "file": "sources/land.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/land.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-land.json",
+      "browse_count": 125
+    },
+    {
+      "topic": "海洋與水文",
+      "count": 54,
+      "file": "sources/water.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/water.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-water.json",
+      "browse_count": 53
+    },
+    {
+      "topic": "生物與環境",
+      "count": 120,
+      "file": "sources/ecology.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/ecology.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-ecology.json",
+      "browse_count": 120
+    },
+    {
+      "topic": "人口與聚落",
+      "count": 141,
+      "file": "sources/people.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/people.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-people.json",
+      "browse_count": 138
+    },
+    {
+      "topic": "農業與能源",
+      "count": 75,
+      "file": "sources/livelihood.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/livelihood.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-livelihood.json",
+      "browse_count": 75
+    },
+    {
+      "topic": "產業與經貿",
+      "count": 124,
+      "file": "sources/economy.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/economy.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-economy.json",
+      "browse_count": 124
+    },
+    {
+      "topic": "文化、歷史與社會",
+      "count": 38,
+      "file": "sources/culture.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/culture.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-culture.json",
+      "browse_count": 38
+    },
+    {
+      "topic": "地圖與空間資料",
+      "count": 12,
+      "file": "sources/maps.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/maps.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-maps.json",
+      "browse_count": 12
+    },
+    {
+      "topic": "其他地理主題",
+      "count": 459,
+      "file": "sources/other.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/other.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-other.json",
+      "browse_count": 408
+    }
+  ],
+  "cards": "https://hch-stack.github.io/GeoTeachAI/api/cards.json",
+  "chart_list": "https://hch-stack.github.io/GeoTeachAI/api/charts.json",
+  "rules": [
+    "topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。",
+    "請以 params 完整比對，回傳 url 原文。禁止自創未收錄的組合。無相符年份或尺度請追問。",
+    "沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。",
+    "統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。"
+  ],
+  "chart_types": {
+    "map": "分級設色圖",
+    "symbol": "比例符號圖",
+    "climate": "氣候圖",
+    "radius": "範圍計數",
+    "points": "點位分布圖",
+    "bar": "長條圖",
+    "line": "折線圖",
+    "scatter": "散布圖",
+    "pyramid": "人口金字塔"
+  }
+}

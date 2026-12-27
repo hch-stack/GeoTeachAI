@@ -1,0 +1,200 @@
+const $=id=>document.getElementById(id),args=new URLSearchParams(location.search)
+for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
+const own=args.size===1&&args.get('custom')==='1',id=args.get('id')
+let runtime,all,current,table,serial=0
+const charts={map:'分級設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
+function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
+function clear(){
+ serial++
+ if(!$('save').hidden)URL.revokeObjectURL($('save').href)
+ $('save').hidden=$('output').hidden=true;$('values').replaceChildren();$('go').disabled=false
+}
+async function request(url,json=true){
+ const r=await fetch(url,{signal:AbortSignal.timeout(45000)})
+ if(!r.ok)throw Error('讀取資料失敗，請重新整理或查看原始來源。')
+ return json?r.json():r.text()
+}
+async function init(){
+ const src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'
+ const code=await request('chart.py',false)
+ if(!window.loadPyodide)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src+'pyodide.js';s.onload=resolve;s.onerror=reject;document.head.append(s)})
+ const py=await window.loadPyodide({indexURL:src});py.runPython(code);return py
+}
+async function python(){
+ try{return await(runtime??=init())}catch(e){runtime=null;console.error(e);throw Error('無法啟動 Python，請確認網路允許 jsDelivr 後再試。')}
+}
+function showRows(rows){
+ if(!rows)return
+ const box=document.createElement('details'),title=document.createElement('summary'),el=document.createElement('table')
+ title.textContent='查看數值（'+rows.length+' 筆）'
+ for(const row of rows){const tr=el.insertRow();for(const x of row)tr.insertCell().textContent=x}
+ box.className='table';box.append(title,el);$('values').append(box)
+}
+async function run(){
+ clear();const token=serial;$('go').disabled=true
+ try{
+ status('啟動瀏覽器內的 Python，首次載入需要一些時間…')
+ const py=await python()
+ if(token!==serial)return
+ let r=current,raw='',rows=[],geo={}
+ if(own){
+  const type=$('type').value,credit=$('author').value.trim(),cols=[...$('fields').querySelectorAll('select')].map(s=>+s.value)
+  if(!table||!credit||new Set(cols).size!==cols.length)throw Error('請選擇不同欄位並填寫來源、期間。')
+  rows=table.map(a=>cols.map(n=>a[n]))
+  if(type==='pyramid'&&rows.length>27)throw Error('人口金字塔最多 26 組。')
+  if(type==='pyramid')rows[0]=['年齡組','男','女']
+  r={params:{id:'custom',chart:type,scale:$('scale').value},title:charts[type],credit}
+  if(type==='map'){
+   geo=await request('geo/'+$('scale').value+'.json')
+   if(rows[0][1].length>25)throw Error('請縮短欄名。')
+  }
+ }else{
+  status('正在核對圖表與資料範圍…')
+  if(id==='R3901'){
+   const file=$('br').files[0]
+   if(file&&file.size>1e6)throw Error('請選取 IBGE 原始 JSON。')
+   raw=file?await file.text():await request($('fallback').querySelector('a').href,false)
+  }else [rows,geo]=await Promise.all([request('api/'+id+'.json'),r.geo?request(r.geo==='districts'?'districts.json':'geo/'+r.geo+'.json'):{}])
+ }
+ if(token!==serial)return
+ py.globals.set('payload',JSON.stringify([r,raw,geo,rows]))
+ const [svg,note,items]=JSON.parse(py.runPython('render(*json.loads(payload))'))
+ if(token!==serial)return
+ $('output').src=$('save').href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
+ $('output').alt=r.title;$('save').download=r.params.id+'-'+r.params.chart+'.svg'
+ $('output').hidden=$('save').hidden=false;status(note);showRows(items)
+ }catch(e){
+ if(token!==serial)return
+ console.warn(e);status(e.name==='Error'?e.message:own&&$('type').value==='map'?'請確認地區與所選範圍一致、沒有重複、百分比在 0 至 100 之間，且不要輸入 % 符號。':own?'請確認值為有限數字、沒有空白，折線圖第一欄須遞增，長條圖不接受負值或重複名稱。':'無法完成製圖。請查看資料來源及版本，未核實不會出圖。',true)
+ }finally{if(token===serial)$('go').disabled=false}
+}
+$('go').onclick=run
+const names={chart:'圖表',scale:'尺度',county:'縣市',method:'分級方式',metric:'指標',year:'資料年度',center:'中心事件',km:'半徑（公里）',place:'樣點'}
+function settings(r){
+ current=r;clear();$('options').replaceChildren()
+ let subset=all
+ for(const key of Object.keys(names)){
+  const vals=new Set(subset.map(i=>i.params[key]||''))
+  if(vals.size>1){
+   let label=document.createElement('label'),sel=document.createElement('select')
+   label.textContent=names[key]
+   const display={...charts,county:'縣市',town:'鄉鎮市區',fixed:'固定級距',quantile:'分位數',total:'戶籍總人口',age65:'高齡人口','':'全臺'}
+   for(const x of vals)sel.add(new Option(display[x]||x,x))
+   sel.value=r.params[key]||''
+   const choices=subset
+   sel.onchange=()=>{
+    const next=choices.filter(i=>(i.params[key]||'')===sel.value)
+    const score=i=>Object.keys(i.params).filter(k=>i.params[k]===r.params[k]).length
+    const best=next.sort((a,b)=>score(b)-score(a))[0]
+    history.replaceState(null,'',new URL(best.url).search);settings(best);run()
+   }
+   label.append(sel);$('options').append(label)
+  }
+  subset=subset.filter(i=>i.params[key]===r.params[key])
+ }
+ $('title').textContent=r.title;document.title=r.title+'｜GeoTeachAI';$('share').textContent='複製製圖連結'
+ $('details').href='data/'+id+'.html';$('csv').hidden=id==='R3901';$('csv').href='samples/'+id+'.csv'
+ $('fallback').hidden=id!=='R3901'
+ $('process').textContent=r.credit+'。'+({C02:'以代碼配對世界銀行經濟體與底圖，缺資料留灰。',C08:'先加總同區人口。比例為 65 歲以上人口除以戶籍人口。圓面積依選定人數縮放。',C49:'同區高齡人口除以戶籍總人口，依原始比例製圖。',R3901:'檢核 27 個單位及資料版本，總數含聯邦區，州排名不含。'}[id]||'只使用選定的統計範圍。請查看資料卡的期間、單位和限制。')
+}
+$('share').onclick=async()=>{try{await navigator.clipboard.writeText(current.url);$('share').textContent='已複製連結'}catch{status(current.url)}}
+$('br').onchange=run
+const examples={map:'代碼,高齡人口比例\nJPN,28\nKOR,16\nCAN,18',bar:'行政區,戶數（戶）\n甲區,20\n乙區,40',line:'年份,樹木（棵）\n2022,35\n2023,42\n2024,39',scatter:'海拔（公尺）,溫度（°C）\n10,25\n300,22\n700,20',pyramid:'年齡,男,女\n0–19,30,31\n20–39,41,35\n40–59,53,54\n60+,23,25'}
+function fields(){
+ clear();$('fields').replaceChildren()
+ if(!table)return
+ const type=$('type').value,h=table[0],used=new Set()
+ $('level').hidden=type!=='map'
+ const labels=type==='map'?['地區或代碼','比例（0 至 100）']:type==='pyramid'?['年齡組（由小到大）','男（人）','女（人）']:['橫軸或名稱','數值或縱軸']
+ const hints=type==='pyramid'?[/年齡|age/i,/男|^male/i,/女|female/i]:[/年|日期|地區|地名|名稱|時間|year|name/i,/數值|人數|氣溫|人口|value/i]
+ labels.forEach((v,j)=>{
+ const l=document.createElement('label'),s=document.createElement('select');l.textContent=v
+ h.forEach((name,i)=>s.add(new Option(name,i)))
+ let best=h.findIndex((a,i)=>!used.has(i)&&hints[j].test(a))
+ if(best<0)best=h.findIndex((a,i)=>!used.has(i))
+ if(best>=0){used.add(best);s.value=best}
+ l.append(s);$('fields').append(l);s.onchange=()=>{clear();status('已調整欄位，請重新製圖。')}
+ })
+ $('explain').textContent=type==='map'?'只接受百分比。世界請用 ISO 三碼，例如 JPN。臺灣請填臺中市或臺中市東勢區等全名。未提供的地區會留灰。':type==='pyramid'?'年齡組由小到大排列，男女均為非負整數，最多 26 組。':'欄名須包含單位，請確認系統選擇。折線圖橫軸需為遞增數值。'
+ status('讀到 '+(table.length-1)+' 筆。日期及百分比以原始儲存值為準，請先核對預覽、單位與時間。')
+ showRows(table.slice(0,6));$('values').querySelector('summary').textContent='資料預覽（前五筆）';$('values').querySelector('details').open=true
+}
+function xml(s){
+ if(!s)throw Error()
+ const d=new DOMParser().parseFromString(s,'application/xml')
+ if(d.querySelector('parsererror'))throw Error()
+ return d
+}
+function sheet(files){
+ const shared=files['xl/sharedStrings.xml']?[...xml(files['xl/sharedStrings.xml']).querySelectorAll('si')].map(n=>n.textContent):[]
+ const page=xml(files['xl/workbook.xml']).querySelector('sheet')
+ const rel=[...xml(files['xl/_rels/workbook.xml.rels']).querySelectorAll('Relationship')].find(n=>n.getAttribute('Id')===page.getAttribute('r:id'))
+ const file=rel.getAttribute('Target').replace(/^\/?(xl\/)?/,'xl/')
+ const out=[]
+ for(const row of xml(files[file]).querySelectorAll('sheetData row')){
+ const cells=[]
+ for(const c of row.querySelectorAll('c')){
+ const match=/^([A-Z]{1,2})\d+$/.exec(c.getAttribute('r'))
+ if(!match||c.querySelector('f')||['e','b'].includes(c.getAttribute('t')))throw Error()
+ const i=[...match[1]].reduce((a,v)=>a*26+v.charCodeAt(0)-64,0)-1
+ if(i>=30)throw Error()
+ const v=c.querySelector('v')?.textContent||''
+ cells[i]=c.getAttribute('t')==='s'?shared[Number(v)]:c.querySelector('is')?.textContent||v
+ }
+ if(cells.length)out.push(Array.from(cells,v=>v||''))
+ }
+ return out
+}
+async function read(file,demo=false){
+ clear();const token=serial;table=null;$('fields').replaceChildren();$('author').value=demo?'教學虛構示例':''
+ try{
+ status('正在辨識欄位…')
+ if(file&&file.size>2000000)throw Error()
+ const py=await python()
+ if(token!==serial)return
+ let rows
+ if(file&&/\.xlsx$/i.test(file.name)){
+ const data=new Uint8Array(await file.arrayBuffer());let binary=''
+ for(let i=0;i<data.length;i+=16000)binary+=String.fromCharCode(...data.subarray(i,i+16000))
+ py.globals.set('input_data',btoa(binary));rows=sheet(JSON.parse(py.runPython('xlsx_xml(input_data)')))
+ }else{
+ const s=file?new TextDecoder('utf-8',{fatal:true}).decode(await file.arrayBuffer()):$('rows').value
+ if(s.length>2000000)throw Error()
+ py.globals.set('input_data',s);rows=JSON.parse(py.runPython("json.dumps(list(csv.reader(io.StringIO(input_data.strip()),strict=True)))"))
+ }
+ if(token!==serial)return
+ const h=rows[0].map(x=>x.trim())
+ if(rows.length<3||rows.length>501||h.length<2||h.length>30||new Set(h).size!==h.length||h.some(x=>!x)||rows.some(a=>a.length!==h.length))throw Error()
+ table=rows;table[0]=h
+ if(!demo)$('type').value=h.some(x=>/男/.test(x))&&h.some(x=>/女/.test(x))?'pyramid':/年|year/i.test(h[0])?'line':'bar'
+ fields()
+ }catch(e){if(token===serial)status('無法讀取。請用 UTF-8 CSV 或無公式的 .xlsx，至少兩筆、欄名不重複，勿合併儲存格。',true)}
+}
+async function start(){
+ if(!args.size)return
+ $('studio').hidden=false;$('home').hidden=true
+ if(own){
+ $('title').textContent='用自己的資料畫圖';
+ $('share').hidden=$('details').hidden=true;$('local').hidden=false
+ $('process').textContent='Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
+ for(const type of Object.keys(examples))$('type').add(new Option(charts[type],type))
+ $('type').value='line';$('rows').value=examples.line
+ $('scale').onchange=()=>{clear();status('範圍已變更，請檢查地區欄位。')}
+ $('file').onchange=()=>{if($('file').files.length){$('rows').value='';read($('file').files[0])}}
+ $('rows').oninput=()=>{clear();table=null;$('file').value='';$('fields').replaceChildren();$('author').value='';status('請按辨識欄位。')}
+ $('read').onclick=()=>read(null)
+ $('author').oninput=()=>{clear();status('請重新製圖。')}
+ $('type').onchange=()=>{if(Object.values(examples).includes($('rows').value)&&$('author').value==='教學虛構示例'){$('rows').value=examples[$('type').value];read(null,true)}else fields()}
+ $('paste').open=true
+ return read(null,true)
+ }
+ try{
+ const manifest=await request('routes.json')
+ if(!Object.hasOwn(manifest,id))throw Error()
+ all=await request('api/'+id+'-links.json')
+ const r=all.find(r=>Object.keys(r.params).length===args.size&&Object.entries(r.params).every(([k,v])=>args.get(k)===v))
+ if(!r)throw Error()
+ settings(r);run()
+ }catch{status('未取得相符設定。請檢查連線、地區、年份及圖種，或回到可製圖資料重新選擇。',true);$('title').textContent='沒有製圖';$('go').hidden=$('share').hidden=$('details').hidden=true}
+}
+start()

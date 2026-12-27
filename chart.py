@@ -1,0 +1,283 @@
+"""Python runs locally inside Pyodide. No code is accepted from query strings."""
+import json,math,html,csv,io,statistics,hashlib,zipfile,base64
+def text(x,y,v,size=17,anchor='start',fill='#153c42'):
+ return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}" fill="{fill}">{html.escape(str(v))}</text>'
+def svg(body,h):
+ return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {h}" width="1000" height="{h}" font-family="sans-serif"><rect width="100%" height="100%" fill="white"/>{body}</svg>'
+def num(x):
+ x=float(x)
+ if not math.isfinite(x) or abs(x)>1e14:raise ValueError()
+ return x
+def fmt(v):
+ return f'{v:,.2f}'.rstrip('0').rstrip('.') if abs(v)>=.01 else f'{v:.4g}'
+def xlsx_xml(raw):
+ with zipfile.ZipFile(io.BytesIO(base64.b64decode(raw))) as z:
+  if len(z.infolist())>250 or sum(x.file_size for x in z.infolist())>8_000_000:raise ValueError()
+  paths=['xl/sharedStrings.xml','xl/workbook.xml','xl/_rels/workbook.xml.rels']
+  data={k:z.read(k).decode('utf-8-sig') for k in z.namelist() if k in paths or k.startswith('xl/worksheets/sheet') and k.endswith('.xml')}
+  if any('<!DOCTYPE' in s or '<!ENTITY' in s for s in data.values()):raise ValueError()
+  return json.dumps(data)
+def population(k,rows,opts):
+ out={}
+ for row in rows:
+  name,y,t,*rest=row
+  if y!=opts['year']:continue
+  a=int(rest[-1]);t=int(t)
+  if k=='C08':
+   if opts['scale']=='county':name=name[:3]
+   elif opts.get('county') and not name.startswith(opts['county']):continue
+  t0,a0=out.get(name,(0,0))
+  assert 0<a<t
+  out[name]=(t+t0,a+a0)
+ assert out
+ return out
+def cartography(shapes,values,method,symbol=False,world=False):
+ assert values and method in ('fixed','quantile')
+ if not world:assert set(values)<={n for _,n,*_ in shapes}
+ nums=sorted(values[c if world else n] for c,n,*_ in shapes if (c if world else n) in values)
+ assert nums
+ cuts=[10,15,20,25] if method=='fixed' else sorted(set(nums[len(nums)*i//5] for i in range(1,5))-{nums[0]})
+ colors=['#e2f4ee','#9edccd','#53baae','#1c8387','#084b5e']
+ trimmed=False
+ if not world:
+  # Omit remote outlying polygons only, preserving at least one polygon per unit.
+  visible=[]
+  for c,n,p,rings in shapes:
+   local=[r for r in rings if all(-50000<=x<=370000 and -2930000<=y<=-2400000 for x,y in r)]
+   assert local
+   trimmed|=len(local)!=len(rings)
+   visible.append((c,n,p,local))
+  shapes=visible
+ pts=[p for f in shapes for r in f[3] for p in r]
+ xs,ys=zip(*pts);x0,y0=min(xs),min(ys)
+ scale=min(930/(max(xs)-x0),505/(max(ys)-y0))
+ dx=500-(min(xs)+max(xs))/2*scale;dy=338-(min(ys)+max(ys))/2*scale
+ def xy(p):return round(dx+p[0]*scale,2),round(dy+p[1]*scale,2)
+ body='';circles=[]
+ for c,n,p,rings in shapes:
+  key=c if world else n
+  v=values.get(key)
+  path=''.join('M'+' '.join('%g,%g'%xy(pt) for pt in ring)+'Z' for ring in rings)
+  fill='#d7dddd' if v is None else '#e8f2ee' if symbol else colors[sum(v>=a for a in cuts)]
+  tip=html.escape((key+' '+n if world else key)+' '+('缺資料' if v is None else fmt(v)+(' 人' if symbol else '%')))
+  body+=f'<path d="{path}" stroke="#52787b" stroke-width=".55" fill="{fill}" fill-rule="evenodd"><title>{tip}</title></path>'
+  if symbol and v:
+   x,y=xy(p);rad=22*math.sqrt(v/max(nums))
+   circles.append((v,f'<circle cx="{x}" cy="{y}" r="{rad}" fill="#e87839" fill-opacity=".6" stroke="#ae512b"><title>{tip}</title></circle>'))
+ body+=''.join(item for _,item in sorted(circles,reverse=True))
+ if symbol:
+  body+=text(34,627,'圓面積與人數成正比，區內代表點並非住址，圓可能重疊。')
+  for i,ratio in enumerate([1,.25]):
+   body+=f'<circle cx="{625+180*i}" cy="622" r="{22*math.sqrt(ratio)}" fill="#e87839"/>'+text(658+180*i,628,fmt(max(nums)*ratio)+' 人')
+ else:
+  for j in range(len(cuts)+1):
+   label=('全部' if not cuts else ('< '+fmt(cuts[0]) if j==0 else '≥ '+fmt(cuts[-1]) if j==len(cuts) else fmt(cuts[j-1])+'–<'+fmt(cuts[j])))+'%'
+   body+=f'<rect x="{22+j*170}" y="613" width="19" height="19" fill="{colors[j]}"/>'+text(48+j*170,629,label,15)
+  if world or len(values)<len(shapes):body+='<rect x="880" y="613" width="19" height="19" fill="#d7dddd"/>'+text(906,629,'未配對',15)
+ info='Equal Earth · Natural Earth 1:50m · 邊界依底圖，無政治立場' if world else '北 ↑　TWD97 / TM2 121 · 內政部地政司 2025-10-31 村里界合併簡化'
+ if trimmed:
+  info+=' · 部分遠離島未繪'
+ if not world and not symbol and len(nums)>=5 and min(xs)*scale+dx>245:
+  body+=text(26,165,'比例較高的地區',18)
+  for i,(name,value) in enumerate(sorted(values.items(),key=lambda a:-a[1])[:5]):
+   body+=text(26,207+i*34,name,15)+text(224,207+i*34,fmt(value)+'%',16,'end')
+ body+=text(26,670,info+' · 教學示意，不供量距',15)
+ note=f'配對 {len(nums)} 筆。'
+ if trimmed:note+='為保持主圖可讀性，省略部分遠離島圖形，仍保留各行政區統計。'
+ if world and set(values)-{i[0] for i in shapes}:note+='統計表有值但未配對的代碼為 '+ '、'.join(sorted(set(values)-{i[0] for i in shapes}))+'。灰色不代表零。'
+ if not symbol:note+='使用固定門檻，非官方分類。' if method=='fixed' else '依有值圖形的排序分最多五組，相同數值不拆分。圖例四捨五入，跨圖宜用固定門檻。'
+ return body,730,note
+def special(kind,rows,opts):
+ if kind=='climate':
+  part=sorted([r for r in rows if r[0]==opts['place']],key=lambda r:int(r[3]))
+  assert [int(i[3]) for i in part]==list(range(1,13))
+  temp=[num(i[4]) for i in part];rain=[num(i[5])*d for i,d in zip(part,[31,28.24,31,30,31,30,31,31,30,31,30,31])]
+  lo=math.floor(min(0,min(temp))/10)*10;hi=max(10,math.ceil(max(temp)/10)*10)
+  peak=max(50,math.ceil(max(rain)/50)*50)
+  body=text(45,96,'平均氣溫 °C',18,fill='#a34124')+text(950,96,'估計月雨量 mm',18,'end','#157681')
+  for i in range(6):
+   y=466-i*66;body+=f'<path d="M90 {y}H910" stroke="#d0dcdc"/>'+text(75,y+5,fmt(lo+(hi-lo)*i/5),16,'end')+text(925,y+5,fmt(peak*i/5))
+  points=[]
+  for j,(a,b) in enumerate(zip(temp,rain)):
+   x=126+68*j;hh=b*330/peak;points.append(f'{x},{466-(a-lo)*330/(hi-lo)}')
+   body+=f'<rect x="{x-20}" width="40" y="{466-hh}" height="{hh}" fill="#479ba4"><title>{a} °C / {b:.2f} mm</title></rect>'+text(x,494,str(j+1)+' 月',16,'middle')
+  body+='<polyline fill="none" stroke="#b44829" stroke-width="4" points="'+' '.join(points)+'"/>'
+  return body+text(40,538,'月雨量以平均日量乘該月平均天數估算，2 月按 28.24 日。'),600,'2001–2025 年格網平均，非測站觀測或 30 年標準常年值。'
+ if kind=='pyramid':
+  assert 2<=len(rows)<=26 and len({a for a,b,c in rows})==len(rows)
+  peak=max(num(x) for _,b,c in rows for x in [b,c]);assert peak>0
+  body=text(250,90,'男（人）',19,'middle')+text(750,90,'女（人）',19,'middle')
+  for i,(a,b,c) in enumerate(rows[::-1]):
+   assert a and len(a)<=10
+   y=116+36*i;body+=text(500,y+17,a,16,'middle')
+   for j,v in enumerate([num(b),num(c)]):
+    assert v>=0 and v.is_integer()
+    w=v/peak*322;x=568 if j else 432-w;fill=['#1b797c','#e79b50'][j]
+    body+=f'<rect x="{x}" y="{y}" width="{w}" height="23" fill="{fill}"/>'+text(902 if j else 98,y+17,fmt(v),14,'start' if j else 'end')
+  return body,175+36*len(rows),'共同尺度，兩側由中心零起算。請確認原表年齡由小到大且組距一致。'
+ # Azimuthal equidistant on a sphere, centred on one public USGS epicentre
+ assert len({r[0] for r in rows})==len(rows)
+ center=next(r for r in rows if r[0]==opts['center'])
+ lon,lat=map(math.radians,map(float,center[3:5]));rad=int(opts['km'])
+ body='';hits=[]
+ for r in rows:
+  l,p=map(math.radians,map(float,r[3:5]));dl=l-lon
+  bearing=math.atan2(math.sin(dl)*math.cos(p),math.cos(lat)*math.sin(p)-math.sin(lat)*math.cos(p)*math.cos(dl))
+  d=12742*math.asin(math.sqrt(min(1,math.sin((p-lat)/2)**2+math.cos(lat)*math.cos(p)*math.sin(dl/2)**2)))
+  if r[0]==center[0] or d>rad:continue
+  hits.append(r[0]);x=292+205*d/rad*math.sin(bearing);y=320-205*d/rad*math.cos(bearing)
+  body+=f'<circle cx="{x}" cy="{y}" r="6" fill="#cc602b"/>'+text(570,150+35*len(hits),r[0]+'  '+fmt(d)+' km')
+ body=f'<circle cx="292" cy="320" r="205" fill="#e6f4ef" stroke="#196869"/><circle cx="292" cy="320" r="6" fill="#083c4a"/>'+body+text(286,98,'北 ↑')+text(570,115,'範圍內其他震央 '+str(len(hits))+' 個')+text(25,567,'中心 '+center[0]+' · 半徑 '+str(rad)+' km · 方位等距示意，含邊界，不計中心事件')
+ return body,634,'球面距離，地球半徑 6,371 km。按事件代碼去重。僅顯著事件 mww 子集，不能估計發生頻率。'
+def draw(mode,raw):
+ d=json.loads(raw)
+ if mode=="R3901":
+  a,=d
+  assert a['id']=='93' and a['unidade']=='Pessoas'
+  b,=a['resultados']
+  rows=sorted((i['localidade']['id'],i['localidade']['nome'],i['serie']['2022']) for i in b['series'])
+  assert len(rows)==len(set(i[0] for i in rows))==27
+  assert hashlib.sha256(json.dumps(rows).encode()).hexdigest()=='fbe01934d2fa334e498f76719887265a6a686ae6e0c18e910c0b78c59010d9fa'
+  pairs=[(n,int(v)) for k,n,v in rows if k!='53']
+  note=f"27 個聯邦單位共 {sum(int(v) for _,_,v in rows):,} 人。排名排除聯邦區。"
+  title='巴西人口前五州（人）｜2022 年普查'
+  src='IBGE · SIDRA 4714 / 93 · R3901'
+ elif mode=='C49':
+  assert len(d)==29 and all(0<int(v)<=int(t) for n,y,t,v in d)
+  pairs=[(n,100*int(v)/int(t)) for n,y,t,v in d]
+  title='臺中市高齡人口比例前五區（%）｜2025 年底'
+  src='內政部戶政司 · 77132 · C49 · 65 歲以上戶籍人口占比'
+  note='依 29 區未四捨五入的比率排序。'
+ else:
+  pairs=[(r[0],float(r[3])) for r in d]
+  title,src=('日韓年中人口（人）','SP.POP.TOTL · C03') if mode=='C03' else ('南亞三國人口密度（人／平方公里陸地）','EN.POP.DNST · C04')
+  title+='｜2022 年'
+  src='World Bank · WDI · '+src+' · CC BY 4.0'
+  note='僅比較所列國家。完整署名與授權見 CSV。'
+ pairs=sorted(pairs,key=lambda p:-p[1])[:5]
+ h=120+len(pairs)*60
+ svg=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 {h}" width="760" height="{h}" font-family="sans-serif" fill="#143748" font-size="21"><rect width="100%" height="100%" fill="white"/><text x="16" y="40" font-weight="bold" font-size="25">{title}</text>'
+ for i,(n,v) in enumerate(pairs):
+  y=70+i*60
+  value=f'{v:,.0f}' if mode in ['R3901','C03'] else f'{v:,.2f}'
+  svg+=f'<text x="16" y="{y+24}">{html.escape(n)}</text><rect x="195" y="{y}" width="{390*v/pairs[0][1]}" height="32" fill="#107766"/><text x="600" y="{y+24}">{value}</text>'
+ svg+=f'<text x="16" y="{h-15}" font-size="16">{src} · GeoTeachAI</text></svg>'
+ return json.dumps([svg,note])
+def graph(kind,raw,mode,meta,shapes):
+ label,year,unit,source=meta
+ if mode=='custom':
+  data=list(csv.reader(io.StringIO(raw.strip()),strict=True))
+  if not 3<=len(data)<=501 or any(len(r)!=2 for r in data):raise ValueError()
+  x,y=data[0]
+  if not all(0<len(v.strip())<=22 for v in (x,y)):raise ValueError()
+  pairs=[(a.strip(),float(b)) for a,b in data[1:]]
+  if not all(a and len(a)<=16 and math.isfinite(b) and abs(b)<=1e14 for a,b in pairs):raise ValueError()
+  if kind=='bar' and (len(set(a for a,b in pairs))!=len(pairs) or min(b for a,b in pairs)<0):raise ValueError()
+  title=y+' ｜ '+x
+  credit='自備資料 · '+source
+ else:
+  rows=json.loads(raw)
+  if mode=='C49':
+   if kind=='scatter':
+    x,y='戶籍總人口（人）','65 歲以上人口（人）'
+    pairs=[(r[2],int(r[3])) for r in rows]
+    title='臺中市 29 區｜2025 年底'
+   else:pairs=[(n,100*int(v)/int(t)) for n,_,t,v in rows]
+   credit='內政部戶政司 77132 · C49 · 2025 年底'
+  else:
+   pairs=[(a,float(v)) for a,_,_,v,*_ in rows]
+   title=f'{label}（{unit}）｜{year}'
+   credit=f'World Bank · WDI · {source} · CC BY 4.0 · {mode}'
+ def txt(x,y,v,size=18,anchor='start'):
+  return f'<text x="{x}" y="{y}" font-size="{size}" text-anchor="{anchor}">{html.escape(str(v))}</text>'
+ def end(height,s,note):
+  svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="920" height="{height}" viewBox="0 0 920 {height}" font-family="sans-serif" fill="#153846"><rect width="100%" height="100%" fill="white"/>'+s+txt(22,height-16,credit+' · GeoTeachAI',15)+'</svg>'
+  return json.dumps([svg,note])
+ if kind=='map':
+  values=dict(pairs)
+  if set(values)!=set(shapes) or len(values)!=29:raise ValueError()
+  s=txt(25,38,'臺中市各區 65 歲以上戶籍人口比例｜2025 年底',26)
+  colors=['#e2f4ec','#9bdcca','#4cb9ab','#167d82','#084758']
+  for i,(name,v) in enumerate(sorted(pairs,key=lambda p:-p[1])):
+   path,_=shapes[name]
+   fill=colors[sum(v>=limit for limit in [15,18,21,24])]
+   s+=f'<path d="{path}" fill="{fill}" stroke="#486b76" stroke-width=".8" fill-rule="evenodd"><title>{name} {v:.2f}%</title></path>'
+   xx,yy=30+i//8*220,675+i%8*26
+   s+=txt(xx,yy,name[3:])+txt(xx+164,yy,f'{v:.2f}%',18,'end')
+  for i,v in enumerate(['低於 15%','15 至未滿 18%','18 至未滿 21%','21 至未滿 24%','24% 以上']):
+   s+=f'<rect x="{24+176*i}" y="602" width="22" height="22" fill="{colors[i]}"/>'+txt(51+176*i,620,v,16)
+  s+=txt(25,95,'北 ↑',20)+txt(22,903,'界線｜內政部地政司 2025-10-31 村里界合併簡化 · TWD97 / TM2 121 · 教學示意',15)
+  return end(947,s,'29 區均完成配對。級距下限包含在內。界線與統計相差兩個月，僅供教學。')
+ s=txt(25,42,title,23)
+ if kind=='bar':
+  top=max(v for _,v in pairs) or 1
+  for i,(a,v) in enumerate(pairs):
+   h=68+46*i
+   s+=txt(20,h+21,a,16)+f'<rect x="285" y="{h}" width="{v/top*400}" height="28" fill="#107766"/>'+txt(705,h+21,f'{v:,.2f}'.rstrip('0').rstrip('.') if abs(v)>=.01 else f'{v:.4g}',17)
+  return end(125+46*len(pairs),s,'依資料順序比較，長條由零起算。')
+ pts=[(float(a),b) for a,b in pairs]
+ if not all(math.isfinite(a) and abs(a)<=1e14 for a,b in pts):raise ValueError()
+ if kind=='line' and any(a[0]>=b[0] for a,b in zip(pts,pts[1:])):raise ValueError()
+ def span(vals):
+  lo,hi=min(vals),max(vals)
+  return (lo,hi) if hi>lo else (lo-1,hi+1)
+ (l,r),(b,t)=map(span,zip(*pts))
+ coords=[(145+700*(u-l)/(r-l),420-310*(v-b)/(t-b)) for u,v in pts]
+ s+=txt(25,81,y,17)+txt(480,492,x,18,'middle')
+ for j in range(5):
+  yy=420-j*77.5
+  s+=f'<path d="M145 {yy}H845" stroke="#d6e1e1"/>'+txt(135,yy+6,f'{b+(t-b)*j/4:.7g}',15,'end')+txt(145+175*j,448,f'{l+(r-l)*j/4:.7g}',15,'middle')
+ if kind=='line':s+='<polyline fill="none" stroke="#087469" stroke-width="3" points="'+' '.join(f'{a},{v}' for a,v in coords)+'"/>'
+ for (a,v),(u,w) in zip(coords,pts):s+=f'<circle cx="{a}" cy="{v}" r="5" fill="#107766"><title>{u}, {w}</title></circle>'
+ return end(546,s,'共 '+str(len(pts))+' 筆。座標軸依資料範圍調整，關聯不能證明因果。')
+def render(entry,raw,shapes,rows=None):
+ opts=entry['params'];k=opts['id'];kind=opts['chart']
+ title=entry['title'];src=entry['credit'];table=[]
+ if k=='R3901':return draw(k,raw)
+ if k=='custom':
+  if kind=='map':
+   world=opts['scale']=='world'
+   keys={s[0] if world else s[1] for s in shapes}
+   values={}
+   for a,b in rows[1:]:
+    a=a.strip().upper() if world else a.strip().replace('台','臺')
+    if a not in keys or a in values or a.startswith('_') or not 0<=num(b)<=100:raise ValueError()
+    values[a]=num(b)
+   title=rows[0][1]+' · 百分比（%）'
+   body,h,note=cartography(shapes,values,'quantile',False,world)
+   return json.dumps([svg(text(24,37,title,24)+body+text(22,h-16,src+' · GeoTeachAI',15),h),note+' 灰色為未提供資料。',list(values.items())])
+  if kind!='pyramid':
+   s=io.StringIO();csv.writer(s).writerows(rows)
+   return graph(kind,s.getvalue(),k,['','','',src],{})
+  assert len(rows[0])==3 and rows[0][1:]==['男','女']
+  rows=rows[1:]
+  assert all(a and all(num(x)>=0 for x in [b,c]) for a,b,c in rows)
+ elif k=='C49':
+  if kind=='bar':return draw(k,json.dumps(rows))
+  return graph(kind,json.dumps(rows),k,['','','',''],shapes)
+ if kind in ['map','symbol']:
+  if k=='C02':values={r[1]:num(r[3]) for r in rows};table=[[r[0],fmt(num(r[3]))+'%'] for r in rows]
+  else:
+   pop=population(k,rows,opts)
+   values={name:(a if opts.get('metric')=='age65' else t) if kind=='symbol' else 100*a/t for name,(t,a) in pop.items()}
+   if opts.get('county'):shapes=[s for s in shapes if s[1].startswith(opts['county'])]
+   table=[[n,fmt(v)+('%' if kind=='map' else ' 人')] for n,v in sorted(values.items(),key=lambda row:-row[1])]
+  body,h,note=cartography(shapes,values,opts.get('method','fixed'),kind=='symbol',k=='C02')
+ elif kind in ['climate','pyramid','radius']:body,h,note=special(kind,rows,opts)
+ elif kind=='points':
+  body='';h=720
+  for _,_,_,rings in shapes:
+   path=''.join('M'+' '.join('%g,%g'%(500+x*.000026,335+y*.000026) for x,y in ring)+'Z' for ring in rings)
+   body+=f'<path d="{path}" fill="#dae8de" fill-rule="evenodd"/>'
+  for r in rows:
+   lon,lat=math.radians(float(r[3])),math.radians(float(r[4]))
+   theta=math.asin(math.sqrt(3)/2*math.sin(lat))
+   a,b,c,d=1.340264,-.081106,.000893,.003796
+   x=6371007*lon*2*math.sqrt(3)/3*math.cos(theta)/(a+3*b*theta**2+7*c*theta**6+9*d*theta**8)
+   y=6371007*(a*theta+b*theta**3+c*theta**7+d*theta**9)
+   body+=f'<circle cx="{500+x*.000026}" cy="{335-y*.000026}" r="6" fill="#c54b1e" stroke="white"><title>{html.escape(r[0])}</title></circle>'
+   table.append([r[0],r[1][:10]+' UTC · '+r[6]+' mww'])
+  note='每點一個顯著事件的震央，定位為概略位置，不代表所有地震或受災範圍。'
+  body+=text(30,632,'每點一個震央 · 近一個月顯著事件 mww 子集 · Natural Earth · Equal Earth 概覽')
+ else:return graph(kind,json.dumps(rows),k,entry['meta'],{})
+ return json.dumps([svg(text(24,37,title,24)+body+text(22,h-16,src+' · GeoTeachAI',15),h),note,table])

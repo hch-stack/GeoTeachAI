@@ -4,8 +4,10 @@
   "start": "start.txt",
   "card": "cards/{id}.txt",
   "snapshots": [
+    "samples/C02.csv",
     "samples/C03.csv",
     "samples/C04.csv",
+    "samples/C08.csv",
     "samples/C101.csv",
     "samples/C107.csv",
     "samples/C108.csv",
@@ -22,6 +24,8 @@
     "samples/C34.csv",
     "samples/C35.csv",
     "samples/C39.csv",
+    "samples/C41.csv",
+    "samples/C42.csv",
     "samples/C49.csv",
     "samples/C53.csv",
     "samples/C70.csv",
@@ -32,68 +36,161 @@
     "samples/C83.csv",
     "samples/C91.csv",
     "samples/C95.csv",
+    "samples/CL01.csv",
+    "samples/CL02.csv",
+    "samples/CL03.csv",
+    "samples/CL04.csv",
+    "samples/CL05.csv",
+    "samples/CL06.csv",
+    "samples/CL07.csv",
+    "samples/CL08.csv",
+    "samples/CL09.csv",
+    "samples/CL10.csv",
+    "samples/CL11.csv",
+    "samples/CL12.csv",
+    "samples/CL13.csv",
+    "samples/CL14.csv",
+    "samples/CL15.csv",
+    "samples/CL16.csv",
+    "samples/CL17.csv",
+    "samples/CL18.csv",
+    "samples/CL19.csv",
+    "samples/CL20.csv",
+    "samples/CL21.csv",
+    "samples/CL22.csv",
+    "samples/CL23.csv",
+    "samples/CL24.csv",
+    "samples/CL25.csv",
+    "samples/CL26.csv",
+    "samples/CL27.csv",
+    "samples/CL28.csv",
+    "samples/CL29.csv",
+    "samples/CL30.csv",
+    "samples/CL31.csv",
+    "samples/CL32.csv",
+    "samples/CL33.csv",
+    "samples/CL34.csv",
+    "samples/CL35.csv",
+    "samples/CL36.csv",
+    "samples/CL37.csv",
+    "samples/CL38.csv",
+    "samples/CL39.csv",
+    "samples/CL40.csv",
+    "samples/CL41.csv",
+    "samples/CL42.csv",
+    "samples/CL43.csv",
+    "samples/CL44.csv",
+    "samples/CL45.csv",
+    "samples/CL46.csv",
+    "samples/CL47.csv",
+    "samples/CL48.csv",
+    "samples/CL49.csv",
+    "samples/CL50.csv",
+    "samples/CL51.csv",
+    "samples/CL52.csv",
+    "samples/CL53.csv",
+    "samples/CL54.csv",
+    "samples/CL55.csv",
+    "samples/CL56.csv",
     "samples/D104.csv",
-    "samples/D116.csv"
+    "samples/D116.csv",
+    "samples/EQ01.csv"
   ],
-  "scope": "索引只含來源線索。另有三份固定 CSV。主題為粗分，找不到可搜尋 catalog.csv。",
+  "scope": "1409 筆來源線索，91 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。",
   "usage": "參考 README.md，確認地區、年份、單位、版本、授權後再從原站取值。無法核實就停止。",
   "topics": [
     {
       "topic": "臺灣地方",
       "count": 156,
-      "file": "sources/taiwan.json"
+      "file": "sources/taiwan.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/taiwan.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-taiwan.json",
+      "browse_count": 203
     },
     {
       "topic": "氣候與大氣",
       "count": 105,
-      "file": "sources/climate.json"
+      "file": "sources/climate.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/climate.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-climate.json",
+      "browse_count": 169
     },
     {
       "topic": "地形、地質與災害",
       "count": 125,
-      "file": "sources/land.json"
+      "file": "sources/land.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/land.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-land.json",
+      "browse_count": 132
     },
     {
       "topic": "海洋與水文",
       "count": 54,
-      "file": "sources/water.json"
+      "file": "sources/water.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/water.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-water.json",
+      "browse_count": 67
     },
     {
       "topic": "生物與環境",
       "count": 120,
-      "file": "sources/ecology.json"
+      "file": "sources/ecology.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/ecology.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-ecology.json",
+      "browse_count": 122
     },
     {
       "topic": "人口與聚落",
       "count": 141,
-      "file": "sources/people.json"
+      "file": "sources/people.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/people.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-people.json",
+      "browse_count": 162
     },
     {
       "topic": "農業與能源",
       "count": 75,
-      "file": "sources/livelihood.json"
+      "file": "sources/livelihood.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/livelihood.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-livelihood.json",
+      "browse_count": 121
     },
     {
       "topic": "產業與經貿",
       "count": 124,
-      "file": "sources/economy.json"
+      "file": "sources/economy.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/economy.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-economy.json",
+      "browse_count": 138
     },
     {
       "topic": "文化、歷史與社會",
       "count": 38,
-      "file": "sources/culture.json"
+      "file": "sources/culture.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/culture.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-culture.json",
+      "browse_count": 48
     },
     {
       "topic": "地圖與空間資料",
       "count": 12,
-      "file": "sources/maps.json"
+      "file": "sources/maps.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/maps.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-maps.json",
+      "browse_count": 97
     },
     {
       "topic": "其他地理主題",
       "count": 459,
-      "file": "sources/other.json"
+      "file": "sources/other.json",
+      "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/other.html",
+      "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-other.json",
+      "browse_count": 150
     }
   ],
   "routes": "routes.json",
-  "pages": "data/{id}.html"
+  "pages": "data/{id}.html",
+  "guide": "https://hch-stack.github.io/GeoTeachAI/api/guide.json",
+  "all_charts": "https://hch-stack.github.io/GeoTeachAI/api/charts.json",
+  "chart_count": 281
 }

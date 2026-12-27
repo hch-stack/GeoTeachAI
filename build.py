@@ -13,61 +13,176 @@ for t in idx['topics']:
 catalog=list(csv.reader(open('catalog.csv',encoding='utf-8-sig')))[1:]
 assert len(D)==len(catalog)==len(set(x[0] for x in catalog))
 for k,title,topic,url in catalog:assert D[k]['title']==title and D[k]['links'][0]==url
-intro=f"GeoTeachAI｜index.json｜{len(idx['topics'])} 類，{len(D)} 筆來源線索。索引筆數不可作為觀測值。\n"
-lines=[intro,base+'index.json',base+'catalog.csv','每筆獨立網址為 '+base+'cards/編號.txt','先核對原站、地區、時間、單位及授權。無法查證時說明限制。未執行 Python 不可聲稱已製圖。']
-samples={}
-meta={}
-for p in sorted(P('samples').glob('*.csv')):
- rows=list(csv.reader(p.open(encoding='utf-8-sig')))[1:]
- assert all(r[r.index(p.stem)]==p.stem and D[p.stem]['links'][0] in r for r in rows)
- k=p.stem
- unit={'C03':'人','C49':'%'}.get(k,rows[0][4])
- year=rows[0][1 if k=='C49' else 2]
- meta[k]=[year,unit,D[k]['links'][0].split('/')[-1]]
- samples[p.stem]=[r[:4] for r in rows]
- assert len(set(r[0] for r in rows))==len(rows)
- assert len(rows)==dict(C49=29,C03=2).get(p.stem,3)
-assert all(0<int(r[3])<=int(r[2]) and r[1]=='2025' for r in samples['C49'])
-extras={'R3901':'IBGE 4714，變數 93，2022 年常住人口（人）。確認 26 州與聯邦區各一次。若無法讀取，下載官方 JSON 後用工具開啟。','C49':'同區同月底 65 歲以上人口合計 ÷ 同區總人口 × 100%。不可平均村里比率。'}
-for k in samples:extras[k]=extras.get(k,'')+'固定教學快照（含授權與署名，不代表最新） '+base+'samples/'+k+'.csv'
-P('cards').mkdir(exist_ok=True)
-for k,i in D.items():
- s='\n'.join([k+' '+i['title'],*i['links'],extras.get(k,''),'連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。'])
- P('cards/'+k+'.txt').write_text(s+'\n')
- if k in ['C03','C04','C49','R3901','N36C','N36D','N36F','M-08']:lines.append(s)
-P('start.txt').write_text('\n\n'.join(lines)+'\n')
-for k,i in D.items():i['note']=extras.get(k,'')
-import html
-assert set(json.loads(P('districts.json').read_text()))=={r[0] for r in samples['C49']}
-meta['R3901']=['2022','人','IBGE 4714/93']
+from html import escape as esc
+from urllib.parse import urlencode
+import chart
 site='https://hch-stack.github.io/GeoTeachAI/'
-idx.update(snapshots=['samples/'+k+'.csv' for k in samples],routes='routes.json',pages='data/{id}.html')
+def dump(path,obj):P(path).write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')))
+def link(url,name):return '<a href="'+esc(url)+'">'+esc(name)+'</a>'
+charts={'map':'分級設色圖','symbol':'比例符號圖','climate':'氣候圖','radius':'範圍計數','points':'點位分布圖','bar':'長條圖','line':'折線圖','scatter':'散布圖','pyramid':'人口金字塔'}
+S={};R=[];routes={};tags={}
+for t in idx['topics']:
+ for d in json.loads(P(t['file']).read_text()):tags[d['id']]=P(t['file']).stem
+for i in D.values():
+ k=i['id'];i.update(topic=tags[k],url=site+'data/'+k+'.html',access='source')
+for p in sorted(P('samples').glob('*.csv')):
+ k=p.stem
+ h,*rows=csv.reader(p.open(encoding='utf-8-sig'))
+ assert all(len(r)==len(h) and r[-7]==k and r[-3].split()[0] in D[k]['links'] and r[-2] and r[-1] for r in rows)
+ S[k]=[r[:-7] for r in rows]
+ D[k].update(access='csv',csv=site+str(p),period=rows[0][-6],unit=rows[0][-5],limit=rows[0][-4],terms=rows[0][-2],fields=h[:-7],count=len(rows))
+ dump('api/'+k+'.json',S[k])
+D['R3901'].update(access='live',period='2022',unit='人',limit='IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。')
+assert len(S)==91
+counties=json.loads(P('geo/county.json').read_text())
+assert len({r[0] for r in S['C08']})==len(S['C08'])==368
+assert {r[0] for r in S['C08']}=={r[1] for r in json.loads(P('geo/town.json').read_text())}
+assert {tuple(i) for i in S['C49']}=={tuple(i) for i in S['C08'] if i[0].startswith('臺中市')}
+assert {r[0][:3] for r in S['C08']}=={r[1] for r in counties}
+assert sum(int(r[2]) for r in S['C08'])==23299132
+def add(k,year,typ,title,credit,geo='',meta=None,**settings):
+ params=dict(id=k,year=str(year),chart=typ,**settings)
+ url=site+'?'+urlencode(params)
+ record=dict(params=params,title=title,credit=credit,url=url,geo=geo,meta=meta)
+ R.append(record)
+ routes.setdefault(k,{}).setdefault(typ,url)
+for k,rows in S.items():
+ d=D[k]
+ if k in ['C08','C41','C42']:
+  for y in sorted({r[1] for r in rows}):
+   for level,county in [('county','')]+([('town','')]+[('town',r[1]) for r in counties] if k=='C08' else []):
+    region=county or ('臺灣 22 縣市' if level=='county' else '臺灣 368 鄉鎮市區')
+    settings={'scale':level}
+    if county:settings['county']=county
+    src='內政部戶政司 '+k+' · '+y+' 年底戶籍人口 · 界線年份與統計時間不同，僅供比較'
+    for m,n in [('fixed','固定級距'),('quantile','分位數')]:
+     add(k,y,'map',f'{region}｜{y} 年底高齡人口比例（%）· {n}',src,level,method=m,**settings)
+    for a,n in [('total','總人口'),('age65','65 歲以上人口')]:
+     add(k,y,'symbol',f'{region}｜{y} 年底{n}（人）',src,level,metric=a,**settings)
+ elif k=='C02':
+  for m,n in [('fixed','固定級距'),('quantile','分位數')]:
+   add(k,2022,'map','世界各經濟體｜2022 年 65 歲以上人口比例（%）· '+n,'World Bank WDI · SP.POP.65UP.TO.ZS · CC BY 4.0 · C02','world',method=m)
+ elif k.startswith('CL'):
+  for place in dict.fromkeys(r[0] for r in rows):
+   add(k,'2001-2025','climate',place+'｜2001–2025 年格網氣候圖','NASA POWER · MERRA-2 · CC BY 4.0 · '+k,place=place)
+ elif k=='EQ01':
+  add(k,2026,'points','全球顯著地震｜2026-12-26 UTC 近一個月摘錄','USGS · significant_month · EQ01','world')
+  for row in rows:
+   for dist in ['500','2000','5000']:
+    add(k,2026,'radius','震央附近的顯著事件｜2026-12-26 快照 · '+row[0]+' · '+dist+' km','USGS · EQ01 · 近一個月顯著事件 mww 子集',center=row[0],km=dist)
+ elif k=='C49':
+  for typ,label in [('map','高齡人口比例'),('bar','高齡人口比例前五區'),('scatter','總人口與高齡人數')]:
+   add(k,2025,typ,'臺中市｜2025 年底'+label,'內政部戶政司 · 77132 · C49','districts' if typ=='map' else '')
+ else:
+  year=rows[0][2];assert all(r[2]==year for r in rows)
+  add(k,year,'bar',d['title']+' · '+year,'World Bank WDI · '+k,meta=[d['title'],year,d['unit'],d['links'][0].split('/')[-1]])
+add('R3901',2022,'bar','巴西｜2022 普查人口前五州','IBGE · 4714 · 93 · R3901')
+assert len(set(r['url'] for r in R))==len(R)
+for k in routes:
+ entries=[r for r in R if r['params']['id']==k]
+ D[k]['charts']=site+'api/'+k+'-links.json';dump('api/'+k+'-links.json',entries)
+dump('routes.json',routes);dump('api/charts.json',R);dump('api/cards.json',D)
+P('api/guide.json').write_text(json.dumps(dict(start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
+groups={P(t['file']).stem:t['topic'] for t in idx['topics']}
+def group(k):
+ if k.startswith('CL') and k in S:return 'climate'
+ if k in ['C08','C41','C42','C49']:return 'taiwan'
+ if tags[k]=='other':
+  prefix=re.split('[0-9]',k)[0]
+  for group_id,series in {'taiwan':['G-LT','G-NT','G-TN','G-TW','T'],'livelihood':['G-CR','G-QC'],'climate':['G-NC'],'maps':['PH','G-HM','G-A','G-L','G-CT','G-SAT'],'land':['G-B','G-EQ','G-K','G-SG'],'water':['G-D','G-OC'],'people':['G-SI','G-WB'],'culture':['G-WD','G-WG','G-J']}.items():
+   if prefix in series:return group_id
+  for gid,pat in [('climate','颶風|雨量|颱風|氣溫|高溫|氣候|溫差|降雨'),('water','流量|流域|海平面|海峽|湖泊|海岸|水庫'),('land','土石流|地震|震央|火山|板塊'),('people','人口|扶養|死亡率|出生率|都市化|難民|普查'),('economy','貨運|航空|觀光|旅遊|匯率|美元|貿易|工業|所得|通膨|消費者物價'),('livelihood','穀物|肥料|發電|作物|能源|用電|農業|電力'),('ecology','植被|植物|動物|空氣品質|森林'),('maps','經緯|底圖|投影|位置|製圖'),('culture','歷史|宗教|文化|經卷|憲章|中世紀|戰爭|戰鬥')]:
+   if re.search(pat,D[k]['title']):return gid
+ return tags[k]
+for k,d in D.items():d['browse']=group(k)
+dump('api/cards.json',D)
+for t in idx['topics']:
+ key=P(t['file']).stem;t['browse_page']=site+'topics/'+key+'.html'
+ t['browse_list']=site+'api/topic-'+key+'.json'
+ items=[d for k,d in D.items() if group(k)==key];t['browse_count']=len(items)
+ dump('api/topic-'+key+'.json',items)
+idx.update(scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))
 P('index.json').write_text(json.dumps(idx,ensure_ascii=False,indent=2)+'\n')
-routes={k:{typ:site+'?id='+k+'&year='+v[0]+'&chart='+typ for typ in (['map','bar','scatter'] if k=='C49' else ['bar'])} for k,v in meta.items()}
-P('routes.json').write_text(json.dumps(routes,indent=2)+'\n')
-P('data').mkdir(exist_ok=True)
-esc=html.escape
-def page(name,content):
- return f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(name)}｜GeoTeachAI</title><style>body{{max-width:760px;margin:5% auto;padding:16px;font:18px/1.7 system-ui;overflow-wrap:anywhere;color:#143941}}a{{color:#006854}}li{{margin-bottom:12px}}pre{{white-space:pre-wrap}}</style><h1>{esc(name)}</h1>'+content+'</html>'
-directory=[]
+# Render a lightweight world preview from the same joined observations
+world=json.loads(P('geo/world.json').read_text())
+values={r[1]:float(r[3]) for r in S['C02']}
+assert len(values)==217 and set(values)-{f[0] for f in world}=={'XKX','GIB','CHI'}
+preview=chart.cartography(world,values,'fixed',world=True)[0].split('<rect')[0]
+P('world.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 75 970 515">'+preview+'</svg>')
+logo='<svg viewBox="0 0 40 40" aria-hidden="true"><circle fill="#08665e" cx="20" cy="20" r="19"/><g fill="none" stroke="#f1f8f1" stroke-width="1.5"><ellipse cx="20" cy="20" rx="9" ry="17"/><path d="M2 20h36M6 10q14 6 28 0M6 30q14-6 28 0"/></g><circle cx="30" cy="10" r="5" fill="#f7b55c"/></svg>'
+urls=[]
+def page(path,title,body,desc='查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。'):
+ depth='../' if '/' in path else ''
+ urls.append(site+('' if path=='index.html' else path))
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="{depth}?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI/issues/new">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
+def badge(k):
+ return {'csv':'可下載 · 可畫圖','live':'連線畫圖','source':'來源連結'}[D[k]['access']]
+def listing(keys,prefix=''):
+ out=[]
+ for k in keys:
+  i=D[k];text=i['title'];key=group(k)
+  if k.startswith('CL') and k in S:text+=' · '+'、'.join(dict.fromkeys(r[0] for r in S[k]))
+  if k in ['C08','C41','C42']:text='臺灣｜'+text+' · '+i['period']
+  if k=='C02':text='世界各經濟體｜65 歲以上人口占比（高齡人口）'
+  if k=='C08':text='臺灣 22 縣市及 368 鄉鎮市區｜2025 年底總人口與高齡人口'
+  out.append(f'<li data-topic="{key}" data-keywords="{esc(groups[key])} {esc(i.get("period",""))} {"臺灣 高齡人口 人口老化 鄉鎮市區" if k=="C08" else "世界 各國 人口老化 高齡人口" if k=="C02" else "臺中市 老化 高齡" if k=="C49" else ""}" data-kind="{i["access"]}"><small>{k}</small>'+link(prefix+'data/'+k+'.html',text)+f'<span class="tag {"soft" if k not in routes else ""}">{badge(k)}</span></li>')
+ return '<ul class="listing">'+''.join(out)+'</ul>'
+tiles=''
+for j,(slug,title) in enumerate(groups.items(),1):
+ keys=[k for k in D if group(k)==slug];cnt=sum(k in routes for k in keys)
+ tiles+=f'<a class="card topic" href="topics/{slug}.html"><strong>{j:02}</strong><div><b>{title}</b><small>{len(keys)} 張 · {cnt} 張可畫圖</small></div>↗</a>'
+ page('topics/'+slug+'.html',title,'<a class="trail" href="../directory.html">全部主題</a><h1>'+title+f'</h1><p>{len(keys)} 張資料卡 · {cnt} 張可畫圖</p>'+listing(sorted(keys,key=lambda k:k not in routes),'../'))
+def options(values):
+ return ''.join(f'<option value="{k}">{v}</option>' for k,v in values.items())
+filters='<div class="filters"><label>地名、主題或編號<input id="search" type="search" placeholder="例如 高齡、氣候或 C49"></label><label>主題<select id="topic"><option value="">全部主題</option>'+options(groups)+'</select></label><label>用途<select id="kind"><option value="">全部用途</option>'+options({'chart':'可以畫圖','csv':'有 CSV','source':'僅來源','live':'連線取值'})+'</select></label></div><output id="count" aria-live="polite"></output>'
+page('directory.html','地理資料總目錄','<h1>找地理資料</h1><p>共有 1,409 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p>91 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 for k,i in D.items():
- name=k+' '+i['title']
- directory.append(f'<li><a href="data/{k}.html">{esc(name)}</a></li>')
- body='<a href="../">地理教學 AI</a> · <a href="../directory.html">全部主題</a> · <a href="../cards/'+k+'.txt">複製純文字</a>'
- if k in samples:
-  body+=f'<p><a href="../samples/{k}.csv">下載 {meta[k][0]} 年 CSV，含署名、授權與限制</a></p>'
-  body+='<pre>'+esc(('行政區 年底 總人口 65歲以上人口（人）' if k=='C49' else '地區 代碼 年份 數值（'+meta[k][1]+'）')+'\n'+'\n'.join(' '.join(r) for r in samples[k]))+'</pre>'
- for typ,url in routes.get(k,{}).items():
-  body+='<p><a href="../?'+esc(url.split('?')[1])+'">用 Python 畫'+dict(map='行政區圖',bar='長條圖',scatter='散布圖')[typ]+'</a></p>'
- body+='<p>'+esc(i['note'])+'</p><h2>資料來源與相關連結</h2><ol>'+''.join('<li><a href="'+esc(u)+'">'+esc(u)+'</a></li>' for u in i['links'])+'</ol><p>請核對來源機關、日期、地區、單位和使用條款。連結可能是說明頁或查詢範例，缺值不得當成零。</p>'
- P('data/'+k+'.html').write_text(page(name,body))
-P('directory.html').write_text(page('地理資料目錄',intro+'<ol>'+''.join(directory)+'</ol>'))
-P('ai.html').write_text(page('GeoTeachAI · AI 資料入口',intro+'<p><a href="index.json">完整索引</a> · <a href="directory.html">所有資料卡</a> · <a href="routes.json">可製圖網址</a></p>先核對資料卡和原站。不能執行 Python 時請原樣提供對應網址，請老師點開後在瀏覽器執行。<ul>'+''.join(f'<li><a href="data/{k}.html">{k} {esc(D[k]["title"])}</a> · {esc(D[k]["links"][0])}</li>' for k in dict.fromkeys(['C49','R3901','N36C','N36D','N36F','M-08',*meta]))+'</ul>'))
-page_ai=P('ai.html')
-page_ai.write_text(page_ai.read_text().replace('</html>','<h2>可直接交給教師的 Python 製圖連結</h2><ol>'+''.join(f'<li>{k} {esc(D[k]["title"])} {typ} <a href="{esc(u)}">{esc(u)}</a></li>' for k,types in routes.items() for typ,u in types.items())+'</ol></html>'))
-P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+site+x+'</loc></url>' for x in ['','ai.html','directory.html']+['data/'+k+'.html' for k in D])+'</urlset>')
-P('.nojekyll').touch()
-template=P('tool.template').read_text()
-for key,obj in [('CARDS',D),('SAMPLES',samples),('META',meta),('DISTRICTS',json.loads(P('districts.json').read_text()))]:
- template=template.replace('@@'+key+'@@',json.dumps(obj,ensure_ascii=False,separators=(',',':')).replace('<',r'\u003c'))
-for name in ['GeoTeachAI.html','index.html']:P(name).write_text(template)
+ links=[r for r in R if r['params']['id']==k]
+ title=i['title'];desc=title+' · '+badge(k)
+ body=f'<article class="narrow"><a class="trail" href="../topics/{group(k)}.html">← {groups[group(k)]}　/　{k}</a><h1>{esc(title)}</h1><span class="tag">{badge(k)}</span>　{esc(i.get("period","請至原站核對日期及範圍"))}'
+ msg=[k+' '+title,*i['links']]
+ if k in S:
+  msg.extend([i['period']+' · '+i['unit'],i['csv'],i['limit']])
+  if len(S[k])<=30:msg.append('\n'.join(' | '.join(r) for r in [i['fields'],*S[k]]))
+ if k in ['C49','C08','C41','C42']:msg.append('高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。')
+ if links:
+  body+='<section class="panel"><h2>用瀏覽器畫圖</h2>'
+  if k=='C08':body+='<p>'+link(links[4]['url'],'全臺 368 鄉鎮市區 · 固定級距')+'　也可開圖後再選縣市。</p>'
+  msg.append('若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。')
+  for j,r in enumerate(links):
+   if j==4:body+='<details><summary>更多地區與設定</summary>'
+   name=r['title']+' · '+charts[r['params']['chart']]
+   body+='<p>'+link(r['url'],name)+'</p>'
+   if j<4 or (k=='C08' and r['params'].get('method')=='fixed'):msg.append(name+' '+r['url'])
+  if len(links)>4:body+='</details>';msg.append(i['charts'])
+  if k in S:body+=f'<a class="btn" href="../samples/{k}.csv" download>下載 CSV · {len(S[k])} 筆</a>'
+  body+='</section>'
+ msg.append('請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。')
+ P('cards/'+k+'.txt').write_text('\n'.join(msg)+'\n')
+ body+='<section class="panel"><h2>來源與使用方式</h2><p>'+esc(i.get('limit','請開啟原站確認資料定義及可否下載或轉載。'))+'</p><ol>'+''.join('<li>'+link(u,u)+'</li>' for u in i['links'])+'</ol>'
+ if k in S:body+='<p>'+esc(i['terms'])+'</p><small>'+esc(rows_credit:=list(csv.reader(open('samples/'+k+'.csv',encoding='utf-8-sig')))[1][-1])+'</small>'
+ body+='<p><button data-copy="msg">複製給 AI</button>　'+link('../cards/'+k+'.txt','純文字')+'</p><details><summary>查看要貼給 AI 的內容</summary><pre id="msg">'+esc('\n'.join(msg))+'</pre></details></section>'
+ if k in S:
+  body+='<h2>資料內容 · '+esc(i['unit'])+'</h2><div class="table"><table><thead><tr>'+''.join('<th>'+esc(v)+'</th>' for v in i['fields'])+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+esc(v)+'</td>' for v in row)+'</tr>' for row in S[k])+'</tbody></table></div>'
+ page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
+home=P('home.part').read_text()
+for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
+page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
+msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 91 份 CSV · 1 組連線取值。','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，不能推測年份、數值或宣稱已執行。']
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+msg[0]+'其中 91 張有 CSV，另有巴西官方連線。以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body+='<h2>第一層 · 選主題</h2><p>'+link('index.json','index.json')+'　'+link('api/guide.json','取用規則')+'　'+link('api/cards.json','完整資料卡')+'　'+link('catalog.csv','CSV 目錄')+'</p><ul>'
+for t in idx['topics']:body+='<li>'+link(t['browse_list'],t['topic']+' · '+str(t['browse_count']))+'　'+link(t['browse_page'],'網頁版')+'</li>'
+body+='</ul><h2>第二層 · 查原始來源與限制</h2><p>卡片內 access 為 source 時請回原站，csv 可取固定快照，live 須連網。無法取值請說明。</p>'
+for k in ['C02','C08','C49','R3901','N36C','N36D','N36F','M-08']:
+ d=D[k];body+='<p>'+link(d['url'],k+' '+d['title'])+'<br>'+link(d['links'][0],d['links'][0])+'</p>'
+ msg.append(k+' '+d['title']+' '+d['links'][0]+' '+d['url'])
+body+='<h2>第三層 · 選製圖連結</h2><p>'+link('api/charts.json','全部 '+str(len(R))+' 組選項與完整網址')+'　'+link('routes.json','常用預設')+'</p><p>確認卡號、年份、尺度、指標、圖種與分級法。沒有完全相符的組合請追問。程式在教師開啟連結後於瀏覽器執行。</p>'
+for k in ['C02','C08','C49','R3901','CL01','EQ01']:
+ for r in [r for r in R if r['params']['id']==k][:5]:
+  body+='<p>'+esc(k+' '+r['title'])+'<br>'+link(r['url'],r['url'])+'</p>';msg.append(r['title']+' '+r['url'])
+page('ai.html','AI 與程式入口',body+'</div>')
+P('start.txt').write_text('\n'.join(msg)+'\n')
+P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
+P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
+print(len(urls),'pages',len(R),'routes')

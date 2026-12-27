@@ -1,4 +1,12 @@
 C17 南亞｜出生時平均餘命
 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C17.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2022 年｜尼泊爾、印度、斯里蘭卡 · 歲
+https://hch-stack.github.io/GeoTeachAI/samples/C17.csv
+只比較所列三地，不代表整個區域。SP.DYN.LE00.IN。排除無代碼、彙總及缺值，各表比較須取交集。
+地區 | 代碼 | 年份 | 數值 | 單位
+尼泊爾 | NPL | 2022 | 70.087 | 歲
+印度 | IND | 2022 | 71.698 | 歲
+斯里蘭卡 | LKA | 2022 | 77.3 | 歲
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+南亞｜出生時平均餘命 · 2022 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C17&year=2022&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

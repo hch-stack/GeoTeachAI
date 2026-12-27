@@ -1,4 +1,12 @@
 C82 北美洲｜農業用地占土地面積
 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
-固定教學快照（含授權與署名，不代表最新） https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/samples/C82.csv
-連結為查詢線索，含說明或條款。查核原件的日期、單位和適用範圍，缺值不可補零。
+2024 年｜加拿大、美國、墨西哥 · %
+https://hch-stack.github.io/GeoTeachAI/samples/C82.csv
+只比較所列三地，不代表整個區域。包括永久牧草地，不能當作可耕地占比
+地區 | 代碼 | 年份 | 數值 | 單位
+加拿大 | CAN | 2024 | 6.46238920431918 | %
+美國 | USA | 2024 | 46.0829796817026 | %
+墨西哥 | MEX | 2024 | 50.633799377556 | %
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+北美洲｜農業用地占土地面積 · 2024 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C82&year=2024&chart=bar
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
