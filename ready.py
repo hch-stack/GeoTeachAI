@@ -1,4 +1,5 @@
 """Publish data-only JSON, with one boundary copy per scale per card."""
+import inquiry36
 import json
 from pathlib import Path
 from hashlib import sha256
@@ -68,6 +69,7 @@ def publish(cards,routes,groups,site,dump):
             if r['params']['id']!=k:continue
             method=METHODS[r['params']['chart']]
             info=maps[r['url']] if r['geo'] else {}
+            # Units depend on the selected route, even for the same source table.
             choices.append(dict(**r,number=len(choices)+1,analysis=method,**info))
         assert choices
         if d['access']=='live':
@@ -80,6 +82,8 @@ def publish(cards,routes,groups,site,dump):
             meta.pop('routes')
             meta['csv_sha256']=meta.pop('sha256')
         rows=meta.pop('rows')
+        for choice in choices:
+            choice["units"]=inquiry36.units(meta,choice)
         scales=sorted({r['geo'] for r in choices if r['geo']})
         url=site+str(folder/(k+'.json'))
         meta.update(packet=url,guide=guide,python=site+'geoteach.py',
@@ -105,7 +109,7 @@ def publish(cards,routes,groups,site,dump):
                   '農業 max_ha、max_kg 是各表最高地區和原值，plot_ha 畫公頃、plot_kg 畫公斤。未列不可當零，稻穀非糙米，報表間可能有尾差。'
                   '其他主題按 topics 查找，計算優先取小檔 table，只有需要底圖才取完整 packet。'
                   '僅有快照不得冒稱查過原站。未來年份不能標為實測。')
-    dump('api/ready.json',dict(guide=instructions+guide,access=site+'direct/access.txt',pages=site+'direct/pages.json',wgs=site+'direct/wgs.json',direct=site+'direct/start.txt',records=site+'direct/index.json',spatial={k:site+'spatial/'+k for k in ('guide35.txt','points35.txt','points35.json','areas35.json','compare.txt','month32.json','explore.txt','zones.json','areas31.json','match31.json','weather31.txt')},python=site+'geoteach.py',usage='僅需 Python 3.9+ 標準函式庫。先審閱程式。python geoteach.py C49 1 產生 SVG。資料包可獨立用自己的 Python 分析。',topics=links,
+    dump('api/ready.json',dict(guide=instructions+guide,access=site+'direct/access.txt',pages=site+'direct/pages.json',wgs=site+'direct/wgs.json',direct=site+'direct/start.txt',records=site+'direct/index.json',spatial={k:site+'spatial/'+k for k in ('inquiry36.txt','groups36.html?km=100','guide35.txt','points35.txt','points35.json','areas35.json','compare.txt','month32.json','explore.txt','zones.json','areas31.json','match31.json','weather31.txt')},python=site+'geoteach.py',usage='僅需 Python 3.9+ 標準函式庫。先審閱程式。python geoteach.py C49 1 產生 SVG。資料包可獨立用自己的 Python 分析。',topics=links,
          quick=[brief[k] for k in ['C49','C02','C08','CL01','R3901']+sorted(k for k in brief if k.startswith('FARM'))],
          crop_audit=site+'api/crop-audit.json',
          examples={k:site+'api/ready/'+k+'.json' for k in ['C49','C08','C02','FARM601T']},

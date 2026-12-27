@@ -1,4 +1,50 @@
 GeoTeachAI 地理教學 AI｜教師提問與 Python 製圖
+GeoTeachAI v36｜先用本頁逐列重算，列出選樣、分母、缺值、來源與限制。區分自行重算、本站摘要及已查原站。未實際執行 Python 請原樣附對應網址，不可說已畫圖。
+無法開下一頁就用下表。若內容截斷，請老師於「交給我的 AI」下載探究包貼上。缺值不補零。
+每日平均降水（毫米／日）乘當月平均日數（2 月 28.24 日）才是圖上估計月雨量（毫米）。溫度維持 °C。比較日均差請直接相減。
+行政區土地覆蓋｜2021 ESA WorldCover，內政部簡化界線（2025），各類格數÷有效格×100%。全市抽樣不能當精確面積，勿以中區代表全市。開啟後按「統計土地覆蓋」。
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0
+臺中市中區 原始格網逐格 有效11661 缺0 建成區11549 樹木98 裸地或稀疏植被9 草地4 永久水體1，最多99.04%
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=120.67375%2C24.13552%2C120.68607%2C24.14817&land=cover&zone=%E8%87%BA%E4%B8%AD%E5%B8%82%E4%B8%AD%E5%8D%80#land35
+臺中市西區 降解析度抽樣估計（間距 2 個原始格） 有效20298 缺0 建成區18995 樹木1150 草地67 耕地43 裸地或稀疏植被42 永久水體1，最多93.581%
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=120.64978%2C24.12878%2C120.68242%2C24.16364&land=cover&zone=%E8%87%BA%E4%B8%AD%E5%B8%82%E8%A5%BF%E5%8D%80#land35
+臺中市 降解析度抽樣估計（間距 40 個原始格） 有效17911 缺0 樹木12015 建成區2993 耕地1883 草地570 永久水體305 裸地或稀疏植被145，最多67.082%
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=120.45655%2C23.99855%2C121.45202%2C24.4415&land=cover&zone=%E8%87%BA%E4%B8%AD%E5%B8%82#land35
+南投縣 降解析度抽樣估計（間距 32 個原始格） 有效51086 缺0 樹木47704 草地1152 耕地909 建成區746 永久水體289 裸地或稀疏植被286，最多93.38%
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=120.61555%2C23.4354%2C121.34969%2C24.24588&land=cover&zone=%E5%8D%97%E6%8A%95%E7%B8%A3#land35
+自訂矩形 原始格網逐格 有效14400 缺0 樹木13530 建成區636 草地189 耕地42 裸地或稀疏植被3，最多93.958%
+https://hch-stack.github.io/GeoTeachAI/spatial/explore.html?box=120.595%2C23.595%2C120.605%2C23.605&land=cover#land35
+世界樣點｜按距離分兩組，比較中位數。排除 ZS01（水利署，河網不同）、ZS31（距離缺值）。可改門檻，等於門檻歸近組，列兩組編號。
+同點查值，非區域平均。Mapzen Terrarium z12 取整公尺，四鄰格中央差分估坡度。距最近收錄河線以局部平面近似。臺灣水利署搜尋 100 km、世界 Natural Earth 主要河線與湖心線搜尋 500 km 內，查無值為 null。土壤為 SoilGrids 表層 0–5 cm 模型。土地覆蓋為 ESA WorldCover 2021；window 為鄰近 120×120 格計數，0 缺值。圖層年代及精度有別，不能推論因果。
+完整來源及署名 https://hch-stack.github.io/GeoTeachAI/spatial/points35.json
+卡號｜樣點｜經度｜緯度｜高程 m｜坡度 °｜距河線 km｜黏土 %｜pH｜有機碳 g/kg｜土地覆蓋｜鄰近樹木格／有效格
+ZS01｜臺灣西部｜120.5｜23.5｜51｜1.1571｜0.1489｜28.8｜5.9｜26.5｜建成區｜11144/14400
+ZS03｜北海道中部｜142.3｜43.5｜361｜13.6173｜25.9662｜22.8｜5.0｜107.9｜樹木｜14400/14400
+ZS07｜四川盆地｜105.0｜30.5｜387｜10.3375｜160.9704｜29.4｜7.3｜30.9｜耕地｜9798/14400
+ZS09｜蒙古草原｜110.0｜47.0｜1086｜1.1002｜464.6748｜21.1｜7.8｜20.4｜草地｜0/14400
+ZS14｜呵叻高原｜103.0｜16.0｜207｜3.1196｜200.4637｜32.5｜5.7｜22.2｜耕地｜318/14400
+ZS16｜婆羅洲內陸｜114.0｜1.0｜1088｜21.5079｜63.5509｜38.4｜4.9｜115.5｜樹木｜14392/14400
+ZS20｜恆河平原｜83.0｜26.0｜82｜1.1806｜57.056｜29.5｜7.4｜18.6｜耕地｜1869/14400
+ZS23｜哈薩克草原｜68.0｜50.0｜385｜1.1673｜470.9929｜25.7｜7.6｜45.2｜草地｜0/14400
+ZS27｜安納托利亞高原｜33.0｜39.0｜1064｜2.7291｜460.5005｜30.1｜7.5｜20.8｜草地｜0/14400
+ZS31｜薩赫爾中段｜8.0｜15.0｜437｜1.0986｜缺值｜21.1｜7.3｜4.8｜草地｜0/14400
+ZS33｜剛果盆地｜22.0｜-1.0｜417｜7.4629｜46.5246｜31.5｜4.4｜27.3｜樹木｜14400/14400
+ZS34｜東非高地｜36.0｜0.0｜1546｜2.7037｜307.6931｜39.3｜6.6｜35.0｜耕地｜779/14400
+ZS37｜卡拉哈里｜22.0｜-23.0｜1167｜0.8152｜332.02｜12.4｜7.1｜6.3｜灌木｜0/14400
+ZS42｜芬蘭湖區｜27.0｜63.0｜128｜2.3363｜219.136｜15.7｜4.6｜308.4｜樹木｜8416/14400
+ZS44｜北德平原｜11.0｜53.0｜60｜2.4923｜18.2722｜10.7｜5.0｜74.8｜樹木｜8793/14400
+ZS50｜加拿大草原｜-106.0｜51.0｜618｜0.0｜49.0311｜27.4｜7.0｜36.0｜耕地｜0/14400
+ZS52｜北美大平原｜-100.0｜40.0｜691｜2.1894｜211.9531｜26.7｜7.0｜18.4｜耕地｜1030/14400
+ZS60｜亞馬遜東部｜-53.0｜-4.0｜173｜4.2476｜41.5251｜32.2｜4.3｜30.8｜樹木｜14400/14400
+ZS64｜彭巴草原｜-61.0｜-35.0｜71｜0.916｜193.5589｜20.3｜6.5｜30.3｜耕地｜633/14400
+ZS68｜墨累河流域｜144.0｜-35.0｜72｜1.8316｜48.8354｜23.7｜8.0｜11.8｜樹木｜148/14400
+
+以距 Natural Earth 主要河線及湖心線 ≤100 km、>100 km 分組。100 km 僅示範，非自然分界。數值用中位數，土地覆蓋用點數。非隨機樣本，不代表全球，不推因果。
+排除 {'ZS01': '河網來源不同', 'ZS31': '500 km 搜尋內無可用距離'}
+≤100 km｜8 點｜海拔 267.0 m｜坡度 3.37°｜黏土 28.45%｜pH 5.0｜覆蓋點數 {'樹木': 6, '耕地': 2}
+>100 km｜10 點｜海拔 539.0 m｜坡度 2.2629°｜黏土 26.2%｜pH 7.05｜覆蓋點數 {'耕地': 5, '草地': 3, '灌木': 1, '樹木': 1}
+兩組比較圖（預設100公里，網址 km 可改為1至499整數） https://hch-stack.github.io/GeoTeachAI/spatial/groups36.html?km=100
+格數與百分比不可混用。樣點的坡度用度、距離用公里、黏土用百分比，分組圖沿用原單位。非隨機樣點，勿推因果。
 依問題選圖層、行政區土地覆蓋與五圖層分析 https://hch-stack.github.io/GeoTeachAI/spatial/guide35.txt
 20 個高程、坡度、距河、土壤、土地覆蓋實算樣點 https://hch-stack.github.io/GeoTeachAI/spatial/points35.txt
 逐列資料、WGS84 經緯度與巴西明細下載 https://hch-stack.github.io/GeoTeachAI/direct/access.txt
@@ -147,7 +193,7 @@ FARM002C 2025 食用玉米｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM002C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 雲林縣 89512312、臺南市 12519974、嘉義縣 7062193
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM002C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM002C.json
 
 FARM002T 2025 食用玉米｜各鄉鎮市區的種植面積與收量
@@ -156,7 +202,7 @@ FARM002T 2025 食用玉米｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM002T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 雲林縣土庫鎮 19407498、雲林縣元長鄉 16743322、雲林縣虎尾鎮 13630539
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM002T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM002T.json
 
 FARM201C 2025 甘藷｜各縣市的種植面積與收量
@@ -165,7 +211,7 @@ FARM201C 2025 甘藷｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM201C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 雲林縣 117642179、彰化縣 51294516、臺南市 29372725
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM201C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM201C.json
 
 FARM201T 2025 甘藷｜各鄉鎮市區的種植面積與收量
@@ -174,7 +220,7 @@ FARM201T 2025 甘藷｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM201T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 雲林縣水林鄉 47799556、彰化縣大城鄉 23918300、雲林縣東勢鄉 17414100
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM201T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM201T.json
 
 FARM305C 2025 茶葉（茶）｜各縣市的種植面積與收量
@@ -183,7 +229,7 @@ FARM305C 2025 茶葉（茶）｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM305C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 南投縣 9149806、嘉義縣 1785310、新北市 452191
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM305C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM305C.json
 
 FARM305T 2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量
@@ -192,7 +238,7 @@ FARM305T 2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM305T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 南投縣名間鄉 5100503、南投縣竹山鎮 1657980、南投縣鹿谷鄉 1058736
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM305T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM305T.json
 
 FARM419C 2025 甘藍｜各縣市的種植面積與收量
@@ -201,7 +247,7 @@ FARM419C 2025 甘藍｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM419C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 宜蘭縣 100491521、南投縣 81106308、雲林縣 77996478
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM419C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM419C.json
 
 FARM419T 2025 甘藍｜各鄉鎮市區的種植面積與收量
@@ -210,7 +256,7 @@ FARM419T 2025 甘藍｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM419T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 宜蘭縣大同鄉 95673104、南投縣仁愛鄉 71140736、臺中市和平區 33148724
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM419T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM419T.json
 
 FARM601C 2025 香蕉｜各縣市的種植面積與收量
@@ -219,7 +265,7 @@ FARM601C 2025 香蕉｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM601C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 屏東縣 109704627、高雄市 49266624、南投縣 44056691
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM601C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM601C.json
 
 FARM601T 2025 香蕉｜各鄉鎮市區的種植面積與收量
@@ -228,7 +274,7 @@ FARM601T 2025 香蕉｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM601T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 高雄市旗山區 22235760、南投縣中寮鄉 19498688、屏東縣萬巒鄉 16008090
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM601T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM601T.json
 
 FARM602C 2025 鳳梨｜各縣市的種植面積與收量
@@ -237,7 +283,7 @@ FARM602C 2025 鳳梨｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM602C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 屏東縣 100120404、高雄市 49959247、臺南市 45606032
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM602C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM602C.json
 
 FARM602T 2025 鳳梨｜各鄉鎮市區的種植面積與收量
@@ -246,7 +292,7 @@ FARM602T 2025 鳳梨｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM602T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 南投縣名間鄉 31959236、高雄市大樹區 29763720、屏東縣萬巒鄉 25712160
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM602T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM602T.json
 
 FARM620C 2025 本地種芒果｜各縣市的種植面積與收量
@@ -255,7 +301,7 @@ FARM620C 2025 本地種芒果｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM620C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 屏東縣 6736072、臺南市 1823697、高雄市 1105803
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM620C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM620C.json
 
 FARM620T 2025 本地種芒果｜各鄉鎮市區的種植面積與收量
@@ -264,7 +310,7 @@ FARM620T 2025 本地種芒果｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM620T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 屏東縣三地門鄉 2010048、屏東縣來義鄉 1849110、屏東縣新埤鄉 893360
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM620T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM620T.json
 
 FARM621C 2025 改良種芒果｜各縣市的種植面積與收量
@@ -273,7 +319,7 @@ FARM621C 2025 改良種芒果｜各縣市的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM621C&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
 收量（公斤）前三 臺南市 42157762、屏東縣 32381385、高雄市 7345271
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM621C&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=county
-來源 https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001C
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM621C.json
 
 FARM621T 2025 改良種芒果｜各鄉鎮市區的種植面積與收量
@@ -282,7 +328,7 @@ FARM621T 2025 改良種芒果｜各鄉鎮市區的種植面積與收量
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM621T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 收量（公斤）前三 臺南市玉井區 10575175、臺南市楠西區 10496959、屏東縣枋寮鄉 9294867
 畫圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM621T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
-來源 https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp https://data.gov.tw/dataset/7302
+來源同 FARM001T
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARM621T.json
 
 FARMRICEC 2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量
@@ -330,80 +376,4 @@ C08、T36114 2025 年底，依 368 個鄉鎮市區加總，與臺中各區重疊
 嘉義市 | 261592 | 52051 | 60.0256 | 4358.01
 金門縣 | 139313 | 27428 | 151.656 | 918.61
 連江縣 | 13621 | 2334 | 28.8 | 472.95
-
-CL36 臺灣南北｜冬季格網比較 2001–2025 年格網氣候統計 攝氏度、毫米／日、度
-25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
-樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
-基隆 | 121.74 | 25.13 | 1 | 16.99 | 3.19
-基隆 | 121.74 | 25.13 | 2 | 17.77 | 3.24
-基隆 | 121.74 | 25.13 | 3 | 19.07 | 4.22
-基隆 | 121.74 | 25.13 | 4 | 21.93 | 4.21
-基隆 | 121.74 | 25.13 | 5 | 24.83 | 7.35
-基隆 | 121.74 | 25.13 | 6 | 27.04 | 8.74
-基隆 | 121.74 | 25.13 | 7 | 28.26 | 5.23
-基隆 | 121.74 | 25.13 | 8 | 28.14 | 8.47
-基隆 | 121.74 | 25.13 | 9 | 26.74 | 8.4
-基隆 | 121.74 | 25.13 | 10 | 24.12 | 3.75
-基隆 | 121.74 | 25.13 | 11 | 21.83 | 3.84
-基隆 | 121.74 | 25.13 | 12 | 18.47 | 3.24
-恆春 | 120.74 | 22.0 | 1 | 22.45 | 1.07
-恆春 | 120.74 | 22.0 | 2 | 22.96 | 1.03
-恆春 | 120.74 | 22.0 | 3 | 23.88 | 1.18
-恆春 | 120.74 | 22.0 | 4 | 25.76 | 1.68
-恆春 | 120.74 | 22.0 | 5 | 27.55 | 5.19
-恆春 | 120.74 | 22.0 | 6 | 28.57 | 8.36
-恆春 | 120.74 | 22.0 | 7 | 28.93 | 8.32
-恆春 | 120.74 | 22.0 | 8 | 28.79 | 12.52
-恆春 | 120.74 | 22.0 | 9 | 28.44 | 7.67
-恆春 | 120.74 | 22.0 | 10 | 27.23 | 2.8
-恆春 | 120.74 | 22.0 | 11 | 25.65 | 2.06
-恆春 | 120.74 | 22.0 | 12 | 23.36 | 1.51
-畫圖 基隆｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL36&year=2001-2025&chart=climate&place=%E5%9F%BA%E9%9A%86
-畫圖 恆春｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL36&year=2001-2025&chart=climate&place=%E6%81%86%E6%98%A5
-來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.74&latitude=25.13&format=JSON https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=120.74&latitude=22.0&format=JSON
-
-C56 臺灣地區國際商港貨物吞吐量 2025 年 12 月 公噸
-七港分列，不含總計。
-年月 | 商港 | 總量 | 進口 | 出口 | 國內
-202512 | 基隆港 | 1442983 | 879530 | 220840 | 342613
-202512 | 臺中港 | 5506722 | 4479808 | 576969 | 449945
-202512 | 高雄港 | 7076587 | 4523777 | 1782722 | 770088
-202512 | 花蓮港 | 677704 | 214052 | 7000 | 456652
-202512 | 臺北港 | 1965936 | 1324648 | 276054 | 365234
-202512 | 蘇澳港 | 217236 | 149316 | 13304 | 54616
-202512 | 安平港 | 197061 | 110255 | 13475 | 73331
-畫圖 2025-12｜臺灣地區國際商港貨物吞吐量 · 總量（公噸） https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E7%B8%BD%E9%87%8F
-畫圖 2025-12｜臺灣地區國際商港貨物吞吐量 · 進口（公噸） https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E9%80%B2%E5%8F%A3
-畫圖 2025-12｜臺灣地區國際商港貨物吞吐量 · 出口（公噸） https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E5%87%BA%E5%8F%A3
-畫圖 2025-12｜臺灣地區國際商港貨物吞吐量 · 國內（公噸） https://hch-stack.github.io/GeoTeachAI/?id=C56&year=2025-12&chart=bar&metric=%E5%9C%8B%E5%85%A7
-來源 https://data.gov.tw/dataset/8369
-
-C66 22縣市戶籍遷入及遷出 2018-12 人
-村里合計。含同縣市跨鄉鎮遷徙、初設及廢止戶籍等，未納另列住址變更。僅代表當月登記，非跨縣市實際移民。
-縣市 | 遷入 | 遷出 | 淨遷入
-新北市 | 15732 | 14519 | 1213
-臺北市 | 11634 | 13287 | -1653
-桃園市 | 9248 | 7058 | 2190
-臺中市 | 12330 | 10374 | 1956
-臺南市 | 6676 | 6512 | 164
-高雄市 | 11164 | 10712 | 452
-宜蘭縣 | 1601 | 1720 | -119
-新竹縣 | 2189 | 1834 | 355
-苗栗縣 | 1404 | 1837 | -433
-彰化縣 | 2930 | 3686 | -756
-南投縣 | 1205 | 1599 | -394
-雲林縣 | 1630 | 2046 | -416
-嘉義縣 | 1295 | 1519 | -224
-屏東縣 | 2116 | 2777 | -661
-臺東縣 | 613 | 790 | -177
-花蓮縣 | 1373 | 1605 | -232
-澎湖縣 | 445 | 445 | 0
-基隆市 | 1443 | 1424 | 19
-新竹市 | 2002 | 1621 | 381
-嘉義市 | 1037 | 1108 | -71
-金門縣 | 735 | 464 | 271
-連江縣 | 92 | 90 | 2
-畫圖 2018-12｜縣市戶籍遷入（人） https://hch-stack.github.io/GeoTeachAI/?id=C66&year=2018-12&chart=bar&metric=%E9%81%B7%E5%85%A5
-畫圖 2018-12｜縣市戶籍遷出（人） https://hch-stack.github.io/GeoTeachAI/?id=C66&year=2018-12&chart=bar&metric=%E9%81%B7%E5%87%BA
-畫圖 2018-12｜縣市戶籍淨遷入（人） https://hch-stack.github.io/GeoTeachAI/?id=C66&year=2018-12&chart=bar&metric=%E6%B7%A8%E9%81%B7%E5%85%A5
-來源 https://data.gov.tw/dataset/77144
+基隆恆春氣候 CL36、商港 C56、遷移 C66 https://hch-stack.github.io/GeoTeachAI/lite/extra36.txt

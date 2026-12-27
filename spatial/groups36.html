@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>距河遠近與坡度、黏土｜GeoTeachAI</title>
+<style>
+body{background:#f4f7ef;color:#173c30;font:17px/1.65 system-ui;margin:auto;max-width:760px;padding:24px 4%}
+a{color:#10594a}h1{font-size:clamp(24px,4vw,34px)}input,button,#save{font:inherit;border:1px solid #285540;padding:7px 12px;border-radius:8px}button,#save{color:white;background:#23523e;cursor:pointer}input{width:5em}form{display:flex;gap:12px;flex-wrap:wrap;align-items:center}img{width:100%}section{padding:16px;background:white;border-radius:12px;margin:20px 0}summary{cursor:pointer}
+</style>
+<main><a href="../handoff.html">← 交給我的 AI</a>
+<h1>靠近大河的樣點，坡度比較陡嗎？</h1>
+<p>選一個距離，把世界樣點分成兩組。先比坡度，再看表土中的黏土比例。</p>
+<form method="get"><label>距離 <input name="km" type="number" min="1" max="499" required value="100"> 公里</label><button>用 Python 重新比較</button></form>
+<p role="status" id="msg">正在載入 Python，首次需要一點時間。</p>
+<div id="result" hidden><img id="chart" alt="兩組坡度及黏土中位數比較"><a id="save" download="GeoTeachAI.svg">下載圖表 SVG</a><section id="members"></section></div>
+<details><summary>處理過程</summary><p>用 Natural Earth 主要河線及湖心線的近似距離，搜尋上限 500 公里。排除不同河網與距離缺值，等於門檻歸入近組。各組分別排序，取中間值，偶數筆取中間兩值平均。</p>
+<p>坡度由 Mapzen 地形估算，黏土為 ISRIC SoilGrids 模型值。抽樣地點、地質、氣候和資料尺度都有影響，無法據此認定河流造成差異。</p><a href="points35.json">完整資料與署名</a> · <a href="groups36.py">查看 Python</a></details>
+<p>無法載入時，可<a download href="inquiry36.txt">下載探究包</a>，把內容貼給 AI 並指定距離。</p></main>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script>
+async function draw(){
+ const val=new URLSearchParams(location.search).get('km')??'100'
+ if(!/^[1-9]\d{0,2}$/.test(val)||Number(val)>499) throw Error('請輸入 1 至 499 的整數')
+ document.querySelector('input').value=val
+ const get=async path=>{const r=await fetch(path);if(!r.ok)throw Error();return r.text()}
+ const [py,code,data]=await Promise.all([loadPyodide(),get('groups36.py'),get('points35.json')])
+ py.globals.set('data',data)
+ py.globals.set('km',Number(val))
+ const [svg,notes]=JSON.parse(py.runPython(code+'\nimport json\njson.dumps(compare(json.loads(data)["rows"],km))'))
+ const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
+ document.querySelector('#save').href=url
+ document.querySelector('#chart').src=url
+ notes.forEach((s,i)=>{const p=document.createElement('p');p.textContent=['近組　','遠組　','排除　'][i]+s;document.querySelector('#members').append(p)})
+ document.querySelector('#result').hidden=false
+ document.querySelector('#msg').textContent='比較完成。可複製目前網址分享這個分組。'
+}
+draw().catch(e=>document.querySelector('#msg').textContent=String(e).includes('其中一組')?'其中一組沒有樣點，請調整距離。':String(e).includes('請輸入')?'請輸入 1 至 499 的整數':'無法完成計算，請重試或下載探究包。')
+</script></html>

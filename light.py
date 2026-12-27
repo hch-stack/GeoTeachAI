@@ -75,12 +75,30 @@ def first_page(site,packets,groups):
     text+=['','C08、T36114 2025 年底，依 368 個鄉鎮市區加總，與臺中各區重疊。戶籍人口除以所列面積得每平方公里人數，不代表實住密度。不含東沙與南沙無人口值列。','來源 '+' '.join(land['source']),
            '縣市 | 戶籍人口 | 65歲以上（人） | 面積平方公里 | 人／平方公里']
     text.extend(f'{n} | {v[0]} | {v[1]} | {areas[n]} | {Decimal(v[0])/areas[n]:.2f}' for n,v in totals.items())
+    import inquiry36
+    extra=[]
     for key in ['CL36','C56','C66']:
         p=packets[key]
-        text.extend(['',key+' '+p['title']+' '+p['period']+' '+p['unit'],p['limit'],' | '.join(p['fields'])])
-        text.extend(' | '.join(r) for r in p['rows'])
-        text.extend('畫圖 '+v['title']+' '+v['url'] for v in p['routes'])
-        text.append('來源 '+' '.join(p['source']))
+        extra.extend(['',key+' '+p['title']+' '+p['period']+' '+p['unit'],p['limit'],' | '.join(p['fields'])])
+        extra.extend(' | '.join(r) for r in p['rows'])
+        extra.extend('畫圖 '+v['title']+' '+v['url'] for v in p['routes'])
+        extra.append('來源 '+' '.join(p['source']))
+    write('lite/extra36.txt',[inquiry36.CLIMATE]+extra)
+    text.append('基隆恆春氣候 CL36、商港 C56、遷移 C66 '+site+'lite/extra36.txt')
+    text[1:1]=inquiry36.handout(site)
+    # Deduplicate repeated identical agricultural citations without losing the mapping.
+    out=[]
+    sources={}
+    for line in text:
+        if line.startswith('來源 https://agr.afa.gov.tw/'):
+            if line in sources:
+                line='來源同 '+sources[line]
+            else:
+                sources[line]=card
+        if line.startswith('FARM'):
+            card=line.split()[0]
+        out.append(line)
+    text=out
     write(path,text)
 
 
