@@ -96,5 +96,5 @@ class Lessons(unittest.TestCase):
     def test_teacher_navigation(self):
         for filename in ('index.html','curriculum.html','data/ZE26.html','topics/taiwan.html'):
             header=Path(filename).read_text().split('</nav>')[0]
-            self.assertIn('teacher.html">教師使用說明',header)
+            self.assertIn('handoff.html">交給我的 AI',header)
             self.assertIn('https://forms.gle/mjpzQpvxg2ZSvfqYA',header)
