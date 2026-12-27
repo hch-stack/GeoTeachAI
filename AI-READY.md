@@ -15,7 +15,7 @@
 
 ## 教師和 AI 使用
 
-把 https://hch-stack.github.io/GeoTeachAI/api/ready.json 和問題貼給 AI。也可以在資料卡複製單份網址，或下載 JSON。先找到 topics 的主題頁，再開啟 items 的 packet。看 routes 中的 title、params 和 number。題意不明時先確認必要條件。
+教師先貼 https://hch-stack.github.io/GeoTeachAI/ready.txt 和問題。程式用 https://hch-stack.github.io/GeoTeachAI/api/ready.json 。也可以在資料卡複製單份網址，或下載 JSON。先找到 topics 的主題頁，再開啟 items 的 packet。看 routes 中的 title、params 和 number。題意不明時先確認必要條件。
 
 例如要畫臺中市 2025 年底各區高齡人口比例，下載並審閱 [geoteach.py](geoteach.py)，用 Python 3.9 以上執行下列指令。第一行列出選項，第二行產生 C49-1.svg。無須安裝套件或申請金鑰。
 
