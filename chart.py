@@ -78,7 +78,7 @@ def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
  info='Equal Earth · Natural Earth 1:50m · 邊界依底圖，無政治立場' if world else '北 ↑　TWD97 / TM2 121 · 內政部地政司 2025-10-31 村里界合併簡化'
  if trimmed:
   info+=' · 部分遠離島未繪'
- if not world and not symbol and len(nums)>=5 and min(xs)*scale+dx>245:
+ if unit=='%' and not world and not symbol and len(nums)>=5 and min(xs)*scale+dx>245:
   body+=text(26,165,'比例較高的地區',18)
   for i,(name,value) in enumerate(sorted(values.items(),key=lambda a:-a[1])[:5]):
    body+=text(26,207+i*34,name,15)+text(224,207+i*34,fmt(value)+'%',16,'end')
@@ -231,9 +231,110 @@ def graph(kind,raw,mode,meta,shapes):
  if kind=='line':s+='<polyline fill="none" stroke="#087469" stroke-width="3" points="'+' '.join(f'{a},{v}' for a,v in coords)+'"/>'
  for (a,v),(u,w) in zip(coords,pts):s+=f'<circle cx="{a}" cy="{v}" r="5" fill="#107766"><title>{u}, {w}</title></circle>'
  return end(546,s,'共 '+str(len(pts))+' 筆。座標軸依資料範圍調整，關聯不能證明因果。')
+def lesson_chart(entry,rows,shapes):
+ opts=entry['params'];mode=entry['meta']['lesson'];title=entry['title']
+ note=entry['meta']['limit'];credit=entry['credit'];body='';h=650
+ if mode=='density':
+  vals={r[0]:num(r[3]) for r in rows}
+  assert len(vals)==len(rows)==len(shapes)==368 and all(v>0 for v in vals.values())
+  body,h,more=cartography(shapes,vals,'quantile',unit=' 人／平方公里')
+  note+=more;table=[[r[0],r[3]] for r in rows]
+ elif mode in ('grid','point','bounds','river','factory'):
+  data=[];table=[]
+  for r in rows:
+   if mode=='grid':continue
+   if mode=='bounds':
+    x,X,y,Y=map(num,r[3:7])
+    assert -180<=x<=X<=180 and -90<=y<=Y<=90
+    table.append([r[0],f'經度 {x} 至 {X}°',f'緯度 {y} 至 {Y}°'])
+   else:
+    j=(3 if opts['id'].startswith('PH') else 1) if mode=='point' else int(mode=='river')
+    x,y=map(num,r[j:j+2]);X,Y=x,y
+    if mode=='point':assert abs(x)<=180 and abs(y)<=90
+    table.append([r[0],r[j],r[j+1]] if j else r[:2])
+   data.append((r[0],x,X,y,Y))
+  xname,yname='經度（°）','緯度（°）'
+  if mode=='river':xname,yname='主流長度（公里）','流域面積（平方公里）'
+  if mode=='factory':xname,yname='年底（西元）','現有工廠（家）'
+  if mode=='grid':
+   a,b,c,d=-180,180,-90,90
+   assert len(rows)==53
+   table=rows
+  else:
+   def limits(pair):
+    lo,hi=min(pair),max(pair);pad=(hi-lo)*.08 or 1
+    return lo-pad,hi+pad
+   a,b=limits([x for r in data for x in r[1:3]])
+   c,d=limits([y for r in data for y in r[3:5]])
+   if mode=='factory':a,b=data[0][1],data[-1][1]
+   if mode in ('bounds','point'):a,b,c,d=max(a,-180),min(b,180),max(c,-90),min(d,90)
+  def px(x):return 126+805*(x-a)/(b-a)
+  def py(y):return 505-395*(y-c)/(d-c)
+  body=text(25,80,yname,17)+text(530,565,xname,17,'middle')
+  ticks=36 if mode=='grid' else 6
+  for j in range(ticks+1):
+   v=a+(b-a)*j/ticks
+   if mode=='factory':v=round(v)
+   xx=px(v)
+   body+=f'<path d="M{xx} 110V505" stroke="#bfd9d6"/>'
+   if mode!='grid' or j%3==0:body+=text(xx,532,f'{v:.5g}',14,'middle')
+  ticks=18 if mode=='grid' else 5
+  for j in range(ticks+1):
+   v=c+(d-c)*j/ticks;yy=py(v)
+   body+=f'<path d="M126 {yy}H931" stroke="#bfd9d6"/>'
+   if mode!='grid' or j%3==0:body+=text(114,yy+4,f'{v:.5g}',14,'end')
+  if mode=='grid':body+='<path d="M528.5 110V505 M126 307.5H931" stroke="#14645d" stroke-width="2"/>'
+  if mode=='factory':
+   assert all(r[1]==1968+j for j,r in enumerate(data))
+   body+='<polyline points="'+' '.join(f'{px(x)},{py(y)}' for n,x,X,y,Y in data)+'" fill="none" stroke="#126e69" stroke-width="2"/>'
+  for j,(name,x,X,y,Y) in enumerate(data):
+   tip=html.escape(name+' · '+str(x)+' / '+str(y))
+   if mode=='bounds':
+    color=['#117364','#bf571c','#4d56a0','#8f376a','#755426','#386a92'][j%6]
+    body+=f'<rect x="{px(x)}" y="{py(Y)}" width="{px(X)-px(x)}" height="{py(y)-py(Y)}" fill="{color}" fill-opacity=".12" stroke="{color}" stroke-width="2"><title>{html.escape(name)}</title></rect>'
+    body+=text(34+j%3*318,635+28*(j//3),name,16,fill=color)
+    h=730
+   else:
+    body+=f'<circle cx="{px(x)}" cy="{py(y)}" r="{3 if mode=="factory" else 5}" fill="#116c64"><title>{tip}</title></circle>'
+    if mode=='point' and len(data)<=6:
+     body+=text(px(x),py(y)-9,str(j+1),15,'middle')
+     body+=text(28+j%3*320,630+28*(j//3),str(j+1)+' '+name,15)
+     h=725
+  caption={'bounds':'矩形只標示資料中圖形的經緯度外框，並非實際形狀或界線。','point':'東、北為正。兩軸分別縮放，不可在圖上量距。','grid':'每格 10°，東、北為正。180° 經線在左右兩側。','factory':'統計制度可能改變，家數不等同產值。','river':'每點為一筆河川資料。鹽水溪有同名紀錄，暫不列入。'}[mode]
+  body+=text(28,597,caption,16)
+ elif mode=='compare':
+  col=entry['meta']['column'];place=entry['meta']['place'];k=opts['id']
+  assert all(len(r)>col and num(r[col])>=0 for r in rows)
+  table=[]
+  for r in rows:
+   if k=='C43' and r[2]!=place or k=='C54' and r[3]!=place:continue
+   name=r[1] if k in ['C45','C46','C56','C57','C43','C78','C21'] else r[0]
+   table.append([name,r[col]])
+  assert table and len({n for n,v in table})==len(table)
+  vals=[num(v) for n,v in table]
+  top=100 if '百分比' in opts['metric'] else max(vals) or 1
+  assert max(vals)<=top+.01
+  h=143+len(vals)*34
+  for j,(name,v) in enumerate(table):
+   y=66+j*34
+   body+=text(22,y+18,name,15)+f'<rect x="292" y="{y}" width="{470*num(v)/top}" height="23" fill="#126f66"/>'+text(785,y+18,fmt(num(v)),15)
+  body+=text(22,h-48,'長條由零起算。來源定義與未列項目請見資料卡。',15)
+ else:
+  col={'rice':4,'zone':1,'labor':{'產業人數':1,'社福人數':2,'白領人數':3,'總人數':4}.get(opts.get('metric')),'vital':3}[mode]
+  table=[[r[0].split('_')[-1],r[col]] for r in rows if mode!='zone' or r[0].split('_')[0]==opts['place']]
+  assert table and len({r[0] for r in table})==len(table)
+  vals=[num(r[1]) for r in table];lo,hi=min(0,*vals),max(0,*vals)
+  scale=455/(hi-lo or 1);zero=310-lo*scale;h=140+len(table)*36
+  for j,((name,v),value) in enumerate(zip(table,vals)):
+   y=69+j*36
+   body+=text(22,y+18,name,15)+f'<rect x="{min(zero,zero+value*scale)}" y="{y}" width="{abs(value*scale)}" height="23" fill="#0d7166"/>'+text(785,y+18,fmt(value),15)
+  body+=f'<path d="M{zero} 58V{h-50}" stroke="#10343a"/>'
+ return json.dumps([svg(text(24,37,title,21)+body+text(22,h-16,credit+' · GeoTeachAI',15),h),note,table])
+
 def render(entry,raw,shapes,rows=None):
  opts=entry['params'];k=opts['id'];kind=opts['chart']
  title=entry['title'];src=entry['credit'];table=[]
+ if isinstance(entry.get('meta'),dict) and 'lesson' in entry['meta']:return lesson_chart(entry,rows,shapes)
  if k.startswith('RG'):
   meta=entry['meta'];years=meta['years']
   start,end=opts.get('from',years[0]),opts.get('to',years[-1])

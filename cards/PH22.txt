@@ -1,3 +1,13 @@
 PH22 南亞河段與北回歸線
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+圖資 5.0.0，比例尺 1:50,000,000 · 度
+https://hch-stack.github.io/GeoTeachAI/samples/PH22.csv
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+恆河 | Ganges | 194 | 78.022 | 90.435 | 21.721 | 30.888
+布拉馬普特拉河 | Brahmaputra | 134 | 89.613 | 95.444 | 23.459 | 28.003
+印度河 | Indus | 219 | 67.454 | 79.735 | 23.848 | 35.836
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+南亞河段與北回歸線 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH22&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

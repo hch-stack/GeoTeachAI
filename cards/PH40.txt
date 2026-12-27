@@ -1,3 +1,13 @@
 PH40 從新幾內亞到塔斯馬尼亞
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+圖資 5.0.0，比例尺 1:50,000,000 · 度
+https://hch-stack.github.io/GeoTeachAI/samples/PH40.csv
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+新幾內亞島 | NEW GUINEA | 62 | 130.996 | 150.85 | -10.655 | -0.35
+澳洲西部高原 | WESTERN PLATEAU | 36 | 115.496 | 135.784 | -30.033 | -20.65
+塔斯馬尼亞島 | TASMANIA | 61 | 144.646 | 148.343 | -43.619 | -40.672
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+從新幾內亞到塔斯馬尼亞 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH40&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

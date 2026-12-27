@@ -1,3 +1,21 @@
 HT02 安地斯山中段｜山峰位置與高程
 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+一千萬分之一，經度 -80 至 -65、緯度 -33 至 0 之內，不含端點 · 度、公尺
+https://hch-stack.github.io/GeoTeachAI/samples/HT02.csv
+經緯度框內圖層分類為 mountain 且有名稱與高程的點，非行政範圍或完整山系。僅供圖載高程比較，不能宣稱是區內最高峰。
+圖載山名 | 經度 | 緯度 | 圖載高程公尺
+Nevado Ojos del Salado | -68.54223546198067 | -27.109591919594422 | 6880.0
+Volcán Llullaillaco | -68.53678259903039 | -24.719703067433116 | 6739.0
+Nevado Illimani | -67.78473181924417 | -16.653828191388712 | 6402.0
+Nevado Sajama | -68.89420766752646 | -18.10186624151686 | 6542.0
+Aucanquilcha | -68.47203490044308 | -21.228416682471405 | 6176.0
+Nevado Auzangate | -71.23332430688411 | -13.800082464257486 | 6372.0
+Nevado Coropuna | -72.65001849294255 | -15.516643721003547 | 6425.0
+Nevado Huascarán | -77.6090136262308 | -9.121364486613274 | 6768.0
+Chimborazo | -78.81748923074362 | -1.4692609295510977 | 6267.0
+Cerro Aconcagua | -70.01580098903159 | -32.65567863052878 | 6959.0
+Cerro Maine Hanari | -73.0900039456635 | -0.7300142798036688 | 860.0
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+安地斯山中段｜山峰位置與高程 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=HT02&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

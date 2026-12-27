@@ -1,3 +1,19 @@
 C57 臺灣地區國際商港貨櫃裝卸量
 https://data.gov.tw/dataset/8368
+核對原檔 https://www.twport.com.tw/fapi/opendata?id=13878
+2025 年 12 月 · TEU
+https://hch-stack.github.io/GeoTeachAI/samples/C57.csv
+折合二十呎貨櫃，不能當公噸。
+年月 | 港口 | 總裝卸量 | 進港量 | 出港量
+202512 | 基隆港 | 145851.5 | 78959.0 | 66892.5
+202512 | 臺中港 | 147148.25 | 73422.75 | 73725.5
+202512 | 高雄港 | 776950.5 | 399344.75 | 377605.75
+202512 | 花蓮港 | 0.0 | 0.0 | 0.0
+202512 | 臺北港 | 148565.25 | 73782.0 | 74783.25
+202512 | 蘇澳港 | 0.0 | 0.0 | 0.0
+202512 | 安平港 | 196.0 | 64.0 | 132.0
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+2025-12｜臺灣地區國際商港貨櫃裝卸量 · 總裝卸量（TEU） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C57&year=2025-12&chart=bar&metric=%E7%B8%BD%E8%A3%9D%E5%8D%B8%E9%87%8F
+2025-12｜臺灣地區國際商港貨櫃裝卸量 · 進港量（TEU） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C57&year=2025-12&chart=bar&metric=%E9%80%B2%E6%B8%AF%E9%87%8F
+2025-12｜臺灣地區國際商港貨櫃裝卸量 · 出港量（TEU） · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C57&year=2025-12&chart=bar&metric=%E5%87%BA%E6%B8%AF%E9%87%8F
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

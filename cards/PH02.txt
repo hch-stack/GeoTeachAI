@@ -1,3 +1,12 @@
 PH02 非洲南端的兩個海角
 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+核對原檔 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+圖資 5.0.0，比例尺 1:50,000,000 · 度
+https://hch-stack.github.io/GeoTeachAI/samples/PH02.csv
+圖載代表點與實際位置可能有差異。索引從 0 開始，角度採北、東為正，南、西為負。
+地名 | 原名 | 索引 | 經度 | 緯度
+好望角 | Cape of Good Hope | 16 | 18.4413 | -34.3072
+厄加勒斯角 | Cape Agulhas | 29 | 19.9934 | -34.8011
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+非洲南端的兩個海角 · 經緯度示意 · 經緯網與定位圖 https://hch-stack.github.io/GeoTeachAI/?id=PH02&year=snapshot&chart=coordinates
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
