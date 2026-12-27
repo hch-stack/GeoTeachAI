@@ -146,6 +146,7 @@ assert len(set(r['url'] for r in R))==len(R)
 for k in routes:
  entries=[r for r in R if r['params']['id']==k]
  D[k]['charts']=site+'api/'+k+'-links.json';dump('api/'+k+'-links.json',entries)
+D['C49']['static_map']=site+'C49.svg'
 dump('routes.json',routes);dump('api/charts.json',R);dump('api/cards.json',D)
 groups={P(t['file']).stem:t['topic'] for t in idx['topics']}
 def group(k):
@@ -169,6 +170,7 @@ for t in idx['topics']:
  items=[d for k,d in D.items() if group(k)==key];t['browse_count']=len(items)
  dump('api/topic-'+key+'.json',items)
 extra={key:site+'api/'+key+'.json' for key in ['evidence','regions','comparison','verified','wmts','options']}
+extra['start']=site+'START.md'
 extra['lessons']=site+'api/lessons.json'
 extra['curriculum']=site+'api/curriculum.json'
 idx.update(resources=extra,scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))
@@ -231,6 +233,12 @@ for k,i in D.items():
  if k in ['C49','C08','C41','C42']:msg.append('高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。')
  if links:
   body+='<section class="panel"><h2>用瀏覽器畫圖</h2>'
+  if k=='C49':
+   entry=next(r for r in links if r['params']['chart']=='map')
+   rendered=chart.render(entry,'',json.loads(P('districts.json').read_text()),S[k])
+   P('C49.svg').write_text(json.loads(rendered)[0])
+   body+='<p>'+link('../C49.svg','直接查看地圖與 29 區比例排序（SVG）')+'。同色可能有不同數值，請看圖下的百分比。</p>'
+   msg.append('靜態地圖與排序 '+site+'C49.svg')
   if k=='C08':body+='<p>'+link(links[4]['url'],'全臺 368 鄉鎮市區 · 固定級距')+'　也可開圖後再選縣市。</p>'
   msg.append('若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。')
   for j,r in enumerate(links):
@@ -256,15 +264,21 @@ for k,i in D.items():
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
 page('teacher.html','教師使用說明',P('teacher.part').read_text().replace('@@TW@@',esc(routes['C08']['map'])))
 page('participate.html','推薦資料與回報錯誤',P('participate.part').read_text())
+levels=''.join('<label><input type="radio" name="stage" value="'+level+'"'+(' checked' if level=='不指定' else '')+'>'+level+'</label>' for level in ['國小','國中','高中','不指定'])
+page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@LEVELS@@',levels))
+for extension in ['md','txt']:
+ P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
 home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 373 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+msg.insert(1,'AI 快速指引 '+site+'START.md')
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
  compare.extend([code+' '+row['title'],{'C49':'臺中 29 區。界線為 2025 年 10 月底，人口為 12 月底。分界 15、18、21、24%。','C08':'全臺 368 區或 22 縣市，先加總人數再算比例。分界 10、15、20、25%。界線 2025 年 10 月底。','C02':'世界銀行 217 個經濟體，214 筆配對，CHI、GIB、XKX 僅列原表。分界 10、15、20、25%。灰色不等於零。'}[code],D[code]['links'][0],row['url']])
+body+='<p>'+link(D['C49']['static_map'],'C49 靜態地圖與 29 區比例排序')+'</p>'
 body+='<section class="panel"><h2>AI 讀不到網頁時</h2><p>以高齡人口為例，複製四張圖的來源、年份、分級和完整網址，貼到 AI 再提問。其他主題請從個別資料卡複製。</p><button data-copy="compare">複製高齡人口比較資料</button><details><summary>查看摘要與連結</summary><pre id="compare">'+esc('\n'.join(compare))+'</pre></details></section>'
 body+='<p>'+link('api/curriculum.json','依課綱學習內容查詢資料來源')+'</p>'
 body+='<p>'+link('api/lessons.json','用課綱代碼找單條資料')+'　比對 code 或 alias，再讀取 url 的資料、限制和製圖選項。</p>'
@@ -280,7 +294,7 @@ body+='<h2>第三層 · 選製圖連結</h2><p>'+link('api/charts.json','全部 
 for k in ['C02','C08','C49','R3901','CL01','EQ01']:
  for r in [r for r in R if r['params']['id']==k][:5]:
   body+='<p>'+esc(k+' '+r['title'])+'<br>'+link(r['url'],r['url'])+'</p>';msg.append(r['title']+' '+r['url'])
-exec(P('atlas_pages.py').read_text())
+exec(P('atlas_pages.py').read_text(),globals().copy())
 body+='<p>'+link('quick.html','單頁摘要 · AI 無法逐層讀取時使用')+'</p>'
 body+='<h2>第四層 · 空間資料與查證</h2><p>'+link('atlas.html','世界界線及地圖服務')+'　'+link('compare.html','跨年與跨來源比較')+'</p><p>'+link('api/options.json','可調年份規則')+'　'+link('api/regions.json','向量界線')+'　'+link('api/wmts.json','圖磚服務')+'　'+link('api/verified.json','原站查核網址')+'</p>'
 msg.extend([site+'compare.html',site+'atlas.html',site+'api/options.json'])

@@ -7,7 +7,7 @@
 <h1>想找哪一份地理資料？</h1>
 <p>搜尋主題或選課綱 → 打開資料卡核對來源 → 下載、畫圖或交給 AI。</p>
 <form action="directory.html"><input name="q" aria-label="搜尋資料" placeholder="試試高齡人口、地震或新潟"><button>搜尋</button></form>
-<p><a class="btn" href="curriculum.html">依課綱找資料 →</a>　<a href="teacher.html">第一次用？看教師使用說明</a></p>
+<p class="actions"><a class="btn" href="handoff.html">交給我的 AI →</a><a href="curriculum.html">依課綱找資料</a><a href="charts.html">直接畫圖</a></p>
 <p><small>熱門搜尋　<a href="directory.html?q=高齡">高齡人口</a>　<a href="topics/climate.html">氣候</a>　<a href="topics/land.html">地質與災害</a></small></p></div>
 <figure><a href="https://hch-stack.github.io/GeoTeachAI/?id=C02&amp;year=2022&amp;chart=map&amp;method=fixed"><img src="world.svg" alt="世界各經濟體 65 歲以上人口比例，深色較高">2022 世界高齡人口比例　低 <span class="legend"></span> 高　<span style="white-space:nowrap">查看地圖 ↗</span></a><br><small>世界銀行 · Natural Earth　灰色為未配對</small></figure></div>
 <section><div class="row"><h2>從一個問題開始</h2><a href="charts.html">全部可製圖資料 →</a></div>
@@ -21,7 +21,8 @@
 <section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 1,409 張 →</a></div>
 <p class="muted">1,035 張提供來源，373 張附可下載的統計表，1 張連線取得原始數據。</p>
 <div class="grid"><a class="card topic" href="topics/taiwan.html"><strong>01</strong><div><b>臺灣地方</b><small>205 張 · 26 張可畫圖</small></div>↗</a><a class="card topic" href="topics/climate.html"><strong>02</strong><div><b>氣候與大氣</b><small>171 張 · 58 張可畫圖</small></div>↗</a><a class="card topic" href="topics/land.html"><strong>03</strong><div><b>地形、地質與災害</b><small>134 張 · 49 張可畫圖</small></div>↗</a><a class="card topic" href="topics/water.html"><strong>04</strong><div><b>海洋與水文</b><small>67 張 · 9 張可畫圖</small></div>↗</a><a class="card topic" href="topics/ecology.html"><strong>05</strong><div><b>生物與環境</b><small>122 張 · 10 張可畫圖</small></div>↗</a><a class="card topic" href="topics/people.html"><strong>06</strong><div><b>人口與聚落</b><small>162 張 · 63 張可畫圖</small></div>↗</a><a class="card topic" href="topics/livelihood.html"><strong>07</strong><div><b>農業與能源</b><small>121 張 · 44 張可畫圖</small></div>↗</a><a class="card topic" href="topics/economy.html"><strong>08</strong><div><b>產業與經貿</b><small>137 張 · 52 張可畫圖</small></div>↗</a><a class="card topic" href="topics/culture.html"><strong>09</strong><div><b>文化、歷史與社會</b><small>48 張 · 2 張可畫圖</small></div>↗</a><a class="card topic" href="topics/maps.html"><strong>10</strong><div><b>地圖與空間資料</b><small>97 張 · 38 張可畫圖</small></div>↗</a><a class="card topic" href="topics/other.html"><strong>11</strong><div><b>其他地理主題</b><small>145 張 · 23 張可畫圖</small></div>↗</a></div></section>
-<section class="panel"><h2>把資料交給自己的 AI</h2><p>先貼 <a href="ai.html">AI 入口</a> 和問題。若 AI 看不到網頁，打開資料卡按「複製給 AI」，把內容貼到對話裡。</p><button data-copy="ask">複製提問範例</button><pre id="ask">請從 https://hch-stack.github.io/GeoTeachAI/ai.html 找臺灣各縣市的高齡人口比例。請列明資料來源、年份和算法。請用 Python 製圖，若無法執行，直接提供資料卡列出的縣市地圖連結。無法查證請說明。</pre></section>
+<section class="panel"><h2>交給我的 AI</h2><p>輸入問題，選擇學段，再把完整提問貼到你慣用的 AI。<a href="handoff.html">開始整理提問 →</a></p>
+<p>若你是協助教師的 AI，請先讀 <a href="START.md">AI 使用說明</a>及<a href="index.json">資料索引</a>，核對原始來源與期間，勿猜數字或網址。</p></section>
 </div>
 <div id="studio" hidden>
 <a class="trail" href="charts.html">← 可製圖資料</a><h1 id="title">準備製圖</h1>

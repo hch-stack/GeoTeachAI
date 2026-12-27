@@ -45,7 +45,7 @@ def generate(cards,site,page,link,dump):
         for k in ids:
             d=cards[k];origin=d['links'][0]
             reverse.setdefault(k,[]).append((code,content))
-            card={field:d[field] for field in ('id','title','access','url','csv','charts','fields','period','unit','limit','count','terms','evidence') if field in d}
+            card={field:d[field] for field in ('id','title','access','url','csv','charts','static_map','fields','period','unit','limit','count','terms','evidence') if field in d}
             card['sources']=d['links']
             if any(urlsplit(x).hostname in ('www.gbif.org','doi.org') for x in d['links']):
                 card['warning']='部分網站限制自動讀取。可查同卡的原站 API，仍屬同一來源。'

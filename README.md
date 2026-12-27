@@ -7,6 +7,12 @@
 
 **[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,409 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
 
+### [交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)
+
+1. 寫下地理問題或先點範例，選學段。若需要，比較方法及製圖需求可在「更多設定」選擇。
+2. 按「複製給我的 AI」，開啟自己的 AI 貼上並送出。網站不會代為傳送。請勿貼入學生個資。
+3. 能讀網站的 AI 也可只給首頁和問題。讀不到時可下載 [啟動包](GeoTeachAI.md) 或 [純文字版](GeoTeachAI.txt)，另附提問與資料表。啟動包提供操作規範，沒有觀測數據。無需 AI 也能搜尋資料、直接畫圖。
+
 ### 先選用途
 
 - [教師資料目錄](https://hch-stack.github.io/GeoTeachAI/directory.html) 有 11 個主題，可用地名、指標及用途篩選 1,409 張卡。1,035 張只列來源，373 張有固定 CSV，1 張查詢巴西官方服務。卡片數不等於獨立機構數。
