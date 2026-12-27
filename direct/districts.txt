@@ -1,0 +1,33 @@
+districts　行政區全名對應 [SVG 路徑,代表點字串]，非經緯度
+內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121
+https://data.gov.tw/dataset/130549
+全名 | 第一片相對路徑 | 總片數，依序串接 -1.txt 至 -N.txt，片段不可當成完整邊界。
+臺中市中區 | districts/66000010-1.txt | 1
+臺中市東區 | districts/66000020-1.txt | 1
+臺中市南區 | districts/66000030-1.txt | 1
+臺中市西區 | districts/66000040-1.txt | 1
+臺中市北區 | districts/66000050-1.txt | 1
+臺中市西屯區 | districts/66000060-1.txt | 1
+臺中市南屯區 | districts/66000070-1.txt | 1
+臺中市北屯區 | districts/66000080-1.txt | 1
+臺中市豐原區 | districts/66000090-1.txt | 1
+臺中市東勢區 | districts/66000100-1.txt | 1
+臺中市大甲區 | districts/66000110-1.txt | 1
+臺中市清水區 | districts/66000120-1.txt | 1
+臺中市沙鹿區 | districts/66000130-1.txt | 1
+臺中市梧棲區 | districts/66000140-1.txt | 1
+臺中市后里區 | districts/66000150-1.txt | 1
+臺中市神岡區 | districts/66000160-1.txt | 1
+臺中市潭子區 | districts/66000170-1.txt | 1
+臺中市大雅區 | districts/66000180-1.txt | 1
+臺中市新社區 | districts/66000190-1.txt | 1
+臺中市石岡區 | districts/66000200-1.txt | 1
+臺中市外埔區 | districts/66000210-1.txt | 1
+臺中市大安區 | districts/66000220-1.txt | 1
+臺中市烏日區 | districts/66000230-1.txt | 1
+臺中市大肚區 | districts/66000240-1.txt | 1
+臺中市龍井區 | districts/66000250-1.txt | 1
+臺中市霧峰區 | districts/66000260-1.txt | 1
+臺中市太平區 | districts/66000270-1.txt | 1
+臺中市大里區 | districts/66000280-1.txt | 1
+臺中市和平區 | districts/66000290-1.txt | 2

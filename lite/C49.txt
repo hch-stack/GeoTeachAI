@@ -9,6 +9,7 @@ C49 臺中市各區高齡人口比例
 建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C49.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C49 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/districts.txt
 另取界線 districts https://hch-stack.github.io/GeoTeachAI/districts.json
 內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
 行政區全名對應 [SVG 路徑,代表點字串]，非經緯度

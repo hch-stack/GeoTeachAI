@@ -7,6 +7,7 @@ T36104 臺灣368鄉鎮市區｜年末人口、面積及密度
 建議 比較比例或密度，跨圖比較要使用相同級距，未配對留灰。 留意 比率須核對分母，分位數同色不保證跨圖數值相同。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/T36104.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py T36104 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/town.txt
 另取界線 town https://hch-stack.github.io/GeoTeachAI/geo/town.json
 內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
 [代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。

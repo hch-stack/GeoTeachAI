@@ -1,0 +1,9 @@
+只取一張表和指定區界
+1. 卡號代入 https://hch-stack.github.io/GeoTeachAI/lite/C49.txt，讀欄名、期間和限制。完整數值表 https://hch-stack.github.io/GeoTeachAI/api/C49.json，每列欄位依卡片順序。不可把缺列補零。
+2. 選下列地區索引，找到全名，依連結讀取所有片段。若只要首點，須明說僅取第一片。座標為繪圖用，非經緯度。
+臺中 https://hch-stack.github.io/GeoTeachAI/direct/districts.txt
+縣市 https://hch-stack.github.io/GeoTeachAI/direct/county.txt
+鄉鎮 https://hch-stack.github.io/GeoTeachAI/direct/town.txt
+全球 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+3. 程式目錄 https://hch-stack.github.io/GeoTeachAI/direct/index.json，含逐卡筆數、數值網址與界線種類。地名與區碼不可錯配。Python 下載與校驗 https://hch-stack.github.io/GeoTeachAI/direct/read.py
+4. 唯一連線卡 R3901 直接讀官方 27 筆，第一列是欄名。D1C 為代碼，D1N 為名稱，V 為常住人口。排名須排除聯邦區 53，總計保留。https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022

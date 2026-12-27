@@ -105,7 +105,7 @@ def publish(cards,routes,groups,site,dump):
                   '農業 max_ha、max_kg 是各表最高地區和原值，plot_ha 畫公頃、plot_kg 畫公斤。未列不可當零，稻穀非糙米，報表間可能有尾差。'
                   '其他主題按 topics 查找，計算優先取小檔 table，只有需要底圖才取完整 packet。'
                   '僅有快照不得冒稱查過原站。未來年份不能標為實測。')
-    dump('api/ready.json',dict(guide=instructions+guide,spatial={k:site+'spatial/'+k for k in ('explore.txt','zones.json','areas31.json','match31.json','weather31.txt')},python=site+'geoteach.py',usage='僅需 Python 3.9+ 標準函式庫。先審閱程式。python geoteach.py C49 1 產生 SVG。資料包可獨立用自己的 Python 分析。',topics=links,
+    dump('api/ready.json',dict(guide=instructions+guide,direct=site+'direct/start.txt',records=site+'direct/index.json',spatial={k:site+'spatial/'+k for k in ('compare.txt','month32.json','explore.txt','zones.json','areas31.json','match31.json','weather31.txt')},python=site+'geoteach.py',usage='僅需 Python 3.9+ 標準函式庫。先審閱程式。python geoteach.py C49 1 產生 SVG。資料包可獨立用自己的 Python 分析。',topics=links,
          quick=[brief[k] for k in ['C49','C02','C08','CL01','R3901']+sorted(k for k in brief if k.startswith('FARM'))],
          crop_audit=site+'api/crop-audit.json',
          examples={k:site+'api/ready/'+k+'.json' for k in ['C49','C08','C02','FARM601T']},
@@ -119,7 +119,7 @@ def text_entry(site):
     index=json.loads(Path('api/ready.json').read_text())
     lines=['GeoTeachAI 地理教學 AI｜教師提問與 Python 製圖',
            '完整目錄 '+site+'api/ready.json',
-           '本頁從 '+str(len(index['topics']))+' 個主題共 '+str(sum(t['count'] for t in index['topics']))+' 份資料包摘錄。以下是本站快照或摘要，沒有界線。請按題目選用，引用原機關與卡號。',
+           '本頁從 '+str(len(index['topics']))+' 個主題共 '+str(sum(t['count'] for t in index['topics']))+' 份資料包摘錄。含中區示例界線，其他界線另取。請按題目選用，引用原機關與卡號。',
            '先讀本頁數值再查完整包。不得把摘錄當作逐筆查證。若無法實際執行 Python 或缺界線，請把相應「畫圖」網址原樣交給老師。未列不能補零，未來推估不可當作實測，相關不能證明因果。',
            '程式 '+index['python']]
     lines.append('作物表取各指標前三名（含同值），面積單位公頃，收量公斤。農糧署報表尾差見 '+index['crop_audit'])

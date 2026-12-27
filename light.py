@@ -49,6 +49,12 @@ def first_page(site,packets,groups):
     lines[0:0]=[f"本站預先統計，USGS 全球 2020–2024 UTC 規模≥6，震央距 PB2002 邊界≤100公里 {a['near']}/{a['total']} 起（{a['percent']}%）。不能預測災害。請附製圖連結 "+site+'spatial/lab.html?topic=quakes&year=all&km=100',
         '地震與火山逐年或全期條件見 '+site+'spatial/summary.txt','NOAA 與 Scripps 獨立觀測 '+site+'review/independent.json']
     lines[0:0]=['全球自選範圍 '+site+'spatial/explore.txt','潮位與太陽 '+site+'review/paired.txt','全部資料短目錄 '+site+'guide/start.txt','地形、河川、氣候、土壤與土地覆蓋 '+site+'spatial/nature.txt','花蓮地震四測網 '+site+'review/waveforms.txt','衛星同日觀測 '+site+'review/sensors.txt']
+    write(Path('lite/extras32.txt'),lines)
+    lines=[l for l in lines if any(x in l for x in ['427/651','/inquiry/guide.txt','guide/start.txt','spatial/explore.txt'])]+[label+' '+site+'lite/'+key+'.txt' for key,label in groups.items()]
+    lines[:0]=['跨區比較與全球查點 '+site+'spatial/compare.txt','分區界線與完整表 '+site+'direct/start.txt','更多統計與查證 '+site+'lite/extras32.txt']
+    middle=packets['C49']['boundaries']['districts']['shapes']['臺中市中區']
+    lines[:0]=['C49 臺中市中區完整 SVG 路徑，圖面座標非經緯度，內政部村里界合併簡化。其他區見 '+site+'direct/districts.txt',middle[0],
+        'R3901 完整 27 筆直讀 '+packets['R3901']['source'][1]+' 首列是欄名。D1C 代碼，D1N 名稱，V 人口。排名排除 53，總計保留。']
     text[5:5]=lines
     # Keep local aggregates separate from the original town rows.
     p=packets['C08']
@@ -126,7 +132,7 @@ def publish(cards,groups,site,dump):
             body+=['Python '+site+'draw.py 搭配 '+site+'chart.py 。執行 python draw.py '+k+' 圖號。無法執行時只給相符的畫圖網址。']
             for geo,b in p['boundaries'].items():
                 url=site+('districts.json' if geo=='districts' else 'geo/'+geo+'.json')
-                body+=['另取界線 '+geo+' '+url,b['credit']+' '+b['terms'],b['format']]
+                body+=['單區小檔索引 '+site+'direct/'+geo+'.txt','另取界線 '+geo+' '+url,b['credit']+' '+b['terms'],b['format']]
             if rows:
                 body.extend(['僅數值 '+site+'api/'+k+'.json','統計表 '+p['csv'],f'共 {len(rows)} 筆。第一列核對 '+' | '.join(rows[0])])
             else:
@@ -149,6 +155,8 @@ def publish(cards,groups,site,dump):
                 lines.append('另查來源，沒有本站數值 '+site+str(part))
         write(root/(topic+'.txt'),lines)
         index.append(dict(topic=label,count=count,url=site+'lite/'+topic+'.txt'))
+    import direct32
+    direct32.build(site,packets)
     first_page(site,packets,groups)
     dump(root/'index.json',index)
     # Split file checks so a single request doesn't need every card's digests.

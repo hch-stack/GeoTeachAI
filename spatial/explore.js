@@ -168,7 +168,7 @@ async function tiles([w,s,e,n],py){
 
 let places={},shore=[],view=boxes[1],anchor
 const canvas=$('window'),ctx=canvas.getContext('2d')
-const norm=s=>s.trim().toLowerCase().replaceAll('台','臺')
+const norm=s=>s.normalize('NFKC').replace(/\s+/g,'').toLowerCase().replaceAll('台','臺').replaceAll('印尼','印度尼西亞').replaceAll('台北市','臺北市')
 function changeBox(b){
  zone=''
  coords.forEach((c,i)=>c.value=b[i])
@@ -205,7 +205,7 @@ $('locate').oninput=()=>{
  const key=norm($('locate').value).replace('中國','中華人民共和國')
  $('matches').replaceChildren()
  if(!key)return
- const names=Object.keys(places).filter(k=>norm(k).includes(key)).sort((a,b)=>a.length-b.length)
+ const names=Object.keys(places).filter(k=>norm(k).includes(key)).sort((a,b)=>Number(b.split(" ").some(t=>norm(t)===key))-Number(a.split(" ").some(t=>norm(t)===key))||a.length-b.length)
  $('hint').textContent=names.length?'請選擇地名':'沒有相符地名，可改用地圖框選。'
  for(const name of names.slice(0,12)){
   const b=document.createElement('button');b.type='button';b.textContent=name;b.onclick=()=>usePlace(name);$('matches').append(b)
@@ -241,11 +241,33 @@ function recommend(){
  let text=norm($('question').value).replaceAll('中國','中華人民共和國')
  const why=$('why')
  if(!text){why.textContent='請先寫下研究地點和想比較的現象。';return}
- const matches=Object.keys(places).flatMap(name=>name.split(' ').slice(0,1).filter(a=>a.length>=2&&text.includes(norm(a))).map(a=>({name,a}))).sort((a,b)=>b.a.length-a.a.length)
+ const matches=[]
+ let rest=text
+ for(const name of Object.keys(places).sort((a,b)=>b.split(' ')[0].length-a.split(' ')[0].length)){
+  const a=name.split(' ')[0],key=norm(a)
+  if(key.length>=2&&rest.includes(key)){matches.push({name,a});rest=rest.replaceAll(key,'')}
+ }
  if(!matches.length){why.textContent='請先選定地名或框選，並手動選擇適合的圖層。';return}
+ matches.sort((a,b)=>text.indexOf(norm(a.a))-text.indexOf(norm(b.a)))
  const {name,a}=matches[0],box=places[name],tw=isTW(box)
- if(matches.some(m=>!a.includes(m.a)&&!(m.a==='臺灣'&&tw))){why.textContent='一次請先問一個地區，或框選共同的研究範圍。';return}
- text=text.replace(norm(a),'')
+ const areas=matches.filter(r=>!(r.a==='臺灣'&&matches.length>1&&matches.every(m=>isTW(places[m.name]))))
+ const kinds=[['quakes',/地震|震央/],['temperature',/氣溫|均溫/],['wind',/風速/],['rain',/雨量|降水量/]].filter(r=>r[1].test(rest))
+ if(areas.length===2&&kinds.length===1&&/預報|最新|現在|明天|即時|今天|每小時/.test(rest)){why.textContent='本頁僅提供歷史資料，不能推算即時或未來天氣。';return}
+ if(areas.length===2&&kinds.length===1&&!/雨日|風向|逐日|風險|原因|造成|為什麼/.test(rest)){
+  const kind=kinds[0][0],period=Number(rest.match(/(\d{1,2})月/)?.[1]||0)
+  const weather=areas.every(r=>/市$|縣$/.test(r.a)&&r.a.length===3)
+  const years=Array.from(rest.matchAll(/(?:19|20)\d{2}/g),m=>Number(m[0]))
+  if(years.some(y=>kind==='quakes'?y<2020||y>2024:y<2023||y>(period?2025:2024))||(/\d月/.test(rest)&&!period)){why.textContent='指定時間不在可比較範圍。';return}
+  if((kind==='quakes'||weather)&&period<=12){
+   const link=document.createElement('a')
+   link.href='compare.html?'+new URLSearchParams({left:areas[0].name,right:areas[1].name,kind,period})
+   link.textContent='比較 '+areas.map(r=>r.a).join(' 和 ')
+   why.textContent=kind==='quakes'?'限 2020–2024 年規模 6 以上區內震央。':'雨量全年限 2023–2024，各月限 2023–2025，均溫與風速請選月份。'
+   why.append(link);return
+  }
+ }
+ if(areas.length>1){why.textContent='請選兩個地區和一個指標，例如臺北市與臺中市年雨量。';return}
+ text=rest
  const useRain=tw&&/自動站|自動氣象站/.test(text)&&/降水|雨量|雨日/.test(text)
  if(useRain)text=text.replace('2026年','')
  if(/逐年|歷年|機場|(?:19|20)\d{2}年|年雨量|年降水/.test(text)){why.textContent='本頁無法依指定年份篩選，請查逐年觀測來源。';return}

@@ -29,6 +29,9 @@ def soil(lon, lat):
            '&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean')
     with urlopen(url, timeout=25) as response:
         data = json.loads(response.read(131072))
+    return soil_result(x,y,url,data)
+
+def soil_result(x,y,url,data):
     geom = data['geometry']
     if (data['type'] != 'Feature' or geom['type'] != 'Point'
             or geom['coordinates'] != [x, y]):

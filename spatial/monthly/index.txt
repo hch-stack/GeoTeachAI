@@ -1,0 +1,55 @@
+同縣市可能分多檔，請取齊後再比較。缺月不可補零。2025 年 9 月旗標待查，不做該年年雨量比較。
+南投縣 10 站 C0H890埔里 C0H960草屯 C0H990昆陽 C0H9A0神木村 C0H9C0合歡山 C0I010廬山 C0I080信義 C0I110竹山 C0I360水里 C0I370魚池 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0H890.json
+南投縣 10 站 C0I380集集 C0I390仁愛 C0I410名間 C0I420國姓 C0I460南投 C0I480梅峰 C0I490萬大林道 C0I520玉山風口 C0I530小奇萊 C0I540奇萊稜線 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0I380.json
+嘉義市 1 站 C0M730嘉義市東區 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0M730.json
+嘉義縣 10 站 C0M520東後寮 C0M530奮起湖 C0M640中埔 C0M650朴子 C0M660溪口 C0M670大林 C0M680太保 C0M690水上 C0M700竹崎 C0M710東石 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0M520.json
+嘉義縣 10 站 C0M720番路 C0M740六腳 C0M750布袋 C0M760民雄 C0M770嘉義梅山 C0M780鹿草 C0M790新港 C0M800茶山 C0M810里佳 C0M820達邦 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0M720.json
+嘉義縣 3 站 C0M850表湖 C0M860新美 C0M880好美里 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0M850.json
+基隆市 5 站 C0B010七堵 C0B020基隆嶼 C0B040大武崙 C0B050八斗子 C0B060暖暖 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0B010.json
+宜蘭縣 10 站 C0U520雙連埤 C0U600礁溪 C0U650玉蘭 C0U710太平山 C0U720南山 C0U750龜山島 C0U760東澳 C0U770南澳 C0U780五結 C0U860頭城 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0U520.json
+宜蘭縣 10 站 C0U870大礁溪 C0U880北關 C0U890三星 C0U900內城 C0U910冬山 C0U940羅東 C0U950鶯子嶺 C0U960翠峰湖 C0U970大福 C0U980坪林石牌 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0U870.json
+宜蘭縣 10 站 C0U990員山 C0UA00土場 C0UA10鴛鴦湖 C0UA20多加屯 C0UA30白嶺 C0UA40西德山 C0UA50西帽山 C0UA60樟樹山 C0UA70桃源谷 C0UA80大溪漁港 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0U990.json
+宜蘭縣 4 站 C0UA90石城 C0UB00淡江大學蘭陽校園 C0UB10蘇澳 C0UB20壯圍 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0UA90.json
+屏東縣 10 站 C0R100尾寮山 C0R130阿禮 C0R140瑪家 C0R150三地門 C0R160鹽埔 C0R190赤山 C0R220潮州 C0R270琉球嶼 C0R280檳榔 C0R320車城 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0R100.json
+屏東縣 10 站 C0R341牡丹 C0R350貓鼻頭 C0R440大漢山 C0R470高樹 C0R480長治 C0R520崁頂 C0R540佳冬 C0R560新園 C0R570麟洛 C0R580南州 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0R341.json
+屏東縣 10 站 C0R590里港 C0R600舊泰武 C0R620墾雷 C0R640東港 C0R650竹田 C0R660枋寮 C0R670楓港 C0R680佳樂水 C0R690墾丁 C0R700枋山 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0R590.json
+屏東縣 10 站 C0R710龍磐 C0R720旭海 C0R730大坪頂 C0R740獅子 C0R750四林格山 C0R760南仁湖 C0R770保力 C0R780滿州 C0R790九棚 C0R800丹路 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0R710.json
+屏東縣 10 站 C0R810內獅 C0R820白鷺 C0R830高士 C0R840牡丹池山 C0R850林邊 C0R860鼻頭 C0R870興海 C0R880後壁湖 C0R890山海 C0R900竹坑 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0R810.json
+屏東縣 4 站 C0R910下寮 C0R920塭仔 C0R930萬丹 C0R940加祿堂 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0R910.json
+彰化縣 10 站 C0G620芬園 C0G650員林 C0G660溪湖 C0G720溪州 C0G730二林 C0G740大城 C0G770福興 C0G780秀水 C0G800埔鹽 C0G810埔心 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0G620.json
+彰化縣 10 站 C0G820田尾 C0G830埤頭 C0G860社頭 C0G880二水 C0G890伸港 C0G900線西 C0G910花壇 C0G920永靖 C0G940竹塘 C0G950防潮門 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0G820.json
+彰化縣 2 站 C0G960福寶 C0G970三豐 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0G960.json
+新北市 10 站 C0A520山佳 C0A530坪林 C0A550泰平 C0A570桶後 C0A640石碇 C0A860大坪 C0A870五指山 C0A890雙溪 C0A931三和 C0A940金山 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0A520.json
+新北市 10 站 C0A950鼻頭角 C0A970三貂角 C0AC60三峽 C0ACA0新莊 C0AD00三芝 C0AD10八里 C0AD30蘆洲 C0AD40土城 C0AD50鶯歌 C0AG80中和 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0A950.json
+新北市 10 站 C0AH00汐止 C0AH10永和 C0AH30五分山 C0AH50林口 C0AH80深坑 C0AH90福山植物園 C0AI00五股 C0AI10屈尺 C0AI20白沙灣 C0AI30三重 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0AH00.json
+新北市 8 站 C0AJ20野柳 C0AJ30淡水觀海 C0AJ40石門 C0AJ50水湳洞 C0AJ60六塊厝 C0AJ70田寮 C0AJ80板橋 C0AJ90澳底 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0AJ20.json
+新竹市 3 站 C0D660新竹市東區 C0D670海天一線 C0D680香山濕地 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0D660.json
+新竹縣 9 站 C0D360梅花 C0D540橫山 C0D550雪霸 C0D560竹東 C0D580寶山 C0D590新豐 C0D650湖口 C0D690外湖 C0D700關西 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0D360.json
+桃園市 10 站 C0C460復興 C0C490八德 C0C590觀音 C0C620蘆竹 C0C630大溪 C0C650平鎮 C0C660楊梅 C0C670龍潭 C0C680龜山 C0C700中壢 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0C460.json
+桃園市 5 站 C0C710大溪永福 C0C720竹圍 C0C730中大臨海站 C0C740觀音工業區 C0C750新興坑尾 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0C710.json
+澎湖縣 5 站 C0W120西嶼 C0W130花嶼 C0W180七美 C0W190望安 C0W200湖西 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0W120.json
+臺中市 10 站 C0F0A0雪山圈谷 C0F0B0石岡 C0F0C0中坑 C0F0D0審馬陣 C0F0E0南湖圈谷 C0F850東勢 C0F970大坑 C0F9I0神岡 C0F9K0大安 C0F9L0后里 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0F0A0.json
+臺中市 10 站 C0F9M0豐原 C0F9N0大里 C0F9O0潭子 C0F9P0清水 C0F9Q0外埔 C0F9R0龍井 C0F9S0烏日 C0F9T0西屯 C0F9U0南屯 C0F9V0新社 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0F9M0.json
+臺中市 8 站 C0F9X0大雅(中科園區) C0F9Y0桃山 C0F9Z0雪山東峰 C0FA10松柏 C0FA20溫寮 C0FA30梧棲 C0FA40臺中電廠 C0FA50霧峰 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0F9X0.json
+臺北市 10 站 C0A770科教館 C0A980社子 C0A9C0天母 C0A9F0內湖 C0AC40大屯山 C0AC70信義 C0AC80文山 C0AH40平等 C0AH70松山 C0AI40石牌 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0A770.json
+臺南市 10 站 C0N010鯤鯓國小 C0N020城西 C0N030四草 C0N040蘆竹溝 C0N050蚵寮 C0O830北寮 C0O840王爺宮 C0O860大內 C0O900善化 C0O960崎頂 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0N010.json
+臺南市 10 站 C0O970虎頭埤 C0O980新市 C0O990媽廟 C0X050東河 C0X080佳里 C0X100臺南市北區 C0X110臺南市南區 C0X120麻豆 C0X130官田 C0X140西港 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0O970.json
+臺南市 10 站 C0X150安定 C0X160仁德 C0X170關廟 C0X180山上 C0X190安平 C0X200左鎮 C0X210白河 C0X220學甲 C0X230鹽水 C0X240關子嶺 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0X150.json
+臺南市 7 站 C0X250新營 C0X260後壁 C0X280將軍 C0X290北門 C0X300鹿寮 C0X310七股 C0X320柳營 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0X250.json
+臺東縣 10 站 C0S660下馬 C0S690太麻里 C0S700知本 C0S710鹿野 C0S730綠島 C0S740池上 C0S750向陽 C0S760紅石 C0S770大溪山 C0S790金崙 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0S660.json
+臺東縣 10 站 C0S810東河 C0S830長濱 C0S840南田 C0S900蘭嶼高中 C0S910蘭嶼燈塔 C0S920金峰嘉蘭 C0S930延平 C0S940石寧山 C0S950七塊厝 C0S960香蘭 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0S810.json
+臺東縣 10 站 C0S970加津林 C0S980勝林山 C0S990山豬窟 C0SA00歷坵 C0SA10檳榔四格山 C0SA20金崙山 C0SA30都歷 C0SA60知本（水試所） C0SA80土坂 C0SA90達仁林場 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0S970.json
+花蓮縣 10 站 C0T790大禹嶺 C0T820天祥 C0T870鯉魚潭 C0T900西林 C0T960光復 C0T9A0月眉山 C0T9B0水源 C0T9D0和中 C0T9E0大坑 C0T9F0水璉 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0T790.json
+花蓮縣 10 站 C0T9G0鳳林山 C0T9H0加路蘭山 C0T9I0豐濱 C0T9M0靜浦 C0T9N0富里 C0Z020明里 C0Z050佳心 C0Z061玉里 C0Z070舞鶴 C0Z080富源 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0T9G0.json
+花蓮縣 10 站 C0Z100東華 C0Z150吉安光華 C0Z160鳳林 C0Z170卓溪 C0Z180新城 C0Z190富世 C0Z200萬榮 C0Z210瑞穗 C0Z220和平林道 C0Z230和平 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0Z100.json
+花蓮縣 8 站 C0Z250瑞穗林道 C0Z270蕃薯寮 C0Z280德武 C0Z290赤柯山 C0Z300東里 C0Z310清水斷崖 C0Z320清水林道 C0Z330安通山 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0Z250.json
+苗栗縣 10 站 C0E420竹南 C0E430南庄 C0E550明德 C0E590通霄 C0E610馬都安 C0E730頭份 C0E740造橋 C0E750苗栗 C0E780銅鑼 C0E791卓蘭 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0E420.json
+苗栗縣 8 站 C0E810西湖 C0E820獅潭 C0E830苑裡 C0E850大河 C0E870高鐵苗栗 C0E910海埔 C0E920通霄漁港 C0E930龍鳳 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0E810.json
+連江縣 2 站 C0W110東莒 C0W220北竿 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0W110.json
+金門縣 3 站 C0W140金沙 C0W150金寧 C0W160烏坵 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0W140.json
+雲林縣 10 站 C0K291宜梧 C0K330虎尾 C0K390土庫 C0K400斗六 C0K410北港 C0K420西螺 C0K430褒忠 C0K440二崙 C0K450大埤 C0K460斗南 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0K291.json
+雲林縣 10 站 C0K470林內 C0K480莿桐 C0K500元長 C0K510水林 C0K530臺西 C0K550蔦松 C0K560棋山 C0K580高鐵雲林 C0K590雲林東勢 C0K600箔子寮 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0K470.json
+高雄市 10 站 C0V210復興 C0V350溪埔 C0V360內門 C0V370古亭坑 C0V400阿公店 C0V440鳳山 C0V450鳳森 C0V490新興 C0V530阿蓮 C0V610梓官 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0V210.json
+高雄市 10 站 C0V620永安 C0V630茄萣 C0V640湖內 C0V650彌陀 C0V660岡山 C0V680仁武 C0V690鼓山 C0V700三民 C0V710苓雅 C0V720林園 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0V620.json
+高雄市 10 站 C0V730大寮 C0V740旗山 C0V750路竹 C0V760橋頭 C0V770大社 C0V790萬山 C0V800六龜 C0V810左營 C0V820小林 C0V840鳳鼻頭 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0V730.json
+高雄市 6 站 C0V850蚵仔寮 C0V860南寮 C0V870文安 C0V880興達 C0V890前鎮 C0V900汕尾 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/C0V850.json

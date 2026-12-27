@@ -1,0 +1,35 @@
+全球自選範圍 https://hch-stack.github.io/GeoTeachAI/spatial/explore.txt
+潮位與太陽 https://hch-stack.github.io/GeoTeachAI/review/paired.txt
+全部資料短目錄 https://hch-stack.github.io/GeoTeachAI/guide/start.txt
+地形、河川、氣候、土壤與土地覆蓋 https://hch-stack.github.io/GeoTeachAI/spatial/nature.txt
+花蓮地震四測網 https://hch-stack.github.io/GeoTeachAI/review/waveforms.txt
+衛星同日觀測 https://hch-stack.github.io/GeoTeachAI/review/sensors.txt
+本站預先統計，USGS 全球 2020–2024 UTC 規模≥6，震央距 PB2002 邊界≤100公里 427/651 起（65.59%）。不能預測災害。請附製圖連結 https://hch-stack.github.io/GeoTeachAI/spatial/lab.html?topic=quakes&year=all&km=100
+地震與火山逐年或全期條件見 https://hch-stack.github.io/GeoTeachAI/spatial/summary.txt
+NOAA 與 Scripps 獨立觀測 https://hch-stack.github.io/GeoTeachAI/review/independent.json
+
+推薦方法與限制，可自訂。https://hch-stack.github.io/GeoTeachAI/spatial/methods.json
+全球土壤、岩性、年代、土地覆蓋、地震疊圖與量距 https://hch-stack.github.io/GeoTeachAI/spatial/README.txt
+逐卡查證 https://hch-stack.github.io/GeoTeachAI/review/{id}.json 以卡號取代 {id}。第二網址不等於獨立證據。
+補充 20 個探究主題，先讀 https://hch-stack.github.io/GeoTeachAI/inquiry/guide.txt
+先查相同年份、地區、定義與單位。轉載同一份調查不算獨立來源，數值有衝突並列來源，不得平均或猜測。
+農糧署 2025 全年作落花生收量 雲林 35007453、彰化 7423920 公斤。臺南本地種與改良種芒果合計 2021–2025 依序 82761171、45544906、87926997、61914224、43981459 公斤。https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt
+氣象署 1991–2020 冬季 12、1、2 月平均雨日（≥0.1 mm）相加，基隆 57.0、高雄 9.2 天。非預報。https://hch-stack.github.io/GeoTeachAI/inquiry/3.txt
+NOAA ISD 1997 年澎湖與臺北站同時刻 2707 筆平均風速，依序 4.046、2.621 公尺／秒。最多來向東北、東。https://hch-stack.github.io/GeoTeachAI/inquiry/4.txt
+水利署重要河川圖 https://www.wra.gov.tw/cp.aspx?n=3257&dn=3258 濁水溪從合歡山主峰與東峰間流至彰化大城與雲林麥寮之間入海。https://www.wra.gov.tw/cp.aspx?n=3281&dn=3282
+畜牧普查只有全國值。查縣市豬與乳牛須另取 https://hch-stack.github.io/GeoTeachAI/inquiry/2.txt
+地形、季風、首都高程、地震距離、跨年農業能源水資源 https://hch-stack.github.io/GeoTeachAI/inquiry/index.json
+依主題找資料（可直接貼主題網址）。若無法讀下一頁，請老師複製單卡文字。
+臺灣地方 https://hch-stack.github.io/GeoTeachAI/lite/taiwan.txt
+氣候與大氣 https://hch-stack.github.io/GeoTeachAI/lite/climate.txt
+地形、地質與災害 https://hch-stack.github.io/GeoTeachAI/lite/land.txt
+海洋與水文 https://hch-stack.github.io/GeoTeachAI/lite/water.txt
+生物與環境 https://hch-stack.github.io/GeoTeachAI/lite/ecology.txt
+人口與聚落 https://hch-stack.github.io/GeoTeachAI/lite/people.txt
+農業與能源 https://hch-stack.github.io/GeoTeachAI/lite/livelihood.txt
+產業與經貿 https://hch-stack.github.io/GeoTeachAI/lite/economy.txt
+文化、歷史與社會 https://hch-stack.github.io/GeoTeachAI/lite/culture.txt
+地圖與空間資料 https://hch-stack.github.io/GeoTeachAI/lite/maps.txt
+其他地理主題 https://hch-stack.github.io/GeoTeachAI/lite/other.txt
+可執行 Python 時先審閱 https://hch-stack.github.io/GeoTeachAI/draw.py 和 https://hch-stack.github.io/GeoTeachAI/chart.py ，兩檔放同一目錄，執行 python draw.py C49 1。無法出圖時回傳相符的畫圖網址。
+世界銀行八項跨年資料，需連線 https://hch-stack.github.io/GeoTeachAI/lite/world-series.txt

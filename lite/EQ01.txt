@@ -8,6 +8,7 @@ USGS 美國公眾領域政策，限事件事實 https://www.usgs.gov/information
 建議 用球面距離篩選指定範圍並按事件去重，不推算發生率。 留意 直線距離不是道路距離，範圍內事件數不是風險。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/EQ01.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py EQ01 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
 另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
 Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
 [代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
