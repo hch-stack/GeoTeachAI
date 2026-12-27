@@ -44,7 +44,7 @@ def main(args):
             print(r['number'],r['title'],r['params']['chart'],r['url'])
         return
     number=int(args[1])
-    drawing,note,table=plot(packet,number)
+    drawing,note,*optional_table=plot(packet,number)
     route=packet['routes'][number-1]
     out=Path(f'{key}-{number}.svg')
     out.write_text(drawing,encoding='utf-8')

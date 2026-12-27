@@ -49,7 +49,8 @@ class Ready(unittest.TestCase):
                     if geo:self.assertTrue(r['rule'] and 'unmatched' in r)
                     if p['access']=='snapshot':
                         shapes=p['boundaries'][geo]['shapes'] if geo else {}
-                        self.assertEqual(g.plot(p,number),json.loads(chart.render(route,'',shapes,original)),(key,number))
+                        drawing,note,*optional_table=g.plot(p,number)
+                        self.assertEqual([drawing,note,*optional_table],json.loads(chart.render(route,'',shapes,original)),(key,number))
         self.assertFalse(routes)
         self.assertEqual(seen,{k for k,v in cards.items() if v['access'] in ('csv','live')})
 
