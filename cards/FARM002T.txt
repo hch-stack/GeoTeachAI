@@ -1,0 +1,12 @@
+FARM002T 2025 食用玉米｜各鄉鎮市區的種植面積與收量
+https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+https://data.gov.tw/dataset/7302
+含界線 https://hch-stack.github.io/GeoTeachAI/api/crops-town.json
+含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/FARM002T.json
+2025 年全年作 · 公頃、公斤
+https://hch-stack.github.io/GeoTeachAI/samples/FARM002T.csv
+未列地區不是零。全年面積可重複計作，不等於土地面積。勿混加縣市與鄉鎮。依本表原值，其他報表或加總可能有尾差。
+若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
+2025 食用玉米｜各鄉鎮市區種植面積（公頃） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM002T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
+2025 食用玉米｜各鄉鎮市區收量（公斤） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=FARM002T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

@@ -136,7 +136,7 @@ function settings(r){
  $('title').textContent=r.title;document.title=r.title+'｜GeoTeachAI';$('share').textContent='複製製圖連結'
  $('details').href='data/'+id+'.html';$('csv').hidden=id==='R3901';$('csv').href='samples/'+id+'.csv'
  $('fallback').hidden=id!=='R3901'
- $('process').textContent=r.credit+'。'+({C02:'以代碼配對世界銀行經濟體與底圖，缺資料留灰。',C08:'先加總同區人口。比例為 65 歲以上人口除以戶籍人口。圓面積依選定人數縮放。',C49:'同區高齡人口除以戶籍總人口，依原始比例製圖。',R3901:'檢核 27 個單位及資料版本，總數含聯邦區，州排名不含。'}[id]||'只使用選定的統計範圍。請查看資料卡的期間、單位和限制。')
+ $('process').textContent=r.credit+'。'+({C02:'以代碼配對世界銀行經濟體與底圖，缺資料留灰。',C08:'先加總同區人口。比例為 65 歲以上人口除以戶籍人口。圓面積依選定人數縮放。',C49:'同區高齡人口除以戶籍總人口，依原始比例製圖。',R3901:'檢核 27 個單位及資料版本，總數含聯邦區，州排名不含。'}[id]||(r.meta?.crop?'依行政區代碼與全名比對，圓的面積正比於'+r.meta.field+'。未列地區保留灰色。'+r.meta.limit:'只使用選定的統計範圍。請查看資料卡的期間、單位和限制。'))
 }
 $('share').onclick=async()=>{try{await navigator.clipboard.writeText(current.url);$('share').textContent='已複製連結'}catch{status(current.url)}}
 $('br').onchange=run

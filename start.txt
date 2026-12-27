@@ -1,9 +1,10 @@
-GeoTeachAI · 11 個主題 · 1,519 張資料卡 · 373 份 CSV · 1 組連線取值。
+GeoTeachAI · 11 個主題 · 1,539 張資料卡 · 393 份 CSV · 1 組連線取值。
 AI 快速指引 https://hch-stack.github.io/GeoTeachAI/START.md
 地圖資料包 https://hch-stack.github.io/GeoTeachAI/api/maps.json
 完整表格資料包 https://hch-stack.github.io/GeoTeachAI/api/tables.json
 AI 分頁來源目錄 https://hch-stack.github.io/GeoTeachAI/api/discovery.json
 臺灣農業與農情查詢 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+2025 臺灣作物含界線 https://hch-stack.github.io/GeoTeachAI/api/crops.json
 單頁摘要 https://hch-stack.github.io/GeoTeachAI/quick.html
 先讀 https://hch-stack.github.io/GeoTeachAI/index.json
 程式取用 https://hch-stack.github.io/GeoTeachAI/api/guide.json

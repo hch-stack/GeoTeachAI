@@ -2090,5 +2090,335 @@
   "limit": "讀取 data，橫線不視為零，請回資料集確認年度與欄位單位。",
   "terms": "政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。",
   "format": "JSON"
+ },
+ {
+  "id": "FARMRICEC",
+  "title": "2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricecity_cond.jsp",
+   "https://data.gov.tw/dataset/174507"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "稻米（六類稻作）",
+   "code": "RICE",
+   "codes": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ]
+  }
+ },
+ {
+  "id": "FARMRICET",
+  "title": "2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgricemeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/174507"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "稻米（六類稻作）",
+   "code": "RICE",
+   "codes": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06"
+   ]
+  }
+ },
+ {
+  "id": "FARM601C",
+  "title": "2025 香蕉｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "香蕉",
+   "code": "601",
+   "codes": [
+    "601"
+   ]
+  }
+ },
+ {
+  "id": "FARM601T",
+  "title": "2025 香蕉｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "香蕉",
+   "code": "601",
+   "codes": [
+    "601"
+   ]
+  }
+ },
+ {
+  "id": "FARM602C",
+  "title": "2025 鳳梨｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "鳳梨",
+   "code": "602",
+   "codes": [
+    "602"
+   ]
+  }
+ },
+ {
+  "id": "FARM602T",
+  "title": "2025 鳳梨｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "鳳梨",
+   "code": "602",
+   "codes": [
+    "602"
+   ]
+  }
+ },
+ {
+  "id": "FARM620C",
+  "title": "2025 本地種芒果｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "本地種芒果",
+   "code": "620",
+   "codes": [
+    "620"
+   ]
+  }
+ },
+ {
+  "id": "FARM620T",
+  "title": "2025 本地種芒果｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "本地種芒果",
+   "code": "620",
+   "codes": [
+    "620"
+   ]
+  }
+ },
+ {
+  "id": "FARM621C",
+  "title": "2025 改良種芒果｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "改良種芒果",
+   "code": "621",
+   "codes": [
+    "621"
+   ]
+  }
+ },
+ {
+  "id": "FARM621T",
+  "title": "2025 改良種芒果｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "改良種芒果",
+   "code": "621",
+   "codes": [
+    "621"
+   ]
+  }
+ },
+ {
+  "id": "FARM305C",
+  "title": "2025 茶葉（茶）｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "茶葉（茶）",
+   "code": "305",
+   "codes": [
+    "305"
+   ]
+  }
+ },
+ {
+  "id": "FARM305T",
+  "title": "2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "茶葉（茶）",
+   "code": "305",
+   "codes": [
+    "305"
+   ]
+  }
+ },
+ {
+  "id": "FARM419C",
+  "title": "2025 甘藍｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "甘藍",
+   "code": "419",
+   "codes": [
+    "419"
+   ]
+  }
+ },
+ {
+  "id": "FARM419T",
+  "title": "2025 甘藍｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "甘藍",
+   "code": "419",
+   "codes": [
+    "419"
+   ]
+  }
+ },
+ {
+  "id": "FARM001C",
+  "title": "2025 硬質玉米｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "硬質玉米",
+   "code": "001",
+   "codes": [
+    "001"
+   ]
+  }
+ },
+ {
+  "id": "FARM001T",
+  "title": "2025 硬質玉米｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "硬質玉米",
+   "code": "001",
+   "codes": [
+    "001"
+   ]
+  }
+ },
+ {
+  "id": "FARM002C",
+  "title": "2025 食用玉米｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "食用玉米",
+   "code": "002",
+   "codes": [
+    "002"
+   ]
+  }
+ },
+ {
+  "id": "FARM002T",
+  "title": "2025 食用玉米｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "食用玉米",
+   "code": "002",
+   "codes": [
+    "002"
+   ]
+  }
+ },
+ {
+  "id": "FARM201C",
+  "title": "2025 甘藷｜各縣市的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "county",
+   "name": "甘藷",
+   "code": "201",
+   "codes": [
+    "201"
+   ]
+  }
+ },
+ {
+  "id": "FARM201T",
+  "title": "2025 甘藷｜各鄉鎮市區的種植面積與收量",
+  "links": [
+   "https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp",
+   "https://data.gov.tw/dataset/7302"
+  ],
+  "crop": {
+   "scale": "town",
+   "name": "甘藷",
+   "code": "201",
+   "codes": [
+    "201"
+   ]
+  }
  }
 ]

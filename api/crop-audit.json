@@ -1,0 +1,760 @@
+{
+  "date": "2026-12-27",
+  "period": "114年全年作",
+  "method": "保留各尺度主表逐列值。縣市用單項收量排行複核，鄉鎮用 pgcropmea_all.jsp複核（稻作用反向排序）。均為同源。異值另列分縣明細，未推定差異原因。合計列與逐列加總分列。",
+  "reports": {
+    "601county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "601",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "69c7e28ec3be8816f158a39cd298c35eca593c9f5760c6dd988b02974805460d",
+      "count": 21,
+      "total_ha_kg": [
+        "14769.84",
+        "286139737"
+      ],
+      "sum_ha_kg": [
+        "14769.84",
+        "286139736"
+      ]
+    },
+    "601town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "601",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "acbcb8991ae0381517aa32e4558a165b0b24533c189a1fc9d4783176784aad47",
+      "count": 333,
+      "total_ha_kg": [
+        "14769.84",
+        "286139744"
+      ],
+      "sum_ha_kg": [
+        "14769.84",
+        "286139737"
+      ]
+    },
+    "602county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "602",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "eaa175bab0408699ef3245756ad1b77360b9b7118c56aa8b6301554c49101cb5",
+      "count": 17,
+      "total_ha_kg": [
+        "10700.09",
+        "343827129"
+      ],
+      "sum_ha_kg": [
+        "10700.09",
+        "343827129"
+      ]
+    },
+    "602town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "602",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "e30a0b6a1472c781f0272684e8a7a618e00fc8f1939db024c17d844972592bd0",
+      "count": 202,
+      "total_ha_kg": [
+        "10700.09",
+        "343827136"
+      ],
+      "sum_ha_kg": [
+        "10700.09",
+        "343827129"
+      ]
+    },
+    "620county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "620",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "14285f5ef3cfe2ac14fda15d6ffad3b30e5656176b0c7d11a8ea0532877cc4e4",
+      "count": 17,
+      "total_ha_kg": [
+        "2211.51",
+        "10463533"
+      ],
+      "sum_ha_kg": [
+        "2211.51",
+        "10463531"
+      ]
+    },
+    "620town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "620",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "65be31169728976efc78cb9a38842d4d7bf712cdc26926ead5561a55fda78ded",
+      "count": 175,
+      "total_ha_kg": [
+        "2211.51",
+        "10463533"
+      ],
+      "sum_ha_kg": [
+        "2211.51",
+        "10463533"
+      ]
+    },
+    "621county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "621",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "4894acc59396f26c05970feaed09c85543446f15c35e3af15254edd423171676",
+      "count": 17,
+      "total_ha_kg": [
+        "13954.35",
+        "92114044"
+      ],
+      "sum_ha_kg": [
+        "13954.35",
+        "92114043"
+      ]
+    },
+    "621town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "621",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "06668b0e18cb953150f234e73d956dc3b25ba6523777ac388ecc823eb930f73f",
+      "count": 262,
+      "total_ha_kg": [
+        "13954.35",
+        "92114048"
+      ],
+      "sum_ha_kg": [
+        "13954.35",
+        "92114046"
+      ]
+    },
+    "305county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "305",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "ebfdb1773370f29509e7f18e2855d423b841708410bc5faacee87d93a5c0571a",
+      "count": 18,
+      "total_ha_kg": [
+        "12128.17",
+        "13902382"
+      ],
+      "sum_ha_kg": [
+        "12128.17",
+        "13902380"
+      ]
+    },
+    "305town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "305",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "44b134febe1f58a0ede2a2d7c53fc4d05cd22c1d35bc0bab73e84caeb5bd0524",
+      "count": 113,
+      "total_ha_kg": [
+        "12128.17",
+        "13902382"
+      ],
+      "sum_ha_kg": [
+        "12128.17",
+        "13902383"
+      ]
+    },
+    "419county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "419",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "a1b015ec6ab9ca5647560ece8cff2541e6953d0ab77f31e0387dcd46f3db3bd4",
+      "count": 21,
+      "total_ha_kg": [
+        "8522.72",
+        "443807791"
+      ],
+      "sum_ha_kg": [
+        "8522.72",
+        "443807791"
+      ]
+    },
+    "419town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "419",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "13af58c887b826bf1b77ff5579f10f396e5497aecada11c5b87a4bdc56615ff4",
+      "count": 292,
+      "total_ha_kg": [
+        "8522.72",
+        "443807776"
+      ],
+      "sum_ha_kg": [
+        "8522.72",
+        "443807783"
+      ]
+    },
+    "001county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "001",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "69390b145087689e89443d8bd9d410d8313705cdaae134f586c6fcd5ef78624e",
+      "count": 14,
+      "total_ha_kg": [
+        "25848.98",
+        "120807396"
+      ],
+      "sum_ha_kg": [
+        "25848.98",
+        "120807397"
+      ]
+    },
+    "001town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "001",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "bcfcdf560a361c69f9ce536bf14f332dd30fb7f9b8dafedb5f5c10fa1d04a94e",
+      "count": 97,
+      "total_ha_kg": [
+        "25848.98",
+        "120807392"
+      ],
+      "sum_ha_kg": [
+        "25848.98",
+        "120807394"
+      ]
+    },
+    "002county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "002",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "ffd06bac0e4a870f901851f0651f09efa54b7689702750bd7e1907242e8d4bc1",
+      "count": 21,
+      "total_ha_kg": [
+        "14994.03",
+        "130147928"
+      ],
+      "sum_ha_kg": [
+        "14994.03",
+        "130147928"
+      ]
+    },
+    "002town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "002",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "c3313b7549ac1f6af0f47f8c0b6a4ed6c99560b9bdbe44e170055605a4c7d925",
+      "count": 319,
+      "total_ha_kg": [
+        "14994.03",
+        "130147928"
+      ],
+      "sum_ha_kg": [
+        "14994.03",
+        "130147928"
+      ]
+    },
+    "201county": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropcity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "201",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "fc8089c9a2aef030a08bd5873f3c9c7f83673fb74d5e7828b396eb2f7a53c1fd",
+      "count": 21,
+      "total_ha_kg": [
+        "10143.50",
+        "232273716"
+      ],
+      "sum_ha_kg": [
+        "10143.50",
+        "232273717"
+      ]
+    },
+    "201town": {
+      "post": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "03",
+        "crop": "201",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "f32c47cc13a29a87a7c43c7591c8da705c2dfe74a5c68318d4ff90792323af8c",
+      "count": 250,
+      "total_ha_kg": [
+        "10143.50",
+        "232273712"
+      ],
+      "sum_ha_kg": [
+        "10143.50",
+        "232273715"
+      ]
+    },
+    "C01county": {
+      "post": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C01",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "75d4d904ba8ac5c5a6f194bbe9ab746c6d4d02a7488f0079362caac2a55b92f3",
+      "count": 18,
+      "total_ha_kg": [
+        "218604.16",
+        "1460458891"
+      ],
+      "sum_ha_kg": [
+        "218604.17",
+        "1460458891"
+      ]
+    },
+    "C01town": {
+      "post": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C01",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "9d75243d1d8a4b09a77d28225c8f35b99a5c56f7f46cfe157894f08434ad6f89",
+      "count": 263,
+      "total_ha_kg": [
+        "218604.17",
+        "1460458891"
+      ],
+      "sum_ha_kg": [
+        "218604.17",
+        "1460458891"
+      ]
+    },
+    "C02county": {
+      "post": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C02",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "80b5159a5a95937c4fa8e5c98a8852424ca18f9d5dee25cbcd0b2f1a13834e48",
+      "count": 18,
+      "total_ha_kg": [
+        "1185.70",
+        "8527764"
+      ],
+      "sum_ha_kg": [
+        "1185.70",
+        "8527764"
+      ]
+    },
+    "C02town": {
+      "post": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C02",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "853cf9b9da7f8ca294ff8c298b0d8bf095886b4332a6557d0314d326a4e090e5",
+      "count": 263,
+      "total_ha_kg": [
+        "1185.70",
+        "8527764"
+      ],
+      "sum_ha_kg": [
+        "1185.70",
+        "8527764"
+      ]
+    },
+    "C03county": {
+      "post": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C03",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "cb21f5589583dfd744d01c651a6b791cd853141a232622532cdb973a02dd539b",
+      "count": 18,
+      "total_ha_kg": [
+        "5583.79",
+        "38720042"
+      ],
+      "sum_ha_kg": [
+        "5583.79",
+        "38720042"
+      ]
+    },
+    "C03town": {
+      "post": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C03",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "1edb21aae30d87b3160d41ae69d12729b24cb32d75e5e810c6a238a82f6063c9",
+      "count": 263,
+      "total_ha_kg": [
+        "5583.79",
+        "38720042"
+      ],
+      "sum_ha_kg": [
+        "5583.79",
+        "38720042"
+      ]
+    },
+    "C04county": {
+      "post": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C04",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "fc6f663f267f61c5f219a4e9235b04326fd39b4311da7489ddd754669351fd21",
+      "count": 18,
+      "total_ha_kg": [
+        "2676.47",
+        "17853003"
+      ],
+      "sum_ha_kg": [
+        "2676.47",
+        "17853003"
+      ]
+    },
+    "C04town": {
+      "post": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C04",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "1fc3c941af247f0a3fd26ba4a31aace7877ff3450d100f756ea7f9d96db80a45",
+      "count": 263,
+      "total_ha_kg": [
+        "2676.47",
+        "17853003"
+      ],
+      "sum_ha_kg": [
+        "2676.47",
+        "17853003"
+      ]
+    },
+    "C05county": {
+      "post": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C05",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "a23eaba6c63997a0acf7ea5cddf61508fba0d07ef1a0d098046528cec96bdff2",
+      "count": 18,
+      "total_ha_kg": [
+        "5788.21",
+        "41324039"
+      ],
+      "sum_ha_kg": [
+        "5788.21",
+        "41324039"
+      ]
+    },
+    "C05town": {
+      "post": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C05",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "d0358999e985776b5a3ab4245f4dc5d5e7590071f9acb3b00cd491861d6f11e2",
+      "count": 263,
+      "total_ha_kg": [
+        "5788.21",
+        "41324039"
+      ],
+      "sum_ha_kg": [
+        "5788.21",
+        "41324039"
+      ]
+    },
+    "C06county": {
+      "post": "https://agr.afa.gov.tw/afa/pgricecity.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C06",
+        "isPrint": "",
+        "city": "00"
+      },
+      "sha256": "4533500b5331078f832445e0067ec8d3df9afa1e41ca5c0cb7aed4a22fa2fadd",
+      "count": 18,
+      "total_ha_kg": [
+        "0.00",
+        "0"
+      ],
+      "sum_ha_kg": [
+        "0.00",
+        "0"
+      ]
+    },
+    "C06town": {
+      "post": "https://agr.afa.gov.tw/afa/pgricemeaqty_all.jsp",
+      "params": {
+        "accountingyear": "114",
+        "item": "",
+        "crop": "C06",
+        "isPrint": "",
+        "desc_asc": "desc"
+      },
+      "sha256": "0784dddccfb49aec2b913fdf87608be3b8ea43f5b834ba833d93db38c5c1ef79",
+      "count": 263,
+      "total_ha_kg": [
+        "0.00",
+        "0"
+      ],
+      "sum_ha_kg": [
+        "0.00",
+        "0"
+      ]
+    }
+  },
+  "differences": [
+    {
+      "code": "601",
+      "name": "高雄市旗山區",
+      "primary_kg": "22235760",
+      "second_kg": "22235759",
+      "detail_kg": "22235759.00"
+    },
+    {
+      "code": "602",
+      "name": "屏東縣高樹鄉",
+      "primary_kg": "22967580",
+      "second_kg": "22967579",
+      "detail_kg": "22967579.00"
+    },
+    {
+      "code": "602",
+      "name": "南投縣名間鄉",
+      "primary_kg": "31959236",
+      "second_kg": "31959235",
+      "detail_kg": "31959235.00"
+    },
+    {
+      "code": "602",
+      "name": "嘉義市東區",
+      "primary_kg": "2160282",
+      "second_kg": "2160283",
+      "detail_kg": "2160282.60"
+    },
+    {
+      "code": "419",
+      "name": "南投縣仁愛鄉",
+      "primary_kg": "71140736",
+      "second_kg": "71140734",
+      "detail_kg": "71140734.50"
+    },
+    {
+      "code": "419",
+      "name": "宜蘭縣大同鄉",
+      "primary_kg": "95673104",
+      "second_kg": "95673108",
+      "detail_kg": "95673107.90"
+    },
+    {
+      "code": "419",
+      "name": "臺中市和平區",
+      "primary_kg": "33148724",
+      "second_kg": "33148725",
+      "detail_kg": "33148725.00"
+    },
+    {
+      "code": "419",
+      "name": "雲林縣西螺鎮",
+      "primary_kg": "7973968",
+      "second_kg": "7973967",
+      "detail_kg": "7973967.30"
+    },
+    {
+      "code": "419",
+      "name": "彰化縣二林鎮",
+      "primary_kg": "6124310",
+      "second_kg": "6124311",
+      "detail_kg": "6124310.70"
+    },
+    {
+      "code": "419",
+      "name": "彰化縣溪州鄉",
+      "primary_kg": "3376182",
+      "second_kg": "3376183",
+      "detail_kg": "3376182.60"
+    },
+    {
+      "code": "201",
+      "name": "雲林縣水林鄉",
+      "primary_kg": "47799556",
+      "second_kg": "47799555",
+      "detail_kg": "47799555.00"
+    },
+    {
+      "code": "201",
+      "name": "彰化縣埔鹽鄉",
+      "primary_kg": "3048156",
+      "second_kg": "3048155",
+      "detail_kg": "3048155.40"
+    }
+  ],
+  "county_minus_towns_kg": {
+    "601臺中市": 1,
+    "601嘉義縣": -1,
+    "601高雄市": -1,
+    "602南投縣": -1,
+    "602嘉義市": 1,
+    "620宜蘭縣": -1,
+    "620臺中市": -1,
+    "621苗栗縣": -1,
+    "621彰化縣": -1,
+    "621雲林縣": -1,
+    "305新北市": -1,
+    "305桃園市": -1,
+    "305嘉義縣": -1,
+    "419宜蘭縣": 3,
+    "419苗栗縣": 1,
+    "419彰化縣": 2,
+    "419南投縣": -1,
+    "419雲林縣": -1,
+    "419臺南市": 1,
+    "419澎湖縣": 1,
+    "419臺北市": 1,
+    "419金門縣": 1,
+    "001苗栗縣": 1,
+    "001彰化縣": 1,
+    "001屏東縣": 1,
+    "002新北市": -2,
+    "002新竹縣": -2,
+    "002苗栗縣": 1,
+    "002彰化縣": 2,
+    "002雲林縣": -2,
+    "002臺南市": 2,
+    "002屏東縣": 1,
+    "002臺東縣": -1,
+    "002花蓮縣": 1,
+    "002臺北市": -1,
+    "002金門縣": 1,
+    "201宜蘭縣": -1,
+    "201苗栗縣": 2,
+    "201臺中市": 1,
+    "201彰化縣": -1,
+    "201臺南市": -1,
+    "201高雄市": 1,
+    "201屏東縣": 1
+  },
+  "csv_sha256": {
+    "FARMRICEC": "eec129b269f23a6f10f9ab1a43e6baa7af6fe6837d1995ff3e35466dc6a0e741",
+    "FARMRICET": "52c2efcb1299a29861a2c1f694073cbca2b846a1a9a4b2e849c26000aa97d3f4",
+    "FARM601C": "b7b1c0adc097594bd26ab2273aa1ce549c08f45f0841261e6f33ca3f08f43161",
+    "FARM601T": "73fe5041dd617701bb9bf4e86602b0d528fd01aef89d4985edf87085e73b31cf",
+    "FARM602C": "099f4916d007c304ff370dbff7070f019d3e7a74dc418cfe9d26ab947264c9b2",
+    "FARM602T": "a2ebd2d9352b0c7e82675633665c8600d47bb51fc1f6cc17a2f55c1ae18a679b",
+    "FARM620C": "ed960f32ad56e956180305f96d68274b1c19ea185b9866446cff8658e1d613ea",
+    "FARM620T": "53a1901944d06a2e5eefad6c31a37d34ecc8296b6b01a3a375de4b6cb04a8209",
+    "FARM621C": "21886ad558f0fa4276ad31a3ba5a6cec16a50bc21ef66083d94cd1f34e2aae99",
+    "FARM621T": "48c45950ab59491703100f6f105da113ed9c37bf113285f6df38a5b2d950c250",
+    "FARM305C": "c33bcd79fd2edbab4ceb2399f9c20caa9fb2b84a4fb114996042be91dadb3a79",
+    "FARM305T": "7c1bccf291b12b223ff5c88341c3b7cf7fa4707d64c0b4fa32fce1f9378df2cf",
+    "FARM419C": "721a6558aca363b4f6e24a1885457b25b2965dca6073262215010395795b0420",
+    "FARM419T": "f1a522505c9f3acae3645f92d5c0cfe4d7094de92dc4defe0dec6e8a9e29453b",
+    "FARM001C": "5cf65f84573992db0d12a53fe8a47d7bcbcc00a7c732f414e8bac4a729a648cf",
+    "FARM001T": "f91cc3418863114d2f3e24911398e7c0857f185cb37791b7759dd1e7fda9534b",
+    "FARM002C": "01bdb8e8e6aa21da8d83dee792529605fe15fb97247c627c38dfd4c344773bc4",
+    "FARM002T": "9cb1601d412339ae022f6249cbb6038e7478be432f38dc4780336d1118157dac",
+    "FARM201C": "631553fb39cc70481b372e9d5daa4a7cf886e2611dbd14ddcd697dcc740a442b",
+    "FARM201T": "de91b5a505323c656a4ae15695d181d95605cd05899f1e8ec86c2b00b3aff7f1"
+  }
+}

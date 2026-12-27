@@ -19,7 +19,10 @@ def publish(cards, tables, routes, site, dump):
         boundary = 'districts.json' if geo == 'districts' else 'geo/'+geo+'.json'
         shapes = json.loads(Path(boundary).read_text())
         unmatched = []
-        if params['chart'] == 'points':
+        if 'crop' in card:
+            rule = '按代碼及全名配對，圓面積代表第%d欄%s。灰色未列，不得填零。' % (route['meta']['column']+1,params['metric'])
+            assert {(r[1],r[0]) for r in rows} <= {(s[0],s[1]) for s in shapes}
+        elif params['chart'] == 'points':
             rule = '依震央經緯度定位，每列一事件，非全部地震。'
         elif geo == 'world':
             rule = '用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。'
@@ -39,7 +42,7 @@ def publish(cards, tables, routes, site, dump):
                 rule += '末欄高齡人口 ÷ 第 3 欄總人口 × 100%，排名前不四捨五入。'
             else:
                 rule += '符號面積代表' + ('末欄高齡人口。' if params['metric']=='age65' else '第 3 欄總人口。')
-        if geo != 'world':
+        if geo != 'world' and 'crop' not in card:
             names = set(shapes) if geo == 'districts' else {s[1] for s in shapes}
             names = {name for name in names if name.startswith(params.get('county',''))}
             assert names == {r[0][:3] if geo=='county' else r[0] for r in rows}

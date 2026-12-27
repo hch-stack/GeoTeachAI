@@ -1,5 +1,7 @@
 # GeoTeachAI 地理教學助手
 
+[2025 臺灣八種作物地圖](https://hch-stack.github.io/GeoTeachAI/crops.html) · [含界線資料包目錄](https://hch-stack.github.io/GeoTeachAI/api/crops.json) · [報表差異](https://hch-stack.github.io/GeoTeachAI/api/crop-audit.json)
+
 [臺灣農業資料](https://hch-stack.github.io/GeoTeachAI/agriculture.html) · [農情查詢 AI 目錄](https://hch-stack.github.io/GeoTeachAI/api/agriculture.json)
 
 臺灣農業先按 groups.task 選資料。農糧署農情報告資源網提供作物、稻作與縣市、鄉鎮查詢。先核對期作與作物代碼，依 example 讀取原站報表。無法送出表單時請老師下載，不把查詢頁當數值。先讀 warning，勿混用合計有差異的表格。
