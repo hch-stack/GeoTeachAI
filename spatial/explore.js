@@ -11,6 +11,7 @@ for(const [key,title] of Object.entries(labels))$('layers').insertAdjacentHTML('
 for(let m=1;m<=12;m++)$('month').add(new Option(m+' 月',m))
 let zone=''
 function show(){
+ $('out35').hidden=true;$('status35').textContent=''
  $('soilDepth').hidden=!$('soil').checked
  $('radius').hidden=$('km').disabled=$('mode').value!=='near'&&!['river','overlay'].includes($('analysis').value)
  $('mo').hidden=!$('stations').checked&&!$('climate').checked&&!$('rain').checked
@@ -31,6 +32,10 @@ $('preset').onchange=()=>{
 }
 $('preset').onchange()
 const params=new URLSearchParams(location.search)
+$('area35').onclick=run35
+$('join35').checked=params.get('land')==='join'
+$('land35').hidden=!!window.offline
+if(params.has('land'))$('picker').open=false
 $('depth').value=params.get('depth')??'0'
 if(params.has('box')){
  $('preset').selectedIndex=5
@@ -241,22 +246,26 @@ function recommend(){
  let text=norm($('question').value).replaceAll('中國','中華人民共和國')
  const why=$('why')
  if(!text){why.textContent='請先寫下研究地點和想比較的現象。';return}
- if(/土地覆蓋|地表覆蓋/.test(text)&&/比較|對照|兩地|占比|比例/.test(text)){
-  const link=document.createElement('a')
-  link.href='compare.html#land';link.textContent='輸入兩個中心座標，畫圖比較'
-  why.textContent='建議比較 2021 年兩個小範圍的有效格數占比。請先確認中心位置，不代表行政區面積。'
-  why.append(link);return
- }
  const matches=[]
  let rest=text
  for(const name of Object.keys(places).sort((a,b)=>b.split(' ')[0].length-a.split(' ')[0].length)){
   const a=name.split(' ')[0],key=norm(a)
   if(key.length>=2&&rest.includes(key)){matches.push({name,a});rest=rest.replaceAll(key,'')}
  }
+ if(!matches.length&&recommend35(text,[],why))return
  if(!matches.length){why.textContent='請先選定地名或框選，並手動選擇適合的圖層。';return}
  matches.sort((a,b)=>text.indexOf(norm(a.a))-text.indexOf(norm(b.a)))
  const {name,a}=matches[0],box=places[name],tw=isTW(box)
  const areas=matches.filter(r=>!(r.a==='臺灣'&&matches.length>1&&matches.every(m=>isTW(places[m.name]))))
+ if(areas.length===1&&/^[^市縣]{2}[市縣].+[區鄉鎮市]$/.test(areas[0].name)){
+  const prefix=areas[0].name.slice(0,3)
+  for(const name of Object.keys(places)){
+   if(name!==areas[0].name&&name.startsWith(prefix)&&name.length>4&&rest.includes(name.slice(3))){
+    areas.push({name,a:name});rest=rest.replace(name.slice(3),'')
+   }
+  }
+ }
+ if(recommend35(rest,areas,why))return
  const kinds=[['quakes',/地震|震央/],['temperature',/氣溫|均溫/],['wind',/風速/],['rain',/雨量|降水量/]].filter(r=>r[1].test(rest))
  if(areas.length===2&&kinds.length===1&&/預報|最新|現在|明天|即時|今天|每小時/.test(rest)){why.textContent='本頁僅提供歷史資料，不能推算即時或未來天氣。';return}
  if(areas.length===2&&kinds.length===1&&!/雨日|風向|逐日|風險|原因|造成|為什麼/.test(rest)){

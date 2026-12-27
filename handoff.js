@@ -68,7 +68,7 @@
     const stage = form.elements.stage.value
     el("personal").download = "GeoTeachAI-" + (stage === "不指定" ? "" : stage + "-") + "提問.txt"
     const base = 'https://hch-stack.github.io/GeoTeachAI/'
-    const readyURL = base + (packet ? 'api/ready/'+packet.card+'.json' : 'ready.txt?v=34')
+    const readyURL = base + (packet ? 'api/ready/'+packet.card+'.json' : 'ready.txt?v=35')
     const lightURL = packet ? base+'lite/'+packet.card+'.txt' : readyURL
     if (packet) el('readyFile').href = 'api/ready/'+packet.card+'.json'
     el('shortAsk').textContent = '請讀取 '+lightURL+'，核對資料後實際執行 Python 製圖，附來源、年份及限制。不能執行時請提供相符的瀏覽器製圖網址。'
@@ -79,6 +79,7 @@
 純文字資料與圖表　${lightURL}
 Python 製圖入口（需要界線時讀取完整資料包）　${readyURL}
 分析偏好　${el('approach').value}，也讓我提出其他方法。
+若是自然地理空間問題，先依 ${base}spatial/guide35.txt 選資料與方法，說明選擇及限制。
 希望成果　${el('goal').value}
 
 請核對地區、年份、指標和尺度。資料不符請停止計算與製圖，先說明差異，別用其他年份代替。缺值不當零，同源資料不重複加總，相關不代表因果。附卡號、來源、算法和限制。未讀原站請明說。

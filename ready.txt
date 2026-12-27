@@ -1,9 +1,9 @@
 GeoTeachAI 地理教學 AI｜教師提問與 Python 製圖
+依問題選圖層、行政區土地覆蓋與五圖層分析 https://hch-stack.github.io/GeoTeachAI/spatial/guide35.txt
+20 個高程、坡度、距河、土壤、土地覆蓋實算樣點 https://hch-stack.github.io/GeoTeachAI/spatial/points35.txt
 逐列資料、WGS84 經緯度與巴西明細下載 https://hch-stack.github.io/GeoTeachAI/direct/access.txt
 完整目錄 https://hch-stack.github.io/GeoTeachAI/api/ready.json
 本頁從 11 個主題共 394 份資料包摘錄。含中區示例界線，其他界線另取。請按題目選用，引用原機關與卡號。
-先讀本頁數值再查完整包。不得把摘錄當作逐筆查證。若無法實際執行 Python 或缺界線，請把相應「畫圖」網址原樣交給老師。未列不能補零，未來推估不可當作實測，相關不能證明因果。
-程式 https://hch-stack.github.io/GeoTeachAI/geoteach.py
 C49 臺中市中區完整 SVG 路徑，圖面座標非經緯度，內政部村里界合併簡化。其他區見 https://hch-stack.github.io/GeoTeachAI/direct/districts.txt
 M220.54,353.66 220.34,353.25 213.25,346.51 214.44,345.09 214.43,344.64 214.9,344.77 216.39,343.21 216.91,343.34 217.23,342.42 217.92,342.02 219.41,343.38 220.38,344.07 219.92,345.04 220.04,345.36 222.18,347.41 223,346.57 223.4,346.53 223.41,349.45 223.59,349.45 223.63,351.39 223.27,352.45 220.54,353.66Z
 R3901 完整 27 筆直讀 https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022 首列是欄名。D1C 代碼，D1N 名稱，V 人口。排名排除 53，總計保留。
@@ -25,6 +25,8 @@ R3901 完整 27 筆直讀 https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93
 文化、歷史與社會 https://hch-stack.github.io/GeoTeachAI/lite/culture.txt
 地圖與空間資料 https://hch-stack.github.io/GeoTeachAI/lite/maps.txt
 其他地理主題 https://hch-stack.github.io/GeoTeachAI/lite/other.txt
+先讀本頁數值再查完整包。不得把摘錄當作逐筆查證。若無法實際執行 Python 或缺界線，請把相應「畫圖」網址原樣交給老師。未列不能補零，未來推估不可當作實測，相關不能證明因果。
+程式 https://hch-stack.github.io/GeoTeachAI/geoteach.py
 作物表取各指標前三名（含同值），面積單位公頃，收量公斤。農糧署報表尾差見 https://hch-stack.github.io/GeoTeachAI/api/crop-audit.json
 
 C49 臺中市各區高齡人口比例 臺中市 29 區，2025 年底。年齡以 65 歲以上計。
