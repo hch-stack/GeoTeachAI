@@ -3,7 +3,7 @@ import argparse, csv, json, math, os, time
 from collections import defaultdict, Counter
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, quote
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 from crosscheck import contrast,load
@@ -31,16 +31,18 @@ def classify(status):
 
 def probe(url):
     if not url.startswith('https://'):return '略過非 HTTPS',''
+    url=quote(url.split('#',1)[0],safe=":/?[]@!$&'()*+,;=%")
     for method in ['HEAD','GET']:
         try:
             req=Request(url,method=method,headers={'User-Agent':'GeoTeachAI-LinkCheck/1.0 (+https://github.com/hch-stack/GeoTeachAI)'})
             with urlopen(req,timeout=10) as r:
                 return classify(r.status),str(r.status)
         except HTTPError as e:
-            if method=='HEAD' and e.code in (400,403,404,405,410,501):continue
+            if method=='HEAD' and e.code in (400,403,404,405,406,410,501,502,503,504):continue
             return classify(e.code),str(e.code)
         except Exception as e:
-            return '待重測',type(e).__name__
+            if method=='HEAD':continue
+            return '待重測',type(getattr(e,'reason',e)).__name__
 
 def check_links(urls):
     groups=defaultdict(list)
@@ -48,10 +50,12 @@ def check_links(urls):
     # Keep a single request in flight per host, including fallback requests.
     def group(items):
         report=[]
+        limited=False
         for u in items:
-            state,info=probe(u)
+            state,info=('權限或限流','429 後暫停同站') if limited else probe(u)
+            limited=limited or info=='429'
             report.append([state,','.join(sorted(urls[u])),u,'','','',info])
-            time.sleep(1 if info!='429' else 10)
+            if not limited:time.sleep(0.6)
         return report
     with ThreadPoolExecutor(8) as pool:
         return [r for batch in pool.map(group,groups.values()) for r in batch]

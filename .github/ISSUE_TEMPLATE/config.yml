@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 教師回報錯誤或更正資料
+    url: https://forms.gle/mjpzQpvxg2ZSvfqYA
+    about: 使用 Google 表單，不必公開回報內容。
+  - name: 教師推薦資料
+    url: https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest
+    about: 不用 GitHub 帳號，整理文字後貼到 Google 表單。

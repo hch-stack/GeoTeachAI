@@ -1,0 +1,17 @@
+name: 公開回報資料問題
+description: 請勿公開姓名、學生資料或內部附件。
+title: "[更正] "
+body:
+  - type: input
+    attributes:
+      label: 資料卡編號或頁面網址
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 哪裡有問題？請註明日期、看到的內容及建議修正方式
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 可供核對的公開來源（選填）

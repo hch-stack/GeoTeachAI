@@ -133,7 +133,7 @@ urls=[]
 def page(path,title,body,desc='查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。'):
  depth='../' if '/' in path else ''
  urls.append(site+('' if path=='index.html' else path))
- P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI/issues/new">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{esc(title)}｜地理教學 AI</title><meta name="description" content="{esc(desc)}"><link rel="icon" href="{depth}logo.svg" type="image/svg+xml"><link rel="canonical" href="{urls[-1]}"><link rel="stylesheet" href="{depth}style.css"><header><nav><a class="brand" href="{depth}./">{logo}GeoTeachAI <small>地理教學 AI</small></a><div class="actions"><a href="{depth}directory.html">找資料</a><a href="{depth}charts.html">畫圖</a><a href="/GeoTeachAI/?custom=1">自備資料</a><a href="{depth}ai.html">AI 入口</a></div></nav></header><main>{body}</main><footer>GeoTeachAI　·　<a href="{depth}ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="{depth}participate.html?type=suggest">推薦資料</a>　·　<a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="{depth}browse.js"></script></html>''')
 def badge(k):
  return {'csv':'可下載 · 可畫圖','live':'連線畫圖','source':'來源連結'}[D[k]['access']]
 def listing(keys,prefix=''):
@@ -161,6 +161,7 @@ for k,i in D.items():
  links=[r for r in R if r['params']['id']==k]
  title=i['title'];desc=title+' · '+badge(k)
  body=f'<article class="narrow"><a class="trail" href="../topics/{group(k)}.html">← {groups[group(k)]}　/　{k}</a><h1>{esc(title)}</h1><span class="tag">{badge(k)}</span>　{esc(i.get("period","請至原站核對日期及範圍"))}'
+ body+='<p>'+link('../participate.html?id='+k,'這張資料有問題？回報更正')+'</p>'
  msg=[k+' '+title,*i['links']]
  if k in verified:
   msg.append('逐值比對 World Bank WDI · '+verified[k]['version']+' · '+site+'api/verified.json')
@@ -195,6 +196,7 @@ for k,i in D.items():
   body+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
   desc=title+' · '+i['period']+' · '+i['unit']+' · CSV 與 Python 製圖'
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
+page('participate.html','推薦資料與回報錯誤',P('participate.part').read_text())
 home=P('home.part').read_text()
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))

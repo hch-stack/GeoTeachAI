@@ -1,0 +1,20 @@
+name: 公開推薦資料
+description: 提供教學用途和公開原站。請勿附個資、帳密或學生作品。
+title: "[推薦] "
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 原始機關及資料網址
+    validations:
+      required: true
+  - type: textarea
+    id: need
+    attributes:
+      label: 想用這份資料教什麼？
+      placeholder: 可以補充學段、地區和年份。
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 使用條款網址（選填）

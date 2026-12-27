@@ -13,6 +13,7 @@
 <a class="card" href="@@EQ@@"><span class="tag">自然災害 · 點位分布圖</span><b>顯著地震的震央分布在哪裡？</b><small>USGS 歷史快照 · 可改做範圍計數</small></a>
 </div></section>
 <section class="panel"><h2>想比較不同年份，或找地圖底圖？</h2><p><a href="compare.html">世界指標與跨年比較 →</a>　　 <a href="atlas.html">各國界線、衛星影像與歷史地圖 →</a></p></section>
+<p>一起維護地理資料　<a href="participate.html?type=suggest">推薦資料</a>　<a href="participate.html">回報錯誤</a></p>
 <section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 1,409 張 →</a></div>
 <p class="muted">1,151 張提供來源，257 張附可下載的統計表，1 張連線取得原始數據。</p>
 <div class="grid">@@TOPICS@@</div></section>

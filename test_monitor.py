@@ -25,3 +25,20 @@ class Checks(unittest.TestCase):
     @patch('monitor.urlopen',side_effect=TimeoutError())
     def test_timeout(self,request):
         self.assertEqual(m.probe('https://example.org/')[0],'待重測')
+
+    @patch('monitor.urlopen')
+    def test_unicode(self,request):
+        request.return_value.__enter__.return_value.status=200
+        self.assertEqual(m.probe('https://example.org/圖.csv?q=%20#section')[0],'可連線')
+        self.assertEqual(request.call_args.args[0].full_url,'https://example.org/%E5%9C%96.csv?q=%20')
+
+    @patch('monitor.urlopen')
+    def test_not_acceptable(self,request):
+        url='https://example.org/'
+        request.side_effect=[HTTPError(url,406,'',{},None),HTTPError(url,403,'',{},None)]
+        self.assertEqual(m.probe(url)[0],'權限或限流')
+
+    def test_private_link(self):
+        from quality import public
+        for url in ['https://a:b@example.org','https://example.org/?token=abc','http://example.org']:
+            with self.assertRaises(ValueError):public(url)

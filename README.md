@@ -2,6 +2,8 @@
 
 # 地理教學 AI · GeoTeachAI
 
+[推薦資料](https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest) · [回報錯誤或更正](https://forms.gle/mjpzQpvxg2ZSvfqYA) · [共同維護與審查制度](CONTRIBUTING.md)
+
 **[開啟線上工具](https://hch-stack.github.io/GeoTeachAI/)** · [瀏覽 1,409 張資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [AI 入口](https://hch-stack.github.io/GeoTeachAI/ai.html) · [下載工具](https://github.com/hch-stack/GeoTeachAI/raw/refs/heads/main/GeoTeachAI.html)
 
 ### 先選用途
