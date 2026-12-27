@@ -20,3 +20,16 @@ for t in read('index')['topics']:
  assert len(cards)==t['browse_count']
  seen.extend(c['id'] for c in cards)
 assert sorted(seen)==sorted(read('api/cards'))
+from html.parser import HTMLParser
+from urllib.parse import urljoin,urlsplit
+class Check(HTMLParser):
+ def handle_starttag(self,t,attrs):
+  url=dict(attrs).get('href','')
+  if not url:return
+  u=urlsplit(urljoin('https://hch-stack.github.io/GeoTeachAI/'+str(file),url))
+  if u.netloc!='hch-stack.github.io':return
+  assert u.path.startswith('/GeoTeachAI/'),u
+  if 'custom=1' in u.query:assert u.path=='/GeoTeachAI/',file
+  assert p.Path(u.path[12:] or 'index.html').exists(),u
+for file in [*p.Path('data').glob('*.html'),*p.Path('topics').glob('*.html'),*map(p.Path,['index.html','ai.html','charts.html','directory.html'])]:
+ Check().feed(file.read_text())
