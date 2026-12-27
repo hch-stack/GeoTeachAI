@@ -520,6 +520,8 @@
     "spatial_lab": "https://hch-stack.github.io/GeoTeachAI/spatial/lab.html",
     "independent_observations": "https://hch-stack.github.io/GeoTeachAI/review/independent.json",
     "light": "https://hch-stack.github.io/GeoTeachAI/lite/index.json",
+    "reading": "https://hch-stack.github.io/GeoTeachAI/read.html",
+    "reading_index": "https://hch-stack.github.io/GeoTeachAI/read/index.json",
     "ready_text": "https://hch-stack.github.io/GeoTeachAI/ready.txt",
     "investigate": "https://hch-stack.github.io/GeoTeachAI/investigate/start.txt",
     "investigate_index": "https://hch-stack.github.io/GeoTeachAI/investigate/index.json",

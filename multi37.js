@@ -103,6 +103,23 @@
   field.oninput=search
   for(const b of el('presets37').querySelectorAll('button')) b.onclick=()=>add(b.dataset.ids.split(' '))
   box.ontoggle=()=>{if(box.open)catalog()}
+  // A shared URL can select existing cards, never a remote file or teacher text.
+  async function fromLink() {
+    const lists=new URLSearchParams(location.search).getAll('cards')
+    if(!lists.length)return
+    box.open=true
+    message.textContent='正在核對網址中的資料…'
+    const version=revision
+    await catalog()
+    if(!index||version!==revision)return
+    const keys=lists[0].split(',')
+    if(lists.length!==1||keys.length>8||keys.some(k=>!Object.hasOwn(names,k))) {
+      message.textContent='連結中有找不到的資料，或選了超過 8 份。尚未合併，請重新選擇。'
+      return
+    }
+    add(keys)
+  }
   if(location.hash==='#multi')box.open=true
+  fromLink()
   window.addEventListener('hashchange',()=>{if(location.hash==='#multi')box.open=true})
 })()

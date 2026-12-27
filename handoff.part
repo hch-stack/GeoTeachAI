@@ -1,11 +1,11 @@
 <div id="handoff" class="narrow">
 <div class="kicker">GeoTeachAI　／　教師工具</div>
 <h1>交給我的 AI</h1>
-<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/ready.txt?v=37.1</span></p><p><a href="ready.txt">查看常用資料摘要</a> · <a download href="spatial/inquiry36.txt">下載探究包（土地覆蓋與世界樣點）</a> · <a href="spatial/groups36.html?km=100">比較河川遠近</a> · <a href="guide/start.txt">全部資料短目錄</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。要比較不同資料，可在下方合併。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
+<p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/read.html</span></p><p><a href="read.html">查看分層入口</a> · <a href="ready.txt">純文字摘要</a> · <a download href="spatial/inquiry36.txt">下載探究包（土地覆蓋與世界樣點）</a> · <a href="spatial/groups36.html?km=100">比較河川遠近</a> · <a href="guide/start.txt">全部資料短目錄</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。比較多份資料時，先讓 AI 自己找。若 AI 回傳已選好資料的連結，打開後按「複製合併資料」即可。</p><p>第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
 <details class="panel" id="multi">
 <summary>AI 讀不到網頁？合併多份資料</summary>
-<p>選一組常用資料，或搜尋後逐一加入。按「複製」後貼給 AI，再說明你想比較什麼。只有來源的卡片需要另外查原站。</p>
-<div class="actions" id="presets37"><button class="chip" type="button" data-ids="stations">臺灣測站</button><button class="chip" type="button" data-ids="C33 C29">高齡與平均餘命</button><button class="chip" type="button" data-ids="crops">作物產量核對</button><button class="chip" type="button" data-ids="co2">兩組 CO₂ 觀測</button></div>
+<p>若已選好資料，請先確認下方名稱。也可選常用組合，或搜尋後逐一加入。按「複製」後貼給 AI，再說明你想比較什麼。只有來源的卡片需要另外查原站。</p>
+<div class="actions" id="presets37"><button class="chip" type="button" data-ids="stations crops">氣候與農業</button><button class="chip" type="button" data-ids="stations">臺灣測站</button><button class="chip" type="button" data-ids="C33 C29">高齡與平均餘命</button><button class="chip" type="button" data-ids="crops">作物產量核對</button><button class="chip" type="button" data-ids="co2">兩組 CO₂ 觀測</button></div>
 <label for="find37">搜尋更多資料</label>
 <input id="find37" type="search" style="width:100%;padding:.65em;font:inherit;box-sizing:border-box" placeholder="例如：高齡、稻米、河川" autocomplete="off">
 <div id="matches37" class="actions"></div>
@@ -49,6 +49,6 @@
 <p>啟動包只有使用說明。上方選好表格後再下載「完整提問檔」，就會包含數值。無法連網時，請從<a href="directory.html?kind=csv">有表格的資料卡</a>下載 CSV 一起上傳。若不能上傳，請按卡片的「複製給 AI」，並補上需要的數值。</p>
 <p>試用人口老化範例　<a href="samples/C49.csv" download>下載臺中市 29 區表格</a> · <a href="data/C49.html">查看來源</a></p></details>
 <p><strong>不用 AI</strong>　<a href="curriculum.html">依課綱找</a>　<a href="directory.html">自己找資料</a>　<a href="charts.html">直接畫圖</a></p><small>不會帶入你的問題。找資料時請另輸入關鍵字，或直接看<a href="directory.html?q=高齡">高齡人口</a>、<a href="directory.html?q=剖面">地形剖面</a>。</small></section>
-</div><script defer src="handoff.js?v=37.1"></script>
+</div><script defer src="handoff.js?v=38"></script>
 
-<script defer src="multi37.js?v=37"></script>
+<script defer src="multi37.js?v=38"></script>

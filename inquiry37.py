@@ -92,7 +92,8 @@ def front(site,packets):
     rain=next(s for s in Path('inquiry/guide.txt').read_text().splitlines() if s.endswith('/Taiwan_precp.html'))
     rice_map=next(r['url'] for r in packets['FARMRICEC']['routes'] if r['params']['metric']=='稻穀總產量')
     example=' '.join(n[3:]+kg for n,_,_,kg in packets['FARMRICET']['rows'] if n.startswith('花蓮縣'))
-    intro=['跨資料查證 v37.1｜多表比較，先列來源、年份、單位、缺值及共同範圍。網址不同不證明獨立。無法讀下一頁請下載「交給我的 AI」多份資料合併檔。',
+    intro=['跨資料查證 v38｜多表比較，先列來源、年份、單位、缺值及共同範圍。網址不同不證明獨立。無法讀下一頁請下載「交給我的 AI」多份資料合併檔。',
+           '跨主題先讀合併表或點主題再點卡號 '+site+'read.html',
            '全庫組合與核對 '+LINK+'start.txt',
            '中央氣象署 C11 測站 1991–2020｜站名 緯度 海拔m 年均溫°C 12月 1月 2月 年降水mm（常年值，非預報，臺北曾遷站）',
            *[f"{a['name']} {a['y']} {a['station_m']} {a['氣溫_攝氏'][-1]} "+' '.join(str(a['降水量_毫米'][m]) for m in (11,0,1,12)) for a in stations if a['name'] in ('臺北','基隆','高雄','嘉義','阿里山','玉山')],
@@ -201,6 +202,7 @@ def publish(cards,groups,packets):
            '無法繼續讀取時，請教師到「合併多份資料」下載單檔 '+BASE+'handoff.html#multi',
            '程式清單 '+LINK+'index.json',
            '主題頁按檔案列卡號與名稱，每份含多張卡。表＝本站有數值，查＝須連線，源＝來源指引。']
+    start.insert(1,'可點連結的分層入口 '+BASE+'read.html')
     world=['World Bank WDI｜2022 年，須連原站。依 countryiso3code 和 date 逐筆對齊。核對 indicator.id、lastupdated 及 pages，排除地區合計和空值，分母須正。人口÷陸地面積，再與密度欄相減。三欄不是三個獨立來源。陸地面積不等於國土總面積，年中估計不等於普查常住人口。',
            'SP.POP.TOTL 年中人口（人）','https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2022&format=json&per_page=400',
            'G-G5030 陸地面積（km²）',cards['G-G5030']['links'][1],
