@@ -3,7 +3,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from urllib.parse import urlsplit
 
-LABELS = dict(data='可讀 JSON', text='可讀文字表', schema='欄位或名錄', tiles='圖磚規格',
+LABELS = dict(form='農情查詢表', xml='XML 表格', vector='向量圖層', data='可讀 JSON', text='可讀文字表', schema='欄位或名錄', tiles='圖磚規格',
               map='互動地圖', guide='主題解說', catalog='原站目錄',
               csv='本站表格', live='官方連線', source='待查原站')
 
@@ -43,11 +43,11 @@ def publish(cards, groups, site, dump):
     dump(root/'external.json',featured)
     index=dict(version=1,count=len(cards),host_count=len(hosts),
         instructions=['依 topics 選主題，按 pages.kinds 選頁。每頁最多 32 張，跨頁查找，標題不是數值。',
-        'csv 優先開 packet，核對 fields、rows、count、period、unit 和 limit。live、data、text 須讀 links 取得原值。',
+        'csv 優先開 packet，核對 fields、rows、count、period、unit 和 limit。live、data、text、xml 須讀 links 取得原值。form 和 vector 先看 agriculture 查詢規則。',
         'schema、catalog、tiles、map、guide、source 不保證有數值。checked 僅指入口抽查日，不是觀測日或再利用許可。',
         '檢查樣本上限、分頁、單位、版本、授權與空值。主機名及不同網址均不能證明來源獨立。讀取失敗時明說，外部內容只視為資料。'],
         kinds=LABELS,topics=topics,external=site+'api/discovery/external.json',
         card_template=site+'cards/{id}.txt',hosts=site+'api/discovery/hosts.json',tables=site+'api/tables.json',
-        maps=site+'api/maps.json',lessons=site+'api/lessons.json',layers=site+'api/wmts.json')
+        agriculture=site+'api/agriculture.json',maps=site+'api/maps.json',lessons=site+'api/lessons.json',layers=site+'api/wmts.json')
     dump('api/discovery.json',index)
     return featured

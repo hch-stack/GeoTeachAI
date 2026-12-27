@@ -1,0 +1,8 @@
+AG309 農情調查｜全鄉鎮單一作物規模排名-按種植面積
+https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+農業部農糧署 · 農情查詢表 · 入口抽查 2026-12-27
+種植面積、收穫或結實面積、每公頃收量與總收量須分欄。跨年比較先核對作物代碼。
+原站公開查詢。轉製與再散布請核對使用規定。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+僅在題意相符時使用實測表單範例，核對原表欄位，取不到請老師下載。{"label": "114 年全年作 · 全臺鄉鎮香蕉面積排名", "method": "POST", "url": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp", "encoding": "application/x-www-form-urlencoded", "params": {"accountingyear": "114", "isPrint": "", "crop": "601", "corn001": "03", "item": "03", "desc_asc": "desc"}, "returns": "HTML"}
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

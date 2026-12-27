@@ -1,5 +1,10 @@
 # AI 取用說明
 
+[臺灣農業資料](https://hch-stack.github.io/GeoTeachAI/agriculture.html) · [農情查詢 AI 目錄](https://hch-stack.github.io/GeoTeachAI/api/agriculture.json)
+
+臺灣農業先按 groups.task 選資料。農糧署農情報告資源網提供作物、稻作與縣市、鄉鎮查詢。先核對期作與作物代碼，依 example 讀取原站報表。無法送出表單時請老師下載，不把查詢頁當數值。先讀 warning，勿混用合計有差異的表格。
+
+
 找資料先讀 [AI 分頁來源目錄](https://hch-stack.github.io/GeoTeachAI/api/discovery.json)。在 topics 找主題，依 pages.kinds 篩選頁面，開啟 url。每頁最多 32 張。跨頁檢索，找到合適資料才回覆。已知卡號可直接開 https://hch-stack.github.io/GeoTeachAI/cards/C49.txt （將 C49 換成卡號）。
 
 - csv 優先讀 packet。live、data 和 text 必須另讀 links。確認時間、尺度、分頁、取樣上限和缺值。資料筆數不等於獨立來源數。

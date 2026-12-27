@@ -55,3 +55,23 @@ class Discovery(unittest.TestCase):
         for changes in ({},{'D3C':'2023'},{'D2C':'92'},{'MN':'%'}):
             with self.assertRaises(AssertionError):
                 chart.draw('R3901',json.dumps([{'D1C':'header'}]+[dict(row,**changes)]*27))
+
+    def test_agriculture(self):
+        directory=read(BASE+'api/agriculture.json')
+        cards=read(BASE+'api/cards.json')
+        rows=[v for g in directory['groups'] for v in g['items']]
+        keys=[v['id'] for v in rows]
+        self.assertEqual(len(keys),len(set(keys)))
+        self.assertTrue({k for k in cards if k.startswith('AG')}<=set(keys))
+        forms=[v for v in rows if v['kind']=='form']
+        self.assertEqual(len(forms),17)
+        for row in forms:
+            ex=row['example']
+            self.assertEqual(ex['method'],'POST')
+            self.assertTrue(ex['url'].startswith('https://agr.afa.gov.tw/afa/'))
+            self.assertEqual(ex['params'].get('accountingyear') or ex['params']['accountingyearE'],'114')
+            self.assertIn(ex['url'],Path('cards/'+row['id']+'.txt').read_text())
+        for row in rows:
+            self.assertEqual(row['links'],cards[row['id']]['links'])
+            if row['kind']=='csv':
+                self.assertEqual(read(row['packet'])['card'],row['id'])

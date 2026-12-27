@@ -378,16 +378,16 @@
     "samples/ZE39.csv",
     "samples/ZE40.csv"
   ],
-  "scope": "1482 筆來源線索，373 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。",
+  "scope": "1519 筆來源線索，373 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。",
   "usage": "參考 README.md，確認地區、年份、單位、版本、授權後再從原站取值。無法核實就停止。",
   "topics": [
     {
       "topic": "臺灣地方",
-      "count": 164,
+      "count": 201,
       "file": "sources/taiwan.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/taiwan.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-taiwan.json",
-      "browse_count": 213
+      "browse_count": 250
     },
     {
       "topic": "氣候與大氣",
@@ -484,6 +484,7 @@
     "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
     "tables": "https://hch-stack.github.io/GeoTeachAI/api/tables.json",
     "brazil_summary": "https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json",
+    "agriculture": "https://hch-stack.github.io/GeoTeachAI/api/agriculture.json",
     "discovery": "https://hch-stack.github.io/GeoTeachAI/api/discovery.json",
     "maps": "https://hch-stack.github.io/GeoTeachAI/api/maps.json",
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",

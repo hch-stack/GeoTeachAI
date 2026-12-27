@@ -8,6 +8,7 @@
     "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
     "tables": "https://hch-stack.github.io/GeoTeachAI/api/tables.json",
     "brazil_summary": "https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json",
+    "agriculture": "https://hch-stack.github.io/GeoTeachAI/api/agriculture.json",
     "discovery": "https://hch-stack.github.io/GeoTeachAI/api/discovery.json",
     "maps": "https://hch-stack.github.io/GeoTeachAI/api/maps.json",
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",
@@ -18,11 +19,11 @@
   "topics": [
     {
       "topic": "臺灣地方",
-      "count": 164,
+      "count": 201,
       "file": "sources/taiwan.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/taiwan.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-taiwan.json",
-      "browse_count": 213
+      "browse_count": 250
     },
     {
       "topic": "氣候與大氣",

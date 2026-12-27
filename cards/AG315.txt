@@ -1,0 +1,9 @@
+AG315 農情調查｜各項稻作規模別排序查詢
+https://agr.afa.gov.tw/afa/pgricemeaqty_cond.jsp
+農業部農糧署 · 農情查詢表 · 入口抽查 2026-12-27
+稉稻並非全部稻作。面積用公頃，稻穀與糙米分開，總產量不能和單位產量相加。114 年一期作稉稻的面積合計在不同報表間有差異，未釐清前勿混用。
+原站公開查詢。轉製與再散布請核對使用規定。
+臺灣農業 https://hch-stack.github.io/GeoTeachAI/api/agriculture.json
+僅在題意相符時使用實測表單範例，核對原表欄位，取不到請老師下載。{"label": "114 年一期作 · 各縣市稉稻規模排名", "method": "POST", "url": "https://agr.afa.gov.tw/afa/pgricemeaqty.jsp", "encoding": "application/x-www-form-urlencoded", "params": {"accountingyear": "114", "isPrint": "", "crop": "C01", "item": "01", "city_town": "city", "desc_asc": "desc"}, "returns": "HTML"}
+民國 114 年一期作稉稻，雲林縣無收穫面積在鄉鎮表合計為 4.00 公頃，縣市表為 5.07 公頃。縣市查詢與規模排名的全臺收穫面積合計也相差 0.02 公頃。原因未確認，引用時註明報表，勿混用。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
