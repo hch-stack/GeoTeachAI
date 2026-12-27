@@ -1,0 +1,958 @@
+[
+ {
+  "id": "C05",
+  "title": "人均國民所得（Atlas 法）",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD"
+  ]
+ },
+ {
+  "id": "C14",
+  "title": "西亞｜人均 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+  ]
+ },
+ {
+  "id": "C16",
+  "title": "製造業附加價值占 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "C20",
+  "title": "服務業附加價值占 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "C26",
+  "title": "人均 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+  ]
+ },
+ {
+  "id": "C28",
+  "title": "西歐｜製造業附加價值占 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "C32",
+  "title": "服務業附加價值占 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "C36",
+  "title": "人均國民所得（Atlas 法）",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD"
+  ]
+ },
+ {
+  "id": "C40",
+  "title": "實質 GDP 年增率",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG"
+  ]
+ },
+ {
+  "id": "C52",
+  "title": "燃料進口占比",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.FUEL.ZS.UN"
+  ]
+ },
+ {
+  "id": "C69",
+  "title": "國內生產毛額",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD"
+  ]
+ },
+ {
+  "id": "C70",
+  "title": "東南亞｜商品服務出口占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "C71",
+  "title": "商品服務進口占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "C72",
+  "title": "商品服務貿易占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "C86",
+  "title": "礦產租占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS"
+  ]
+ },
+ {
+  "id": "C88",
+  "title": "礦石與金屬占商品出口",
+  "links": [
+   "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN"
+  ]
+ },
+ {
+  "id": "C89",
+  "title": "製成品占商品出口",
+  "links": [
+   "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN"
+  ]
+ },
+ {
+  "id": "C90",
+  "title": "工業含營造業增加值占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "CU03",
+  "title": "中國東西部經濟規模",
+  "links": [
+   "https://www.stats.gov.cn/english/PressRelease/202402/t20240228_1947918.html"
+  ]
+ },
+ {
+  "id": "CU09",
+  "title": "西非可可與公平貿易",
+  "links": [
+   "https://www.fairtrade.org.uk/farmers-and-workers/cocoa/",
+   "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html"
+  ]
+ },
+ {
+  "id": "CU13",
+  "title": "世界商品貿易的集中",
+  "links": [
+   "https://www.wto.org/english/res_e/booksp_e/wtsr_2023_e.pdf"
+  ]
+ },
+ {
+  "id": "D105",
+  "title": "購買力平價人均GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.CD"
+  ]
+ },
+ {
+  "id": "D106",
+  "title": "青年失業率（ILO模型）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.UEM.1524.ZS"
+  ]
+ },
+ {
+  "id": "D108",
+  "title": "總失業率（ILO模型）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "D113",
+  "title": "畜產生產指數",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.PRD.LVSK.XD"
+  ]
+ },
+ {
+  "id": "D114",
+  "title": "高科技產品占製造品出口",
+  "links": [
+   "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS"
+  ]
+ },
+ {
+  "id": "D115",
+  "title": "食品占商品進口",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN"
+  ]
+ },
+ {
+  "id": "D118",
+  "title": "收到個人匯款占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS"
+  ]
+ },
+ {
+  "id": "D119",
+  "title": "外人直接投資淨流入占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS"
+  ]
+ },
+ {
+  "id": "D120",
+  "title": "研發支出占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS"
+  ]
+ },
+ {
+  "id": "D121",
+  "title": "商品出口",
+  "links": [
+   "https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT"
+  ]
+ },
+ {
+  "id": "D122",
+  "title": "商品進口",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT"
+  ]
+ },
+ {
+  "id": "G-G5010",
+  "title": "經常性醫療支出占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SH.XPD.CHEX.GD.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.GD.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5014",
+  "title": "政府教育支出占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SE.XPD.TOTL.GD.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SE.XPD.TOTL.GD.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5017",
+  "title": "總失業率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.UEM.TOTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.TOTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5018",
+  "title": "青年失業率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.UEM.1524.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.1524.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5020",
+  "title": "工業就業占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.IND.EMPL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.IND.EMPL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5021",
+  "title": "服務業就業占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.SRV.EMPL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.SRV.EMPL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5023",
+  "title": "服務業附加價值占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5024",
+  "title": "工業附加價值占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.IND.TOTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5025",
+  "title": "實質GDP年成長率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+   "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5026",
+  "title": "人均實質GDP年成長率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.KD.ZG",
+   "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.KD.ZG?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5027",
+  "title": "研究發展支出占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/GB.XPD.RSDV.GD.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5028",
+  "title": "軍事支出占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/MS.MIL.XPND.GD.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-NT12",
+  "title": "就業者的服務業占比",
+  "links": [
+   "https://data.gov.tw/dataset/125849",
+   "https://data.ntpc.gov.tw/api/datasets/c839a9a7-3a90-48a5-8a55-467399e1fb11/csv/file"
+  ]
+ },
+ {
+  "id": "G-NT13",
+  "title": "服務業就業結構的短期變動",
+  "links": [
+   "https://data.gov.tw/dataset/125849",
+   "https://data.ntpc.gov.tw/api/datasets/c839a9a7-3a90-48a5-8a55-467399e1fb11/csv/file"
+  ]
+ },
+ {
+  "id": "G-SI5214",
+  "title": "脆弱就業占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.EMP.VULN.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.EMP.VULN.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5215",
+  "title": "自僱就業占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.EMP.SELF.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.EMP.SELF.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5216",
+  "title": "受薪就業占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.EMP.WORK.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.EMP.WORK.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5217",
+  "title": "未就學、就業或受訓青年占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.UEM.NEET.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.UEM.NEET.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-W1101",
+  "title": "人均國民所得，世界銀行 Atlas 法，當年美元",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.CD?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/NY.GNP.PCAP.CD"
+  ]
+ },
+ {
+  "id": "G-W1304",
+  "title": "製造業附加價值占 GDP（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "G-W1501",
+  "title": "商品與服務進出口合計占 GDP（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "G-W1502",
+  "title": "高科技產品占製造品出口（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TECH.MF.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS"
+  ]
+ },
+ {
+  "id": "G-W1503",
+  "title": "燃料占商品出口（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.FUEL.ZS.UN?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN"
+  ]
+ },
+ {
+  "id": "G-W1504",
+  "title": "食品占商品進口（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.FOOD.ZS.UN?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN"
+  ]
+ },
+ {
+  "id": "G-W1505",
+  "title": "礦石與金屬占商品出口（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MMTL.ZS.UN?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN"
+  ]
+ },
+ {
+  "id": "G-WB5100",
+  "title": "肥料消耗量相對生產量（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.CON.FERT.PT.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.PT.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5300",
+  "title": "政府最終消費占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.CON.GOVT.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.CON.GOVT.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5301",
+  "title": "家戶及服務家戶的非營利機構最終消費占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.CON.PRVT.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5302",
+  "title": "最終消費合計占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.CON.TOTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.CON.TOTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5303",
+  "title": "商品及服務出口占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5304",
+  "title": "商品及服務進口占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5305",
+  "title": "商品及服務淨出口占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.RSB.GNFS.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5306",
+  "title": "固定資本形成毛額占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.GDI.FTOT.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.GDI.FTOT.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5307",
+  "title": "資本形成毛額占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NE.GDI.TOTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5309",
+  "title": "工業每位就業者附加價值（2015年不變美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.EMPL.KD",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.IND.EMPL.KD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5310",
+  "title": "服務業每位就業者附加價值（2015年不變美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.SRV.EMPL.KD",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.SRV.EMPL.KD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5311",
+  "title": "製造業附加價值年增率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.KD.ZG",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.KD.ZG?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5312",
+  "title": "化學工業占製造業附加價值比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.MNF.CHEM.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.MNF.CHEM.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5313",
+  "title": "食品飲料及菸草業占製造業附加價值比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.MNF.FBTO.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.MNF.FBTO.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5314",
+  "title": "紡織成衣業占製造業附加價值比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.MNF.TXTL.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.MNF.TXTL.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5327",
+  "title": "無酬家屬工作者占就業者比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.FAM.WORK.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.FAM.WORK.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5328",
+  "title": "每位就業者的GDP（2021年不變購買力平價國際元）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.GDP.PCAP.EM.KD",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.GDP.PCAP.EM.KD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5336",
+  "title": "運輸服務占商業服務進口比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.TRAN.ZS.WT",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.TRAN.ZS.WT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5337",
+  "title": "旅行服務占商業服務進口比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.TRVL.ZS.WT",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.TRVL.ZS.WT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5339",
+  "title": "銷往高所得經濟體的商品出口占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/TX.VAL.MRCH.HI.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.HI.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5341",
+  "title": "商品出口額（當年美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT",
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.CD.WT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5342",
+  "title": "商品進口額（當年美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MRCH.CD.WT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y009",
+  "title": "食物生產指數",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.PRD.FOOD.XD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y086",
+  "title": "旅遊收入占出口比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ST.INT.RCPT.XP.ZS?date=2019&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS"
+  ]
+ },
+ {
+  "id": "G-Y087",
+  "title": "旅遊支出占進口比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ST.INT.XPND.MP.ZS?date=2019&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ST.INT.XPND.MP.ZS"
+  ]
+ },
+ {
+  "id": "G-Y088",
+  "title": "進口單價指數",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.UVI.MRCH.XD.WD",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.UVI.MRCH.XD.WD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y091",
+  "title": "資通訊產品進口占比",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.ICTG.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.ICTG.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y092",
+  "title": "製成品進口占比",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.MANF.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MANF.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y093",
+  "title": "礦石金屬進口占比",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.MMTL.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MMTL.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y094",
+  "title": "進口價值指數",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.MRCH.XD.WD",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MRCH.XD.WD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y095",
+  "title": "商業服務進口額",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.SERV.CD.WT",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.SERV.CD.WT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y096",
+  "title": "出口數量指數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.QTY.MRCH.XD.WD?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.QTY.MRCH.XD.WD"
+  ]
+ },
+ {
+  "id": "G-Y097",
+  "title": "出口單價指數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.UVI.MRCH.XD.WD?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.UVI.MRCH.XD.WD"
+  ]
+ },
+ {
+  "id": "G-Y099",
+  "title": "食品出口占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.FOOD.ZS.UN?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.FOOD.ZS.UN"
+  ]
+ },
+ {
+  "id": "G-Y100",
+  "title": "資通訊產品出口占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.ICTG.ZS.UN?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.ICTG.ZS.UN"
+  ]
+ },
+ {
+  "id": "G-Y101",
+  "title": "製成品出口占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MANF.ZS.UN?date=2022&format=json&per_page=345",
+   "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN"
+  ]
+ },
+ {
+  "id": "G-Y102",
+  "title": "出口價值指數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.XD.WD?date=2022&format=json&per_page=345",
+   "https://data.worldbank.org/indicator/TX.VAL.MRCH.XD.WD"
+  ]
+ },
+ {
+  "id": "G-Y103",
+  "title": "商業服務出口額",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.SERV.CD.WT?date=2022&format=json&per_page=345",
+   "https://data.worldbank.org/indicator/TX.VAL.SERV.CD.WT"
+  ]
+ },
+ {
+  "id": "G-Y104",
+  "title": "運輸服務出口占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TRAN.ZS.WT?date=2022&format=json&per_page=345",
+   "https://data.worldbank.org/indicator/TX.VAL.TRAN.ZS.WT"
+  ]
+ },
+ {
+  "id": "G-Y105",
+  "title": "旅行服務出口占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TRVL.ZS.WT?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.TRVL.ZS.WT"
+  ]
+ },
+ {
+  "id": "H3808",
+  "title": "公平貿易最低價格與溢價",
+  "links": [
+   "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html"
+  ]
+ },
+ {
+  "id": "M-34",
+  "title": "工業區位與產業群聚",
+  "links": [
+   "https://www.sipa.gov.tw/"
+  ]
+ },
+ {
+  "id": "R3902",
+  "title": "秘魯月平均匯率",
+  "links": [
+   "https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01246PM/json/2023-1/2024-12"
+  ]
+ },
+ {
+  "id": "R3903",
+  "title": "中亞兩國官方匯率",
+  "links": [
+   "https://nationalbank.kz/rss/get_rates.cfm?fdate=03.01.2024",
+   "https://cbu.uz/en/arkhiv-kursov-valyut/json/USD/2024-01-03/"
+  ]
+ },
+ {
+  "id": "R3904",
+  "title": "澳洲月度匯率",
+  "links": [
+   "https://www.rba.gov.au/statistics/tables/csv/f11-data.csv"
+  ]
+ },
+ {
+  "id": "R3907",
+  "title": "迦納銀行間美元匯率",
+  "links": [
+   "https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/"
+  ]
+ },
+ {
+  "id": "RG04",
+  "title": "中國｜製造業與服務業轉型",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG05",
+  "title": "中國｜進出口依存變化",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "RG06",
+  "title": "東北亞｜經濟成長與用電",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+   "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC"
+  ]
+ },
+ {
+  "id": "RG100",
+  "title": "大洋洲｜出口與進口",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "RG105",
+  "title": "大洋洲｜製造與服務",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG26",
+  "title": "南部非洲｜礦產租和礦石出口",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+   "https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN"
+  ]
+ },
+ {
+  "id": "RG30",
+  "title": "中歐｜製造業與製成品出口",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+   "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN"
+  ]
+ },
+ {
+  "id": "RG35",
+  "title": "美國｜服務業與製造業長期占比",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "RG36",
+  "title": "北美｜墨西哥的出口與供應鏈",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN"
+  ]
+ },
+ {
+  "id": "RG41",
+  "title": "中美洲｜港口和貿易依存",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.SHP.GOOD.TU",
+   "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "RG45",
+  "title": "跨洲數位落差｜使用網路和人均 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
+   "https://data.worldbank.org/indicator/NY.GDP.PCAP.CD"
+  ]
+ },
+ {
+  "id": "RG49",
+  "title": "幾內亞灣｜出口與進口",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "RG52",
+  "title": "南部非洲｜服務與製造",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "RG63",
+  "title": "北非沿岸｜貿易與製造",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "RG65",
+  "title": "南部非洲｜經濟波動",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG",
+   "https://data.worldbank.org/indicator/SP.POP.GROW"
+  ]
+ },
+ {
+  "id": "RG72",
+  "title": "太平洋沿岸｜礦產與製造",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "RG79",
+  "title": "南美大國｜製造與服務",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG80",
+  "title": "巴拿馬及鄰國｜貿易與服務",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG93",
+  "title": "中亞｜進出口依存度",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "W3708",
+  "title": "高科技出口占製造品出口%",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TECH.MF.ZS?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json"
+  ]
+ },
+ {
+  "id": "W3711",
+  "title": "個人匯款收入占GDP%",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json"
+  ]
+ }
+]

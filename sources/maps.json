@@ -1,0 +1,97 @@
+[
+ {
+  "id": "CU23",
+  "title": "誰在維護地圖",
+  "links": [
+   "https://www.openstreetmap.org/about"
+  ]
+ },
+ {
+  "id": "G-GE5108",
+  "title": "圖層中的八千公尺山峰分布",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+   "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md"
+  ]
+ },
+ {
+  "id": "G-HM5320",
+  "title": "澳洲殖民行政區劃提案",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/australia_1838.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_austral_pacific.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5332",
+  "title": "早期地圖中的假想南方大陸",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/wytfliets_south_1597.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G3802",
+  "title": "群眾地圖授權",
+  "links": [
+   "https://www.openstreetmap.org/copyright"
+  ]
+ },
+ {
+  "id": "M-03",
+  "title": "地圖投影與面積變形",
+  "links": [
+   "https://www.usgs.gov/publications/map-projections-a-working-manual",
+   "https://pubs.usgs.gov/pp/1395/report.pdf"
+  ]
+ },
+ {
+  "id": "M-11",
+  "title": "主題地圖如何呈現國界",
+  "links": [
+   "https://www.un.org/geospatial/mapsgeo"
+  ]
+ },
+ {
+  "id": "M-12",
+  "title": "衛星如何觀察地表",
+  "links": [
+   "https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/"
+  ]
+ },
+ {
+  "id": "M-13",
+  "title": "校園田野調查與地圖標記",
+  "links": [
+   "https://maps.nlsc.gov.tw/"
+  ]
+ },
+ {
+  "id": "M-15",
+  "title": "選擇地圖的分析方式",
+  "links": [
+   "https://docs.qgis.org/3.40/en/docs/training_manual/vector_analysis/basic_analysis.html"
+  ]
+ },
+ {
+  "id": "T3805",
+  "title": "行政界線及國土利用現況 WMTS 目錄",
+  "links": [
+   "https://maps.nlsc.gov.tw/S_Maps/wmts?SERVICE=WMTS&REQUEST=GetCapabilities"
+  ]
+ },
+ {
+  "id": "V3901",
+  "title": "全球小比例尺行政及自然向量",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip",
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip",
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip",
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_lakes.zip",
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip",
+   "https://www.naturalearthdata.com/about/terms-of-use/"
+  ]
+ }
+]

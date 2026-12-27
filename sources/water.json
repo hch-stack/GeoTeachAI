@@ -1,0 +1,415 @@
+[
+ {
+  "id": "C107",
+  "title": "北非｜農業取水占淡水取水",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS"
+  ]
+ },
+ {
+  "id": "C108",
+  "title": "中亞｜人均內部可再生淡水資源",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.INTR.PC"
+  ]
+ },
+ {
+  "id": "C110",
+  "title": "陸域及海洋保護區占比",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "C47",
+  "title": "水庫、河川、所在地與功能",
+  "links": [
+   "https://data.gov.tw/dataset/32726"
+  ]
+ },
+ {
+  "id": "CL16",
+  "title": "歐洲｜海洋性與大陸性",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.13&latitude=51.51&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.01&latitude=52.23&format=JSON"
+  ]
+ },
+ {
+  "id": "G-D01",
+  "title": "世界主要河川",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "G-HM5310",
+  "title": "菲沙河流域的河谷通道",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/fraser_river_bc_1859.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_americas.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-OC48B",
+  "title": "同一潮位站，兩張表的數字為何不同？",
+  "links": [
+   "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=8518750&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv",
+   "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json",
+   "https://psmsl.org/data/obtaining/rlr.monthly.data/12.rlrdata",
+   "https://psmsl.org/data/obtaining/stations/12.php",
+   "https://psmsl.org/data/obtaining/psmsl.hel",
+   "https://psmsl.org/data/obtaining/reference.php",
+   "https://oceanservice.noaa.gov/disclaimer.html"
+  ]
+ },
+ {
+  "id": "G-OC48C",
+  "title": "舊金山潮位資料缺了哪些月份？",
+  "links": [
+   "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=9414290&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv",
+   "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json",
+   "https://psmsl.org/data/obtaining/rlr.monthly.data/10.rlrdata",
+   "https://psmsl.org/data/obtaining/stations/10.php",
+   "https://psmsl.org/data/obtaining/psmsl.hel",
+   "https://psmsl.org/data/obtaining/reference.php",
+   "https://oceanservice.noaa.gov/disclaimer.html"
+  ]
+ },
+ {
+  "id": "G-WB5115",
+  "title": "年淡水取水量占境內資源比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.FWTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y025",
+  "title": "海洋保護區占領海面積（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS"
+  ]
+ },
+ {
+  "id": "G-Y026",
+  "title": "每立方公尺淡水取水所對應 GDP（2015 年不變美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.GDP.FWTL.M3.KD",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.GDP.FWTL.M3.KD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y027",
+  "title": "農業占淡水取水量（%，灌溉與畜牧）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWAG.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS"
+  ]
+ },
+ {
+  "id": "G-Y028",
+  "title": "民生占淡水取水量（%，含市政、公共服務及商業）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWDM.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ER.H2O.FWDM.ZS"
+  ]
+ },
+ {
+  "id": "G-Y029",
+  "title": "工業占淡水取水量（%，含火力發電冷卻）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWIN.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ER.H2O.FWIN.ZS"
+  ]
+ },
+ {
+  "id": "G-Y030",
+  "title": "年淡水取水量（十億立方公尺）",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.FWTL.K3",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWTL.K3?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y031",
+  "title": "境內可再生淡水總量",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.INTR.K3",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.K3?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y032",
+  "title": "人均境內可再生淡水量（立方公尺）",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.PC?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "M-24",
+  "title": "河流上中下游與曲流",
+  "links": [
+   "https://maps.nlsc.gov.tw/"
+  ]
+ },
+ {
+  "id": "N05",
+  "title": "赤道太平洋海溫距平 ONI",
+  "links": [
+   "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/ensostuff/ONI_v5.php"
+  ]
+ },
+ {
+  "id": "N36E",
+  "title": "全球19個冰川分區｜輪廓與面積",
+  "links": [
+   "https://rgidata.org/user_guide/_downloads/2b96e230cfac68c479a609f64e01cbc6/RGI2000-v7.0-G-comparison-rgi6.csv",
+   "https://rgidata.org/user_guide/regions/overview.html",
+   "https://nsidc.org/data/nsidc-0770/versions/7"
+  ]
+ },
+ {
+  "id": "N36F",
+  "title": "全球參考冰川的年度質量平衡",
+  "links": [
+   "https://wgms.ch/global-glacier-state/",
+   "https://wgms.ch/data/faq/mb_ref.csv?db=2026-02-10"
+  ]
+ },
+ {
+  "id": "N3805",
+  "title": "波多馬克河流量",
+  "links": [
+   "https://api.waterdata.usgs.gov/ogcapi/v0/collections/daily/items?monitoring_location_id=USGS-01646500&parameter_code=00060&datetime=2023-01-01/2023-12-31&limit=1000&f=json"
+  ]
+ },
+ {
+  "id": "N3807",
+  "title": "布雷斯特潮位站相對海面",
+  "links": [
+   "https://www.psmsl.org/data/obtaining/rlr.annual.data/1.rlrdata",
+   "https://www.psmsl.org/data/obtaining/stations/1.php"
+  ]
+ },
+ {
+  "id": "N3808",
+  "title": "全球河網與流域",
+  "links": [
+   "https://www.hydrosheds.org/products/hydrorivers"
+  ]
+ },
+ {
+  "id": "OC01",
+  "title": "西北太平洋及西北大西洋｜海流分量與觀測密度",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D,V%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D,N%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D",
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D,V%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D,N%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D"
+  ]
+ },
+ {
+  "id": "OC02",
+  "title": "南半球兩處西岸｜海流分量與觀測密度",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-78.0):1:(-77.0)%5D%5B(-14.0):1:(-13.0)%5D,V%5B(-78.0):1:(-77.0)%5D%5B(-14.0):1:(-13.0)%5D,N%5B(-78.0):1:(-77.0)%5D%5B(-14.0):1:(-13.0)%5D",
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(11.0):1:(12.0)%5D%5B(-26.0):1:(-25.0)%5D,V%5B(11.0):1:(12.0)%5D%5B(-26.0):1:(-25.0)%5D,N%5B(11.0):1:(12.0)%5D%5B(-26.0):1:(-25.0)%5D"
+  ]
+ },
+ {
+  "id": "OC03",
+  "title": "印度洋西南部｜海流分量與觀測密度",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(39.0):1:(40.0)%5D%5B(-33.0):1:(-32.0)%5D,V%5B(39.0):1:(40.0)%5D%5B(-33.0):1:(-32.0)%5D,N%5B(39.0):1:(40.0)%5D%5B(-33.0):1:(-32.0)%5D",
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(51.0):1:(52.0)%5D%5B(-32.0):1:(-31.0)%5D,V%5B(51.0):1:(52.0)%5D%5B(-32.0):1:(-31.0)%5D,N%5B(51.0):1:(52.0)%5D%5B(-32.0):1:(-31.0)%5D"
+  ]
+ },
+ {
+  "id": "OC04",
+  "title": "南太平洋｜海流分量與觀測密度",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(160.0):1:(161.0)%5D%5B(-50.0):1:(-49.0)%5D,V%5B(160.0):1:(161.0)%5D%5B(-50.0):1:(-49.0)%5D,N%5B(160.0):1:(161.0)%5D%5B(-50.0):1:(-49.0)%5D"
+  ]
+ },
+ {
+  "id": "P02",
+  "title": "赤道太平洋四海區月海溫",
+  "links": [
+   "https://www.cpc.ncep.noaa.gov/data/indices/sstoi.indices"
+  ]
+ },
+ {
+  "id": "Q13",
+  "title": "七處外海長期平均海流",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json"
+  ]
+ },
+ {
+  "id": "R3905",
+  "title": "吐瓦魯富納富提B站相對潮位",
+  "links": [
+   "https://psmsl.org/data/obtaining/rlr.annual.data/1839.rlrdata",
+   "https://psmsl.org/data/obtaining/stations/1839.php"
+  ]
+ },
+ {
+  "id": "RG11",
+  "title": "南亞｜農業用水與人均水資源",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS",
+   "https://data.worldbank.org/indicator/ER.H2O.INTR.PC"
+  ]
+ },
+ {
+  "id": "RG18",
+  "title": "西亞｜乾燥區內部淡水與城市",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+   "https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS"
+  ]
+ },
+ {
+  "id": "RG91",
+  "title": "中亞｜人均淡水與人口成長",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+   "https://data.worldbank.org/indicator/SP.POP.GROW"
+  ]
+ },
+ {
+  "id": "ZO02",
+  "title": "日本以東｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(144.625):1:(145.625)%5D%5B(35.625):1:(36.625)%5D,V%5B(144.625):1:(145.625)%5D%5B(35.625):1:(36.625)%5D,SST%5B(144.625):1:(145.625)%5D%5B(35.625):1:(36.625)%5D,N%5B(144.625):1:(145.625)%5D%5B(35.625):1:(36.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO03",
+  "title": "阿拉斯加灣｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-148.375):1:(-147.375)%5D%5B(53.625):1:(54.625)%5D,V%5B(-148.375):1:(-147.375)%5D%5B(53.625):1:(54.625)%5D,SST%5B(-148.375):1:(-147.375)%5D%5B(53.625):1:(54.625)%5D,N%5B(-148.375):1:(-147.375)%5D%5B(53.625):1:(54.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO04",
+  "title": "加州外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-125.375):1:(-124.375)%5D%5B(33.625):1:(34.625)%5D,V%5B(-125.375):1:(-124.375)%5D%5B(33.625):1:(34.625)%5D,SST%5B(-125.375):1:(-124.375)%5D%5B(33.625):1:(34.625)%5D,N%5B(-125.375):1:(-124.375)%5D%5B(33.625):1:(34.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO05",
+  "title": "赤道東太平洋｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D,V%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D,SST%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D,N%5B(-105.375):1:(-104.375)%5D%5B(-0.375):1:(0.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO06",
+  "title": "秘魯外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-81.375):1:(-80.375)%5D%5B(-12.375):1:(-11.375)%5D,V%5B(-81.375):1:(-80.375)%5D%5B(-12.375):1:(-11.375)%5D,SST%5B(-81.375):1:(-80.375)%5D%5B(-12.375):1:(-11.375)%5D,N%5B(-81.375):1:(-80.375)%5D%5B(-12.375):1:(-11.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO07",
+  "title": "智利外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-76.375):1:(-75.375)%5D%5B(-32.375):1:(-31.375)%5D,V%5B(-76.375):1:(-75.375)%5D%5B(-32.375):1:(-31.375)%5D,SST%5B(-76.375):1:(-75.375)%5D%5B(-32.375):1:(-31.375)%5D,N%5B(-76.375):1:(-75.375)%5D%5B(-32.375):1:(-31.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO08",
+  "title": "巴西外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-38.375):1:(-37.375)%5D%5B(-25.375):1:(-24.375)%5D,V%5B(-38.375):1:(-37.375)%5D%5B(-25.375):1:(-24.375)%5D,SST%5B(-38.375):1:(-37.375)%5D%5B(-25.375):1:(-24.375)%5D,N%5B(-38.375):1:(-37.375)%5D%5B(-25.375):1:(-24.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO09",
+  "title": "佛羅里達以東｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-78.375):1:(-77.375)%5D%5B(28.625):1:(29.625)%5D,V%5B(-78.375):1:(-77.375)%5D%5B(28.625):1:(29.625)%5D,SST%5B(-78.375):1:(-77.375)%5D%5B(28.625):1:(29.625)%5D,N%5B(-78.375):1:(-77.375)%5D%5B(28.625):1:(29.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO10",
+  "title": "紐芬蘭東側｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-48.375):1:(-47.375)%5D%5B(45.625):1:(46.625)%5D,V%5B(-48.375):1:(-47.375)%5D%5B(45.625):1:(46.625)%5D,SST%5B(-48.375):1:(-47.375)%5D%5B(45.625):1:(46.625)%5D,N%5B(-48.375):1:(-47.375)%5D%5B(45.625):1:(46.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO11",
+  "title": "挪威海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D,V%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D,SST%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D,N%5B(0.625):1:(1.625)%5D%5B(65.625):1:(66.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO12",
+  "title": "摩洛哥外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-14.375):1:(-13.375)%5D%5B(29.625):1:(30.625)%5D,V%5B(-14.375):1:(-13.375)%5D%5B(29.625):1:(30.625)%5D,SST%5B(-14.375):1:(-13.375)%5D%5B(29.625):1:(30.625)%5D,N%5B(-14.375):1:(-13.375)%5D%5B(29.625):1:(30.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO13",
+  "title": "幾內亞灣｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-0.375):1:(0.625)%5D%5B(0.625):1:(1.625)%5D,V%5B(-0.375):1:(0.625)%5D%5B(0.625):1:(1.625)%5D,SST%5B(-0.375):1:(0.625)%5D%5B(0.625):1:(1.625)%5D,N%5B(-0.375):1:(0.625)%5D%5B(0.625):1:(1.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO14",
+  "title": "納米比亞外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(9.625):1:(10.625)%5D%5B(-24.375):1:(-23.375)%5D,V%5B(9.625):1:(10.625)%5D%5B(-24.375):1:(-23.375)%5D,SST%5B(9.625):1:(10.625)%5D%5B(-24.375):1:(-23.375)%5D,N%5B(9.625):1:(10.625)%5D%5B(-24.375):1:(-23.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO15",
+  "title": "南非南側｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(20.625):1:(21.625)%5D%5B(-37.375):1:(-36.375)%5D,V%5B(20.625):1:(21.625)%5D%5B(-37.375):1:(-36.375)%5D,SST%5B(20.625):1:(21.625)%5D%5B(-37.375):1:(-36.375)%5D,N%5B(20.625):1:(21.625)%5D%5B(-37.375):1:(-36.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO16",
+  "title": "馬達加斯加東側｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(50.625):1:(51.625)%5D%5B(-22.375):1:(-21.375)%5D,V%5B(50.625):1:(51.625)%5D%5B(-22.375):1:(-21.375)%5D,SST%5B(50.625):1:(51.625)%5D%5B(-22.375):1:(-21.375)%5D,N%5B(50.625):1:(51.625)%5D%5B(-22.375):1:(-21.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO17",
+  "title": "阿拉伯海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(61.625):1:(62.625)%5D%5B(11.625):1:(12.625)%5D,V%5B(61.625):1:(62.625)%5D%5B(11.625):1:(12.625)%5D,SST%5B(61.625):1:(62.625)%5D%5B(11.625):1:(12.625)%5D,N%5B(61.625):1:(62.625)%5D%5B(11.625):1:(12.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO18",
+  "title": "孟加拉灣｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(87.625):1:(88.625)%5D%5B(11.625):1:(12.625)%5D,V%5B(87.625):1:(88.625)%5D%5B(11.625):1:(12.625)%5D,SST%5B(87.625):1:(88.625)%5D%5B(11.625):1:(12.625)%5D,N%5B(87.625):1:(88.625)%5D%5B(11.625):1:(12.625)%5D"
+  ]
+ },
+ {
+  "id": "ZO19",
+  "title": "西澳外海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(110.625):1:(111.625)%5D%5B(-25.375):1:(-24.375)%5D,V%5B(110.625):1:(111.625)%5D%5B(-25.375):1:(-24.375)%5D,SST%5B(110.625):1:(111.625)%5D%5B(-25.375):1:(-24.375)%5D,N%5B(110.625):1:(111.625)%5D%5B(-25.375):1:(-24.375)%5D"
+  ]
+ },
+ {
+  "id": "ZO20",
+  "title": "塔斯曼海｜浮標海流與海溫",
+  "links": [
+   "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D,V%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D,SST%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D,N%5B(155.625):1:(156.625)%5D%5B(-36.375):1:(-35.375)%5D"
+  ]
+ }
+]

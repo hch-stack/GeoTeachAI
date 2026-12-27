@@ -1,0 +1,63 @@
+{
+  "project": "GeoTeachAI",
+  "language": "zh-Hant",
+  "scope": "僅含公開來源線索，沒有統計觀測值。主題為粗分，找不到可搜尋 catalog.csv。",
+  "usage": "參考 README.md，確認地區、年份、單位、版本、授權後再從原站取值。無法核實就停止。",
+  "topics": [
+    {
+      "topic": "臺灣地方",
+      "count": 156,
+      "file": "sources/taiwan.json"
+    },
+    {
+      "topic": "氣候與大氣",
+      "count": 105,
+      "file": "sources/climate.json"
+    },
+    {
+      "topic": "地形、地質與災害",
+      "count": 125,
+      "file": "sources/land.json"
+    },
+    {
+      "topic": "海洋與水文",
+      "count": 54,
+      "file": "sources/water.json"
+    },
+    {
+      "topic": "生物與環境",
+      "count": 120,
+      "file": "sources/ecology.json"
+    },
+    {
+      "topic": "人口與聚落",
+      "count": 141,
+      "file": "sources/people.json"
+    },
+    {
+      "topic": "農業與能源",
+      "count": 75,
+      "file": "sources/livelihood.json"
+    },
+    {
+      "topic": "產業與經貿",
+      "count": 124,
+      "file": "sources/economy.json"
+    },
+    {
+      "topic": "文化、歷史與社會",
+      "count": 38,
+      "file": "sources/culture.json"
+    },
+    {
+      "topic": "地圖與空間資料",
+      "count": 12,
+      "file": "sources/maps.json"
+    },
+    {
+      "topic": "其他地理主題",
+      "count": 459,
+      "file": "sources/other.json"
+    }
+  ]
+}

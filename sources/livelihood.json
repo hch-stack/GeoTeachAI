@@ -1,0 +1,622 @@
+[
+ {
+  "id": "C15",
+  "title": "大洋洲｜農林漁業附加價值占 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "C24",
+  "title": "全國毛發電量及結構",
+  "links": [
+   "https://data.gov.tw/dataset/16481"
+  ]
+ },
+ {
+  "id": "C27",
+  "title": "中美洲｜農林漁業附加價值占 GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "C44",
+  "title": "各區主要園藝作物蔬菜類合計",
+  "links": [
+   "https://data.gov.tw/dataset/138152"
+  ]
+ },
+ {
+  "id": "C51",
+  "title": "作物生產指數（2014 至 2016 年平均為 100）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.PRD.CROP.XD"
+  ]
+ },
+ {
+  "id": "C53",
+  "title": "南美洲｜永久作物用地占比",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.CROP.ZS"
+  ]
+ },
+ {
+  "id": "C73",
+  "title": "北歐｜再生能源占最終能源消費",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "C74",
+  "title": "東南亞｜再生能源發電占總發電",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "C75",
+  "title": "可耕地占土地面積",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "C78",
+  "title": "可耕作地面積依主要灌溉水源",
+  "links": [
+   "https://data.gov.tw/dataset/72659"
+  ]
+ },
+ {
+  "id": "C80",
+  "title": "稻作、蔬菜、果樹種植家數依初級農產品可銷售收入有無｜按可銷售收入有無分類，未分收入的種植家數請另查 C76",
+  "links": [
+   "https://data.gov.tw/dataset/166089"
+  ]
+ },
+ {
+  "id": "C82",
+  "title": "北美洲｜農業用地占土地面積",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS"
+  ]
+ },
+ {
+  "id": "C84",
+  "title": "糧食生產指數",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD"
+  ]
+ },
+ {
+  "id": "C87",
+  "title": "石油租占GDP",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS"
+  ]
+ },
+ {
+  "id": "C91",
+  "title": "俄羅斯與北美｜人均能源使用",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE"
+  ]
+ },
+ {
+  "id": "CU32",
+  "title": "抗蟲作物與產量損失",
+  "links": [
+   "https://www.nationalacademies.org/read/23395/chapter/2"
+  ]
+ },
+ {
+  "id": "D3803",
+  "title": "英國小麥產量（公噸）",
+  "links": [
+   "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2023/chapter-7-crops",
+   "https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/chapter-7-crops",
+   "https://ourworldindata.org/grapher/wheat-production.csv",
+   "https://ourworldindata.org/grapher/wheat-production.metadata.json"
+  ]
+ },
+ {
+  "id": "D3804",
+  "title": "美國核能發電（TWh）",
+  "links": [
+   "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+   "https://ourworldindata.org/grapher/nuclear-energy-generation.csv",
+   "https://ourworldindata.org/grapher/nuclear-energy-generation.metadata.json"
+  ]
+ },
+ {
+  "id": "G-CR5315",
+  "title": "小麥的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CT5204",
+  "title": "農地邊界與建成地的接觸",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-FA51AE",
+  "title": "農業研發經費｜農業研發總支出（百萬標準本幣）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/ASTI_Expenditures_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/AE",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51AF",
+  "title": "農業研究人員｜農業研究人員（全時約當量）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/ASTI_Researchers_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/AF",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51BE",
+  "title": "生質能源｜木炭能源生產量（太焦耳）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Environment_Bioenergy_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/BE",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51CS",
+  "title": "農業資本存量｜農林漁業固定資本形成毛額（百萬標準本幣）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Investment_CapitalStock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/CS",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51EI",
+  "title": "農糧系統排放強度｜不含稻米的穀物排放強度（公斤二氧化碳當量／公斤）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Environment_Emissions_intensities_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/EI",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51ESB",
+  "title": "耕地養分收支｜礦質肥料供應的耕地氮量（公噸）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Environment_Cropland_nutrient_budget_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/ESB",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51GCE",
+  "title": "作物生產排放｜大麥作物殘餘物含氮量（公斤）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Emissions_crops_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/GCE",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51GN",
+  "title": "農業能源使用排放｜農業用電能量（太焦耳）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Emissions_Agriculture_Energy_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/GN",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51PP",
+  "title": "農產品生產者價格｜帶殼扁桃每公噸生產者價格（當地貨幣）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Prices_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/PP",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-G5022",
+  "title": "農林漁業附加價值占GDP比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-TN54012",
+  "title": "農產品整理與批發市場業",
+  "links": [
+   "https://data.gov.tw/dataset/102672",
+   "https://data.gov.tw/dataset/45640",
+   "https://data.gov.tw/dataset/8410",
+   "https://data.gcis.nat.gov.tw/od/file?oid=FA8E2373-C532-4427-9D7C-A85F94CBE37F",
+   "https://data.gcis.nat.gov.tw/od/file?oid=F538E818-1BED-4B62-B9CE-ACC67E9EA254"
+  ]
+ },
+ {
+  "id": "G-TN54013",
+  "title": "台糖農場與整理業登記",
+  "links": [
+   "https://data.gov.tw/dataset/30048",
+   "https://data.gov.tw/dataset/102672",
+   "https://data.gov.tw/dataset/8410",
+   "https://www.taisugar.com.tw/Upload/UserFiles/台灣糖業公司_砂糖事業部各農場聯絡資訊.csv",
+   "https://data.gcis.nat.gov.tw/od/file?oid=FA8E2373-C532-4427-9D7C-A85F94CBE37F"
+  ]
+ },
+ {
+  "id": "G-TN54014",
+  "title": "兩份公營農場名錄",
+  "links": [
+   "https://data.gov.tw/dataset/6126",
+   "https://data.gov.tw/dataset/30048",
+   "https://data.gov.tw/dataset/8410",
+   "https://www.vac.gov.tw/files/退輔會所屬農場遊憩區基本資料.CSV",
+   "https://www.taisugar.com.tw/Upload/UserFiles/台灣糖業公司_砂糖事業部各農場聯絡資訊.csv"
+  ]
+ },
+ {
+  "id": "G-WB5101",
+  "title": "每公頃可耕地肥料消耗量（公斤）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.CON.FERT.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5102",
+  "title": "農業用地面積（平方公里）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.K2",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.K2?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5114",
+  "title": "漁業總產量（公噸）",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.FSH.PROD.MT",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.PROD.MT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5124",
+  "title": "中度或重度糧食不安全盛行率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SN.ITK.MSFI.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5308",
+  "title": "農林漁業每位就業者附加價值（2015年不變美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.EMPL.KD",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.EMPL.KD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y001",
+  "title": "農地占陸地面積比例",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y002",
+  "title": "人均可耕地",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.HA.PC",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.HA.PC?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y003",
+  "title": "可耕地占比",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y006",
+  "title": "灌溉農地占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.IRIG.AG.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS"
+  ]
+ },
+ {
+  "id": "G-Y012",
+  "title": "漁業捕撈產量",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.FSH.CAPT.MT",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.CAPT.MT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y089",
+  "title": "農業原料進口占比",
+  "links": [
+   "https://data.worldbank.org/indicator/TM.VAL.AGRI.ZS.UN",
+   "https://api.worldbank.org/v2/country/all/indicator/TM.VAL.AGRI.ZS.UN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y098",
+  "title": "農業原料出口占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/TX.VAL.AGRI.ZS.UN?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/TX.VAL.AGRI.ZS.UN"
+  ]
+ },
+ {
+  "id": "M-33",
+  "title": "農業區位與市場距離",
+  "links": [
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "RG101",
+  "title": "澳洲與紐西蘭｜穀物與耕地",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "RG104",
+  "title": "澳洲與紐西蘭｜發電與能源消費",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "RG14",
+  "title": "澳紐｜農業面積與產值結構",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG17",
+  "title": "西亞｜石油租與產業占比",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG20",
+  "title": "北非｜可耕地與穀物產量效率",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG"
+  ]
+ },
+ {
+  "id": "RG23",
+  "title": "非洲之角｜電力近用與發電結構",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "RG27",
+  "title": "北歐｜再生能源的兩種比例",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "RG28",
+  "title": "西歐｜能源消耗與電力",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE",
+   "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC"
+  ]
+ },
+ {
+  "id": "RG31",
+  "title": "東歐｜糧食生產指數與單產",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.PRD.FOOD.XD",
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG"
+  ]
+ },
+ {
+  "id": "RG32",
+  "title": "俄羅斯｜礦產與石油租",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+   "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS"
+  ]
+ },
+ {
+  "id": "RG40",
+  "title": "南美草原地帶｜農牧土地和耕地",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "RG43",
+  "title": "跨洲比較｜不同地區的能源結構",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS",
+   "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC"
+  ]
+ },
+ {
+  "id": "RG50",
+  "title": "薩赫爾｜電力與數位落差",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+   "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+  ]
+ },
+ {
+  "id": "RG54",
+  "title": "東非｜耕地與穀物",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG"
+  ]
+ },
+ {
+  "id": "RG57",
+  "title": "東非沿岸｜能源可近性",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+   "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "RG58",
+  "title": "西非沿岸｜農業與製造",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS"
+  ]
+ },
+ {
+  "id": "RG59",
+  "title": "中非石油生產國｜石油租與服務",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG69",
+  "title": "中美洲｜穀物產出與耕地",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "RG75",
+  "title": "南美東部｜再生能源的兩種分母",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "RG76",
+  "title": "巴拉圭河周邊｜農業與服務",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG81",
+  "title": "加勒比海｜農地與農業產值",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG86",
+  "title": "中亞｜農地與可耕地",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS",
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "RG87",
+  "title": "中亞｜製造與農業",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.IND.MANF.ZS",
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG88",
+  "title": "中亞｜再生能源與電力",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
+   "https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS"
+  ]
+ },
+ {
+  "id": "RG89",
+  "title": "裏海東側｜石油租與產業",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS",
+   "https://data.worldbank.org/indicator/NV.IND.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG97",
+  "title": "大洋洲｜農業與服務",
+  "links": [
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "W3705",
+  "title": "核能發電占比%",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.NUCL.ZS?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/EG.ELC.NUCL.ZS?format=json"
+  ]
+ },
+ {
+  "id": "ZW04",
+  "title": "全球經濟體｜可耕地占陸地面積",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2000&format=json&per_page=400",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2020&format=json&per_page=400",
+   "https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json",
+   "https://api.worldbank.org/v2/country?per_page=400&format=json",
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "ZW06",
+  "title": "全球經濟體｜農林漁業附加價值占GDP",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?date=2000&format=json&per_page=400",
+   "https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?date=2020&format=json&per_page=400",
+   "https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json",
+   "https://api.worldbank.org/v2/country?per_page=400&format=json",
+   "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
+  ]
+ }
+]

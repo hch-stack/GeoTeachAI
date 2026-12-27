@@ -1,0 +1,3729 @@
+[
+ {
+  "id": "C06",
+  "title": "各觀光據點逐月人次",
+  "links": [
+   "https://data.gov.tw/dataset/8116"
+  ]
+ },
+ {
+  "id": "C07",
+  "title": "依類型逐月人次",
+  "links": [
+   "https://data.gov.tw/dataset/7327"
+  ]
+ },
+ {
+  "id": "C103",
+  "title": "總扶養比",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.DPND"
+  ]
+ },
+ {
+  "id": "C104",
+  "title": "嬰兒死亡率",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN"
+  ]
+ },
+ {
+  "id": "C106",
+  "title": "成人識字率",
+  "links": [
+   "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS"
+  ]
+ },
+ {
+  "id": "C21",
+  "title": "水庫三類用水結構",
+  "links": [
+   "https://data.gov.tw/dataset/32728"
+  ]
+ },
+ {
+  "id": "C22",
+  "title": "縣市自來水每人每日生活用水相對指數",
+  "links": [
+   "https://data.gov.tw/dataset/8316"
+  ]
+ },
+ {
+  "id": "C38",
+  "title": "粗死亡率",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"
+  ]
+ },
+ {
+  "id": "C3801",
+  "title": "巴西聯邦單位與大區",
+  "links": [
+   "https://servicodados.ibge.gov.br/api/v1/localidades/estados"
+  ]
+ },
+ {
+  "id": "C3803",
+  "title": "日本國勢調查",
+  "links": [
+   "https://www.stat.go.jp/english/data/kokusei/2020/summary.html"
+  ]
+ },
+ {
+  "id": "C3805",
+  "title": "巴西 Selic 日利率",
+  "links": [
+   "https://api.bcb.gov.br/dados/serie/bcdata.sgs.11/dados?formato=json&dataInicial=01/01/2024&dataFinal=31/01/2024",
+   "https://dadosabertos.bcb.gov.br/dataset/11-taxa-de-juros---selic"
+  ]
+ },
+ {
+  "id": "C3806",
+  "title": "日本每日外匯行情",
+  "links": [
+   "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/index.htm"
+  ]
+ },
+ {
+  "id": "C43",
+  "title": "六項蔬菜種植、收穫及產量",
+  "links": [
+   "https://data.gov.tw/dataset/91787"
+  ]
+ },
+ {
+  "id": "C55",
+  "title": "市區公車月運量與核定路線",
+  "links": [
+   "https://data.gov.tw/dataset/83930"
+  ]
+ },
+ {
+  "id": "C58",
+  "title": "歷年13處國家風景區全區遊客人次推估表",
+  "links": [
+   "https://data.gov.tw/dataset/8590"
+  ]
+ },
+ {
+  "id": "C66",
+  "title": "22縣市戶籍遷入及遷出",
+  "links": [
+   "https://data.gov.tw/dataset/77144"
+  ]
+ },
+ {
+  "id": "C77",
+  "title": "稻作種植家數依面積級距",
+  "links": [
+   "https://data.gov.tw/dataset/72640"
+  ]
+ },
+ {
+  "id": "C83",
+  "title": "南美洲南部｜穀物單位面積產量",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG"
+  ]
+ },
+ {
+  "id": "C85",
+  "title": "肥料施用強度",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.CON.FERT.ZS"
+  ]
+ },
+ {
+  "id": "C92",
+  "title": "人均用電量",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC"
+  ]
+ },
+ {
+  "id": "C94",
+  "title": "貨櫃港口運量",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.SHP.GOOD.TU"
+  ]
+ },
+ {
+  "id": "C95",
+  "title": "北美與歐洲｜航空客運量",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.AIR.PSGR"
+  ]
+ },
+ {
+  "id": "C96",
+  "title": "鐵路路線長度",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.RRS.TOTL.KM"
+  ]
+ },
+ {
+  "id": "C97",
+  "title": "鐵路貨運周轉量",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6"
+  ]
+ },
+ {
+  "id": "CL01",
+  "title": "東亞季風｜日本海側與太平洋側",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=138.99&latitude=37.92&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=139.69&latitude=35.68&format=JSON"
+  ]
+ },
+ {
+  "id": "CL02",
+  "title": "中國沿海與內陸｜冬夏溫差",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.47&latitude=31.23&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=87.62&latitude=43.82&format=JSON"
+  ]
+ },
+ {
+  "id": "CL03",
+  "title": "中國西南｜高原與盆地",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=102.71&latitude=25.04&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=104.07&latitude=30.67&format=JSON"
+  ]
+ },
+ {
+  "id": "CL04",
+  "title": "日本與韓國｜緯度相近的冬季",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=126.98&latitude=37.57&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=140.87&latitude=38.27&format=JSON"
+  ]
+ },
+ {
+  "id": "CL05",
+  "title": "東南亞｜赤道與熱帶季風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=103.82&latitude=1.35&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=100.5&latitude=13.75&format=JSON"
+  ]
+ },
+ {
+  "id": "CL06",
+  "title": "中南半島｜雨季高峰",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=105.85&latitude=21.03&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=108.2&latitude=16.05&format=JSON"
+  ]
+ },
+ {
+  "id": "CL07",
+  "title": "南亞｜西南季風與印度半島",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=72.88&latitude=19.08&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=80.27&latitude=13.08&format=JSON"
+  ]
+ },
+ {
+  "id": "CL08",
+  "title": "南亞｜恆河平原的東西差異",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=77.21&latitude=28.61&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=88.36&latitude=22.57&format=JSON"
+  ]
+ },
+ {
+  "id": "CL09",
+  "title": "中亞｜乾燥與寒冷",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.24&latitude=41.3&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=71.43&latitude=51.17&format=JSON"
+  ]
+ },
+ {
+  "id": "CL10",
+  "title": "西亞｜地中海岸與沙漠內陸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=35.5&latitude=33.89&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=46.68&latitude=24.71&format=JSON"
+  ]
+ },
+ {
+  "id": "CL11",
+  "title": "北非｜海岸與撒哈拉",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=29.92&latitude=31.2&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.9&latitude=24.09&format=JSON"
+  ]
+ },
+ {
+  "id": "CL12",
+  "title": "非洲｜薩赫爾至幾內亞灣",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.11&latitude=13.51&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-4.03&latitude=5.35&format=JSON"
+  ]
+ },
+ {
+  "id": "CL14",
+  "title": "剛果盆地｜赤道兩側雨季",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=25.2&latitude=0.52&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=15.31&latitude=-4.33&format=JSON"
+  ]
+ },
+ {
+  "id": "CL15",
+  "title": "南部非洲｜東西岸雨季",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.42&latitude=-33.93&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.02&latitude=-29.86&format=JSON"
+  ]
+ },
+ {
+  "id": "CL17",
+  "title": "歐洲南北｜地中海夏乾",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.73&latitude=37.98&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.4&latitude=52.52&format=JSON"
+  ]
+ },
+ {
+  "id": "CL18",
+  "title": "俄羅斯｜西伯利亞冬寒",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=37.62&latitude=55.75&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=129.73&latitude=62.03&format=JSON"
+  ]
+ },
+ {
+  "id": "CL19",
+  "title": "北歐｜高緯沿岸與內陸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=10.4&latitude=63.43&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.64&latitude=63.18&format=JSON"
+  ]
+ },
+ {
+  "id": "CL20",
+  "title": "北美｜洛磯山脈兩側",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-123.12&latitude=49.28&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-114.07&latitude=51.05&format=JSON"
+  ]
+ },
+ {
+  "id": "CL21",
+  "title": "美國｜西岸夏乾與東岸濕熱",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-118.24&latitude=34.05&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-79.93&latitude=32.78&format=JSON"
+  ]
+ },
+ {
+  "id": "CL22",
+  "title": "美國｜大平原至密西西比河",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-104.99&latitude=39.74&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-90.2&latitude=38.63&format=JSON"
+  ]
+ },
+ {
+  "id": "CL23",
+  "title": "墨西哥｜高地與沿海",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-99.13&latitude=19.43&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-96.14&latitude=19.17&format=JSON"
+  ]
+ },
+ {
+  "id": "CL24",
+  "title": "南美洲｜安地斯山與亞馬遜",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-78.47&latitude=-0.18&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-60.02&latitude=-3.12&format=JSON"
+  ]
+ },
+ {
+  "id": "CL25",
+  "title": "南美洲｜阿塔卡馬與巴西東岸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-70.4&latitude=-23.65&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-43.17&latitude=-22.91&format=JSON"
+  ]
+ },
+ {
+  "id": "CL26",
+  "title": "巴塔哥尼亞｜安地斯山雨影",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-72.07&latitude=-45.57&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-67.48&latitude=-45.86&format=JSON"
+  ]
+ },
+ {
+  "id": "CL27",
+  "title": "澳洲｜北部季風與南部冬雨",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=130.84&latitude=-12.46&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON"
+  ]
+ },
+ {
+  "id": "CL28",
+  "title": "澳洲｜內陸與東岸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=133.88&latitude=-23.7&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=153.03&latitude=-27.47&format=JSON"
+  ]
+ },
+ {
+  "id": "CL29",
+  "title": "紐西蘭｜南阿爾卑斯山兩側",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.96&latitude=-42.72&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.63&latitude=-43.53&format=JSON"
+  ]
+ },
+ {
+  "id": "CL30",
+  "title": "太平洋｜熱帶島嶼的雨季",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=178.44&latitude=-18.14&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-171.75&latitude=-13.83&format=JSON"
+  ]
+ },
+ {
+  "id": "CL31",
+  "title": "北極圈｜沿岸與內陸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.96&latitude=69.65&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=27.03&latitude=68.91&format=JSON"
+  ]
+ },
+ {
+  "id": "CL32",
+  "title": "南極洲｜沿海與冰原內部",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=166.67&latitude=-77.85&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=106.84&latitude=-78.46&format=JSON"
+  ]
+ },
+ {
+  "id": "CL34",
+  "title": "跨洋｜南北半球的信風帶",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-157.86&latitude=21.31&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=166.46&latitude=-22.28&format=JSON"
+  ]
+ },
+ {
+  "id": "CL37",
+  "title": "非洲之角｜內陸高地與紅海一側",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=38.76&latitude=9.03&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=43.15&latitude=11.59&format=JSON"
+  ]
+ },
+ {
+  "id": "CL38",
+  "title": "西非｜大西洋沿岸乾濕差異",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-17.45&latitude=14.69&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-10.8&latitude=6.31&format=JSON"
+  ]
+ },
+ {
+  "id": "CL39",
+  "title": "馬達加斯加｜島嶼東西岸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=49.4&latitude=-18.15&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=44.28&latitude=-20.28&format=JSON"
+  ]
+ },
+ {
+  "id": "CL40",
+  "title": "南部非洲｜高原與印度洋岸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.05&latitude=-17.83&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=34.84&latitude=-19.84&format=JSON"
+  ]
+ },
+ {
+  "id": "CL41",
+  "title": "東非｜大湖與沿海",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.46&latitude=0.05&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=39.67&latitude=-4.05&format=JSON"
+  ]
+ },
+ {
+  "id": "CL42",
+  "title": "非洲西南｜沙漠岸與內陸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.5&latitude=-22.96&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.08&latitude=-22.56&format=JSON"
+  ]
+ },
+ {
+  "id": "CL43",
+  "title": "中美洲｜加勒比海與太平洋岸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-83.03&latitude=9.99&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-84.83&latitude=9.98&format=JSON"
+  ]
+ },
+ {
+  "id": "CL44",
+  "title": "加勒比海｜島嶼季節",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-76.79&latitude=17.97&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-82.37&latitude=23.11&format=JSON"
+  ]
+ },
+ {
+  "id": "CL45",
+  "title": "厄瓜多｜赤道高低地",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-78.47&latitude=-0.18&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-79.9&latitude=-2.19&format=JSON"
+  ]
+ },
+ {
+  "id": "CL46",
+  "title": "巴西｜東北內陸與大西洋岸",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-40.5&latitude=-9.39&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-34.88&latitude=-8.05&format=JSON"
+  ]
+ },
+ {
+  "id": "CL47",
+  "title": "南美南部｜平原與山麓",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-58.38&latitude=-34.6&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-68.84&latitude=-32.89&format=JSON"
+  ]
+ },
+ {
+  "id": "CL48",
+  "title": "中亞｜哈薩克南北",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=71.43&latitude=51.16&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.59&latitude=42.32&format=JSON"
+  ]
+ },
+ {
+  "id": "CL49",
+  "title": "中亞｜山前城市",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.6&latitude=42.87&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=68.78&latitude=38.56&format=JSON"
+  ]
+ },
+ {
+  "id": "CL50",
+  "title": "中亞｜荒漠綠洲",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=60.36&latitude=41.38&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=58.38&latitude=37.96&format=JSON"
+  ]
+ },
+ {
+  "id": "CL51",
+  "title": "中亞｜鹹海與裏海鄰近地點",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=61.67&latitude=46.8&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=51.17&latitude=43.65&format=JSON"
+  ]
+ },
+ {
+  "id": "CL52",
+  "title": "大洋洲｜新幾內亞南北",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=147.18&latitude=-9.44&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=145.8&latitude=-5.22&format=JSON"
+  ]
+ },
+ {
+  "id": "CL53",
+  "title": "大洋洲｜美拉尼西亞",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=168.32&latitude=-17.73&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=159.95&latitude=-9.43&format=JSON"
+  ]
+ },
+ {
+  "id": "CL54",
+  "title": "大洋洲｜赤道太平洋",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.98&latitude=1.45&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=179.2&latitude=-8.52&format=JSON"
+  ]
+ },
+ {
+  "id": "CL55",
+  "title": "澳洲｜西南與東南",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=144.96&latitude=-37.81&format=JSON"
+  ]
+ },
+ {
+  "id": "CL56",
+  "title": "紐西蘭｜南北島緯度差",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.76&latitude=-36.85&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.5&latitude=-45.87&format=JSON"
+  ]
+ },
+ {
+  "id": "CU06",
+  "title": "耶路撒冷的建築交流",
+  "links": [
+   "https://www.metmuseum.org/essays/the-nature-of-islamic-art"
+  ]
+ },
+ {
+  "id": "CU07",
+  "title": "格拉納達與伊比利半島政權",
+  "links": [
+   "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492"
+  ]
+ },
+ {
+  "id": "CU08",
+  "title": "馬利帝國與跨撒哈拉交流",
+  "links": [
+   "https://www.metmuseum.org/essays/the-trans-saharan-gold-trade-7th-14th-century",
+   "https://www.metmuseum.org/essays/african-influences-in-modern-art"
+  ]
+ },
+ {
+  "id": "CU10",
+  "title": "美國黃豆加工",
+  "links": [
+   "https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-animal-food-and-beyond"
+  ]
+ },
+ {
+  "id": "CU11",
+  "title": "供應鏈中的食安風險",
+  "links": [
+   "https://www.cdc.gov/food-safety/foods/index.html"
+  ]
+ },
+ {
+  "id": "CU14",
+  "title": "RCEP 與區域合作",
+  "links": [
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force",
+   "https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/regional-comprehensive-economic-partnership-rcep"
+  ]
+ },
+ {
+  "id": "CU15",
+  "title": "海運與中國外銷瓷",
+  "links": [
+   "https://www.metmuseum.org/essays/east-and-west-chinese-export-porcelain"
+  ]
+ },
+ {
+  "id": "CU16",
+  "title": "紐西蘭北島褐奇異鳥",
+  "links": [
+   "https://www.nzbirdsonline.org.nz/species/north-island-brown-kiwi"
+  ]
+ },
+ {
+  "id": "CU17",
+  "title": "美國棉花與英國工廠",
+  "links": [
+   "https://www.metmuseum.org/essays/industrialization-and-conflict-in-america-1840-1875",
+   "https://www.legislation.gov.uk/ukpga/Will4/3-4/103/enacted"
+  ]
+ },
+ {
+  "id": "CU18",
+  "title": "歐洲整合的兩個節點",
+  "links": [
+   "https://european-union.europa.eu/principles-countries-history/history-eu/1945-59_en"
+  ]
+ },
+ {
+  "id": "CU20",
+  "title": "貝寧王國與殖民入侵",
+  "links": [
+   "https://www.metmuseum.org/art/collection/search/318622"
+  ]
+ },
+ {
+  "id": "CU21",
+  "title": "黃金海岸的木材與運輸",
+  "links": [
+   "https://api.parliament.uk/historic-hansard/commons/1947/nov/06/overseas-resources-development-bill",
+   "https://www.legislation.gov.uk/ukpga/Eliz2/5-6/6/enacted"
+  ]
+ },
+ {
+  "id": "CU25",
+  "title": "同一座山的不同名字",
+  "links": [
+   "https://www.nps.gov/dena/learn/historyculture/denali-origins.htm",
+   "https://wiki.openstreetmap.org/wiki/Names"
+  ]
+ },
+ {
+  "id": "CU26",
+  "title": "感震資訊如何成圖",
+  "links": [
+   "https://earthquake.usgs.gov/data/dyfi/"
+  ]
+ },
+ {
+  "id": "CU28",
+  "title": "智利的捕撈與養殖",
+  "links": [
+   "https://api.worldbank.org/v2/country/NOR;CHL/indicator/ER.FSH.AQUA.MT?format=json&per_page=150",
+   "https://api.worldbank.org/v2/country/NOR;CHL/indicator/ER.FSH.CAPT.MT?format=json&per_page=150"
+  ]
+ },
+ {
+  "id": "CU29",
+  "title": "鮪類管理措施的版本",
+  "links": [
+   "https://cmm.wcpfc.int/measure/cmm-2023-01"
+  ]
+ },
+ {
+  "id": "CU30",
+  "title": "核電的排放與廢料",
+  "links": [
+   "https://www.eia.gov/energyexplained/nuclear/nuclear-power-and-the-environment.php"
+  ]
+ },
+ {
+  "id": "CU31",
+  "title": "印度的營養指標",
+  "links": [
+   "https://api.worldbank.org/v2/country/IND/indicator/SN.ITK.DEFC.ZS?format=json&per_page=80",
+   "https://api.worldbank.org/v2/country/IND/indicator/SH.STA.STNT.ZS?format=json&per_page=80"
+  ]
+ },
+ {
+  "id": "CU33",
+  "title": "毛利採集工具與土地關係",
+  "links": [
+   "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori",
+   "https://www.maorilandcourt.govt.nz/en/maori-land/"
+  ]
+ },
+ {
+  "id": "CU34",
+  "title": "梵谷畫中的聖雷米",
+  "links": [
+   "https://www.metmuseum.org/art/collection/search/436535"
+  ]
+ },
+ {
+  "id": "CU35",
+  "title": "黃石國家公園的遊客季節性",
+  "links": [
+   "https://www.nps.gov/yell/planyourvisit/visitationstats.htm"
+  ]
+ },
+ {
+  "id": "D103",
+  "title": "消費者物價通膨年增率",
+  "links": [
+   "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"
+  ]
+ },
+ {
+  "id": "D107",
+  "title": "五歲以下死亡率",
+  "links": [
+   "https://data.worldbank.org/indicator/SH.DYN.MORT"
+  ]
+ },
+ {
+  "id": "D109",
+  "title": "受威脅魚種",
+  "links": [
+   "https://data.worldbank.org/indicator/EN.FSH.THRD.NO"
+  ]
+ },
+ {
+  "id": "D110",
+  "title": "受威脅高等植物",
+  "links": [
+   "https://data.worldbank.org/indicator/EN.HPT.THRD.NO"
+  ]
+ },
+ {
+  "id": "D111",
+  "title": "小學規定修業年數",
+  "links": [
+   "https://data.worldbank.org/indicator/SE.PRM.DURS"
+  ]
+ },
+ {
+  "id": "D116",
+  "title": "跨洲比較｜女性上網比例",
+  "links": [
+   "https://data.worldbank.org/indicator/IT.NET.USER.FE.ZS"
+  ]
+ },
+ {
+  "id": "D117",
+  "title": "男性上網比例",
+  "links": [
+   "https://data.worldbank.org/indicator/IT.NET.USER.MA.ZS"
+  ]
+ },
+ {
+  "id": "D3802",
+  "title": "一歐元兌加元",
+  "links": [
+   "https://data-api.ecb.europa.eu/service/data/EXR/D.CAD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata",
+   "https://www.bankofcanada.ca/valet/observations/FXEURCAD/json?start_date=2024-01-01&end_date=2024-01-31"
+  ]
+ },
+ {
+  "id": "G-A03",
+  "title": "全球城市位置",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_populated_places.zip"
+  ]
+ },
+ {
+  "id": "G-A04",
+  "title": "世界國界與代碼",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip"
+  ]
+ },
+ {
+  "id": "G-A06",
+  "title": "海岸線與離島",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_coastline.zip"
+  ]
+ },
+ {
+  "id": "G-A07",
+  "title": "地球經緯網",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip"
+  ]
+ },
+ {
+  "id": "G-B02",
+  "title": "坡度的百分比與角度",
+  "links": [
+   "https://data.gov.tw/dataset/35430",
+   "https://github.com/iche21-png/tw-moi-open-data-mirror/releases/download/tgos-2025-pin/moi-dtm-20m-2025.zip"
+  ]
+ },
+ {
+  "id": "G-BH54001",
+  "title": "信義區樣框有多少建物可查高度",
+  "links": [
+   "https://api.openstreetmap.org/api/0.6/map.json?bbox=121.558,25.030,121.570,25.041",
+   "https://wiki.openstreetmap.org/wiki/Key:height",
+   "https://wiki.openstreetmap.org/wiki/Key:building:levels",
+   "https://www.openstreetmap.org/copyright"
+  ]
+ },
+ {
+  "id": "G-BH54002",
+  "title": "每層三公尺的估法適用嗎",
+  "links": [
+   "https://api.openstreetmap.org/api/0.6/map.json?bbox=121.558,25.030,121.570,25.041",
+   "https://wiki.openstreetmap.org/wiki/Key:height",
+   "https://wiki.openstreetmap.org/wiki/Key:building:levels",
+   "https://www.openstreetmap.org/copyright"
+  ]
+ },
+ {
+  "id": "G-BH54003",
+  "title": "哪些樓高標記需要複查",
+  "links": [
+   "https://api.openstreetmap.org/api/0.6/map.json?bbox=121.558,25.030,121.570,25.041",
+   "https://wiki.openstreetmap.org/wiki/Key:height",
+   "https://wiki.openstreetmap.org/wiki/Key:building:levels",
+   "https://www.openstreetmap.org/copyright",
+   "https://www.openstreetmap.org/way/378443967"
+  ]
+ },
+ {
+  "id": "G-BH54004",
+  "title": "改變樣框會改變城郊溫差嗎",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-BH54005",
+  "title": "高溫地表在樣區中占多少",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-BH54006",
+  "title": "雲邊緩衝距離會讓比較失效嗎",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-CR53116",
+  "title": "馬鈴薯的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53122",
+  "title": "甘藷的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53125",
+  "title": "鮮木薯的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53157",
+  "title": "甜菜的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53221",
+  "title": "帶殼扁桃的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53222",
+  "title": "帶殼核桃的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53242",
+  "title": "帶殼花生的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53260",
+  "title": "橄欖的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53267",
+  "title": "向日葵籽的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53270",
+  "title": "油菜籽的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53289",
+  "title": "芝麻的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53292",
+  "title": "芥菜籽的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53328",
+  "title": "籽棉的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53333",
+  "title": "亞麻籽的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53388",
+  "title": "番茄的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR5344",
+  "title": "大麥的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53486",
+  "title": "香蕉的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53515",
+  "title": "蘋果的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53521",
+  "title": "梨的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53526",
+  "title": "杏的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53560",
+  "title": "葡萄的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53567",
+  "title": "西瓜的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53569",
+  "title": "無花果的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53572",
+  "title": "酪梨的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53574",
+  "title": "鳳梨的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53577",
+  "title": "椰棗的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR53667",
+  "title": "茶葉的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR5371",
+  "title": "黑麥的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR5375",
+  "title": "燕麥的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR5379",
+  "title": "粟類的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CR5383",
+  "title": "高粱的收穫面積與單位面積產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-CT5201",
+  "title": "斜角相接算同一片街區嗎？",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-CT5202",
+  "title": "粗格網如何改寫建成區比例",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-CT5203",
+  "title": "兩版建成區的淨差與雙向差異",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/map/ESA_WorldCover_10m_2020_v100_N24E120_Map.tif",
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-CT5205",
+  "title": "海岸樣區的水面分母",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-CT5206",
+  "title": "樹木覆蓋的內部與邊緣",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-CT5208",
+  "title": "丘陵地景的覆蓋多樣性",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-CT5209",
+  "title": "建成格離永久水體多近",
+  "links": [
+   "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif",
+   "https://creativecommons.org/licenses/by/4.0/"
+  ]
+ },
+ {
+  "id": "G-D03",
+  "title": "水庫供水用途",
+  "links": [
+   "https://data.gov.tw/dataset/32728",
+   "https://opendata.wra.gov.tw/api/v2/43f3501e-c152-4774-ae8c-e2aa9efc1ad0?sort=_importdate%20asc&format=CSV"
+  ]
+ },
+ {
+  "id": "G-EQ48",
+  "title": "在教室裡練習防震",
+  "links": [
+   "https://www.tfdp.com.tw/cht/index.php?code=list&ids=44",
+   "https://www.tfdp.com.tw/cht/index.php?code=list&ids=142"
+  ]
+ },
+ {
+  "id": "G-FA51CAHD",
+  "title": "健康飲食成本與負擔能力｜每人每日健康飲食成本（購買力平價國際元）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Cost_Affordability_Healthy_Diet_(CoAHD)_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/CAHD",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51CP",
+  "title": "消費者物價指數｜1月食品物價指數（2015年為100）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/ConsumerPriceIndices_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/CP",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51FOP",
+  "title": "紙漿與造紙產能調查｜造紙及紙板用木漿產量（公噸）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Forestry_Pulp_Paper_Survey_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/FOP",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-FA51LC",
+  "title": "土地覆蓋｜人造地表面積（千公頃）",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Environment_LandCover_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/faostat/en/#data/LC",
+   "https://bulks-faostat.fao.org/production/datasets_E.json",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/"
+  ]
+ },
+ {
+  "id": "G-G5004",
+  "title": "粗死亡率（‰）",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN",
+   "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5009",
+  "title": "幼兒三合一疫苗接種率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SH.IMM.IDPT",
+   "https://api.worldbank.org/v2/country/all/indicator/SH.IMM.IDPT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5011",
+  "title": "人均經常性醫療支出（當年美元）",
+  "links": [
+   "https://data.worldbank.org/indicator/SH.XPD.CHEX.PC.CD",
+   "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.CHEX.PC.CD?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5012",
+  "title": "孕產婦死亡比（每十萬活產）",
+  "links": [
+   "https://data.worldbank.org/indicator/SH.STA.MMRT",
+   "https://api.worldbank.org/v2/country/all/indicator/SH.STA.MMRT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5019",
+  "title": "女性勞動參與率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.TLF.CACT.FE.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.FE.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5030",
+  "title": "陸地面積（平方公里）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.TOTL.K2",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-G5031",
+  "title": "總表面積（平方公里）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.SRF.TOTL.K2?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-GE5103",
+  "title": "全球兩個十年的平均距平",
+  "links": [
+   "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+   "https://data.giss.nasa.gov/gistemp/"
+  ]
+ },
+ {
+  "id": "G-GE5104",
+  "title": "年距平從哪個月起算？",
+  "links": [
+   "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+   "https://data.giss.nasa.gov/gistemp/"
+  ]
+ },
+ {
+  "id": "G-GE5105",
+  "title": "二氧化碳濃度的年內起伏",
+  "links": [
+   "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt",
+   "https://gml.noaa.gov/ccgg/trends/"
+  ]
+ },
+ {
+  "id": "G-GE5106",
+  "title": "去除季節變化後的濃度",
+  "links": [
+   "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt",
+   "https://gml.noaa.gov/ccgg/trends/"
+  ]
+ },
+ {
+  "id": "G-GE5107",
+  "title": "低於海平面的點都標為窪地嗎？",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip",
+   "https://github.com/nvkelso/natural-earth-vector/blob/master/README.md"
+  ]
+ },
+ {
+  "id": "G-GE5109",
+  "title": "平均流量能代表平常的一天嗎？",
+  "links": [
+   "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=01646500&startDT=2024-01-01&endDT=2024-12-31&parameterCd=00060",
+   "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/"
+  ]
+ },
+ {
+  "id": "G-GE5110",
+  "title": "單日通過測站的水量",
+  "links": [
+   "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=01646500&startDT=2024-01-01&endDT=2024-12-31&parameterCd=00060",
+   "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/"
+  ]
+ },
+ {
+  "id": "G-GE5111",
+  "title": "連續七天的低流量",
+  "links": [
+   "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=01646500&startDT=2024-01-01&endDT=2024-12-31&parameterCd=00060",
+   "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/"
+  ]
+ },
+ {
+  "id": "G-GE5112",
+  "title": "大流量日對全年水量的貢獻",
+  "links": [
+   "https://waterservices.usgs.gov/nwis/dv/?format=json&sites=01646500&startDT=2024-01-01&endDT=2024-12-31&parameterCd=00060",
+   "https://waterdata.usgs.gov/monitoring-location/USGS-01646500/"
+  ]
+ },
+ {
+  "id": "G-GE5114",
+  "title": "震央位置有多精確？",
+  "links": [
+   "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+   "https://earthquake.usgs.gov/data/comcat/"
+  ]
+ },
+ {
+  "id": "G-GE5115",
+  "title": "測站是否圍繞震央？",
+  "links": [
+   "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6",
+   "https://earthquake.usgs.gov/data/comcat/"
+  ]
+ },
+ {
+  "id": "G-GE5116",
+  "title": "颶風在一天內增強多少？",
+  "links": [
+   "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt"
+  ]
+ },
+ {
+  "id": "G-GE5117",
+  "title": "最強風離風暴中心多遠？",
+  "links": [
+   "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt"
+  ]
+ },
+ {
+  "id": "G-GE5118",
+  "title": "只讀固定時次會漏掉颶風峰值嗎？",
+  "links": [
+   "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt"
+  ]
+ },
+ {
+  "id": "G-HM5301",
+  "title": "1598年世界圖的海陸輪廓",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/wytfliets_world_1598.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_world.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5302",
+  "title": "麥卡托投影下的高緯度陸地",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/world_cyclopedia_1820.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_world.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5303",
+  "title": "跨洋航行的路線與轉折",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-107-110.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_world.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5304",
+  "title": "帝國版圖與世界商路",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/ward_1912/world_1910.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_world.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5308",
+  "title": "剛果河下游的河道走向",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/txu-oclc-192049240-zaire_1-1883.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_africa.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5309",
+  "title": "紅海西岸港灣與海域",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/red_sea_1860.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_africa.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5311",
+  "title": "哈瓦那港口與城牆",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/havana_harbour_city_1858.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_americas.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5312",
+  "title": "墨西哥城街廓與測繪年代",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/garcia_conde-mexico-1811.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_americas.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5314",
+  "title": "汽車時代的公路導引",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/vancouver_mission_1917.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_americas.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5315",
+  "title": "中世紀亞洲商業節點",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/shepherd/asia_mediaeval_commerce.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5317",
+  "title": "長崎出島的荷蘭商館",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/titsingh_dutch.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5319",
+  "title": "東亞港口總覽與江戶灣詳圖",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/jedo_bay_1858.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_asia.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5321",
+  "title": "奧特里烏斯筆下的太平洋",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/ortelius-pacifici-1589.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_austral_pacific.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5322",
+  "title": "英格蘭工業化的空間分布",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-162-163.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_europe.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5324",
+  "title": "倫敦泰晤士河碼頭帶",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/thames_river_1882.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_europe.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5325",
+  "title": "羅馬廣場的空間重組",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-024.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_europe.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5326",
+  "title": "科科斯群島的環礁形態",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/cocos_island_1889.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5327",
+  "title": "迪塞普申島的海灣入口",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/islands_oceans_poles/deception_island.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5328",
+  "title": "墨西哥灣流與大西洋漂流",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/gulf_stream_drift_1858.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5329",
+  "title": "首次國際極地年觀測站分布",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/north_pole_1885.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5330",
+  "title": "史蒂文生的南海旅行",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/stevenson_1913.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5331",
+  "title": "南極探知範圍與局部詳圖",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/south_pole_1894.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_polar.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5334",
+  "title": "美國奴隸制度的廢止與州界",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-206-207.jpg",
+   "https://maps.lib.utexas.edu/maps/historical/history_shepherd_1911.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5335",
+  "title": "密西西比河源頭的探尋",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/sources_mississippi.jpg",
+   "https://maps.lib.utexas.edu/maps/histus.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5338",
+  "title": "礦泉療養地的選址",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/txu-pclmaps-us-geological-survey-mineral-spring-resorts-of-the-united-states.jpg",
+   "https://maps.lib.utexas.edu/maps/histus.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-HM5339",
+  "title": "尼加拉瀑布與河中島嶼",
+  "links": [
+   "https://maps.lib.utexas.edu/maps/historical/niagara_1844.jpg",
+   "https://maps.lib.utexas.edu/maps/histus.html",
+   "https://maps.lib.utexas.edu/maps/faq.html#3.html"
+  ]
+ },
+ {
+  "id": "G-J12",
+  "title": "歐洲整合的時間先後",
+  "links": [
+   "https://european-union.europa.eu/principles-countries-history/eu-countries/france_en",
+   "https://european-union.europa.eu/principles-countries-history/eu-countries/croatia_en",
+   "https://european-union.europa.eu/legal-notice_en"
+  ]
+ },
+ {
+  "id": "G-K24",
+  "title": "震央附近的城鎮",
+  "links": [
+   "https://api.geonet.org.nz/quake?MMI=3",
+   "https://www.geonet.org.nz/policy"
+  ]
+ },
+ {
+  "id": "G-L13",
+  "title": "世界陸地空白底圖",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip"
+  ]
+ },
+ {
+  "id": "G-LT5201",
+  "title": "捷運車站的進出站差額",
+  "links": [
+   "https://data.gov.tw/dataset/133184",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8500&kind=21&type=0&funid=a05023601&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5202",
+  "title": "聯營公車每車公里客運人次",
+  "links": [
+   "https://data.gov.tw/dataset/133403",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05023701&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5203",
+  "title": "市區自行車每站配車規模",
+  "links": [
+   "https://data.gov.tw/dataset/133180",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9600&kind=21&type=0&funid=a05024101&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5204",
+  "title": "市有路邊停車格收費比重",
+  "links": [
+   "https://data.gov.tw/dataset/133224",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=7700&kind=21&type=0&funid=a05022701&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5205",
+  "title": "窄路占全市道路長度的比例",
+  "links": [
+   "https://data.gov.tw/dataset/132587",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5800&kind=21&type=0&funid=a05020001&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5206",
+  "title": "道路挖掘申請的來源",
+  "links": [
+   "https://data.gov.tw/dataset/132345",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10500&kind=21&type=0&funid=a05040701&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5207",
+  "title": "路燈採用 LED 的比率",
+  "links": [
+   "https://data.gov.tw/dataset/132582",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10400&kind=21&type=0&funid=a05020503&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5208",
+  "title": "登記工廠平均廠地規模",
+  "links": [
+   "https://data.gov.tw/dataset/131232",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&&kind=21&type=0&funid=a05011801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5209",
+  "title": "商業設立與歇業的差額",
+  "links": [
+   "https://data.gov.tw/dataset/131242",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9600&kind=21&type=0&funid=a05011404&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5210",
+  "title": "公有傳統市場的平均攤位數",
+  "links": [
+   "https://data.gov.tw/dataset/131212",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05012701&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5211",
+  "title": "直潭配水量相對總出水量",
+  "links": [
+   "https://data.gov.tw/dataset/133404",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05021601&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5212",
+  "title": "二級污水處理量與收集量",
+  "links": [
+   "https://data.gov.tw/dataset/133192",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8700&kind=21&type=0&funid=a05021101&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5213",
+  "title": "公共污水下水道累計接管戶",
+  "links": [
+   "https://data.gov.tw/dataset/133194",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9000&kind=21&type=0&funid=a05021001&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5214",
+  "title": "醫院加護病床的配置比重",
+  "links": [
+   "https://data.gov.tw/dataset/130870",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8000&kind=21&type=0&funid=a05030601&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-LT5215",
+  "title": "消防車隊中的雲梯車",
+  "links": [
+   "https://data.gov.tw/dataset/133241",
+   "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8600&kind=21&type=0&funid=a05030002&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1"
+  ]
+ },
+ {
+  "id": "G-NC01",
+  "title": "美國兩岸夏季雨量",
+  "links": [
+   "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023234.csv",
+   "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv",
+   "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620"
+  ]
+ },
+ {
+  "id": "G-NC02",
+  "title": "三十年來的高溫日數",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-NG01",
+  "title": "南北半球的一月與七月",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=48.85&longitude=2.35&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-33.87&longitude=151.21&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-NG06",
+  "title": "日內土溫變動",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=30.04&longitude=31.24&start_date=2023-01-01&end_date=2023-12-31&hourly=soil_temperature_0_to_7cm,soil_temperature_28_to_100cm,soil_moisture_0_to_7cm,soil_moisture_28_to_100cm&models=era5_land&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-NG07",
+  "title": "土溫的季節變化",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=48.85&longitude=2.35&start_date=2023-01-01&end_date=2023-12-31&hourly=soil_temperature_0_to_7cm,soil_temperature_28_to_100cm,soil_moisture_0_to_7cm,soil_moisture_28_to_100cm&models=era5_land&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-NG08",
+  "title": "深淺土層含水量",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-3.12&longitude=-60.02&start_date=2023-01-01&end_date=2023-12-31&hourly=soil_temperature_0_to_7cm,soil_temperature_28_to_100cm,soil_moisture_0_to_7cm,soil_moisture_28_to_100cm&models=era5_land&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-NG10",
+  "title": "非洲尼羅河河段判讀",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "G-NG11",
+  "title": "北美密西西比河河段判讀",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "G-NG12",
+  "title": "亞洲湄公河河段判讀",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "G-NG13",
+  "title": "赤道與維多利亞湖",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_lakes.zip"
+  ]
+ },
+ {
+  "id": "G-NT04",
+  "title": "同一天，四處的空氣微粒一樣多嗎？",
+  "links": [
+   "https://data.gov.tw/dataset/132063",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d"
+  ]
+ },
+ {
+  "id": "G-NT05",
+  "title": "兩次採樣的變化方向",
+  "links": [
+   "https://data.gov.tw/dataset/132063",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d"
+  ]
+ },
+ {
+  "id": "G-NT06",
+  "title": "人工測站的採樣次數",
+  "links": [
+   "https://data.gov.tw/dataset/132063",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d"
+  ]
+ },
+ {
+  "id": "G-NT08",
+  "title": "路線數和月運量變動",
+  "links": [
+   "https://data.gov.tw/dataset/83930",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=3e580b91-d7d9-4bc4-afe9-f84353d8b60a"
+  ]
+ },
+ {
+  "id": "G-NT09",
+  "title": "公車運量的月份差異",
+  "links": [
+   "https://data.gov.tw/dataset/83930",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=3e580b91-d7d9-4bc4-afe9-f84353d8b60a"
+  ]
+ },
+ {
+  "id": "G-NT14",
+  "title": "移工統計的分類與小計",
+  "links": [
+   "https://data.gov.tw/dataset/84911",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=36f29eae-96a1-4ee8-8622-7a1ddebbd2aa"
+  ]
+ },
+ {
+  "id": "G-NT15",
+  "title": "六都與其他縣市的社福移工比重",
+  "links": [
+   "https://data.gov.tw/dataset/84911",
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=36f29eae-96a1-4ee8-8622-7a1ddebbd2aa"
+  ]
+ },
+ {
+  "id": "G-OC48A",
+  "title": "紐約海平面在兩個十年間如何變化？",
+  "links": [
+   "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=8518750&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv",
+   "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json",
+   "https://api.tidesandcurrents.noaa.gov/api/prod/",
+   "https://oceanservice.noaa.gov/disclaimer.html"
+  ]
+ },
+ {
+  "id": "G-QC51156",
+  "title": "甘蔗總產量與每公頃產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-QC51236",
+  "title": "大豆總產量與每公頃產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-QC5127",
+  "title": "稻米總產量與每公頃產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-QC5156",
+  "title": "玉米總產量與每公頃產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-QC51656",
+  "title": "咖啡生豆總產量與每公頃產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-QC51661",
+  "title": "可可豆總產量與每公頃產量",
+  "links": [
+   "https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip",
+   "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
+   "https://www.fao.org/faostat/en/#data/QCL"
+  ]
+ },
+ {
+  "id": "G-R061",
+  "title": "英格蘭空置住宅",
+  "links": [
+   "https://www.gov.uk/government/statistical-data-sets/live-tables-on-dwelling-stock-including-vacants",
+   "https://assets.publishing.service.gov.uk/media/6b229b3f1be320b21c290f5e/Live_Table_615.ods"
+  ]
+ },
+ {
+  "id": "G-R081",
+  "title": "毛利語交談能力",
+  "links": [
+   "https://www.stats.govt.nz/places/nz/new-zealand/",
+   "https://www.stats.govt.nz/about-us/copyright/"
+  ]
+ },
+ {
+  "id": "G-R082",
+  "title": "潮濕住宅",
+  "links": [
+   "https://www.stats.govt.nz/places/nz/new-zealand/",
+   "https://www.stats.govt.nz/about-us/copyright/"
+  ]
+ },
+ {
+  "id": "G-R083",
+  "title": "發霉住宅",
+  "links": [
+   "https://www.stats.govt.nz/places/nz/new-zealand/",
+   "https://www.stats.govt.nz/about-us/copyright/"
+  ]
+ },
+ {
+  "id": "G-R084",
+  "title": "家戶交通工具",
+  "links": [
+   "https://www.stats.govt.nz/places/nz/new-zealand/",
+   "https://www.stats.govt.nz/about-us/copyright/"
+  ]
+ },
+ {
+  "id": "G-R085",
+  "title": "五年前居住地",
+  "links": [
+   "https://www.stats.govt.nz/places/nz/new-zealand/",
+   "https://www.stats.govt.nz/about-us/copyright/"
+  ]
+ },
+ {
+  "id": "G-R181",
+  "title": "一天中曾低於零度的日子",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-R182",
+  "title": "地面積雪有多深",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-R183",
+  "title": "最低溫達 25°C 的日子",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-R185",
+  "title": "雨量集中在少數日子嗎？",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-SAT52002",
+  "title": "日月潭岸邊一圈有多大",
+  "links": [
+   "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_50QRM_20250228_0_L2A",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/Q/RM/2025/2/S2B_50QRM_20250228_0_L2A/SCL.tif",
+   "https://dataspace.copernicus.eu/terms-and-conditions"
+  ]
+ },
+ {
+  "id": "G-SAT52006",
+  "title": "濁水溪下游五條剖線的水面長度",
+  "links": [
+   "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_50QRM_20250228_0_L2A",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/50/Q/RM/2025/2/S2B_50QRM_20250228_0_L2A/SCL.tif",
+   "https://dataspace.copernicus.eu/terms-and-conditions"
+  ]
+ },
+ {
+  "id": "G-SAT52007",
+  "title": "中央山脈陰影如何影響植生占比",
+  "links": [
+   "https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_51QUG_20240214_0_L2A",
+   "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/Q/UG/2024/2/S2B_51QUG_20240214_0_L2A/SCL.tif",
+   "https://dataspace.copernicus.eu/terms-and-conditions"
+  ]
+ },
+ {
+  "id": "G-SG48",
+  "title": "表土中的砂、粉砂與黏土",
+  "links": [
+   "https://www.isric.org/explore/soilgrids",
+   "https://docs.isric.org/globaldata/soilgrids/SoilGrids_faqs_01.html",
+   "https://files.isric.org/soilgrids/latest/data/sand/sand_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif",
+   "https://files.isric.org/soilgrids/latest/data/silt/silt_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif",
+   "https://files.isric.org/soilgrids/latest/data/clay/clay_0-5cm_mean/tileSG-013-072/tileSG-013-072_1-2.tif"
+  ]
+ },
+ {
+  "id": "G-SI5202",
+  "title": "新生兒死亡率（每千活產）",
+  "links": [
+   "https://data.worldbank.org/indicator/SH.DYN.NMRT",
+   "https://api.worldbank.org/v2/country/all/indicator/SH.DYN.NMRT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5203",
+  "title": "女性存活至65歲比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.TO65.FE.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TO65.FE.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5204",
+  "title": "男性存活至65歲比例（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.TO65.MA.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TO65.MA.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5206",
+  "title": "女性成人死亡機率（‰）",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.AMRT.FE",
+   "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.AMRT.FE?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5207",
+  "title": "男性成人死亡機率（‰）",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.AMRT.MA",
+   "https://api.worldbank.org/v2/country/all/indicator/SP.DYN.AMRT.MA?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5211",
+  "title": "15歲以上勞動參與率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.TLF.CACT.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.CACT.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5212",
+  "title": "勞動力中的女性占比（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.TLF.TOTL.FE.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.TOTL.FE.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-SI5218",
+  "title": "15至64歲勞動參與率（%）",
+  "links": [
+   "https://data.worldbank.org/indicator/SL.TLF.ACTI.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/SL.TLF.ACTI.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-TH5304",
+  "title": "固定樣本追蹤城郊溫差",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240703_02_T1",
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1",
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_117043_20240812_02_T1",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240703_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC09_L2SP_117043_20240812_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://doi.org/10.5066/P9OGBGM6",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-TH5305",
+  "title": "整景雲量能預測街區可用格數嗎",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240703_02_T1",
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240719_02_T1",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240703_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240719_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://doi.org/10.5066/P9OGBGM6",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-TH5307",
+  "title": "高樓如何影響典型建築高度",
+  "links": [
+   "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.759%2C-73.990%2C40.751%2C-73.980%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+   "https://data.cityofnewyork.us/d/5zhs-2jue",
+   "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md"
+  ]
+ },
+ {
+  "id": "G-TH5308",
+  "title": "跨街區比較高樓占比",
+  "links": [
+   "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.759%2C-73.990%2C40.751%2C-73.980%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+   "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.719%2C-73.960%2C40.711%2C-73.950%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+   "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+   "https://data.cityofnewyork.us/d/5zhs-2jue",
+   "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md"
+  ]
+ },
+ {
+  "id": "G-TH5310",
+  "title": "建築高度分布的中間一半",
+  "links": [
+   "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.719%2C-73.960%2C40.711%2C-73.950%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+   "https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000",
+   "https://data.cityofnewyork.us/d/5zhs-2jue",
+   "https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md"
+  ]
+ },
+ {
+  "id": "G-TN53001",
+  "title": "哪個鄉未出現在國小名錄？",
+  "links": [
+   "https://data.gov.tw/dataset/6087",
+   "https://data.gov.tw/dataset/8410",
+   "https://stats.moe.gov.tw/files/school/114/e1_new.csv",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-TN53002",
+  "title": "國中和一般高中名錄重疊多少？",
+  "links": [
+   "https://data.gov.tw/dataset/6088",
+   "https://data.gov.tw/dataset/6089",
+   "https://data.gov.tw/dataset/8410",
+   "https://stats.moe.gov.tw/files/opendata/j1_new.csv",
+   "https://stats.moe.gov.tw/files/school/114/high.csv",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-TN53006",
+  "title": "兩個東區若合併會怎樣？",
+  "links": [
+   "https://data.gov.tw/dataset/6089",
+   "https://data.gov.tw/dataset/8410",
+   "https://stats.moe.gov.tw/files/school/114/high.csv",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-TN53008",
+  "title": "只保留兩表共有鄉鎮會漏掉多少國小？",
+  "links": [
+   "https://data.gov.tw/dataset/6087",
+   "https://data.gov.tw/dataset/6088",
+   "https://data.gov.tw/dataset/8410",
+   "https://stats.moe.gov.tw/files/school/114/e1_new.csv",
+   "https://stats.moe.gov.tw/files/opendata/j1_new.csv",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-TN54001",
+  "title": "交通要衝的 AED 分布",
+  "links": [
+   "https://data.gov.tw/dataset/12063",
+   "https://data.gov.tw/dataset/8410",
+   "https://tw-aed.mohw.gov.tw/openData?t=csv"
+  ]
+ },
+ {
+  "id": "G-TN54002",
+  "title": "醫院評鑑與障礙鑑定",
+  "links": [
+   "https://data.gov.tw/dataset/6271",
+   "https://data.gov.tw/dataset/6266",
+   "https://data.gov.tw/dataset/8410",
+   "https://apiservice.mol.gov.tw/OdService/download/A17000000J-020028-cAw",
+   "https://apiservice.mol.gov.tw/OdService/download/A17000000J-020022-VLx"
+  ]
+ },
+ {
+  "id": "G-TN54003",
+  "title": "AED 與評鑑醫院名冊",
+  "links": [
+   "https://data.gov.tw/dataset/12063",
+   "https://data.gov.tw/dataset/6271",
+   "https://data.gov.tw/dataset/8410",
+   "https://tw-aed.mohw.gov.tw/openData?t=csv",
+   "https://apiservice.mol.gov.tw/OdService/download/A17000000J-020028-cAw"
+  ]
+ },
+ {
+  "id": "G-TN54005",
+  "title": "鐵路與換電設施",
+  "links": [
+   "https://data.gov.tw/dataset/33425",
+   "https://data.gov.tw/dataset/106247",
+   "https://data.gov.tw/dataset/8410",
+   "https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee",
+   "https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn"
+  ]
+ },
+ {
+  "id": "G-TN54006",
+  "title": "中油據點與機車換電",
+  "links": [
+   "https://data.gov.tw/dataset/6065",
+   "https://data.gov.tw/dataset/106247",
+   "https://data.gov.tw/dataset/8410",
+   "https://vipmbr.cpc.com.tw/openData/getStationInfo",
+   "https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn"
+  ]
+ },
+ {
+  "id": "G-TN54007",
+  "title": "加油站的兩項附加服務",
+  "links": [
+   "https://data.gov.tw/dataset/106247",
+   "https://data.gov.tw/dataset/59744",
+   "https://data.gov.tw/dataset/8410",
+   "https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn",
+   "https://vipmbr.cpc.com.tw/CPCSTN/Accessibletoilets.asmx/getAccessibletoiletsData_XML"
+  ]
+ },
+ {
+  "id": "G-TN54008",
+  "title": "週六郵務服務",
+  "links": [
+   "https://data.gov.tw/dataset/5950",
+   "https://data.gov.tw/dataset/8410"
+  ]
+ },
+ {
+  "id": "G-TN54009",
+  "title": "延時與週六服務",
+  "links": [
+   "https://data.gov.tw/dataset/5950",
+   "https://data.gov.tw/dataset/8410"
+  ]
+ },
+ {
+  "id": "G-TN54010",
+  "title": "自助郵局與延時服務",
+  "links": [
+   "https://data.gov.tw/dataset/7965",
+   "https://data.gov.tw/dataset/5950",
+   "https://data.gov.tw/dataset/8410"
+  ]
+ },
+ {
+  "id": "G-TN54011",
+  "title": "郵政據點和無障礙公廁",
+  "links": [
+   "https://data.gov.tw/dataset/5950",
+   "https://data.gov.tw/dataset/59744",
+   "https://data.gov.tw/dataset/8410",
+   "https://vipmbr.cpc.com.tw/CPCSTN/Accessibletoilets.asmx/getAccessibletoiletsData_XML"
+  ]
+ },
+ {
+  "id": "G-TW48A",
+  "title": "淹水潛勢和公園代表點",
+  "links": [
+   "https://data.gov.tw/dataset/25766",
+   "https://data.gov.tw/dataset/26352",
+   "https://opendata.wra.gov.tw/api/v2/de9578fe-b014-4f00-b8ca-e6280324f08d?sort=_importdate%20asc&format=CSV",
+   "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=flood_300mm_12hr&filetype=SHP",
+   "https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=flood_200mm_24hr&filetype=SHP",
+   "https://opendata.tycg.gov.tw/api/dataset/bed8a800-be39-4750-89a6-324b71f5d5fa/resource/bd906b29-9006-40ed-8bd7-67597c2577fc/download"
+  ]
+ },
+ {
+  "id": "G-TW48B",
+  "title": "土石流潛勢溪流的編號與分布",
+  "links": [
+   "https://data.gov.tw/dataset/176524",
+   "https://246.ardswc.gov.tw/DebrisFlow/List",
+   "https://246.ardswc.gov.tw/data/Debris.json"
+  ]
+ },
+ {
+  "id": "G-TW48C",
+  "title": "山崩與地滑敏感區的證據",
+  "links": [
+   "https://data.gov.tw/dataset/77888",
+   "https://www.gsmma.gov.tw/uploads/1766043686740w83ZINA0.csv",
+   "https://www.gsmma.gov.tw/uploads/1695382324229MxzUG54H.pdf"
+  ]
+ },
+ {
+  "id": "G-TW5101",
+  "title": "每百名幼兒對應的嬰兒數",
+  "links": [
+   "https://data.gov.tw/dataset/8410",
+   "https://data.gov.tw/dataset/77132",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-TW5105",
+  "title": "勞動年齡兩端的人數比",
+  "links": [
+   "https://data.gov.tw/dataset/8410",
+   "https://data.gov.tw/dataset/77132",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-TW5110",
+  "title": "每平方公里登記戶數",
+  "links": [
+   "https://data.gov.tw/dataset/8410",
+   "https://data.gov.tw/dataset/77132",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download",
+   "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+  ]
+ },
+ {
+  "id": "G-W0801",
+  "title": "凱米颱風中心氣壓",
+  "links": [
+   "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+   "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+   "https://www.ncei.noaa.gov/products/international-best-track-archive",
+   "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+  ]
+ },
+ {
+  "id": "G-W0802",
+  "title": "颱風風圈的四個方向",
+  "links": [
+   "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+   "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+   "https://www.ncei.noaa.gov/products/international-best-track-archive",
+   "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+  ]
+ },
+ {
+  "id": "G-W0803",
+  "title": "風暴移動有多快？",
+  "links": [
+   "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+   "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+   "https://www.ncei.noaa.gov/products/international-best-track-archive",
+   "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+  ]
+ },
+ {
+  "id": "G-W0804",
+  "title": "颱風何時靠近陸地？",
+  "links": [
+   "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+   "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+   "https://www.ncei.noaa.gov/products/international-best-track-archive",
+   "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+  ]
+ },
+ {
+  "id": "G-W0805",
+  "title": "跨洋盆氣旋怎麼計數？",
+  "links": [
+   "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+   "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+   "https://www.ncei.noaa.gov/products/international-best-track-archive",
+   "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+  ]
+ },
+ {
+  "id": "G-W1102",
+  "title": "每十萬名成人的商業銀行分行數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/FB.CBK.BRCH.P5?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/FB.CBK.BRCH.P5"
+  ]
+ },
+ {
+  "id": "G-W1103",
+  "title": "消費者物價年增率（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/FP.CPI.TOTL.ZG?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG"
+  ]
+ },
+ {
+  "id": "G-W1104",
+  "title": "外人直接投資淨流入占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.WD.GD.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS"
+  ]
+ },
+ {
+  "id": "G-W1105",
+  "title": "個人匯款收入占比",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS"
+  ]
+ },
+ {
+  "id": "G-W1401",
+  "title": "鐵路路線長（公里）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IS.RRS.TOTL.KM?date=2011&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IS.RRS.TOTL.KM"
+  ]
+ },
+ {
+  "id": "G-W1402",
+  "title": "鐵路延人公里",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IS.RRS.PASG.KM?date=2011&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IS.RRS.PASG.KM"
+  ]
+ },
+ {
+  "id": "G-W1403",
+  "title": "鐵路延噸公里",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IS.RRS.GOOD.MT.K6?date=2011&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6"
+  ]
+ },
+ {
+  "id": "G-W1404",
+  "title": "航空貨運量（百萬公噸公里）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.GOOD.MT.K1?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IS.AIR.GOOD.MT.K1"
+  ]
+ },
+ {
+  "id": "G-W1405",
+  "title": "貨櫃港吞吐量（20 呎標準櫃）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IS.SHP.GOOD.TU?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IS.SHP.GOOD.TU"
+  ]
+ },
+ {
+  "id": "G-W1601",
+  "title": "15 歲以上識字率（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS"
+  ]
+ },
+ {
+  "id": "G-W1602",
+  "title": "小學平均每位教師對應學生數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SE.PRM.ENRL.TC.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS"
+  ]
+ },
+ {
+  "id": "G-W1605",
+  "title": "中學粗在學性別平等指數（女對男）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SE.ENR.SECO.FM.ZS?date=2019&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SE.ENR.SECO.FM.ZS"
+  ]
+ },
+ {
+  "id": "G-W1801",
+  "title": "每千人病床數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SH.MED.BEDS.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SH.MED.BEDS.ZS"
+  ]
+ },
+ {
+  "id": "G-W1802",
+  "title": "每千人醫師數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SH.MED.PHYS.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SH.MED.PHYS.ZS"
+  ]
+ },
+ {
+  "id": "G-W1803",
+  "title": "五歲前死亡機率（每千名活產）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SH.DYN.MORT?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SH.DYN.MORT"
+  ]
+ },
+ {
+  "id": "G-W1804",
+  "title": "12 至 23 個月幼兒麻疹疫苗接種率（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SH.IMM.MEAS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SH.IMM.MEAS"
+  ]
+ },
+ {
+  "id": "G-W1805",
+  "title": "自付費用占經常性醫療支出（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SH.XPD.OOPC.CH.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS"
+  ]
+ },
+ {
+  "id": "G-WB5118",
+  "title": "其他需要國際保護者按庇護地統計（人）",
+  "links": [
+   "https://data.worldbank.org/indicator/SM.POP.OPIP.EA",
+   "https://api.worldbank.org/v2/country/all/indicator/SM.POP.OPIP.EA?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5121",
+  "title": "聯合國難民署職權內難民按原籍統計（人）",
+  "links": [
+   "https://data.worldbank.org/indicator/SM.POP.RHCR.EO",
+   "https://api.worldbank.org/v2/country/all/indicator/SM.POP.RHCR.EO?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5122",
+  "title": "近東救濟工程處職權內難民按庇護地統計（人）",
+  "links": [
+   "https://data.worldbank.org/indicator/SM.POP.RRWA.EA",
+   "https://api.worldbank.org/v2/country/all/indicator/SM.POP.RRWA.EA?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5126",
+  "title": "戰鬥相關死亡估計（人）",
+  "links": [
+   "https://data.worldbank.org/indicator/VC.BTL.DETH",
+   "https://api.worldbank.org/v2/country/all/indicator/VC.BTL.DETH?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WB5129",
+  "title": "每十萬人故意殺人死亡數",
+  "links": [
+   "https://data.worldbank.org/indicator/VC.IHR.PSRC.P5",
+   "https://api.worldbank.org/v2/country/all/indicator/VC.IHR.PSRC.P5?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WD5318",
+  "title": "小學入學規定年齡（歲）",
+  "links": [
+   "https://data.worldbank.org/indicator/SE.PRM.AGES",
+   "https://api.worldbank.org/v2/country/all/indicator/SE.PRM.AGES?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WG51CC",
+  "title": "貪腐控制估計值",
+  "links": [
+   "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_CC.EST?date=2022&format=json&per_page=400",
+   "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_CC.SE?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WG51GE",
+  "title": "政府效能估計值",
+  "links": [
+   "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE.EST?date=2022&format=json&per_page=400",
+   "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_GE.SE?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WG51RL",
+  "title": "法治估計值",
+  "links": [
+   "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RL.EST?date=2022&format=json&per_page=400",
+   "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RL.SE?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WG51RQ",
+  "title": "監管品質估計值",
+  "links": [
+   "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ.EST?date=2022&format=json&per_page=400",
+   "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_RQ.SE?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-WG51VA",
+  "title": "發聲與問責估計值",
+  "links": [
+   "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.EST?date=2022&format=json&per_page=400",
+   "https://datacatalog.worldbank.org/search/dataset/0038026/worldwide-governance-indicators",
+   "https://api.worldbank.org/v2/country/all/indicator/GOV_WGI_VA.SE?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y004",
+  "title": "穀物收穫面積",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y007",
+  "title": "穀物總產量",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.PRD.CREL.MT",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.PRD.CREL.MT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y011",
+  "title": "水產養殖產量",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.FSH.AQUA.MT",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.FSH.AQUA.MT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y020",
+  "title": "受威脅鳥類種數",
+  "links": [
+   "https://data.worldbank.org/indicator/EN.BIR.THRD.NO",
+   "https://api.worldbank.org/v2/country/all/indicator/EN.BIR.THRD.NO?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y021",
+  "title": "受威脅魚類種數",
+  "links": [
+   "https://data.worldbank.org/indicator/EN.FSH.THRD.NO",
+   "https://api.worldbank.org/v2/country/all/indicator/EN.FSH.THRD.NO?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y023",
+  "title": "受威脅哺乳類種數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/EN.MAM.THRD.NO?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/EN.MAM.THRD.NO"
+  ]
+ },
+ {
+  "id": "G-Y024",
+  "title": "陸域保護區占土地面積（%，依指定保護類別）",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.LND.PTLD.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y035",
+  "title": "鄉村供電普及率",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS",
+   "https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.RU.ZS?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y046",
+  "title": "PM2.5 年均暴露（微克／立方公尺）",
+  "links": [
+   "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+   "https://api.worldbank.org/v2/country/all/indicator/EN.ATM.PM25.MC.M3?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y059",
+  "title": "航空起飛架次",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.AIR.DPRT",
+   "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.DPRT?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y060",
+  "title": "按航空公司註冊地統計的載客人次",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.AIR.PSGR",
+   "https://api.worldbank.org/v2/country/all/indicator/IS.AIR.PSGR?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y061",
+  "title": "定期航運連結指數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IS.SHP.GCNW.XQ?date=2021&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ"
+  ]
+ },
+ {
+  "id": "G-Y062",
+  "title": "每百人行動門號",
+  "links": [
+   "https://data.worldbank.org/indicator/IT.CEL.SETS.P2",
+   "https://api.worldbank.org/v2/country/all/indicator/IT.CEL.SETS.P2?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y063",
+  "title": "每百人固定電話",
+  "links": [
+   "https://data.worldbank.org/indicator/IT.MLT.MAIN.P2",
+   "https://api.worldbank.org/v2/country/all/indicator/IT.MLT.MAIN.P2?date=2022&format=json&per_page=350"
+  ]
+ },
+ {
+  "id": "G-Y064",
+  "title": "每百人固定寬頻",
+  "links": [
+   "https://data.worldbank.org/indicator/IT.NET.BBND.P2",
+   "https://api.worldbank.org/v2/country/all/indicator/IT.NET.BBND.P2?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "G-Y065",
+  "title": "每百萬人安全伺服器",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IT.NET.SECR.P6?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IT.NET.SECR.P6"
+  ]
+ },
+ {
+  "id": "G-Y066",
+  "title": "女性上網率",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.FE.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IT.NET.USER.FE.ZS"
+  ]
+ },
+ {
+  "id": "G-Y067",
+  "title": "男性上網率",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.MA.ZS?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/IT.NET.USER.MA.ZS"
+  ]
+ },
+ {
+  "id": "G-Y070",
+  "title": "每百萬人研發技術員",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SP.POP.TECH.RD.P6?date=2018&format=json&per_page=360",
+   "https://data.worldbank.org/indicator/SP.POP.TECH.RD.P6"
+  ]
+ },
+ {
+  "id": "G-Y071",
+  "title": "庇護地申請者",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SM.POP.ASYS.EA?date=2022&format=json&per_page=360",
+   "https://data.worldbank.org/indicator/SM.POP.ASYS.EA"
+  ]
+ },
+ {
+  "id": "G-Y072",
+  "title": "原籍地庇護申請者",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SM.POP.ASYS.EO?date=2022&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SM.POP.ASYS.EO"
+  ]
+ },
+ {
+  "id": "G-Y083",
+  "title": "含死因資料的死亡登記完整性（%）",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SP.REG.DTHS.ZS?date=2016&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/SP.REG.DTHS.ZS"
+  ]
+ },
+ {
+  "id": "G-Y084",
+  "title": "國際旅遊入境人次",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ST.INT.ARVL?date=2019&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ST.INT.ARVL"
+  ]
+ },
+ {
+  "id": "G-Y085",
+  "title": "國際旅遊出境人次",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ST.INT.DPRT?date=2019&format=json&per_page=400",
+   "https://data.worldbank.org/indicator/ST.INT.DPRT"
+  ]
+ },
+ {
+  "id": "G3801",
+  "title": "海域管轄與邊界",
+  "links": [
+   "https://www.marineregions.org/eez.php"
+  ]
+ },
+ {
+  "id": "G3803",
+  "title": "美國食品召回執法資料分州筆數",
+  "links": [
+   "https://api.fda.gov/food/enforcement.json?search=report_date:%5B20230101+TO+20231231%5D&count=state.exact",
+   "https://open.fda.gov/apis/food/enforcement/"
+  ]
+ },
+ {
+  "id": "H36J",
+  "title": "聯合國創始會員與憲章批准",
+  "links": [
+   "https://research.un.org/en/unmembers/founders",
+   "https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=I-1&chapter=1&clang=_en"
+  ]
+ },
+ {
+  "id": "H3807",
+  "title": "美國普查種族與族裔填答",
+  "links": [
+   "https://www.census.gov/library/stories/2021/08/improved-race-ethnicity-measures-reveal-united-states-population-much-more-multiracial.html"
+  ]
+ },
+ {
+  "id": "H3902",
+  "title": "伊斯蘭藝術與經卷歸屬",
+  "links": [
+   "https://www.metmuseum.org/art/collection/search/454661",
+   "https://collectionapi.metmuseum.org/public/collection/v1/objects/454661",
+   "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750"
+  ]
+ },
+ {
+  "id": "H3907",
+  "title": "全球價值鏈",
+  "links": [
+   "https://www.wto.org/english/res_e/statis_e/miwi_e/miwi_e.htm"
+  ]
+ },
+ {
+  "id": "H3908",
+  "title": "定期航運連通性",
+  "links": [
+   "https://unctadstat.unctad.org/datacentre/dataviewer/US.LSCI"
+  ]
+ },
+ {
+  "id": "M-01",
+  "title": "從經緯度找位置",
+  "links": [
+   "https://oceanservice.noaa.gov/facts/latitude.html"
+  ]
+ },
+ {
+  "id": "M-02",
+  "title": "時區與跨日旅行",
+  "links": [
+   "https://www.iana.org/time-zones"
+  ]
+ },
+ {
+  "id": "M-04",
+  "title": "等高線與坡度",
+  "links": [
+   "https://www.usgs.gov/programs/national-geospatial-program/topographic-maps"
+  ]
+ },
+ {
+  "id": "M-07",
+  "title": "地軸傾斜與四季",
+  "links": [
+   "https://spaceplace.nasa.gov/seasons/en/"
+  ]
+ },
+ {
+  "id": "M-14",
+  "title": "極地海冰與冰蓋",
+  "links": [
+   "https://climate.nasa.gov/vital-signs/arctic-sea-ice/"
+  ]
+ },
+ {
+  "id": "M-17",
+  "title": "熱帶雨林和熱帶草原的乾季",
+  "links": [
+   "https://climateknowledgeportal.worldbank.org/"
+  ]
+ },
+ {
+  "id": "M-18",
+  "title": "沙漠一定很熱嗎？",
+  "links": [
+   "https://www.worldclim.org/data/worldclim21.html"
+  ]
+ },
+ {
+  "id": "M-20",
+  "title": "冰河與冰蝕谷",
+  "links": [
+   "https://www.nps.gov/subjects/glaciers/index.htm"
+  ]
+ },
+ {
+  "id": "M-22",
+  "title": "沖積扇與三角洲的位置",
+  "links": [
+   "https://maps.nlsc.gov.tw/"
+  ]
+ },
+ {
+  "id": "M-23",
+  "title": "海岸侵蝕與堆積",
+  "links": [
+   "https://maps.nlsc.gov.tw/"
+  ]
+ },
+ {
+  "id": "M-25",
+  "title": "水循環與地下水補注",
+  "links": [
+   "https://www.usgs.gov/special-topics/water-science-school/science/water-cycle"
+  ]
+ },
+ {
+  "id": "M-32",
+  "title": "全球化與發展差距",
+  "links": [
+   "https://hdr.undp.org/data-center/human-development-index"
+  ]
+ },
+ {
+  "id": "M-35",
+  "title": "交通可達性與通勤",
+  "links": [
+   "https://www.thsrc.com.tw/"
+  ]
+ },
+ {
+  "id": "M-36",
+  "title": "全球供應鏈與國際分工",
+  "links": [
+   "https://comtradeplus.un.org/"
+  ]
+ },
+ {
+  "id": "M-42",
+  "title": "地理探究與問卷抽樣",
+  "links": [
+   "https://www.census.gov/programs-surveys/acs/methodology.html"
+  ]
+ },
+ {
+  "id": "N07",
+  "title": "土石流潛勢溪流縣市彙總",
+  "links": [
+   "https://data.gov.tw/dataset/176524"
+  ]
+ },
+ {
+  "id": "N09",
+  "title": "無國界陸地面",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip"
+  ]
+ },
+ {
+  "id": "N10",
+  "title": "十度經緯網",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip"
+  ]
+ },
+ {
+  "id": "N11",
+  "title": "全球海岸線",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_coastline.zip"
+  ]
+ },
+ {
+  "id": "P3902",
+  "title": "一歐元兌美元雙機構報價",
+  "links": [
+   "https://www.federalreserve.gov/releases/h10/hist/dat00_eu.htm",
+   "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata"
+  ]
+ },
+ {
+  "id": "PH01",
+  "title": "格陵蘭與澳洲的同名海角",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip"
+  ]
+ },
+ {
+  "id": "PH02",
+  "title": "非洲南端的兩個海角",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip"
+  ]
+ },
+ {
+  "id": "PH03",
+  "title": "澳洲兩岸的地方太陽時",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip"
+  ]
+ },
+ {
+  "id": "PH04",
+  "title": "瀑布與赤道距離",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip"
+  ]
+ },
+ {
+  "id": "PH05",
+  "title": "太平洋島嶼跨越一百八十度經線",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip"
+  ]
+ },
+ {
+  "id": "PH06",
+  "title": "北極圈附近的島與岬",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip"
+  ]
+ },
+ {
+  "id": "PH07",
+  "title": "窪地不一定低於海平面",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+  ]
+ },
+ {
+  "id": "PH08",
+  "title": "喜馬拉雅與喀喇崑崙的高峰",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+  ]
+ },
+ {
+  "id": "PH09",
+  "title": "東非高山與赤道",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+  ]
+ },
+ {
+  "id": "PH10",
+  "title": "南極冰穹與文森山",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+  ]
+ },
+ {
+  "id": "PH12",
+  "title": "山口高度與交通條件",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip"
+  ]
+ },
+ {
+  "id": "PH13",
+  "title": "北美五大湖的圖載面積",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+  ]
+ },
+ {
+  "id": "PH14",
+  "title": "東非湖泊的狹長形態",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+  ]
+ },
+ {
+  "id": "PH15",
+  "title": "高緯度湖泊的投影變形",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+  ]
+ },
+ {
+  "id": "PH16",
+  "title": "加拿大湖泊與極圈",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+  ]
+ },
+ {
+  "id": "PH17",
+  "title": "中亞湖泊的東西分布",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+  ]
+ },
+ {
+  "id": "PH18",
+  "title": "湖泊的同名圖形查核",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_lakes.zip"
+  ]
+ },
+ {
+  "id": "PH19",
+  "title": "非洲河段與赤道相交",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "PH20",
+  "title": "西伯利亞河段與高緯地帶",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "PH21",
+  "title": "黃河的分段資料",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "PH22",
+  "title": "南亞河段與北回歸線",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "PH23",
+  "title": "西亞兩河的方位",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "PH24",
+  "title": "美洲河段的東西與南北趨勢",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip"
+  ]
+ },
+ {
+  "id": "PH25",
+  "title": "南北美洲山系的方向",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH26",
+  "title": "亞洲高原的南北排列",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH27",
+  "title": "回歸線是否經過每個沙漠？",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH28",
+  "title": "南半球乾燥地帶的跨洲對照",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH29",
+  "title": "三角洲的區位比較",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH31",
+  "title": "東南亞海峽與赤道",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH32",
+  "title": "西亞航線與海域位置",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH33",
+  "title": "歐洲邊緣海與本初子午線",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH34",
+  "title": "澳洲東側海域與南回歸線",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH35",
+  "title": "印度半島兩側的海域",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH36",
+  "title": "華北平原與黃土高原",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH37",
+  "title": "阿爾卑斯到喜馬拉雅山脈",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH38",
+  "title": "兩洲的赤道盆地",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH39",
+  "title": "赤道穿越東南亞群島",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH40",
+  "title": "從新幾內亞到塔斯馬尼亞",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip"
+  ]
+ },
+ {
+  "id": "PH41",
+  "title": "黃海與日本海的緯度差",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH42",
+  "title": "加勒比海與墨西哥灣",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip"
+  ]
+ },
+ {
+  "id": "PH43",
+  "title": "南美洲西岸的隱沒邊界",
+  "links": [
+   "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json"
+  ]
+ },
+ {
+  "id": "Q02",
+  "title": "流量測站與流域套疊",
+  "links": [
+   "https://data.gov.tw/dataset/25786"
+  ]
+ },
+ {
+  "id": "Q03",
+  "title": "水庫集水區",
+  "links": [
+   "https://data.gov.tw/dataset/129474"
+  ]
+ },
+ {
+  "id": "Q04",
+  "title": "主要流域基本資料",
+  "links": [
+   "https://data.gov.tw/dataset/167897"
+  ]
+ },
+ {
+  "id": "Q07",
+  "title": "測站周邊土地覆蓋樣區",
+  "links": [
+   "https://doi.org/10.5281/zenodo.7254221",
+   "https://data.gov.tw/dataset/106682"
+  ]
+ },
+ {
+  "id": "Q11",
+  "title": "濁水溪河道面與縣界套疊",
+  "links": [
+   "https://data.gov.tw/dataset/25781"
+  ]
+ },
+ {
+  "id": "Q12",
+  "title": "濁水溪河道面流域核驗",
+  "links": [
+   "https://data.gov.tw/dataset/25781"
+  ]
+ },
+ {
+  "id": "R3909",
+  "title": "美國各郡空氣品質年度統計",
+  "links": [
+   "https://aqs.epa.gov/aqsweb/airdata/annual_aqi_by_county_2023.zip"
+  ]
+ },
+ {
+  "id": "RG07",
+  "title": "東北亞｜扶養壓力和年齡結構",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.DPND",
+   "https://data.worldbank.org/indicator/SP.POP.1564.TO.ZS"
+  ]
+ },
+ {
+  "id": "RG09",
+  "title": "中南半島｜穀物單產和肥料",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+   "https://data.worldbank.org/indicator/AG.CON.FERT.ZS"
+  ]
+ },
+ {
+  "id": "RG102",
+  "title": "大洋洲｜自然增減",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN",
+   "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"
+  ]
+ },
+ {
+  "id": "RG12",
+  "title": "東南亞島嶼｜通電與上網",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+   "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+  ]
+ },
+ {
+  "id": "RG19",
+  "title": "中亞內陸｜灌溉需求的證據邊界",
+  "links": [
+   "https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS",
+   "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS"
+  ]
+ },
+ {
+  "id": "RG22",
+  "title": "東非｜嬰兒死亡與平均餘命",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN",
+   "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+  ]
+ },
+ {
+  "id": "RG33",
+  "title": "北美｜航空與鐵路貨運",
+  "links": [
+   "https://data.worldbank.org/indicator/IS.AIR.PSGR",
+   "https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6"
+  ]
+ },
+ {
+  "id": "RG38",
+  "title": "安地斯山區｜礦產與服務業",
+  "links": [
+   "https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS",
+   "https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS"
+  ]
+ },
+ {
+  "id": "RG44",
+  "title": "跨區域比較｜年齡結構與粗死亡率",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+   "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"
+  ]
+ },
+ {
+  "id": "RG47",
+  "title": "非洲之角｜健康與壽命",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN",
+   "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+  ]
+ },
+ {
+  "id": "RG51",
+  "title": "南部非洲｜年齡結構",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+   "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS"
+  ]
+ },
+ {
+  "id": "RG53",
+  "title": "剛果盆地周邊｜土地利用",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+   "https://data.worldbank.org/indicator/AG.LND.AGRI.ZS"
+  ]
+ },
+ {
+  "id": "RG55",
+  "title": "西非內陸｜自然增減",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN",
+   "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"
+  ]
+ },
+ {
+  "id": "RG60",
+  "title": "尚比西河周邊｜扶養負擔",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.DPND",
+   "https://data.worldbank.org/indicator/SP.DYN.TFRT.IN"
+  ]
+ },
+ {
+  "id": "RG66",
+  "title": "中美洲北部｜自然增減",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.CBRT.IN",
+   "https://data.worldbank.org/indicator/SP.DYN.CDRT.IN"
+  ]
+ },
+ {
+  "id": "RG67",
+  "title": "加勒比海｜年齡與扶養",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+   "https://data.worldbank.org/indicator/SP.POP.DPND"
+  ]
+ },
+ {
+  "id": "RG68",
+  "title": "中美洲｜用電可近性與上網",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+   "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+  ]
+ },
+ {
+  "id": "RG70",
+  "title": "南美太平洋沿岸｜外貿結構",
+  "links": [
+   "https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS",
+   "https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS"
+  ]
+ },
+ {
+  "id": "RG78",
+  "title": "墨西哥及其南鄰｜嬰兒死亡與壽命",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.DYN.IMRT.IN",
+   "https://data.worldbank.org/indicator/SP.DYN.LE00.IN"
+  ]
+ },
+ {
+  "id": "RG85",
+  "title": "中亞山地國家｜幼年與扶養",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+   "https://data.worldbank.org/indicator/SP.POP.DPND"
+  ]
+ },
+ {
+  "id": "RG92",
+  "title": "中亞｜穀物單產與施肥",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.YLD.CREL.KG",
+   "https://data.worldbank.org/indicator/AG.CON.FERT.ZS"
+  ]
+ },
+ {
+  "id": "RG94",
+  "title": "太平洋島國｜年齡結構",
+  "links": [
+   "https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS",
+   "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS"
+  ]
+ },
+ {
+  "id": "RG95",
+  "title": "美拉尼西亞｜供電與連網",
+  "links": [
+   "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS",
+   "https://data.worldbank.org/indicator/IT.NET.USER.ZS"
+  ]
+ },
+ {
+  "id": "T07",
+  "title": "國小名錄按區彙整",
+  "links": [
+   "https://data.gov.tw/dataset/6087"
+  ]
+ },
+ {
+  "id": "T08",
+  "title": "國中名錄按區彙整",
+  "links": [
+   "https://data.gov.tw/dataset/6088"
+  ]
+ },
+ {
+  "id": "T3804",
+  "title": "六都外籍勞工分類",
+  "links": [
+   "https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=caf6730e-efc1-4ea1-9ab3-1bb91bc26f34",
+   "https://data.gov.tw/api/v2/rest/dataset/84911",
+   "https://data.gov.tw/license"
+  ]
+ },
+ {
+  "id": "V3902",
+  "title": "全球陸海面積估計",
+  "links": [
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip",
+   "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip",
+   "https://www.naturalearthdata.com/about/terms-of-use/"
+  ]
+ },
+ {
+  "id": "W3703",
+  "title": "戰鬥相關死亡人數",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/VC.BTL.DETH?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/VC.BTL.DETH?format=json"
+  ]
+ },
+ {
+  "id": "W3704",
+  "title": "國際旅客入境人次",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/ST.INT.ARVL?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/ST.INT.ARVL?format=json"
+  ]
+ },
+ {
+  "id": "W3706",
+  "title": "營養不足盛行率%",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SN.ITK.DEFC.ZS?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/SN.ITK.DEFC.ZS?format=json"
+  ]
+ },
+ {
+  "id": "W3709",
+  "title": "未滿五歲兒童發育遲緩率%",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/SH.STA.STNT.ZS?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/SH.STA.STNT.ZS?format=json"
+  ]
+ },
+ {
+  "id": "W3710",
+  "title": "穀物單產公斤每公頃",
+  "links": [
+   "https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&date=2010:2024&per_page=5000",
+   "https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json"
+  ]
+ }
+]

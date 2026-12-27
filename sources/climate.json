@@ -1,0 +1,774 @@
+[
+ {
+  "id": "C60",
+  "title": "氣象站月相對溼度與風速常年值",
+  "links": [
+   "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html"
+  ]
+ },
+ {
+  "id": "CL13",
+  "title": "東非高原｜赤道附近的溫度",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=36.82&latitude=-1.29&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=39.67&latitude=-4.04&format=JSON"
+  ]
+ },
+ {
+  "id": "CL33",
+  "title": "跨半球｜地中海型氣候",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.5&latitude=41.9&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-70.67&latitude=-33.45&format=JSON"
+  ]
+ },
+ {
+  "id": "CL35",
+  "title": "東亞沿岸｜颱風季降水判讀",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.56&latitude=25.04&format=JSON",
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=127.68&latitude=26.21&format=JSON"
+  ]
+ },
+ {
+  "id": "G-C02",
+  "title": "紐約各月氣溫與降水常年值",
+  "links": [
+   "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094728.csv",
+   "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620"
+  ]
+ },
+ {
+  "id": "G-C03",
+  "title": "日高低溫與降水量",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-C07",
+  "title": "日照時數與相對濕度",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=24.16&longitude=120.64&start_date=2024-01-01&end_date=2024-01-03&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,surface_pressure,et0_fao_evapotranspiration&daily=sunshine_duration&timezone=Asia%2FTaipei",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-GE5101",
+  "title": "南北半球的年溫度距平",
+  "links": [
+   "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+   "https://data.giss.nasa.gov/gistemp/"
+  ]
+ },
+ {
+  "id": "G-GE5102",
+  "title": "高緯與低緯的年溫度距平",
+  "links": [
+   "https://data.giss.nasa.gov/gistemp/tabledata_v4/ZonAnn.Ts+dSST.csv",
+   "https://data.giss.nasa.gov/gistemp/"
+  ]
+ },
+ {
+  "id": "G-I04",
+  "title": "地面氣壓與風速",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=24.16&longitude=120.64&start_date=2024-01-01&end_date=2024-01-03&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m,wind_direction_10m,surface_pressure,et0_fao_evapotranspiration&daily=sunshine_duration&timezone=Asia%2FTaipei",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-I05",
+  "title": "加勒比海貝里爾颶風路徑與風速",
+  "links": [
+   "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv",
+   "https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4"
+  ]
+ },
+ {
+  "id": "G-NG02",
+  "title": "氣溫年較差與緯度",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-3.12&longitude=-60.02&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=48.85&longitude=2.35&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-NG03",
+  "title": "熱帶雨林與乾燥區的降水",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-3.12&longitude=-60.02&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=30.04&longitude=31.24&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-NG04",
+  "title": "雅加達降水的季節集中度",
+  "links": [
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-6.2&longitude=106.8&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT",
+   "https://open-meteo.com/en/terms"
+  ]
+ },
+ {
+  "id": "G-R184",
+  "title": "微量降水會改變連續無雨天數嗎？",
+  "links": [
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly",
+   "https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt",
+   "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861"
+  ]
+ },
+ {
+  "id": "G-TH5303",
+  "title": "綠度與地表溫度散點圖",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240703_02_T1",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240703_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://doi.org/10.5066/P9OGBGM6",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-TH5306",
+  "title": "溫度排名與估計不確定度",
+  "links": [
+   "https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_117043_20240812_02_T1",
+   "https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC09_L2SP_117043_20240812_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08",
+   "https://doi.org/10.5066/P9OGBGM6",
+   "https://www.usgs.gov/landsat-missions/landsat-data-access"
+  ]
+ },
+ {
+  "id": "G-WB5104",
+  "title": "長期平均年降水深度（毫米）",
+  "links": [
+   "https://data.worldbank.org/indicator/AG.LND.PRCP.MM",
+   "https://api.worldbank.org/v2/country/all/indicator/AG.LND.PRCP.MM?date=2022&format=json&per_page=400"
+  ]
+ },
+ {
+  "id": "M-08",
+  "title": "洋流與海岸氣候",
+  "links": [
+   "https://oceanservice.noaa.gov/facts/current.html"
+  ]
+ },
+ {
+  "id": "M-19",
+  "title": "地中海型氣候與南北半球",
+  "links": [
+   "https://climateknowledgeportal.worldbank.org/"
+  ]
+ },
+ {
+  "id": "M-30",
+  "title": "都市熱島與地表溫度",
+  "links": [
+   "https://www.epa.gov/heatislands"
+  ]
+ },
+ {
+  "id": "M-40",
+  "title": "氣候變遷與碳排責任",
+  "links": [
+   "https://edgar.jrc.ec.europa.eu/"
+  ]
+ },
+ {
+  "id": "N04",
+  "title": "米爾頓颶風最大風速半徑",
+  "links": [
+   "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt"
+  ]
+ },
+ {
+  "id": "T36H",
+  "title": "地質雲溫泉露頭與溫度",
+  "links": [
+   "https://www.geologycloud.tw/api/v1/zh-tw/HotSpring?t=.json&all=true"
+  ]
+ },
+ {
+  "id": "ZA03",
+  "title": "北海道中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=142.3&latitude=43.5&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA04",
+  "title": "北海道東部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=144.0&latitude=43.3&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA05",
+  "title": "華北平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=115.0&latitude=37.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA06",
+  "title": "青藏高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=89.0&latitude=32.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA07",
+  "title": "四川盆地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=105.0&latitude=30.5&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA08",
+  "title": "塔里木盆地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=83.0&latitude=39.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA09",
+  "title": "蒙古草原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=110.0&latitude=47.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA10",
+  "title": "西伯利亞中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=95.0&latitude=63.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA11",
+  "title": "雅庫特｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=130.0&latitude=63.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA12",
+  "title": "堪察加中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=159.0&latitude=56.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA13",
+  "title": "湄公河三角洲｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=105.5&latitude=10.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA14",
+  "title": "呵叻高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=103.0&latitude=16.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA15",
+  "title": "蘇門答臘中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=102.0&latitude=0.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA16",
+  "title": "婆羅洲內陸｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=114.0&latitude=1.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA17",
+  "title": "爪哇中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=110.0&latitude=-7.5&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA18",
+  "title": "新幾內亞高地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=144.0&latitude=-6.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA19",
+  "title": "印度河平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=70.0&latitude=28.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA20",
+  "title": "恆河平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=83.0&latitude=26.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA21",
+  "title": "德干高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=77.0&latitude=16.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA22",
+  "title": "加德滿都谷地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=85.3&latitude=27.7&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA23",
+  "title": "哈薩克草原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=68.0&latitude=50.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA24",
+  "title": "費爾干納盆地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=71.5&latitude=40.5&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA25",
+  "title": "卡拉庫姆沙漠｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=59.0&latitude=39.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA26",
+  "title": "阿拉伯沙漠｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=47.0&latitude=23.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA27",
+  "title": "安納托利亞高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=33.0&latitude=39.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA28",
+  "title": "兩河平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=45.0&latitude=33.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA29",
+  "title": "尼羅河三角洲｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=31.0&latitude=30.8&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA30",
+  "title": "撒哈拉腹地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=12.0&latitude=24.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA31",
+  "title": "薩赫爾中段｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=8.0&latitude=15.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA32",
+  "title": "幾內亞灣北岸｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=0.0&latitude=6.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA33",
+  "title": "剛果盆地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=22.0&latitude=-1.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA34",
+  "title": "東非高地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=36.0&latitude=0.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA35",
+  "title": "索馬利亞內陸｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=46.0&latitude=5.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA36",
+  "title": "衣索比亞高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=38.0&latitude=10.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA37",
+  "title": "卡拉哈里｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=22.0&latitude=-23.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA38",
+  "title": "納米比邊緣｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=15.0&latitude=-23.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA39",
+  "title": "南非高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=28.0&latitude=-28.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA40",
+  "title": "馬達加斯加高地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=47.0&latitude=-19.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA41",
+  "title": "挪威南部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=9.0&latitude=61.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA42",
+  "title": "芬蘭湖區｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=27.0&latitude=63.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA43",
+  "title": "東歐平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=36.0&latitude=54.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA44",
+  "title": "北德平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=11.0&latitude=53.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA45",
+  "title": "巴黎盆地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=2.0&latitude=49.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA46",
+  "title": "伊比利高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-4.0&latitude=40.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA47",
+  "title": "阿爾卑斯中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=10.0&latitude=47.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA48",
+  "title": "匈牙利平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=20.0&latitude=47.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA49",
+  "title": "阿拉斯加內陸｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-148.0&latitude=65.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA50",
+  "title": "加拿大草原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-106.0&latitude=51.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA51",
+  "title": "拉布拉多高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-65.0&latitude=54.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA52",
+  "title": "北美大平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-100.0&latitude=40.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA53",
+  "title": "加州中央谷地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-120.5&latitude=36.5&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA54",
+  "title": "美國東南部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-84.0&latitude=33.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA55",
+  "title": "墨西哥高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-102.0&latitude=22.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA56",
+  "title": "尤加敦半島｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-89.0&latitude=20.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA57",
+  "title": "古巴中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-79.5&latitude=22.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA58",
+  "title": "奧里諾科平原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-67.0&latitude=7.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA59",
+  "title": "亞馬遜西部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-70.0&latitude=-5.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA60",
+  "title": "亞馬遜東部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-53.0&latitude=-4.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA61",
+  "title": "巴西高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-48.0&latitude=-16.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA62",
+  "title": "阿塔卡馬沙漠｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-69.5&latitude=-24.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA63",
+  "title": "安地斯高原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-68.0&latitude=-18.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA64",
+  "title": "彭巴草原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-61.0&latitude=-35.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA65",
+  "title": "巴塔哥尼亞｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-69.0&latitude=-47.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA66",
+  "title": "澳洲中部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=134.0&latitude=-24.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA67",
+  "title": "澳洲東北部｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=145.0&latitude=-18.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA68",
+  "title": "墨累河流域｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=144.0&latitude=-35.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA69",
+  "title": "紐西蘭南島｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=170.0&latitude=-44.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA70",
+  "title": "格陵蘭冰原｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-42.0&latitude=73.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA71",
+  "title": "南極內陸｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=45.0&latitude=-80.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZA72",
+  "title": "冰島高地｜地表氣候、輻射與風",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=-18.0&latitude=65.0&format=JSON"
+  ]
+ },
+ {
+  "id": "ZM05",
+  "title": "華北平原｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=115.0&latitude=37.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=37.0&longitude=115.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM08",
+  "title": "塔里木盆地｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=83.0&latitude=39.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=83.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM13",
+  "title": "湄公河三角洲｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=105.5&latitude=10.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=10.0&longitude=105.5&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM23",
+  "title": "哈薩克草原｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=68.0&latitude=50.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=50.0&longitude=68.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM29",
+  "title": "尼羅河三角洲｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=31.0&latitude=30.8&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=30.8&longitude=31.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM33",
+  "title": "剛果盆地｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=22.0&latitude=-1.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-1.0&longitude=22.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM37",
+  "title": "卡拉哈里｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=22.0&latitude=-23.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-23.0&longitude=22.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM44",
+  "title": "北德平原｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=11.0&latitude=53.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=53.0&longitude=11.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM52",
+  "title": "北美大平原｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=-100.0&latitude=40.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=40.0&longitude=-100.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM61",
+  "title": "巴西高原｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=-48.0&latitude=-16.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-16.0&longitude=-48.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ },
+ {
+  "id": "ZM68",
+  "title": "墨累河流域｜每日氣溫雙產品比對",
+  "links": [
+   "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=144.0&latitude=-35.0&start=20230101&end=20231231&time-standard=UTC&format=JSON",
+   "https://archive-api.open-meteo.com/v1/archive?latitude=-35.0&longitude=144.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan"
+  ]
+ }
+]
