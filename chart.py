@@ -59,16 +59,16 @@ def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
   v=values.get(key)
   path=''.join('M'+' '.join('%g,%g'%xy(pt) for pt in ring)+'Z' for ring in rings)
   fill='#d7dddd' if v is None else '#e8f2ee' if symbol else colors[sum(v>=a for a in cuts)]
-  tip=html.escape((key+' '+n if world else key)+' '+('缺資料' if v is None else fmt(v)+(' 人' if symbol else unit)))
+  tip=html.escape((key+' '+n if world else key)+' '+('缺資料' if v is None else fmt(v)+(' 人' if symbol and unit=='%' else unit)))
   body+=f'<path d="{path}" stroke="#52787b" stroke-width=".55" fill="{fill}" fill-rule="evenodd"><title>{tip}</title></path>'
   if symbol and v:
    x,y=xy(p);rad=22*math.sqrt(v/max(nums))
    circles.append((v,f'<circle cx="{x}" cy="{y}" r="{rad}" fill="#e87839" fill-opacity=".6" stroke="#ae512b"><title>{tip}</title></circle>'))
  body+=''.join(item for _,item in sorted(circles,reverse=True))
  if symbol:
-  body+=text(34,627,'圓面積與人數成正比，區內代表點並非住址，圓可能重疊。')
+  body+=text(34,627,'圓面積與數值成正比，灰色未列，淡綠無圓為零。' if unit!='%' else '圓面積與人數成正比，區內代表點並非住址，圓可能重疊。')
   for i,ratio in enumerate([1,.25]):
-   body+=f'<circle cx="{625+180*i}" cy="622" r="{22*math.sqrt(ratio)}" fill="#e87839"/>'+text(658+180*i,628,fmt(max(nums)*ratio)+' 人')
+   body+=f'<circle cx="{625+180*i}" cy="622" r="{22*math.sqrt(ratio)}" fill="#e87839"/>'+text(658+180*i,628,fmt(max(nums)*ratio)+(' 人' if unit=='%' else unit),14)
  else:
   legend=lambda v:fmt(v) if unit=="%" else f"{v:.4g}"
   for j in range(len(cuts)+1):
@@ -360,6 +360,19 @@ def lesson_chart(entry,rows,shapes):
 def render(entry,raw,shapes,rows=None):
  opts=entry['params'];k=opts['id'];kind=opts['chart']
  title=entry['title'];src=entry['credit'];table=[]
+ if isinstance(entry.get('meta'),dict) and entry['meta'].get('crop'):
+  m=entry['meta'];col=m['column'];unit=m['crop_unit']
+  ids={c:n for c,n,*_ in shapes}
+  assert len(rows)==m['count']==len({r[1] for r in rows})
+  assert all(ids[r[1]]==r[0] and num(r[2])>=0 and num(r[3])>=0 for r in rows)
+  vals={r[0]:num(r[col]) for r in rows}
+  body,h,note=cartography(shapes,vals,'quantile',symbol=True,unit=unit)
+  body+=text(32,117,'數值較高的地區',19)
+  for i,(name,v) in enumerate(sorted(vals.items(),key=lambda x:-x[1])):
+   table.append([name,fmt(v)+unit])
+   if i<5:body+=text(32,154+i*65,name,16)+text(32,178+i*65,fmt(v)+unit,17,fill='#99451f')
+  note+='圓心為行政區代表點，非農田位置，圓可能重疊。'+m['limit']
+  return json.dumps([svg(text(24,37,title,24)+body+text(22,h-16,src+' · GeoTeachAI',15),h),note,table])
  if isinstance(entry.get('meta'),dict) and 'lesson' in entry['meta']:return lesson_chart(entry,rows,shapes)
  if k.startswith('RG'):
   meta=entry['meta'];years=meta['years']

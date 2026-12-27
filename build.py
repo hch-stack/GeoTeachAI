@@ -35,7 +35,7 @@ for p in sorted(P('samples').glob('*.csv')):
 D['R3901'].update(access='live',period='2022',unit='人',limit='IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。第二入口 SIDRA 與主入口同源，跳過欄名列，依 D1C 去重，加總 V，州排名排除 53。')
 verified=json.loads(P('api/verified.json').read_text())
 evidence=json.loads(P('api/evidence.json').read_text())
-assert set(verified)|set(evidence)<=set(S) and len(S)==373
+assert set(verified)|set(evidence)<=set(S) and len(S)==393
 for k,e in evidence.items():
  assert e['count']==len(S[k]) and e['csv_sha256']==hashlib.sha256(P('samples/'+k+'.csv').read_bytes()).hexdigest()
  D[k]['evidence']=e
@@ -53,6 +53,14 @@ def add(k,year,typ,title,credit,geo='',meta=None,**settings):
  routes.setdefault(k,{}).setdefault(typ,url)
 for k,rows in S.items():
  d=D[k]
+ if 'crop' in d:
+  c=d['crop'];scale=c['scale']
+  for col in [2,3]:
+   field,unit=d['fields'][col].split('_')
+   title='2025 '+c['name']+'｜各'+('縣市' if scale=='county' else '鄉鎮市區')+field+'（'+unit+'）'
+   add(k,2025,'symbol',title,'農業部農糧署 · 農情報告資源網 · 民國114年全年作 · '+k,scale,
+       meta=dict(crop=True,column=col,field=field,crop_unit=unit,limit=d['limit'],count=len(rows)),metric=field,scale=scale)
+  continue
  if k in evidence:
   e=evidence[k];typ=e['kind']
   credit=e.get('agency','Natural Earth')+' · '+str(e.get('dataset','public domain'))+' · '+k
@@ -178,6 +186,7 @@ import map_packets
 map_packets.publish(D,S,R,site,dump)
 import discovery
 featured=discovery.publish(D,groups,site,dump)
+extra['crops']=site+'api/crops.json'
 extra['agriculture']=site+'api/agriculture.json'
 extra['discovery']=site+'api/discovery.json'
 extra['maps']=site+'api/maps.json'
@@ -220,6 +229,8 @@ for j,(slug,title) in enumerate(groups.items(),1):
 def options(values):
  return ''.join(f'<option value="{k}">{v}</option>' for k,v in values.items())
 filters='<div class="filters"><label>地名、主題或編號<input id="search" type="search" placeholder="例如 高齡、氣候或 C49"></label><label>主題<select id="topic"><option value="">全部主題</option>'+options(groups)+'</select></label><label>用途<select id="kind"><option value="">全部用途</option>'+options({'chart':'可以畫圖','csv':'有 CSV','source':'僅來源','live':'連線取值'})+'</select></label></div><output id="count" aria-live="polite"></output>'
+import crops
+page('crops.html','臺灣農業核心資料庫',crops.publish(D,S,R,site,dump))
 import agriculture
 page('agriculture.html','臺灣農業資料',agriculture.publish(D,site,dump))
 body='<h1>外部地理資料來源</h1><p>先選主題，再看每一筆能取得什麼。本站抽查過入口；各站可能限量、改版或要求登入。使用前請核對原站授權。</p><p>'+link('api/discovery.json','AI 分頁目錄')+'　'+link('directory.html','全部資料卡')+'</p>'
@@ -232,7 +243,7 @@ for slug,label in groups.items():
  body+='</details>'
 page('external.html','外部地理資料來源',body)
 page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p><a href="external.html">依主題找外部來源</a>　<a href="agriculture.html">臺灣農業資料</a>　共有 {len(D):,} 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
-page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　373 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)
 for k,i in D.items():
@@ -256,6 +267,9 @@ for k,i in D.items():
   if k in ('AG311','AG312','AG314','AG315','AG316'):
    body+='<p>'+agriculture.WARNING+'</p>'
    msg.append(agriculture.WARNING)
+ if 'crop' in i:
+  body+='<p><a href="../crops.html">下載含界線資料包與查核紀錄</a></p>'
+  msg.append('含界線 '+site+'api/crops-'+i['crop']['scale']+'.json')
  if k=='R3901':
   msg.append('第二網址是同一機構 SIDRA。第一列為欄名，以 D1C 去重，取 V 加總 27 個單位，州排名排除 53。')
   msg.extend(['原站無法讀取時，可加總五組小計，註明未逐筆讀取。',extra['brazil_summary'],'既有 Python 圖，非本次執行 '+site+'R3901.svg'])
@@ -327,7 +341,8 @@ for extension in ['md','txt']:
 home=P('home.part').read_text().replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
-msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 373 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg.insert(1,'2025 臺灣作物含界線 '+extra['crops'])
 msg.insert(1,'臺灣農業與農情查詢 '+extra['agriculture'])
 msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])

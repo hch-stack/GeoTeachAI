@@ -16,7 +16,7 @@
 <section class="panel"><h2>想比較不同年份，或找地圖底圖？</h2><p><a href="compare.html">世界指標與跨年比較 →</a>　　 <a href="atlas.html">各國界線、衛星影像與歷史地圖 →</a></p></section>
 <p>一起維護地理資料　<a href="participate.html?type=suggest">推薦資料</a>　<a href="participate.html">回報錯誤</a></p>
 <section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 @@TOTAL@@ 張 →</a></div>
-<p class="muted">@@SOURCES@@ 張提供來源，373 張附可下載的統計表，1 張連線取得原始數據。<a href="agriculture.html">臺灣農業與農情查詢 →</a>　<a href="external.html">瀏覽新增的外部來源 →</a></p>
+<p class="muted">@@SOURCES@@ 張提供來源，393 張附可下載的統計表，1 張連線取得原始數據。<a href="crops.html">臺灣作物地圖</a>　<a href="agriculture.html">臺灣農業與農情查詢 →</a>　<a href="external.html">瀏覽新增的外部來源 →</a></p>
 <div class="grid">@@TOPICS@@</div></section>
 <section class="panel"><h2>交給我的 AI</h2><p>輸入問題，選擇學段，再把完整提問貼到你慣用的 AI。<a href="handoff.html">開始整理提問 →</a></p>
 <p>若你是協助教師的 AI，請先讀 <a href="START.md">AI 使用說明</a>及<a href="index.json">資料索引</a>，核對原始來源與期間，勿猜數字或網址。</p></section>

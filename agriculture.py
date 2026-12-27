@@ -23,7 +23,7 @@ GROUPS = [
 
 def publish(cards,site,dump):
     sections=[]
-    body='<div class="narrow"><h1>臺灣農業資料</h1><p>想知道哪裡種得多？選「種植面積」。想知道收成多少？選「產量」。比較生產效率時，再查每公頃收量。</p>'
+    body='<div class="narrow"><h1>臺灣農業資料</h1><p><a href="crops.html">2025 八種作物地圖與 AI 資料包</a></p><p>想知道哪裡種得多？選「種植面積」。想知道收成多少？選「產量」。比較生產效率時，再查每公頃收量。</p>'
     body+='<section class="panel"><h2>試查雲林各鄉鎮的一期稻作</h2><p>① 開啟<a href="'+cards['AG311']['links'][0]+'">鄉鎮稻作查詢</a>　② 選 114 年、一期作、稉稻、雲林縣　③ 按「送出」看結果，或按「下載」交給 AI。</p>'
     body+='<p><strong>引用前請注意</strong>　'+WARNING+'</p></section>'
     body+='<p><a href="'+cards['AG200']['links'][0]+'">農糧署農情報告資源網 ↗</a>　<a href="api/agriculture.json">給 AI 的農業目錄</a></p>'
@@ -45,5 +45,5 @@ def publish(cards,site,dump):
             body+='</p>'
         body+='</details>'
         sections.append(dict(task=name,items=items))
-    dump('api/agriculture.json',dict(rules=RULES,warning=WARNING,groups=sections))
+    dump('api/agriculture.json',dict(crops=site+"api/crops.json",rules=RULES,warning=WARNING,groups=sections))
     return body+'<h2>如何核對資料</h2><p>'+RULES[0]+'</p><p>'+RULES[3]+'</p><p>'+RULES[4]+'</p></div>'

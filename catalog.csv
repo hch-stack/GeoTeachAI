@@ -1518,3 +1518,23 @@ AG425,臺南白河區二期稻米分布,taiwan,https://data.tainan.gov.tw/Resour
 AG426,臺北市各區主要果實種植面積及產量,taiwan,https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014304&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
 AG427,臺北市各區特用作物種植面積及產量,taiwan,https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014202&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
 AG428,高雄市鳥松區農作物生產報告,taiwan,https://openapi.kcg.gov.tw/Api/Service/Get/10eae163-5dac-45ed-a348-49f814feba2e
+FARMRICEC,2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量,taiwan,https://agr.afa.gov.tw/afa/pgricecity_cond.jsp
+FARMRICET,2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量,taiwan,https://agr.afa.gov.tw/afa/pgricemeaqty_all_cond.jsp
+FARM601C,2025 香蕉｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM601T,2025 香蕉｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM602C,2025 鳳梨｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM602T,2025 鳳梨｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM620C,2025 本地種芒果｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM620T,2025 本地種芒果｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM621C,2025 改良種芒果｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM621T,2025 改良種芒果｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM305C,2025 茶葉（茶）｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM305T,2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM419C,2025 甘藍｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM419T,2025 甘藍｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM001C,2025 硬質玉米｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM001T,2025 硬質玉米｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM002C,2025 食用玉米｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM002T,2025 食用玉米｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+FARM201C,2025 甘藷｜各縣市的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp
+FARM201T,2025 甘藷｜各鄉鎮市區的種植面積與收量,taiwan,https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
