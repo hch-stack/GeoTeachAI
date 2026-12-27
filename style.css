@@ -5,3 +5,24 @@ main{overflow-wrap:anywhere}.panel li{overflow-wrap:anywhere}
 #contribute label{display:block;margin-bottom:1em}#contribute textarea{display:block;margin-top:4px}#send[hidden]{display:none}
 .lesson{padding:16px 20px;background:white;border:1px solid #d8e3dd;border-radius:14px;margin:12px 0;scroll-margin-top:12px}
 .lesson[open]{border-color:#087469}.lesson summary{cursor:pointer}.lesson li{padding:8px 0}.lesson small{color:#37645d}.lesson[hidden]{display:none}
+#handoff{max-width:740px}
+#handoff label,#handoff legend{display:block;font-weight:700}
+#handoff fieldset{border:0;padding:0;margin:16px 0 0;min-width:0}
+#handoff legend{margin-bottom:6px}
+#handoff fieldset label{padding:9px 12px;border-radius:9px;background:#eef4f0;cursor:pointer}
+#handoff fieldset label:has(:checked){background:#d4ede1;box-shadow:inset 0 0 0 2px #087469}
+#handoff input{width:auto;accent-color:#076a66;margin:0 6px 0 0}
+#question{height:90px;margin:6px 0}
+#request{height:240px}
+#handoff .chip{background:#e3f1ed;color:#075650;font-size:15px}
+#handoff details{margin:14px 0}
+#handoff summary{cursor:pointer;color:#075650;font-weight:600}
+#handoff #copyRequest{width:100%}
+#feedback{margin:6px 0;color:#075650;font-weight:700}
+#handoff .actions{gap:8px}
+#handoff select{margin:6px 0}
+@media(max-width:500px){#handoff fieldset label{font-size:15px;padding:9px 6px}#handoff .actions{gap:6px}}
+#handoff fieldset label{display:flex;align-items:center;white-space:nowrap;line-height:1.4}
+#handoff #undo[hidden]{display:none}
+#handoff #feedback:not(:empty){padding:10px;background:#e7f3ed;border-radius:8px}
+@media(max-width:380px){#handoff fieldset .actions{display:grid;grid-template-columns:1fr 1fr}}

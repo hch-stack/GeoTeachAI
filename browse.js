@@ -14,5 +14,6 @@ if(get('search')){
  const ok=(!topic.value||topic.value===el.dataset.topic)&&(!kind.value||kind.value===el.dataset.kind||kind.value==='chart'&&el.dataset.kind!=='source')&&norm(q.value.trim()).split(/\s+/).every(x=>label.includes(x))
  el.hidden=!ok;if(ok)n++}
  get('count').textContent=n?'符合 '+n+' 張':'找不到符合資料，請縮短關鍵字或改選全部主題。'}
+ kind.value=new URLSearchParams(location.search).get('kind')||''
  q.oninput=topic.onchange=kind.onchange=filter;filter()
 }
