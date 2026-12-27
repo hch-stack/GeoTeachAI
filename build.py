@@ -32,7 +32,7 @@ for p in sorted(P('samples').glob('*.csv')):
  S[k]=[r[:-7] for r in rows]
  D[k].update(access='csv',csv=site+str(p),period=rows[0][-6],unit=rows[0][-5],limit=rows[0][-4],terms=rows[0][-2],fields=h[:-7],count=len(rows))
  dump('api/'+k+'.json',S[k])
-D['R3901'].update(access='live',period='2022',unit='人',limit='IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。')
+D['R3901'].update(access='live',period='2022',unit='人',limit='IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。第二入口 SIDRA 與主入口同源，跳過欄名列，依 D1C 去重，加總 V，州排名排除 53。')
 verified=json.loads(P('api/verified.json').read_text())
 evidence=json.loads(P('api/evidence.json').read_text())
 assert set(verified)|set(evidence)<=set(S) and len(S)==373
@@ -176,6 +176,9 @@ extra['tables']=site+'api/tables.json'
 extra['brazil_summary']=site+'api/R3901-summary.json'
 import map_packets
 map_packets.publish(D,S,R,site,dump)
+import discovery
+featured=discovery.publish(D,groups,site,dump)
+extra['discovery']=site+'api/discovery.json'
 extra['maps']=site+'api/maps.json'
 extra['start']=site+'START.md'
 extra['lessons']=site+'api/lessons.json'
@@ -216,7 +219,16 @@ for j,(slug,title) in enumerate(groups.items(),1):
 def options(values):
  return ''.join(f'<option value="{k}">{v}</option>' for k,v in values.items())
 filters='<div class="filters"><label>地名、主題或編號<input id="search" type="search" placeholder="例如 高齡、氣候或 C49"></label><label>主題<select id="topic"><option value="">全部主題</option>'+options(groups)+'</select></label><label>用途<select id="kind"><option value="">全部用途</option>'+options({'chart':'可以畫圖','csv':'有 CSV','source':'僅來源','live':'連線取值'})+'</select></label></div><output id="count" aria-live="polite"></output>'
-page('directory.html','地理資料總目錄','<h1>找地理資料</h1><p>共有 1,409 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
+body='<h1>外部地理資料來源</h1><p>先選主題，再看每一筆能取得什麼。本站抽查過入口；各站可能限量、改版或要求登入。使用前請核對原站授權。</p><p>'+link('api/discovery.json','AI 分頁目錄')+'　'+link('directory.html','全部資料卡')+'</p>'
+for slug,label in groups.items():
+ entries=[d for d in featured if d['topic']==slug]
+ if not entries: continue
+ body+='<details class="panel"><summary>'+esc(label)+' · '+str(len(entries))+' 筆</summary>'
+ for d in entries:
+  body+='<p><span class="tag">'+discovery.LABELS[d['kind']]+'</span> '+link('data/'+d['id']+'.html',esc(d['title']))+'<br>'+esc(d['provider'])+' · '+esc(d['limit'])+'</p>'
+ body+='</details>'
+page('external.html','外部地理資料來源',body)
+page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p><a href="external.html">依主題找外部來源</a>　共有 {len(D):,} 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
 page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　373 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)
@@ -227,7 +239,12 @@ for k,i in D.items():
  body+='<p>'+link('../participate.html?id='+k,'這張資料有問題？回報更正')+'</p>'
  if k in reverse:body+='<details><summary>對應課綱學習內容</summary>'+''.join('<p>'+link('../curriculum.html#'+code,code+' '+content)+'</p>' for code,content in reverse[k])+'</details>'
  msg=[k+' '+title,*i['links']]
+ if 'provider' in i:
+  note=i['provider']+' · '+discovery.LABELS[i['kind']]+' · 入口抽查 '+i['checked']
+  msg.extend([note,i['limit'],i['terms']])
+  body+='<p>'+esc(note)+'</p><p>'+esc(i['terms'])+'</p>'
  if k=='R3901':
+  msg.append('第二網址是同一機構 SIDRA。第一列為欄名，以 D1C 去重，取 V 加總 27 個單位，州排名排除 53。')
   msg.extend(['原站無法讀取時，可加總五組小計，註明未逐筆讀取。',extra['brazil_summary'],'既有 Python 圖，非本次執行 '+site+'R3901.svg'])
   body+='<p>原站暫時無法連線？可用已核對版本的 '+link('../api/R3901-summary.json','五組人口小計')+' 或 '+link('../R3901.svg','查看前五州長條圖')+'。小計含聯邦區，州排名不含聯邦區。</p>'
  if k in evidence:
@@ -294,14 +311,15 @@ for topic,label in groups.items():
 page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
 for extension in ['md','txt']:
  P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
-home=P('home.part').read_text()
+home=P('home.part').read_text().replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
-msg=['GeoTeachAI · 11 個主題 · 1,409 張資料卡 · 373 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 373 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)

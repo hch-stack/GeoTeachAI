@@ -1,0 +1,6 @@
+EXT102 德國｜公共電力供應結構
+https://api.energy-charts.info/public_power?country=de&start=2024-01-01&end=2024-01-02
+Fraunhofer ISE · 可讀 JSON · 入口抽查 2026-12-27
+依 unix_seconds 對齊 production_types，核對量綱與時區。功率不能直接當電量。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

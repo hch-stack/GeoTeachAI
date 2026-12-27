@@ -378,88 +378,88 @@
     "samples/ZE39.csv",
     "samples/ZE40.csv"
   ],
-  "scope": "1409 筆來源線索，373 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。",
+  "scope": "1482 筆來源線索，373 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。",
   "usage": "參考 README.md，確認地區、年份、單位、版本、授權後再從原站取值。無法核實就停止。",
   "topics": [
     {
       "topic": "臺灣地方",
-      "count": 156,
+      "count": 164,
       "file": "sources/taiwan.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/taiwan.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-taiwan.json",
-      "browse_count": 205
+      "browse_count": 213
     },
     {
       "topic": "氣候與大氣",
-      "count": 105,
+      "count": 116,
       "file": "sources/climate.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/climate.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-climate.json",
-      "browse_count": 171
+      "browse_count": 182
     },
     {
       "topic": "地形、地質與災害",
-      "count": 125,
+      "count": 133,
       "file": "sources/land.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/land.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-land.json",
-      "browse_count": 134
+      "browse_count": 142
     },
     {
       "topic": "海洋與水文",
-      "count": 54,
+      "count": 65,
       "file": "sources/water.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/water.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-water.json",
-      "browse_count": 67
+      "browse_count": 78
     },
     {
       "topic": "生物與環境",
-      "count": 120,
+      "count": 123,
       "file": "sources/ecology.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/ecology.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-ecology.json",
-      "browse_count": 122
+      "browse_count": 125
     },
     {
       "topic": "人口與聚落",
-      "count": 141,
+      "count": 154,
       "file": "sources/people.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/people.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-people.json",
-      "browse_count": 162
+      "browse_count": 175
     },
     {
       "topic": "農業與能源",
-      "count": 75,
+      "count": 79,
       "file": "sources/livelihood.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/livelihood.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-livelihood.json",
-      "browse_count": 121
+      "browse_count": 125
     },
     {
       "topic": "產業與經貿",
-      "count": 124,
+      "count": 130,
       "file": "sources/economy.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/economy.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-economy.json",
-      "browse_count": 137
+      "browse_count": 143
     },
     {
       "topic": "文化、歷史與社會",
-      "count": 38,
+      "count": 41,
       "file": "sources/culture.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/culture.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-culture.json",
-      "browse_count": 48
+      "browse_count": 51
     },
     {
       "topic": "地圖與空間資料",
-      "count": 12,
+      "count": 18,
       "file": "sources/maps.json",
       "browse_page": "https://hch-stack.github.io/GeoTeachAI/topics/maps.html",
       "browse_list": "https://hch-stack.github.io/GeoTeachAI/api/topic-maps.json",
-      "browse_count": 97
+      "browse_count": 103
     },
     {
       "topic": "其他地理主題",
@@ -484,6 +484,7 @@
     "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
     "tables": "https://hch-stack.github.io/GeoTeachAI/api/tables.json",
     "brazil_summary": "https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json",
+    "discovery": "https://hch-stack.github.io/GeoTeachAI/api/discovery.json",
     "maps": "https://hch-stack.github.io/GeoTeachAI/api/maps.json",
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",
     "lessons": "https://hch-stack.github.io/GeoTeachAI/api/lessons.json",

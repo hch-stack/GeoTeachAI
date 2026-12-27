@@ -1,0 +1,6 @@
+EXT020 全球｜地震警報與災害風險
+https://www.gdacs.org/gdacsapi/api/events/geteventlist/SEARCH?eventlist=EQ
+GDACS · 可讀 JSON · 入口抽查 2026-12-27
+依 features.properties 的 eventid 與 episodeid 辨別更新，警報級別不是規模。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

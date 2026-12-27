@@ -93,5 +93,77 @@
    "https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip",
    "https://www.naturalearthdata.com/about/terms-of-use/"
   ]
+ },
+ {
+  "id": "EXT039",
+  "title": "日本｜地形與歷史航照圖磚",
+  "links": [
+   "https://maps.gsi.go.jp/development/ichiran.html"
+  ],
+  "provider": "日本國土地理院",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查圖層代號、縮放層級與拍攝時期，逐層核對使用條件。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT061",
+  "title": "肯亞｜次國家行政區界線",
+  "links": [
+   "https://data.humdata.org/api/3/action/package_show?id=cod-ab-ken"
+  ],
+  "provider": "聯合國OCHA",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "result.resources 列出不同檔案，確認行政層級與版本再下載。",
+  "terms": "HDX 標示 CC BY-IGO，仍須查所選版本與資源條件。"
+ },
+ {
+  "id": "EXT114",
+  "title": "阿根廷｜省級行政區中心點",
+  "links": [
+   "https://apis.datos.gob.ar/georef/api/provincias"
+  ],
+  "provider": "阿根廷政府Georef",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "provincias 含 id、nombre、centroide，中心點不是邊界或省會位置。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT144",
+  "title": "美國｜USGS地形底圖服務",
+  "links": [
+   "https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer?f=pjson"
+  ],
+  "provider": "USGS",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "先讀 tileInfo、spatialReference 與圖層說明，底圖不能替代高程格網。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT145",
+  "title": "全球｜衛星底圖WMTS服務",
+  "links": [
+   "https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml"
+  ],
+  "provider": "EOX",
+  "kind": "tiles",
+  "checked": "2026-12-27",
+  "limit": "讀 Layer、Style 與 TileMatrixSet，各層署名及授權可能不同。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT147",
+  "title": "全球｜地球觀測WMTS圖磚",
+  "links": [
+   "https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml"
+  ],
+  "provider": "NASA GIBS",
+  "kind": "tiles",
+  "checked": "2026-12-27",
+  "limit": "讀圖層代號、日期與矩陣集，影像色彩不等於原始像元量值。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

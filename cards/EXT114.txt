@@ -1,0 +1,6 @@
+EXT114 阿根廷｜省級行政區中心點
+https://apis.datos.gob.ar/georef/api/provincias
+阿根廷政府Georef · 可讀 JSON · 入口抽查 2026-12-27
+provincias 含 id、nombre、centroide，中心點不是邊界或省會位置。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

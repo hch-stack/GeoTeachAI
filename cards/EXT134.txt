@@ -1,0 +1,6 @@
+EXT134 香港｜分區降雨與氣溫
+https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc
+香港天文台 · 可讀 JSON · 入口抽查 2026-12-27
+查 rainfall 的起訖、地點、單位及更新時間，最高值非平均值。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

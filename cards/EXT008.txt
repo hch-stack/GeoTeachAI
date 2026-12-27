@@ -1,0 +1,6 @@
+EXT008 歐洲｜2023年元旦人口
+https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?lang=en&age=TOTAL&sex=T&time=2023
+Eurostat · 可讀 JSON · 入口抽查 2026-12-27
+依 id、size 與 dimension.geo 解讀 value，排除跨國合計並核對 status。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

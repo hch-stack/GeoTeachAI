@@ -1,0 +1,6 @@
+EXT015 全球｜2023年難民與境內流離失所者
+https://api.unhcr.org/population/v1/population/?year=2023&limit=5
+UNHCR · 可讀 JSON · 入口抽查 2026-12-27
+items 為彙總，refugees 與 idps 定義不同，不能據此推斷雙邊遷移。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

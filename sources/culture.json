@@ -308,5 +308,41 @@
   "links": [
    "https://whc.unesco.org/en/list/"
   ]
+ },
+ {
+  "id": "EXT057",
+  "title": "全球｜歷史地圖典藏",
+  "links": [
+   "https://www.davidrumsey.com/"
+  ],
+  "provider": "David Rumsey Map Collection",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查製圖者、年份、比例尺與館藏權利，不把舊疆界當今界。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT059",
+  "title": "全球｜政治制度與民主指標",
+  "links": [
+   "https://v-dem.net/data/the-v-dem-dataset/"
+  ],
+  "provider": "V-Dem研究所",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "先查版本與指標定義及不確定區間，評分非客觀人口計數。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT060",
+  "title": "全球｜武裝衝突事件與死亡估計",
+  "links": [
+   "https://ucdp.uu.se/downloads/"
+  ],
+  "provider": "烏普薩拉大學UCDP",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "按事件集和年份查碼本，區分最佳估計與上下限。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

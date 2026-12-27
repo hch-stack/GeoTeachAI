@@ -1264,5 +1264,101 @@
   "links": [
    "https://rest.isric.org/soilgrids/v2.0/properties/query?lon=120.5&lat=23.5&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean"
   ]
+ },
+ {
+  "id": "EXT065",
+  "title": "臺灣｜三維災害潛勢地圖",
+  "links": [
+   "https://dmap.ncdr.nat.gov.tw/"
+  ],
+  "provider": "國家災害防救科技中心",
+  "kind": "map",
+  "checked": "2026-12-27",
+  "limit": "選定圖層與模擬情境。潛勢不是實際災損或即時警報。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT066",
+  "title": "臺灣｜戶籍人口統計原表",
+  "links": [
+   "https://www.ris.gov.tw/app/portal/346"
+  ],
+  "provider": "內政部戶政司",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查統計年月、行政區與年齡分組。戶籍不等同常住人口。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT069",
+  "title": "臺灣｜地質雲地質圖層",
+  "links": [
+   "https://www.geologycloud.tw/"
+  ],
+  "provider": "地質雲",
+  "kind": "map",
+  "checked": "2026-12-27",
+  "limit": "核對圖幅、比例尺與製圖年代，不用概略地質圖判定單一基地安全。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT072",
+  "title": "臺灣｜物種觀察紀錄與分布",
+  "links": [
+   "https://www.tbn.org.tw/"
+  ],
+  "provider": "臺灣生物多樣性網絡",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "觀察數受調查努力影響，敏感物種不得反推精確位置。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT073",
+  "title": "臺灣｜本土物種與學名對照",
+  "links": [
+   "https://taicol.tw/zh-hant"
+  ],
+  "provider": "臺灣物種名錄TaiCOL",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "核對接受名與異名，名錄不能證明特定地點有觀測。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT080",
+  "title": "臺灣｜歷史文化地圖",
+  "links": [
+   "https://thcts.sinica.edu.tw/"
+  ],
+  "provider": "中央研究院",
+  "kind": "map",
+  "checked": "2026-12-27",
+  "limit": "逐層核對年代和史料出處，歷史地名不直接對應現代行政區。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT138",
+  "title": "臺灣｜農村發展與坡地水保",
+  "links": [
+   "https://www.ardswc.gov.tw/"
+  ],
+  "provider": "農業部農村發展及水土保持署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查專題報告與適用區域，防災案例不代表全部坡地。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT139",
+  "title": "臺灣｜流域治理與水資源",
+  "links": [
+   "https://www.wra.gov.tw/"
+  ],
+  "provider": "經濟部水利署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查流域、日期、蓄水量及容量定義，不能直接用蓄水率加總。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

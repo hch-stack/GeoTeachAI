@@ -1054,5 +1054,41 @@
    "https://api.worldbank.org/v2/country?per_page=400&format=json",
    "https://data.worldbank.org/indicator/AG.LND.FRST.ZS"
   ]
+ },
+ {
+  "id": "EXT043",
+  "title": "北大西洋｜大西洋黑鮪出現紀錄",
+  "links": [
+   "https://api.obis.org/v3/occurrence?scientificname=Thunnus%20thynnus&size=5"
+  ],
+  "provider": "OBIS",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "results 為五筆樣本，核對採樣日期、座標及資料提供者，非族群密度。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT044",
+  "title": "全球｜鮪屬海洋物種學名",
+  "links": [
+   "https://www.marinespecies.org/rest/AphiaRecordsByName/Thunnus?like=false&marine_only=true"
+  ],
+  "provider": "WoRMS",
+  "kind": "schema",
+  "checked": "2026-12-27",
+  "limit": "以 AphiaID、status 和有效學名核對分類，不提供分布數值。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT176",
+  "title": "全球｜碳收支與排放",
+  "links": [
+   "https://www.globalcarbonproject.org/"
+  ],
+  "provider": "全球碳計畫",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "核對預算年度與碳或二氧化碳單位，區分排放與淨吸收。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

@@ -618,5 +618,53 @@
    "https://api.worldbank.org/v2/country?per_page=400&format=json",
    "https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS"
   ]
+ },
+ {
+  "id": "EXT101",
+  "title": "大不列顛｜各區電力碳強度預報",
+  "links": [
+   "https://api.carbonintensity.org.uk/regional"
+  ],
+  "provider": "英國電網碳強度服務",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "讀 data.regions 的 intensity.forecast，核對時段。預報不是實際排放總量。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT102",
+  "title": "德國｜公共電力供應結構",
+  "links": [
+   "https://api.energy-charts.info/public_power?country=de&start=2024-01-01&end=2024-01-02"
+  ],
+  "provider": "Fraunhofer ISE",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "依 unix_seconds 對齊 production_types，核對量綱與時區。功率不能直接當電量。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT103",
+  "title": "美國｜發電燃料與能源統計",
+  "links": [
+   "https://www.eia.gov/opendata/"
+  ],
+  "provider": "美國能源資訊署",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查選定序列的單位與期間，API 可能需另申請金鑰。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT127",
+  "title": "烏茲別克｜農業及地區統計",
+  "links": [
+   "https://stat.uz/en/"
+  ],
+  "provider": "烏茲別克國家統計委員會",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "先確認農作物、收穫年度、行政層級與面積單位。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

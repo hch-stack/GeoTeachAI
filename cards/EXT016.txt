@@ -1,0 +1,6 @@
+EXT016 全球｜出生時平均預期壽命
+https://ghoapi.azureedge.net/api/WHOSIS_000001?$top=5
+WHO · 可讀 JSON · 入口抽查 2026-12-27
+value 僅五筆，核對 SpatialDim、TimeDim、Dim1、NumericValue 和上下界。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

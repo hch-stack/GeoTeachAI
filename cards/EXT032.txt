@@ -1,0 +1,6 @@
+EXT032 加拿大｜水文測站空間分布
+https://api.weather.gc.ca/collections/hydrometric-stations/items?limit=5&f=json
+加拿大環境與氣候變遷部 · 可讀 JSON · 入口抽查 2026-12-27
+features 僅五站，依測站代碼找流量，位置不是流量值。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

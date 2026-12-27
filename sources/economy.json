@@ -954,5 +954,77 @@
    "https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&date=2010:2024&per_page=5000",
    "https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json"
   ]
+ },
+ {
+  "id": "EXT100",
+  "title": "歐洲｜區域批發電價",
+  "links": [
+   "https://api.energidataservice.dk/dataset/Elspotprices?limit=5"
+  ],
+  "provider": "Energinet",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "records 限五筆歷史資料，區分 PriceArea、HourUTC 和幣別。非家庭電價。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT110",
+  "title": "波蘭｜官方外幣平均匯率",
+  "links": [
+   "https://api.nbp.pl/api/exchangerates/tables/a/?format=json"
+  ],
+  "provider": "波蘭國家銀行",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "表 A 的 effectiveDate、rates.code、mid，核對報價方向。非現鈔成交價。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT111",
+  "title": "加拿大｜美元兌加幣日平均匯率",
+  "links": [
+   "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5"
+  ],
+  "provider": "加拿大銀行",
+  "kind": "data",
+  "checked": "2026-12-27",
+  "limit": "observations 只列五筆，每美元兌加幣。不可當月均值。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT115",
+  "title": "阿根廷｜國家統計與物價",
+  "links": [
+   "https://www.indec.gob.ar/"
+  ],
+  "provider": "阿根廷INDEC",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "先查指標基期與區域，指數點數不是通膨百分比。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT122",
+  "title": "奈及利亞｜產業與國民所得",
+  "links": [
+   "https://www.nigerianstat.gov.ng/"
+  ],
+  "provider": "奈及利亞國家統計局",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查產業分類、基年與現價或不變價，不能直接跨基年比較。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
+ },
+ {
+  "id": "EXT128",
+  "title": "蒙古｜地區經濟與畜牧統計",
+  "links": [
+   "https://www.1212.mn/en"
+  ],
+  "provider": "蒙古國家統計局",
+  "kind": "catalog",
+  "checked": "2026-12-27",
+  "limit": "查省級或首都範圍，區分牲畜存欄與產量。",
+  "terms": "僅收錄公開網址，下載、轉製與再散布前須核對原站條款。"
  }
 ]

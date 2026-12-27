@@ -1,0 +1,6 @@
+EXT144 美國｜USGS地形底圖服務
+https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer?f=pjson
+USGS · 欄位或名錄 · 入口抽查 2026-12-27
+先讀 tileInfo、spatialReference 與圖層說明，底圖不能替代高程格網。
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

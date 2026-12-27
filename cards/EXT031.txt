@@ -1,0 +1,6 @@
+EXT031 英格蘭｜水文站點與河流
+https://environment.data.gov.uk/flood-monitoring/id/stations?_limit=5
+英格蘭環境署 · 可讀 JSON · 入口抽查 2026-12-27
+items 僅五站，查站碼與 measures 再取測值，不以站點推論淹水。
+Open Government Licence v3.0，依原站 meta.licence 署名。
+請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

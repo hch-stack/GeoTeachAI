@@ -15,8 +15,8 @@
 </div></section>
 <section class="panel"><h2>想比較不同年份，或找地圖底圖？</h2><p><a href="compare.html">世界指標與跨年比較 →</a>　　 <a href="atlas.html">各國界線、衛星影像與歷史地圖 →</a></p></section>
 <p>一起維護地理資料　<a href="participate.html?type=suggest">推薦資料</a>　<a href="participate.html">回報錯誤</a></p>
-<section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 1,409 張 →</a></div>
-<p class="muted">1,035 張提供來源，373 張附可下載的統計表，1 張連線取得原始數據。</p>
+<section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 @@TOTAL@@ 張 →</a></div>
+<p class="muted">@@SOURCES@@ 張提供來源，373 張附可下載的統計表，1 張連線取得原始數據。<a href="external.html">瀏覽新增的外部來源 →</a></p>
 <div class="grid">@@TOPICS@@</div></section>
 <section class="panel"><h2>交給我的 AI</h2><p>輸入問題，選擇學段，再把完整提問貼到你慣用的 AI。<a href="handoff.html">開始整理提問 →</a></p>
 <p>若你是協助教師的 AI，請先讀 <a href="START.md">AI 使用說明</a>及<a href="index.json">資料索引</a>，核對原始來源與期間，勿猜數字或網址。</p></section>
@@ -28,7 +28,7 @@
 <details id="paste"><summary>或貼上資料，試用範例</summary><textarea id="rows" aria-label="自備 CSV"></textarea><button id="read">辨識欄位</button></details>
 <label>圖表類型<select id="type"></select></label><label id="level" hidden>地圖範圍<select id="scale"><option value="world">世界經濟體（ISO 三碼）</option><option value="county">臺灣縣市（完整名稱）</option><option value="town">臺灣鄉鎮市區（含縣市）</option></select></label><div id="fields" class="choice"></div>
 <label>資料來源與期間<input id="author" maxlength="42"></label><small id="explain"></small></div>
-<div id="fallback" hidden><label>若巴西官方網站連線失敗，可選取另存的 <a href="@@IBGE@@" target="_blank" rel="noopener">IBGE JSON</a><input type="file" id="br" accept=".json"></label><p>沒有檔案？可<a href="R3901.svg">查看已核對版本的前五州圖</a>或<a href="api/R3901-summary.json">複核五組小計</a>。這兩份是既有成果，未即時更新。</p></div>
+<div id="fallback" hidden><label>系統先查 IBGE，連線失敗改查同機構的 SIDRA。若兩者都無法連線，可選取另存的 <a href="@@IBGE@@" target="_blank" rel="noopener">IBGE JSON</a> 或 <a id="sidra" href="@@SIDRA@@" target="_blank" rel="noopener">SIDRA JSON</a><input type="file" id="br" accept=".json"></label><p>沒有檔案？可<a href="R3901.svg">查看已核對版本的前五州圖</a>或<a href="api/R3901-summary.json">複核五組小計</a>。這兩份是既有成果，未即時更新。</p></div>
 <div class="actions"><button id="go">用 Python 製圖</button><button id="share" class="alt">複製製圖連結</button><a id="details">查看來源與資料</a></div>
 <div role="status" id="notice" class="box">正在準備…</div>
 <div class="plot"><img class="result" id="output" hidden alt="製圖結果"></div>
