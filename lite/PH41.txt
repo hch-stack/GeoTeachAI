@@ -7,6 +7,7 @@ Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-ear
 建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH41.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH41 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH41-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH41.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH41.csv
 共 3 筆。第一列核對 東海 | East China Sea | 46 | 119.139 | 130.854 | 23.654 | 33.274

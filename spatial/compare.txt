@@ -6,3 +6,9 @@ https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?left=JPN&right=IDN&k
 同層級範圍內 2020–2024 規模 6 以上震央數，非災害風險。
 https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?lon=120.6&lat=23.6&layer=both#point
 WGS84 經緯度；layer=soil、rock 或 both。按需查 ISRIC 和 Macrostrat，查無資料即停該層，不用最近樣點代替。layer=cover 查 2021 ESA WorldCover 單一像元，layer=all 三層一起查。不能用單一像元估計整區面積。繪製周邊土地覆蓋須解壓 bundle.zip，安裝 GDAL，執行 python world.py 120.6 23.6 --out new_result。依需求改座標。
+
+AI 選法
+問兩地土地覆蓋時，先確認是兩個樣區或整個行政區。僅前者可用下列連結。依教師給定的 WGS84 座標替換 x1、y1、x2、y2。沒有確定位置先追問，不自行用城市中心代替。選 size=60 或 120，分別為 0.005° 或 0.01° 見方。
+https://hch-stack.github.io/GeoTeachAI/spatial/compare.html?x1=120.6&y1=23.6&x2=2.35&y2=48.86&size=120#land
+先列有效格與缺值，再比較各類占比。2021 年單期資料不推算變遷或成因。若只有單點需求用 layer=cover；若問岩性與土壤關係用 layer=both，不能據此推論因果。
+2025 年 9 月中央氣象署月報與日報經 Raingel/historical_weather 同源整理。447 站日報 1、2 日有旗標，含旗標加總 424 站相符、23 站資料不足。均未通過品質確認，不納入全年比較。https://hch-stack.github.io/GeoTeachAI/spatial/rain-audit34.csv

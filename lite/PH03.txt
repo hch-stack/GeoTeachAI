@@ -7,6 +7,7 @@ Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-ear
 建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH03.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH03 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH03-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH03.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH03.csv
 共 2 筆。第一列核對 拜倫角 | Cape Byron | 49 | 153.628 | -28.662

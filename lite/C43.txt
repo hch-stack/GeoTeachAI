@@ -7,6 +7,7 @@ C43 六項蔬菜種植、收穫及產量
 建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C43.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C43 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C43-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C43.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C43.csv
 共 174 筆。第一列核對 2025 | 臺中市豐原區 | 甘藍 | 0.36 | 0.36 | 15600.0

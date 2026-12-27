@@ -89,3 +89,51 @@ el('coords').onsubmit=e=>run(e,el('pointout'),el('raw'),async p=>{
  el('raw').textContent=JSON.stringify(raw,null,2)
  history.replaceState(null,'','?'+new URLSearchParams({lon:x,lat:y,layer:k})+'#point')
 })
+
+const ids=['x1','y1','x2','y2','size']
+for(const key of ids)if(params.has(key))el(key).value=params.get(key)
+let downloads=[]
+el('windows').onsubmit=e=>{
+ for(const u of downloads)URL.revokeObjectURL(u)
+ downloads=[]
+ el('maps').replaceChildren()
+ const values=ids.map(k=>Number(el(k).value))
+ return run(e,el('progress'),el('maps'),async p=>{
+  const [a,b,c,d,n]=values
+  if(a===c&&b===d)throw Error('兩地中心相同')
+  p.FS.writeFile('grid34.py',await read('grid34.py'))
+  p.runPython('import grid34')
+  const results=[]
+  for(const xy of [[a,b],[c,d]]){
+   const args=JSON.stringify([...xy,n])
+   p.globals.set('gridArgs',args)
+   const url=p.runPython('grid34.window(*json.loads(gridArgs))["url"]')
+   const r=await fetch(url,{signal:AbortSignal.timeout(40000)})
+   if(!r.ok)throw Error('該區無法取得格網')
+   const bytes=new Uint8Array(await r.arrayBuffer())
+   if(bytes.length>2*n*n+512)throw Error('資料大小異常')
+   p.FS.writeFile('window.npy',bytes)
+   results.push(JSON.parse(p.runPython('json.dumps(grid34.render(*json.loads(gridArgs),open("window.npy","rb").read()))')))
+  }
+  if(JSON.stringify(results[0].bbox)===JSON.stringify(results[1].bbox))throw Error('兩地對齊後相同')
+  for(const [i,result] of results.entries()){
+   const label=i?'乙地':'甲地',img=new Image()
+   const {svg,...data}=result
+   img.alt=label+'土地覆蓋圖';img.style.width='100%'
+   const desc=document.createElement('p')
+   desc.textContent=label+'　'+data.classes.filter(r=>r.code).map(r=>r.label+' '+r.percent+'%').join('、')+'。缺值 '+data.missing+' 格。'
+   el('maps').append(desc,img)
+   for(const [ext,content,mime] of [['svg',svg,'image/svg+xml'],['json',JSON.stringify(data,null,2),'application/json']]){
+    const link=document.createElement('a')
+    link.href=URL.createObjectURL(new Blob([content],{type:mime}))
+    downloads.push(link.href)
+    link.download=label+'-WorldCover2021.'+ext
+    if(ext==='svg')img.src=link.href
+    link.textContent=ext==='svg'?'下載地圖　':'下載統計與來源'
+    el('maps').append(link)
+   }
+  }
+  el('progress').textContent='完成。比較各類有效格數占比，不能據此判定整座城市或推論成因。'
+  history.replaceState(null,'','?'+new URLSearchParams(ids.map((k,i)=>[k,values[i]]))+'#land')
+ })
+}

@@ -13,6 +13,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 另取界線 districts https://hch-stack.github.io/GeoTeachAI/districts.json
 內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
 行政區全名對應 [SVG 路徑,代表點字串]，非經緯度
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C49-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/C49.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/C49.csv
 共 29 筆。第一列核對 臺中市中區 | 2025 | 18029 | 4170

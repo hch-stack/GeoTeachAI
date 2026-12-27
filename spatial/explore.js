@@ -241,6 +241,12 @@ function recommend(){
  let text=norm($('question').value).replaceAll('中國','中華人民共和國')
  const why=$('why')
  if(!text){why.textContent='請先寫下研究地點和想比較的現象。';return}
+ if(/土地覆蓋|地表覆蓋/.test(text)&&/比較|對照|兩地|占比|比例/.test(text)){
+  const link=document.createElement('a')
+  link.href='compare.html#land';link.textContent='輸入兩個中心座標，畫圖比較'
+  why.textContent='建議比較 2021 年兩個小範圍的有效格數占比。請先確認中心位置，不代表行政區面積。'
+  why.append(link);return
+ }
  const matches=[]
  let rest=text
  for(const name of Object.keys(places).sort((a,b)=>b.split(' ')[0].length-a.split(' ')[0].length)){

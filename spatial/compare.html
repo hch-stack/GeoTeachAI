@@ -4,7 +4,7 @@
 *{box-sizing:border-box}body{max-width:820px;margin:auto;padding:18px;background:#f3f6ee;color:#234936;font:17px/1.6 system-ui}section{background:white;border-radius:18px;padding:20px;margin:20px 0}h2{margin:0}a{color:#146150}input,select,button{font:inherit;border:1px solid #98afa6;padding:9px;border-radius:9px;width:100%;background:white;color:inherit}button{background:#22573f;color:white;margin:12px 0;cursor:pointer}button:disabled{opacity:.6}form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}button,output{grid-column:1/-1}pre,output{white-space:pre-wrap;overflow-wrap:anywhere;min-width:0}pre{font-size:14px}small{display:block}</style>
 <script src="compare.js" defer></script>
 <a href="explore.html">← 自選範圍製圖</a>　GeoTeachAI
-<h1>兩地比較</h1>
+<h1>兩地比較</h1><a href="#point">土壤與地質查點</a>　<a href="#land">比較土地覆蓋</a>
 <section><h2>同一指標，兩地有何不同？</h2>
 <p>天氣請選臺灣縣市。地震可選兩個國家、縣市、鄉鎮或流域，請使用相同層級。</p>
 <form id="areas">
@@ -16,7 +16,7 @@
 <button disabled>用 Python 比較</button></form>
 <output id="summary" aria-live="polite"></output>
 <details><summary>查看測站、地震編號與來源</summary><pre id="data"></pre></details>
-<a href="month32.json">原始整理表與來源</a> · <a href="compare.txt">交給我的 AI</a></section>
+<a href="month32.json">月報整理表與來源</a> · <a href="rain-audit34.csv">2025 年 9 月旗標核對</a> · <a href="compare.txt">交給我的 AI</a></section>
 <section id="point"><h2>查全球任一座標</h2>
 <p>請輸入 WGS84 經緯度。座標會送至所選的公開資料服務，請勿輸入私人地址。點位結果不能代表整個區域。</p>
 <form id="coords"><label>經度（東正西負）<input id="lon" required type="number" step="any" value="120.6"></label>
@@ -25,4 +25,17 @@
 <button>查這個位置</button></form>
 <output id="pointout" aria-live="polite"></output>
 <details><summary>各深度、圖件與來源</summary><pre id="raw"></pre></details>
-<small>ISRIC SoilGrids 模型估計，每次土壤查詢請間隔 13 秒。Macrostrat 地質圖可能重疊，請核對比例尺。兩者均為 CC BY 4.0。土地覆蓋查詢單一約 10 公尺像元，不能推定土地用途。© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0。經 Microsoft Planetary Computer 讀取。要畫周邊範圍請用 <a href="bundle.zip">Python 工具包</a> 與 GDAL。</small></section>
+<small>ISRIC SoilGrids 模型估計，每次土壤查詢請間隔 13 秒。Macrostrat 地質圖可能重疊，請核對比例尺。兩者均為 CC BY 4.0。土地覆蓋查詢單一約 10 公尺像元，不能推定土地用途。© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. CC BY 4.0。經 Microsoft Planetary Computer 讀取。要比較兩地請到下方。電腦離線分析可另下載 <a href="bundle.zip">Python 工具包</a> 與 GDAL。</small></section>
+<section id="land">
+<h2>兩地的地表有何不同？</h2>
+<p>比較 2021 年同樣格數的兩個小範圍。請輸入 WGS84 經緯度，座標會送到 Microsoft Planetary Computer。不要輸入私人地址。</p>
+<form id="windows">
+<label>甲地經度<input id="x1" type="number" step="any" required value="120.6"></label>
+<label>甲地緯度<input id="y1" type="number" step="any" required value="23.6"></label>
+<label>乙地經度<input id="x2" type="number" step="any" required value="2.35"></label>
+<label>乙地緯度<input id="y2" type="number" step="any" required value="48.86"></label>
+<label>每地格數<select id="size"><option value="120">120 × 120（邊長 0.01°）</option><option value="60">60 × 60（邊長 0.005°）</option></select></label>
+<button>用 Python 畫兩地土地覆蓋圖</button></form>
+<output id="progress" aria-live="polite"></output><div id="maps"></div>
+<small>ESA WorldCover 2021 v200，約 10 公尺解析度。經緯度格網隨緯度改變實際面積，只比較有效格數占比。中心對齊最近格線，跨圖幅時請調整中心。圖上的樹木不一定是天然林。</small>
+</section>

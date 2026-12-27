@@ -12,6 +12,7 @@ The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of l
 建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
 完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG15.json
 Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG15 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG15-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG15.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG15.csv
 共 36 筆。第一列核對 澳洲 | AUS | 2013 | 17.1788357653307 | 28.1

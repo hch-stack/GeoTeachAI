@@ -5,7 +5,7 @@
 <p>搜尋主題或選課綱 → 打開資料卡核對來源 → 下載、畫圖或交給 AI。</p>
 <form action="directory.html"><input name="q" aria-label="搜尋資料" placeholder="試試高齡人口、地震或新潟"><button>搜尋</button></form>
 <p class="actions"><a class="btn" href="handoff.html">交給我的 AI →</a><a href="curriculum.html">依課綱找資料</a><a href="charts.html">直接畫圖</a></p>
-<p><button data-copy="entryURL">複製 AI 製圖網址</button><span hidden id="entryURL">https://hch-stack.github.io/GeoTeachAI/ready.txt?v=32</span>　<small>貼給 AI，再說想畫什麼。</small></p><p><small>熱門搜尋　<a href="directory.html?q=高齡">高齡人口</a>　<a href="topics/climate.html">氣候</a>　<a href="topics/land.html">地質與災害</a></small></p></div>
+<p><button data-copy="entryURL">複製 AI 製圖網址</button><span hidden id="entryURL">https://hch-stack.github.io/GeoTeachAI/ready.txt?v=34</span>　<small>貼給 AI，再說想畫什麼。</small></p><p><small>熱門搜尋　<a href="directory.html?q=高齡">高齡人口</a>　<a href="topics/climate.html">氣候</a>　<a href="topics/land.html">地質與災害</a></small></p></div>
 <figure><a href="@@WORLD@@"><img src="world.svg" alt="世界各經濟體 65 歲以上人口比例，深色較高">2022 世界高齡人口比例　低 <span class="legend"></span> 高　<span style="white-space:nowrap">查看地圖 ↗</span></a><br><small>世界銀行 · Natural Earth　灰色為未配對</small></figure></div>
 <section><div class="row"><h2>從一個問題開始</h2><a href="charts.html">全部可製圖資料 →</a></div>
 <div class="grid">

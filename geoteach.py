@@ -168,7 +168,7 @@ def draw(mode,raw):
   value=f'{v:,.0f}' if mode in ['R3901','C03'] else f'{v:,.2f}'
   svg+=f'<text x="16" y="{y+24}">{html.escape(n)}</text><rect x="195" y="{y}" width="{390*v/pairs[0][1]}" height="32" fill="#107766"/><text x="600" y="{y+24}">{value}</text>'
  svg+=f'<text x="16" y="{h-15}" font-size="16">{src} · GeoTeachAI</text></svg>'
- return json.dumps([svg,note])
+ return json.dumps([svg,note,rows] if mode=="R3901" else [svg,note])
 def graph(kind,raw,mode,meta,shapes):
  label,year,unit,source=meta
  if mode=='custom':

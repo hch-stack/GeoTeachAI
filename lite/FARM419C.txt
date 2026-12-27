@@ -14,6 +14,7 @@ Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.g
 另取界線 county https://hch-stack.github.io/GeoTeachAI/geo/county.json
 內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
 [代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/FARM419C-1.json
 僅數值 https://hch-stack.github.io/GeoTeachAI/api/FARM419C.json
 統計表 https://hch-stack.github.io/GeoTeachAI/samples/FARM419C.csv
 共 21 筆。第一列核對 金門縣 | 09020 | 2.10 | 48780
