@@ -63,3 +63,25 @@ class Ready(unittest.TestCase):
             with self.assertRaises(ValueError):g.plot(g.load_packet('C49',raw),i)
         with patch.object(g,'urlopen',side_effect=OSError):
             with self.assertRaises(ValueError):g.plot(read('api/ready/R3901.json'),1)
+
+    def test_quick(self):
+        from decimal import Decimal
+        quick=read('api/ready.json')['quick']
+        self.assertLess(Path('api/ready.json').stat().st_size,32000)
+        self.assertEqual(len(quick),len({q['card'] for q in quick}))
+        for q in quick:
+            p=read(q['packet'].removeprefix(g.SITE))
+            self.assertEqual(q['source'],p['source'])
+            urls={r['url'] for r in p['routes']}
+            for name,value in q.items():
+                if name.startswith('plot'):
+                    for url in value.values() if isinstance(value,dict) else [value]:
+                        self.assertIn(url,urls)
+            if 'rows' in q:self.assertEqual(q['rows'],p['rows'])
+            if 'count' in q:self.assertEqual(q['count'],p['count'])
+            if 'max_ha' in q:
+                for i,unit in [(2,'ha'),(3,'kg')]:
+                    top=max(Decimal(v[i]) for v in p['rows'])
+                    self.assertEqual(q['max_'+unit],[[v[0],v[i]] for v in p['rows'] if Decimal(v[i])==top])
+                    self.assertEqual(next(r for r in p['routes'] if r['url']==q['plot_'+unit])['meta']['column'],i)
+            if 'subtotals' in q:self.assertEqual(q['subtotals'],read('api/R3901-summary.json')['rows'])
