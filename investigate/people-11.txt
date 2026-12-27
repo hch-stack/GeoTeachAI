@@ -1,0 +1,321 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-Y075】兒童人口占比
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.0014.TO.ZS": "United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y075.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?date=2022&format=json&per_page=400
+【結束 G-Y075】
+【G-Y076】15 至 64 歲人口占比
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.1564.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.1564.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y076.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.1564.TO.ZS
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO.ZS?date=2022&format=json&per_page=400
+【結束 G-Y076】
+【G-Y079】每百名 15 至 64 歲人口對應的幼年人數
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.DPND.YG": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.DPND.YG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y079.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.DPND.YG
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.DPND.YG?date=2022&format=json&per_page=400
+【結束 G-Y079】
+【G-Y082】五歲以下兒童出生登記比例（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.REG.BRTH.ZS": "Household surveys, UN Children's Fund (UNICEF), note: Household surveys such as Demographic and Health Surveys and Multiple Indicator Cluster Surveys. Largely compiled by UNICEF."}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.REG.BRTH.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y082.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SP.REG.BRTH.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SP.REG.BRTH.ZS
+【結束 G-Y082】
+【H3905】哈薩克人口統計
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。僅比較 KAZ 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/KAZ/indicator/SP.POP.TOTL?format=json
+僅比較 KAZ 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。
+https://hch-stack.github.io/GeoTeachAI/review/H3905.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://stat.gov.kz/en/industries/social-statistics/demography/
+【結束 H3905】
+【H3906】薩摩亞人口統計
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。僅比較 WSM 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/WSM/indicator/SP.POP.TOTL?format=json
+僅比較 WSM 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。
+https://hch-stack.github.io/GeoTeachAI/review/H3906.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.sbs.gov.ws/population-and-demography/
+【結束 H3906】
+【M-28】讀人口金字塔
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。核對年齡、出生及死亡指標，可能轉載聯合國估計。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://data.worldbank.org/topic/health
+核對年齡、出生及死亡指標，可能轉載聯合國估計。
+https://hch-stack.github.io/GeoTeachAI/review/M-28.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://population.un.org/wpp/
+【結束 M-28】
+【M-29】人口轉型與自然增加
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。核對年齡、出生及死亡指標，可能轉載聯合國估計。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://data.worldbank.org/topic/health
+核對年齡、出生及死亡指標，可能轉載聯合國估計。
+https://hch-stack.github.io/GeoTeachAI/review/M-29.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://population.un.org/wpp/
+【結束 M-29】
+【M-31】城鄉聚落與生活圈
+來源查證 候選可讀，仍待比對｜Google／WRI Dynamic World · 僅補充背景或方法。用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。
+延伸核對 Google／WRI Dynamic World｜僅補充背景或方法
+https://dynamicworld.app/
+用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。
+https://hch-stack.github.io/GeoTeachAI/review/M-31.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.nlsc.gov.tw/
+【結束 M-31】
+【M-38】國際移民與難民
+來源查證 候選可讀，仍待比對｜境內流離失所監測中心 · 僅補充背景或方法。核對境內流離失所者期末人數與年度新增，不等同跨境難民。
+延伸核對 境內流離失所監測中心｜僅補充背景或方法
+https://www.internal-displacement.org/database/
+核對境內流離失所者期末人數與年度新增，不等同跨境難民。
+https://hch-stack.github.io/GeoTeachAI/review/M-38.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.unhcr.org/refugee-statistics/
+【結束 M-38】
+【M-39】疾病分布與人口分母
+來源查證 候選可讀，仍待比對｜世界衛生組織 · 可能共用資料，待追溯。核對病例定義及人口分母；不保證提供臺灣分區資料。
+延伸核對 世界衛生組織｜可能共用資料，待追溯
+https://data.who.int/
+核對病例定義及人口分母；不保證提供臺灣分區資料。
+https://hch-stack.github.io/GeoTeachAI/review/M-39.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.who.int/data/gho
+【結束 M-39】
+【R3901】巴西人口普查各聯邦單位
+來源查證 口徑不同｜IBGE 2022 常住人口普查加總含聯邦區。WDI 為年中人口估計。兩者時間與方法不同，來源可能共享普查基礎。差值為 WDI 減普查，不能當成人口成長、普查漏計或互相替代。
+核查線索（未必獨立）
+https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2022&format=json
+既有比對 {"country":"BRA","year":2022,"unit":"人","IBGE":203080756,"WDI":210306415,"difference":7225659,"links":["https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D","https://api.worldbank.org/v2/country/BRA/indicator/SP.POP.TOTL?date=2022&format=json"],"version":"2026-12-16","note":"IBGE 2022 常住人口普查加總含聯邦區。WDI 為年中人口估計。兩者時間與方法不同，來源可能共享普查基礎。差值為 WDI 減普查，不能當成人口成長、普查漏計或互相替代。"}
+https://hch-stack.github.io/GeoTeachAI/review/R3901.json
+須連線查原值，本站無逐列資料。
+圖上單位 bar 人
+R3901 巴西人口普查各聯邦單位
+2022｜人
+IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。第二入口 SIDRA 與主入口同源，跳過欄名列，依 D1C 去重，加總 V，州排名排除 53。
+IBGE · 4714 / 93
+僅連線查詢，未收錄原始列。轉載前向 IBGE 核對條款。
+來源 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
+來源 https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/R3901.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py R3901 圖號。無法執行時只給相符的畫圖網址。
+需連線查詢，預期 27 個單位，未取值不得排名。使用 python draw.py R3901 1 或畫圖網址。
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/R3901.json
+畫圖 1 巴西｜2022 普查人口前五州 bar  https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar
+【結束 R3901】
+【R3906】南非年中人口估計
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。僅比較 ZAF 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/ZAF/indicator/SP.POP.TOTL?format=json
+僅比較 ZAF 同年全國人口量級。年中估計與普查有別，可能沿用原調查，不能核對區域、族群等細項。
+https://hch-stack.github.io/GeoTeachAI/review/R3906.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.gov.za/about-sa/south-africas-people
+【結束 R3906】
+【RG01】東亞｜幼年與高齡結構互換
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.0014.TO.ZS": "United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division", "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG01.json
+完整固定表 45 筆
+圖上單位 line 零至十四歲人口占比（%）
+圖上單位 line 65 歲以上人口占比（%）
+圖上單位 scatter %、%
+RG01 東亞｜幼年與高齡結構互換
+中國、日本、韓國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。零至十四歲人口占比：含14歲。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+The World Bank: World Development Indicators: SP.POP.0014.TO.ZS Population ages 0-14 (% of total population) — United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division | SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG01 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG01-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG01.csv
+共 45 筆。第一列核對 中國 | CHN | 2010 | 18.4740498241207 | 8.66147143784386
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG01.json
+畫圖 1 中國｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=CHN&metric=SP.POP.0014.TO.ZS
+畫圖 2 中國｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=CHN&metric=SP.POP.65UP.TO.ZS
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=scatter&country=CHN
+畫圖 4 日本｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=JPN&metric=SP.POP.0014.TO.ZS
+畫圖 5 日本｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=JPN&metric=SP.POP.65UP.TO.ZS
+畫圖 6 日本｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=scatter&country=JPN
+畫圖 7 韓國｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=KOR&metric=SP.POP.0014.TO.ZS
+畫圖 8 韓國｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=KOR&metric=SP.POP.65UP.TO.ZS
+畫圖 9 韓國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=scatter&country=KOR
+經濟體 | 代碼 | 年份 | 零至十四歲人口占比（%） | 65 歲以上人口占比（%）
+中國 | CHN | 2010 | 18.4740498241207 | 8.66147143784386
+中國 | CHN | 2011 | 18.3420127268756 | 8.85916872860311
+中國 | CHN | 2012 | 18.2973601933028 | 9.08920186808881
+中國 | CHN | 2013 | 18.3054006638332 | 9.3562686156071
+中國 | CHN | 2014 | 18.3286355819234 | 9.6661987378912
+中國 | CHN | 2015 | 18.3181445490203 | 10.053420914992
+中國 | CHN | 2016 | 18.3047480302718 | 10.4907994645602
+中國 | CHN | 2017 | 18.3531272310458 | 10.9809606634325
+中國 | CHN | 2018 | 18.3284745596771 | 11.5162092042497
+中國 | CHN | 2019 | 18.1974813802408 | 12.0613659717192
+中國 | CHN | 2020 | 17.9548374596279 | 12.6452376078587
+中國 | CHN | 2021 | 17.5818540220458 | 13.2057410345267
+中國 | CHN | 2022 | 17.1217997582731 | 13.781930345649
+中國 | CHN | 2023 | 16.5896107225921 | 14.3160774690688
+中國 | CHN | 2024 | 16.0078123326803 | 14.665268836569
+日本 | JPN | 2010 | 13.3709285251368 | 23.0980258847984
+日本 | JPN | 2011 | 13.2894965673615 | 23.6527395093536
+日本 | JPN | 2012 | 13.1960930297784 | 24.5126783338024
+日本 | JPN | 2013 | 13.0900836212039 | 25.4120635790966
+日本 | JPN | 2014 | 12.9707262695196 | 26.2261883365166
+日本 | JPN | 2015 | 12.8443762976365 | 26.9230034152781
+日本 | JPN | 2016 | 12.7232492406355 | 27.5120281384821
+日本 | JPN | 2017 | 12.6078326716887 | 27.9778213758677
+日本 | JPN | 2018 | 12.4912219201068 | 28.3452163347643
+日本 | JPN | 2019 | 12.3665590317386 | 28.6287707536412
+日本 | JPN | 2020 | 12.2207528196353 | 28.9181743842737
+日本 | JPN | 2021 | 12.0482644490059 | 29.2169970691602
+日本 | JPN | 2022 | 11.8589361787474 | 29.4026473056942
+日本 | JPN | 2023 | 11.6492906162775 | 29.5618100807812
+日本 | JPN | 2024 | 11.4361015985054 | 29.7807703973917
+韓國 | KOR | 2010 | 16.3887244099558 | 10.9916944218993
+韓國 | KOR | 2011 | 15.7923959857753 | 11.3503836185426
+韓國 | KOR | 2012 | 15.1880390437584 | 11.7033965983522
+韓國 | KOR | 2013 | 14.6611848821691 | 12.0971432569738
+韓國 | KOR | 2014 | 14.1995085365218 | 12.5254091857732
+韓國 | KOR | 2015 | 13.7638350874668 | 12.954685714924
+韓國 | KOR | 2016 | 13.3553842297333 | 13.3631038531662
+韓國 | KOR | 2017 | 13.0157834990204 | 13.8737462057967
+韓國 | KOR | 2018 | 12.7122160201177 | 14.4543760222277
+韓國 | KOR | 2019 | 12.4104062587422 | 15.0634884441589
+韓國 | KOR | 2020 | 12.1146595856263 | 15.822165945989
+韓國 | KOR | 2021 | 11.799988611027 | 16.6596412164908
+韓國 | KOR | 2022 | 11.4142590399463 | 17.4846463366305
+韓國 | KOR | 2023 | 10.970817085997 | 18.3350235838597
+韓國 | KOR | 2024 | 10.568126821068 | 19.2735131316057
+【結束 RG01】
+【RG02】中國｜人口自然增減轉折
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.CBRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT);\nPopulation and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division", "SP.DYN.CDRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT);\nPopulation and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.CBRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.DYN.CDRT.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG02.json
+完整固定表 15 筆
+圖上單位 line 粗出生率（‰）
+圖上單位 line 粗死亡率（‰）
+圖上單位 scatter ‰、‰
+RG02 中國｜人口自然增減轉折
+中國｜2010–2024，共同有值 15 年｜‰、‰
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。粗出生率：SP.DYN.CBRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。粗死亡率：SP.DYN.CDRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。
+The World Bank: World Development Indicators: SP.DYN.CBRT.IN Birth rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division | SP.DYN.CDRT.IN Death rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.CBRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.CDRT.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG02.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG02 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG02-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG02.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG02.csv
+共 15 筆。第一列核對 中國 | CHN | 2010 | 11.9 | 7.11
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG02.json
+畫圖 1 中國｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG02&year=2010-2024&chart=line&country=CHN&metric=SP.DYN.CBRT.IN
+畫圖 2 中國｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG02&year=2010-2024&chart=line&country=CHN&metric=SP.DYN.CDRT.IN
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG02&year=2010-2024&chart=scatter&country=CHN
+經濟體 | 代碼 | 年份 | 粗出生率（‰） | 粗死亡率（‰）
+中國 | CHN | 2010 | 11.9 | 7.11
+中國 | CHN | 2011 | 13.27 | 7.14
+中國 | CHN | 2012 | 14.57 | 7.13
+中國 | CHN | 2013 | 13.03 | 7.13
+中國 | CHN | 2014 | 13.83 | 7.12
+中國 | CHN | 2015 | 11.99 | 7.07
+中國 | CHN | 2016 | 13.57 | 7.04
+中國 | CHN | 2017 | 12.64 | 7.06
+中國 | CHN | 2018 | 10.86 | 7.08
+中國 | CHN | 2019 | 10.41 | 7.09
+中國 | CHN | 2020 | 8.52 | 7.07
+中國 | CHN | 2021 | 7.52 | 7.18
+中國 | CHN | 2022 | 6.77 | 7.37
+中國 | CHN | 2023 | 6.39 | 7.87
+中國 | CHN | 2024 | 6.77 | 7.76
+【結束 RG02】
+【RG03】中國｜都市集中與大城市
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division", "EN.URB.MCTY.TL.ZS": "World Urbanization Prospects 2018, United Nations (UN), uri: https://population.un.org/wup/, publisher: UN Population Division, date published: 2018"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json
+https://api.worldbank.org/v2/indicator/EN.URB.MCTY.TL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG03.json
+完整固定表 15 筆
+圖上單位 line 都市人口占比（%）
+圖上單位 line 百萬以上城市人口占全體人口（%）
+圖上單位 scatter %、%
+RG03 中國｜都市集中與大城市
+中國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。百萬以上城市人口占全體人口：EN.URB.MCTY.TL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C18 重疊，勿重計。
+The World Bank: World Development Indicators: SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division | EN.URB.MCTY.TL.ZS Population in urban agglomerations of more than 1 million (% of total population) — World Urbanization Prospects 2018, United Nations (UN), uri: https://population.un.org/wup/, publisher: UN Population Division, date published: 2018。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+來源 https://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.URB.MCTY.TL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG03.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG03 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG03-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG03.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG03.csv
+共 15 筆。第一列核對 中國 | CHN | 2010 | 49.2340270628041 | 23.2701013302634
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG03.json
+畫圖 1 中國｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG03&year=2010-2024&chart=line&country=CHN&metric=SP.URB.TOTL.IN.ZS
+畫圖 2 中國｜百萬以上城市人口占全體人口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG03&year=2010-2024&chart=line&country=CHN&metric=EN.URB.MCTY.TL.ZS
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG03&year=2010-2024&chart=scatter&country=CHN
+經濟體 | 代碼 | 年份 | 都市人口占比（%） | 百萬以上城市人口占全體人口（%）
+中國 | CHN | 2010 | 49.2340270628041 | 23.2701013302634
+中國 | CHN | 2011 | 51.8300285339355 | 23.8570343522659
+中國 | CHN | 2012 | 53.1003112792969 | 24.356355016652
+中國 | CHN | 2013 | 54.4900016784668 | 24.870916419706
+中國 | CHN | 2014 | 55.7502555847168 | 25.4053428921318
+中國 | CHN | 2015 | 57.3297843933105 | 25.9626321510878
+中國 | CHN | 2016 | 58.8399238586426 | 26.5254622817573
+中國 | CHN | 2017 | 60.2402687072754 | 27.0795983426621
+中國 | CHN | 2018 | 61.5001983642578 | 27.68816041233
+中國 | CHN | 2019 | 62.7099151611328 | 28.3415047469535
+中國 | CHN | 2020 | 63.5234230266258 | 29.0349980865991
+中國 | CHN | 2021 | 64.721076965332 | 29.7699843524314
+中國 | CHN | 2022 | 65.2176361083984 | 30.5230098252695
+中國 | CHN | 2023 | 65.5301448035523 | 31.2803562036138
+中國 | CHN | 2024 | 65.8946980998325 | 32.0103496513423
+【結束 RG03】

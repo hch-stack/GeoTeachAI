@@ -1,0 +1,256 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG06】東北亞｜經濟成長與用電
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.MKTP.KD.ZG": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "EG.USE.ELEC.KH.PC": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json
+https://api.worldbank.org/v2/indicator/EG.USE.ELEC.KH.PC?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG06.json
+完整固定表 45 筆
+圖上單位 line 實質 GDP 年增率（%）
+圖上單位 line 人均用電量（度／人）
+圖上單位 scatter %、度／人
+RG06 東北亞｜經濟成長與用電
+中國、日本、韓國｜2010–2024，共同有值 15 年｜%、度／人
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。實質 GDP 年增率：NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。人均用電量：非家庭電費。
+The World Bank: World Development Indicators: NY.GDP.MKTP.KD.ZG GDP (annual % growth) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | EG.USE.ELEC.KH.PC Electric power consumption (kWh per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+來源 https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG06.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG06 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG06-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG06.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG06.csv
+共 45 筆。第一列核對 中國 | CHN | 2010 | 10.5916903885952 | 2943.58995443689
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG06.json
+畫圖 1 中國｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=NY.GDP.MKTP.KD.ZG
+畫圖 2 中國｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=EG.USE.ELEC.KH.PC
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=CHN
+畫圖 4 日本｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=NY.GDP.MKTP.KD.ZG
+畫圖 5 日本｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=EG.USE.ELEC.KH.PC
+畫圖 6 日本｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=JPN
+畫圖 7 韓國｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=KOR&metric=NY.GDP.MKTP.KD.ZG
+畫圖 8 韓國｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=KOR&metric=EG.USE.ELEC.KH.PC
+畫圖 9 韓國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=KOR
+經濟體 | 代碼 | 年份 | 實質 GDP 年增率（%） | 人均用電量（度／人）
+中國 | CHN | 2010 | 10.5916903885952 | 2943.58995443689
+中國 | CHN | 2011 | 9.46205248312279 | 3295.78486805176
+中國 | CHN | 2012 | 7.85782014795997 | 3466.02027780444
+中國 | CHN | 2013 | 7.77842954759387 | 3757.18508846571
+中國 | CHN | 2014 | 7.46100735777804 | 4006.16826789906
+中國 | CHN | 2015 | 6.98162255571715 | 4017.07781948893
+中國 | CHN | 2016 | 6.77368868675883 | 4237.54530584599
+中國 | CHN | 2017 | 6.89123916631016 | 4571.04242541442
+中國 | CHN | 2018 | 6.75780614239527 | 4842.2067923237
+中國 | CHN | 2019 | 6.06737806330284 | 5082.38565933461
+中國 | CHN | 2020 | 2.33950385202921 | 5261.93891290483
+中國 | CHN | 2021 | 8.57038414986226 | 5847.80226004701
+中國 | CHN | 2022 | 3.13385438389491 | 6112.13553560996
+中國 | CHN | 2023 | 5.41600334493752 | 6585.67033621368
+中國 | CHN | 2024 | 4.95830378787745 | 7037.7366525311
+日本 | JPN | 2010 | 4.13645589222239 | 8774.2796907941
+日本 | JPN | 2011 | -0.20035785332982 | 8322.45977173343
+日本 | JPN | 2012 | 1.64893452981225 | 8271.26280077412
+日本 | JPN | 2013 | 1.99727653399265 | 8290.74502726666
+日本 | JPN | 2014 | 0.905915486065865 | 8113.24994500141
+日本 | JPN | 2015 | 1.79997735783475 | 8007.09448564979
+日本 | JPN | 2016 | 0.704986495111257 | 8066.02348201077
+日本 | JPN | 2017 | 1.62345062245441 | 8190.65620766783
+日本 | JPN | 2018 | 0.834143845965585 | 8057.89718557538
+日本 | JPN | 2019 | -0.308496921143259 | 7852.87405336682
+日本 | JPN | 2020 | -4.28327942675573 | 7687.09260975281
+日本 | JPN | 2021 | 3.56419531474475 | 7960.91914589275
+日本 | JPN | 2022 | 1.33164750653741 | 7800.00068571435
+日本 | JPN | 2023 | 0.720785304749811 | 7671.61660709632
+日本 | JPN | 2024 | -0.240084236041696 | 7781.15033832002
+韓國 | KOR | 2010 | 6.98166138853071 | 9667.73453633878
+韓國 | KOR | 2011 | 3.6880320602952 | 10005.3992421356
+韓國 | KOR | 2012 | 2.54766550568242 | 10316.3449502531
+韓國 | KOR | 2013 | 3.2913959543442 | 10415.9335799816
+韓國 | KOR | 2014 | 3.21468019683108 | 10489.1634343849
+韓國 | KOR | 2015 | 2.92029267301234 | 10508.0771719708
+韓國 | KOR | 2016 | 3.17152748983935 | 10635.2863280762
+韓國 | KOR | 2017 | 3.433191763972 | 11025.8553269173
+韓國 | KOR | 2018 | 3.17611568177327 | 11317.9479220514
+韓國 | KOR | 2019 | 2.31380210595475 | 11173.0703913171
+韓國 | KOR | 2020 | -0.700242317542106 | 10999.5634521247
+韓國 | KOR | 2021 | 4.6965253017234 | 11647.2738920855
+韓國 | KOR | 2022 | 2.90863775204883 | 11874.6757104335
+韓國 | KOR | 2023 | 1.48249535288623 | 11873.755610792
+韓國 | KOR | 2024 | 2.19314603044359 | 12234.588795419
+【結束 RG06】
+【RG100】大洋洲｜出口與進口
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NE.IMP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json
+https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG100.json
+完整固定表 45 筆
+圖上單位 line 商品服務出口占GDP（%）
+圖上單位 line 商品服務進口占GDP（%）
+圖上單位 scatter %、%
+RG100 大洋洲｜出口與進口
+澳洲、紐西蘭、斐濟｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。商品服務進口占GDP：含服務，可能超過100%。排除區域合計和缺值。
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NE.IMP.GNFS.ZS Imports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG100.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG100 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG100-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG100.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG100.csv
+共 45 筆。第一列核對 澳洲 | AUS | 2010 | 19.7115285536661 | 20.8501794073489
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG100.json
+畫圖 1 澳洲｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=AUS&metric=NE.EXP.GNFS.ZS
+畫圖 2 澳洲｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=AUS&metric=NE.IMP.GNFS.ZS
+畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=AUS
+畫圖 4 斐濟｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=FJI&metric=NE.EXP.GNFS.ZS
+畫圖 5 斐濟｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=FJI&metric=NE.IMP.GNFS.ZS
+畫圖 6 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=FJI
+畫圖 7 紐西蘭｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=NZL&metric=NE.EXP.GNFS.ZS
+畫圖 8 紐西蘭｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=NZL&metric=NE.IMP.GNFS.ZS
+畫圖 9 紐西蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=NZL
+經濟體 | 代碼 | 年份 | 商品服務出口占GDP（%） | 商品服務進口占GDP（%）
+澳洲 | AUS | 2010 | 19.7115285536661 | 20.8501794073489
+澳洲 | AUS | 2011 | 21.3288420367403 | 20.4634350281852
+澳洲 | AUS | 2012 | 21.3544137092222 | 21.6828616173045
+澳洲 | AUS | 2013 | 19.8480598138384 | 21.3557570560748
+澳洲 | AUS | 2014 | 20.9532789396907 | 21.4582236562
+澳洲 | AUS | 2015 | 19.8990309290315 | 21.6042049067426
+澳洲 | AUS | 2016 | 19.1216191149773 | 21.7868951924147
+澳洲 | AUS | 2017 | 21.09844472999 | 21.0648529753826
+澳洲 | AUS | 2018 | 21.714644449685 | 21.8964657640749
+澳洲 | AUS | 2019 | 23.9818515497553 | 22.0905383360522
+澳洲 | AUS | 2020 | 23.8159100549851 | 20.6808804814996
+澳洲 | AUS | 2021 | 21.9088416381014 | 18.3663185489268
+澳洲 | AUS | 2022 | 25.3707292084755 | 20.4191424955673
+澳洲 | AUS | 2023 | 26.6249393697395 | 22.6742270778905
+澳洲 | AUS | 2024 | 24.5840984143583 | 22.9668161983135
+紐西蘭 | NZL | 2010 | 30.197296130602 | 27.9074444706067
+紐西蘭 | NZL | 2011 | 30.3648053574192 | 28.8167625693477
+紐西蘭 | NZL | 2012 | 28.8101128701328 | 28.1156333625569
+紐西蘭 | NZL | 2013 | 28.8080124378323 | 27.1983095542824
+紐西蘭 | NZL | 2014 | 27.9659167191753 | 27.1554298092802
+紐西蘭 | NZL | 2015 | 27.9457760345104 | 26.9291745446432
+紐西蘭 | NZL | 2016 | 26.6311815084262 | 25.8484206648863
+紐西蘭 | NZL | 2017 | 27.5921256754851 | 26.6854019544781
+紐西蘭 | NZL | 2018 | 27.9040127582116 | 28.0023790927421
+紐西蘭 | NZL | 2019 | 27.320284070356 | 27.1409623393447
+紐西蘭 | NZL | 2020 | 21.6681005262214 | 22.1581460955954
+紐西蘭 | NZL | 2021 | 22.3336966551166 | 26.0978404190373
+紐西蘭 | NZL | 2022 | 24.0471843984776 | 29.1619589751662
+紐西蘭 | NZL | 2023 | 23.6303100710205 | 26.2351940788292
+紐西蘭 | NZL | 2024 | 24.7052588214056 | 25.9555076213797
+斐濟 | FJI | 2010 | 57.4344020565171 | 63.7935013391539
+斐濟 | FJI | 2011 | 59.2805929796761 | 65.1962418255196
+斐濟 | FJI | 2012 | 61.1111436965945 | 64.1746479885176
+斐濟 | FJI | 2013 | 56.8734283161838 | 69.4749584086648
+斐濟 | FJI | 2014 | 52.3342755939207 | 58.4780304692716
+斐濟 | FJI | 2015 | 48.8367555799083 | 52.3522933763022
+斐濟 | FJI | 2016 | 46.6472413870702 | 50.5272491970504
+斐濟 | FJI | 2017 | 46.015565038712 | 51.0060974871323
+斐濟 | FJI | 2018 | 47.7487957741689 | 55.486624174387
+斐濟 | FJI | 2019 | 50.6482347426052 | 60.0480011726756
+斐濟 | FJI | 2020 | 31.405444629073 | 46.6708290044424
+斐濟 | FJI | 2021 | 34.2102383019597 | 53.0061282257723
+斐濟 | FJI | 2022 | 49.9803569854128 | 69.2333343759229
+斐濟 | FJI | 2023 | 57.387205676896 | 68.6319139053998
+斐濟 | FJI | 2024 | 54.1301742825269 | 64.2297894320202
+【結束 RG100】
+【RG105】大洋洲｜製造與服務
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG105.json
+完整固定表 42 筆
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG105 大洋洲｜製造與服務
+澳洲、紐西蘭、斐濟｜2010–2023，共同有值 14 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG105.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG105 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG105-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG105.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG105.csv
+共 42 筆。第一列核對 澳洲 | AUS | 2010 | 7.85430947824939 | 65.8063560806535
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG105.json
+畫圖 1 澳洲｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=AUS&metric=NV.IND.MANF.ZS
+畫圖 2 澳洲｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=AUS&metric=NV.SRV.TOTL.ZS
+畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=AUS
+畫圖 4 斐濟｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=FJI&metric=NV.IND.MANF.ZS
+畫圖 5 斐濟｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=FJI&metric=NV.SRV.TOTL.ZS
+畫圖 6 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=FJI
+畫圖 7 紐西蘭｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=NZL&metric=NV.IND.MANF.ZS
+畫圖 8 紐西蘭｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=NZL&metric=NV.SRV.TOTL.ZS
+畫圖 9 紐西蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=NZL
+經濟體 | 代碼 | 年份 | 製造業附加價值占 GDP（%） | 服務業附加價值占 GDP（%）
+澳洲 | AUS | 2010 | 7.85430947824939 | 65.8063560806535
+澳洲 | AUS | 2011 | 7.22769526898676 | 64.7237740359659
+澳洲 | AUS | 2012 | 6.88170575625164 | 65.2831621093802
+澳洲 | AUS | 2013 | 6.4532545955181 | 66.3031768018324
+澳洲 | AUS | 2014 | 6.21640150439216 | 65.7347399354461
+澳洲 | AUS | 2015 | 6.12845000565011 | 67.3454541012195
+澳洲 | AUS | 2016 | 5.90132800074675 | 68.3369294784572
+澳洲 | AUS | 2017 | 5.60525002427639 | 67.1016469557402
+澳洲 | AUS | 2018 | 5.54611542019191 | 66.7858708094144
+澳洲 | AUS | 2019 | 5.42710032626427 | 66.189233278956
+澳洲 | AUS | 2020 | 5.46839358747589 | 66.4662085911175
+澳洲 | AUS | 2021 | 5.39665846977748 | 65.9109430137594
+澳洲 | AUS | 2022 | 5.25847504436978 | 63.5138138136857
+澳洲 | AUS | 2023 | 5.2298994960285 | 63.7988666351047
+紐西蘭 | NZL | 2010 | 10.8169492190566 | 64.2365198963975
+紐西蘭 | NZL | 2011 | 10.9338435637342 | 64.2927822094665
+紐西蘭 | NZL | 2012 | 10.5897797219328 | 64.9932755288923
+紐西蘭 | NZL | 2013 | 10.2341542188131 | 64.4276277927142
+紐西蘭 | NZL | 2014 | 11.0659467829682 | 65.5094165565014
+紐西蘭 | NZL | 2015 | 11.2800879984655 | 65.9444372678199
+紐西蘭 | NZL | 2016 | 10.0904318998066 | 65.6347729993554
+紐西蘭 | NZL | 2017 | 10.1999539070643 | 65.0416040341638
+紐西蘭 | NZL | 2018 | 9.95918287314664 | 65.4828937349468
+紐西蘭 | NZL | 2019 | 9.67100645867407 | 65.4023454045715
+紐西蘭 | NZL | 2020 | 9.3832174592414 | 66.12575201627
+紐西蘭 | NZL | 2021 | 8.69296149997073 | 67.1502284467018
+紐西蘭 | NZL | 2022 | 8.91308818638142 | 67.4028015101851
+紐西蘭 | NZL | 2023 | 8.26688384013797 | 68.2335892307508
+斐濟 | FJI | 2010 | 12.3104360554389 | 57.4879987562657
+斐濟 | FJI | 2011 | 11.9246700921386 | 58.1562651146195
+斐濟 | FJI | 2012 | 11.5622714283651 | 57.995596402467
+斐濟 | FJI | 2013 | 11.5664406958165 | 56.8721322624871
+斐濟 | FJI | 2014 | 10.6541141929421 | 55.5436806354039
+斐濟 | FJI | 2015 | 10.4961598730977 | 55.437236334029
+斐濟 | FJI | 2016 | 10.9318101651131 | 54.535348585053
+斐濟 | FJI | 2017 | 10.4461315492785 | 54.4863657605154
+斐濟 | FJI | 2018 | 10.3875801425299 | 53.9248445799443
+斐濟 | FJI | 2019 | 11.322953545241 | 55.445061903903
+斐濟 | FJI | 2020 | 12.2865306834926 | 54.1452879555266
+斐濟 | FJI | 2021 | 12.0508802183367 | 53.5007826780889
+斐濟 | FJI | 2022 | 11.7041447159605 | 55.014598638624
+斐濟 | FJI | 2023 | 11.6760494580066 | 56.3863712943481
+【結束 RG105】

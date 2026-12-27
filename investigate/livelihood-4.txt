@@ -1,0 +1,306 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-WB5114】漁業總產量（公噸）
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.FSH.PROD.MT": "Food and Agriculture Organization., Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.FSH.PROD.MT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5114.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/ER.FSH.PROD.MT
+https://api.worldbank.org/v2/country/all/indicator/ER.FSH.PROD.MT?date=2022&format=json&per_page=400
+【結束 G-WB5114】
+【G-WB5124】中度或重度糧食不安全盛行率（%）
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SN.ITK.MSFI.ZS": "Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SN.ITK.MSFI.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5124.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SN.ITK.MSFI.ZS
+https://api.worldbank.org/v2/country/all/indicator/SN.ITK.MSFI.ZS?date=2022&format=json&per_page=400
+【結束 G-WB5124】
+【G-WD5308】農林漁業每位就業者附加價值（2015年不變美元）
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.EMPL.KD": "World Development Indicators database, World Bank (WB);\nILOSTAT database, International Labour Organization (ILO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.EMPL.KD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5308.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.AGR.EMPL.KD
+https://api.worldbank.org/v2/country/all/indicator/NV.AGR.EMPL.KD?date=2022&format=json&per_page=400
+【結束 G-WD5308】
+【G-Y001】農地占陸地面積比例
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y001.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?date=2022&format=json&per_page=400
+【結束 G-Y001】
+【G-Y002】人均可耕地
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.ARBL.HA.PC": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.HA.PC?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y002.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.ARBL.HA.PC
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.HA.PC?date=2022&format=json&per_page=400
+【結束 G-Y002】
+【G-Y003】可耕地占比
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y003.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2022&format=json&per_page=400
+【結束 G-Y003】
+【G-Y006】灌溉農地占比
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.IRIG.AG.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.IRIG.AG.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y006.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.IRIG.AG.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/AG.LND.IRIG.AG.ZS
+【結束 G-Y006】
+【G-Y012】漁業捕撈產量
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.FSH.CAPT.MT": "Food and Agriculture Organization., Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.FSH.CAPT.MT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y012.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/ER.FSH.CAPT.MT
+https://api.worldbank.org/v2/country/all/indicator/ER.FSH.CAPT.MT?date=2022&format=json&per_page=400
+【結束 G-Y012】
+【G-Y089】農業原料進口占比
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.AGRI.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.AGRI.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y089.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.AGRI.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.AGRI.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-Y089】
+【G-Y098】農業原料出口占比
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.AGRI.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.AGRI.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y098.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.AGRI.ZS.UN?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.AGRI.ZS.UN
+【結束 G-Y098】
+【M-33】農業區位與市場距離
+來源查證 候選可讀，仍待比對｜世界銀行 · 可能共用資料，待追溯。搜尋交通可達性與市場距離，區分道路時間、直線距離及實際成本。
+延伸核對 世界銀行｜可能共用資料，待追溯
+https://datacatalog.worldbank.org/
+搜尋交通可達性與市場距離，區分道路時間、直線距離及實際成本。
+https://hch-stack.github.io/GeoTeachAI/review/M-33.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.fao.org/faostat/en/#data/QCL
+【結束 M-33】
+【RG101】澳洲與紐西蘭｜穀物與耕地
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG101.json
+完整固定表 30 筆
+圖上單位 line 穀物單位面積產量（公斤／公頃）
+圖上單位 line 可耕地占土地面積（%）
+圖上單位 scatter 公斤／公頃、%
+RG101 澳洲與紐西蘭｜穀物與耕地
+澳洲、紐西蘭｜2010–2024，共同有值 15 年｜公斤／公頃、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。
+The World Bank: World Development Indicators: AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.ARBL.ZS Arable land (% of land area) — FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG101.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG101 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG101-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG101.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG101.csv
+共 30 筆。第一列核對 澳洲 | AUS | 2010 | 2060.1 | 3.331261471174
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG101.json
+畫圖 1 澳洲｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=AUS&metric=AG.YLD.CREL.KG
+畫圖 2 澳洲｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=AUS&metric=AG.LND.ARBL.ZS
+畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=scatter&country=AUS
+畫圖 4 紐西蘭｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=NZL&metric=AG.YLD.CREL.KG
+畫圖 5 紐西蘭｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=NZL&metric=AG.LND.ARBL.ZS
+畫圖 6 紐西蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=scatter&country=NZL
+經濟體 | 代碼 | 年份 | 穀物單位面積產量（公斤／公頃） | 可耕地占土地面積（%）
+澳洲 | AUS | 2010 | 2060.1 | 3.331261471174
+澳洲 | AUS | 2011 | 2207.6 | 4.12570454160863
+澳洲 | AUS | 2012 | 1921.8 | 4.11821980396496
+澳洲 | AUS | 2013 | 2194.3 | 4.06399125261966
+澳洲 | AUS | 2014 | 1999.1 | 4.16025148718483
+澳洲 | AUS | 2015 | 2098.0 | 4.04705622014241
+澳洲 | AUS | 2016 | 2670.4 | 3.90755614259973
+澳洲 | AUS | 2017 | 2043.5 | 3.99790952181612
+澳洲 | AUS | 2018 | 1818.2 | 4.02677060122049
+澳洲 | AUS | 2019 | 1665.8 | 3.97463865148557
+澳洲 | AUS | 2020 | 2515.9 | 3.98386899670048
+澳洲 | AUS | 2021 | 2817.0 | 4.0646020161154
+澳洲 | AUS | 2022 | 3277.8 | 4.0646020161154
+澳洲 | AUS | 2023 | 2690.9 | 4.0646020161154
+澳洲 | AUS | 2024 | 2689.7 | 4.06657555837861
+紐西蘭 | NZL | 2010 | 7387.1 | 1.89510462952414
+紐西蘭 | NZL | 2011 | 6953.2 | 1.78876609319813
+紐西蘭 | NZL | 2012 | 8012.0 | 1.93308267821199
+紐西蘭 | NZL | 2013 | 8105.6 | 2.07739926322586
+紐西蘭 | NZL | 2014 | 8033.9 | 2.24070487258365
+紐西蘭 | NZL | 2015 | 8026.6 | 1.81535072727963
+紐西蘭 | NZL | 2016 | 8383.8 | 2.05461243401314
+紐西蘭 | NZL | 2017 | 8464.4 | 1.86472219057385
+紐西蘭 | NZL | 2018 | 8064.3 | 1.96916182446546
+紐西蘭 | NZL | 2019 | 8192.2 | 2.07360145835707
+紐西蘭 | NZL | 2020 | 9039.3 | 2.00144316585014
+紐西蘭 | NZL | 2021 | 8809.4 | 2.33944779917208
+紐西蘭 | NZL | 2022 | 8381.7 | 2.02422999506285
+紐西蘭 | NZL | 2023 | 8488.8 | 1.97485853176864
+紐西蘭 | NZL | 2024 | 9101.9 | 1.98245414150621
+【結束 RG101】
+【RG104】澳洲與紐西蘭｜發電與能源消費
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.FEC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25", "EG.ELC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.FEC.RNEW.ZS?format=json
+https://api.worldbank.org/v2/indicator/EG.ELC.RNEW.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG104.json
+完整固定表 24 筆
+圖上單位 line 再生能源占最終能源消費（%）
+圖上單位 line 再生能源發電占總發電（%）
+圖上單位 scatter %、%
+RG104 澳洲與紐西蘭｜發電與能源消費
+澳洲、紐西蘭｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+The World Bank: World Development Indicators: EG.FEC.RNEW.ZS Renewable energy consumption (% of total final energy consumption) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG104.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG104 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG104-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG104.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG104.csv
+共 24 筆。第一列核對 澳洲 | AUS | 2010 | 8.2 | 8.61549665361888
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG104.json
+畫圖 1 澳洲｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=AUS&metric=EG.FEC.RNEW.ZS
+畫圖 2 澳洲｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=AUS&metric=EG.ELC.RNEW.ZS
+畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=scatter&country=AUS
+畫圖 4 紐西蘭｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=NZL&metric=EG.FEC.RNEW.ZS
+畫圖 5 紐西蘭｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=NZL&metric=EG.ELC.RNEW.ZS
+畫圖 6 紐西蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=scatter&country=NZL
+經濟體 | 代碼 | 年份 | 再生能源占最終能源消費（%） | 再生能源發電占總發電（%）
+澳洲 | AUS | 2010 | 8.2 | 8.61549665361888
+澳洲 | AUS | 2011 | 8.3 | 10.3928534854226
+澳洲 | AUS | 2012 | 8.3 | 10.5266932270916
+澳洲 | AUS | 2013 | 9.2 | 13.1701197247173
+澳洲 | AUS | 2014 | 9.3 | 14.6168601716305
+澳洲 | AUS | 2015 | 9.4 | 13.3253353778438
+澳洲 | AUS | 2016 | 9.6 | 14.5835767304562
+澳洲 | AUS | 2017 | 9.9 | 15.6784702494681
+澳洲 | AUS | 2018 | 9.8 | 17.0970979406717
+澳洲 | AUS | 2019 | 10.3 | 19.7037412982055
+澳洲 | AUS | 2020 | 11.2 | 22.6002911252065
+澳洲 | AUS | 2021 | 12.3 | 26.6608674695166
+紐西蘭 | NZL | 2010 | 29.4 | 73.3965954042402
+紐西蘭 | NZL | 2011 | 30.3 | 76.3174404015056
+紐西蘭 | NZL | 2012 | 28.8 | 72.204544435979
+紐西蘭 | NZL | 2013 | 28.3 | 74.6444145110842
+紐西蘭 | NZL | 2014 | 29.0 | 79.4223170897861
+紐西蘭 | NZL | 2015 | 29.3 | 80.3660826032541
+紐西蘭 | NZL | 2016 | 30.1 | 84.5298990539134
+紐西蘭 | NZL | 2017 | 28.4 | 81.5165770609319
+紐西蘭 | NZL | 2018 | 28.9 | 83.5504704015732
+紐西蘭 | NZL | 2019 | 28.0 | 81.8980007077141
+紐西蘭 | NZL | 2020 | 28.7 | 80.3112177403081
+紐西蘭 | NZL | 2021 | 28.9 | 81.4752517437036
+【結束 RG104】
+【RG14】澳紐｜農業面積與產值結構
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG14.json
+完整固定表 28 筆
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 line 農林漁業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG14 澳紐｜農業面積與產值結構
+澳洲、紐西蘭｜2010–2023，共同有值 14 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。
+The World Bank: World Development Indicators: AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG14.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG14 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG14-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG14.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG14.csv
+共 28 筆。第一列核對 澳洲 | AUS | 2010 | 48.9920987204353 | 2.20937039889417
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG14.json
+畫圖 1 澳洲｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG14&year=2010-2023&chart=line&country=AUS&metric=AG.LND.AGRI.ZS
+畫圖 2 澳洲｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG14&year=2010-2023&chart=line&country=AUS&metric=NV.AGR.TOTL.ZS
+畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG14&year=2010-2023&chart=scatter&country=AUS
+畫圖 4 紐西蘭｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG14&year=2010-2023&chart=line&country=NZL&metric=AG.LND.AGRI.ZS
+畫圖 5 紐西蘭｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG14&year=2010-2023&chart=line&country=NZL&metric=NV.AGR.TOTL.ZS
+畫圖 6 紐西蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG14&year=2010-2023&chart=scatter&country=NZL
+經濟體 | 代碼 | 年份 | 農業用地占土地面積（%） | 農林漁業附加價值占 GDP（%）
+澳洲 | AUS | 2010 | 48.9920987204353 | 2.20937039889417
+澳洲 | AUS | 2011 | 51.5628132199992 | 2.295710072869
+澳洲 | AUS | 2012 | 50.3854314463116 | 2.2603814182484
+澳洲 | AUS | 2013 | 48.3937102169923 | 2.27955545726262
+澳洲 | AUS | 2014 | 48.7383986566523 | 2.21488244372359
+澳洲 | AUS | 2015 | 45.3144240657095 | 2.36040399844851
+澳洲 | AUS | 2016 | 44.5399257932247 | 2.39338117821921
+澳洲 | AUS | 2017 | 48.3406179391109 | 2.70235785888979
+澳洲 | AUS | 2018 | 46.6580950127535 | 2.4528379092864
+澳洲 | AUS | 2019 | 47.1237724290889 | 2.11087887438825
+澳洲 | AUS | 2020 | 46.2524798427461 | 1.99656043155679
+澳洲 | AUS | 2021 | 47.2592374954823 | 2.28522221380783
+澳洲 | AUS | 2022 | 47.2592374954823 | 2.65480799539006
+澳洲 | AUS | 2023 | 47.2592374954823 | 2.54931616034028
+紐西蘭 | NZL | 2010 | 43.3253579431089 | 6.57130523506789
+紐西蘭 | NZL | 2011 | 43.1848391629638 | 6.2779911553811
+紐西蘭 | NZL | 2012 | 42.571113896168 | 5.50809920086661
+紐西蘭 | NZL | 2013 | 42.1784208727356 | 7.03235726127178
+紐西蘭 | NZL | 2014 | 42.2163989214234 | 4.77478924457513
+紐西蘭 | NZL | 2015 | 40.6820857544339 | 4.4696017756274
+紐西蘭 | NZL | 2016 | 40.3099008772929 | 5.54820885901096
+紐西蘭 | NZL | 2017 | 40.4238350233565 | 5.91537474588689
+紐西蘭 | NZL | 2018 | 39.8693555125138 | 5.66864597596724
+紐西蘭 | NZL | 2019 | 39.2882913675895 | 5.68759062703863
+紐西蘭 | NZL | 2020 | 38.5629106376514 | 5.69753974020289
+紐西蘭 | NZL | 2021 | 38.6426645398959 | 5.77486500876711
+紐西蘭 | NZL | 2022 | 37.0172040560556 | 4.57625698536786
+紐西蘭 | NZL | 2023 | 36.8804830807793 | 4.00852725247614
+【結束 RG14】

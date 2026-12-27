@@ -1,0 +1,356 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-CR5383】高粱的收穫面積與單位面積產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-CR5383.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-CR5383】
+【G-QC51156】甘蔗總產量與每公頃產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-QC51156.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-QC51156】
+【G-QC51236】大豆總產量與每公頃產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-QC51236.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-QC51236】
+【G-QC5127】稻米總產量與每公頃產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-QC5127.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-QC5127】
+【G-QC5156】玉米總產量與每公頃產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-QC5156.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-QC5156】
+【G-QC51656】咖啡生豆總產量與每公頃產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-QC51656.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-QC51656】
+【G-QC51661】可可豆總產量與每公頃產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-QC51661.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-QC51661】
+【G-Y004】穀物收穫面積
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.CREL.HA": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.CREL.HA?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y004.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.CREL.HA
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2022&format=json&per_page=400
+【結束 G-Y004】
+【G-Y007】穀物總產量
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.PRD.CREL.MT": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.PRD.CREL.MT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y007.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.PRD.CREL.MT
+https://api.worldbank.org/v2/country/all/indicator/AG.PRD.CREL.MT?date=2022&format=json&per_page=400
+【結束 G-Y007】
+【RG09】中南半島｜穀物單產和肥料
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.CON.FERT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://api.worldbank.org/v2/indicator/AG.CON.FERT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG09.json
+完整固定表 45 筆
+圖上單位 line 穀物單位面積產量（公斤／公頃）
+圖上單位 line 肥料施用強度（公斤／公頃可耕地）
+圖上單位 scatter 公斤／公頃、公斤／公頃可耕地
+RG09 中南半島｜穀物單產和肥料
+泰國、越南、柬埔寨｜2010–2024，共同有值 15 年｜公斤／公頃、公斤／公頃可耕地
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。肥料施用強度：分母是可耕地，非總土地，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.CON.FERT.ZS Fertilizer consumption (kilograms per hectare of arable land) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+來源 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG09.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG09 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG09-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG09.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG09.csv
+共 45 筆。第一列核對 泰國 | THA | 2010 | 2996.8 | 145.404740433384
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG09.json
+畫圖 1 柬埔寨｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=KHM&metric=AG.YLD.CREL.KG
+畫圖 2 柬埔寨｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=KHM&metric=AG.CON.FERT.ZS
+畫圖 3 柬埔寨｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=KHM
+畫圖 4 泰國｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=THA&metric=AG.YLD.CREL.KG
+畫圖 5 泰國｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=THA&metric=AG.CON.FERT.ZS
+畫圖 6 泰國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=THA
+畫圖 7 越南｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=VNM&metric=AG.YLD.CREL.KG
+畫圖 8 越南｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=VNM&metric=AG.CON.FERT.ZS
+畫圖 9 越南｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=VNM
+經濟體 | 代碼 | 年份 | 穀物單位面積產量（公斤／公頃） | 肥料施用強度（公斤／公頃可耕地）
+泰國 | THA | 2010 | 2996.8 | 145.404740433384
+泰國 | THA | 2011 | 3182.5 | 149.195166594603
+泰國 | THA | 2012 | 3280.0 | 146.91233286217
+泰國 | THA | 2013 | 3254.9 | 162.203701066462
+泰國 | THA | 2014 | 3146.0 | 156.825176878138
+泰國 | THA | 2015 | 3014.6 | 135.25212267623
+泰國 | THA | 2016 | 2983.6 | 146.941221732896
+泰國 | THA | 2017 | 3128.5 | 166.988055157209
+泰國 | THA | 2018 | 3170.8 | 138.49610951551
+泰國 | THA | 2019 | 3092.2 | 113.527218493661
+泰國 | THA | 2020 | 2994.9 | 136.504751866773
+泰國 | THA | 2021 | 3039.7 | 147.521712750389
+泰國 | THA | 2022 | 3087.2 | 229.434977578475
+泰國 | THA | 2023 | 3087.6 | 289.275757126476
+泰國 | THA | 2024 | 3084.8 | 171.40298598559
+越南 | VNM | 2010 | 5177.5 | 365.25320781682
+越南 | VNM | 2011 | 5381.2 | 353.756524170498
+越南 | VNM | 2012 | 5462.0 | 371.137425210504
+越南 | VNM | 2013 | 5425.5 | 483.857507629071
+越南 | VNM | 2014 | 5577.8 | 436.848272096107
+越南 | VNM | 2015 | 5601.2 | 432.27337636374
+越南 | VNM | 2016 | 5441.0 | 424.697199199771
+越南 | VNM | 2017 | 5434.4 | 457.985919322296
+越南 | VNM | 2018 | 5685.4 | 417.43588268293
+越南 | VNM | 2019 | 5715.8 | 432.696049528302
+越南 | VNM | 2020 | 5797.3 | 456.874318550169
+越南 | VNM | 2021 | 5947.1 | 460.037566536342
+越南 | VNM | 2022 | 5903.9 | 418.424255886273
+越南 | VNM | 2023 | 5995.3 | 419.94908211067
+越南 | VNM | 2024 | 6037.8 | 420.429131096473
+柬埔寨 | KHM | 2010 | 3015.7 | 15.6267342582711
+柬埔寨 | KHM | 2011 | 3021.5 | 20.0875203190988
+柬埔寨 | KHM | 2012 | 3177.8 | 26.884229707946
+柬埔寨 | KHM | 2013 | 3213.4 | 24.2300598641979
+柬埔寨 | KHM | 2014 | 3095.7 | 26.9358978291768
+柬埔寨 | KHM | 2015 | 3088.8 | 29.6669144490985
+柬埔寨 | KHM | 2016 | 3266.5 | 21.2943611540573
+柬埔寨 | KHM | 2017 | 3438.6 | 39.7750135586697
+柬埔寨 | KHM | 2018 | 3507.8 | 42.1920275473346
+柬埔寨 | KHM | 2019 | 3415.2 | 42.7627172071398
+柬埔寨 | KHM | 2020 | 3441.6 | 44.2410136930708
+柬埔寨 | KHM | 2021 | 3565.6 | 49.5832665880286
+柬埔寨 | KHM | 2022 | 3678.3 | 32.9306771129136
+柬埔寨 | KHM | 2023 | 3755.4 | 51.0900115044634
+柬埔寨 | KHM | 2024 | 3778.0 | 78.3514637852112
+【結束 RG09】
+【RG68】中美洲｜用電可近性與上網
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023", "IT.NET.USER.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG68.json
+完整固定表 45 筆
+圖上單位 line 可使用電力人口比例（%）
+圖上單位 line 使用網際網路人口占比（%）
+圖上單位 scatter %、%
+RG68 中美洲｜用電可近性與上網
+尼加拉瓜、哥斯大黎加、巴拿馬｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG68.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG68 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG68-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG68.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG68.csv
+共 45 筆。第一列核對 尼加拉瓜 | NIC | 2010 | 80.1 | 10.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG68.json
+畫圖 1 哥斯大黎加｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=CRI&metric=EG.ELC.ACCS.ZS
+畫圖 2 哥斯大黎加｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=CRI&metric=IT.NET.USER.ZS
+畫圖 3 哥斯大黎加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=scatter&country=CRI
+畫圖 4 尼加拉瓜｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=NIC&metric=EG.ELC.ACCS.ZS
+畫圖 5 尼加拉瓜｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=NIC&metric=IT.NET.USER.ZS
+畫圖 6 尼加拉瓜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=scatter&country=NIC
+畫圖 7 巴拿馬｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=PAN&metric=EG.ELC.ACCS.ZS
+畫圖 8 巴拿馬｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=line&country=PAN&metric=IT.NET.USER.ZS
+畫圖 9 巴拿馬｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG68&year=2010-2024&chart=scatter&country=PAN
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 使用網際網路人口占比（%）
+尼加拉瓜 | NIC | 2010 | 80.1 | 10.0
+尼加拉瓜 | NIC | 2011 | 81.2 | 10.6
+尼加拉瓜 | NIC | 2012 | 81.3 | 13.5
+尼加拉瓜 | NIC | 2013 | 81.9 | 15.5
+尼加拉瓜 | NIC | 2014 | 81.9 | 17.60000038
+尼加拉瓜 | NIC | 2015 | 83.2 | 19.70429993
+尼加拉瓜 | NIC | 2016 | 83.9 | 24.57180023
+尼加拉瓜 | NIC | 2017 | 84.6 | 30.39999962
+尼加拉瓜 | NIC | 2018 | 85.2 | 33.9129982
+尼加拉瓜 | NIC | 2019 | 85.7 | 39.01079941
+尼加拉瓜 | NIC | 2020 | 86.0 | 44.87490082
+尼加拉瓜 | NIC | 2021 | 86.3 | 51.62039948
+尼加拉瓜 | NIC | 2022 | 86.5 | 59.38000107
+尼加拉瓜 | NIC | 2023 | 88.3 | 60.30120087
+尼加拉瓜 | NIC | 2024 | 88.7 | 61.39550018
+哥斯大黎加 | CRI | 2010 | 99.0 | 36.5
+哥斯大黎加 | CRI | 2011 | 99.2 | 39.2121959962
+哥斯大黎加 | CRI | 2012 | 99.5 | 47.5
+哥斯大黎加 | CRI | 2013 | 99.6 | 45.96
+哥斯大黎加 | CRI | 2014 | 99.4 | 53.0
+哥斯大黎加 | CRI | 2015 | 99.4 | 59.7629501372
+哥斯大黎加 | CRI | 2016 | 99.5 | 65.8804491943
+哥斯大黎加 | CRI | 2017 | 99.6 | 71.5816646195
+哥斯大黎加 | CRI | 2018 | 99.7 | 73.479728437
+哥斯大黎加 | CRI | 2019 | 99.7 | 81.2025964435
+哥斯大黎加 | CRI | 2020 | 99.9 | 80.53018608
+哥斯大黎加 | CRI | 2021 | 100.0 | 82.74901607
+哥斯大黎加 | CRI | 2022 | 100.0 | 82.59801121
+哥斯大黎加 | CRI | 2023 | 100.0 | 85.39514799
+哥斯大黎加 | CRI | 2024 | 99.8 | 87.85528605
+巴拿馬 | PAN | 2010 | 86.8 | 40.1
+巴拿馬 | PAN | 2011 | 88.6 | 42.7
+巴拿馬 | PAN | 2012 | 89.3 | 40.301895221
+巴拿馬 | PAN | 2013 | 89.1 | 44.03
+巴拿馬 | PAN | 2014 | 90.8 | 44.9238152578
+巴拿馬 | PAN | 2015 | 91.6 | 51.2054249949
+巴拿馬 | PAN | 2016 | 92.4 | 54.0
+巴拿馬 | PAN | 2017 | 93.7 | 59.9506309039
+巴拿馬 | PAN | 2018 | 93.8 | 61.8055313202
+巴拿馬 | PAN | 2019 | 93.9 | 63.6284147731
+巴拿馬 | PAN | 2020 | 95.3 | 64.82430267
+巴拿馬 | PAN | 2021 | 95.3 | 66.04270172
+巴拿馬 | PAN | 2022 | 95.0 | 67.2838974
+巴拿馬 | PAN | 2023 | 97.0 | 68.54851592
+巴拿馬 | PAN | 2024 | 96.0 | 72.77149963
+【結束 RG68】
+【RG92】中亞｜穀物單產與施肥
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.CON.FERT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://api.worldbank.org/v2/indicator/AG.CON.FERT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG92.json
+完整固定表 45 筆
+圖上單位 line 穀物單位面積產量（公斤／公頃）
+圖上單位 line 肥料施用強度（公斤／公頃可耕地）
+圖上單位 scatter 公斤／公頃、公斤／公頃可耕地
+RG92 中亞｜穀物單產與施肥
+哈薩克、吉爾吉斯、烏茲別克｜2010–2024，共同有值 15 年｜公斤／公頃、公斤／公頃可耕地
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。肥料施用強度：分母是可耕地，非總土地，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.CON.FERT.ZS Fertilizer consumption (kilograms per hectare of arable land) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+來源 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG92.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG92 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG92-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG92.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG92.csv
+共 45 筆。第一列核對 哈薩克 | KAZ | 2010 | 804.1 | 2.04603295239822
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG92.json
+畫圖 1 哈薩克｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.YLD.CREL.KG
+畫圖 2 哈薩克｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.CON.FERT.ZS
+畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=KAZ
+畫圖 4 吉爾吉斯｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KGZ&metric=AG.YLD.CREL.KG
+畫圖 5 吉爾吉斯｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KGZ&metric=AG.CON.FERT.ZS
+畫圖 6 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=KGZ
+畫圖 7 烏茲別克｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=UZB&metric=AG.YLD.CREL.KG
+畫圖 8 烏茲別克｜肥料施用強度（公斤／公頃可耕地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=UZB&metric=AG.CON.FERT.ZS
+畫圖 9 烏茲別克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=UZB
+經濟體 | 代碼 | 年份 | 穀物單位面積產量（公斤／公頃） | 肥料施用強度（公斤／公頃可耕地）
+哈薩克 | KAZ | 2010 | 804.1 | 2.04603295239822
+哈薩克 | KAZ | 2011 | 1688.6 | 2.99555183923566
+哈薩克 | KAZ | 2012 | 865.1 | 4.42025057530044
+哈薩克 | KAZ | 2013 | 1164.9 | 2.88858195525044
+哈薩克 | KAZ | 2014 | 1172.7 | 3.95298242542028
+哈薩克 | KAZ | 2015 | 1275.6 | 4.29612044949955
+哈薩克 | KAZ | 2016 | 1347.8 | 3.84113379449975
+哈薩克 | KAZ | 2017 | 1355.0 | 5.33628268138372
+哈薩克 | KAZ | 2018 | 1359.6 | 4.05533152607626
+哈薩克 | KAZ | 2019 | 1147.6 | 2.87198750770715
+哈薩克 | KAZ | 2020 | 1282.5 | 5.48713063867203
+哈薩克 | KAZ | 2021 | 1038.3 | 4.36838863092912
+哈薩克 | KAZ | 2022 | 1371.8 | 3.79255484186136
+哈薩克 | KAZ | 2023 | 1028.4 | 3.78197924675854
+哈薩克 | KAZ | 2024 | 1529.5 | 3.76839589438015
+吉爾吉斯 | KGZ | 2010 | 2610.5 | 22.6594577652406
+吉爾吉斯 | KGZ | 2011 | 2603.1 | 19.168430127753
+吉爾吉斯 | KGZ | 2012 | 2367.1 | 24.3161522794924
+吉爾吉斯 | KGZ | 2013 | 2904.0 | 27.4302025494643
+吉爾吉斯 | KGZ | 2014 | 2276.3 | 32.0006247071685
+吉爾吉斯 | KGZ | 2015 | 2999.0 | 10.402936123692
+吉爾吉斯 | KGZ | 2016 | 3104.2 | 12.6921882279857
+吉爾吉斯 | KGZ | 2017 | 3093.4 | 7.68830563752135
+吉爾吉斯 | KGZ | 2018 | 3162.2 | 21.2298136645963
+吉爾吉斯 | KGZ | 2019 | 3234.0 | 22.6689451607892
+吉爾吉斯 | KGZ | 2020 | 3260.5 | 22.6456423799907
+吉爾吉斯 | KGZ | 2021 | 2335.0 | 26.1006680130496
+吉爾吉斯 | KGZ | 2022 | 3249.7 | 25.6548389479044
+吉爾吉斯 | KGZ | 2023 | 2798.8 | 25.6326213592233
+吉爾吉斯 | KGZ | 2024 | 3489.4 | 25.6326213592233
+烏茲別克 | UZB | 2010 | 4434.2 | 205.389261744966
+烏茲別克 | UZB | 2011 | 4414.5 | 213.023711589644
+烏茲別克 | UZB | 2012 | 4597.9 | 211.386174890083
+烏茲別克 | UZB | 2013 | 4746.4 | 232.749198520345
+烏茲別克 | UZB | 2014 | 4806.6 | 244.66196834817
+烏茲別克 | UZB | 2015 | 4835.2 | 248.692155407077
+烏茲別克 | UZB | 2016 | 4827.0 | 253.734294847967
+烏茲別克 | UZB | 2017 | 4298.2 | 254.295151996821
+烏茲別克 | UZB | 2018 | 4103.9 | 217.958107368526
+烏茲別克 | UZB | 2019 | 4554.0 | 272.468327755051
+烏茲別克 | UZB | 2020 | 4514.6 | 268.25602783992
+烏茲別克 | UZB | 2021 | 4780.4 | 319.166106421653
+烏茲別克 | UZB | 2022 | 5011.7 | 262.71565098672
+烏茲別克 | UZB | 2023 | 5347.7 | 299.783569123852
+烏茲別克 | UZB | 2024 | 5496.2 | 267.198210887884
+【結束 RG92】

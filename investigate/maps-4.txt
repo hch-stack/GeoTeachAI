@@ -1,0 +1,334 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【PH19】非洲河段與赤道相交
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH19.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH19 非洲河段與赤道相交
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH19.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH19 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH19-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH19.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH19.csv
+共 3 筆。第一列核對 尼日河 | Niger | 297 | -10.816 | 6.776 | 4.291 | 17.057
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH19.json
+畫圖 1 非洲河段與赤道相交 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH19&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+尼日河 | Niger | 297 | -10.816 | 6.776 | 4.291 | 17.057
+剛果河 | Congo | 157 | 13.068 | 27.049 | -8.272 | 2.178
+贊比西河 | Zambezi | 448 | 22.544 | 36.498 | -18.842 | -11.101
+【結束 PH19】
+【PH20】西伯利亞河段與高緯地帶
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH20.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH20 西伯利亞河段與高緯地帶
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH20.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH20 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH20-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH20.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH20.csv
+共 3 筆。第一列核對 勒拿河 | Lena | 256 | 105.07 | 130.051 | 53.845 | 72.294
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH20.json
+畫圖 1 西伯利亞河段與高緯地帶 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH20&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+勒拿河 | Lena | 256 | 105.07 | 130.051 | 53.845 | 72.294
+葉尼塞河 | Yenisey | 444 | 83.11 | 92.998 | 58.1 | 70.11
+鄂畢河節選 | Ob | 305 | 65.14 | 69.013 | 61.089 | 66.814
+【結束 PH20】
+【PH21】黃河的分段資料
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH21.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH21 黃河的分段資料
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH21.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH21 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH21-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH21.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH21.csv
+共 2 筆。第一列核對 黃河段甲 | Huang | 212 | 96.164 | 114.831 | 33.356 | 40.875
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH21.json
+畫圖 1 黃河的分段資料 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH21&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+黃河段甲 | Huang | 212 | 96.164 | 114.831 | 33.356 | 40.875
+黃河段乙 | Huang | 213 | 114.838 | 119.036 | 35.02 | 37.824
+【結束 PH21】
+【PH22】南亞河段與北回歸線
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH22.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH22 南亞河段與北回歸線
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH22.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH22 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH22-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH22.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH22.csv
+共 3 筆。第一列核對 恆河 | Ganges | 194 | 78.022 | 90.435 | 21.721 | 30.888
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH22.json
+畫圖 1 南亞河段與北回歸線 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH22&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+恆河 | Ganges | 194 | 78.022 | 90.435 | 21.721 | 30.888
+布拉馬普特拉河 | Brahmaputra | 134 | 89.613 | 95.444 | 23.459 | 28.003
+印度河 | Indus | 219 | 67.454 | 79.735 | 23.848 | 35.836
+【結束 PH22】
+【PH23】西亞兩河的方位
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH23.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH23 西亞兩河的方位
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH23.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH23 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH23-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH23.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH23.csv
+共 2 筆。第一列核對 底格里斯河 | Tigris | 398 | 42.377 | 47.441 | 30.999 | 37.062
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH23.json
+畫圖 1 西亞兩河的方位 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH23&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+底格里斯河 | Tigris | 398 | 42.377 | 47.441 | 30.999 | 37.062
+幼發拉底河 | Euphrates | 187 | 40.993 | 47.468 | 30.902 | 34.509
+【結束 PH23】
+【PH24】美洲河段的東西與南北趨勢
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH24.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH24 美洲河段的東西與南北趨勢
+圖資 5.0.0，比例尺 1:50,000,000｜度
+一筆圖形可含多段，選定圖層線段，不代表全河、源頭或河口，不能從外框推論河長、水量及流向。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_rivers_lake_centerlines.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH24.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH24 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH24-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH24.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH24.csv
+共 2 筆。第一列核對 亞馬遜河 | Amazonas | 111 | -73.489 | -52.664 | -4.445 | -1.552
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH24.json
+畫圖 1 美洲河段的東西與南北趨勢 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH24&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+亞馬遜河 | Amazonas | 111 | -73.489 | -52.664 | -4.445 | -1.552
+密西西比河 | Mississippi | 281 | -95.026 | -89.016 | 28.981 | 47.482
+【結束 PH24】
+【PH25】南北美洲山系的方向
+來源查證 候選可讀，仍待比對｜NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+延伸核對 NOAA-NCEI｜僅補充背景或方法
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+https://hch-stack.github.io/GeoTeachAI/review/PH25.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH25 南北美洲山系的方向
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH25.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH25 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH25-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH25.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH25.csv
+共 3 筆。第一列核對 安地斯山脈 | ANDES | 22 | -80.601 | -63.086 | -55.293 | 11.414
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH25.json
+畫圖 1 南北美洲山系的方向 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH25&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+安地斯山脈 | ANDES | 22 | -80.601 | -63.086 | -55.293 | 11.414
+洛磯山脈 | ROCKY MOUNTAINS | 23 | -127.194 | -104.123 | 35.27 | 59.711
+阿帕拉契山脈 | APPALACHIAN MTS. | 86 | -88.541 | -64.209 | 32.606 | 49.251
+【結束 PH25】
+【PH26】亞洲高原的南北排列
+來源查證 候選可讀，仍待比對｜NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+延伸核對 NOAA-NCEI｜僅補充背景或方法
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+https://hch-stack.github.io/GeoTeachAI/review/PH26.json
+完整固定表 4 筆
+圖上單位 coordinates 經度、緯度（度）
+PH26 亞洲高原的南北排列
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH26.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH26 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH26-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH26.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH26.csv
+共 4 筆。第一列核對 德干高原 | DECCAN PLATEAU | 104 | 74.197 | 81.264 | 12.463 | 20.113
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH26.json
+畫圖 1 亞洲高原的南北排列 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH26&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+德干高原 | DECCAN PLATEAU | 104 | 74.197 | 81.264 | 12.463 | 20.113
+青藏高原 | PLATEAU OF TIBET | 38 | 73.037 | 104.112 | 26.86 | 40.141
+蒙古高原 | MONGOLIAN PLATEAU | 103 | 97.322 | 115.184 | 41.849 | 50.661
+中西伯利亞高原 | CENTRAL SIBERIAN PLATEAU | 102 | 88.367 | 130.059 | 58.12 | 71.412
+【結束 PH26】
+【PH27】回歸線是否經過每個沙漠？
+來源查證 候選可讀，仍待比對｜WorldClim · 僅補充背景或方法。已讀 WorldClim 歷史氣候說明。另取同期降水與溫度判斷乾燥背景，氣候值不足以畫出精確沙漠邊界。
+延伸核對 WorldClim｜僅補充背景或方法
+https://www.worldclim.org/data/worldclim21.html
+已讀 WorldClim 歷史氣候說明。另取同期降水與溫度判斷乾燥背景，氣候值不足以畫出精確沙漠邊界。
+https://hch-stack.github.io/GeoTeachAI/review/PH27.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH27 回歸線是否經過每個沙漠？
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH27.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH27 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH27-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH27.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH27.csv
+共 2 筆。第一列核對 戈壁 | GOBI DESERT | 34 | 94.462 | 117.721 | 37.837 | 47.786
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH27.json
+畫圖 1 回歸線是否經過每個沙漠？ · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH27&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+戈壁 | GOBI DESERT | 34 | 94.462 | 117.721 | 37.837 | 47.786
+撒哈拉沙漠 | SAHARA | 35 | -17.072 | 38.461 | 9.341 | 34.609
+【結束 PH27】
+【PH28】南半球乾燥地帶的跨洲對照
+來源查證 候選可讀，仍待比對｜WorldClim · 僅補充背景或方法。已讀 WorldClim 歷史氣候說明。另取同期降水與溫度判斷乾燥背景，氣候值不足以畫出精確沙漠邊界。
+延伸核對 WorldClim｜僅補充背景或方法
+https://www.worldclim.org/data/worldclim21.html
+已讀 WorldClim 歷史氣候說明。另取同期降水與溫度判斷乾燥背景，氣候值不足以畫出精確沙漠邊界。
+https://hch-stack.github.io/GeoTeachAI/review/PH28.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH28 南半球乾燥地帶的跨洲對照
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH28.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH28 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH28-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH28.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH28.csv
+共 3 筆。第一列核對 納米布沙漠 | NAMIB DESERT | 248 | 11.722 | 17.202 | -26.999 | -12.547
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH28.json
+畫圖 1 南半球乾燥地帶的跨洲對照 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH28&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+納米布沙漠 | NAMIB DESERT | 248 | 11.722 | 17.202 | -26.999 | -12.547
+大維多利亞沙漠 | GREAT VICTORIA DESERT | 253 | 123.756 | 132.362 | -29.765 | -26.589
+阿塔卡馬沙漠 | DESIERTO DE ATACAMA | 258 | -70.911 | -67.866 | -28.003 | -17.889
+【結束 PH28】
+【PH29】三角洲的區位比較
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/PH29.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH29 三角洲的區位比較
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH29.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH29 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH29-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH29.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH29.csv
+共 3 筆。第一列核對 亞馬遜河三角洲 | Amazon Delta | 212 | -52.745 | -47.51 | -2.871 | 1.309
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH29.json
+畫圖 1 三角洲的區位比較 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH29&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+亞馬遜河三角洲 | Amazon Delta | 212 | -52.745 | -47.51 | -2.871 | 1.309
+尼羅河三角洲 | Nile Delta | 363 | 29.761 | 32.125 | 30.084 | 31.592
+多瑙河三角洲 | Danube Delta | 211 | 28.725 | 29.726 | 44.747 | 45.429
+【結束 PH29】
+【PH31】東南亞海峽與赤道
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH31.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH31 東南亞海峽與赤道
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH31.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH31 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH31-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH31.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH31.csv
+共 3 筆。第一列核對 麻六甲海峽 | Strait of Malacca | 90 | 95.451 | 103.505 | 0.686 | 8.344
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH31.json
+畫圖 1 東南亞海峽與赤道 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH31&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+麻六甲海峽 | Strait of Malacca | 90 | 95.451 | 103.505 | 0.686 | 8.344
+新加坡海峽 | Strait of Singapore | 91 | 103.375 | 104.489 | 1.048 | 1.624
+望加錫海峽 | Makassar Strait | 92 | 116.154 | 120.876 | -5.32 | 1.288
+【結束 PH31】

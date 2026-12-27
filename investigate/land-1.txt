@@ -1,0 +1,357 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【ZE01】臺灣海峽至琉球海溝｜地形與海底剖面
+來源查證 候選可讀，仍待比對｜NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（122.5°, 24.0°）。ETOPO1 -3622 m，ETOPO 2022 最近格心 -3639.4 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+延伸核對 NOAA ETOPO 2022｜同源或同系列
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6840][18150]
+僅比剖面第 21 點（122.5°, 24.0°）。ETOPO1 -3622 m，ETOPO 2022 最近格心 -3639.4 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+https://hch-stack.github.io/GeoTeachAI/review/ZE01.json
+完整固定表 41 筆
+圖上單位 line 公里、公尺、度
+ZE01 臺灣海峽至琉球海溝｜地形與海底剖面
+ETOPO1（2009 版）｜公里、公尺、度
+依表序沿線取樣，球面距離以半徑6371公里估計。1角分格網經內插，負值為海平面以下。垂直軸放大，非實測坡度或航海圖。
+NOAA NGDC via OpenTopoData · ETOPO1 · 臺灣海峽至琉球海溝｜地形與海底剖面 · GeoTeachAI 教學節錄及整理
+NOAA 公眾領域資料 · Amante & Eakins (2009) https://doi.org/10.7289/V5C8276M
+來源 https://api.opentopodata.org/v1/etopo1?locations=24.0,117.00000|24.0,117.27500|24.0,117.55000|24.0,117.82500|24.0,118.10000|24.0,118.37500|24.0,118.65000|24.0,118.92500|24.0,119.20000|24.0,119.47500|24.0,119.75000|24.0,120.02500|24.0,120.30000|24.0,120.57500|24.0,120.85000|24.0,121.12500|24.0,121.40000|24.0,121.67500|24.0,121.95000|24.0,122.22500|24.0,122.50000|24.0,122.77500|24.0,123.05000|24.0,123.32500|24.0,123.60000|24.0,123.87500|24.0,124.15000|24.0,124.42500|24.0,124.70000|24.0,124.97500|24.0,125.25000|24.0,125.52500|24.0,125.80000|24.0,126.07500|24.0,126.35000|24.0,126.62500|24.0,126.90000|24.0,127.17500|24.0,127.45000|24.0,127.72500|24.0,128.00000
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/ZE01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py ZE01 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/ZE01-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE01.csv
+共 41 筆。第一列核對 0 | 132.0 | 117.0 | 24.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE01.json
+畫圖 1 臺灣海峽至琉球海溝 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE01&year=snapshot&chart=line
+距起點公里 | 高程公尺 | 經度 | 緯度
+0 | 132.0 | 117.0 | 24.0
+27.93 | 85.0 | 117.275 | 24.0
+55.87 | 280.0 | 117.55 | 24.0
+83.8 | 4.0 | 117.825 | 24.0
+111.74 | -21.0 | 118.1 | 24.0
+139.67 | -36.0 | 118.375 | 24.0
+167.61 | -45.0 | 118.65 | 24.0
+195.54 | -58.0 | 118.925 | 24.0
+223.48 | -58.0 | 119.2 | 24.0
+251.41 | -63.0 | 119.475 | 24.0
+279.35 | -50.0 | 119.75 | 24.0
+307.28 | -25.0 | 120.025 | 24.0
+335.22 | -7.0 | 120.3 | 24.0
+363.15 | 38.0 | 120.575 | 24.0
+391.09 | 364.0 | 120.85 | 24.0
+419.02 | 1140.0 | 121.125 | 24.0
+446.96 | 859.0 | 121.4 | 24.0
+474.89 | -451.0 | 121.675 | 24.0
+502.83 | -2691.0 | 121.95 | 24.0
+530.76 | -3008.0 | 122.225 | 24.0
+558.7 | -3622.0 | 122.5 | 24.0
+586.63 | -3670.0 | 122.775 | 24.0
+614.57 | -1237.0 | 123.05 | 24.0
+642.5 | -899.0 | 123.325 | 24.0
+670.44 | -1741.0 | 123.6 | 24.0
+698.37 | -1484.0 | 123.875 | 24.0
+726.31 | -2638.0 | 124.15 | 24.0
+754.24 | -2247.0 | 124.425 | 24.0
+782.18 | -2651.0 | 124.7 | 24.0
+810.11 | -2513.0 | 124.975 | 24.0
+838.05 | -1802.0 | 125.25 | 24.0
+865.98 | -1907.0 | 125.525 | 24.0
+893.92 | -874.0 | 125.8 | 24.0
+921.85 | -1670.0 | 126.075 | 24.0
+949.79 | -3106.0 | 126.35 | 24.0
+977.72 | -5882.0 | 126.625 | 24.0
+1005.66 | -6932.0 | 126.9 | 24.0
+1033.59 | -6438.0 | 127.175 | 24.0
+1061.53 | -5749.0 | 127.45 | 24.0
+1089.46 | -5988.0 | 127.725 | 24.0
+1117.4 | -5711.0 | 128.0 | 24.0
+【結束 ZE01】
+【ZE26】臺灣中部橫斷｜地形與海底剖面
+來源查證 候選可讀，仍待比對｜NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（121.0°, 23.5°）。ETOPO1 2536 m，ETOPO 2022 最近格心 2314.8 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+延伸核對 NOAA ETOPO 2022｜同源或同系列
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6810][18060]
+僅比剖面第 21 點（121.0°, 23.5°）。ETOPO1 2536 m，ETOPO 2022 最近格心 2314.8 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+https://hch-stack.github.io/GeoTeachAI/review/ZE26.json
+完整固定表 41 筆
+圖上單位 line 公里、公尺、度
+ZE26 臺灣中部橫斷｜地形與海底剖面
+ETOPO1（2009 版）｜公里、公尺、度
+依表序沿線取樣，球面距離以半徑6371公里估計。1角分格網經內插，負值為海平面以下。垂直軸放大，非實測坡度或航海圖。
+NOAA NGDC via OpenTopoData · ETOPO1 · 臺灣中部橫斷｜地形與海底剖面 · GeoTeachAI 教學節錄及整理
+NOAA 公眾領域資料 · Amante & Eakins (2009) https://doi.org/10.7289/V5C8276M
+來源 https://api.opentopodata.org/v1/etopo1?locations=23.5,120.00000|23.5,120.05000|23.5,120.10000|23.5,120.15000|23.5,120.20000|23.5,120.25000|23.5,120.30000|23.5,120.35000|23.5,120.40000|23.5,120.45000|23.5,120.50000|23.5,120.55000|23.5,120.60000|23.5,120.65000|23.5,120.70000|23.5,120.75000|23.5,120.80000|23.5,120.85000|23.5,120.90000|23.5,120.95000|23.5,121.00000|23.5,121.05000|23.5,121.10000|23.5,121.15000|23.5,121.20000|23.5,121.25000|23.5,121.30000|23.5,121.35000|23.5,121.40000|23.5,121.45000|23.5,121.50000|23.5,121.55000|23.5,121.60000|23.5,121.65000|23.5,121.70000|23.5,121.75000|23.5,121.80000|23.5,121.85000|23.5,121.90000|23.5,121.95000|23.5,122.00000
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/ZE26.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py ZE26 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/ZE26-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE26.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE26.csv
+共 41 筆。第一列核對 0 | -12.0 | 120.0 | 23.5
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE26.json
+畫圖 1 臺灣中部橫斷 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE26&year=snapshot&chart=line
+距起點公里 | 高程公尺 | 經度 | 緯度
+0 | -12.0 | 120.0 | 23.5
+5.1 | -3.0 | 120.05 | 23.5
+10.2 | -4.0 | 120.1 | 23.5
+15.3 | 1.0 | 120.15 | 23.5
+20.39 | 3.0 | 120.2 | 23.5
+25.49 | 5.0 | 120.25 | 23.5
+30.59 | 11.0 | 120.3 | 23.5
+35.69 | 14.0 | 120.35 | 23.5
+40.79 | 22.0 | 120.4 | 23.5
+45.89 | 34.0 | 120.45 | 23.5
+50.99 | 53.0 | 120.5 | 23.5
+56.08 | 136.0 | 120.55 | 23.5
+61.18 | 505.0 | 120.6 | 23.5
+66.28 | 1103.0 | 120.65 | 23.5
+71.38 | 1451.0 | 120.7 | 23.5
+76.48 | 1392.0 | 120.75 | 23.5
+81.58 | 2147.0 | 120.8 | 23.5
+86.68 | 1714.0 | 120.85 | 23.5
+91.78 | 2280.0 | 120.9 | 23.5
+96.87 | 2926.0 | 120.95 | 23.5
+101.97 | 2536.0 | 121.0 | 23.5
+107.07 | 3277.0 | 121.05 | 23.5
+112.17 | 2708.0 | 121.1 | 23.5
+117.27 | 2890.0 | 121.15 | 23.5
+122.37 | 2353.0 | 121.2 | 23.5
+127.47 | 918.0 | 121.25 | 23.5
+132.56 | 991.0 | 121.3 | 23.5
+137.66 | 293.0 | 121.35 | 23.5
+142.76 | 105.0 | 121.4 | 23.5
+147.86 | 97.0 | 121.45 | 23.5
+152.96 | 240.0 | 121.5 | 23.5
+158.06 | -359.0 | 121.55 | 23.5
+163.16 | -834.0 | 121.6 | 23.5
+168.25 | -1366.0 | 121.65 | 23.5
+173.35 | -2054.0 | 121.7 | 23.5
+178.45 | -2852.0 | 121.75 | 23.5
+183.55 | -3484.0 | 121.8 | 23.5
+188.65 | -4249.0 | 121.85 | 23.5
+193.75 | -4707.0 | 121.9 | 23.5
+198.85 | -4705.0 | 121.95 | 23.5
+203.94 | -4332.0 | 122.0 | 23.5
+【結束 ZE26】
+【C109】加勒比海｜海拔低於五公尺地區人口占比
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.EL5M.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112;\nCUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.EL5M.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C109.json
+完整固定表 3 筆
+圖上單位 bar %
+C109 加勒比海｜海拔低於五公尺地區人口占比
+2015 年｜牙買加、多明尼加共和國、海地｜%
+只比較所列三地，不代表整個區域。非淹水預測
+The World Bank: World Development Indicators: EN.POP.EL5M.ZS Population living in areas where elevation is below 5 meters (% of total population) — Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112; CUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.EL5M.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C109.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C109 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C109-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C109.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C109.csv
+共 3 筆。第一列核對 牙買加 | JAM | 2015 | 9.15485047135585 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C109.json
+畫圖 1 加勒比海｜海拔低於五公尺地區人口占比 · 2015 bar  https://hch-stack.github.io/GeoTeachAI/?id=C109&year=2015&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+牙買加 | JAM | 2015 | 9.15485047135585 | %
+多明尼加共和國 | DOM | 2015 | 1.84398033192546 | %
+海地 | HTI | 2015 | 4.07394014873398 | %
+【結束 C109】
+【CU24】海地地震後協作製圖
+來源查證 候選可讀，仍待比對｜Humanitarian OpenStreetMap Team · 可能共用資料，待追溯。補查海地災後協作背景，與 OSM 共享社群，不能作獨立圖資。
+延伸核對 Humanitarian OpenStreetMap Team｜可能共用資料，待追溯
+https://www.hotosm.org/
+補查海地災後協作背景，與 OSM 共享社群，不能作獨立圖資。
+https://hch-stack.github.io/GeoTeachAI/review/CU24.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://wiki.openstreetmap.org/wiki/WikiProject_Haiti
+【結束 CU24】
+【EQ01】全球顯著地震｜震源深度與規模
+來源查證 候選可讀，仍待比對｜GFZ GEOFON · 可能共用資料，待追溯。示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。
+延伸核對 GFZ GEOFON｜可能共用資料，待追溯
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5
+示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。
+https://hch-stack.github.io/GeoTeachAI/review/EQ01.json
+完整固定表 7 筆
+圖上單位 points 度、公里、矩震級 mww
+圖上單位 radius 震央距離 km
+EQ01 全球顯著地震｜震源深度與規模
+2026-12-26 23:07 UTC 產生的近一個月顯著事件清單，限 mww｜度、公里、矩震級 mww
+滾動清單會更新。顯著事件經篩選，不能估計地震頻率或災損，規模不代表當地震度。
+USGS significant_month.geojson，GeoTeachAI 限地震與 mww，時間換為 UTC。
+USGS 美國公眾領域政策，限事件事實 https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits
+來源 https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_month.geojson
+建議 依經緯度投影點位，僅解讀所列事件的空間分布。 留意 事件樣本不能當完整災害清單。
+建議 用球面距離篩選指定範圍並按事件去重，不推算發生率。 留意 直線距離不是道路距離，範圍內事件數不是風險。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/EQ01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py EQ01 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
+Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/EQ01-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/EQ01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/EQ01.csv
+共 7 筆。第一列核對 us7000u7bn | 2026-12-19T21:36:22.332000+00:00 | 34 km ESE of Erciş, Turkey | 43.7259 | 38.91 | 10 | 5.8 | https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/EQ01.json
+配對 依震央經緯度定位，每列一事件，非全部地震。
+畫圖 1 全球顯著地震｜2026-12-26 UTC 近一個月摘錄 points world https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=points
+畫圖 2 震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=500
+畫圖 3 震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=2000
+畫圖 4 震央附近的顯著事件｜2026-12-26 快照 · us7000u7bn · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u7bn&km=5000
+畫圖 5 震央附近的顯著事件｜2026-12-26 快照 · us7000u727 · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u727&km=500
+畫圖 6 震央附近的顯著事件｜2026-12-26 快照 · us7000u727 · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u727&km=2000
+畫圖 7 震央附近的顯著事件｜2026-12-26 快照 · us7000u727 · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u727&km=5000
+畫圖 8 震央附近的顯著事件｜2026-12-26 快照 · us7000u61t · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u61t&km=500
+畫圖 9 震央附近的顯著事件｜2026-12-26 快照 · us7000u61t · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u61t&km=2000
+畫圖 10 震央附近的顯著事件｜2026-12-26 快照 · us7000u61t · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us7000u61t&km=5000
+畫圖 11 震央附近的顯著事件｜2026-12-26 快照 · us6000ufsm · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000ufsm&km=500
+畫圖 12 震央附近的顯著事件｜2026-12-26 快照 · us6000ufsm · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000ufsm&km=2000
+畫圖 13 震央附近的顯著事件｜2026-12-26 快照 · us6000ufsm · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000ufsm&km=5000
+畫圖 14 震央附近的顯著事件｜2026-12-26 快照 · us6000uei4 · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000uei4&km=500
+畫圖 15 震央附近的顯著事件｜2026-12-26 快照 · us6000uei4 · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000uei4&km=2000
+畫圖 16 震央附近的顯著事件｜2026-12-26 快照 · us6000uei4 · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000uei4&km=5000
+畫圖 17 震央附近的顯著事件｜2026-12-26 快照 · us6000uee5 · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000uee5&km=500
+畫圖 18 震央附近的顯著事件｜2026-12-26 快照 · us6000uee5 · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000uee5&km=2000
+畫圖 19 震央附近的顯著事件｜2026-12-26 快照 · us6000uee5 · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000uee5&km=5000
+畫圖 20 震央附近的顯著事件｜2026-12-26 快照 · us6000ue3p · 500 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000ue3p&km=500
+畫圖 21 震央附近的顯著事件｜2026-12-26 快照 · us6000ue3p · 2000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000ue3p&km=2000
+畫圖 22 震央附近的顯著事件｜2026-12-26 快照 · us6000ue3p · 5000 km radius  https://hch-stack.github.io/GeoTeachAI/?id=EQ01&year=2026&chart=radius&center=us6000ue3p&km=5000
+事件 | 時間UTC | 位置描述 | 震央經度 | 震央緯度 | 深度公里 | 規模mww | 事件頁
+us7000u7bn | 2026-12-19T21:36:22.332000+00:00 | 34 km ESE of Erciş, Turkey | 43.7259 | 38.91 | 10 | 5.8 | https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7bn
+us7000u727 | 2026-12-18T12:54:45.853000+00:00 | East of Hokkaido, Japan | 147.6085 | 44.0264 | 79.744 | 7.1 | https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727
+us7000u61t | 2026-12-13T21:13:20.863000+00:00 | 75 km ENE of Dingxi, China | 105.3882 | 35.8327 | 10 | 5.4 | https://earthquake.usgs.gov/earthquakes/eventpage/us7000u61t
+us6000ufsm | 2026-12-04T22:15:57.511000+00:00 | Fiji region | -179.6487 | -21.877 | 571 | 6.4 | https://earthquake.usgs.gov/earthquakes/eventpage/us6000ufsm
+us6000uei4 | 2026-11-30T13:35:59.722000+00:00 | 3 km S of Nueva Palestina, Mexico | -93.6344 | 16.4652 | 127 | 6.8 | https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4
+us6000uee5 | 2026-11-30T03:07:41.209000+00:00 | 274 km ESE of Attu Station, Alaska | 176.8881 | 51.8675 | 10 | 7.4 | https://earthquake.usgs.gov/earthquakes/eventpage/us6000uee5
+us6000ue3p | 2026-11-28T13:15:07.416000+00:00 | 60 km NNW of Yelizovo, Russia | 157.9814 | 53.6813 | 191 | 6.7 | https://earthquake.usgs.gov/earthquakes/eventpage/us6000ue3p
+【結束 EQ01】
+【G-B01】20 公尺高程格網
+來源查證 已辨認提供機關｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/35430
+https://hch-stack.github.io/GeoTeachAI/review/G-B01.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/35430
+https://github.com/iche21-png/tw-moi-open-data-mirror/releases/download/tgos-2025-pin/moi-dtm-20m-2025.zip
+【結束 G-B01】
+【G-B04】地質圖上的沉積岩
+來源查證 候選可讀，仍待比對｜OneGeology · 可能共用資料，待追溯。找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。
+延伸核對 OneGeology｜可能共用資料，待追溯
+https://onegeology.org/
+找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。
+https://hch-stack.github.io/GeoTeachAI/review/G-B04.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://macrostrat.org/api/v2/geologic_units/map?lat=24.15&lng=120.67
+https://macrostrat.org/about
+【結束 G-B04】
+【G-C01】同站號的海拔記錄相同嗎？
+來源查證 候選可讀，仍待比對｜Open-Meteo · 僅補充背景或方法。已讀高程 API 說明，另取測站座標的格網值。站址沿革、儀器高度與站號一致性仍需原始站史。
+延伸核對 Open-Meteo｜僅補充背景或方法
+https://open-meteo.com/en/docs/elevation-api
+已讀高程 API 說明，另取測站座標的格網值。站址沿革、儀器高度與站號一致性仍需原始站史。
+https://hch-stack.github.io/GeoTeachAI/review/G-C01.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt
+https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00094728.csv
+https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620
+https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861
+【結束 G-C01】
+【G-FA51GV】排水有機土壤排放｜耕作有機土面積（公頃）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/GV
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51GV.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Emissions_Drained_Organic_Soils_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/GV
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51GV】
+【G-HM5313】巴拿馬運河的船閘與高程
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Panama Canal profile」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Panama Canal profile」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5313.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/shepherd/panama_canal_shepherd.jpg
+https://maps.lib.utexas.edu/maps/historical/history_americas.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5313】
+【G-NG09】土壤含水率的月際變動
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://open-meteo.com/en/terms
+https://hch-stack.github.io/GeoTeachAI/review/G-NG09.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://archive-api.open-meteo.com/v1/archive?latitude=25.03&longitude=121.56&start_date=2023-01-01&end_date=2023-12-31&hourly=soil_temperature_0_to_7cm,soil_temperature_28_to_100cm,soil_moisture_0_to_7cm,soil_moisture_28_to_100cm&models=era5_land&timezone=GMT
+https://open-meteo.com/en/terms
+【結束 G-NG09】
+【G-NG14】吉力馬札羅山的緯度與高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=-3.07&longitude=37.35
+已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。
+https://hch-stack.github.io/GeoTeachAI/review/G-NG14.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+【結束 G-NG14】
+【G-NG15】丹奈利峰的緯度與高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=63.07&longitude=-151.01
+已讀 Open-Meteo 高程 1 點（公尺）。採附近概略座標。格網值與標註海拔不同，尤其山頂、山口及冰面；須另核點位與垂直基準，不能直接更正原值。
+https://hch-stack.github.io/GeoTeachAI/review/G-NG15.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+【結束 G-NG15】
+【G-PL48】全球地震、火山與板塊邊界
+來源查證 地震目錄部分配對｜以事件碼核對 USGS 與 GFZ 配對，按題目篩選地區和日期。未配對或一對多須人工查證。
+核查線索（未必獨立）
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2020-01-01&endtime=2021-01-01&minmagnitude=5.5
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2021-01-01&endtime=2022-01-01&minmagnitude=5.5
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2022-01-01&endtime=2023-01-01&minmagnitude=5.5
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2023-01-01&endtime=2024-01-01&minmagnitude=5.5
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5
+既有比對 {"url":"https://hch-stack.github.io/GeoTeachAI/review/evidence.json","scope":"2020–2024 全球樣本，按事件碼再篩選卡片範圍。僅地震，非火山。"}
+https://hch-stack.github.io/GeoTeachAI/review/G-PL48.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=6
+https://earthquake.usgs.gov/data/comcat/
+https://volcano.si.edu/database/list_volcano_holocene_excel.cfm
+https://volcano.si.edu/volcanolist_holocene.cfm
+https://volcano.si.edu/gvp_termsofuse.cfm
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+https://github.com/fraxen/tectonicplates
+https://opendatacommons.org/licenses/by/1-0/
+【結束 G-PL48】
+【G-SO48】用放大鏡看土壤
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://www.soils4kids.org/about
+https://www.soils4kids.org/experiments
+https://hch-stack.github.io/GeoTeachAI/review/G-SO48.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nrcs.usda.gov/resources/education-and-teaching-materials/what-is-soil
+https://www.soils4kids.org/about
+https://www.soils4kids.org/experiments
+【結束 G-SO48】
+【G-TH5309】屋頂離地高度與海拔
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+https://data.cityofnewyork.us/d/5zhs-2jue
+https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
+https://hch-stack.github.io/GeoTeachAI/review/G-TH5309.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.719%2C-73.960%2C40.711%2C-73.950%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+https://data.cityofnewyork.us/d/5zhs-2jue
+https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
+【結束 G-TH5309】

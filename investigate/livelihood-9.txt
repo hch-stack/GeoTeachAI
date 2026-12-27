@@ -1,0 +1,250 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG75】南美東部｜再生能源的兩種分母
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.FEC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25", "EG.ELC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.FEC.RNEW.ZS?format=json
+https://api.worldbank.org/v2/indicator/EG.ELC.RNEW.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG75.json
+完整固定表 36 筆
+圖上單位 line 再生能源占最終能源消費（%）
+圖上單位 line 再生能源發電占總發電（%）
+圖上單位 scatter %、%
+RG75 南美東部｜再生能源的兩種分母
+巴西、阿根廷、烏拉圭｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+The World Bank: World Development Indicators: EG.FEC.RNEW.ZS Renewable energy consumption (% of total final energy consumption) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG75.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG75 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG75-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG75.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG75.csv
+共 36 筆。第一列核對 巴西 | BRA | 2010 | 46.8 | 84.8163978802163
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG75.json
+畫圖 1 阿根廷｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=line&country=ARG&metric=EG.FEC.RNEW.ZS
+畫圖 2 阿根廷｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=line&country=ARG&metric=EG.ELC.RNEW.ZS
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=scatter&country=ARG
+畫圖 4 巴西｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=line&country=BRA&metric=EG.FEC.RNEW.ZS
+畫圖 5 巴西｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=line&country=BRA&metric=EG.ELC.RNEW.ZS
+畫圖 6 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=scatter&country=BRA
+畫圖 7 烏拉圭｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=line&country=URY&metric=EG.FEC.RNEW.ZS
+畫圖 8 烏拉圭｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=line&country=URY&metric=EG.ELC.RNEW.ZS
+畫圖 9 烏拉圭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG75&year=2010-2021&chart=scatter&country=URY
+經濟體 | 代碼 | 年份 | 再生能源占最終能源消費（%） | 再生能源發電占總發電（%）
+巴西 | BRA | 2010 | 46.8 | 84.8163978802163
+巴西 | BRA | 2011 | 45.2 | 87.1951774964881
+巴西 | BRA | 2012 | 43.5 | 82.577658259127
+巴西 | BRA | 2013 | 42.3 | 76.8252008450734
+巴西 | BRA | 2014 | 41.7 | 72.5770927252724
+巴西 | BRA | 2015 | 43.7 | 73.5400962658205
+巴西 | BRA | 2016 | 45.4 | 79.7128089556938
+巴西 | BRA | 2017 | 45.3 | 78.4181545870035
+巴西 | BRA | 2018 | 46.9 | 81.5730752318417
+巴西 | BRA | 2019 | 47.5 | 81.4302357542747
+巴西 | BRA | 2020 | 50.0 | 83.1761424000102
+巴西 | BRA | 2021 | 46.5 | 77.3753492178891
+阿根廷 | ARG | 2010 | 8.8 | 28.633480141253
+阿根廷 | ARG | 2011 | 8.8 | 26.3898274983398
+阿根廷 | ARG | 2012 | 8.6 | 24.2839965308912
+阿根廷 | ARG | 2013 | 8.9 | 26.3673843991769
+阿根廷 | ARG | 2014 | 9.8 | 25.6716891813878
+阿根廷 | ARG | 2015 | 9.4 | 24.4205243146988
+阿根廷 | ARG | 2016 | 9.4 | 22.7375832088032
+阿根廷 | ARG | 2017 | 10.4 | 24.5224932026036
+阿根廷 | ARG | 2018 | 10.5 | 25.0378814713896
+阿根廷 | ARG | 2019 | 10.7 | 26.5099136541149
+阿根廷 | ARG | 2020 | 9.8 | 27.2624493230322
+阿根廷 | ARG | 2021 | 9.2 | 25.5361113468556
+烏拉圭 | URY | 2010 | 53.3 | 89.097215755657
+烏拉圭 | URY | 2011 | 49.7 | 74.6180394431555
+烏拉圭 | URY | 2012 | 47.9 | 64.6120966220042
+烏拉圭 | URY | 2013 | 51.9 | 84.0385934819897
+烏拉圭 | URY | 2014 | 56.7 | 94.5365609605911
+烏拉圭 | URY | 2015 | 59.4 | 93.0345254570617
+烏拉圭 | URY | 2016 | 60.3 | 96.4575709551938
+烏拉圭 | URY | 2017 | 60.8 | 98.2875844300536
+烏拉圭 | URY | 2018 | 60.8 | 97.3638353166461
+烏拉圭 | URY | 2019 | 59.3 | 98.0227300956403
+烏拉圭 | URY | 2020 | 61.2 | 93.7486387049301
+烏拉圭 | URY | 2021 | 57.8 | 84.3537980618944
+【結束 RG75】
+【RG76】巴拉圭河周邊｜農業與服務
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG76.json
+完整固定表 45 筆
+圖上單位 line 農林漁業附加價值占 GDP（%）
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG76 巴拉圭河周邊｜農業與服務
+巴拉圭、玻利維亞、巴西｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG76.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG76 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG76-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG76.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG76.csv
+共 45 筆。第一列核對 巴拉圭 | PRY | 2010 | 13.0144797820733 | 45.3490217665405
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG76.json
+畫圖 1 玻利維亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BOL&metric=NV.AGR.TOTL.ZS
+畫圖 2 玻利維亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BOL&metric=NV.SRV.TOTL.ZS
+畫圖 3 玻利維亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=scatter&country=BOL
+畫圖 4 巴西｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BRA&metric=NV.AGR.TOTL.ZS
+畫圖 5 巴西｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BRA&metric=NV.SRV.TOTL.ZS
+畫圖 6 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=scatter&country=BRA
+畫圖 7 巴拉圭｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=PRY&metric=NV.AGR.TOTL.ZS
+畫圖 8 巴拉圭｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=PRY&metric=NV.SRV.TOTL.ZS
+畫圖 9 巴拉圭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=scatter&country=PRY
+經濟體 | 代碼 | 年份 | 農林漁業附加價值占 GDP（%） | 服務業附加價值占 GDP（%）
+巴拉圭 | PRY | 2010 | 13.0144797820733 | 45.3490217665405
+巴拉圭 | PRY | 2011 | 13.7962263457725 | 44.86447511271
+巴拉圭 | PRY | 2012 | 10.0422288967986 | 48.1424560989514
+巴拉圭 | PRY | 2013 | 12.8648395783659 | 46.9815144205012
+巴拉圭 | PRY | 2014 | 11.7708565050207 | 47.1154467111251
+巴拉圭 | PRY | 2015 | 9.44042072521197 | 48.6423009672103
+巴拉圭 | PRY | 2016 | 10.6965134075242 | 47.6296883780502
+巴拉圭 | PRY | 2017 | 10.1848244821521 | 47.9606996049679
+巴拉圭 | PRY | 2018 | 9.95020338548856 | 48.8792744653965
+巴拉圭 | PRY | 2019 | 9.66747366416727 | 49.5586095739955
+巴拉圭 | PRY | 2020 | 10.7279902822144 | 48.1546300468675
+巴拉圭 | PRY | 2021 | 11.2827254343588 | 47.0081812740638
+巴拉圭 | PRY | 2022 | 10.9265749589994 | 47.6634343462888
+巴拉圭 | PRY | 2023 | 11.7050639471758 | 48.0509395072458
+巴拉圭 | PRY | 2024 | 11.2466028027323 | 48.4177432720608
+玻利維亞 | BOL | 2010 | 10.3899057010594 | 43.5524305510023
+玻利維亞 | BOL | 2011 | 9.7695858816954 | 41.013191725216
+玻利維亞 | BOL | 2012 | 9.8121619148328 | 40.4434919386356
+玻利維亞 | BOL | 2013 | 9.9669794768463 | 40.2117817540524
+玻利維亞 | BOL | 2014 | 9.74021753770169 | 41.4653506578459
+玻利維亞 | BOL | 2015 | 10.2394941144455 | 45.97640028474
+玻利維亞 | BOL | 2016 | 11.1718754150532 | 49.8023324477813
+玻利維亞 | BOL | 2017 | 7.67713722474752 | 51.5106326361384
+玻利維亞 | BOL | 2018 | 7.45035399971013 | 52.3312287295658
+玻利維亞 | BOL | 2019 | 7.63288264501605 | 53.345193618041
+玻利維亞 | BOL | 2020 | 9.12405586834666 | 55.7778796225764
+玻利維亞 | BOL | 2021 | 8.81001912255763 | 52.5597373914027
+玻利維亞 | BOL | 2022 | 8.66028481306177 | 52.8583667608579
+玻利維亞 | BOL | 2023 | 9.31098009756551 | 53.7978016916653
+玻利維亞 | BOL | 2024 | 8.82625884280481 | 53.36246116287
+巴西 | BRA | 2010 | 4.11575648779356 | 57.6129219708142
+巴西 | BRA | 2011 | 4.34203412783304 | 57.5681693201729
+巴西 | BRA | 2012 | 4.16832822439069 | 58.733602508431
+巴西 | BRA | 2013 | 4.50688618256533 | 59.6787579933734
+巴西 | BRA | 2014 | 4.32561053879483 | 61.2509740086137
+巴西 | BRA | 2015 | 4.31914942964047 | 62.3078671738493
+巴西 | BRA | 2016 | 4.89135358790863 | 63.2036958324333
+巴西 | BRA | 2017 | 4.60059169568986 | 63.33867286247
+巴西 | BRA | 2018 | 4.4203993038464 | 62.6533503532075
+巴西 | BRA | 2019 | 4.20501409463474 | 63.067849250681
+巴西 | BRA | 2020 | 5.71148511499007 | 61.4484446407781
+巴西 | BRA | 2021 | 6.5587626121061 | 56.9133841887799
+巴西 | BRA | 2022 | 5.76747490819457 | 58.0872310744068
+巴西 | BRA | 2023 | 6.02306023526246 | 59.1789358567535
+巴西 | BRA | 2024 | 5.75227640931944 | 59.1707527173878
+【結束 RG76】
+【RG81】加勒比海｜農地與農業產值
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG81.json
+完整固定表 45 筆
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 line 農林漁業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG81 加勒比海｜農地與農業產值
+海地、多明尼加共和國、牙買加｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。
+The World Bank: World Development Indicators: AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG81.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG81 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG81-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG81.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG81.csv
+共 45 筆。第一列核對 海地 | HTI | 2010 | 71.988388969521 | 20.2326950876929
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG81.json
+畫圖 1 多明尼加共和國｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=line&country=DOM&metric=AG.LND.AGRI.ZS
+畫圖 2 多明尼加共和國｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=line&country=DOM&metric=NV.AGR.TOTL.ZS
+畫圖 3 多明尼加共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=scatter&country=DOM
+畫圖 4 海地｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=line&country=HTI&metric=AG.LND.AGRI.ZS
+畫圖 5 海地｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=line&country=HTI&metric=NV.AGR.TOTL.ZS
+畫圖 6 海地｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=scatter&country=HTI
+畫圖 7 牙買加｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=line&country=JAM&metric=AG.LND.AGRI.ZS
+畫圖 8 牙買加｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=line&country=JAM&metric=NV.AGR.TOTL.ZS
+畫圖 9 牙買加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG81&year=2010-2024&chart=scatter&country=JAM
+經濟體 | 代碼 | 年份 | 農業用地占土地面積（%） | 農林漁業附加價值占 GDP（%）
+海地 | HTI | 2010 | 71.988388969521 | 20.2326950876929
+海地 | HTI | 2011 | 72.8955007256894 | 20.0431188990154
+海地 | HTI | 2012 | 73.4397677793904 | 19.4699035948555
+海地 | HTI | 2013 | 72.6640058055152 | 19.3274999569264
+海地 | HTI | 2014 | 73.1037735849057 | 17.8297636475726
+海地 | HTI | 2015 | 73.8283744557329 | 17.2198989989619
+海地 | HTI | 2016 | 74.4194484760523 | 17.9835139851461
+海地 | HTI | 2017 | 72.9317851959361 | 18.8264709950195
+海地 | HTI | 2018 | 72.3875181422351 | 18.7060141160075
+海地 | HTI | 2019 | 64.9492017416546 | 19.1874037315046
+海地 | HTI | 2020 | 64.9492017416546 | 20.362493732044
+海地 | HTI | 2021 | 65.1306240928882 | 20.8736635703727
+海地 | HTI | 2022 | 65.1306240928882 | 20.4170285118223
+海地 | HTI | 2023 | 65.1306240928882 | 17.7053514651373
+海地 | HTI | 2024 | 65.138969521045 | 16.5038344547706
+多明尼加共和國 | DOM | 2010 | 47.8536534878907 | 5.87493178504912
+多明尼加共和國 | DOM | 2011 | 48.2968329538398 | 5.4136207001604
+多明尼加共和國 | DOM | 2012 | 47.8840819706065 | 5.13892705786417
+多明尼加共和國 | DOM | 2013 | 47.9853032498448 | 4.99410588425629
+多明尼加共和國 | DOM | 2014 | 47.4920306354792 | 4.83780303264764
+多明尼加共和國 | DOM | 2015 | 47.013868764231 | 5.05883234424627
+多明尼加共和國 | DOM | 2016 | 47.7859656385841 | 5.02704510564373
+多明尼加共和國 | DOM | 2017 | 48.1900227696129 | 4.83760934052653
+多明尼加共和國 | DOM | 2018 | 49.2374249637756 | 4.57147323875274
+多明尼加共和國 | DOM | 2019 | 49.1352134382284 | 4.32511956961036
+多明尼加共和國 | DOM | 2020 | 48.5026148377049 | 4.52252840237889
+多明尼加共和國 | DOM | 2021 | 48.5673477873157 | 4.21567590284055
+多明尼加共和國 | DOM | 2022 | 49.6617910860239 | 4.15371984188711
+多明尼加共和國 | DOM | 2023 | 50.4232331535611 | 4.29425303998525
+多明尼加共和國 | DOM | 2024 | 51.4770108813599 | 4.45398448187972
+牙買加 | JAM | 2010 | 39.3628808864266 | 5.26899732039303
+牙買加 | JAM | 2011 | 39.2890120036934 | 5.64728677796925
+牙買加 | JAM | 2012 | 39.2243767313019 | 5.77144048591992
+牙買加 | JAM | 2013 | 39.1320406278855 | 5.97047963265033
+牙買加 | JAM | 2014 | 39.0489381348107 | 5.97248983885497
+牙買加 | JAM | 2015 | 39.0489381348107 | 5.85612196392822
+牙買加 | JAM | 2016 | 39.0489381348107 | 6.09831998420425
+牙買加 | JAM | 2017 | 39.0489381348107 | 5.91067054770002
+牙買加 | JAM | 2018 | 39.0489381348107 | 5.90087317528371
+牙買加 | JAM | 2019 | 39.0489381348107 | 6.30529102020964
+牙買加 | JAM | 2020 | 39.0489381348107 | 7.72056947491963
+牙買加 | JAM | 2021 | 39.0489381348107 | 7.38277756245127
+牙買加 | JAM | 2022 | 39.0489381348107 | 6.79979684725228
+牙買加 | JAM | 2023 | 39.0489381348107 | 7.78255886920727
+牙買加 | JAM | 2024 | 39.0489381348107 | 7.96875195089791
+【結束 RG81】

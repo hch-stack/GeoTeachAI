@@ -1,0 +1,9 @@
+World Bank WDI｜2022 年，須連原站。依 countryiso3code 和 date 逐筆對齊。核對 indicator.id、lastupdated 及 pages，排除地區合計和空值，分母須正。人口÷陸地面積，再與密度欄相減。三欄不是三個獨立來源。陸地面積不等於國土總面積，年中估計不等於普查常住人口。
+SP.POP.TOTL 年中人口（人）
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL?date=2022&format=json&per_page=400
+G-G5030 陸地面積（km²）
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.TOTL.K2?date=2022&format=json&per_page=400
+G-G5029 人口密度（人/km²）
+https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?date=2022&format=json&per_page=400
+對照日本與韓國的固定資料 C03 https://hch-stack.github.io/GeoTeachAI/lite/C03.txt
+巴西 IBGE 普查 R3901 只作口徑比較 https://hch-stack.github.io/GeoTeachAI/lite/R3901.txt

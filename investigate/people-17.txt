@@ -1,0 +1,259 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG77】加勒比海島國｜人口稠密與都市化
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)", "SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json
+https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG77.json
+完整固定表 45 筆
+圖上單位 line 人口密度（人／平方公里陸地）
+圖上單位 line 都市人口占比（%）
+圖上單位 scatter 人／平方公里陸地、%
+RG77 加勒比海島國｜人口稠密與都市化
+巴哈馬、巴貝多、千里達及托巴哥｜2010–2024，共同有值 15 年｜人／平方公里陸地、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+The World Bank: World Development Indicators: EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB) | SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG77.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG77 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG77-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG77.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG77.csv
+共 45 筆。第一列核對 巴哈馬 | BHS | 2010 | 36.7110889110889 | 82.4198104431593
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG77.json
+畫圖 1 巴哈馬｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BHS&metric=EN.POP.DNST
+畫圖 2 巴哈馬｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BHS&metric=SP.URB.TOTL.IN.ZS
+畫圖 3 巴哈馬｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=BHS
+畫圖 4 巴貝多｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BRB&metric=EN.POP.DNST
+畫圖 5 巴貝多｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=BRB&metric=SP.URB.TOTL.IN.ZS
+畫圖 6 巴貝多｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=BRB
+畫圖 7 千里達及托巴哥｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=TTO&metric=EN.POP.DNST
+畫圖 8 千里達及托巴哥｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=line&country=TTO&metric=SP.URB.TOTL.IN.ZS
+畫圖 9 千里達及托巴哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG77&year=2010-2024&chart=scatter&country=TTO
+經濟體 | 代碼 | 年份 | 人口密度（人／平方公里陸地） | 都市人口占比（%）
+巴哈馬 | BHS | 2010 | 36.7110889110889 | 82.4198104431593
+巴哈馬 | BHS | 2011 | 37.1357642357642 | 82.4130347470308
+巴哈馬 | BHS | 2012 | 37.5093906093906 | 82.3947485339925
+巴哈馬 | BHS | 2013 | 37.8574425574426 | 82.3635791100868
+巴哈馬 | BHS | 2014 | 38.1916083916084 | 82.3180931037043
+巴哈馬 | BHS | 2015 | 38.4961038961039 | 82.2568571432361
+巴哈馬 | BHS | 2016 | 38.7667332667333 | 82.1784378570728
+巴哈馬 | BHS | 2017 | 39.0094905094905 | 82.0814018736052
+巴哈馬 | BHS | 2018 | 39.2324675324675 | 81.9643158212241
+巴哈馬 | BHS | 2019 | 39.4280719280719 | 81.8257463283204
+巴哈馬 | BHS | 2020 | 39.5467532467532 | 81.6642600232849
+巴哈馬 | BHS | 2021 | 39.5977022977023 | 81.4784235345083
+巴哈馬 | BHS | 2022 | 39.7140859140859 | 81.3200717047725
+巴哈馬 | BHS | 2023 | 39.9040959040959 | 81.3213799173676
+巴哈馬 | BHS | 2024 | 40.0882117882118 | 81.3249262966481
+巴貝多 | BRB | 2010 | 640.1 | 59.2366008990356
+巴貝多 | BRB | 2011 | 642.183720930233 | 59.236693205614
+巴貝多 | BRB | 2012 | 644.041860465116 | 59.2372151062924
+巴貝多 | BRB | 2013 | 645.732558139535 | 59.2385370835674
+巴貝多 | BRB | 2014 | 647.320930232558 | 59.2410313429534
+巴貝多 | BRB | 2015 | 648.813953488372 | 59.2450700899645
+巴貝多 | BRB | 2016 | 650.227906976744 | 59.2510255301153
+巴貝多 | BRB | 2017 | 651.560465116279 | 59.25926986892
+巴貝多 | BRB | 2018 | 652.816279069767 | 59.270175311893
+巴貝多 | BRB | 2019 | 653.96976744186 | 59.2841140645486
+巴貝多 | BRB | 2020 | 655.111627906977 | 59.3014583324011
+巴貝多 | BRB | 2021 | 656.155813953488 | 59.3220365433819
+巴貝多 | BRB | 2022 | 656.553488372093 | 59.3538514107686
+巴貝多 | BRB | 2023 | 656.595348837209 | 59.4235740235775
+巴貝多 | BRB | 2024 | 655.375870069606 | 59.5397032429174
+千里達及托巴哥 | TTO | 2010 | 256.86432748538 | 54.0899565963587
+千里達及托巴哥 | TTO | 2011 | 258.873099415205 | 53.9253615474727
+千里達及托巴哥 | TTO | 2012 | 260.271734892788 | 53.9254053431618
+千里達及托巴哥 | TTO | 2013 | 261.317153996101 | 53.9255789963372
+千里達及托巴哥 | TTO | 2014 | 262.250097465887 | 53.9259699537793
+千里達及托巴哥 | TTO | 2015 | 263.09298245614 | 53.926665238022
+千里達及托巴哥 | TTO | 2016 | 263.917153996101 | 53.9277523084951
+千里達及托巴哥 | TTO | 2017 | 264.450877192982 | 53.9293186833833
+千里達及托巴哥 | TTO | 2018 | 264.949902534113 | 53.9314518934907
+千里達及托巴哥 | TTO | 2019 | 265.884015594542 | 53.9342394732739
+千里達及托巴哥 | TTO | 2020 | 266.418128654971 | 53.9377689584806
+千里達及托巴哥 | TTO | 2021 | 266.580506822612 | 53.9421278853848
+千里達及托巴哥 | TTO | 2022 | 266.238791423002 | 53.9474037904998
+千里達及托巴哥 | TTO | 2023 | 266.67511700468 | 53.9536842104572
+千里達及托巴哥 | TTO | 2024 | 266.835608424337 | 53.961056681951
+【結束 RG77】
+【RG82】拉丁美洲｜幼年與高齡
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.0014.TO.ZS": "United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division", "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG82.json
+完整固定表 45 筆
+圖上單位 line 零至十四歲人口占比（%）
+圖上單位 line 65 歲以上人口占比（%）
+圖上單位 scatter %、%
+RG82 拉丁美洲｜幼年與高齡
+墨西哥、巴西、阿根廷｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。零至十四歲人口占比：含14歲。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+The World Bank: World Development Indicators: SP.POP.0014.TO.ZS Population ages 0-14 (% of total population) — United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division | SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG82.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG82 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG82-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG82.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG82.csv
+共 45 筆。第一列核對 墨西哥 | MEX | 2010 | 29.7720329865474 | 6.09750132223508
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG82.json
+畫圖 1 阿根廷｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=ARG&metric=SP.POP.0014.TO.ZS
+畫圖 2 阿根廷｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=ARG&metric=SP.POP.65UP.TO.ZS
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=ARG
+畫圖 4 巴西｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=BRA&metric=SP.POP.0014.TO.ZS
+畫圖 5 巴西｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=BRA&metric=SP.POP.65UP.TO.ZS
+畫圖 6 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=BRA
+畫圖 7 墨西哥｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=MEX&metric=SP.POP.0014.TO.ZS
+畫圖 8 墨西哥｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=line&country=MEX&metric=SP.POP.65UP.TO.ZS
+畫圖 9 墨西哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG82&year=2010-2024&chart=scatter&country=MEX
+經濟體 | 代碼 | 年份 | 零至十四歲人口占比（%） | 65 歲以上人口占比（%）
+墨西哥 | MEX | 2010 | 29.7720329865474 | 6.09750132223508
+墨西哥 | MEX | 2011 | 29.3751716772477 | 6.18329821949573
+墨西哥 | MEX | 2012 | 29.0183118156619 | 6.28324051040382
+墨西哥 | MEX | 2013 | 28.6828647635981 | 6.39365899489954
+墨西哥 | MEX | 2014 | 28.3445326761251 | 6.51446394948331
+墨西哥 | MEX | 2015 | 27.9777528149171 | 6.65084837815842
+墨西哥 | MEX | 2016 | 27.5802572831292 | 6.8015894842814
+墨西哥 | MEX | 2017 | 27.1658495783116 | 6.96592017390268
+墨西哥 | MEX | 2018 | 26.7483787169189 | 7.14422403295026
+墨西哥 | MEX | 2019 | 26.3467733838135 | 7.33464157467799
+墨西哥 | MEX | 2020 | 25.9842947015035 | 7.48607987451515
+墨西哥 | MEX | 2021 | 25.6612568545109 | 7.58575873574664
+墨西哥 | MEX | 2022 | 25.3113209855908 | 7.74526983999124
+墨西哥 | MEX | 2023 | 24.9179721383635 | 7.98664578990007
+墨西哥 | MEX | 2024 | 24.5094927322392 | 8.24857017950351
+巴西 | BRA | 2010 | 24.7077541372658 | 6.66688609315066
+巴西 | BRA | 2011 | 24.2289729512882 | 6.88200029275714
+巴西 | BRA | 2012 | 23.7494519491259 | 7.11476668920292
+巴西 | BRA | 2013 | 23.2696192059022 | 7.37028483055902
+巴西 | BRA | 2014 | 22.8142776949133 | 7.65357587023447
+巴西 | BRA | 2015 | 22.4022029603472 | 7.95680732355772
+巴西 | BRA | 2016 | 22.0157734610601 | 8.26857395268557
+巴西 | BRA | 2017 | 21.6593948870768 | 8.5916529152697
+巴西 | BRA | 2018 | 21.3525316348572 | 8.92785021515533
+巴西 | BRA | 2019 | 21.0598118773538 | 9.27307434876159
+巴西 | BRA | 2020 | 20.7566949222876 | 9.59866487647293
+巴西 | BRA | 2021 | 20.4706372304111 | 9.91109990998152
+巴西 | BRA | 2022 | 20.2024769910192 | 10.251784783293
+巴西 | BRA | 2023 | 19.9359520540445 | 10.6336314676644
+巴西 | BRA | 2024 | 19.6651396335929 | 11.0491844889702
+阿根廷 | ARG | 2010 | 25.680586139157 | 10.4021031811045
+阿根廷 | ARG | 2011 | 25.4937170237217 | 10.5160940359427
+阿根廷 | ARG | 2012 | 25.3153574386188 | 10.6423346589394
+阿根廷 | ARG | 2013 | 25.1502863661773 | 10.7671573801093
+阿根廷 | ARG | 2014 | 25.0138297580693 | 10.894142131574
+阿根廷 | ARG | 2015 | 24.887393365487 | 11.0315216694284
+阿根廷 | ARG | 2016 | 24.7475897865741 | 11.1688143183761
+阿根廷 | ARG | 2017 | 24.5791315086803 | 11.3071247613454
+阿根廷 | ARG | 2018 | 24.3732916411389 | 11.4636515159043
+阿根廷 | ARG | 2019 | 24.0972913239252 | 11.6325391913594
+阿根廷 | ARG | 2020 | 23.6990914612707 | 11.7934339853714
+阿根廷 | ARG | 2021 | 23.2387470933239 | 11.9186207827562
+阿根廷 | ARG | 2022 | 22.7507462136988 | 12.0340800139112
+阿根廷 | ARG | 2023 | 22.190657287242 | 12.2030217969226
+阿根廷 | ARG | 2024 | 21.6039426858612 | 12.4160041547474
+【結束 RG82】
+【RG83】南美南部｜經濟與人口年增率
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.MKTP.KD.ZG": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "SP.POP.GROW": "World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from total population;\nPopulation and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG83.json
+完整固定表 45 筆
+圖上單位 line 實質 GDP 年增率（%）
+圖上單位 line 人口年成長率（%）
+圖上單位 scatter %、%
+RG83 南美南部｜經濟與人口年增率
+智利、阿根廷、烏拉圭｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。實質 GDP 年增率：NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。人口年成長率：可為負值。排除區域合計和缺值。
+The World Bank: World Development Indicators: NY.GDP.MKTP.KD.ZG GDP (annual % growth) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG83.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG83 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG83-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG83.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG83.csv
+共 45 筆。第一列核對 智利 | CHL | 2010 | 5.85165102224047 | 1.00455362363927
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG83.json
+畫圖 1 阿根廷｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=line&country=ARG&metric=NY.GDP.MKTP.KD.ZG
+畫圖 2 阿根廷｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=line&country=ARG&metric=SP.POP.GROW
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=scatter&country=ARG
+畫圖 4 智利｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=line&country=CHL&metric=NY.GDP.MKTP.KD.ZG
+畫圖 5 智利｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=line&country=CHL&metric=SP.POP.GROW
+畫圖 6 智利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=scatter&country=CHL
+畫圖 7 烏拉圭｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=line&country=URY&metric=NY.GDP.MKTP.KD.ZG
+畫圖 8 烏拉圭｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=line&country=URY&metric=SP.POP.GROW
+畫圖 9 烏拉圭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG83&year=2010-2024&chart=scatter&country=URY
+經濟體 | 代碼 | 年份 | 實質 GDP 年增率（%） | 人口年成長率（%）
+智利 | CHL | 2010 | 5.85165102224047 | 1.00455362363927
+智利 | CHL | 2011 | 6.22389678509138 | 0.986604121119825
+智利 | CHL | 2012 | 6.15534001855494 | 0.959562935237505
+智利 | CHL | 2013 | 3.30850824710085 | 0.95374468290385
+智利 | CHL | 2014 | 1.79264947139259 | 0.996818460180589
+智利 | CHL | 2015 | 2.15194249981184 | 1.0215666887643
+智利 | CHL | 2016 | 1.753038749071 | 1.2094154366484
+智利 | CHL | 2017 | 1.35769537343957 | 1.58394825779579
+智利 | CHL | 2018 | 3.99002947789977 | 1.78538584857741
+智利 | CHL | 2019 | 0.644223402631923 | 1.59911795256016
+智利 | CHL | 2020 | -6.1396969411886 | 0.896491953505063
+智利 | CHL | 2021 | 11.3374032409913 | 0.441498091207504
+智利 | CHL | 2022 | 2.06391864254198 | 0.495789591494285
+智利 | CHL | 2023 | 0.677024831595858 | 0.53962870957127
+智利 | CHL | 2024 | 2.80512637106611 | 0.537425495656651
+阿根廷 | ARG | 2010 | 10.1253981561002 | 1.05636332156278
+阿根廷 | ARG | 2011 | 6.00395169280579 | 1.06474009749784
+阿根廷 | ARG | 2012 | -1.0264204544321 | 1.0276613644946
+阿根廷 | ARG | 2013 | 2.40532378079436 | 0.992958989681133
+阿根廷 | ARG | 2014 | -2.51261532081394 | 1.0317435786984
+阿根廷 | ARG | 2015 | 2.73115982828944 | 1.04725888735726
+阿根廷 | ARG | 2016 | -2.08032784377811 | 0.968911125580978
+阿根廷 | ARG | 2017 | 2.81850297775918 | 0.881249595012674
+阿根廷 | ARG | 2018 | -2.61739646282038 | 0.822969480473088
+阿根廷 | ARG | 2019 | -2.00086100285785 | 0.710900853077743
+阿根廷 | ARG | 2020 | -9.9004848136464 | 0.484665636741261
+阿根廷 | ARG | 2021 | 10.4418119882506 | 0.265879395046274
+阿根廷 | ARG | 2022 | 6.02074537534855 | 0.210808731072658
+阿根廷 | ARG | 2023 | -1.85083248050834 | 0.286976121920089
+阿根廷 | ARG | 2024 | -1.36775735485594 | 0.345829819817895
+烏拉圭 | URY | 2010 | 7.8034096507169 | 0.256129913246022
+烏拉圭 | URY | 2011 | 5.16213302463606 | 0.248141512237734
+烏拉圭 | URY | 2012 | 3.53817872056869 | 0.257451630638359
+烏拉圭 | URY | 2013 | 4.63753862902416 | 0.297452387025821
+烏拉圭 | URY | 2014 | 3.23879122952364 | 0.328187100513488
+烏拉圭 | URY | 2015 | 0.370741257681345 | 0.347483697847475
+烏拉圭 | URY | 2016 | 1.68979822971775 | 0.333941294134426
+烏拉圭 | URY | 2017 | 1.74037649141989 | 0.270549143036717
+烏拉圭 | URY | 2018 | 0.164777608846705 | 0.179744266709225
+烏拉圭 | URY | 2019 | 0.928351027546341 | 0.0786838170441181
+烏拉圭 | URY | 2020 | -7.35732706897301 | 0.0518527053450753
+烏拉圭 | URY | 2021 | 5.84427325018082 | -0.0668956092956434
+烏拉圭 | URY | 2022 | 4.60623000920732 | -0.170369337727093
+烏拉圭 | URY | 2023 | 0.761749241321681 | -0.0835522251458198
+烏拉圭 | URY | 2024 | 3.32575905957381 | -0.0440759548302792
+【結束 RG83】

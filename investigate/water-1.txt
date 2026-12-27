@@ -1,0 +1,469 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【C107】北非｜農業取水占淡水取水
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.H2O.FWAG.ZS": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.H2O.FWAG.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C107.json
+完整固定表 3 筆
+圖上單位 bar %
+C107 北非｜農業取水占淡水取水
+2022 年｜埃及、摩洛哥、突尼西亞｜%
+只比較所列三地，不代表整個區域。取水量非耗水量。
+The World Bank: World Development Indicators: ER.H2O.FWAG.ZS Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal) — AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C107.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C107 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C107-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C107.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C107.csv
+共 3 筆。第一列核對 埃及 | EGY | 2022 | 79.16129032 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C107.json
+畫圖 1 北非｜農業取水占淡水取水 · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=C107&year=2022&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+埃及 | EGY | 2022 | 79.16129032 | %
+摩洛哥 | MAR | 2022 | 87.7768191 | %
+突尼西亞 | TUN | 2022 | 75.54217539 | %
+【結束 C107】
+【C108】中亞｜人均內部可再生淡水資源
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.H2O.INTR.PC": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.H2O.INTR.PC?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C108.json
+完整固定表 3 筆
+圖上單位 bar 立方公尺／人
+C108 中亞｜人均內部可再生淡水資源
+2022 年｜哈薩克、烏茲別克、吉爾吉斯｜立方公尺／人
+只比較所列三地，不代表整個區域。不含跨境流入，不代表可供飲用水
+The World Bank: World Development Indicators: ER.H2O.INTR.PC Renewable internal freshwater resources per capita (cubic meters) — AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C108.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C108 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C108-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C108.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C108.csv
+共 3 筆。第一列核對 哈薩克 | KAZ | 2022 | 3211.94189514754 | 立方公尺／人
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C108.json
+畫圖 1 中亞｜人均內部可再生淡水資源 · 2022 bar  https://hch-stack.github.io/GeoTeachAI/?id=C108&year=2022&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+哈薩克 | KAZ | 2022 | 3211.94189514754 | 立方公尺／人
+烏茲別克 | UZB | 2022 | 467.672831084959 | 立方公尺／人
+吉爾吉斯 | KGZ | 2022 | 7014.83250707505 | 立方公尺／人
+【結束 C108】
+【C110】陸域及海洋保護區占比
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.PTD.TOTL.ZS": "Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.PTD.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C110.json
+完整固定表 213 筆
+圖上單位 map %
+圖上單位 bar %
+C110 陸域及海洋保護區占比
+2024 年，213 個經濟體｜%
+經濟體包含地區，不能當成主權國家清單。未列者不補零。不代表實際保育效果，分母為總領域面積，海陸範圍依來源定義
+The World Bank: World Development Indicators: ER.PTD.TOTL.ZS Terrestrial and marine protected areas (% of total territorial area) — Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405; International Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/ER.PTD.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 比較比例或密度，跨圖比較要使用相同級距，未配對留灰。 留意 比率須核對分母，分位數同色不保證跨圖數值相同。
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C110.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C110 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
+Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C110-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C110.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C110.csv
+共 213 筆。第一列核對 荷屬阿魯巴 | ABW | 2024 | 0.1
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C110.json
+配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
+未配對 GIB
+畫圖 1 陸域及海洋保護區占比（%） · 2024 map world https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=map&method=quantile
+畫圖 2 陸域及海洋保護區占比（%） · 2024 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=bar&top=5
+畫圖 3 陸域及海洋保護區占比（%） · 2024 · 有值前10名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=bar&top=10
+經濟體 | 代碼 | 年份 | 數值
+荷屬阿魯巴 | ABW | 2024 | 0.1
+阿富汗 | AFG | 2024 | 3.6
+安哥拉 | AGO | 2024 | 7.7
+阿爾巴尼亞 | ALB | 2024 | 18.0
+安道爾 | AND | 2024 | 27.3
+阿拉伯聯合大公國 | ARE | 2024 | 16.1
+阿根廷 | ARG | 2024 | 9.7
+亞美尼亞 | ARM | 2024 | 38.9
+美屬薩摩亞 | ASM | 2024 | 8.7
+安地卡及巴布達 | ATG | 2024 | 0.8
+澳洲 | AUS | 2024 | 33.5
+奧地利 | AUT | 2024 | 29.6
+亞塞拜然 | AZE | 2024 | 12.0
+蒲隆地 | BDI | 2024 | 7.6
+比利時 | BEL | 2024 | 18.5
+貝南 | BEN | 2024 | 23.5
+布吉納法索 | BFA | 2024 | 16.5
+孟加拉 | BGD | 2024 | 5.6
+保加利亞 | BGR | 2024 | 35.6
+巴林 | BHR | 2024 | 20.6
+巴哈馬 | BHS | 2024 | 8.3
+波士尼亞與赫塞哥維納 | BIH | 2024 | 9.5
+白俄羅斯 | BLR | 2024 | 9.4
+貝里斯 | BLZ | 2024 | 26.8
+百慕達 | BMU | 2024 | 0.0
+玻利維亞 | BOL | 2024 | 30.9
+巴西 | BRA | 2024 | 29.4
+巴貝多 | BRB | 2024 | 0.1
+汶萊 | BRN | 2024 | 7.5
+不丹 | BTN | 2024 | 51.6
+波札那 | BWA | 2024 | 29.1
+中非共和國 | CAF | 2024 | 14.8
+加拿大 | CAN | 2024 | 11.6
+瑞士 | CHE | 2024 | 12.5
+智利 | CHL | 2024 | 37.9
+中國 | CHN | 2024 | 14.7
+象牙海岸 | CIV | 2024 | 14.9
+喀麥隆 | CMR | 2024 | 11.0
+剛果（金夏沙） | COD | 2024 | 14.9
+剛果（布拉薩） | COG | 2024 | 33.3
+哥倫比亞 | COL | 2024 | 26.4
+葛摩 | COM | 2024 | 0.7
+維德角 | CPV | 2024 | 0.2
+哥斯大黎加 | CRI | 2024 | 28.2
+古巴 | CUB | 2024 | 6.9
+庫拉索 | CUW | 2024 | 0.3
+開曼群島 | CYM | 2024 | 0.1
+賽普勒斯 | CYP | 2024 | 11.1
+捷克 | CZE | 2024 | 21.9
+德國 | DEU | 2024 | 40.1
+吉布地 | DJI | 2024 | 1.2
+多米尼克 | DMA | 2024 | 0.6
+丹麥 | DNK | 2024 | 17.7
+多明尼加共和國 | DOM | 2024 | 15.3
+阿爾及利亞 | DZA | 2024 | 4.4
+厄瓜多 | ECU | 2024 | 20.1
+埃及 | EGY | 2024 | 11.5
+厄利垂亞 | ERI | 2024 | 0.0
+西班牙 | ESP | 2024 | 17.9
+愛沙尼亞 | EST | 2024 | 20.8
+衣索比亞 | ETH | 2024 | 17.0
+芬蘭 | FIN | 2024 | 13.3
+斐濟 | FJI | 2024 | 1.0
+法國 | FRA | 2024 | 36.8
+法羅群島 | FRO | 2024 | 0.0
+密克羅尼西亞 | FSM | 2024 | 0.0
+加彭 | GAB | 2024 | 24.5
+英國 | GBR | 2024 | 42.1
+喬治亞 | GEO | 2024 | 17.4
+迦納 | GHA | 2024 | 7.7
+直布羅陀 | GIB | 2024 | 0.5
+幾內亞 | GIN | 2024 | 26.2
+甘比亞 | GMB | 2024 | 2.9
+幾內亞比索 | GNB | 2024 | 13.2
+赤道幾內亞 | GNQ | 2024 | 1.8
+希臘 | GRC | 2024 | 11.2
+格瑞那達 | GRD | 2024 | 0.2
+格陵蘭 | GRL | 2024 | 22.6
+瓜地馬拉 | GTM | 2024 | 10.2
+關島 | GUM | 2024 | 0.0
+蓋亞那 | GUY | 2024 | 5.1
+香港 | HKG | 2024 | 42.0
+宏都拉斯 | HND | 2024 | 11.2
+克羅埃西亞 | HRV | 2024 | 24.1
+海地 | HTI | 2024 | 3.0
+匈牙利 | HUN | 2024 | 22.6
+印尼 | IDN | 2024 | 5.2
+曼島 | IMN | 2024 | 4.6
+印度 | IND | 2024 | 4.5
+愛爾蘭 | IRL | 2024 | 4.1
+伊朗 | IRN | 2024 | 7.7
+伊拉克 | IRQ | 2024 | 1.5
+冰島 | ISL | 2024 | 2.9
+以色列 | ISR | 2024 | 12.2
+義大利 | ITA | 2024 | 14.6
+牙買加 | JAM | 2024 | 1.6
+約旦 | JOR | 2024 | 5.4
+日本 | JPN | 2024 | 15.1
+哈薩克 | KAZ | 2024 | 11.9
+肯亞 | KEN | 2024 | 11.8
+吉爾吉斯 | KGZ | 2024 | 6.8
+柬埔寨 | KHM | 2024 | 31.8
+吉里巴斯 | KIR | 2024 | 11.9
+聖克里斯多福及尼維斯 | KNA | 2024 | 4.8
+韓國 | KOR | 2024 | 5.8
+科威特 | KWT | 2024 | 11.5
+寮國 | LAO | 2024 | 18.8
+黎巴嫩 | LBN | 2024 | 2.9
+賴比瑞亞 | LBR | 2024 | 1.2
+利比亞 | LBY | 2024 | 0.2
+聖露西亞 | LCA | 2024 | 1.0
+列支敦斯登 | LIE | 2024 | 44.8
+斯里蘭卡 | LKA | 2024 | 3.4
+賴索托 | LSO | 2024 | 23.4
+立陶宛 | LTU | 2024 | 18.3
+盧森堡 | LUX | 2024 | 38.7
+拉脫維亞 | LVA | 2024 | 17.9
+法屬聖馬丁 | MAF | 2024 | 92.3
+摩洛哥 | MAR | 2024 | 1.4
+摩納哥 | MCO | 2024 | 99.5
+摩爾多瓦 | MDA | 2024 | 11.5
+馬達加斯加 | MDG | 2024 | 5.1
+馬爾地夫 | MDV | 2024 | 0.1
+墨西哥 | MEX | 2024 | 19.9
+馬紹爾群島 | MHL | 2024 | 0.3
+北馬其頓 | MKD | 2024 | 28.2
+馬利 | MLI | 2024 | 7.5
+馬爾他 | MLT | 2024 | 8.0
+緬甸 | MMR | 2024 | 4.0
+蒙特內哥羅 | MNE | 2024 | 16.1
+蒙古 | MNG | 2024 | 19.8
+北馬利安納群島 | MNP | 2024 | 32.4
+莫三比克 | MOZ | 2024 | 18.0
+茅利塔尼亞 | MRT | 2024 | 1.0
+模里西斯 | MUS | 2024 | 0.0
+馬拉威 | MWI | 2024 | 23.1
+馬來西亞 | MYS | 2024 | 8.4
+納米比亞 | NAM | 2024 | 24.4
+新喀里多尼亞 | NCL | 2024 | 99.4
+尼日 | NER | 2024 | 18.2
+奈及利亞 | NGA | 2024 | 11.6
+尼加拉瓜 | NIC | 2024 | 10.1
+荷蘭 | NLD | 2024 | 29.8
+挪威 | NOR | 2024 | 5.4
+尼泊爾 | NPL | 2024 | 23.6
+諾魯 | NRU | 2024 | 0.0
+紐西蘭 | NZL | 2024 | 30.6
+阿曼 | OMN | 2024 | 18.3
+巴基斯坦 | PAK | 2024 | 15.3
+巴拿馬 | PAN | 2024 | 27.2
+秘魯 | PER | 2024 | 16.8
+菲律賓 | PHL | 2024 | 3.6
+帛琉 | PLW | 2024 | 98.0
+巴布亞紐幾內亞 | PNG | 2024 | 0.7
+波蘭 | POL | 2024 | 38.2
+波多黎各 | PRI | 2024 | 2.1
+北韓 | PRK | 2024 | 1.3
+葡萄牙 | PRT | 2024 | 17.1
+巴拉圭 | PRY | 2024 | 14.9
+巴勒斯坦自治區 | PSE | 2024 | 10.0
+法屬玻里尼西亞 | PYF | 2024 | 0.0
+卡達 | QAT | 2024 | 5.8
+羅馬尼亞 | ROU | 2024 | 24.3
+俄羅斯 | RUS | 2024 | 8.6
+盧安達 | RWA | 2024 | 9.1
+沙烏地阿拉伯 | SAU | 2024 | 17.0
+蘇丹 | SDN | 2024 | 2.8
+塞內加爾 | SEN | 2024 | 15.6
+新加坡 | SGP | 2024 | 2.1
+索羅門群島 | SLB | 2024 | 0.2
+獅子山 | SLE | 2024 | 5.1
+薩爾瓦多 | SLV | 2024 | 2.1
+索馬利亞 | SOM | 2024 | 0.0
+塞爾維亞 | SRB | 2024 | 13.4
+南蘇丹 | SSD | 2024 | 15.4
+聖多美普林西比 | STP | 2024 | 0.2
+蘇利南 | SUR | 2024 | 8.6
+斯洛伐克 | SVK | 2024 | 37.5
+斯洛維尼亞 | SVN | 2024 | 40.2
+瑞典 | SWE | 2024 | 15.6
+史瓦帝尼 | SWZ | 2024 | 4.2
+荷屬聖馬丁 | SXM | 2024 | 4.8
+塞席爾 | SYC | 2024 | 32.6
+敘利亞 | SYR | 2024 | 0.7
+土克斯及開科斯群島 | TCA | 2024 | 0.5
+查德 | TCD | 2024 | 21.0
+多哥 | TGO | 2024 | 22.3
+泰國 | THA | 2024 | 13.4
+塔吉克 | TJK | 2024 | 22.6
+土庫曼 | TKM | 2024 | 4.3
+東帝汶 | TLS | 2024 | 4.7
+東加 | TON | 2024 | 0.1
+千里達及托巴哥 | TTO | 2024 | 2.0
+突尼西亞 | TUN | 2024 | 5.2
+土耳其 | TUR | 2024 | 5.7
+吐瓦魯 | TUV | 2024 | 0.0
+坦尚尼亞 | TZA | 2024 | 32.3
+烏干達 | UGA | 2024 | 16.1
+烏克蘭 | UKR | 2024 | 17.7
+烏拉圭 | URY | 2024 | 2.4
+美國 | USA | 2024 | 15.8
+烏茲別克 | UZB | 2024 | 9.5
+聖文森及格瑞那丁 | VCT | 2024 | 0.5
+委內瑞拉 | VEN | 2024 | 39.0
+英屬維京群島 | VGB | 2024 | 0.0
+美屬維京群島 | VIR | 2024 | 0.9
+越南 | VNM | 2024 | 2.9
+萬那杜 | VUT | 2024 | 0.1
+薩摩亞 | WSM | 2024 | 0.3
+葉門 | YEM | 2024 | 0.7
+南非 | ZAF | 2024 | 12.8
+尚比亞 | ZMB | 2024 | 41.3
+辛巴威 | ZWE | 2024 | 28.3
+【結束 C110】
+【C47】水庫、河川、所在地與功能
+來源查證 已辨認提供機關｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/32726
+https://hch-stack.github.io/GeoTeachAI/review/C47.json
+完整固定表 40 筆
+圖上單位 bar 項
+C47 水庫、河川、所在地與功能
+2025｜項
+依原表頓號拆列用途計數。功能多寡無法衡量供水能力或防洪效果。
+經濟部水利署 · 32726 · 水庫、河川、所在地與功能 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/32726
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C47.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C47 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C47-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C47.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C47.csv
+共 40 筆。第一列核對 新山水庫 | 1 | 基隆河支流大武崙溪支流新山溪 | 公共給水
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C47.json
+畫圖 1 2025｜水庫登載功能項數 bar  https://hch-stack.github.io/GeoTeachAI/?id=C47&year=2025&chart=bar
+水庫 | 功能項數 | 河川 | 功能
+新山水庫 | 1 | 基隆河支流大武崙溪支流新山溪 | 公共給水
+西勢水庫 | 1 | 基隆河支流西勢溪 | 公共給水
+翡翠水庫 | 3 | 新店溪支流北勢溪 | 公共給水、發電、防洪
+直潭壩 | 1 | 淡水河支流新店溪 | 公共給水
+石門水庫 | 5 | 淡水河支流大漢溪 | 灌溉、公共給水、發電、防洪、觀光
+寶山水庫 | 1 | 頭前溪支流柴梳溪、頭前溪支流上坪溪(越域取水) | 公共給水
+寶山第二水庫 | 2 | 中港溪(越域取水－上坪溪) | 公共給水、工業用水
+大埔水庫 | 3 | 中港溪支流峨眉溪 | 灌溉、工業用水、防洪
+永和山水庫 | 2 | 中港溪支流北坑溝、中港溪支流南庄溪 (越域引水) | 公共給水、工業用水
+明德水庫 | 4 | 後龍溪支流老田寮溪 | 公共給水、灌溉、工業用水、觀光
+鯉魚潭水庫 | 3 | 大安溪支流景山溪 | 公共給水、灌溉、觀光
+德基水庫 | 3 | 大甲溪、大甲溪支流志樂溪 | 發電、防洪、觀光
+谷關水庫 | 1 | 大甲溪、大甲溪支流小雪溪 | 發電
+石岡壩 | 3 | 大甲溪 | 公共給水、灌溉、觀光
+霧社水庫 | 1 | 濁水溪支流霧社溪 | 發電
+日月潭水庫 | 3 | 濁水溪(武界壩越域引水至水社水尾溪) | 發電、公共給水、觀光
+集集攔河堰 | 3 | 濁水溪 | 公共給水、灌溉、工業用水
+湖山水庫 | 1 | 北港溪支流、清水溪 | 公共給水
+仁義潭水庫 | 2 | 八掌溪(引水渠) | 公共給水、觀光
+蘭潭水庫 | 2 | 八掌溪 | 公共給水、觀光
+鹿寮溪水庫 | 1 | 八掌溪支流頭前溪支流鹿寮溪 | 灌溉
+白河水庫 | 3 | 急水溪支流白水溪 | 公共給水、灌溉、觀光
+尖山埤水庫 | 2 | 急水溪支流龜重溪上游支流 | 灌溉、觀光
+德元埤水庫 | 1 | 急水溪支流塭厝廓溪 | 灌溉
+烏山頭水庫 | 3 | 曾文溪支流官田溪、曾文溪(越域引水) | 公共給水、灌溉、觀光
+曾文水庫 | 5 | 曾文溪 | 公共給水、灌溉、觀光、發電、防洪
+南化水庫 | 1 | 曾文溪支流後堀溪、高屏溪支流旗山溪(越域引水) | 公共給水
+鏡面水庫 | 2 | 曾文溪支流菜寮溪支流鏡面溪 | 公共給水、灌溉
+鹽水埤水庫 | 1 | 鹽水溪支流茄苳溪 | 灌溉
+虎頭埤水庫 | 2 | 鹽水溪支流茄苓崁溪 | 灌溉、觀光
+阿公店水庫 | 3 | 阿公店溪、高屏溪支流旗山溪(越域引水) | 公共給水、灌溉、防洪
+鳳山水庫 | 3 | 高屏溪及東港溪（越域引水） | 公共給水、工業用水、觀光
+澄清湖水庫 | 3 | 高屏溪(抽水) | 公共給水、灌溉、觀光
+牡丹水庫 | 3 | 四重溪支流汝仍溪、牡丹溪 | 灌溉、公共給水、觀光
+成功水庫 | 1 | 港底溪及紅羅越域引水 | 公共給水
+興仁水庫 | 1 | 雙港溪支流及菜園越域引水 | 公共給水
+東衛水庫 | 1 | 東衛里(天然積水) | 公共給水
+小池水庫 | 1 | 大池村(天然積水) | 公共給水
+西安水庫 | 1 | 西安村(天然積水) | 公共給水
+七美水庫 | 1 | 東湖村(天然積水) | 公共給水
+【結束 C47】
+【G-D01】世界主要河川
+來源查證 候選可讀，仍待比對｜HydroSHEDS · 產品不同，原始獨立性未證。已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+延伸核對 HydroSHEDS｜產品不同，原始獨立性未證
+https://www.hydrosheds.org/products/hydrorivers
+已讀 HydroRIVERS 說明；另查河網線段與河流識別碼，勿用單段代表全河。河網不直接證實三角洲範圍及流量。
+https://hch-stack.github.io/GeoTeachAI/review/G-D01.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip
+【結束 G-D01】
+【G-HM5310】菲沙河流域的河谷通道
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Fraser River 1859」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Fraser River 1859」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5310.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/fraser_river_bc_1859.jpg
+https://maps.lib.utexas.edu/maps/historical/history_americas.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5310】
+【G-OC48B】同一潮位站，兩張表的數字為何不同？
+來源查證 多站待判定｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。
+核查線索（未必獨立）
+https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json
+https://psmsl.org/data/obtaining/rlr.monthly.data/12.rlrdata
+https://psmsl.org/data/obtaining/stations/12.php
+https://psmsl.org/data/obtaining/psmsl.hel
+https://psmsl.org/data/obtaining/reference.php
+https://oceanservice.noaa.gov/disclaimer.html
+https://hch-stack.github.io/GeoTeachAI/review/G-OC48B.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=8518750&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv
+https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json
+https://psmsl.org/data/obtaining/rlr.monthly.data/12.rlrdata
+https://psmsl.org/data/obtaining/stations/12.php
+https://psmsl.org/data/obtaining/psmsl.hel
+https://psmsl.org/data/obtaining/reference.php
+https://oceanservice.noaa.gov/disclaimer.html
+【結束 G-OC48B】
+【G-OC48C】舊金山潮位資料缺了哪些月份？
+來源查證 多站待判定｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。
+核查線索（未必獨立）
+https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json
+https://psmsl.org/data/obtaining/rlr.monthly.data/10.rlrdata
+https://psmsl.org/data/obtaining/stations/10.php
+https://psmsl.org/data/obtaining/psmsl.hel
+https://psmsl.org/data/obtaining/reference.php
+https://oceanservice.noaa.gov/disclaimer.html
+https://hch-stack.github.io/GeoTeachAI/review/G-OC48C.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=9414290&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv
+https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/9414290.json
+https://psmsl.org/data/obtaining/rlr.monthly.data/10.rlrdata
+https://psmsl.org/data/obtaining/stations/10.php
+https://psmsl.org/data/obtaining/psmsl.hel
+https://psmsl.org/data/obtaining/reference.php
+https://oceanservice.noaa.gov/disclaimer.html
+【結束 G-OC48C】
+【G-WB5115】年淡水取水量占境內資源比例（%）
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.H2O.FWTL.ZS": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.H2O.FWTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5115.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/ER.H2O.FWTL.ZS
+https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWTL.ZS?date=2022&format=json&per_page=400
+【結束 G-WB5115】
+【G-Y025】海洋保護區占領海面積（%）
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.MRN.PTMR.ZS": "Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, note: Only the latest data can be retrieved from the Protected Planet website. The time series are provided directly to WDI by Protected Planet., publisher: Protected Planet, date accessed: 20240516, date published: 202405;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.MRN.PTMR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y025.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/ER.MRN.PTMR.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/ER.MRN.PTMR.ZS
+【結束 G-Y025】
+【G-Y026】每立方公尺淡水取水所對應 GDP（2015 年不變美元）
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.GDP.FWTL.M3.KD": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank GDP estimates, World Bank (WB), publisher: World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD), publisher: Organisation for Economic Co-operation and Development (OECD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.GDP.FWTL.M3.KD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y026.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/ER.GDP.FWTL.M3.KD
+https://api.worldbank.org/v2/country/all/indicator/ER.GDP.FWTL.M3.KD?date=2022&format=json&per_page=400
+【結束 G-Y026】
+【G-Y027】農業占淡水取水量（%，灌溉與畜牧）
+來源查證 已追溯指標上游｜另找水文站或海洋觀測。核對深度、流向、集水區及水文年。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.H2O.FWAG.ZS": "AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.H2O.FWAG.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y027.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/ER.H2O.FWAG.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/ER.H2O.FWAG.ZS
+【結束 G-Y027】

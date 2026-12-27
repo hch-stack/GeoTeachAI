@@ -1,0 +1,333 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG79】南美大國｜製造與服務
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG79.json
+完整固定表 45 筆
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG79 南美大國｜製造與服務
+巴西、阿根廷、哥倫比亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG79.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG79 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG79-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG79.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG79.csv
+共 45 筆。第一列核對 巴西 | BRA | 2010 | 12.7218596106703 | 57.6129219708142
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG79.json
+畫圖 1 阿根廷｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.IND.MANF.ZS
+畫圖 2 阿根廷｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.SRV.TOTL.ZS
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=ARG
+畫圖 4 巴西｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=BRA&metric=NV.IND.MANF.ZS
+畫圖 5 巴西｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=BRA&metric=NV.SRV.TOTL.ZS
+畫圖 6 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=BRA
+畫圖 7 哥倫比亞｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=COL&metric=NV.IND.MANF.ZS
+畫圖 8 哥倫比亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=COL&metric=NV.SRV.TOTL.ZS
+畫圖 9 哥倫比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=COL
+經濟體 | 代碼 | 年份 | 製造業附加價值占 GDP（%） | 服務業附加價值占 GDP（%）
+巴西 | BRA | 2010 | 12.7218596106703 | 57.6129219708142
+巴西 | BRA | 2011 | 11.7837976692113 | 57.5681693201729
+巴西 | BRA | 2012 | 10.6759423074609 | 58.733602508431
+巴西 | BRA | 2013 | 10.4796122911618 | 59.6787579933734
+巴西 | BRA | 2014 | 10.3370973963623 | 61.2509740086137
+巴西 | BRA | 2015 | 10.5209374571105 | 62.3078671738493
+巴西 | BRA | 2016 | 10.7864511144495 | 63.2036958324333
+巴西 | BRA | 2017 | 10.7214980093214 | 63.33867286247
+巴西 | BRA | 2018 | 10.5284573770078 | 62.6533503532075
+巴西 | BRA | 2019 | 10.3325005328998 | 63.067849250681
+巴西 | BRA | 2020 | 10.692931568332 | 61.4484446407781
+巴西 | BRA | 2021 | 11.9043730112478 | 56.9133841887799
+巴西 | BRA | 2022 | 13.0740816282273 | 58.0872310744068
+巴西 | BRA | 2023 | 13.2531636224002 | 59.1789358567535
+巴西 | BRA | 2024 | 12.1108065153855 | 59.1707527173878
+阿根廷 | ARG | 2010 | 15.8448608064195 | 51.4951802052167
+阿根廷 | ARG | 2011 | 15.8506983942663 | 51.8119007511102
+阿根廷 | ARG | 2012 | 15.2168009115954 | 53.6581179163924
+阿根廷 | ARG | 2013 | 15.0110542553443 | 53.9190936666216
+阿根廷 | ARG | 2014 | 14.7727785491821 | 52.9405434663365
+阿根廷 | ARG | 2015 | 14.1815854549835 | 55.8149012843362
+阿根廷 | ARG | 2016 | 13.4880259708051 | 56.1222358547004
+阿根廷 | ARG | 2017 | 12.8351683415363 | 57.3499373815692
+阿根廷 | ARG | 2018 | 14.0601434041581 | 56.3697502721818
+阿根廷 | ARG | 2019 | 13.5408390702829 | 55.4388171093669
+阿根廷 | ARG | 2020 | 14.5905295089183 | 54.8578674557962
+阿根廷 | ARG | 2021 | 15.558416982668 | 52.8340319497207
+阿根廷 | ARG | 2022 | 16.4165686180445 | 53.5341356683759
+阿根廷 | ARG | 2023 | 16.4290818045814 | 53.9336986436196
+阿根廷 | ARG | 2024 | 15.103884861526 | 54.4162744496071
+哥倫比亞 | COL | 2010 | 13.9670256956953 | 53.3990736315847
+哥倫比亞 | COL | 2011 | 13.217602576964 | 51.4400918867312
+哥倫比亞 | COL | 2012 | 13.0892848837297 | 51.9873009585796
+哥倫比亞 | COL | 2013 | 12.6623563037307 | 53.3511741467848
+哥倫比亞 | COL | 2014 | 12.2693186420816 | 54.6340753673796
+哥倫比亞 | COL | 2015 | 12.4008937581087 | 56.2155458237437
+哥倫比亞 | COL | 2016 | 12.297778837716 | 56.8986156229234
+哥倫比亞 | COL | 2017 | 11.4095935667718 | 57.6083331251066
+哥倫比亞 | COL | 2018 | 11.1518529729467 | 57.6526815895265
+哥倫比亞 | COL | 2019 | 10.926657535177 | 58.1364591705438
+哥倫比亞 | COL | 2020 | 10.7275023510948 | 60.1218262723705
+哥倫比亞 | COL | 2021 | 11.1991608490115 | 58.19295777246
+哥倫比亞 | COL | 2022 | 11.1476678003017 | 54.908743854001
+哥倫比亞 | COL | 2023 | 10.8850806451613 | 56.7042590725806
+哥倫比亞 | COL | 2024 | 10.2261345834627 | 57.6064777309031
+【結束 RG79】
+【RG80】巴拿馬及鄰國｜貿易與服務
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.TRD.GNFS.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG80.json
+完整固定表 45 筆
+圖上單位 line 商品服務貿易占GDP（%）
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG80 巴拿馬及鄰國｜貿易與服務
+巴拿馬、哥倫比亞、哥斯大黎加｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務貿易占GDP：進出口相加，非貿易差額。排除區域合計和缺值。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NE.TRD.GNFS.ZS Trade (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG80.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG80 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG80-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG80.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG80.csv
+共 45 筆。第一列核對 巴拿馬 | PAN | 2010 | 145.44871880643 | 73.3921339940699
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG80.json
+畫圖 1 哥倫比亞｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=COL&metric=NE.TRD.GNFS.ZS
+畫圖 2 哥倫比亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=COL&metric=NV.SRV.TOTL.ZS
+畫圖 3 哥倫比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=COL
+畫圖 4 哥斯大黎加｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=CRI&metric=NE.TRD.GNFS.ZS
+畫圖 5 哥斯大黎加｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=CRI&metric=NV.SRV.TOTL.ZS
+畫圖 6 哥斯大黎加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=CRI
+畫圖 7 巴拿馬｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=PAN&metric=NE.TRD.GNFS.ZS
+畫圖 8 巴拿馬｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=PAN&metric=NV.SRV.TOTL.ZS
+畫圖 9 巴拿馬｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=PAN
+經濟體 | 代碼 | 年份 | 商品服務貿易占GDP（%） | 服務業附加價值占 GDP（%）
+巴拿馬 | PAN | 2010 | 145.44871880643 | 73.3921339940699
+巴拿馬 | PAN | 2011 | 158.208395346813 | 73.0752391221161
+巴拿馬 | PAN | 2012 | 153.208620367102 | 71.8565162805576
+巴拿馬 | PAN | 2013 | 133.071568935782 | 68.7099758354171
+巴拿馬 | PAN | 2014 | 114.970604927053 | 67.3055610797177
+巴拿馬 | PAN | 2015 | 96.5791573428957 | 66.652155427
+巴拿馬 | PAN | 2016 | 84.3959718738111 | 65.8250969877714
+巴拿馬 | PAN | 2017 | 84.0475372402933 | 65.5009498802326
+巴拿馬 | PAN | 2018 | 86.1309615270001 | 65.8116974779352
+巴拿馬 | PAN | 2019 | 80.4286505707228 | 66.0060430048637
+巴拿馬 | PAN | 2020 | 68.7004234799647 | 71.0034450721903
+巴拿馬 | PAN | 2021 | 80.1334636057057 | 68.1569842481713
+巴拿馬 | PAN | 2022 | 93.4752688168442 | 68.1506719721605
+巴拿馬 | PAN | 2023 | 88.3441913667403 | 67.747191899174
+巴拿馬 | PAN | 2024 | 83.8783807180829 | 69.2576579379555
+哥倫比亞 | COL | 2010 | 34.2646031687681 | 53.3990736315847
+哥倫比亞 | COL | 2011 | 39.4704235545367 | 51.4400918867312
+哥倫比亞 | COL | 2012 | 38.835151018669 | 51.9873009585796
+哥倫比亞 | COL | 2013 | 37.9866487978457 | 53.3511741467848
+哥倫比亞 | COL | 2014 | 37.4874656411103 | 54.6340753673796
+哥倫比亞 | COL | 2015 | 38.3607641184453 | 56.2155458237437
+哥倫比亞 | COL | 2016 | 36.202652984202 | 56.8986156229234
+哥倫比亞 | COL | 2017 | 35.2829149424588 | 57.6083331251066
+哥倫比亞 | COL | 2018 | 36.5347527968973 | 57.6526815895265
+哥倫比亞 | COL | 2019 | 37.558533980839 | 58.1364591705438
+哥倫比亞 | COL | 2020 | 34.0555709680101 | 60.1218262723705
+哥倫比亞 | COL | 2021 | 40.0591463936128 | 58.19295777246
+哥倫比亞 | COL | 2022 | 48.2826551123359 | 54.908743854001
+哥倫比亞 | COL | 2023 | 40.1333165322581 | 56.7042590725806
+哥倫比亞 | COL | 2024 | 36.3179938785373 | 57.6064777309031
+哥斯大黎加 | CRI | 2010 | 67.5120894036891 | 62.1388340232481
+哥斯大黎加 | CRI | 2011 | 68.6391459050112 | 63.4087696323105
+哥斯大黎加 | CRI | 2012 | 67.0485391393947 | 64.4998086673203
+哥斯大黎加 | CRI | 2013 | 64.0664108162845 | 65.7876313379595
+哥斯大黎加 | CRI | 2014 | 65.1912422181011 | 66.5991722478187
+哥斯大黎加 | CRI | 2015 | 60.7535621474841 | 67.4719386177324
+哥斯大黎加 | CRI | 2016 | 62.178478293067 | 67.633209948493
+哥斯大黎加 | CRI | 2017 | 65.0719536997344 | 68.3947699498139
+哥斯大黎加 | CRI | 2018 | 66.7874137887726 | 68.7518715435966
+哥斯大黎加 | CRI | 2019 | 65.4194732486775 | 69.3270627679964
+哥斯大黎加 | CRI | 2020 | 59.7463550719484 | 68.3680468126242
+哥斯大黎加 | CRI | 2021 | 70.103693305909 | 67.2499187125373
+哥斯大黎加 | CRI | 2022 | 79.0523903153884 | 67.5295866940059
+哥斯大黎加 | CRI | 2023 | 71.4380310340536 | 68.1448810802825
+哥斯大黎加 | CRI | 2024 | 69.8533786394509 | 69.0166654410676
+【結束 RG80】
+【RG93】中亞｜進出口依存度
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NE.IMP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json
+https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG93.json
+完整固定表 45 筆
+圖上單位 line 商品服務出口占GDP（%）
+圖上單位 line 商品服務進口占GDP（%）
+圖上單位 scatter %、%
+RG93 中亞｜進出口依存度
+哈薩克、吉爾吉斯、塔吉克｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。商品服務進口占GDP：含服務，可能超過100%。排除區域合計和缺值。
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NE.IMP.GNFS.ZS Imports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG93.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG93 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG93-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG93.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG93.csv
+共 45 筆。第一列核對 哈薩克 | KAZ | 2010 | 44.2441794984735 | 29.8940863973107
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG93.json
+畫圖 1 哈薩克｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KAZ&metric=NE.EXP.GNFS.ZS
+畫圖 2 哈薩克｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KAZ&metric=NE.IMP.GNFS.ZS
+畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=KAZ
+畫圖 4 吉爾吉斯｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KGZ&metric=NE.EXP.GNFS.ZS
+畫圖 5 吉爾吉斯｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KGZ&metric=NE.IMP.GNFS.ZS
+畫圖 6 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=KGZ
+畫圖 7 塔吉克｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=TJK&metric=NE.EXP.GNFS.ZS
+畫圖 8 塔吉克｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=TJK&metric=NE.IMP.GNFS.ZS
+畫圖 9 塔吉克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=TJK
+經濟體 | 代碼 | 年份 | 商品服務出口占GDP（%） | 商品服務進口占GDP（%）
+哈薩克 | KAZ | 2010 | 44.2441794984735 | 29.8940863973107
+哈薩克 | KAZ | 2011 | 46.4646627947552 | 26.6531942561577
+哈薩克 | KAZ | 2012 | 44.1096630384291 | 29.614069450738
+哈薩克 | KAZ | 2013 | 38.6170377152797 | 26.7905716146741
+哈薩克 | KAZ | 2014 | 39.3417580907293 | 25.6302765606214
+哈薩克 | KAZ | 2015 | 28.5167080072354 | 24.5330208000299
+哈薩克 | KAZ | 2016 | 31.8438886422836 | 28.4677079441317
+哈薩克 | KAZ | 2017 | 32.3977529369879 | 24.427634998983
+哈薩克 | KAZ | 2018 | 37.6252184252873 | 25.9027380865315
+哈薩克 | KAZ | 2019 | 36.4389870990994 | 28.419629452657
+哈薩克 | KAZ | 2020 | 30.5289067989681 | 26.4975355671251
+哈薩克 | KAZ | 2021 | 33.6448621241624 | 25.0237464537583
+哈薩克 | KAZ | 2022 | 41.5690089041544 | 26.7653058374068
+哈薩克 | KAZ | 2023 | 34.650577449538 | 27.6837063179642
+哈薩克 | KAZ | 2024 | 31.1970414723629 | 25.7432620245345
+吉爾吉斯 | KGZ | 2010 | 51.5543226756177 | 81.6785278167149
+吉爾吉斯 | KGZ | 2011 | 54.5384771657381 | 81.6413632547534
+吉爾吉斯 | KGZ | 2012 | 44.4042009680122 | 95.2717368722971
+吉爾吉斯 | KGZ | 2013 | 42.250153956658 | 91.7766316872636
+吉爾吉斯 | KGZ | 2014 | 37.4486515894922 | 87.6775294863412
+吉爾吉斯 | KGZ | 2015 | 35.1896004872594 | 75.7719702273738
+吉爾吉斯 | KGZ | 2016 | 35.8254088751692 | 69.9981651422372
+吉爾吉斯 | KGZ | 2017 | 34.2528413648354 | 66.3646044484224
+吉爾吉斯 | KGZ | 2018 | 31.6017300051143 | 67.2738298966465
+吉爾吉斯 | KGZ | 2019 | 33.4764696600324 | 60.9538126942615
+吉爾吉斯 | KGZ | 2020 | 29.5818778074207 | 49.4104006230531
+吉爾吉斯 | KGZ | 2021 | 35.8055898779632 | 64.455786983606
+吉爾吉斯 | KGZ | 2022 | 46.3372718307792 | 87.4494462179864
+吉爾吉斯 | KGZ | 2023 | 36.8882232535821 | 95.485180658754
+吉爾吉斯 | KGZ | 2024 | 46.7710472091149 | 83.3296962999177
+塔吉克 | TJK | 2010 | 14.9390256242133 | 58.5540188852597
+塔吉克 | TJK | 2011 | 16.4476856516722 | 63.336559021785
+塔吉克 | TJK | 2012 | 17.2772798792139 | 65.8986646609389
+塔吉克 | TJK | 2013 | 11.088143661398 | 60.6555992268361
+塔吉克 | TJK | 2014 | 9.17009118973376 | 45.4370684156367
+塔吉克 | TJK | 2015 | 9.80269842951246 | 40.1351176394431
+塔吉克 | TJK | 2016 | 13.2003292553609 | 42.5243154353964
+塔吉克 | TJK | 2017 | 14.9285396132184 | 38.8575649925583
+塔吉克 | TJK | 2018 | 14.3754784742862 | 41.470632937044
+塔吉克 | TJK | 2019 | 14.9799392742745 | 41.0650766403151
+塔吉克 | TJK | 2020 | 17.3243145704475 | 38.4247894490479
+塔吉克 | TJK | 2021 | 24.1819298886089 | 47.6440075467741
+塔吉克 | TJK | 2022 | 16.3531240454317 | 49.082387543926
+塔吉克 | TJK | 2023 | 17.1918374601415 | 48.4428635765939
+塔吉克 | TJK | 2024 | 11.2126477768242 | 47.8772838528243
+【結束 RG93】
+【W3708】高科技出口占製造品出口%
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.TECH.MF.ZS": "Comtrade database, United Nations (UN), uri: comtrade.un.org, publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB), uri: https://wits.worldbank.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3708.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TECH.MF.ZS?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json
+【結束 W3708】
+【W3711】個人匯款收入占GDP%
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"BX.TRF.PWKR.DT.GD.ZS": "Staff estimates, World Bank (WB);\nIMF balance of payments data, International Monetary Fund (IMF);\nWorld Bank GDP estimates, World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3711.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json
+【結束 W3711】
+【EXT100】歐洲｜區域批發電價
+來源查證 候選可讀，仍待比對｜Fraunhofer Energy-Charts 經 SMARD · 可能同一市場清算。依市場區、日前時段與時區核對電價，部分資料需註冊或同源。
+延伸核對 Fraunhofer Energy-Charts 經 SMARD｜可能同一市場清算
+https://api.energy-charts.info/price?bzn=DK1&start=2024-01-01&end=2024-01-02
+依市場區、日前時段與時區核對電價，部分資料需註冊或同源。
+https://hch-stack.github.io/GeoTeachAI/review/EXT100.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.energidataservice.dk/dataset/Elspotprices?limit=5
+【結束 EXT100】
+【EXT110】波蘭｜官方外幣平均匯率
+來源查證 候選可讀，仍待比對｜世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+延伸核對 世界銀行 WDI／IMF｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/POL/indicator/PA.NUS.FCRF?format=json
+只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/EXT110.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.nbp.pl/api/exchangerates/tables/a/?format=json
+【結束 EXT110】
+【EXT111】加拿大｜美元兌加幣日平均匯率
+來源查證 候選可讀，仍待比對｜世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+延伸核對 世界銀行 WDI／IMF｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/CAN/indicator/PA.NUS.FCRF?format=json
+只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/EXT111.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5
+【結束 EXT111】
+【EXT115】阿根廷｜國家統計與物價
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。比對年度消費者物價增幅，非月指數，可能用國家原表。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG
+比對年度消費者物價增幅，非月指數，可能用國家原表。
+https://hch-stack.github.io/GeoTeachAI/review/EXT115.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.indec.gob.ar/
+【結束 EXT115】
+【EXT122】奈及利亞｜產業與國民所得
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 可能共用資料，待追溯。當年美元 GDP 只可核對國家總量，不能代替分區、產業或不變價。
+延伸核對 世界銀行 WDI｜可能共用資料，待追溯
+https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+當年美元 GDP 只可核對國家總量，不能代替分區、產業或不變價。
+https://hch-stack.github.io/GeoTeachAI/review/EXT122.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nigerianstat.gov.ng/
+【結束 EXT122】
+【EXT128】蒙古｜地區經濟與畜牧統計
+來源查證 候選可讀，仍待比對｜FAOSTAT · 可能同源。按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。
+延伸核對 FAOSTAT｜可能同源
+https://bulks-faostat.fao.org/production/datasets_E.json
+按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/EXT128.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.1212.mn/en
+【結束 EXT128】

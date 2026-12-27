@@ -1,0 +1,302 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【CL55】澳洲｜西南與東南
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=-31.95,-37.81&longitude=115.86,144.96&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL55.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL55 澳洲｜西南與東南
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=144.96&latitude=-37.81&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL55.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL55 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL55-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL55.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL55.csv
+共 24 筆。第一列核對 伯斯 | 115.86 | -31.95 | 1 | 22.79 | 0.58
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL55.json
+畫圖 1 伯斯｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL55&year=2001-2025&chart=climate&place=%E4%BC%AF%E6%96%AF
+畫圖 2 墨爾本｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL55&year=2001-2025&chart=climate&place=%E5%A2%A8%E7%88%BE%E6%9C%AC
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+伯斯 | 115.86 | -31.95 | 1 | 22.79 | 0.58
+伯斯 | 115.86 | -31.95 | 2 | 23.36 | 0.59
+伯斯 | 115.86 | -31.95 | 3 | 22.53 | 0.64
+伯斯 | 115.86 | -31.95 | 4 | 20.38 | 1.14
+伯斯 | 115.86 | -31.95 | 5 | 18.43 | 2.71
+伯斯 | 115.86 | -31.95 | 6 | 16.72 | 3.78
+伯斯 | 115.86 | -31.95 | 7 | 15.67 | 4.14
+伯斯 | 115.86 | -31.95 | 8 | 15.58 | 3.43
+伯斯 | 115.86 | -31.95 | 9 | 15.8 | 2.32
+伯斯 | 115.86 | -31.95 | 10 | 17.25 | 1.04
+伯斯 | 115.86 | -31.95 | 11 | 19.31 | 0.83
+伯斯 | 115.86 | -31.95 | 12 | 21.21 | 0.39
+墨爾本 | 144.96 | -37.81 | 1 | 20.02 | 1.45
+墨爾本 | 144.96 | -37.81 | 2 | 19.87 | 1.75
+墨爾本 | 144.96 | -37.81 | 3 | 18.49 | 1.47
+墨爾本 | 144.96 | -37.81 | 4 | 15.58 | 2.03
+墨爾本 | 144.96 | -37.81 | 5 | 12.63 | 1.95
+墨爾本 | 144.96 | -37.81 | 6 | 10.31 | 2.15
+墨爾本 | 144.96 | -37.81 | 7 | 9.49 | 2.05
+墨爾本 | 144.96 | -37.81 | 8 | 9.89 | 2.25
+墨爾本 | 144.96 | -37.81 | 9 | 11.69 | 2.04
+墨爾本 | 144.96 | -37.81 | 10 | 13.85 | 1.98
+墨爾本 | 144.96 | -37.81 | 11 | 16.35 | 2.45
+墨爾本 | 144.96 | -37.81 | 12 | 18.14 | 1.94
+【結束 CL55】
+【CL56】紐西蘭｜南北島緯度差
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=-36.85,-45.87&longitude=174.76,170.5&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL56.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL56 紐西蘭｜南北島緯度差
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.76&latitude=-36.85&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.5&latitude=-45.87&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL56.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL56 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL56-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL56.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL56.csv
+共 24 筆。第一列核對 奧克蘭 | 174.76 | -36.85 | 1 | 19.79 | 1.88
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL56.json
+畫圖 1 奧克蘭｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL56&year=2001-2025&chart=climate&place=%E5%A5%A7%E5%85%8B%E8%98%AD
+畫圖 2 達尼丁｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL56&year=2001-2025&chart=climate&place=%E9%81%94%E5%B0%BC%E4%B8%81
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+奧克蘭 | 174.76 | -36.85 | 1 | 19.79 | 1.88
+奧克蘭 | 174.76 | -36.85 | 2 | 20.38 | 2.27
+奧克蘭 | 174.76 | -36.85 | 3 | 19.08 | 2.32
+奧克蘭 | 174.76 | -36.85 | 4 | 17.01 | 2.78
+奧克蘭 | 174.76 | -36.85 | 5 | 14.74 | 3.81
+奧克蘭 | 174.76 | -36.85 | 6 | 12.63 | 3.53
+奧克蘭 | 174.76 | -36.85 | 7 | 11.4 | 3.71
+奧克蘭 | 174.76 | -36.85 | 8 | 11.76 | 3.22
+奧克蘭 | 174.76 | -36.85 | 9 | 12.92 | 2.85
+奧克蘭 | 174.76 | -36.85 | 10 | 14.24 | 2.57
+奧克蘭 | 174.76 | -36.85 | 11 | 16.01 | 1.74
+奧克蘭 | 174.76 | -36.85 | 12 | 18.24 | 2.6
+達尼丁 | 170.5 | -45.87 | 1 | 13.8 | 2.21
+達尼丁 | 170.5 | -45.87 | 2 | 13.89 | 2.18
+達尼丁 | 170.5 | -45.87 | 3 | 13.15 | 1.74
+達尼丁 | 170.5 | -45.87 | 4 | 11.59 | 1.85
+達尼丁 | 170.5 | -45.87 | 5 | 9.88 | 2.22
+達尼丁 | 170.5 | -45.87 | 6 | 8.2 | 1.83
+達尼丁 | 170.5 | -45.87 | 7 | 7.59 | 1.47
+達尼丁 | 170.5 | -45.87 | 8 | 8.03 | 1.39
+達尼丁 | 170.5 | -45.87 | 9 | 9.01 | 1.55
+達尼丁 | 170.5 | -45.87 | 10 | 9.88 | 1.92
+達尼丁 | 170.5 | -45.87 | 11 | 11.22 | 2.1
+達尼丁 | 170.5 | -45.87 | 12 | 12.72 | 2.13
+【結束 CL56】
+【G-BH54004】改變樣框會改變城郊溫差嗎
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://www.usgs.gov/landsat-missions/landsat-data-access
+https://hch-stack.github.io/GeoTeachAI/review/G-BH54004.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://www.usgs.gov/landsat-missions/landsat-data-access
+【結束 G-BH54004】
+【G-BH54005】高溫地表在樣區中占多少
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://www.usgs.gov/landsat-missions/landsat-data-access
+https://hch-stack.github.io/GeoTeachAI/review/G-BH54005.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://www.usgs.gov/landsat-missions/landsat-data-access
+【結束 G-BH54005】
+【G-GE5106】去除季節變化後的濃度
+來源查證 獨立觀測，處理方法有別｜茂納羅亞 NOAA 與 Scripps，1991–2025 配對 411 個月。1 月去季節值僅 34 組，方法不完全相同。不可合併取平均。https://hch-stack.github.io/GeoTeachAI/review/independent.json
+配對月濃度 https://hch-stack.github.io/GeoTeachAI/investigate/co2.txt
+延伸核對 Scripps CO₂ Program｜獨立觀測，處理方法有別
+https://keelinglabsites.ucsd.edu/websitedataco2/monthly_in_situ_co2_mlo.csv
+限配對月份，去季節方法不同，數值未驗證為同口徑。
+https://hch-stack.github.io/GeoTeachAI/review/independent.json
+https://hch-stack.github.io/GeoTeachAI/review/G-GE5106.json
+完整固定表 35 筆
+圖上單位 line ppm
+G-GE5106 去除季節變化後的濃度
+1991 至 2025｜ppm
+每年僅取1月，含原機構補值，非年平均。茂納羅亞單站序列，火山中斷期間曾以茂納凱亞接續。
+NOAA GML · Mauna Loa · 去除季節變化後的濃度 · GeoTeachAI 教學節錄及整理
+NOAA GML 公開取用並註明來源 · Lan, Tans & Thoning, Trends in atmospheric carbon dioxide https://gml.noaa.gov/ccgg/trends/
+來源 https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.txt
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/G-GE5106.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py G-GE5106 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/G-GE5106-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/G-GE5106.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/G-GE5106.csv
+共 35 筆。第一列核對 1991 | 354.91 | 354.93
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/G-GE5106.json
+畫圖 1 1991 至 2025｜茂納羅亞序列每年1月去季節化 CO₂（ppm） line  https://hch-stack.github.io/GeoTeachAI/?id=G-GE5106&year=1991-2025&chart=line
+年 | 一月去季節化濃度 | 一月月均濃度
+1991 | 354.91 | 354.93
+1992 | 356.29 | 356.34
+1993 | 357.06 | 357.10
+1994 | 358.25 | 358.36
+1995 | 359.91 | 360.04
+1996 | 361.98 | 362.20
+1997 | 363.03 | 363.24
+1998 | 365.19 | 365.39
+1999 | 368.13 | 368.35
+2000 | 369.24 | 369.45
+2001 | 370.60 | 370.76
+2002 | 372.48 | 372.70
+2003 | 374.82 | 375.07
+2004 | 376.96 | 377.17
+2005 | 378.37 | 378.63
+2006 | 381.34 | 381.58
+2007 | 382.88 | 383.10
+2008 | 385.54 | 385.78
+2009 | 386.86 | 387.17
+2010 | 388.62 | 388.91
+2011 | 391.19 | 391.50
+2012 | 393.07 | 393.31
+2013 | 395.62 | 395.78
+2014 | 397.74 | 398.04
+2015 | 399.92 | 400.18
+2016 | 402.45 | 402.73
+2017 | 406.04 | 406.36
+2018 | 407.83 | 408.15
+2019 | 410.69 | 411.03
+2020 | 413.22 | 413.59
+2021 | 415.23 | 415.49
+2022 | 417.86 | 418.13
+2023 | 419.21 | 419.48
+2024 | 422.53 | 422.80
+2025 | 426.38 | 426.65
+【結束 G-GE5106】
+【G-GE5116】颶風在一天內增強多少？
+來源查證 候選可讀，仍待比對｜NOAA NCEI IBTrACS · 可能共用資料，待追溯。按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。
+延伸核對 NOAA NCEI IBTrACS｜可能共用資料，待追溯
+https://www.ncei.noaa.gov/products/international-best-track-archive
+按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。
+https://hch-stack.github.io/GeoTeachAI/review/G-GE5116.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt
+【結束 G-GE5116】
+【G-GE5118】只讀固定時次會漏掉颶風峰值嗎？
+來源查證 候選可讀，仍待比對｜NOAA NCEI IBTrACS · 可能共用資料，待追溯。按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。
+延伸核對 NOAA NCEI IBTrACS｜可能共用資料，待追溯
+https://www.ncei.noaa.gov/products/international-best-track-archive
+按風暴碼、洋盆、時次、風速平均期及最大風速半徑配對。彙編可能轉載原機構，不算獨立驗證。
+https://hch-stack.github.io/GeoTeachAI/review/G-GE5118.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2024-040425.txt
+【結束 G-GE5118】
+【G-NC01】美國兩岸夏季雨量
+來源查證 候選可讀，仍待比對｜Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀舊金山、邁阿密機場附近 2023 年夏季每日格網降水。須重查 1991–2020 年並對齊地方日界才能比較常年值。
+延伸核對 Open-Meteo-ERA5｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=37.62,25.79&longitude=-122.38,-80.32&start_date=2023-06-01&end_date=2023-08-31&daily=precipitation_sum&timezone=GMT&models=era5
+已讀舊金山、邁阿密機場附近 2023 年夏季每日格網降水。須重查 1991–2020 年並對齊地方日界才能比較常年值。
+https://hch-stack.github.io/GeoTeachAI/review/G-NC01.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023234.csv
+https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv
+https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf
+https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620
+【結束 G-NC01】
+【G-NC02】三十年來的高溫日數
+來源查證 候選可讀，仍待比對｜Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。
+延伸核對 Open-Meteo-ERA5｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=40.779&longitude=-73.969&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FNew_York&models=era5
+已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。
+https://hch-stack.github.io/GeoTeachAI/review/G-NC02.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
+https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861
+【結束 G-NC02】
+【G-R185】雨量集中在少數日子嗎？
+來源查證 候選可讀，仍待比對｜Open-Meteo-ERA5 · 產品不同，原始獨立性未證。已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。
+延伸核對 Open-Meteo-ERA5｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=40.779&longitude=-73.969&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America%2FNew_York&models=era5
+已讀紐約中央公園附近 2023 年 ERA5 逐日高低溫及降水量。按原題年期重查，核對時區與閾值；單年不可充當常年值，格網不能判定測站微量降雨。
+https://hch-stack.github.io/GeoTeachAI/review/G-R185.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly
+https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt
+https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861
+【結束 G-R185】
+【G-TH5304】固定樣本追蹤城郊溫差
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_117043_20240812_02_T1
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240703_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC09_L2SP_117043_20240812_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://doi.org/10.5066/P9OGBGM6
+https://www.usgs.gov/landsat-missions/landsat-data-access
+https://hch-stack.github.io/GeoTeachAI/review/G-TH5304.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240703_02_T1
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_117043_20240812_02_T1
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240703_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC09_L2SP_117043_20240812_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://doi.org/10.5066/P9OGBGM6
+https://www.usgs.gov/landsat-missions/landsat-data-access
+【結束 G-TH5304】
+【G-W0801】凱米颱風中心氣壓
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+https://hch-stack.github.io/GeoTeachAI/review/G-W0801.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+【結束 G-W0801】
+【G-W0802】颱風風圈的四個方向
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+https://hch-stack.github.io/GeoTeachAI/review/G-W0802.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+【結束 G-W0802】
+【G-W0804】颱風何時靠近陸地？
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+https://hch-stack.github.io/GeoTeachAI/review/G-W0804.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+【結束 G-W0804】

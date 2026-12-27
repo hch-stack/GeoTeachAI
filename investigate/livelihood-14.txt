@@ -1,0 +1,11 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【W3710】穀物單產公斤每公頃
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3710.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+【結束 W3710】

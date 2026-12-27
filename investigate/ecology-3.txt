@@ -1,0 +1,384 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【B37083】生物紀錄分布｜National Herbarium of Victoria (MEL) AVH data
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/rhzrxw
+https://www.gbif.org/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4
+https://hch-stack.github.io/GeoTeachAI/review/B37083.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/rhzrxw
+https://www.gbif.org/dataset/4ce8e3f9-2546-4af1-b28d-e2eadf05dfd4
+【結束 B37083】
+【B37084】生物紀錄分布｜Flora Atlas N.T.
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/d5o7bf
+https://www.gbif.org/dataset/7565c55d-9dc8-442d-95cf-19d5ebb3d2b0
+https://hch-stack.github.io/GeoTeachAI/review/B37084.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=7565c55d-9dc8-442d-95cf-19d5ebb3d2b0&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/d5o7bf
+https://www.gbif.org/dataset/7565c55d-9dc8-442d-95cf-19d5ebb3d2b0
+【結束 B37084】
+【B37085】生物紀錄分布｜Centre for Australian National Biodiversity Research (CANB) AVH data
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/xycuk7
+https://www.gbif.org/dataset/15738fee-78b1-4751-bcc1-cbf7139c68de
+https://hch-stack.github.io/GeoTeachAI/review/B37085.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=15738fee-78b1-4751-bcc1-cbf7139c68de&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/xycuk7
+https://www.gbif.org/dataset/15738fee-78b1-4751-bcc1-cbf7139c68de
+【結束 B37085】
+【B37086】生物紀錄分布｜Microflora Danica: Bacterial 16S rRNA genes (UMIs)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/33qqsm
+https://www.gbif.org/dataset/65cc9ab8-c07b-4df4-a370-41b582e60c81
+https://hch-stack.github.io/GeoTeachAI/review/B37086.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=65cc9ab8-c07b-4df4-a370-41b582e60c81&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/33qqsm
+https://www.gbif.org/dataset/65cc9ab8-c07b-4df4-a370-41b582e60c81
+【結束 B37086】
+【B37087】生物紀錄分布｜Museums Victoria provider for OZCAM
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/lp1ctu
+https://www.gbif.org/dataset/39905320-6c8a-11de-8226-b8a03c50a862
+https://hch-stack.github.io/GeoTeachAI/review/B37087.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=39905320-6c8a-11de-8226-b8a03c50a862&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/lp1ctu
+https://www.gbif.org/dataset/39905320-6c8a-11de-8226-b8a03c50a862
+【結束 B37087】
+【B37088】生物紀錄分布｜Data associated with 'A 17-year time-series of fungal environmental DNA from a coastal marine ecosystem reveals long-term seasonal-scale and inter-annual diversity patterns'
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/g7darx
+https://www.gbif.org/dataset/4cefd38b-8ada-46e0-9ef7-3531f8a204df
+https://hch-stack.github.io/GeoTeachAI/review/B37088.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=4cefd38b-8ada-46e0-9ef7-3531f8a204df&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/g7darx
+https://www.gbif.org/dataset/4cefd38b-8ada-46e0-9ef7-3531f8a204df
+【結束 B37088】
+【B37089】生物紀錄分布｜LBBG_TEXEL - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in Texel (the Netherlands)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.5281/zenodo.20706373
+https://www.gbif.org/dataset/02e621d9-0f35-4d5c-85f0-210f98cfdead
+https://hch-stack.github.io/GeoTeachAI/review/B37089.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=02e621d9-0f35-4d5c-85f0-210f98cfdead&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.5281/zenodo.20706373
+https://www.gbif.org/dataset/02e621d9-0f35-4d5c-85f0-210f98cfdead
+【結束 B37089】
+【B37090】生物紀錄分布｜Bird migration monitoring Lista and Jomfruland
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ypvh2c
+https://www.gbif.org/dataset/72589f7b-2f89-4e48-ac76-a805df2842c0
+https://hch-stack.github.io/GeoTeachAI/review/B37090.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=72589f7b-2f89-4e48-ac76-a805df2842c0&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ypvh2c
+https://www.gbif.org/dataset/72589f7b-2f89-4e48-ac76-a805df2842c0
+【結束 B37090】
+【B37091】生物紀錄分布｜EURISCO, The European Genetic Resources Search Catalogue
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/a3lnmd
+https://www.gbif.org/dataset/865df020-f762-11e1-a439-00145eb45e9a
+https://hch-stack.github.io/GeoTeachAI/review/B37091.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=865df020-f762-11e1-a439-00145eb45e9a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/a3lnmd
+https://www.gbif.org/dataset/865df020-f762-11e1-a439-00145eb45e9a
+【結束 B37091】
+【B37092】生物紀錄分布｜Griffon Vulture movement on the Balkans
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/k68juc
+https://www.gbif.org/dataset/882161ab-5a7a-4206-b757-3f3383f4f363
+https://hch-stack.github.io/GeoTeachAI/review/B37092.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=882161ab-5a7a-4206-b757-3f3383f4f363&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/k68juc
+https://www.gbif.org/dataset/882161ab-5a7a-4206-b757-3f3383f4f363
+【結束 B37092】
+【B37093】生物紀錄分布｜USDA United States National Fungus Collections
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/w78rwb
+https://www.gbif.org/dataset/d1a3b128-b406-46bb-a6d1-f3591dcc8a7b
+https://hch-stack.github.io/GeoTeachAI/review/B37093.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=d1a3b128-b406-46bb-a6d1-f3591dcc8a7b&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/w78rwb
+https://www.gbif.org/dataset/d1a3b128-b406-46bb-a6d1-f3591dcc8a7b
+【結束 B37093】
+【B37094】生物紀錄分布｜SeasonWatch - Tree Phenology Dataset (India)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/kdtw96
+https://www.gbif.org/dataset/d85d848d-791e-4055-bda5-32c16619ab21
+https://hch-stack.github.io/GeoTeachAI/review/B37094.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=d85d848d-791e-4055-bda5-32c16619ab21&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/kdtw96
+https://www.gbif.org/dataset/d85d848d-791e-4055-bda5-32c16619ab21
+【結束 B37094】
+【B37095】生物紀錄分布｜Natural History Museum Rotterdam - Observations
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/czfn9y
+https://www.gbif.org/dataset/6db2a74e-98c5-4be3-ae30-3ec8dc68b0f4
+https://hch-stack.github.io/GeoTeachAI/review/B37095.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=6db2a74e-98c5-4be3-ae30-3ec8dc68b0f4&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/czfn9y
+https://www.gbif.org/dataset/6db2a74e-98c5-4be3-ae30-3ec8dc68b0f4
+【結束 B37095】
+【C76】農牧業八大類作物種植家數｜各縣市稻作、蔬菜、果樹種植家數及總家數，未分銷售收入
+來源查證 已辨認提供機關｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/72639
+https://hch-stack.github.io/GeoTeachAI/review/C76.json
+完整固定表 22 筆
+圖上單位 bar 家
+C76 農牧業八大類作物種植家數｜各縣市稻作、蔬菜、果樹種植家數及總家數，未分銷售收入
+2020 年｜家
+同一家可種多種作物，不可加總各類。
+行政院主計總處。地理教學AI 篩選、整理欄名及地名。 原表「農牧業八大類作物種植家數」。
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/72639
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C76.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C76 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C76-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C76.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C76.csv
+共 22 筆。第一列核對 南投縣 | 2020 | 38833 | 3898 | 10044 | 20585
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C76.json
+畫圖 1 2020｜各縣市作物種植家數 · 總家數 bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E7%B8%BD%E5%AE%B6%E6%95%B8
+畫圖 2 2020｜各縣市作物種植家數 · 稻作（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E7%A8%BB%E4%BD%9C
+畫圖 3 2020｜各縣市作物種植家數 · 蔬菜（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E8%94%AC%E8%8F%9C
+畫圖 4 2020｜各縣市作物種植家數 · 果樹（家） bar  https://hch-stack.github.io/GeoTeachAI/?id=C76&year=2020&chart=bar&metric=%E6%9E%9C%E6%A8%B9
+縣市 | 年 | 總家數 | 稻作 | 蔬菜 | 果樹
+南投縣 | 2020 | 38833 | 3898 | 10044 | 20585
+嘉義市 | 2020 | 5270 | 2205 | 798 | 2074
+嘉義縣 | 2020 | 51020 | 21472 | 11745 | 15132
+基隆市 | 2020 | 927 | 189 | 619 | 128
+宜蘭縣 | 2020 | 26758 | 12208 | 4676 | 3090
+屏東縣 | 2020 | 50448 | 8620 | 8144 | 34687
+彰化縣 | 2020 | 75487 | 48891 | 11725 | 14924
+新北市 | 2020 | 28518 | 3912 | 19284 | 6592
+新竹市 | 2020 | 4949 | 2000 | 2342 | 1251
+新竹縣 | 2020 | 20721 | 8819 | 6445 | 5463
+桃園市 | 2020 | 41621 | 24014 | 13515 | 4610
+澎湖縣 | 2020 | 2619 | 0 | 1971 | 412
+臺中市 | 2020 | 63425 | 30922 | 11174 | 21368
+臺北市 | 2020 | 7244 | 1711 | 3879 | 1654
+臺南市 | 2020 | 80481 | 19109 | 16898 | 27239
+臺東縣 | 2020 | 12807 | 2634 | 2521 | 6379
+花蓮縣 | 2020 | 14330 | 3819 | 4737 | 4601
+苗栗縣 | 2020 | 32933 | 14395 | 10898 | 8039
+連江縣 | 2020 | 43 | 1 | 41 | 3
+金門縣 | 2020 | 1731 | 6 | 1271 | 285
+雲林縣 | 2020 | 62528 | 37198 | 21252 | 6984
+高雄市 | 2020 | 63794 | 15101 | 14828 | 35367
+【結束 C76】
+【C81】中非｜森林占土地面積
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C81.json
+完整固定表 3 筆
+圖上單位 bar %
+C81 中非｜森林占土地面積
+2024 年｜喀麥隆、加彭、剛果民主共和國｜%
+只比較所列三地，不代表整個區域。不等同原始森林比例
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C81.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C81 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C81-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C81.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C81.csv
+共 3 筆。第一列核對 喀麥隆 | CMR | 2024 | 40.7441771910897 | %
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C81.json
+畫圖 1 中非｜森林占土地面積 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C81&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+喀麥隆 | CMR | 2024 | 40.7441771910897 | %
+加彭 | GAB | 2024 | 91.4426980246051 | %
+剛果民主共和國 | COD | 2024 | 61.5213338920624 | %
+【結束 C81】
+【CU27】地方生態知識與時間
+來源查證 多站待判定｜另查野外調查或不同遙測產品。記錄數不能代替族群數。
+核查線索（未必獨立）
+https://www.unesco.org/en/links
+https://hch-stack.github.io/GeoTeachAI/review/CU27.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori
+https://www.unesco.org/en/links
+【結束 CU27】
+【G-FA51GF】森林部門排放與移除｜森林地面積（千公頃）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/GF
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51GF.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Emissions_Land_Use_Forests_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/GF
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51GF】
+【G-FA51GPP】農業生產前後環節排放｜肥料製造二氧化碳排放（千公噸）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/GPP
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51GPP.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Emissions_Pre_Post_Production_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/GPP
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51GPP】
+【G-WB5103】森林面積（平方公里）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.K2": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.K2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5103.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.FRST.K2
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.K2?date=2022&format=json&per_page=400
+【結束 G-WB5103】
+【G-WB5130】溫室氣體排放含土地利用變化與林業（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.ALL.LU.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, , uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nEuropean Forest Observatory, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: European Commission (EC), date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.ALL.LU.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5130.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.ALL.LU.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.ALL.LU.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5130】
+【G-WB5131】溫室氣體排放不含土地利用變化與林業（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.ALL.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.ALL.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5131.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.ALL.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.ALL.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5131】
+【G-WB5133】二氧化碳排放不含土地利用變化與林業（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.CO2.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: International Energy Agency (IEA), date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.CO2.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5133.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.CO2.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5133】
+【G-WB5135】農業二氧化碳排放（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.CO2.AG.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.CO2.AG.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5135.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.CO2.AG.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.AG.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5135】
+【G-WB5136】工業燃燒二氧化碳排放（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.CO2.IC.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.CO2.IC.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5136.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.CO2.IC.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.IC.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5136】
+【G-WB5137】工業製程二氧化碳排放（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.CO2.IP.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.CO2.IP.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5137.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.CO2.IP.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.IP.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5137】
+【G-WB5138】發電及供熱二氧化碳排放（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.CO2.PI.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.CO2.PI.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5138.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.CO2.PI.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.PI.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5138】
+【G-WB5139】廢棄物部門二氧化碳排放（百萬公噸CO₂當量）
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.GHG.CO2.WA.MT.CE.AR5": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.GHG.CO2.WA.MT.CE.AR5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5139.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.GHG.CO2.WA.MT.CE.AR5
+https://api.worldbank.org/v2/country/all/indicator/EN.GHG.CO2.WA.MT.CE.AR5?date=2022&format=json&per_page=400
+【結束 G-WB5139】
+【G-Y019】森林覆蓋率
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y019.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?date=2022&format=json&per_page=400
+【結束 G-Y019】
+【G-Y022】受威脅高等植物種數
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.HPT.THRD.NO": "The IUCN Red List of Threatened Species, UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.iucnredlist.org/;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.iucnredlist.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.HPT.THRD.NO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y022.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.HPT.THRD.NO
+https://api.worldbank.org/v2/country/all/indicator/EN.HPT.THRD.NO?date=2022&format=json&per_page=400
+【結束 G-Y022】
+【M-26】森林、草原與荒漠的過渡帶
+來源查證 候選可讀，仍待比對｜Google／WRI Dynamic World · 產品不同，原始獨立性未證。比較同年土地覆蓋，分類表不同且可能都用 Sentinel-2。
+延伸核對 Google／WRI Dynamic World｜產品不同，原始獨立性未證
+https://dynamicworld.app/
+比較同年土地覆蓋，分類表不同且可能都用 Sentinel-2。
+https://hch-stack.github.io/GeoTeachAI/review/M-26.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.org/en
+【結束 M-26】
+【R3908】美國基改作物種植占比
+來源查證 候選可讀，仍待比對｜USDA 生技問答 · 可能同源。比對作物、性狀與年度採用率。採用率不能證明抗蟲造成產量變化。
+延伸核對 USDA 生技問答｜可能同源
+https://www.usda.gov/topics/biotechnology/biotechnology-frequently-asked-questions-faqs
+比對作物、性狀與年度採用率。採用率不能證明抗蟲造成產量變化。
+https://hch-stack.github.io/GeoTeachAI/review/R3908.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.fda.gov/food/agricultural-biotechnology/gmo-crops-animal-food-and-beyond
+【結束 R3908】

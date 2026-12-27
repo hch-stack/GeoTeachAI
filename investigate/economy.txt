@@ -1,0 +1,186 @@
+產業與經貿｜每個網址下方是該檔所含資料。表＝數值，查＝連線，源＝來源指引。
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-1.txt
+表 C05 人均國民所得（Atlas 法）
+表 C14 西亞｜人均 GDP
+表 C16 製造業附加價值占 GDP
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-2.txt
+表 C20 服務業附加價值占 GDP
+表 C26 人均 GDP
+表 C28 西歐｜製造業附加價值占 GDP
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-3.txt
+表 C32 服務業附加價值占 GDP
+表 C36 人均國民所得（Atlas 法）
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-4.txt
+表 C40 實質 GDP 年增率
+表 C52 燃料進口占比
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-5.txt
+表 C69 國內生產毛額
+表 C70 東南亞｜商品服務出口占GDP
+表 C71 商品服務進口占GDP
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-6.txt
+表 C72 商品服務貿易占GDP
+表 C86 礦產租占GDP
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-7.txt
+表 C88 礦石與金屬占商品出口
+表 C89 製成品占商品出口
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-8.txt
+表 C90 工業含營造業增加值占GDP
+源 CU03 中國東西部經濟規模
+源 CU09 西非可可與公平貿易
+源 CU13 世界商品貿易的集中
+表 D105 購買力平價人均GDP
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-9.txt
+表 D106 青年失業率（ILO模型）
+表 D108 總失業率（ILO模型）
+表 D113 畜產生產指數
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-10.txt
+表 D114 高科技產品占製造品出口
+表 D115 食品占商品進口
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-11.txt
+表 D118 收到個人匯款占GDP
+表 D119 外人直接投資淨流入占GDP
+表 D120 研發支出占GDP
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-12.txt
+表 D121 商品出口
+表 D122 商品進口
+源 G-G5010 經常性醫療支出占GDP比例（%）
+源 G-G5014 政府教育支出占GDP比例（%）
+源 G-G5017 總失業率（%）
+源 G-G5018 青年失業率（%）
+源 G-G5020 工業就業占比（%）
+源 G-G5021 服務業就業占比（%）
+源 G-G5023 服務業附加價值占GDP比例（%）
+源 G-G5024 工業附加價值占GDP比例（%）
+源 G-G5025 實質GDP年成長率（%）
+源 G-G5026 人均實質GDP年成長率（%）
+源 G-G5027 研究發展支出占GDP比例（%）
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-13.txt
+源 G-G5028 軍事支出占GDP比例（%）
+源 G-NT12 就業者的服務業占比
+源 G-NT13 服務業就業結構的短期變動
+源 G-SI5214 脆弱就業占比（%）
+源 G-SI5215 自僱就業占比（%）
+源 G-SI5216 受薪就業占比（%）
+源 G-SI5217 未就學、就業或受訓青年占比（%）
+源 G-W1101 人均國民所得，世界銀行 Atlas 法，當年美元
+源 G-W1304 製造業附加價值占 GDP（%）
+源 G-W1501 商品與服務進出口合計占 GDP（%）
+源 G-W1502 高科技產品占製造品出口（%）
+源 G-W1503 燃料占商品出口（%）
+源 G-W1504 食品占商品進口（%）
+源 G-W1505 礦石與金屬占商品出口（%）
+源 G-WB5100 肥料消耗量相對生產量（%）
+源 G-WD5300 政府最終消費占GDP比例（%）
+源 G-WD5301 家戶及服務家戶的非營利機構最終消費占GDP比例（%）
+源 G-WD5302 最終消費合計占GDP比例（%）
+源 G-WD5303 商品及服務出口占GDP比例（%）
+源 G-WD5304 商品及服務進口占GDP比例（%）
+源 G-WD5305 商品及服務淨出口占GDP比例（%）
+源 G-WD5306 固定資本形成毛額占GDP比例（%）
+源 G-WD5307 資本形成毛額占GDP比例（%）
+源 G-WD5309 工業每位就業者附加價值（2015年不變美元）
+源 G-WD5310 服務業每位就業者附加價值（2015年不變美元）
+源 G-WD5311 製造業附加價值年增率（%）
+源 G-WD5312 化學工業占製造業附加價值比例（%）
+源 G-WD5313 食品飲料及菸草業占製造業附加價值比例（%）
+源 G-WD5314 紡織成衣業占製造業附加價值比例（%）
+源 G-WD5327 無酬家屬工作者占就業者比例（%）
+源 G-WD5328 每位就業者的GDP（2021年不變購買力平價國際元）
+源 G-WD5336 運輸服務占商業服務進口比例（%）
+源 G-WD5337 旅行服務占商業服務進口比例（%）
+源 G-WD5339 銷往高所得經濟體的商品出口占比（%）
+源 G-WD5341 商品出口額（當年美元）
+源 G-WD5342 商品進口額（當年美元）
+源 G-Y009 食物生產指數
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-14.txt
+源 G-Y086 旅遊收入占出口比
+源 G-Y087 旅遊支出占進口比
+源 G-Y088 進口單價指數
+源 G-Y091 資通訊產品進口占比
+源 G-Y092 製成品進口占比
+源 G-Y093 礦石金屬進口占比
+源 G-Y094 進口價值指數
+源 G-Y095 商業服務進口額
+源 G-Y096 出口數量指數
+源 G-Y097 出口單價指數
+源 G-Y099 食品出口占比
+源 G-Y100 資通訊產品出口占比
+源 G-Y101 製成品出口占比
+源 G-Y102 出口價值指數
+源 G-Y103 商業服務出口額
+源 G-Y104 運輸服務出口占比
+源 G-Y105 旅行服務出口占比
+源 H3808 公平貿易最低價格與溢價
+源 M-34 工業區位與產業群聚
+源 R3902 秘魯月平均匯率
+源 R3903 中亞兩國官方匯率
+源 R3904 澳洲月度匯率
+源 R3907 迦納銀行間美元匯率
+表 RG04 中國｜製造業與服務業轉型
+表 RG05 中國｜進出口依存變化
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-15.txt
+表 RG06 東北亞｜經濟成長與用電
+表 RG100 大洋洲｜出口與進口
+表 RG105 大洋洲｜製造與服務
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-16.txt
+表 RG26 南部非洲｜礦產租和礦石出口
+表 RG30 中歐｜製造業與製成品出口
+表 RG35 美國｜服務業與製造業長期占比
+表 RG36 北美｜墨西哥的出口與供應鏈
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-17.txt
+表 RG41 中美洲｜港口和貿易依存
+表 RG45 跨洲數位落差｜使用網路和人均 GDP
+表 RG49 幾內亞灣｜出口與進口
+表 RG52 南部非洲｜服務與製造
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-18.txt
+表 RG63 北非沿岸｜貿易與製造
+表 RG65 南部非洲｜經濟波動
+表 RG72 太平洋沿岸｜礦產與製造
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-19.txt
+表 RG79 南美大國｜製造與服務
+表 RG80 巴拿馬及鄰國｜貿易與服務
+表 RG93 中亞｜進出口依存度
+源 W3708 高科技出口占製造品出口%
+源 W3711 個人匯款收入占GDP%
+源 EXT100 歐洲｜區域批發電價
+源 EXT110 波蘭｜官方外幣平均匯率
+源 EXT111 加拿大｜美元兌加幣日平均匯率
+源 EXT115 阿根廷｜國家統計與物價
+源 EXT122 奈及利亞｜產業與國民所得
+源 EXT128 蒙古｜地區經濟與畜牧統計
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-20.txt
+表 C95 北美與歐洲｜航空客運量
+表 C97 鐵路貨運周轉量
+表 D103 消費者物價通膨年增率
+源 G-FA51CP 消費者物價指數｜1月食品物價指數（2015年為100）
+源 G-G5011 人均經常性醫療支出（當年美元）
+源 G-W1103 消費者物價年增率（%）
+源 G-W1404 航空貨運量（百萬公噸公里）
+源 G-Y059 航空起飛架次
+源 G-Y060 按航空公司註冊地統計的載客人次
+源 G-Y084 國際旅遊入境人次
+源 G-Y085 國際旅遊出境人次
+源 P3902 一歐元兌美元雙機構報價
+
+https://hch-stack.github.io/GeoTeachAI/investigate/economy-21.txt
+表 RG33 北美｜航空與鐵路貨運

@@ -1,0 +1,441 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【B37001】生物紀錄分布｜Artportalen
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/kllkyl
+https://www.gbif.org/dataset/38b4c89f-584c-41bb-bd8f-cd1def33e92f
+https://hch-stack.github.io/GeoTeachAI/review/B37001.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=38b4c89f-584c-41bb-bd8f-cd1def33e92f&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/kllkyl
+https://www.gbif.org/dataset/38b4c89f-584c-41bb-bd8f-cd1def33e92f
+【結束 B37001】
+【B37002】生物紀錄分布｜Norwegian Species Observation Service
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/zjbzel
+https://www.gbif.org/dataset/b124e1e0-4755-430f-9eab-894f25a9b59c
+https://hch-stack.github.io/GeoTeachAI/review/B37002.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=b124e1e0-4755-430f-9eab-894f25a9b59c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/zjbzel
+https://www.gbif.org/dataset/b124e1e0-4755-430f-9eab-894f25a9b59c
+【結束 B37002】
+【B37003】生物紀錄分布｜Australian Microbiome 16S (Bacteria) Dataset of Aquatic Samples
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/43twzj
+https://www.gbif.org/dataset/227eb73f-9b53-4a66-b2ef-e12c960d76ba
+https://hch-stack.github.io/GeoTeachAI/review/B37003.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=227eb73f-9b53-4a66-b2ef-e12c960d76ba&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/43twzj
+https://www.gbif.org/dataset/227eb73f-9b53-4a66-b2ef-e12c960d76ba
+【結束 B37003】
+【B37004】生物紀錄分布｜Southern African Bird Atlas Project 2
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.2989/00306525.2022.2125097
+https://www.gbif.org/dataset/906e6978-e292-4a8b-9c39-adf6bb0f3323
+https://hch-stack.github.io/GeoTeachAI/review/B37004.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=906e6978-e292-4a8b-9c39-adf6bb0f3323&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.2989/00306525.2022.2125097
+https://www.gbif.org/dataset/906e6978-e292-4a8b-9c39-adf6bb0f3323
+【結束 B37004】
+【B37005】生物紀錄分布｜International Barcode of Life project (iBOL)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/inygc6
+https://www.gbif.org/dataset/040c5662-da76-4782-a48e-cdea1892d14c
+https://hch-stack.github.io/GeoTeachAI/review/B37005.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=040c5662-da76-4782-a48e-cdea1892d14c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/inygc6
+https://www.gbif.org/dataset/040c5662-da76-4782-a48e-cdea1892d14c
+【結束 B37005】
+【B37006】生物紀錄分布｜NABU|naturgucker
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/uc1apo
+https://www.gbif.org/dataset/6ac3f774-d9fb-4796-b3e9-92bf6c81c084
+https://hch-stack.github.io/GeoTeachAI/review/B37006.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=6ac3f774-d9fb-4796-b3e9-92bf6c81c084&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/uc1apo
+https://www.gbif.org/dataset/6ac3f774-d9fb-4796-b3e9-92bf6c81c084
+【結束 B37006】
+【B37007】生物紀錄分布｜Plant Atlas 2020 - vascular plant and charophyte 2 x 2 km grid square locations, subdivided by survey period, up to 2019
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/6yr4sg
+https://www.gbif.org/dataset/2bb316ab-14b8-4f7c-a054-9d2a8bcefff8
+https://hch-stack.github.io/GeoTeachAI/review/B37007.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=2bb316ab-14b8-4f7c-a054-9d2a8bcefff8&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/6yr4sg
+https://www.gbif.org/dataset/2bb316ab-14b8-4f7c-a054-9d2a8bcefff8
+【結束 B37007】
+【B37008】生物紀錄分布｜INPN - Données flore des CBN agrégées par la FCBN
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/omae84
+https://www.gbif.org/dataset/75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d
+https://hch-stack.github.io/GeoTeachAI/review/B37008.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/omae84
+https://www.gbif.org/dataset/75956ee6-1a2b-4fa3-b3e8-ccda64ce6c2d
+【結束 B37008】
+【B37009】生物紀錄分布｜Swiss National Databank of Vascular Plants
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/7jffp3
+https://www.gbif.org/dataset/83fdfd3d-3a25-4705-9fbe-3db1d1892b13
+https://hch-stack.github.io/GeoTeachAI/review/B37009.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=83fdfd3d-3a25-4705-9fbe-3db1d1892b13&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/7jffp3
+https://www.gbif.org/dataset/83fdfd3d-3a25-4705-9fbe-3db1d1892b13
+【結束 B37009】
+【B37010】生物紀錄分布｜NSW BioNet Atlas
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/14jd9g
+https://www.gbif.org/dataset/0645ccdb-e001-4ab0-9729-51f1755e007e
+https://hch-stack.github.io/GeoTeachAI/review/B37010.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=0645ccdb-e001-4ab0-9729-51f1755e007e&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/14jd9g
+https://www.gbif.org/dataset/0645ccdb-e001-4ab0-9729-51f1755e007e
+【結束 B37010】
+【B37011】生物紀錄分布｜Bird ringing and recovery database (TIPU)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/kht1r3
+https://www.gbif.org/dataset/292a71df-588b-48fa-9ab5-29ae868ba88c
+https://hch-stack.github.io/GeoTeachAI/review/B37011.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=292a71df-588b-48fa-9ab5-29ae868ba88c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/kht1r3
+https://www.gbif.org/dataset/292a71df-588b-48fa-9ab5-29ae868ba88c
+【結束 B37011】
+【B37013】生物紀錄分布｜Waarnemingen.be - Bird occurrences in Flanders and the Brussels Capital Region, Belgium
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/0mbhvd
+https://www.gbif.org/dataset/e7cbb0ed-04c6-44ce-ac86-ebe49f4efb28
+https://hch-stack.github.io/GeoTeachAI/review/B37013.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=e7cbb0ed-04c6-44ce-ac86-ebe49f4efb28&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/0mbhvd
+https://www.gbif.org/dataset/e7cbb0ed-04c6-44ce-ac86-ebe49f4efb28
+【結束 B37013】
+【B37014】生物紀錄分布｜Danish government nature monitoring portal "Danmarks Miljøportals Naturdatabase"
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ku2f82
+https://www.gbif.org/dataset/67fabcac-a638-40a6-9bea-aeca8aced9f1
+https://hch-stack.github.io/GeoTeachAI/review/B37014.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=67fabcac-a638-40a6-9bea-aeca8aced9f1&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ku2f82
+https://www.gbif.org/dataset/67fabcac-a638-40a6-9bea-aeca8aced9f1
+【結束 B37014】
+【B37015】生物紀錄分布｜Microbial Community Database (MiCoDa). A curated global 16S rRNA gene amplicon dataset from all environments
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ver9ne
+https://www.gbif.org/dataset/6d504df4-2037-45b0-a61b-1e74dcafa4eb
+https://hch-stack.github.io/GeoTeachAI/review/B37015.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=6d504df4-2037-45b0-a61b-1e74dcafa4eb&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ver9ne
+https://www.gbif.org/dataset/6d504df4-2037-45b0-a61b-1e74dcafa4eb
+【結束 B37015】
+【B37016】生物紀錄分布｜Pl@ntNet automatically identified occurrences
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/mma2ec
+https://www.gbif.org/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0
+https://hch-stack.github.io/GeoTeachAI/review/B37016.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=14d5676a-2c54-4f94-9023-1e8dcd822aa0&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/mma2ec
+https://www.gbif.org/dataset/14d5676a-2c54-4f94-9023-1e8dcd822aa0
+【結束 B37016】
+【B37017】生物紀錄分布｜UK Butterfly Monitoring Scheme (UKBMS)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/gmqvmk
+https://www.gbif.org/dataset/1e266c3d-92ef-4d5a-8e4a-c04742c772c3
+https://hch-stack.github.io/GeoTeachAI/review/B37017.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=1e266c3d-92ef-4d5a-8e4a-c04742c772c3&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/gmqvmk
+https://www.gbif.org/dataset/1e266c3d-92ef-4d5a-8e4a-c04742c772c3
+【結束 B37017】
+【B37018】生物紀錄分布｜Bird Ringing Centre in Sweden (NRM)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/cghs8p
+https://www.gbif.org/dataset/4f70108a-dda7-4e8b-8298-babaee5182c3
+https://hch-stack.github.io/GeoTeachAI/review/B37018.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=4f70108a-dda7-4e8b-8298-babaee5182c3&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/cghs8p
+https://www.gbif.org/dataset/4f70108a-dda7-4e8b-8298-babaee5182c3
+【結束 B37018】
+【B37019】生物紀錄分布｜Victorian Biodiversity Atlas
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/khlfs3
+https://www.gbif.org/dataset/37beb6ea-e591-41e3-b781-e384250dc42c
+https://hch-stack.github.io/GeoTeachAI/review/B37019.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=37beb6ea-e591-41e3-b781-e384250dc42c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/khlfs3
+https://www.gbif.org/dataset/37beb6ea-e591-41e3-b781-e384250dc42c
+【結束 B37019】
+【B37020】生物紀錄分布｜NMNH Extant Specimen Records (USNM, US)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/hnhrg3
+https://www.gbif.org/dataset/821cc27a-e3bb-4bc5-ac34-89ada245069d
+https://hch-stack.github.io/GeoTeachAI/review/B37020.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=821cc27a-e3bb-4bc5-ac34-89ada245069d&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/hnhrg3
+https://www.gbif.org/dataset/821cc27a-e3bb-4bc5-ac34-89ada245069d
+【結束 B37020】
+【B37021】生物紀錄分布｜Floristic records from survey studies of the Bayerisches Landesamt für Umwelt
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/thgjx1
+https://www.gbif.org/dataset/8ea4250e-0ff0-44f8-812e-bffc3b9ba2a4
+https://hch-stack.github.io/GeoTeachAI/review/B37021.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=8ea4250e-0ff0-44f8-812e-bffc3b9ba2a4&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/thgjx1
+https://www.gbif.org/dataset/8ea4250e-0ff0-44f8-812e-bffc3b9ba2a4
+【結束 B37021】
+【B37022】生物紀錄分布｜INSDC Sequences
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/sbmztx
+https://www.gbif.org/dataset/d8cd16ba-bb74-4420-821e-083f2bac17c2
+https://hch-stack.github.io/GeoTeachAI/review/B37022.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=d8cd16ba-bb74-4420-821e-083f2bac17c2&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/sbmztx
+https://www.gbif.org/dataset/d8cd16ba-bb74-4420-821e-083f2bac17c2
+【結束 B37022】
+【B37023】生物紀錄分布｜Great Backyard Bird Count
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/dml1pk
+https://www.gbif.org/dataset/82cb293c-f762-11e1-a439-00145eb45e9a
+https://hch-stack.github.io/GeoTeachAI/review/B37023.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=82cb293c-f762-11e1-a439-00145eb45e9a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/dml1pk
+https://www.gbif.org/dataset/82cb293c-f762-11e1-a439-00145eb45e9a
+【結束 B37023】
+【B37024】生物紀錄分布｜Global soil organisms
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/fdpeaw
+https://www.gbif.org/dataset/9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10
+https://hch-stack.github.io/GeoTeachAI/review/B37024.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/fdpeaw
+https://www.gbif.org/dataset/9f0e1ca6-fb08-4c72-9a4a-1e3b7a528c10
+【結束 B37024】
+【B37025】生物紀錄分布｜Localización de táxones botánicos de interés para la identificación de hábitats de la REDIAM (Secretaría General de Medio Ambiente, Agua y Cambio Climático)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15470/zatyqi
+https://www.gbif.org/dataset/fa7e6ad8-0a2e-49f2-b95d-e9f1e380fadf
+https://hch-stack.github.io/GeoTeachAI/review/B37025.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=fa7e6ad8-0a2e-49f2-b95d-e9f1e380fadf&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15470/zatyqi
+https://www.gbif.org/dataset/fa7e6ad8-0a2e-49f2-b95d-e9f1e380fadf
+【結束 B37025】
+【B37026】生物紀錄分布｜Royal Botanic Gardens, Kew - Herbarium Specimens
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ly60bx
+https://www.gbif.org/dataset/cd6e21c8-9e8a-493a-8a76-fbf7862069e5
+https://hch-stack.github.io/GeoTeachAI/review/B37026.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=cd6e21c8-9e8a-493a-8a76-fbf7862069e5&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ly60bx
+https://www.gbif.org/dataset/cd6e21c8-9e8a-493a-8a76-fbf7862069e5
+【結束 B37026】
+【B37027】生物紀錄分布｜Kastikka Floristic Archives (H)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/kasmwk
+https://www.gbif.org/dataset/f2e389da-39c3-4f21-8d72-b7d574d924a9
+https://hch-stack.github.io/GeoTeachAI/review/B37027.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=f2e389da-39c3-4f21-8d72-b7d574d924a9&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/kasmwk
+https://www.gbif.org/dataset/f2e389da-39c3-4f21-8d72-b7d574d924a9
+【結束 B37027】
+【B37028】生物紀錄分布｜ZOBODAT (Zoological Botanical Database)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ynjblx
+https://www.gbif.org/dataset/857bce66-f762-11e1-a439-00145eb45e9a
+https://hch-stack.github.io/GeoTeachAI/review/B37028.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=857bce66-f762-11e1-a439-00145eb45e9a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ynjblx
+https://www.gbif.org/dataset/857bce66-f762-11e1-a439-00145eb45e9a
+【結束 B37028】
+【B37029】生物紀錄分布｜Florabank1 - A grid-based database on vascular plant distribution in the northern part of Belgium (Flanders and the Brussels Capital region)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.3897/phytokeys.12.2849
+https://www.gbif.org/dataset/271c444f-f8d8-4986-b748-e7367755c0c1
+https://hch-stack.github.io/GeoTeachAI/review/B37029.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=271c444f-f8d8-4986-b748-e7367755c0c1&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.3897/phytokeys.12.2849
+https://www.gbif.org/dataset/271c444f-f8d8-4986-b748-e7367755c0c1
+【結束 B37029】
+【B37030】生物紀錄分布｜Natural History Museum (London) Collection Specimens
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.5519/qd.0qqpoxhr
+https://www.gbif.org/dataset/7e380070-f762-11e1-a439-00145eb45e9a
+https://hch-stack.github.io/GeoTeachAI/review/B37030.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=7e380070-f762-11e1-a439-00145eb45e9a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.5519/qd.0qqpoxhr
+https://www.gbif.org/dataset/7e380070-f762-11e1-a439-00145eb45e9a
+【結束 B37030】
+【B37031】生物紀錄分布｜The vascular plants collection (P) at the Herbarium of the Muséum national d'Histoire Naturelle (MNHN - Paris)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/nc6rxy
+https://www.gbif.org/dataset/b5cdf794-8fa4-4a85-8b26-755d087bf531
+https://hch-stack.github.io/GeoTeachAI/review/B37031.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=b5cdf794-8fa4-4a85-8b26-755d087bf531&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/nc6rxy
+https://www.gbif.org/dataset/b5cdf794-8fa4-4a85-8b26-755d087bf531
+【結束 B37031】
+【B37032】生物紀錄分布｜Tropicos MO Specimen Data
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/hja69f
+https://www.gbif.org/dataset/7bd65a7a-f762-11e1-a439-00145eb45e9a
+https://hch-stack.github.io/GeoTeachAI/review/B37032.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=7bd65a7a-f762-11e1-a439-00145eb45e9a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/hja69f
+https://www.gbif.org/dataset/7bd65a7a-f762-11e1-a439-00145eb45e9a
+【結束 B37032】
+【B37033】生物紀錄分布｜Naturalis Biodiversity Center (NL) - Botany
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ib5ypt
+https://www.gbif.org/dataset/15f819bd-6612-4447-854b-14d12ee1022d
+https://hch-stack.github.io/GeoTeachAI/review/B37033.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=15f819bd-6612-4447-854b-14d12ee1022d&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ib5ypt
+https://www.gbif.org/dataset/15f819bd-6612-4447-854b-14d12ee1022d
+【結束 B37033】
+【B37034】生物紀錄分布｜Southern African Bird Atlas Project
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/ry4ux6
+https://www.gbif.org/dataset/282d0ccb-4fa0-40f9-8593-105c77e88417
+https://hch-stack.github.io/GeoTeachAI/review/B37034.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=282d0ccb-4fa0-40f9-8593-105c77e88417&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/ry4ux6
+https://www.gbif.org/dataset/282d0ccb-4fa0-40f9-8593-105c77e88417
+【結束 B37034】
+【B37035】生物紀錄分布｜The New York Botanical Garden Herbarium (NY)
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/6e8nje
+https://www.gbif.org/dataset/d415c253-4d61-4459-9d25-4015b9084fb0
+https://hch-stack.github.io/GeoTeachAI/review/B37035.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=d415c253-4d61-4459-9d25-4015b9084fb0&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/6e8nje
+https://www.gbif.org/dataset/d415c253-4d61-4459-9d25-4015b9084fb0
+【結束 B37035】
+【B37036】生物紀錄分布｜Observations du Conservatoire botanique national du Bassin parisien.
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/megroo
+https://www.gbif.org/dataset/857aa892-f762-11e1-a439-00145eb45e9a
+https://hch-stack.github.io/GeoTeachAI/review/B37036.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=857aa892-f762-11e1-a439-00145eb45e9a&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/megroo
+https://www.gbif.org/dataset/857aa892-f762-11e1-a439-00145eb45e9a
+【結束 B37036】
+【B37037】生物紀錄分布｜Notebook, general observations
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/4g56tp
+https://www.gbif.org/dataset/df12ca07-f133-4550-ab3b-fde13f0e76ba
+https://hch-stack.github.io/GeoTeachAI/review/B37037.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=df12ca07-f133-4550-ab3b-fde13f0e76ba&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/4g56tp
+https://www.gbif.org/dataset/df12ca07-f133-4550-ab3b-fde13f0e76ba
+【結束 B37037】
+【B37038】生物紀錄分布｜Bryophyte data for Great Britain and Ireland from the British Bryological Society held by BRC
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/5cxsnk
+https://www.gbif.org/dataset/6dce0193-6341-4eda-adcf-9d3ff9c857b0
+https://hch-stack.github.io/GeoTeachAI/review/B37038.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=6dce0193-6341-4eda-adcf-9d3ff9c857b0&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/5cxsnk
+https://www.gbif.org/dataset/6dce0193-6341-4eda-adcf-9d3ff9c857b0
+【結束 B37038】
+【B37039】生物紀錄分布｜New Zealand Department of Conservation non-native Mammal Faecal Pellet Data 2011–2026
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/g4kafk
+https://www.gbif.org/dataset/636d8698-6e9c-4f19-8dd0-c6964ad67b49
+https://hch-stack.github.io/GeoTeachAI/review/B37039.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=636d8698-6e9c-4f19-8dd0-c6964ad67b49&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/g4kafk
+https://www.gbif.org/dataset/636d8698-6e9c-4f19-8dd0-c6964ad67b49
+【結束 B37039】
+【B37040】生物紀錄分布｜A global database for the distributions of crop wild relatives
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/jyrthk
+https://www.gbif.org/dataset/07044577-bd82-4089-9f3a-f4a9d2170b2e
+https://hch-stack.github.io/GeoTeachAI/review/B37040.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=07044577-bd82-4089-9f3a-f4a9d2170b2e&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/jyrthk
+https://www.gbif.org/dataset/07044577-bd82-4089-9f3a-f4a9d2170b2e
+【結束 B37040】
+【B37041】生物紀錄分布｜New South Wales Bird Atlassers
+來源查證 多站待判定｜追溯 GBIF datasetKey 與採集機構，依紀錄識別碼去重。轉載同一筆標本不算獨立觀察。
+核查線索（未必獨立）
+https://doi.org/10.15468/kfkspo
+https://www.gbif.org/dataset/c3f5731f-4ebc-48a2-83ba-3fb5c895f6c1
+https://hch-stack.github.io/GeoTeachAI/review/B37041.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.gbif.org/v1/occurrence/search?datasetKey=c3f5731f-4ebc-48a2-83ba-3fb5c895f6c1&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+https://doi.org/10.15468/kfkspo
+https://www.gbif.org/dataset/c3f5731f-4ebc-48a2-83ba-3fb5c895f6c1
+【結束 B37041】

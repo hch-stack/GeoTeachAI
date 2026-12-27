@@ -1,0 +1,288 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG28】西歐｜能源消耗與電力
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.USE.PCAP.KG.OE": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25", "EG.USE.ELEC.KH.PC": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.USE.PCAP.KG.OE?format=json
+https://api.worldbank.org/v2/indicator/EG.USE.ELEC.KH.PC?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG28.json
+完整固定表 45 筆
+圖上單位 line 人均能源使用（公斤油當量／人）
+圖上單位 line 人均用電量（度／人）
+圖上單位 scatter 公斤油當量／人、度／人
+RG28 西歐｜能源消耗與電力
+法國、德國、荷蘭｜2010–2024，共同有值 15 年｜公斤油當量／人、度／人
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人均能源使用：以初級能源為基礎，非家庭用量。人均用電量：非家庭電費。
+The World Bank: World Development Indicators: EG.USE.PCAP.KG.OE Energy use (kg of oil equivalent per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.USE.ELEC.KH.PC Electric power consumption (kWh per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE
+來源 https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.USE.PCAP.KG.OE?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG28.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG28 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG28-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG28.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG28.csv
+共 45 筆。第一列核對 法國 | FRA | 2010 | 4040.43918739374 | 7737.80283768956
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG28.json
+畫圖 1 德國｜人均能源使用（公斤油當量／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=line&country=DEU&metric=EG.USE.PCAP.KG.OE
+畫圖 2 德國｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=line&country=DEU&metric=EG.USE.ELEC.KH.PC
+畫圖 3 德國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=scatter&country=DEU
+畫圖 4 法國｜人均能源使用（公斤油當量／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=line&country=FRA&metric=EG.USE.PCAP.KG.OE
+畫圖 5 法國｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=line&country=FRA&metric=EG.USE.ELEC.KH.PC
+畫圖 6 法國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=scatter&country=FRA
+畫圖 7 荷蘭｜人均能源使用（公斤油當量／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=line&country=NLD&metric=EG.USE.PCAP.KG.OE
+畫圖 8 荷蘭｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=line&country=NLD&metric=EG.USE.ELEC.KH.PC
+畫圖 9 荷蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG28&year=2010-2024&chart=scatter&country=NLD
+經濟體 | 代碼 | 年份 | 人均能源使用（公斤油當量／人） | 人均用電量（度／人）
+法國 | FRA | 2010 | 4040.43918739374 | 7737.80283768956
+法國 | FRA | 2011 | 3953.26316658135 | 7350.41167980266
+法國 | FRA | 2012 | 3933.56185281924 | 7474.04046190559
+法國 | FRA | 2013 | 3930.29980850452 | 7506.32610730894
+法國 | FRA | 2014 | 3756.44259453439 | 7106.80606593065
+法國 | FRA | 2015 | 3800.23558678231 | 7208.5117401696
+法國 | FRA | 2016 | 3720.486180105 | 7277.10034142984
+法國 | FRA | 2017 | 3706.86950438175 | 7218.4144121419
+法國 | FRA | 2018 | 3671.39108373933 | 7162.02846442858
+法國 | FRA | 2019 | 3604.78894138461 | 7057.62027670837
+法國 | FRA | 2020 | 3229.75615034978 | 6683.86954001199
+法國 | FRA | 2021 | 3471.18186032698 | 6942.54242106068
+法國 | FRA | 2022 | 3098.00071728188 | 6662.79414377621
+法國 | FRA | 2023 | 3132.43172670274 | 6379.02372647781
+法國 | FRA | 2024 | 3172.32899224024 | 6422.04123906565
+德國 | DEU | 2010 | 4029.83085754355 | 7265.99787984215
+德國 | DEU | 2011 | 3891.87175356307 | 7281.95731913142
+德國 | DEU | 2012 | 3913.43920397127 | 7251.52666451421
+德國 | DEU | 2013 | 3986.18505186393 | 7217.18189106524
+德國 | DEU | 2014 | 3794.44720253102 | 7035.61880653228
+德國 | DEU | 2015 | 3780.85027551891 | 7032.02144106578
+德國 | DEU | 2016 | 3765.21799936242 | 6972.36527283762
+德國 | DEU | 2017 | 3763.19635350681 | 6947.26382648139
+德國 | DEU | 2018 | 3659.22924485198 | 6815.82136213371
+德國 | DEU | 2019 | 3570.88159282488 | 6580.29256436905
+德國 | DEU | 2020 | 3349.19931383762 | 6367.10502947955
+德國 | DEU | 2021 | 3467.02913483947 | 6582.26941899833
+德國 | DEU | 2022 | 3261.04233520033 | 6316.26368921241
+德國 | DEU | 2023 | 2927.84901755657 | 6079.22413307973
+德國 | DEU | 2024 | 2874.38339733752 | 6156.68074486707
+荷蘭 | NLD | 2010 | 4978.86938849852 | 7006.27382053053
+荷蘭 | NLD | 2011 | 4611.91453819796 | 7060.05376840719
+荷蘭 | NLD | 2012 | 4599.20591866701 | 6872.76998897401
+荷蘭 | NLD | 2013 | 4488.60406405713 | 6827.60357505687
+荷蘭 | NLD | 2014 | 4215.35262065709 | 6709.21709613183
+荷蘭 | NLD | 2015 | 4298.87345225751 | 6711.77785164667
+荷蘭 | NLD | 2016 | 4352.33573586216 | 6731.46719432184
+荷蘭 | NLD | 2017 | 4365.35303360697 | 6727.97901571486
+荷蘭 | NLD | 2018 | 4251.23785787807 | 6790.77027214614
+荷蘭 | NLD | 2019 | 4129.95164863269 | 6757.32784222013
+荷蘭 | NLD | 2020 | 3973.27882790964 | 6643.57996731932
+荷蘭 | NLD | 2021 | 4058.61001117918 | 6708.8179325849
+荷蘭 | NLD | 2022 | 3569.25404560037 | 6352.1899519473
+荷蘭 | NLD | 2023 | 3416.19676748482 | 6206.42579001972
+荷蘭 | NLD | 2024 | 3419.09974723002 | 6386.36706563515
+【結束 RG28】
+【RG31】東歐｜糧食生產指數與單產
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.PRD.FOOD.XD": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.PRD.FOOD.XD?format=json
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG31.json
+完整固定表 45 筆
+圖上單位 line 糧食生產指數（2014–2016＝100）
+圖上單位 line 穀物單位面積產量（公斤／公頃）
+圖上單位 scatter 2014–2016＝100、公斤／公頃
+RG31 東歐｜糧食生產指數與單產
+波蘭、羅馬尼亞、匈牙利｜2010–2024，共同有值 15 年｜2014–2016＝100、公斤／公頃
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。糧食生產指數：反映相對基期變化，不能比較總噸數。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.PRD.FOOD.XD Food production index (2014-2016 = 100) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.PRD.FOOD.XD
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.PRD.FOOD.XD?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG31.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG31 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG31-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG31.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG31.csv
+共 45 筆。第一列核對 波蘭 | POL | 2010 | 91.19 | 3584.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG31.json
+畫圖 1 匈牙利｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.PRD.FOOD.XD
+畫圖 2 匈牙利｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=HUN&metric=AG.YLD.CREL.KG
+畫圖 3 匈牙利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=HUN
+畫圖 4 波蘭｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=POL&metric=AG.PRD.FOOD.XD
+畫圖 5 波蘭｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=POL&metric=AG.YLD.CREL.KG
+畫圖 6 波蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=POL
+畫圖 7 羅馬尼亞｜糧食生產指數（2014–2016＝100） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=ROU&metric=AG.PRD.FOOD.XD
+畫圖 8 羅馬尼亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=line&country=ROU&metric=AG.YLD.CREL.KG
+畫圖 9 羅馬尼亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG31&year=2010-2024&chart=scatter&country=ROU
+經濟體 | 代碼 | 年份 | 糧食生產指數（2014–2016＝100） | 穀物單位面積產量（公斤／公頃）
+波蘭 | POL | 2010 | 91.19 | 3584.0
+波蘭 | POL | 2011 | 93.24 | 3430.4
+波蘭 | POL | 2012 | 96.02 | 3704.9
+波蘭 | POL | 2013 | 95.19 | 3804.4
+波蘭 | POL | 2014 | 101.74 | 4268.0
+波蘭 | POL | 2015 | 96.53 | 3727.8
+波蘭 | POL | 2016 | 101.73 | 4033.5
+波蘭 | POL | 2017 | 106.19 | 4199.6
+波蘭 | POL | 2018 | 102.62 | 3366.7
+波蘭 | POL | 2019 | 101.5 | 3605.3
+波蘭 | POL | 2020 | 111.91 | 4691.7
+波蘭 | POL | 2021 | 110.8 | 4562.5
+波蘭 | POL | 2022 | 112.28 | 4861.5
+波蘭 | POL | 2023 | 111.08 | 4894.7
+波蘭 | POL | 2024 | 113.05 | 4851.2
+羅馬尼亞 | ROU | 2010 | 92.32 | 3329.7
+羅馬尼亞 | ROU | 2011 | 102.81 | 3993.0
+羅馬尼亞 | ROU | 2012 | 79.61 | 2364.1
+羅馬尼亞 | ROU | 2013 | 98.45 | 3863.2
+羅馬尼亞 | ROU | 2014 | 103.07 | 4069.2
+羅馬尼亞 | ROU | 2015 | 96.09 | 3543.9
+羅馬尼亞 | ROU | 2016 | 100.84 | 3971.3
+羅馬尼亞 | ROU | 2017 | 115.92 | 5227.7
+羅馬尼亞 | ROU | 2018 | 118.69 | 5997.2
+羅馬尼亞 | ROU | 2019 | 112.46 | 5457.5
+羅馬尼亞 | ROU | 2020 | 86.94 | 3398.6
+羅馬尼亞 | ROU | 2021 | 106.69 | 5187.8
+羅馬尼亞 | ROU | 2022 | 85.29 | 3634.1
+羅馬尼亞 | ROU | 2023 | 89.77 | 4020.8
+羅馬尼亞 | ROU | 2024 | 80.88 | 3525.7
+匈牙利 | HUN | 2010 | 79.18 | 4719.0
+匈牙利 | HUN | 2011 | 87.57 | 5105.1
+匈牙利 | HUN | 2012 | 79.07 | 3761.1
+匈牙利 | HUN | 2013 | 88.31 | 4831.5
+匈牙利 | HUN | 2014 | 100.22 | 5897.0
+匈牙利 | HUN | 2015 | 95.39 | 5243.4
+匈牙利 | HUN | 2016 | 104.39 | 6486.6
+匈牙利 | HUN | 2017 | 98.88 | 5835.5
+匈牙利 | HUN | 2018 | 98.34 | 6286.2
+匈牙利 | HUN | 2019 | 97.08 | 6365.8
+匈牙利 | HUN | 2020 | 94.07 | 6659.1
+匈牙利 | HUN | 2021 | 92.11 | 5920.0
+匈牙利 | HUN | 2022 | 74.64 | 4032.1
+匈牙利 | HUN | 2023 | 94.13 | 6252.0
+匈牙利 | HUN | 2024 | 87.97 | 5629.7
+【結束 RG31】
+【RG32】俄羅斯｜礦產與石油租
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.MINR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.", "NY.GDP.PETR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations."}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.MINR.RT.ZS?format=json
+https://api.worldbank.org/v2/indicator/NY.GDP.PETR.RT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG32.json
+完整固定表 12 筆
+圖上單位 line 礦產租占GDP（%）
+圖上單位 line 石油租占GDP（%）
+圖上單位 scatter %、%
+RG32 俄羅斯｜礦產與石油租
+俄羅斯｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。礦產租占GDP：經濟租不等於產值或礦藏量。石油租占GDP：受成本和價格影響，非產油量。
+The World Bank: World Development Indicators: NY.GDP.MINR.RT.ZS Mineral rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations. | NY.GDP.PETR.RT.ZS Oil rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
+來源 https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MINR.RT.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PETR.RT.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG32.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG32 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG32-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG32.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG32.csv
+共 12 筆。第一列核對 俄羅斯 | RUS | 2010 | 1.1393877427442 | 8.57128659193273
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG32.json
+畫圖 1 俄羅斯｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG32&year=2010-2021&chart=line&country=RUS&metric=NY.GDP.MINR.RT.ZS
+畫圖 2 俄羅斯｜石油租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG32&year=2010-2021&chart=line&country=RUS&metric=NY.GDP.PETR.RT.ZS
+畫圖 3 俄羅斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG32&year=2010-2021&chart=scatter&country=RUS
+經濟體 | 代碼 | 年份 | 礦產租占GDP（%） | 石油租占GDP（%）
+俄羅斯 | RUS | 2010 | 1.1393877427442 | 8.57128659193273
+俄羅斯 | RUS | 2011 | 1.08841203576658 | 10.6778918258558
+俄羅斯 | RUS | 2012 | 0.831686056311716 | 9.61307623916807
+俄羅斯 | RUS | 2013 | 0.653521828265251 | 8.68048261508321
+俄羅斯 | RUS | 2014 | 0.582569507800105 | 9.08748946492807
+俄羅斯 | RUS | 2015 | 0.71789167494499 | 5.93285842314704
+俄羅斯 | RUS | 2016 | 0.826477519834601 | 5.00613659535062
+俄羅斯 | RUS | 2017 | 0.69351092236867 | 6.22864519091822
+俄羅斯 | RUS | 2018 | 0.733408264014736 | 9.65476095672088
+俄羅斯 | RUS | 2019 | 0.761369930033653 | 8.49370743083853
+俄羅斯 | RUS | 2020 | 0.997039546903884 | 4.70777096931075
+俄羅斯 | RUS | 2021 | 2.05397196912409 | 9.67159402978612
+【結束 RG32】
+【RG40】南美草原地帶｜農牧土地和耕地
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG40.json
+完整固定表 30 筆
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 line 可耕地占土地面積（%）
+圖上單位 scatter %、%
+RG40 南美草原地帶｜農牧土地和耕地
+阿根廷、烏拉圭｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。
+The World Bank: World Development Indicators: AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.ARBL.ZS Arable land (% of land area) — FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG40.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG40 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG40-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG40.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG40.csv
+共 30 筆。第一列核對 阿根廷 | ARG | 2010 | 46.1512264816256 | 13.8865198469684
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG40.json
+畫圖 1 阿根廷｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG40&year=2010-2024&chart=line&country=ARG&metric=AG.LND.AGRI.ZS
+畫圖 2 阿根廷｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG40&year=2010-2024&chart=line&country=ARG&metric=AG.LND.ARBL.ZS
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG40&year=2010-2024&chart=scatter&country=ARG
+畫圖 4 烏拉圭｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG40&year=2010-2024&chart=line&country=URY&metric=AG.LND.AGRI.ZS
+畫圖 5 烏拉圭｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG40&year=2010-2024&chart=line&country=URY&metric=AG.LND.ARBL.ZS
+畫圖 6 烏拉圭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG40&year=2010-2024&chart=scatter&country=URY
+經濟體 | 代碼 | 年份 | 農業用地占土地面積（%） | 可耕地占土地面積（%）
+阿根廷 | ARG | 2010 | 46.1512264816256 | 13.8865198469684
+阿根廷 | ARG | 2011 | 45.8058128615225 | 14.1143132762571
+阿根廷 | ARG | 2012 | 45.5966989319214 | 14.4784027419985
+阿根廷 | ARG | 2013 | 44.9388641022549 | 14.3937749617238
+阿根廷 | ARG | 2014 | 44.5636663268401 | 14.5917842357008
+阿根廷 | ARG | 2015 | 44.1884685514253 | 14.7897935096777
+阿根廷 | ARG | 2016 | 43.8132707760104 | 14.9878027836547
+阿根廷 | ARG | 2017 | 43.4380730005956 | 15.1858084035824
+阿根廷 | ARG | 2018 | 43.0627656037037 | 15.3837080560823
+阿根廷 | ARG | 2019 | 38.0359010337305 | 15.9488213864194
+阿根廷 | ARG | 2020 | 33.0090328097081 | 16.5139383708056
+阿根廷 | ARG | 2021 | 27.9821667781152 | 17.0790506049279
+阿根廷 | ARG | 2022 | 27.1234177053302 | 16.8615941155191
+阿根廷 | ARG | 2023 | 29.4264998958596 | 16.8834168283583
+阿根廷 | ARG | 2024 | 29.5243695851558 | 17.1162736736715
+烏拉圭 | URY | 2010 | 82.4648611587247 | 11.6158153353902
+烏拉圭 | URY | 2011 | 82.9962290023997 | 13.4384641755228
+烏拉圭 | URY | 2012 | 82.5367957947663 | 12.3414466918067
+烏拉圭 | URY | 2013 | 84.0182836247286 | 13.1853502456862
+烏拉圭 | URY | 2014 | 85.3894983430465 | 13.9189806879214
+烏拉圭 | URY | 2015 | 85.9842875099989 | 13.8761284424637
+烏拉圭 | URY | 2016 | 85.4660038852703 | 12.7202605416524
+烏拉圭 | URY | 2017 | 86.3833276197006 | 12.4780025139984
+烏拉圭 | URY | 2018 | 86.8104216660953 | 12.2945949034396
+烏拉圭 | URY | 2019 | 87.4968575019998 | 11.8938978402468
+烏拉圭 | URY | 2020 | 88.1368986401554 | 11.4908581876357
+烏拉圭 | URY | 2021 | 88.2218603588161 | 11.4906867786539
+烏拉圭 | URY | 2022 | 87.6442692263741 | 11.9355330819335
+烏拉圭 | URY | 2023 | 87.6126157010627 | 13.1483544737744
+烏拉圭 | URY | 2024 | 87.3568702290076 | 12.3936782922704
+【結束 RG40】

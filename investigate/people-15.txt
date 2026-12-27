@@ -1,0 +1,259 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG56】印度洋島國｜都市與人口成長
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.URB.GROW": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions", "SP.POP.GROW": "World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from total population;\nPopulation and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.URB.GROW?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG56.json
+完整固定表 45 筆
+圖上單位 line 都市人口年成長率（%）
+圖上單位 line 人口年成長率（%）
+圖上單位 scatter %、%
+RG56 印度洋島國｜都市與人口成長
+馬達加斯加、模里西斯、葛摩｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。都市人口年成長率：非都市人口占比，都市定義依各地。人口年成長率：可為負值。排除區域合計和缺值。
+The World Bank: World Development Indicators: SP.URB.GROW Urban population growth (annual %) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division; Staff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.URB.GROW
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.GROW?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG56.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG56 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG56-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG56.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG56.csv
+共 45 筆。第一列核對 馬達加斯加 | MDG | 2010 | 3.88950225367973 | 2.90919662127516
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG56.json
+畫圖 1 葛摩｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=COM&metric=SP.URB.GROW
+畫圖 2 葛摩｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=COM&metric=SP.POP.GROW
+畫圖 3 葛摩｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=scatter&country=COM
+畫圖 4 馬達加斯加｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=MDG&metric=SP.URB.GROW
+畫圖 5 馬達加斯加｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=MDG&metric=SP.POP.GROW
+畫圖 6 馬達加斯加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=scatter&country=MDG
+畫圖 7 模里西斯｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=MUS&metric=SP.URB.GROW
+畫圖 8 模里西斯｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=line&country=MUS&metric=SP.POP.GROW
+畫圖 9 模里西斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG56&year=2010-2024&chart=scatter&country=MUS
+經濟體 | 代碼 | 年份 | 都市人口年成長率（%） | 人口年成長率（%）
+馬達加斯加 | MDG | 2010 | 3.88950225367973 | 2.90919662127516
+馬達加斯加 | MDG | 2011 | 3.79865731297877 | 2.83965714379658
+馬達加斯加 | MDG | 2012 | 3.70422372987129 | 2.76626312576328
+馬達加斯加 | MDG | 2013 | 3.63679764938622 | 2.71964840033078
+馬達加斯加 | MDG | 2014 | 3.57738419016128 | 2.68077948175383
+馬達加斯加 | MDG | 2015 | 3.51575337604664 | 2.63948434650119
+馬達加斯加 | MDG | 2016 | 3.46951602047804 | 2.61335935661539
+馬達加斯加 | MDG | 2017 | 3.43969906075462 | 2.60345495087599
+馬達加斯加 | MDG | 2018 | 3.43262310541589 | 2.60334538024635
+馬達加斯加 | MDG | 2019 | 3.88522619474041 | 2.60136633480103
+馬達加斯加 | MDG | 2020 | 3.87013474245801 | 2.56778870397591
+馬達加斯加 | MDG | 2021 | 3.84762142745941 | 2.51537360931706
+馬達加斯加 | MDG | 2022 | 3.8421861167142 | 2.48207836172625
+馬達加斯加 | MDG | 2023 | 3.84794570529882 | 2.46201530433165
+馬達加斯加 | MDG | 2024 | 3.84503639591798 | 2.43524760129506
+模里西斯 | MUS | 2010 | -0.134045353568484 | 0.237886692890185
+模里西斯 | MUS | 2011 | -0.182916526095116 | 0.160140420765724
+模里西斯 | MUS | 2012 | -0.0459306177391643 | 0.277321025514609
+模里西斯 | MUS | 2013 | -0.0732144559625893 | 0.242165626741126
+模里西斯 | MUS | 2014 | -0.125464533897739 | 0.181022097854624
+模里西斯 | MUS | 2015 | -0.164137988516779 | 0.132404330287967
+模里西斯 | MUS | 2016 | -0.216603408868185 | 0.0687082325715694
+模里西斯 | MUS | 2017 | -0.1831999222976 | 0.0901672663767558
+模里西斯 | MUS | 2018 | -0.205422502200271 | 0.0545354541381391
+模里西斯 | MUS | 2019 | -0.213492307319007 | 0.0322330642925213
+模里西斯 | MUS | 2020 | -0.227865567305752 | 0.00229068020969373
+模里西斯 | MUS | 2021 | -0.188365605998914 | 0.0252729878913446
+模里西斯 | MUS | 2022 | -0.498972400619116 | -0.301401216835277
+模里西斯 | MUS | 2023 | -1.09496032747288 | -1.1051534726941
+模里西斯 | MUS | 2024 | -0.198545300034096 | -0.2299528038748
+葛摩 | COM | 2010 | 2.79611651624115 | 1.98790768401212
+葛摩 | COM | 2011 | 2.8945044841069 | 1.99871797531046
+葛摩 | COM | 2012 | 2.98289188155572 | 2.01149862727803
+葛摩 | COM | 2013 | 3.15067909227555 | 2.11384957294193
+葛摩 | COM | 2014 | 3.26667410902472 | 2.17541496047092
+葛摩 | COM | 2015 | 3.2467289812656 | 2.11093338446849
+葛摩 | COM | 2016 | 3.22054856018395 | 2.05111578193354
+葛摩 | COM | 2017 | 3.18637159823942 | 1.99257798738542
+葛摩 | COM | 2018 | 2.93746534116347 | 1.95274153616222
+葛摩 | COM | 2019 | 2.94182509163203 | 1.92385702700328
+葛摩 | COM | 2020 | 3.01261004943326 | 1.96199379762606
+葛摩 | COM | 2021 | 3.05770058680522 | 1.97631988078353
+葛摩 | COM | 2022 | 3.04966893419291 | 1.93837687010445
+葛摩 | COM | 2023 | 3.06268951968197 | 1.92327433672711
+葛摩 | COM | 2024 | 3.0584064449158 | 1.89182789744612
+【結束 RG56】
+【RG61】北非｜人口與年齡轉型
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.TFRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT)", "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.TFRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG61.json
+完整固定表 45 筆
+圖上單位 line 總生育率（每名婦女平均子女數）
+圖上單位 line 65 歲以上人口占比（%）
+圖上單位 scatter 每名婦女平均子女數、%
+RG61 北非｜人口與年齡轉型
+摩洛哥、阿爾及利亞、突尼西亞｜2010–2024，共同有值 15 年｜每名婦女平均子女數、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。總生育率：SP.DYN.TFRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+The World Bank: World Development Indicators: SP.DYN.TFRT.IN Fertility rate, total (births per woman) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT) | SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG61.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG61 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG61-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG61.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG61.csv
+共 45 筆。第一列核對 摩洛哥 | MAR | 2010 | 2.629 | 5.162106754161
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG61.json
+畫圖 1 阿爾及利亞｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=DZA&metric=SP.DYN.TFRT.IN
+畫圖 2 阿爾及利亞｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=DZA&metric=SP.POP.65UP.TO.ZS
+畫圖 3 阿爾及利亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=scatter&country=DZA
+畫圖 4 摩洛哥｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=MAR&metric=SP.DYN.TFRT.IN
+畫圖 5 摩洛哥｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=MAR&metric=SP.POP.65UP.TO.ZS
+畫圖 6 摩洛哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=scatter&country=MAR
+畫圖 7 突尼西亞｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=TUN&metric=SP.DYN.TFRT.IN
+畫圖 8 突尼西亞｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=line&country=TUN&metric=SP.POP.65UP.TO.ZS
+畫圖 9 突尼西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG61&year=2010-2024&chart=scatter&country=TUN
+經濟體 | 代碼 | 年份 | 總生育率（每名婦女平均子女數） | 65 歲以上人口占比（%）
+摩洛哥 | MAR | 2010 | 2.629 | 5.162106754161
+摩洛哥 | MAR | 2011 | 2.595 | 5.26097499930688
+摩洛哥 | MAR | 2012 | 2.543 | 5.37392001793781
+摩洛哥 | MAR | 2013 | 2.478 | 5.49610979729795
+摩洛哥 | MAR | 2014 | 2.425 | 5.63543604139538
+摩洛哥 | MAR | 2015 | 2.406 | 5.80213787505015
+摩洛哥 | MAR | 2016 | 2.396 | 5.99554455752977
+摩洛哥 | MAR | 2017 | 2.375 | 6.21542948574287
+摩洛哥 | MAR | 2018 | 2.354 | 6.45847935365639
+摩洛哥 | MAR | 2019 | 2.342 | 6.72020202315888
+摩洛哥 | MAR | 2020 | 2.32 | 6.97052126972381
+摩洛哥 | MAR | 2021 | 2.288 | 7.21841629730986
+摩洛哥 | MAR | 2022 | 2.256 | 7.5098132650741
+摩洛哥 | MAR | 2023 | 2.23 | 7.82574109038898
+摩洛哥 | MAR | 2024 | 2.208 | 8.13865292437289
+阿爾及利亞 | DZA | 2010 | 2.875 | 4.89358620427901
+阿爾及利亞 | DZA | 2011 | 2.899 | 4.90949127404348
+阿爾及利亞 | DZA | 2012 | 2.996 | 4.94225095857039
+阿爾及利亞 | DZA | 2013 | 2.997 | 5.00012215543943
+阿爾及利亞 | DZA | 2014 | 3.084 | 5.08618275402183
+阿爾及利亞 | DZA | 2015 | 3.091 | 5.19673532389649
+阿爾及利亞 | DZA | 2016 | 3.091 | 5.32589987824205
+阿爾及利亞 | DZA | 2017 | 3.09 | 5.46724232518278
+阿爾及利亞 | DZA | 2018 | 3.019 | 5.61800854886956
+阿爾及利亞 | DZA | 2019 | 2.997 | 5.77497798452489
+阿爾及利亞 | DZA | 2020 | 2.94 | 5.89408890690499
+阿爾及利亞 | DZA | 2021 | 2.87 | 6.0140413442485
+阿爾及利亞 | DZA | 2022 | 2.817 | 6.18696352392874
+阿爾及利亞 | DZA | 2023 | 2.766 | 6.37685866623239
+阿爾及利亞 | DZA | 2024 | 2.723 | 6.58221207266603
+突尼西亞 | TUN | 2010 | 2.075 | 6.50045327968285
+突尼西亞 | TUN | 2011 | 2.189 | 6.56141071742785
+突尼西亞 | TUN | 2012 | 2.277 | 6.62724729626878
+突尼西亞 | TUN | 2013 | 2.31 | 6.70197324644508
+突尼西亞 | TUN | 2014 | 2.316 | 6.80776914692972
+突尼西亞 | TUN | 2015 | 2.306 | 6.96910280274163
+突尼西亞 | TUN | 2016 | 2.275 | 7.16166955374354
+突尼西亞 | TUN | 2017 | 2.205 | 7.37113523511462
+突尼西亞 | TUN | 2018 | 2.133 | 7.62598609691059
+突尼西亞 | TUN | 2019 | 2.1 | 7.94574369640089
+突尼西亞 | TUN | 2020 | 2.0 | 8.28177534147365
+突尼西亞 | TUN | 2021 | 1.8 | 8.55788701156501
+突尼西亞 | TUN | 2022 | 1.847 | 8.83897616977039
+突尼西亞 | TUN | 2023 | 1.832 | 9.16627453571107
+突尼西亞 | TUN | 2024 | 1.818 | 9.52962134652384
+【結束 RG61】
+【RG62】尼羅河周邊｜農業與都市
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG62.json
+完整固定表 45 筆
+圖上單位 line 農林漁業附加價值占 GDP（%）
+圖上單位 line 都市人口占比（%）
+圖上單位 scatter %、%
+RG62 尼羅河周邊｜農業與都市
+埃及、蘇丹、衣索比亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG62.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG62 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG62-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG62.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG62.csv
+共 45 筆。第一列核對 埃及 | EGY | 2010 | 13.3407591579645 | 42.9057175520154
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG62.json
+畫圖 1 埃及｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=line&country=EGY&metric=NV.AGR.TOTL.ZS
+畫圖 2 埃及｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=line&country=EGY&metric=SP.URB.TOTL.IN.ZS
+畫圖 3 埃及｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=scatter&country=EGY
+畫圖 4 衣索比亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=line&country=ETH&metric=NV.AGR.TOTL.ZS
+畫圖 5 衣索比亞｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=line&country=ETH&metric=SP.URB.TOTL.IN.ZS
+畫圖 6 衣索比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=scatter&country=ETH
+畫圖 7 蘇丹｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=line&country=SDN&metric=NV.AGR.TOTL.ZS
+畫圖 8 蘇丹｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=line&country=SDN&metric=SP.URB.TOTL.IN.ZS
+畫圖 9 蘇丹｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG62&year=2010-2024&chart=scatter&country=SDN
+經濟體 | 代碼 | 年份 | 農林漁業附加價值占 GDP（%） | 都市人口占比（%）
+埃及 | EGY | 2010 | 13.3407591579645 | 42.9057175520154
+埃及 | EGY | 2011 | 13.8691050980964 | 42.8634168470177
+埃及 | EGY | 2012 | 11.2727652713919 | 42.8118514138525
+埃及 | EGY | 2013 | 11.2743496022361 | 42.7514277188751
+埃及 | EGY | 2014 | 11.3377089201878 | 42.6825522284408
+埃及 | EGY | 2015 | 11.3940627685257 | 42.6056314089048
+埃及 | EGY | 2016 | 11.769316084742 | 42.5210717266225
+埃及 | EGY | 2017 | 10.9863806449848 | 42.4486008687179
+埃及 | EGY | 2018 | 10.8302490249025 | 42.4577177449969
+埃及 | EGY | 2019 | 10.6971354538956 | 42.4812027332648
+埃及 | EGY | 2020 | 11.1668239443487 | 42.5181534630674
+埃及 | EGY | 2021 | 11.4369326589725 | 42.5686062621468
+埃及 | EGY | 2022 | 10.9457535224737 | 42.6325129008032
+埃及 | EGY | 2023 | 10.6003111645036 | 42.7098115041919
+埃及 | EGY | 2024 | 13.7121128792805 | 42.8004363938404
+蘇丹 | SDN | 2010 | 30.5999999954384 | 32.7174026591513
+蘇丹 | SDN | 2011 | 30.5999999749367 | 32.9059760141986
+蘇丹 | SDN | 2012 | 30.6000000182464 | 33.1425561614901
+蘇丹 | SDN | 2013 | 30.6000000025472 | 33.4264777958103
+蘇丹 | SDN | 2014 | 31.899999999705 | 33.7624582408117
+蘇丹 | SDN | 2015 | 31.3999999955868 | 34.0914394628597
+蘇丹 | SDN | 2016 | 31.600000009383 | 34.1881958841213
+蘇丹 | SDN | 2017 | 31.7999999948094 | 34.2872225663509
+蘇丹 | SDN | 2018 | 22.0000000036475 | 34.382054222005
+蘇丹 | SDN | 2019 | 20.2000000010734 | 34.4727685824236
+蘇丹 | SDN | 2020 | 20.4 | 34.5594433789246
+蘇丹 | SDN | 2021 | 20.2000000003376 | 34.6421563427994
+蘇丹 | SDN | 2022 | 26.4 | 34.7209852053086
+蘇丹 | SDN | 2023 | 30.2756760074835 | 34.7960076976764
+蘇丹 | SDN | 2024 | 22.1813816000123 | 34.8673015510839
+衣索比亞 | ETH | 2010 | 41.4468200699758 | 17.4937839508057
+衣索比亞 | ETH | 2011 | 41.2499638574537 | 17.863790512085
+衣索比亞 | ETH | 2012 | 44.3309427521463 | 18.2061367034912
+衣索比亞 | ETH | 2013 | 41.2395055340925 | 18.615514755249
+衣索比亞 | ETH | 2014 | 38.5204496889284 | 19.0262870788574
+衣索比亞 | ETH | 2015 | 36.0569753905786 | 19.451566696167
+衣索比亞 | ETH | 2016 | 34.6969564523634 | 19.8763618469238
+衣索比亞 | ETH | 2017 | 33.7792813400479 | 20.3084850311279
+衣索比亞 | ETH | 2018 | 31.2188066487174 | 20.7838096618652
+衣索比亞 | ETH | 2019 | 33.6333246930874 | 21.2486705780029
+衣索比亞 | ETH | 2020 | 35.5582700374118 | 21.6260051727295
+衣索比亞 | ETH | 2021 | 37.5791137568863 | 22.1067085266113
+衣索比亞 | ETH | 2022 | 37.6422268385035 | 22.7367687225342
+衣索比亞 | ETH | 2023 | 35.7864807848152 | 23.0586471557617
+衣索比亞 | ETH | 2024 | 34.7737782043855 | 23.6222839355469
+【結束 RG62】

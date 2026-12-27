@@ -1,0 +1,317 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【PH32】西亞航線與海域位置
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH32.json
+完整固定表 4 筆
+圖上單位 coordinates 經度、緯度（度）
+PH32 西亞航線與海域位置
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH32.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH32 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH32-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH32.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH32.csv
+共 4 筆。第一列核對 波斯灣 | Persian Gulf | 24 | 47.722 | 57.204 | 23.971 | 30.51
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH32.json
+畫圖 1 西亞航線與海域位置 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH32&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+波斯灣 | Persian Gulf | 24 | 47.722 | 57.204 | 23.971 | 30.51
+阿曼灣 | Gulf of Oman | 63 | 56.298 | 61.406 | 22.462 | 26.278
+亞丁灣 | Gulf of Aden | 62 | 42.522 | 51.267 | 10.43 | 15.209
+紅海 | Red Sea | 21 | 33.828 | 43.489 | 12.461 | 28.131
+【結束 PH32】
+【PH33】歐洲邊緣海與本初子午線
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH33.json
+完整固定表 4 筆
+圖上單位 coordinates 經度、緯度（度）
+PH33 歐洲邊緣海與本初子午線
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH33.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH33 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH33-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH33.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH33.csv
+共 4 筆。第一列核對 北海 | North Sea | 41 | -4.135 | 9.784 | 50.906 | 60.694
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH33.json
+畫圖 1 歐洲邊緣海與本初子午線 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH33&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+北海 | North Sea | 41 | -4.135 | 9.784 | 50.906 | 60.694
+波羅的海 | Baltic Sea | 39 | 12.056 | 23.481 | 53.925 | 59.822
+英吉利海峽 | English Channel | 70 | -6.571 | 1.712 | 48.419 | 51.165
+地中海 | Mediterranean Sea | 25 | -2.091 | 36.188 | 30.83 | 43.827
+【結束 PH33】
+【PH34】澳洲東側海域與南回歸線
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH34.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH34 澳洲東側海域與南回歸線
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH34.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH34 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH34-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH34.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH34.csv
+共 2 筆。第一列核對 珊瑚海 | Coral Sea | 27 | 142.78 | 169.836 | -29.876 | -8.943
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH34.json
+畫圖 1 澳洲東側海域與南回歸線 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH34&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+珊瑚海 | Coral Sea | 27 | 142.78 | 169.836 | -29.876 | -8.943
+塔斯曼海 | Tasman Sea | 9 | 146.36 | 175.254 | -50.792 | -29.876
+【結束 PH34】
+【PH35】印度半島兩側的海域
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH35.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH35 印度半島兩側的海域
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH35.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH35 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH35-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH35.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH35.csv
+共 2 筆。第一列核對 孟加拉灣 | Bay of Bengal | 10 | 79.693 | 95.235 | 5.522 | 23.591
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH35.json
+畫圖 1 印度半島兩側的海域 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH35&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+孟加拉灣 | Bay of Bengal | 10 | 79.693 | 95.235 | 5.522 | 23.591
+阿拉伯海 | Arabian Sea | 12 | 51.032 | 74.346 | -0.68 | 25.602
+【結束 PH35】
+【PH36】華北平原與黃土高原
+來源查證 候選可讀，仍待比對｜NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+延伸核對 NOAA-NCEI｜僅補充背景或方法
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+https://hch-stack.github.io/GeoTeachAI/review/PH36.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH36 華北平原與黃土高原
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH36.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH36 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH36-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH36.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH36.csv
+共 3 筆。第一列核對 華北平原 | NORTH CHINA PLAIN | 24 | 113.093 | 121.86 | 30.273 | 40.341
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH36.json
+畫圖 1 華北平原與黃土高原 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH36&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+華北平原 | NORTH CHINA PLAIN | 24 | 113.093 | 121.86 | 30.273 | 40.341
+黃土高原 | Loess Plateau | 459 | 103.602 | 111.282 | 34.563 | 37.772
+青藏高原 | PLATEAU OF TIBET | 38 | 73.037 | 104.112 | 26.86 | 40.141
+【結束 PH36】
+【PH37】阿爾卑斯到喜馬拉雅山脈
+來源查證 候選可讀，仍待比對｜NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+延伸核對 NOAA-NCEI｜僅補充背景或方法
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+https://hch-stack.github.io/GeoTeachAI/review/PH37.json
+完整固定表 4 筆
+圖上單位 coordinates 經度、緯度（度）
+PH37 阿爾卑斯到喜馬拉雅山脈
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH37.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH37 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH37-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH37.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH37.csv
+共 4 筆。第一列核對 阿爾卑斯山脈 | ALPS | 17 | 5.157 | 16.183 | 43.666 | 48.155
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH37.json
+畫圖 1 阿爾卑斯到喜馬拉雅山脈 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH37&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+阿爾卑斯山脈 | ALPS | 17 | 5.157 | 16.183 | 43.666 | 48.155
+高加索山脈 | CAUCASUS MTS. | 20 | 37.207 | 49.464 | 40.371 | 45.099
+喜馬拉雅山脈 | HIMALAYAS | 21 | 75.522 | 95.663 | 26.86 | 33.912
+天山 | TIAN SHAN | 18 | 72.977 | 95.221 | 39.66 | 44.175
+【結束 PH37】
+【PH38】兩洲的赤道盆地
+來源查證 候選可讀，仍待比對｜NOAA-NCEI · 僅補充背景或方法。已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+延伸核對 NOAA-NCEI｜僅補充背景或方法
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+已讀 ETOPO 全球地形說明，可用高程剖面核對地勢趨勢。地貌名稱、成因與範圍不直接由高程認定。
+https://hch-stack.github.io/GeoTeachAI/review/PH38.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH38 兩洲的赤道盆地
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH38.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH38 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH38-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH38.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH38.csv
+共 2 筆。第一列核對 剛果盆地 | CONGO BASIN | 28 | 11.984 | 31.0 | -11.804 | 9.545
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH38.json
+畫圖 1 兩洲的赤道盆地 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH38&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+剛果盆地 | CONGO BASIN | 28 | 11.984 | 31.0 | -11.804 | 9.545
+亞馬遜盆地 | AMAZON BASIN | 29 | -78.767 | -46.17 | -20.125 | 4.817
+【結束 PH38】
+【PH39】赤道穿越東南亞群島
+來源查證 候選可讀，仍待比對｜GSHHG · 產品不同，原始獨立性未證。已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+延伸核對 GSHHG｜產品不同，原始獨立性未證
+https://www.soest.hawaii.edu/pwessel/gshhg/
+已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+https://hch-stack.github.io/GeoTeachAI/review/PH39.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH39 赤道穿越東南亞群島
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH39.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH39 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH39-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH39.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH39.csv
+共 3 筆。第一列核對 蘇門答臘島 | SUMATRA | 64 | 95.208 | 106.058 | -5.908 | 5.629
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH39.json
+畫圖 1 赤道穿越東南亞群島 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH39&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+蘇門答臘島 | SUMATRA | 64 | 95.208 | 106.058 | -5.908 | 5.629
+婆羅洲 | BORNEO | 63 | 108.906 | 119.266 | -4.17 | 6.99
+斯里蘭卡 | SRI LANKA | 60 | 79.708 | 81.877 | 5.949 | 9.813
+【結束 PH39】
+【PH40】從新幾內亞到塔斯馬尼亞
+來源查證 候選可讀，仍待比對｜GSHHG · 產品不同，原始獨立性未證。已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+延伸核對 GSHHG｜產品不同，原始獨立性未證
+https://www.soest.hawaii.edu/pwessel/gshhg/
+已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+https://hch-stack.github.io/GeoTeachAI/review/PH40.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH40 從新幾內亞到塔斯馬尼亞
+圖資 5.0.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH40.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH40 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH40-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH40.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH40.csv
+共 3 筆。第一列核對 新幾內亞島 | NEW GUINEA | 62 | 130.996 | 150.85 | -10.655 | -0.35
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH40.json
+畫圖 1 從新幾內亞到塔斯馬尼亞 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH40&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+新幾內亞島 | NEW GUINEA | 62 | 130.996 | 150.85 | -10.655 | -0.35
+澳洲西部高原 | WESTERN PLATEAU | 36 | 115.496 | 135.784 | -30.033 | -20.65
+塔斯馬尼亞島 | TASMANIA | 61 | 144.646 | 148.343 | -43.619 | -40.672
+【結束 PH40】
+【PH41】黃海與日本海的緯度差
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH41.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH41 黃海與日本海的緯度差
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH41.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH41 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH41-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH41.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH41.csv
+共 3 筆。第一列核對 東海 | East China Sea | 46 | 119.139 | 130.854 | 23.654 | 33.274
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH41.json
+畫圖 1 黃海與日本海的緯度差 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH41&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+東海 | East China Sea | 46 | 119.139 | 130.854 | 23.654 | 33.274
+黃海 | Yellow Sea | 45 | 119.165 | 126.977 | 31.958 | 40.011
+日本海 | Sea of Japan | 28 | 128.313 | 142.208 | 34.275 | 51.91
+【結束 PH41】
+【PH42】加勒比海與墨西哥灣
+來源查證 候選可讀，仍待比對｜VLIZ · 尚未定位對應資料。已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+延伸核對 VLIZ｜尚未定位對應資料
+https://www.marineregions.org/gazetteer.php
+已讀 VLIZ 海域地名錄入口。以地名與代表位置交叉查詢；海域名稱、航路及法律疆界須分別處理。
+https://hch-stack.github.io/GeoTeachAI/review/PH42.json
+完整固定表 2 筆
+圖上單位 coordinates 經度、緯度（度）
+PH42 加勒比海與墨西哥灣
+圖資 5.1.0，比例尺 1:50,000,000｜度
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.1.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_marine_polys.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH42.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH42 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH42-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH42.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH42.csv
+共 2 筆。第一列核對 加勒比海 | Caribbean Sea | 14 | -88.349 | -59.209 | 8.494 | 22.689
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH42.json
+畫圖 1 加勒比海與墨西哥灣 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH42&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 最西經度 | 最東經度 | 最南緯度 | 最北緯度
+加勒比海 | Caribbean Sea | 14 | -88.349 | -59.209 | 8.494 | 22.689
+墨西哥灣 | Gulf of Mexico | 15 | -97.858 | -79.896 | 20.8 | 30.694
+【結束 PH42】
+【PH43】南美洲西岸的隱沒邊界
+來源查證 候選可讀，仍待比對｜USGS · 僅補充背景或方法。2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。
+延伸核對 USGS｜僅補充背景或方法
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=official20100227063411530_30
+2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。
+https://hch-stack.github.io/GeoTeachAI/review/PH43.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+【結束 PH43】

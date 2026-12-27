@@ -1,0 +1,350 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-TH5310】建築高度分布的中間一半
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+https://data.cityofnewyork.us/d/5zhs-2jue
+https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
+https://hch-stack.github.io/GeoTeachAI/review/G-TH5310.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.719%2C-73.960%2C40.711%2C-73.950%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.724%2C-73.815%2C40.716%2C-73.805%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+https://data.cityofnewyork.us/d/5zhs-2jue
+https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
+【結束 G-TH5310】
+【G-W0803】風暴移動有多快？
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+https://hch-stack.github.io/GeoTeachAI/review/G-W0803.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+【結束 G-W0803】
+【G-W0805】跨洋盆氣旋怎麼計數？
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+https://hch-stack.github.io/GeoTeachAI/review/G-W0805.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
+https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+https://www.ncei.noaa.gov/products/international-best-track-archive
+https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+【結束 G-W0805】
+【G-W1102】每十萬名成人的商業銀行分行數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"FB.CBK.BRCH.P5": "Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF.STA:FAS"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/FB.CBK.BRCH.P5?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1102.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/FB.CBK.BRCH.P5?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/FB.CBK.BRCH.P5
+【結束 G-W1102】
+【G-W1104】外人直接投資淨流入占比
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"BX.KLT.DINV.WD.GD.ZS": "International Financial Statistics and Balance of Payments databases, International Monetary Fund (IMF);\nInternational Debt Statistics, World Bank (WB);\nWorld Bank GDP estimates, World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/BX.KLT.DINV.WD.GD.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1104.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/BX.KLT.DINV.WD.GD.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS
+【結束 G-W1104】
+【G-W1105】個人匯款收入占比
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"BX.TRF.PWKR.DT.GD.ZS": "Staff estimates, World Bank (WB);\nIMF balance of payments data, International Monetary Fund (IMF);\nWorld Bank GDP estimates, World Bank (WB);\nOECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/BX.TRF.PWKR.DT.GD.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1105.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/BX.TRF.PWKR.DT.GD.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS
+【結束 G-W1105】
+【G-W1401】鐵路路線長（公里）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IS.RRS.TOTL.KM": "Railisa Database, International Union of Railways (UIC), uri: https://uic-stats.uic.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IS.RRS.TOTL.KM?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1401.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IS.RRS.TOTL.KM?date=2011&format=json&per_page=400
+https://data.worldbank.org/indicator/IS.RRS.TOTL.KM
+【結束 G-W1401】
+【G-W1402】鐵路延人公里
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IS.RRS.PASG.KM": "Railisa Database (UIC), International Union of Railways (UIC), uri: https://uic-stats.uic.org/select/;\nOECD Statistics, Organisation for Economic Co-operation and Development (OECD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IS.RRS.PASG.KM?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1402.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IS.RRS.PASG.KM?date=2011&format=json&per_page=400
+https://data.worldbank.org/indicator/IS.RRS.PASG.KM
+【結束 G-W1402】
+【G-W1403】鐵路延噸公里
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IS.RRS.GOOD.MT.K6": "Railisa Database (UIC), International Union of Railways (UIC), uri: https://uic-stats.uic.org/select/;\nOECD Statistics, Organisation for Economic Co-operation and Development (OECD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IS.RRS.GOOD.MT.K6?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1403.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IS.RRS.GOOD.MT.K6?date=2011&format=json&per_page=400
+https://data.worldbank.org/indicator/IS.RRS.GOOD.MT.K6
+【結束 G-W1403】
+【G-W1405】貨櫃港吞吐量（20 呎標準櫃）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IS.SHP.GOOD.TU": "UN Conference on Trade and Development (UNCTAD), uri: http://unctad.org/en/Pages/statistics.aspx"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IS.SHP.GOOD.TU?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1405.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IS.SHP.GOOD.TU?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/IS.SHP.GOOD.TU
+【結束 G-W1405】
+【G-W1601】15 歲以上識字率（%）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SE.ADT.LITR.ZS": "Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Excel (bulk file), date accessed: 2026-11-19, date published: 2026-11"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SE.ADT.LITR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1601.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SE.ADT.LITR.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SE.ADT.LITR.ZS
+【結束 G-W1601】
+【G-W1602】小學平均每位教師對應學生數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SE.PRM.ENRL.TC.ZS": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SE.PRM.ENRL.TC.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1602.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SE.PRM.ENRL.TC.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SE.PRM.ENRL.TC.ZS
+【結束 G-W1602】
+【G-W1605】中學粗在學性別平等指數（女對男）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SE.ENR.SECO.FM.ZS": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, publisher: UNESCO Institute for Statistics (UIS)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SE.ENR.SECO.FM.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1605.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SE.ENR.SECO.FM.ZS?date=2019&format=json&per_page=400
+https://data.worldbank.org/indicator/SE.ENR.SECO.FM.ZS
+【結束 G-W1605】
+【G-W1801】每千人病床數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.MED.BEDS.ZS": "WHO data, supplemented by country data, World Health Organization (WHO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.MED.BEDS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1801.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SH.MED.BEDS.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SH.MED.BEDS.ZS
+【結束 G-W1801】
+【G-W1802】每千人醫師數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.MED.PHYS.ZS": "Global Health Workforce Statistics, World Health Organization (WHO);\nOrganisation for Economic Co-operation and Development (OECD);\nCountry data"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.MED.PHYS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1802.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SH.MED.PHYS.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SH.MED.PHYS.ZS
+【結束 G-W1802】
+【G-W1803】五歲前死亡機率（每千名活產）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.DYN.MORT": "UN Inter-agency Group for Child Mortality Estimation, UN Children's Fund (UNICEF), uri: www.childmortality.org, publisher: UNICEF, WHO, World Bank, United Nations Population Division;\nWorld Health Organization (WHO), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nWorld Bank (WB), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nUnited Nations (UN), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation, publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.DYN.MORT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1803.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SH.DYN.MORT?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SH.DYN.MORT
+【結束 G-W1803】
+【G-W1804】12 至 23 個月幼兒麻疹疫苗接種率（%）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.IMM.MEAS": "World Health Organization (WHO), uri: http://www.who.int/immunization/monitoring_surveillance/en/;\nUN Children's Fund (UNICEF), uri: https://data.unicef.org/topic/child-health/immunization/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.IMM.MEAS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1804.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SH.IMM.MEAS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SH.IMM.MEAS
+【結束 G-W1804】
+【G-W1805】自付費用占經常性醫療支出（%）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.XPD.OOPC.CH.ZS": "Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: http://apps.who.int/nha/database"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.XPD.OOPC.CH.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1805.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SH.XPD.OOPC.CH.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SH.XPD.OOPC.CH.ZS
+【結束 G-W1805】
+【G-Y011】水產養殖產量
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.FSH.AQUA.MT": "Food and Agriculture Organization., Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.FSH.AQUA.MT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y011.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/ER.FSH.AQUA.MT
+https://api.worldbank.org/v2/country/all/indicator/ER.FSH.AQUA.MT?date=2022&format=json&per_page=400
+【結束 G-Y011】
+【G-Y020】受威脅鳥類種數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.BIR.THRD.NO": "The IUCN Red List of Threatened Species, UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.iucnredlist.org/;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.iucnredlist.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.BIR.THRD.NO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y020.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.BIR.THRD.NO
+https://api.worldbank.org/v2/country/all/indicator/EN.BIR.THRD.NO?date=2022&format=json&per_page=400
+【結束 G-Y020】
+【G-Y021】受威脅魚類種數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.FSH.THRD.NO": "FishBase database, FishBase, uri: https://www.fishbase.org/, date published: 2008"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.FSH.THRD.NO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y021.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.FSH.THRD.NO
+https://api.worldbank.org/v2/country/all/indicator/EN.FSH.THRD.NO?date=2022&format=json&per_page=400
+【結束 G-Y021】
+【G-Y023】受威脅哺乳類種數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.MAM.THRD.NO": "The IUCN Red List of Threatened Species, UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.iucnredlist.org/;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.iucnredlist.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.MAM.THRD.NO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y023.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EN.MAM.THRD.NO?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.MAM.THRD.NO
+【結束 G-Y023】
+【G-Y024】陸域保護區占土地面積（%，依指定保護類別）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ER.LND.PTLD.ZS": "Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ER.LND.PTLD.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y024.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/ER.LND.PTLD.ZS
+https://api.worldbank.org/v2/country/all/indicator/ER.LND.PTLD.ZS?date=2022&format=json&per_page=400
+【結束 G-Y024】
+【G-Y035】鄉村供電普及率
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.RU.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.RU.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y035.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EG.ELC.ACCS.RU.ZS
+https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.RU.ZS?date=2022&format=json&per_page=400
+【結束 G-Y035】
+【G-Y046】PM2.5 年均暴露（微克／立方公尺）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.ATM.PM25.MC.M3": "Global Burden of Disease Study 2023 (GBD 2023) Air Pollution Exposure Estimates and Risk Curves 1990-2023, GBD Collaborator Network, uri: https://ghdx.healthdata.org/record/ihme-data/gbd-2023-air-pollution-exposure-estimates-1990-2023, note: Need to create account to retrieve data., publisher: Institute for Health Metrics and Evaluation (IHME), date accessed: 2026-04-03, date published: 2026-01-23"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.ATM.PM25.MC.M3?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y046.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3
+https://api.worldbank.org/v2/country/all/indicator/EN.ATM.PM25.MC.M3?date=2022&format=json&per_page=400
+【結束 G-Y046】
+【G-Y061】定期航運連結指數
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IS.SHP.GCNW.XQ": "Review of Maritime Transport 2010., UN Conference on Trade and Development (UNCTAD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IS.SHP.GCNW.XQ?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y061.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IS.SHP.GCNW.XQ?date=2021&format=json&per_page=400
+https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ
+【結束 G-Y061】
+【G-Y062】每百人行動門號
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.CEL.SETS.P2": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.CEL.SETS.P2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y062.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/IT.CEL.SETS.P2
+https://api.worldbank.org/v2/country/all/indicator/IT.CEL.SETS.P2?date=2022&format=json&per_page=400
+【結束 G-Y062】
+【G-Y063】每百人固定電話
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.MLT.MAIN.P2": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.MLT.MAIN.P2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y063.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/IT.MLT.MAIN.P2
+https://api.worldbank.org/v2/country/all/indicator/IT.MLT.MAIN.P2?date=2022&format=json&per_page=350
+【結束 G-Y063】
+【G-Y064】每百人固定寬頻
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.NET.BBND.P2": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.NET.BBND.P2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y064.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/IT.NET.BBND.P2
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.BBND.P2?date=2022&format=json&per_page=400
+【結束 G-Y064】
+【G-Y065】每百萬人安全伺服器
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.NET.SECR.P6": "Secure Server Survey, Netcraft, uri: http://www.netcraft.com/;\nWorld Bank population estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.NET.SECR.P6?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y065.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.SECR.P6?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/IT.NET.SECR.P6
+【結束 G-Y065】
+【G-Y066】女性上網率
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.NET.USER.FE.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.NET.USER.FE.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y066.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.FE.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/IT.NET.USER.FE.ZS
+【結束 G-Y066】
+【G-Y067】男性上網率
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.NET.USER.MA.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.NET.USER.MA.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y067.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.MA.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/IT.NET.USER.MA.ZS
+【結束 G-Y067】
+【G-Y070】每百萬人研發技術員
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.TECH.RD.P6": "UNESCO Institute of Statistics (UIS), UN Educational, Scientific and Cultural Organization (UNESCO), uri: http://uis.unesco.org, note: Data as of March 2021, publisher: UNESCO Institute of Statistics (UIS)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.TECH.RD.P6?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y070.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.TECH.RD.P6?date=2018&format=json&per_page=360
+https://data.worldbank.org/indicator/SP.POP.TECH.RD.P6
+【結束 G-Y070】
+【G-Y071】庇護地申請者
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SM.POP.ASYS.EA": "Refugee Population Statistics Database, UN High Commissioner for Refugees (UNHCR), uri: https://www.unhcr.org/refugee-statistics/download"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SM.POP.ASYS.EA?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y071.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SM.POP.ASYS.EA?date=2022&format=json&per_page=360
+https://data.worldbank.org/indicator/SM.POP.ASYS.EA
+【結束 G-Y071】

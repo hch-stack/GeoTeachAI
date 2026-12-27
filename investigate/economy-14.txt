@@ -1,0 +1,325 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-Y086】旅遊收入占出口比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ST.INT.RCPT.XP.ZS": "Yearbook of Tourism Statistics, Compendium of Tourism Statistics and data files, UN Tourism;\nIMF exports estimates, International Monetary Fund (IMF);\nWorld Bank exports estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ST.INT.RCPT.XP.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y086.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/ST.INT.RCPT.XP.ZS?date=2019&format=json&per_page=400
+https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS
+【結束 G-Y086】
+【G-Y087】旅遊支出占進口比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ST.INT.XPND.MP.ZS": "Yearbook of Tourism Statistics, Compendium of Tourism Statistics and data files, UN Tourism;\nIMF imports estimates, International Monetary Fund (IMF);\nWorld Bank imports estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ST.INT.XPND.MP.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y087.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/ST.INT.XPND.MP.ZS?date=2019&format=json&per_page=400
+https://data.worldbank.org/indicator/ST.INT.XPND.MP.ZS
+【結束 G-Y087】
+【G-Y088】進口單價指數
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.UVI.MRCH.XD.WD": "Handbook of Statistics and data files., UN Conference on Trade and Development (UNCTAD), uri: http://unctadstat.unctad.org"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.UVI.MRCH.XD.WD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y088.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.UVI.MRCH.XD.WD
+https://api.worldbank.org/v2/country/all/indicator/TM.UVI.MRCH.XD.WD?date=2022&format=json&per_page=400
+【結束 G-Y088】
+【G-Y091】資通訊產品進口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.ICTG.ZS.UN": "UNCTADstat database, UN Conference on Trade and Development (UNCTAD), uri: http://unctadstat.unctad.org/ReportFolders/reportFolders.aspx"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.ICTG.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y091.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.ICTG.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.ICTG.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-Y091】
+【G-Y092】製成品進口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.MANF.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.MANF.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y092.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.MANF.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MANF.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-Y092】
+【G-Y093】礦石金屬進口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.MMTL.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.MMTL.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y093.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.MMTL.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MMTL.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-Y093】
+【G-Y094】進口價值指數
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.MRCH.XD.WD": "UN Conference on Trade and Development (UNCTAD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.MRCH.XD.WD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y094.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.MRCH.XD.WD
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MRCH.XD.WD?date=2022&format=json&per_page=400
+【結束 G-Y094】
+【G-Y095】商業服務進口額
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.SERV.CD.WT": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.SERV.CD.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y095.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.SERV.CD.WT
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.SERV.CD.WT?date=2022&format=json&per_page=400
+【結束 G-Y095】
+【G-Y096】出口數量指數
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.QTY.MRCH.XD.WD": "UN Conference on Trade and Development (UNCTAD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.QTY.MRCH.XD.WD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y096.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.QTY.MRCH.XD.WD?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.QTY.MRCH.XD.WD
+【結束 G-Y096】
+【G-Y097】出口單價指數
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.UVI.MRCH.XD.WD": "Handbook of Statistics and data files., UN Conference on Trade and Development (UNCTAD), uri: http://unctadstat.unctad.org"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.UVI.MRCH.XD.WD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y097.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.UVI.MRCH.XD.WD?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.UVI.MRCH.XD.WD
+【結束 G-Y097】
+【G-Y099】食品出口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.FOOD.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.FOOD.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y099.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.FOOD.ZS.UN?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.FOOD.ZS.UN
+【結束 G-Y099】
+【G-Y100】資通訊產品出口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.ICTG.ZS.UN": "UNCTADstat database, UN Conference on Trade and Development (UNCTAD), uri: http://unctadstat.unctad.org/ReportFolders/reportFolders.aspx"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.ICTG.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y100.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.ICTG.ZS.UN?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.ICTG.ZS.UN
+【結束 G-Y100】
+【G-Y101】製成品出口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.MANF.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.MANF.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y101.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MANF.ZS.UN?date=2022&format=json&per_page=345
+https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN
+【結束 G-Y101】
+【G-Y102】出口價值指數
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.MRCH.XD.WD": "UN Conference on Trade and Development (UNCTAD)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.MRCH.XD.WD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y102.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.XD.WD?date=2022&format=json&per_page=345
+https://data.worldbank.org/indicator/TX.VAL.MRCH.XD.WD
+【結束 G-Y102】
+【G-Y103】商業服務出口額
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.SERV.CD.WT": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.SERV.CD.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y103.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.SERV.CD.WT?date=2022&format=json&per_page=345
+https://data.worldbank.org/indicator/TX.VAL.SERV.CD.WT
+【結束 G-Y103】
+【G-Y104】運輸服務出口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.TRAN.ZS.WT": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.TRAN.ZS.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y104.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TRAN.ZS.WT?date=2022&format=json&per_page=345
+https://data.worldbank.org/indicator/TX.VAL.TRAN.ZS.WT
+【結束 G-Y104】
+【G-Y105】旅行服務出口占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.TRVL.ZS.WT": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.TRVL.ZS.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y105.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TRVL.ZS.WT?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.TRVL.ZS.WT
+【結束 G-Y105】
+【H3808】公平貿易最低價格與溢價
+來源查證 候選可讀，仍待比對｜國際貿易中心 ITC · 互補。比較認證標準適用範圍，確切最低價仍查原訂價表版本。
+延伸核對 國際貿易中心 ITC｜互補
+https://www.intracen.org/resources/tools/standards-map
+比較認證標準適用範圍，確切最低價仍查原訂價表版本。
+https://hch-stack.github.io/GeoTeachAI/review/H3808.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html
+【結束 H3808】
+【M-34】工業區位與產業群聚
+來源查證 候選可讀，仍待比對｜經濟部產業園區管理局 · 僅補充背景或方法。比對園區位置與產業範圍，與科學園區主管機關不同。
+延伸核對 經濟部產業園區管理局｜僅補充背景或方法
+https://www.bip.gov.tw/
+比對園區位置與產業範圍，與科學園區主管機關不同。
+https://hch-stack.github.io/GeoTeachAI/review/M-34.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.sipa.gov.tw/
+【結束 M-34】
+【R3902】秘魯月平均匯率
+來源查證 候選可讀，仍待比對｜世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+延伸核對 世界銀行 WDI／IMF｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/PER/indicator/PA.NUS.FCRF?format=json
+只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/R3902.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://estadisticas.bcrp.gob.pe/estadisticas/series/api/PN01246PM/json/2023-1/2024-12
+【結束 R3902】
+【R3903】中亞兩國官方匯率
+來源查證 多站待判定｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。
+核查線索（未必獨立）
+https://cbu.uz/en/arkhiv-kursov-valyut/json/USD/2024-01-03/
+https://hch-stack.github.io/GeoTeachAI/review/R3903.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://nationalbank.kz/rss/get_rates.cfm?fdate=03.01.2024
+https://cbu.uz/en/arkhiv-kursov-valyut/json/USD/2024-01-03/
+【結束 R3903】
+【R3904】澳洲月度匯率
+來源查證 候選可讀，仍待比對｜世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+延伸核對 世界銀行 WDI／IMF｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/AUS/indicator/PA.NUS.FCRF?format=json
+只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/R3904.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.rba.gov.au/statistics/tables/csv/f11-data.csv
+【結束 R3904】
+【R3907】迦納銀行間美元匯率
+來源查證 候選可讀，仍待比對｜世界銀行 WDI／IMF · 可能共用資料，待追溯。只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+延伸核對 世界銀行 WDI／IMF｜可能共用資料，待追溯
+https://api.worldbank.org/v2/country/GHA/indicator/PA.NUS.FCRF?format=json
+只能將原始資料依同一匯率方向及年度平均口徑另算後比較。非日、月原值，可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/R3907.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.bog.gov.gh/treasury-and-the-markets/daily-interbank-fx-rates/
+【結束 R3907】
+【RG04】中國｜製造業與服務業轉型
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG04.json
+完整固定表 15 筆
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG04 中國｜製造業與服務業轉型
+中國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG04.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG04 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG04-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG04.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG04.csv
+共 15 筆。第一列核對 中國 | CHN | 2010 | 31.074895642348 | 45.126871988843
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG04.json
+畫圖 1 中國｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=line&country=CHN&metric=NV.IND.MANF.ZS
+畫圖 2 中國｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=line&country=CHN&metric=NV.SRV.TOTL.ZS
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=scatter&country=CHN
+經濟體 | 代碼 | 年份 | 製造業附加價值占 GDP（%） | 服務業附加價值占 GDP（%）
+中國 | CHN | 2010 | 31.074895642348 | 45.126871988843
+中國 | CHN | 2011 | 31.5623565182378 | 45.1659405665759
+中國 | CHN | 2012 | 31.0143036500115 | 46.3528742639869
+中國 | CHN | 2013 | 30.1275021518721 | 47.8217057140074
+中國 | CHN | 2014 | 29.8300397890826 | 49.2348611102851
+中國 | CHN | 2015 | 28.3889960582567 | 51.72839163487
+中國 | CHN | 2016 | 27.5237594259406 | 53.2881936644189
+中國 | CHN | 2017 | 27.5998559245649 | 53.541663396795
+中國 | CHN | 2018 | 27.3434188033227 | 54.1051640361573
+中國 | CHN | 2019 | 26.2594662949595 | 55.2295599322538
+中國 | CHN | 2020 | 25.5809804287911 | 55.5482556415912
+中國 | CHN | 2021 | 26.6219325587929 | 54.8181795722183
+中國 | CHN | 2022 | 25.9806695043084 | 54.9575804271762
+中國 | CHN | 2023 | 25.0144267929833 | 56.3379775668432
+中國 | CHN | 2024 | 24.8415841892631 | 56.831400416389
+【結束 RG04】
+【RG05】中國｜進出口依存變化
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NE.IMP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json
+https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG05.json
+完整固定表 15 筆
+圖上單位 line 商品服務出口占GDP（%）
+圖上單位 line 商品服務進口占GDP（%）
+圖上單位 scatter %、%
+RG05 中國｜進出口依存變化
+中國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。商品服務進口占GDP：含服務，可能超過100%。排除區域合計和缺值。
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NE.IMP.GNFS.ZS Imports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG05.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG05 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG05-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG05.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG05.csv
+共 15 筆。第一列核對 中國 | CHN | 2010 | 26.7227451502264 | 23.1313270837192
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG05.json
+畫圖 1 中國｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=line&country=CHN&metric=NE.EXP.GNFS.ZS
+畫圖 2 中國｜商品服務進口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=line&country=CHN&metric=NE.IMP.GNFS.ZS
+畫圖 3 中國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=scatter&country=CHN
+經濟體 | 代碼 | 年份 | 商品服務出口占GDP（%） | 商品服務進口占GDP（%）
+中國 | CHN | 2010 | 26.7227451502264 | 23.1313270837192
+中國 | CHN | 2011 | 26.1518828948067 | 23.7939443305376
+中國 | CHN | 2012 | 25.0767043295175 | 22.4035087488925
+中國 | CHN | 2013 | 24.163343090563 | 21.7526982889514
+中國 | CHN | 2014 | 23.0719766946892 | 20.9964797865509
+中國 | CHN | 2015 | 20.939064223381 | 17.7581206128424
+中國 | CHN | 2016 | 19.2036507364961 | 16.9735199564108
+中國 | CHN | 2017 | 19.3356301658109 | 17.6152224501166
+中國 | CHN | 2018 | 18.7705198029033 | 18.1238645885115
+中國 | CHN | 2019 | 18.1398222864269 | 17.3146127417279
+中國 | CHN | 2020 | 18.2696013805158 | 16.068177093338
+中國 | CHN | 2021 | 19.4350556514921 | 17.2078233129002
+中國 | CHN | 2022 | 20.2277560330414 | 17.2847996451171
+中國 | CHN | 2023 | 19.402309164832 | 17.3368405289708
+中國 | CHN | 2024 | 20.442828366589 | 17.5132317706488
+【結束 RG05】

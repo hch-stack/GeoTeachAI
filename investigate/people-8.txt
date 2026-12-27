@@ -1,0 +1,534 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【C99】國際移民存量占人口
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SM.POP.TOTL.ZS": "International Migrant Stock, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SM.POP.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C99.json
+完整固定表 216 筆
+圖上單位 map %
+圖上單位 bar %
+C99 國際移民存量占人口
+2024 年，216 個經濟體｜%
+經濟體包含地區，不能當成主權國家清單。未列者不補零。存量不等於年度流入
+The World Bank: World Development Indicators: SM.POP.TOTL.ZS International migrant stock (% of population) — International Migrant Stock, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SM.POP.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SM.POP.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 比較比例或密度，跨圖比較要使用相同級距，未配對留灰。 留意 比率須核對分母，分位數同色不保證跨圖數值相同。
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C99.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C99 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
+Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C99-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C99.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C99.csv
+共 216 筆。第一列核對 荷屬阿魯巴 | ABW | 2024 | 68.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C99.json
+配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
+未配對 CHI、GIB
+畫圖 1 國際移民存量占人口（%） · 2024 map world https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=map&method=quantile
+畫圖 2 國際移民存量占人口（%） · 2024 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=bar&top=5
+畫圖 3 國際移民存量占人口（%） · 2024 · 有值前10名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=bar&top=10
+經濟體 | 代碼 | 年份 | 數值
+荷屬阿魯巴 | ABW | 2024 | 68.0
+阿富汗 | AFG | 2024 | 0.2
+安哥拉 | AGO | 2024 | 1.8
+阿爾巴尼亞 | ALB | 2024 | 1.7
+安道爾 | AND | 2024 | 59.1
+阿拉伯聯合大公國 | ARE | 2024 | 74.0
+阿根廷 | ARG | 2024 | 4.3
+亞美尼亞 | ARM | 2024 | 9.2
+美屬薩摩亞 | ASM | 2024 | 50.6
+安地卡及巴布達 | ATG | 2024 | 32.5
+澳洲 | AUS | 2024 | 30.4
+奧地利 | AUT | 2024 | 25.5
+亞塞拜然 | AZE | 2024 | 2.1
+蒲隆地 | BDI | 2024 | 2.8
+比利時 | BEL | 2024 | 20.0
+貝南 | BEN | 2024 | 2.9
+布吉納法索 | BFA | 2024 | 3.1
+孟加拉 | BGD | 2024 | 1.7
+保加利亞 | BGR | 2024 | 4.4
+巴林 | BHR | 2024 | 52.3
+巴哈馬 | BHS | 2024 | 16.8
+波士尼亞與赫塞哥維納 | BIH | 2024 | 1.1
+白俄羅斯 | BLR | 2024 | 11.6
+貝里斯 | BLZ | 2024 | 16.5
+百慕達 | BMU | 2024 | 31.2
+玻利維亞 | BOL | 2024 | 1.5
+巴西 | BRA | 2024 | 0.7
+巴貝多 | BRB | 2024 | 12.5
+汶萊 | BRN | 2024 | 25.9
+不丹 | BTN | 2024 | 7.0
+波札那 | BWA | 2024 | 4.6
+中非共和國 | CAF | 2024 | 1.8
+加拿大 | CAN | 2024 | 22.2
+瑞士 | CHE | 2024 | 31.1
+海峽群島 | CHI | 2024 | 50.9
+智利 | CHL | 2024 | 7.8
+中國 | CHN | 2024 | 0.1
+象牙海岸 | CIV | 2024 | 9.0
+喀麥隆 | CMR | 2024 | 2.2
+剛果（金夏沙） | COD | 2024 | 1.0
+剛果（布拉薩） | COG | 2024 | 6.1
+哥倫比亞 | COL | 2024 | 5.8
+葛摩 | COM | 2024 | 1.4
+維德角 | CPV | 2024 | 3.1
+哥斯大黎加 | CRI | 2024 | 12.2
+古巴 | CUB | 2024 | 0.0
+庫拉索 | CUW | 2024 | 43.1
+開曼群島 | CYM | 2024 | 42.9
+賽普勒斯 | CYP | 2024 | 14.9
+捷克 | CZE | 2024 | 9.5
+德國 | DEU | 2024 | 19.8
+吉布地 | DJI | 2024 | 10.8
+多米尼克 | DMA | 2024 | 12.7
+丹麥 | DNK | 2024 | 14.2
+多明尼加共和國 | DOM | 2024 | 6.5
+阿爾及利亞 | DZA | 2024 | 0.6
+厄瓜多 | ECU | 2024 | 4.1
+埃及 | EGY | 2024 | 1.0
+厄利垂亞 | ERI | 2024 | 0.4
+西班牙 | ESP | 2024 | 18.5
+愛沙尼亞 | EST | 2024 | 14.9
+衣索比亞 | ETH | 2024 | 0.9
+芬蘭 | FIN | 2024 | 9.2
+斐濟 | FJI | 2024 | 1.5
+法國 | FRA | 2024 | 13.8
+法羅群島 | FRO | 2024 | 14.6
+密克羅尼西亞 | FSM | 2024 | 2.6
+加彭 | GAB | 2024 | 17.7
+英國 | GBR | 2024 | 17.1
+喬治亞 | GEO | 2024 | 2.1
+迦納 | GHA | 2024 | 1.5
+直布羅陀 | GIB | 2024 | 28.7
+幾內亞 | GIN | 2024 | 0.8
+甘比亞 | GMB | 2024 | 8.6
+幾內亞比索 | GNB | 2024 | 0.7
+赤道幾內亞 | GNQ | 2024 | 13.2
+希臘 | GRC | 2024 | 14.2
+格瑞那達 | GRD | 2024 | 6.3
+格陵蘭 | GRL | 2024 | 10.4
+瓜地馬拉 | GTM | 2024 | 0.5
+關島 | GUM | 2024 | 50.2
+蓋亞那 | GUY | 2024 | 6.5
+香港 | HKG | 2024 | 41.3
+宏都拉斯 | HND | 2024 | 0.4
+克羅埃西亞 | HRV | 2024 | 13.6
+海地 | HTI | 2024 | 0.2
+匈牙利 | HUN | 2024 | 7.1
+印尼 | IDN | 2024 | 0.2
+曼島 | IMN | 2024 | 51.9
+印度 | IND | 2024 | 0.3
+愛爾蘭 | IRL | 2024 | 23.1
+伊朗 | IRN | 2024 | 4.2
+伊拉克 | IRQ | 2024 | 0.8
+冰島 | ISL | 2024 | 25.1
+以色列 | ISR | 2024 | 22.3
+義大利 | ITA | 2024 | 11.0
+牙買加 | JAM | 2024 | 0.8
+約旦 | JOR | 2024 | 45.7
+日本 | JPN | 2024 | 2.8
+哈薩克 | KAZ | 2024 | 10.1
+肯亞 | KEN | 2024 | 1.8
+吉爾吉斯 | KGZ | 2024 | 2.7
+柬埔寨 | KHM | 2024 | 0.5
+吉里巴斯 | KIR | 2024 | 2.5
+聖克里斯多福及尼維斯 | KNA | 2024 | 17.0
+韓國 | KOR | 2024 | 3.5
+科威特 | KWT | 2024 | 67.3
+寮國 | LAO | 2024 | 0.7
+黎巴嫩 | LBN | 2024 | 24.5
+賴比瑞亞 | LBR | 2024 | 1.3
+利比亞 | LBY | 2024 | 12.2
+聖露西亞 | LCA | 2024 | 4.5
+列支敦斯登 | LIE | 2024 | 69.4
+斯里蘭卡 | LKA | 2024 | 0.2
+賴索托 | LSO | 2024 | 0.6
+立陶宛 | LTU | 2024 | 6.1
+盧森堡 | LUX | 2024 | 51.2
+拉脫維亞 | LVA | 2024 | 11.8
+澳門 | MAC | 2024 | 59.3
+法屬聖馬丁 | MAF | 2024 | 0.0
+摩洛哥 | MAR | 2024 | 0.3
+摩納哥 | MCO | 2024 | 70.2
+摩爾多瓦 | MDA | 2024 | 6.2
+馬達加斯加 | MDG | 2024 | 0.1
+馬爾地夫 | MDV | 2024 | 14.2
+墨西哥 | MEX | 2024 | 1.3
+馬紹爾群島 | MHL | 2024 | 8.8
+北馬其頓 | MKD | 2024 | 8.3
+馬利 | MLI | 2024 | 2.2
+馬爾他 | MLT | 2024 | 37.0
+緬甸 | MMR | 2024 | 0.1
+蒙特內哥羅 | MNE | 2024 | 14.4
+蒙古 | MNG | 2024 | 0.6
+北馬利安納群島 | MNP | 2024 | 49.7
+莫三比克 | MOZ | 2024 | 1.0
+茅利塔尼亞 | MRT | 2024 | 3.8
+模里西斯 | MUS | 2024 | 2.3
+馬拉威 | MWI | 2024 | 0.9
+馬來西亞 | MYS | 2024 | 10.7
+納米比亞 | NAM | 2024 | 3.8
+新喀里多尼亞 | NCL | 2024 | 26.2
+尼日 | NER | 2024 | 1.7
+奈及利亞 | NGA | 2024 | 0.6
+尼加拉瓜 | NIC | 2024 | 0.6
+荷蘭 | NLD | 2024 | 16.2
+挪威 | NOR | 2024 | 18.2
+尼泊爾 | NPL | 2024 | 1.6
+諾魯 | NRU | 2024 | 21.3
+紐西蘭 | NZL | 2024 | 28.2
+阿曼 | OMN | 2024 | 43.2
+巴基斯坦 | PAK | 2024 | 1.7
+巴拿馬 | PAN | 2024 | 10.6
+秘魯 | PER | 2024 | 5.4
+菲律賓 | PHL | 2024 | 0.1
+帛琉 | PLW | 2024 | 29.5
+巴布亞紐幾內亞 | PNG | 2024 | 0.3
+波蘭 | POL | 2024 | 4.5
+波多黎各 | PRI | 2024 | 6.9
+北韓 | PRK | 2024 | 0.2
+葡萄牙 | PRT | 2024 | 10.8
+巴拉圭 | PRY | 2024 | 2.6
+巴勒斯坦自治區 | PSE | 2024 | 5.0
+法屬玻里尼西亞 | PYF | 2024 | 10.7
+卡達 | QAT | 2024 | 76.7
+羅馬尼亞 | ROU | 2024 | 3.4
+俄羅斯 | RUS | 2024 | 5.3
+盧安達 | RWA | 2024 | 3.6
+沙烏地阿拉伯 | SAU | 2024 | 40.3
+蘇丹 | SDN | 2024 | 4.8
+塞內加爾 | SEN | 2024 | 1.5
+新加坡 | SGP | 2024 | 48.7
+索羅門群島 | SLB | 2024 | 0.3
+獅子山 | SLE | 2024 | 0.6
+薩爾瓦多 | SLV | 2024 | 0.7
+聖馬利諾 | SMR | 2024 | 17.4
+索馬利亞 | SOM | 2024 | 0.4
+塞爾維亞 | SRB | 2024 | 10.6
+南蘇丹 | SSD | 2024 | 7.7
+聖多美普林西比 | STP | 2024 | 0.8
+蘇利南 | SUR | 2024 | 8.2
+斯洛伐克 | SVK | 2024 | 5.9
+斯洛維尼亞 | SVN | 2024 | 14.9
+瑞典 | SWE | 2024 | 21.4
+史瓦帝尼 | SWZ | 2024 | 2.7
+荷屬聖馬丁 | SXM | 2024 | 69.5
+塞席爾 | SYC | 2024 | 10.2
+敘利亞 | SYR | 2024 | 3.6
+土克斯及開科斯群島 | TCA | 2024 | 61.1
+查德 | TCD | 2024 | 6.3
+多哥 | TGO | 2024 | 3.0
+泰國 | THA | 2024 | 4.4
+塔吉克 | TJK | 2024 | 2.6
+土庫曼 | TKM | 2024 | 2.6
+東帝汶 | TLS | 2024 | 0.6
+東加 | TON | 2024 | 3.4
+千里達及托巴哥 | TTO | 2024 | 7.5
+突尼西亞 | TUN | 2024 | 0.5
+土耳其 | TUR | 2024 | 8.1
+吐瓦魯 | TUV | 2024 | 2.6
+坦尚尼亞 | TZA | 2024 | 0.7
+烏干達 | UGA | 2024 | 4.1
+烏克蘭 | UKR | 2024 | 13.4
+烏拉圭 | URY | 2024 | 4.7
+美國 | USA | 2024 | 15.2
+烏茲別克 | UZB | 2024 | 3.2
+聖文森及格瑞那丁 | VCT | 2024 | 4.8
+委內瑞拉 | VEN | 2024 | 4.4
+英屬維京群島 | VGB | 2024 | 62.1
+美屬維京群島 | VIR | 2024 | 66.9
+越南 | VNM | 2024 | 0.3
+萬那杜 | VUT | 2024 | 1.0
+薩摩亞 | WSM | 2024 | 1.8
+葉門 | YEM | 2024 | 1.0
+南非 | ZAF | 2024 | 4.1
+尚比亞 | ZMB | 2024 | 1.2
+辛巴威 | ZWE | 2024 | 2.6
+【結束 C99】
+【CU02】江蘇與內蒙古的人口分布
+來源查證 候選可讀，仍待比對｜歐盟 JRC 經 Earth Engine 目錄 · 可能同源。比對聚落、建成區與人口格網。可能使用普查，不代表實際通勤圈。
+延伸核對 歐盟 JRC 經 Earth Engine 目錄｜可能同源
+https://developers.google.com/earth-engine/datasets/catalog/JRC_GHSL_P2023A_GHS_POP
+比對聚落、建成區與人口格網。可能使用普查，不代表實際通勤圈。
+https://hch-stack.github.io/GeoTeachAI/review/CU02.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.stats.gov.cn/english/PressRelease/202105/t20210510_1817188.html
+【結束 CU02】
+【CU12】人口移動能說明什麼
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/77144
+https://hch-stack.github.io/GeoTeachAI/review/CU12.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/77144
+【結束 CU12】
+【CU22】世界都市的網絡位置
+來源查證 候選可讀，仍待比對｜聯合國經社部人口司 · 互補。比較城市規模與都市化背景，不以人口取代企業網絡中心性。
+延伸核對 聯合國經社部人口司｜互補
+https://population.un.org/wup/
+比較城市規模與都市化背景，不以人口取代企業網絡中心性。
+https://hch-stack.github.io/GeoTeachAI/review/CU22.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://gawc.lboro.ac.uk/gawc-worlds/the-world-according-to-gawc/world-cities-2024/
+【結束 CU22】
+【D101】女性出生時預期壽命
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.LE00.FE.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.LE00.FE.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/D101.json
+完整固定表 217 筆
+圖上單位 map 歲
+圖上單位 bar 歲
+D101 女性出生時預期壽命
+2022 年，217 個經濟體｜歲
+經濟體包含地區，不能當成主權國家清單。未列者不補零。僅納入世界銀行經濟體清單中有值的地區，缺項不得補零。
+The World Bank: World Development Indicators: SP.DYN.LE00.FE.IN Life expectancy at birth, female (years) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.LE00.FE.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.FE.IN?format=json&per_page=20000&date=2010:2024
+建議 比較比例或密度，跨圖比較要使用相同級距，未配對留灰。 留意 比率須核對分母，分位數同色不保證跨圖數值相同。
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/D101.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py D101 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
+Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/D101-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/D101.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/D101.csv
+共 217 筆。第一列核對 荷屬阿魯巴 | ABW | 2022 | 78.691
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/D101.json
+配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
+未配對 CHI、GIB、XKX
+畫圖 1 女性出生時預期壽命（歲） · 2022 map world https://hch-stack.github.io/GeoTeachAI/?id=D101&year=2022&chart=map&method=quantile
+畫圖 2 女性出生時預期壽命（歲） · 2022 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=D101&year=2022&chart=bar&top=5
+畫圖 3 女性出生時預期壽命（歲） · 2022 · 有值前10名 bar  https://hch-stack.github.io/GeoTeachAI/?id=D101&year=2022&chart=bar&top=10
+經濟體 | 代碼 | 年份 | 數值
+荷屬阿魯巴 | ABW | 2022 | 78.691
+阿富汗 | AFG | 2022 | 67.236
+安哥拉 | AGO | 2022 | 66.753
+阿爾巴尼亞 | ALB | 2022 | 80.781
+安道爾 | AND | 2022 | 86.075
+阿拉伯聯合大公國 | ARE | 2022 | 82.115
+阿根廷 | ARG | 2022 | 78.318
+亞美尼亞 | ARM | 2022 | 78.3
+美屬薩摩亞 | ASM | 2022 | 75.794
+安地卡及巴布達 | ATG | 2022 | 80.154
+澳洲 | AUS | 2022 | 85.3
+奧地利 | AUT | 2022 | 83.6
+亞塞拜然 | AZE | 2022 | 76.674
+蒲隆地 | BDI | 2022 | 64.916
+比利時 | BEL | 2022 | 83.9
+貝南 | BEN | 2022 | 61.75
+布吉納法索 | BFA | 2022 | 62.558
+孟加拉 | BGD | 2022 | 76.051
+保加利亞 | BGR | 2022 | 77.9
+巴林 | BHR | 2022 | 81.809
+巴哈馬 | BHS | 2022 | 78.09
+波士尼亞與赫塞哥維納 | BIH | 2022 | 80.728
+白俄羅斯 | BLR | 2022 | 79.002
+貝里斯 | BLZ | 2022 | 75.104
+百慕達 | BMU | 2022 | 85.566
+玻利維亞 | BOL | 2022 | 70.255
+巴西 | BRA | 2022 | 78.094
+巴貝多 | BRB | 2022 | 78.274
+汶萊 | BRN | 2022 | 74.813
+不丹 | BTN | 2022 | 74.722
+波札那 | BWA | 2022 | 71.247
+中非共和國 | CAF | 2022 | 25.552
+加拿大 | CAN | 2022 | 83.41
+瑞士 | CHE | 2022 | 85.5
+海峽群島 | CHI | 2022 | 83.2
+智利 | CHL | 2022 | 81.566
+中國 | CHN | 2022 | 81.133
+象牙海岸 | CIV | 2022 | 63.731
+喀麥隆 | CMR | 2022 | 64.634
+剛果（金夏沙） | COD | 2022 | 63.116
+剛果（布拉薩） | COG | 2022 | 66.629
+哥倫比亞 | COL | 2022 | 79.471
+葛摩 | COM | 2022 | 68.617
+維德角 | CPV | 2022 | 79.056
+哥斯大黎加 | CRI | 2022 | 82.197
+古巴 | CUB | 2022 | 80.098
+庫拉索 | CUW | 2022 | 80.763
+開曼群島 | CYM | 2022 | 82.504
+賽普勒斯 | CYP | 2022 | 82.577
+捷克 | CZE | 2022 | 81.9
+德國 | DEU | 2022 | 83
+吉布地 | DJI | 2022 | 68.089
+多米尼克 | DMA | 2022 | 74.572
+丹麥 | DNK | 2022 | 83.2
+多明尼加共和國 | DOM | 2022 | 77.914
+阿爾及利亞 | DZA | 2022 | 77.592
+厄瓜多 | ECU | 2022 | 79.473
+埃及 | EGY | 2022 | 73.24
+厄利垂亞 | ERI | 2022 | 69.827
+西班牙 | ESP | 2022 | 85.9
+愛沙尼亞 | EST | 2022 | 82.3
+衣索比亞 | ETH | 2022 | 70.313
+芬蘭 | FIN | 2022 | 83.8
+斐濟 | FJI | 2022 | 69.239
+法國 | FRA | 2022 | 85.1
+法羅群島 | FRO | 2022 | 84.7827
+密克羅尼西亞 | FSM | 2022 | 70.738
+加彭 | GAB | 2022 | 70.341
+英國 | GBR | 2022 | 83.018
+喬治亞 | GEO | 2022 | 79.048
+迦納 | GHA | 2022 | 67.611
+直布羅陀 | GIB | 2022 | 86.097
+幾內亞 | GIN | 2022 | 61.605
+甘比亞 | GMB | 2022 | 66.5
+幾內亞比索 | GNB | 2022 | 65.854
+赤道幾內亞 | GNQ | 2022 | 65.261
+希臘 | GRC | 2022 | 83.4
+格瑞那達 | GRD | 2022 | 78.269
+格陵蘭 | GRL | 2022 | 73.11
+瓜地馬拉 | GTM | 2022 | 73.719
+關島 | GUM | 2022 | 81.356
+蓋亞那 | GUY | 2022 | 73.672
+香港 | HKG | 2022 | 86.77
+宏都拉斯 | HND | 2022 | 75.345
+克羅埃西亞 | HRV | 2022 | 80.7
+海地 | HTI | 2022 | 67.228
+匈牙利 | HUN | 2022 | 79.3
+印尼 | IDN | 2022 | 72.981
+曼島 | IMN | 2022 | 83.09
+印度 | IND | 2022 | 73.271
+愛爾蘭 | IRL | 2022 | 84.2
+伊朗 | IRN | 2022 | 78.813
+伊拉克 | IRQ | 2022 | 73.798
+冰島 | ISL | 2022 | 83.4
+以色列 | ISR | 2022 | 84.8
+義大利 | ITA | 2022 | 84.8
+牙買加 | JAM | 2022 | 73.979
+約旦 | JOR | 2022 | 79.433
+日本 | JPN | 2022 | 87.09
+哈薩克 | KAZ | 2022 | 77.752
+肯亞 | KEN | 2022 | 65.869
+吉爾吉斯 | KGZ | 2022 | 76.3
+柬埔寨 | KHM | 2022 | 73.072
+吉里巴斯 | KIR | 2022 | 67.896
+聖克里斯多福及尼維斯 | KNA | 2022 | 74.2
+韓國 | KOR | 2022 | 85.6
+科威特 | KWT | 2022 | 81.1
+寮國 | LAO | 2022 | 71
+黎巴嫩 | LBN | 2022 | 79.864
+賴比瑞亞 | LBR | 2022 | 63.209
+利比亞 | LBY | 2022 | 77.152
+聖露西亞 | LCA | 2022 | 76.304
+列支敦斯登 | LIE | 2022 | 85.3
+斯里蘭卡 | LKA | 2022 | 80.451
+賴索托 | LSO | 2022 | 59.43
+立陶宛 | LTU | 2022 | 80.1
+盧森堡 | LUX | 2022 | 85.2
+拉脫維亞 | LVA | 2022 | 79.4
+澳門 | MAC | 2022 | 86
+法屬聖馬丁 | MAF | 2022 | 83.845
+摩洛哥 | MAR | 2022 | 77.403
+摩納哥 | MCO | 2022 | 87.915
+摩爾多瓦 | MDA | 2022 | 76.206
+馬達加斯加 | MDG | 2022 | 64.801
+馬爾地夫 | MDV | 2022 | 82.546
+墨西哥 | MEX | 2022 | 76.966
+馬紹爾群島 | MHL | 2022 | 69.115
+北馬其頓 | MKD | 2022 | 76.74
+馬利 | MLI | 2022 | 61.527
+馬爾他 | MLT | 2022 | 84.5
+緬甸 | MMR | 2022 | 69.935
+蒙特內哥羅 | MNE | 2022 | 78.8
+蒙古 | MNG | 2022 | 76.7
+北馬利安納群島 | MNP | 2022 | 80.472
+莫三比克 | MOZ | 2022 | 65.867
+茅利塔尼亞 | MRT | 2022 | 70.261
+模里西斯 | MUS | 2022 | 77.1
+馬拉威 | MWI | 2022 | 69.379
+馬來西亞 | MYS | 2022 | 78.193
+納米比亞 | NAM | 2022 | 68.072
+新喀里多尼亞 | NCL | 2022 | 80.365
+尼日 | NER | 2022 | 61.344
+奈及利亞 | NGA | 2022 | 54.375
+尼加拉瓜 | NIC | 2022 | 76.935
+荷蘭 | NLD | 2022 | 83.1
+挪威 | NOR | 2022 | 84.2
+尼泊爾 | NPL | 2022 | 71.56
+諾魯 | NRU | 2022 | 64.005
+紐西蘭 | NZL | 2022 | 83.7
+阿曼 | OMN | 2022 | 79.332
+巴基斯坦 | PAK | 2022 | 69.928
+巴拿馬 | PAN | 2022 | 82.313
+秘魯 | PER | 2022 | 78.726
+菲律賓 | PHL | 2022 | 72.446
+帛琉 | PLW | 2022 | 71.577
+巴布亞紐幾內亞 | PNG | 2022 | 68.284
+波蘭 | POL | 2022 | 81.1
+波多黎各 | PRI | 2022 | 83.58
+北韓 | PRK | 2022 | 75.72
+葡萄牙 | PRT | 2022 | 84.5
+巴拉圭 | PRY | 2022 | 75.414
+巴勒斯坦自治區 | PSE | 2022 | 79.144
+法屬玻里尼西亞 | PYF | 2022 | 86.324
+卡達 | QAT | 2022 | 82.804
+羅馬尼亞 | ROU | 2022 | 79.2
+俄羅斯 | RUS | 2022 | 77.77
+盧安達 | RWA | 2022 | 69.625
+沙烏地阿拉伯 | SAU | 2022 | 80.159
+蘇丹 | SDN | 2022 | 68.569
+塞內加爾 | SEN | 2022 | 69.881
+新加坡 | SGP | 2022 | 85.2
+索羅門群島 | SLB | 2022 | 71.814
+獅子山 | SLE | 2022 | 63.019
+薩爾瓦多 | SLV | 2022 | 76.164
+聖馬利諾 | SMR | 2022 | 87.127
+索馬利亞 | SOM | 2022 | 56.159
+塞爾維亞 | SRB | 2022 | 77.9
+南蘇丹 | SSD | 2022 | 60.131
+聖多美普林西比 | STP | 2022 | 73.289
+蘇利南 | SUR | 2022 | 76.5
+斯洛伐克 | SVK | 2022 | 80.5
+斯洛維尼亞 | SVN | 2022 | 84.1
+瑞典 | SWE | 2022 | 84.8
+史瓦帝尼 | SWZ | 2022 | 65.859
+荷屬聖馬丁 | SXM | 2022 | 79.284
+塞席爾 | SYC | 2022 | 78.3
+敘利亞 | SYR | 2022 | 75.204
+土克斯及開科斯群島 | TCA | 2022 | 80.215
+查德 | TCD | 2022 | 56.471
+多哥 | TGO | 2022 | 62.476
+泰國 | THA | 2022 | 79.79
+塔吉克 | TJK | 2022 | 73.776
+土庫曼 | TKM | 2022 | 72.682
+東帝汶 | TLS | 2022 | 69.131
+東加 | TON | 2022 | 76.176
+千里達及托巴哥 | TTO | 2022 | 76.522
+突尼西亞 | TUN | 2022 | 78.712
+土耳其 | TUR | 2022 | 80.719
+吐瓦魯 | TUV | 2022 | 70.412
+坦尚尼亞 | TZA | 2022 | 69.625
+烏干達 | UGA | 2022 | 70.544
+烏克蘭 | UKR | 2022 | 79.413
+烏拉圭 | URY | 2022 | 80.505
+美國 | USA | 2022 | 80.2
+烏茲別克 | UZB | 2022 | 75.346
+聖文森及格瑞那丁 | VCT | 2022 | 74.288
+委內瑞拉 | VEN | 2022 | 76.525
+英屬維京群島 | VGB | 2022 | 79.935
+美屬維京群島 | VIR | 2022 | 83.7
+越南 | VNM | 2022 | 79.211
+萬那杜 | VUT | 2022 | 73.761
+薩摩亞 | WSM | 2022 | 73.486
+科索沃 | XKX | 2022 | 79.811
+葉門 | YEM | 2022 | 70.319
+南非 | ZAF | 2022 | 69.037
+尚比亞 | ZMB | 2022 | 67.717
+辛巴威 | ZWE | 2022 | 64.544
+【結束 D101】

@@ -1,0 +1,327 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG43】跨洲比較｜不同地區的能源結構
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25", "EG.USE.ELEC.KH.PC": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.RNEW.ZS?format=json
+https://api.worldbank.org/v2/indicator/EG.USE.ELEC.KH.PC?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG43.json
+完整固定表 36 筆
+圖上單位 line 再生能源發電占總發電（%）
+圖上單位 line 人均用電量（度／人）
+圖上單位 scatter %、度／人
+RG43 跨洲比較｜不同地區的能源結構
+丹麥、挪威、巴西｜2010–2021，共同有值 12 年｜%、度／人
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。人均用電量：非家庭電費。
+The World Bank: World Development Indicators: EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.USE.ELEC.KH.PC Electric power consumption (kWh per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+來源 https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG43.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG43 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG43-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG43.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG43.csv
+共 36 筆。第一列核對 丹麥 | DNK | 2010 | 31.9833770778653 | 6327.50645629896
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG43.json
+畫圖 1 巴西｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=BRA&metric=EG.ELC.RNEW.ZS
+畫圖 2 巴西｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=BRA&metric=EG.USE.ELEC.KH.PC
+畫圖 3 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=scatter&country=BRA
+畫圖 4 丹麥｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=DNK&metric=EG.ELC.RNEW.ZS
+畫圖 5 丹麥｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=DNK&metric=EG.USE.ELEC.KH.PC
+畫圖 6 丹麥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=scatter&country=DNK
+畫圖 7 挪威｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=NOR&metric=EG.ELC.RNEW.ZS
+畫圖 8 挪威｜人均用電量（度／人） line  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=line&country=NOR&metric=EG.USE.ELEC.KH.PC
+畫圖 9 挪威｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG43&year=2010-2021&chart=scatter&country=NOR
+經濟體 | 代碼 | 年份 | 再生能源發電占總發電（%） | 人均用電量（度／人）
+丹麥 | DNK | 2010 | 31.9833770778653 | 6327.50645629896
+丹麥 | DNK | 2011 | 40.2539385165631 | 6165.97361994424
+丹麥 | DNK | 2012 | 48.3304234527687 | 6038.37346635257
+丹麥 | DNK | 2013 | 45.9608542973922 | 6039.25390369821
+丹麥 | DNK | 2014 | 55.8777032065623 | 5858.97873207554
+丹麥 | DNK | 2015 | 65.4356254319281 | 5821.60622280387
+丹麥 | DNK | 2016 | 60.2201191957561 | 5887.38497314076
+丹麥 | DNK | 2017 | 70.2659725356199 | 5885.01607984763
+丹麥 | DNK | 2018 | 68.3574368599559 | 5744.7516550919
+丹麥 | DNK | 2019 | 78.1718390025749 | 5755.1722252014
+丹麥 | DNK | 2020 | 81.6167850181008 | 5693.99753472749
+丹麥 | DNK | 2021 | 78.958880484115 | 6132.42912046699
+挪威 | NOR | 2010 | 95.7593160291513 | 24876.1978314883
+挪威 | NOR | 2011 | 96.5850132116451 | 23655.1420043415
+挪威 | NOR | 2012 | 97.9886633753886 | 24048.6688148205
+挪威 | NOR | 2013 | 97.6981696401933 | 23819.3003929399
+挪威 | NOR | 2014 | 97.673290131718 | 23120.5141715827
+挪威 | NOR | 2015 | 97.7069237474576 | 23590.4625412388
+挪威 | NOR | 2016 | 97.8179707733391 | 23860.2744649648
+挪威 | NOR | 2017 | 97.8492507358844 | 24007.5361457564
+挪威 | NOR | 2018 | 97.7968415399362 | 24357.3128791946
+挪威 | NOR | 2019 | 97.7822483803537 | 23926.0449343069
+挪威 | NOR | 2020 | 98.4304584554915 | 23863.2952100344
+挪威 | NOR | 2021 | 99.1038297387318 | 24650.1686290752
+巴西 | BRA | 2010 | 84.8163978802163 | 2398.60801799243
+巴西 | BRA | 2011 | 87.1951774964881 | 2458.55879343851
+巴西 | BRA | 2012 | 82.577658259127 | 2530.977463284
+巴西 | BRA | 2013 | 76.8252008450734 | 2600.67222764742
+巴西 | BRA | 2014 | 72.5770927252724 | 2690.2149503596
+巴西 | BRA | 2015 | 73.5400962658205 | 2628.0976910972
+巴西 | BRA | 2016 | 79.7128089556938 | 2592.61337303819
+巴西 | BRA | 2017 | 78.4181545870035 | 2610.16613569938
+巴西 | BRA | 2018 | 81.5730752318417 | 2640.41643831267
+巴西 | BRA | 2019 | 81.4302357542747 | 2661.18328561313
+巴西 | BRA | 2020 | 83.1761424000102 | 2624.9103317622
+巴西 | BRA | 2021 | 77.3753492178891 | 2723.96659104663
+【結束 RG43】
+【RG50】薩赫爾｜電力與數位落差
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023", "IT.NET.USER.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG50.json
+完整固定表 45 筆
+圖上單位 line 可使用電力人口比例（%）
+圖上單位 line 使用網際網路人口占比（%）
+圖上單位 scatter %、%
+RG50 薩赫爾｜電力與數位落差
+尼日、查德、馬利｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG50.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG50 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG50-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG50.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG50.csv
+共 45 筆。第一列核對 尼日 | NER | 2010 | 13.6 | 0.829999983
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG50.json
+畫圖 1 馬利｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=MLI&metric=EG.ELC.ACCS.ZS
+畫圖 2 馬利｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=MLI&metric=IT.NET.USER.ZS
+畫圖 3 馬利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=scatter&country=MLI
+畫圖 4 尼日｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=NER&metric=EG.ELC.ACCS.ZS
+畫圖 5 尼日｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=NER&metric=IT.NET.USER.ZS
+畫圖 6 尼日｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=scatter&country=NER
+畫圖 7 查德｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=TCD&metric=EG.ELC.ACCS.ZS
+畫圖 8 查德｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=line&country=TCD&metric=IT.NET.USER.ZS
+畫圖 9 查德｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG50&year=2010-2024&chart=scatter&country=TCD
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 使用網際網路人口占比（%）
+尼日 | NER | 2010 | 13.6 | 0.829999983
+尼日 | NER | 2011 | 14.3 | 0.9
+尼日 | NER | 2012 | 14.4 | 1.049999952
+尼日 | NER | 2013 | 15.2 | 1.149999976
+尼日 | NER | 2014 | 15.7 | 1.248675689
+尼日 | NER | 2015 | 16.6 | 2.476200104
+尼日 | NER | 2016 | 17.0 | 4.322800159
+尼日 | NER | 2017 | 17.6 | 10.2243115587
+尼日 | NER | 2018 | 17.6 | 10.74180031
+尼日 | NER | 2019 | 18.5 | 11.28549957
+尼日 | NER | 2020 | 18.7 | 11.85680008
+尼日 | NER | 2021 | 18.6 | 12.45689964
+尼日 | NER | 2022 | 19.5 | 13.08749962
+尼日 | NER | 2023 | 20.1 | 12.98079967
+尼日 | NER | 2024 | 21.3 | 15.55760002
+查德 | TCD | 2010 | 6.4 | 1.700000048
+查德 | TCD | 2011 | 9.0 | 1.899999976
+查德 | TCD | 2012 | 7.8 | 2.099999905
+查德 | TCD | 2013 | 8.1 | 2.5
+查德 | TCD | 2014 | 8.4 | 2.900000095
+查德 | TCD | 2015 | 7.7 | 3.5
+查德 | TCD | 2016 | 9.2 | 5.800000191
+查德 | TCD | 2017 | 10.9 | 6.351900101
+查德 | TCD | 2018 | 10.1 | 6.956299782
+查德 | TCD | 2019 | 8.4 | 7.618199825
+查德 | TCD | 2020 | 10.9 | 8.343099594
+查德 | TCD | 2021 | 11.3 | 9.653699875
+查德 | TCD | 2022 | 11.7 | 11.17029953
+查德 | TCD | 2023 | 12.0 | 12.03590012
+查德 | TCD | 2024 | 13.4 | 12.62689972
+馬利 | MLI | 2010 | 27.0 | 2.0
+馬利 | MLI | 2011 | 28.8 | 2.2
+馬利 | MLI | 2012 | 25.6 | 2.799999952
+馬利 | MLI | 2013 | 32.4 | 3.5
+馬利 | MLI | 2014 | 34.2 | 7.0
+馬利 | MLI | 2015 | 37.6 | 10.32999992
+馬利 | MLI | 2016 | 38.8 | 14.0
+馬利 | MLI | 2017 | 34.8 | 18.89999962
+馬利 | MLI | 2018 | 50.9 | 21.39999962
+馬利 | MLI | 2019 | 47.9 | 24.96030045
+馬利 | MLI | 2020 | 50.6 | 29.11300087
+馬利 | MLI | 2021 | 53.4 | 33.95650101
+馬利 | MLI | 2022 | 53.0 | 35.19919968
+馬利 | MLI | 2023 | 54.5 | 36.03879929
+馬利 | MLI | 2024 | 49.5 | 36.80149841
+【結束 RG50】
+【RG54】東非｜耕地與穀物
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG54.json
+完整固定表 45 筆
+圖上單位 line 可耕地占土地面積（%）
+圖上單位 line 穀物單位面積產量（公斤／公頃）
+圖上單位 scatter %、公斤／公頃
+RG54 東非｜耕地與穀物
+肯亞、坦尚尼亞、烏干達｜2010–2024，共同有值 15 年｜%、公斤／公頃
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.LND.ARBL.ZS Arable land (% of land area) — FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG54.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG54 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG54-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG54.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG54.csv
+共 45 筆。第一列核對 肯亞 | KEN | 2010 | 9.75253891836806 | 1710.1
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG54.json
+畫圖 1 肯亞｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=KEN&metric=AG.LND.ARBL.ZS
+畫圖 2 肯亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=KEN&metric=AG.YLD.CREL.KG
+畫圖 3 肯亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=KEN
+畫圖 4 坦尚尼亞｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=TZA&metric=AG.LND.ARBL.ZS
+畫圖 5 坦尚尼亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=TZA&metric=AG.YLD.CREL.KG
+畫圖 6 坦尚尼亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=TZA
+畫圖 7 烏干達｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=UGA&metric=AG.LND.ARBL.ZS
+畫圖 8 烏干達｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=line&country=UGA&metric=AG.YLD.CREL.KG
+畫圖 9 烏干達｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG54&year=2010-2024&chart=scatter&country=UGA
+經濟體 | 代碼 | 年份 | 可耕地占土地面積（%） | 穀物單位面積產量（公斤／公頃）
+肯亞 | KEN | 2010 | 9.75253891836806 | 1710.1
+肯亞 | KEN | 2011 | 9.84659310538708 | 1514.6
+肯亞 | KEN | 2012 | 10.0401834346558 | 1744.8
+肯亞 | KEN | 2013 | 10.1549706574832 | 1661.5
+肯亞 | KEN | 2014 | 10.3143866184067 | 1583.4
+肯亞 | KEN | 2015 | 10.497392645476 | 1772.7
+肯亞 | KEN | 2016 | 10.6319303253579 | 1383.1
+肯亞 | KEN | 2017 | 10.7542466350915 | 1426.0
+肯亞 | KEN | 2018 | 10.915321955851 | 1709.2
+肯亞 | KEN | 2019 | 11.0180796907623 | 1604.7
+肯亞 | KEN | 2020 | 11.1114879364161 | 1842.6
+肯亞 | KEN | 2021 | 11.1194070062766 | 1522.4
+肯亞 | KEN | 2022 | 11.5133635164664 | 1477.4
+肯亞 | KEN | 2023 | 11.5133635164664 | 1757.5
+肯亞 | KEN | 2024 | 11.5132901804159 | 1693.1
+坦尚尼亞 | TZA | 2010 | 13.2531609844209 | 1647.9
+坦尚尼亞 | TZA | 2011 | 13.4928313389027 | 1390.4
+坦尚尼亞 | TZA | 2012 | 13.7325016933845 | 1314.8
+坦尚尼亞 | TZA | 2013 | 13.8441860465116 | 1418.0
+坦尚尼亞 | TZA | 2014 | 14.0685143373222 | 1669.1
+坦尚尼亞 | TZA | 2015 | 14.2928313389027 | 1617.2
+坦尚尼亞 | TZA | 2016 | 14.5171483404832 | 1711.1
+坦尚尼亞 | TZA | 2017 | 14.7414653420637 | 1692.0
+坦尚尼亞 | TZA | 2018 | 14.9657823436442 | 1938.5
+坦尚尼亞 | TZA | 2019 | 15.1900993452247 | 1883.5
+坦尚尼亞 | TZA | 2020 | 15.4448981900452 | 1869.5
+坦尚尼亞 | TZA | 2021 | 15.3912669683258 | 1782.4
+坦尚尼亞 | TZA | 2022 | 15.766149321267 | 1815.4
+坦尚尼亞 | TZA | 2023 | 15.4997748868778 | 1961.1
+坦尚尼亞 | TZA | 2024 | 15.4997737556561 | 1872.1
+烏干達 | UGA | 2010 | 39.2979253939757 | 1978.5
+烏干達 | UGA | 2011 | 39.9213046080191 | 2056.9
+烏干達 | UGA | 2012 | 40.5446838220626 | 2029.1
+烏干達 | UGA | 2013 | 41.1680630361061 | 1997.5
+烏干達 | UGA | 2014 | 41.7914422501496 | 2080.6
+烏干達 | UGA | 2015 | 42.4148214641931 | 2086.8
+烏干達 | UGA | 2016 | 42.7489527229204 | 1880.5
+烏干達 | UGA | 2017 | 43.0830839816477 | 1704.0
+烏干達 | UGA | 2018 | 43.1941452224217 | 1338.0
+烏干達 | UGA | 2019 | 40.0225413923798 | 1401.1
+烏干達 | UGA | 2020 | 41.8328346299621 | 1616.9
+烏干達 | UGA | 2021 | 43.6431278675444 | 1908.1
+烏干達 | UGA | 2022 | 43.6431278675444 | 1964.8
+烏干達 | UGA | 2023 | 43.6431278675444 | 1958.2
+烏干達 | UGA | 2024 | 43.6431278675444 | 1919.8
+【結束 RG54】
+【RG57】東非沿岸｜能源可近性
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023", "EG.FEC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://api.worldbank.org/v2/indicator/EG.FEC.RNEW.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG57.json
+完整固定表 36 筆
+圖上單位 line 可使用電力人口比例（%）
+圖上單位 line 再生能源占最終能源消費（%）
+圖上單位 scatter %、%
+RG57 東非沿岸｜能源可近性
+肯亞、莫三比克、坦尚尼亞｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | EG.FEC.RNEW.ZS Renewable energy consumption (% of total final energy consumption) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG57.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG57 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG57-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG57.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG57.csv
+共 36 筆。第一列核對 肯亞 | KEN | 2010 | 19.2 | 74.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG57.json
+畫圖 1 肯亞｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=line&country=KEN&metric=EG.ELC.ACCS.ZS
+畫圖 2 肯亞｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=line&country=KEN&metric=EG.FEC.RNEW.ZS
+畫圖 3 肯亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=scatter&country=KEN
+畫圖 4 莫三比克｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=line&country=MOZ&metric=EG.ELC.ACCS.ZS
+畫圖 5 莫三比克｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=line&country=MOZ&metric=EG.FEC.RNEW.ZS
+畫圖 6 莫三比克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=scatter&country=MOZ
+畫圖 7 坦尚尼亞｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=line&country=TZA&metric=EG.ELC.ACCS.ZS
+畫圖 8 坦尚尼亞｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=line&country=TZA&metric=EG.FEC.RNEW.ZS
+畫圖 9 坦尚尼亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG57&year=2010-2021&chart=scatter&country=TZA
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 再生能源占最終能源消費（%）
+肯亞 | KEN | 2010 | 19.2 | 74.0
+肯亞 | KEN | 2011 | 36.2 | 74.7
+肯亞 | KEN | 2012 | 38.1 | 76.2
+肯亞 | KEN | 2013 | 40.1 | 74.3
+肯亞 | KEN | 2014 | 36.0 | 71.8
+肯亞 | KEN | 2015 | 41.6 | 69.2
+肯亞 | KEN | 2016 | 53.1 | 68.3
+肯亞 | KEN | 2017 | 55.8 | 68.1
+肯亞 | KEN | 2018 | 61.2 | 68.7
+肯亞 | KEN | 2019 | 69.7 | 68.1
+肯亞 | KEN | 2020 | 71.5 | 69.0
+肯亞 | KEN | 2021 | 76.5 | 67.7
+莫三比克 | MOZ | 2010 | 18.9 | 84.9
+莫三比克 | MOZ | 2011 | 20.2 | 85.4
+莫三比克 | MOZ | 2012 | 21.2 | 84.5
+莫三比克 | MOZ | 2013 | 22.4 | 83.1
+莫三比克 | MOZ | 2014 | 24.8 | 81.2
+莫三比克 | MOZ | 2015 | 24.0 | 80.1
+莫三比克 | MOZ | 2016 | 26.2 | 77.4
+莫三比克 | MOZ | 2017 | 24.3 | 78.2
+莫三比克 | MOZ | 2018 | 31.1 | 79.0
+莫三比克 | MOZ | 2019 | 29.7 | 77.5
+莫三比克 | MOZ | 2020 | 30.6 | 80.2
+莫三比克 | MOZ | 2021 | 31.5 | 76.9
+坦尚尼亞 | TZA | 2010 | 14.8 | 89.4
+坦尚尼亞 | TZA | 2011 | 14.2 | 87.6
+坦尚尼亞 | TZA | 2012 | 15.3 | 85.2
+坦尚尼亞 | TZA | 2013 | 16.4 | 84.5
+坦尚尼亞 | TZA | 2014 | 23.5 | 84.7
+坦尚尼亞 | TZA | 2015 | 26.2 | 82.8
+坦尚尼亞 | TZA | 2016 | 32.8 | 81.7
+坦尚尼亞 | TZA | 2017 | 32.1 | 82.0
+坦尚尼亞 | TZA | 2018 | 34.9 | 81.3
+坦尚尼亞 | TZA | 2019 | 37.7 | 80.4
+坦尚尼亞 | TZA | 2020 | 39.9 | 80.8
+坦尚尼亞 | TZA | 2021 | 42.7 | 78.3
+【結束 RG57】

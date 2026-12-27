@@ -1,0 +1,259 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG37】亞馬遜流域國家｜森林與農地
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG37.json
+完整固定表 45 筆
+圖上單位 line 森林占土地面積（%）
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 scatter %、%
+RG37 亞馬遜流域國家｜森林與農地
+巴西、秘魯、哥倫比亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。森林占土地面積：不等同原始森林比例。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG37.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG37 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG37-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG37.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG37.csv
+共 45 筆。第一列核對 巴西 | BRA | 2010 | 62.8234798651375 | 27.7375349060916
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG37.json
+畫圖 1 巴西｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=line&country=BRA&metric=AG.LND.FRST.ZS
+畫圖 2 巴西｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=line&country=BRA&metric=AG.LND.AGRI.ZS
+畫圖 3 巴西｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=scatter&country=BRA
+畫圖 4 哥倫比亞｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=line&country=COL&metric=AG.LND.FRST.ZS
+畫圖 5 哥倫比亞｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=line&country=COL&metric=AG.LND.AGRI.ZS
+畫圖 6 哥倫比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=scatter&country=COL
+畫圖 7 秘魯｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=line&country=PER&metric=AG.LND.FRST.ZS
+畫圖 8 秘魯｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=line&country=PER&metric=AG.LND.AGRI.ZS
+畫圖 9 秘魯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG37&year=2010-2024&chart=scatter&country=PER
+經濟體 | 代碼 | 年份 | 森林占土地面積（%） | 農業用地占土地面積（%）
+巴西 | BRA | 2010 | 62.8234798651375 | 27.7375349060916
+巴西 | BRA | 2011 | 62.5942781527948 | 27.8237741889942
+巴西 | BRA | 2012 | 62.3650764404521 | 27.9100134718969
+巴西 | BRA | 2013 | 62.1358735316709 | 27.9962527547995
+巴西 | BRA | 2014 | 61.9066718193282 | 28.0824920377022
+巴西 | BRA | 2015 | 61.6774701069855 | 28.168707391836
+巴西 | BRA | 2016 | 61.3629970304398 | 28.2549706035075
+巴西 | BRA | 2017 | 61.048523953894 | 28.3411141713348
+巴西 | BRA | 2018 | 60.7340508773483 | 28.338218790305
+巴西 | BRA | 2019 | 60.4195778008026 | 28.3353473380441
+巴西 | BRA | 2020 | 60.1051047242568 | 28.3324758857832
+巴西 | BRA | 2021 | 59.7155383853345 | 28.3296044335223
+巴西 | BRA | 2022 | 59.3259720464122 | 28.3267329812614
+巴西 | BRA | 2023 | 58.9364069039284 | 28.3466644492674
+巴西 | BRA | 2024 | 58.5468405650061 | 28.3664427731529
+秘魯 | PER | 2010 | 55.5087109375 | 18.6442734375
+秘魯 | PER | 2011 | 55.2748515625 | 18.7182421875
+秘魯 | PER | 2012 | 55.0409921875 | 18.7922109375
+秘魯 | PER | 2013 | 54.807140625 | 18.8601875
+秘魯 | PER | 2014 | 54.57328125 | 18.9288515625
+秘魯 | PER | 2015 | 54.339421875 | 18.99515625
+秘魯 | PER | 2016 | 54.199109375 | 18.75
+秘魯 | PER | 2017 | 54.058796875 | 18.9453984375
+秘魯 | PER | 2018 | 53.9184765625 | 18.8238984375
+秘魯 | PER | 2019 | 53.7781640625 | 18.6431953125
+秘魯 | PER | 2020 | 53.6378515625 | 19.0484296875
+秘魯 | PER | 2021 | 53.4039921875 | 19.4536640625
+秘魯 | PER | 2022 | 53.1701328125 | 19.05121875
+秘魯 | PER | 2023 | 52.93628125 | 19.0506015625
+秘魯 | PER | 2024 | 52.702421875 | 18.98325
+哥倫比亞 | COL | 2010 | 55.3688508337089 | 38.3082469580892
+哥倫比亞 | COL | 2011 | 55.2844885083371 | 37.603424966201
+哥倫比亞 | COL | 2012 | 55.2001351960343 | 38.411536728256
+哥倫比亞 | COL | 2013 | 55.1157728706625 | 40.392609283461
+哥倫比亞 | COL | 2014 | 55.0314195583596 | 40.3785488958991
+哥倫比亞 | COL | 2015 | 54.9470572329878 | 40.3644885083371
+哥倫比亞 | COL | 2016 | 54.7955475439387 | 40.3504281207751
+哥倫比亞 | COL | 2017 | 54.6440468679585 | 39.195132942767
+哥倫比亞 | COL | 2018 | 54.4925371789094 | 39.7007661108607
+哥倫比亞 | COL | 2019 | 54.3410365029292 | 39.9765660207301
+哥倫比亞 | COL | 2020 | 54.1895268138801 | 39.8467237494367
+哥倫比亞 | COL | 2021 | 54.0694006309148 | 38.7691122127084
+哥倫比亞 | COL | 2022 | 53.9492654348806 | 37.6412798557909
+哥倫比亞 | COL | 2023 | 53.8291392519153 | 36.4876070301938
+哥倫比亞 | COL | 2024 | 53.709004055881 | 36.5443893645786
+【結束 RG37】
+【RG48】西非沿岸｜農業與森林
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG48.json
+完整固定表 45 筆
+圖上單位 line 農林漁業附加價值占 GDP（%）
+圖上單位 line 森林占土地面積（%）
+圖上單位 scatter %、%
+RG48 西非沿岸｜農業與森林
+迦納、象牙海岸、賴比瑞亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。森林占土地面積：不等同原始森林比例。
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG48.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG48 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG48-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG48.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG48.csv
+共 45 筆。第一列核對 迦納 | GHA | 2010 | 28.0387379636491 | 28.6567636459524
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG48.json
+畫圖 1 象牙海岸｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=CIV&metric=NV.AGR.TOTL.ZS
+畫圖 2 象牙海岸｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=CIV&metric=AG.LND.FRST.ZS
+畫圖 3 象牙海岸｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=scatter&country=CIV
+畫圖 4 迦納｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=GHA&metric=NV.AGR.TOTL.ZS
+畫圖 5 迦納｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=GHA&metric=AG.LND.FRST.ZS
+畫圖 6 迦納｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=scatter&country=GHA
+畫圖 7 賴比瑞亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=LBR&metric=NV.AGR.TOTL.ZS
+畫圖 8 賴比瑞亞｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=line&country=LBR&metric=AG.LND.FRST.ZS
+畫圖 9 賴比瑞亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG48&year=2010-2024&chart=scatter&country=LBR
+經濟體 | 代碼 | 年份 | 農林漁業附加價值占 GDP（%） | 森林占土地面積（%）
+迦納 | GHA | 2010 | 28.0387379636491 | 28.6567636459524
+迦納 | GHA | 2011 | 23.663704967184 | 28.8137470334886
+迦納 | GHA | 2012 | 22.1311546901572 | 28.9707304210249
+迦納 | GHA | 2013 | 20.3698425406713 | 29.1277138085611
+迦納 | GHA | 2014 | 19.5837731324669 | 29.2846971960974
+迦納 | GHA | 2015 | 19.9826505985758 | 29.4416805836337
+迦納 | GHA | 2016 | 20.8442929192419 | 29.5986639711699
+迦納 | GHA | 2017 | 19.5617099184239 | 29.7556473587062
+迦納 | GHA | 2018 | 18.1365503192521 | 29.9126307462424
+迦納 | GHA | 2019 | 17.323230201462 | 30.070539218487
+迦納 | GHA | 2020 | 18.8537826616486 | 30.2279259877818
+迦納 | GHA | 2021 | 19.6574735227332 | 30.3845156526746
+迦納 | GHA | 2022 | 19.5136382027158 | 30.5415038697683
+迦納 | GHA | 2023 | 20.9430687804284 | 30.6984920868621
+迦納 | GHA | 2024 | 20.5752049371863 | 30.8554803039559
+象牙海岸 | CIV | 2010 | 17.4889170707842 | 15.7163836477987
+象牙海岸 | CIV | 2011 | 18.4866714886447 | 15.3709119496855
+象牙海岸 | CIV | 2012 | 16.3751498758861 | 15.0254402515723
+象牙海岸 | CIV | 2013 | 15.3429019354945 | 14.68
+象牙海岸 | CIV | 2014 | 15.2417555256185 | 14.3345283018868
+象牙海岸 | CIV | 2015 | 18.3620416868752 | 13.9890566037736
+象牙海岸 | CIV | 2016 | 17.4349684074971 | 13.8190566037736
+象牙海岸 | CIV | 2017 | 16.9409871496938 | 13.6490880503145
+象牙海岸 | CIV | 2018 | 17.8526014022659 | 13.4790880503145
+象牙海岸 | CIV | 2019 | 15.6880480775561 | 13.3091194968553
+象牙海岸 | CIV | 2020 | 16.9334154768944 | 13.1391194968553
+象牙海岸 | CIV | 2021 | 16.1805529630135 | 12.8849685534591
+象牙海岸 | CIV | 2022 | 16.5843332097616 | 12.6308176100629
+象牙海岸 | CIV | 2023 | 15.9442578438607 | 12.3766352201258
+象牙海岸 | CIV | 2024 | 15.8594343780948 | 12.1224842767296
+賴比瑞亞 | LBR | 2010 | 35.9187137137137 | 79.109011627907
+賴比瑞亞 | LBR | 2011 | 35.9187155963303 | 77.8980481727575
+賴比瑞亞 | LBR | 2012 | 35.918715839654 | 76.687084717608
+賴比瑞亞 | LBR | 2013 | 35.9187140392662 | 75.4760174418605
+賴比瑞亞 | LBR | 2014 | 35.9187165881502 | 74.265053986711
+賴比瑞亞 | LBR | 2015 | 35.9187142712518 | 73.0540905315615
+賴比瑞亞 | LBR | 2016 | 35.9187135102446 | 72.0010382059801
+賴比瑞亞 | LBR | 2017 | 35.9426159185731 | 70.9479858803987
+賴比瑞亞 | LBR | 2018 | 35.4966999096751 | 69.8949335548173
+賴比瑞亞 | LBR | 2019 | 36.4371513224574 | 68.8418812292359
+賴比瑞亞 | LBR | 2020 | 39.2922850706535 | 67.7888289036545
+賴比瑞亞 | LBR | 2021 | 37.4176168027237 | 67.3675249169435
+賴比瑞亞 | LBR | 2022 | 36.2030463526172 | 66.9462209302326
+賴比瑞亞 | LBR | 2023 | 34.5650022779043 | 66.5249169435216
+賴比瑞亞 | LBR | 2024 | 33.8327264558714 | 66.1036129568106
+【結束 RG48】
+【RG71】亞馬遜周邊｜森林與農業比重
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG71.json
+完整固定表 45 筆
+圖上單位 line 森林占土地面積（%）
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 scatter %、%
+RG71 亞馬遜周邊｜森林與農業比重
+厄瓜多、玻利維亞、秘魯｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。森林占土地面積：不等同原始森林比例。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG71.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG71 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG71-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG71.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG71.csv
+共 45 筆。第一列核對 厄瓜多 | ECU | 2010 | 52.4576018682558 | 30.1888387824126
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG71.json
+畫圖 1 玻利維亞｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=line&country=BOL&metric=AG.LND.FRST.ZS
+畫圖 2 玻利維亞｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=line&country=BOL&metric=AG.LND.AGRI.ZS
+畫圖 3 玻利維亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=scatter&country=BOL
+畫圖 4 厄瓜多｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=line&country=ECU&metric=AG.LND.FRST.ZS
+畫圖 5 厄瓜多｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=line&country=ECU&metric=AG.LND.AGRI.ZS
+畫圖 6 厄瓜多｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=scatter&country=ECU
+畫圖 7 秘魯｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=line&country=PER&metric=AG.LND.FRST.ZS
+畫圖 8 秘魯｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=line&country=PER&metric=AG.LND.AGRI.ZS
+畫圖 9 秘魯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG71&year=2010-2024&chart=scatter&country=PER
+經濟體 | 代碼 | 年份 | 森林占土地面積（%） | 農業用地占土地面積（%）
+厄瓜多 | ECU | 2010 | 52.4576018682558 | 30.1888387824126
+厄瓜多 | ECU | 2011 | 52.2891770011274 | 29.5784345305202
+厄瓜多 | ECU | 2012 | 52.1207118698663 | 30.2258817845064
+厄瓜多 | ECU | 2013 | 51.952287002738 | 30.2504429054598
+厄瓜多 | ECU | 2014 | 51.7838218714769 | 22.0446126590433
+厄瓜多 | ECU | 2015 | 51.6153970043485 | 23.3089064261556
+厄瓜多 | ECU | 2016 | 51.3270252858753 | 22.2096956031567
+厄瓜多 | ECU | 2017 | 51.0386535674022 | 22.507650185215
+厄瓜多 | ECU | 2018 | 50.7502415847963 | 21.9358995007248
+厄瓜多 | ECU | 2019 | 50.4618698663231 | 21.4607827347399
+厄瓜多 | ECU | 2020 | 50.1734981478499 | 21.8231599291351
+厄瓜多 | ECU | 2021 | 50.0521017877275 | 22.024480592688
+厄瓜多 | ECU | 2022 | 49.9306651634724 | 21.5332581736189
+厄瓜多 | ECU | 2023 | 49.80926880335 | 21.5413110001611
+厄瓜多 | ECU | 2024 | 49.6878321790949 | 20.2894749557095
+玻利維亞 | BOL | 2010 | 53.0783254869381 | 34.7745684482599
+玻利維亞 | BOL | 2011 | 52.9283116403582 | 34.8997230684021
+玻利維亞 | BOL | 2012 | 52.778288562725 | 35.0257915628173
+玻利維亞 | BOL | 2013 | 52.6282747161451 | 35.1557463306563
+玻利維亞 | BOL | 2014 | 52.4782516385119 | 35.2829317825164
+玻利維亞 | BOL | 2015 | 52.3282377919321 | 35.2820086771901
+玻利維亞 | BOL | 2016 | 52.1218129788609 | 35.1546201421582
+玻利維亞 | BOL | 2017 | 51.9153881657897 | 35.0226160804948
+玻利維亞 | BOL | 2018 | 51.7089541216653 | 35.2639711991138
+玻利維亞 | BOL | 2019 | 51.5025293085941 | 35.5444105972491
+玻利維亞 | BOL | 2020 | 51.2961044955229 | 35.5645896796824
+玻利維亞 | BOL | 2021 | 50.8560607365524 | 35.5579661447175
+玻利維亞 | BOL | 2022 | 50.6356847889363 | 35.7014182390804
+玻利維亞 | BOL | 2023 | 50.4153088413201 | 36.0559812262046
+玻利維亞 | BOL | 2024 | 50.194932893704 | 36.131324137558
+秘魯 | PER | 2010 | 55.5087109375 | 18.6442734375
+秘魯 | PER | 2011 | 55.2748515625 | 18.7182421875
+秘魯 | PER | 2012 | 55.0409921875 | 18.7922109375
+秘魯 | PER | 2013 | 54.807140625 | 18.8601875
+秘魯 | PER | 2014 | 54.57328125 | 18.9288515625
+秘魯 | PER | 2015 | 54.339421875 | 18.99515625
+秘魯 | PER | 2016 | 54.199109375 | 18.75
+秘魯 | PER | 2017 | 54.058796875 | 18.9453984375
+秘魯 | PER | 2018 | 53.9184765625 | 18.8238984375
+秘魯 | PER | 2019 | 53.7781640625 | 18.6431953125
+秘魯 | PER | 2020 | 53.6378515625 | 19.0484296875
+秘魯 | PER | 2021 | 53.4039921875 | 19.4536640625
+秘魯 | PER | 2022 | 53.1701328125 | 19.05121875
+秘魯 | PER | 2023 | 52.93628125 | 19.0506015625
+秘魯 | PER | 2024 | 52.702421875 | 18.98325
+【結束 RG71】

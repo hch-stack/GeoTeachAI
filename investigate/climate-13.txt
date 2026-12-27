@@ -1,0 +1,313 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【CL49】中亞｜山前城市
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=42.87,38.56&longitude=74.6,68.78&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL49.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL49 中亞｜山前城市
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.6&latitude=42.87&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=68.78&latitude=38.56&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL49.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL49 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL49-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL49.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL49.csv
+共 24 筆。第一列核對 比斯凱克 | 74.6 | 42.87 | 1 | 0.63 | 0.76
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL49.json
+畫圖 1 比斯凱克｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL49&year=2001-2025&chart=climate&place=%E6%AF%94%E6%96%AF%E5%87%B1%E5%85%8B
+畫圖 2 杜尚貝｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL49&year=2001-2025&chart=climate&place=%E6%9D%9C%E5%B0%9A%E8%B2%9D
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+比斯凱克 | 74.6 | 42.87 | 1 | 0.63 | 0.76
+比斯凱克 | 74.6 | 42.87 | 2 | 2.56 | 1.06
+比斯凱克 | 74.6 | 42.87 | 3 | 8.71 | 1.37
+比斯凱克 | 74.6 | 42.87 | 4 | 13.8 | 2.03
+比斯凱克 | 74.6 | 42.87 | 5 | 19.37 | 1.54
+比斯凱克 | 74.6 | 42.87 | 6 | 24.78 | 0.97
+比斯凱克 | 74.6 | 42.87 | 7 | 27.55 | 0.66
+比斯凱克 | 74.6 | 42.87 | 8 | 26.14 | 0.43
+比斯凱克 | 74.6 | 42.87 | 9 | 20.4 | 0.49
+比斯凱克 | 74.6 | 42.87 | 10 | 13.11 | 1.17
+比斯凱克 | 74.6 | 42.87 | 11 | 6.07 | 1.28
+比斯凱克 | 74.6 | 42.87 | 12 | 1.27 | 0.97
+杜尚貝 | 68.78 | 38.56 | 1 | 0.65 | 1.15
+杜尚貝 | 68.78 | 38.56 | 2 | 1.97 | 1.83
+杜尚貝 | 68.78 | 38.56 | 3 | 7.99 | 1.69
+杜尚貝 | 68.78 | 38.56 | 4 | 13.55 | 1.73
+杜尚貝 | 68.78 | 38.56 | 5 | 19.45 | 1.01
+杜尚貝 | 68.78 | 38.56 | 6 | 24.98 | 0.37
+杜尚貝 | 68.78 | 38.56 | 7 | 27.71 | 0.07
+杜尚貝 | 68.78 | 38.56 | 8 | 26.05 | 0.03
+杜尚貝 | 68.78 | 38.56 | 9 | 20.78 | 0.05
+杜尚貝 | 68.78 | 38.56 | 10 | 13.88 | 0.36
+杜尚貝 | 68.78 | 38.56 | 11 | 6.88 | 1.11
+杜尚貝 | 68.78 | 38.56 | 12 | 1.96 | 1.14
+【結束 CL49】
+【CL50】中亞｜荒漠綠洲
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=41.38,37.96&longitude=60.36,58.38&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL50.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL50 中亞｜荒漠綠洲
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=60.36&latitude=41.38&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=58.38&latitude=37.96&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL50.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL50 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL50-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL50.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL50.csv
+共 24 筆。第一列核對 希瓦 | 60.36 | 41.38 | 1 | -2.62 | 0.29
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL50.json
+畫圖 1 希瓦｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL50&year=2001-2025&chart=climate&place=%E5%B8%8C%E7%93%A6
+畫圖 2 阿什哈巴德｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL50&year=2001-2025&chart=climate&place=%E9%98%BF%E4%BB%80%E5%93%88%E5%B7%B4%E5%BE%B7
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+希瓦 | 60.36 | 41.38 | 1 | -2.62 | 0.29
+希瓦 | 60.36 | 41.38 | 2 | -0.58 | 0.5
+希瓦 | 60.36 | 41.38 | 3 | 7.82 | 0.63
+希瓦 | 60.36 | 41.38 | 4 | 15.35 | 0.54
+希瓦 | 60.36 | 41.38 | 5 | 23.89 | 0.31
+希瓦 | 60.36 | 41.38 | 6 | 29.41 | 0.13
+希瓦 | 60.36 | 41.38 | 7 | 31.39 | 0.02
+希瓦 | 60.36 | 41.38 | 8 | 28.79 | 0.02
+希瓦 | 60.36 | 41.38 | 9 | 21.72 | 0.03
+希瓦 | 60.36 | 41.38 | 10 | 12.8 | 0.14
+希瓦 | 60.36 | 41.38 | 11 | 4.2 | 0.29
+希瓦 | 60.36 | 41.38 | 12 | -1.95 | 0.33
+阿什哈巴德 | 58.38 | 37.96 | 1 | 2.83 | 0.52
+阿什哈巴德 | 58.38 | 37.96 | 2 | 4.15 | 1.04
+阿什哈巴德 | 58.38 | 37.96 | 3 | 9.53 | 1.22
+阿什哈巴德 | 58.38 | 37.96 | 4 | 14.83 | 1.08
+阿什哈巴德 | 58.38 | 37.96 | 5 | 21.46 | 0.57
+阿什哈巴德 | 58.38 | 37.96 | 6 | 26.37 | 0.16
+阿什哈巴德 | 58.38 | 37.96 | 7 | 28.58 | 0.16
+阿什哈巴德 | 58.38 | 37.96 | 8 | 26.77 | 0.07
+阿什哈巴德 | 58.38 | 37.96 | 9 | 21.82 | 0.1
+阿什哈巴德 | 58.38 | 37.96 | 10 | 15.39 | 0.31
+阿什哈巴德 | 58.38 | 37.96 | 11 | 8.17 | 0.72
+阿什哈巴德 | 58.38 | 37.96 | 12 | 3.89 | 0.51
+【結束 CL50】
+【CL51】中亞｜鹹海與裏海鄰近地點
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=46.8,43.65&longitude=61.67,51.17&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL51.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL51 中亞｜鹹海與裏海鄰近地點
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=61.67&latitude=46.8&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=51.17&latitude=43.65&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL51.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL51 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL51-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL51.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL51.csv
+共 24 筆。第一列核對 阿拉爾斯克 | 61.67 | 46.8 | 1 | -12.24 | 0.46
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL51.json
+畫圖 1 阿拉爾斯克｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL51&year=2001-2025&chart=climate&place=%E9%98%BF%E6%8B%89%E7%88%BE%E6%96%AF%E5%85%8B
+畫圖 2 阿克套｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL51&year=2001-2025&chart=climate&place=%E9%98%BF%E5%85%8B%E5%A5%97
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+阿拉爾斯克 | 61.67 | 46.8 | 1 | -12.24 | 0.46
+阿拉爾斯克 | 61.67 | 46.8 | 2 | -10.33 | 0.45
+阿拉爾斯克 | 61.67 | 46.8 | 3 | 0.83 | 0.61
+阿拉爾斯克 | 61.67 | 46.8 | 4 | 10.47 | 0.59
+阿拉爾斯克 | 61.67 | 46.8 | 5 | 19.63 | 0.41
+阿拉爾斯克 | 61.67 | 46.8 | 6 | 25.57 | 0.41
+阿拉爾斯克 | 61.67 | 46.8 | 7 | 27.8 | 0.28
+阿拉爾斯克 | 61.67 | 46.8 | 8 | 25.86 | 0.22
+阿拉爾斯克 | 61.67 | 46.8 | 9 | 17.99 | 0.17
+阿拉爾斯克 | 61.67 | 46.8 | 10 | 8.15 | 0.39
+阿拉爾斯克 | 61.67 | 46.8 | 11 | -1.18 | 0.5
+阿拉爾斯克 | 61.67 | 46.8 | 12 | -8.67 | 0.45
+阿克套 | 51.17 | 43.65 | 1 | 1.68 | 0.4
+阿克套 | 51.17 | 43.65 | 2 | 2.05 | 0.27
+阿克套 | 51.17 | 43.65 | 3 | 6.07 | 0.47
+阿克套 | 51.17 | 43.65 | 4 | 10.96 | 0.59
+阿克套 | 51.17 | 43.65 | 5 | 18.23 | 0.33
+阿克套 | 51.17 | 43.65 | 6 | 24.08 | 0.22
+阿克套 | 51.17 | 43.65 | 7 | 27.03 | 0.24
+阿克套 | 51.17 | 43.65 | 8 | 26.42 | 0.21
+阿克套 | 51.17 | 43.65 | 9 | 21.25 | 0.25
+阿克套 | 51.17 | 43.65 | 10 | 14.2 | 0.35
+阿克套 | 51.17 | 43.65 | 11 | 7.58 | 0.58
+阿克套 | 51.17 | 43.65 | 12 | 3.21 | 0.38
+【結束 CL51】
+【CL52】大洋洲｜新幾內亞南北
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=-9.44,-5.22&longitude=147.18,145.8&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL52.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL52 大洋洲｜新幾內亞南北
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=147.18&latitude=-9.44&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=145.8&latitude=-5.22&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL52.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL52 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL52-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL52.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL52.csv
+共 24 筆。第一列核對 莫士比港 | 147.18 | -9.44 | 1 | 28.12 | 7.45
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL52.json
+畫圖 1 莫士比港｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL52&year=2001-2025&chart=climate&place=%E8%8E%AB%E5%A3%AB%E6%AF%94%E6%B8%AF
+畫圖 2 馬當｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL52&year=2001-2025&chart=climate&place=%E9%A6%AC%E7%95%B6
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+莫士比港 | 147.18 | -9.44 | 1 | 28.12 | 7.45
+莫士比港 | 147.18 | -9.44 | 2 | 27.92 | 6.58
+莫士比港 | 147.18 | -9.44 | 3 | 27.83 | 9.47
+莫士比港 | 147.18 | -9.44 | 4 | 27.83 | 4.91
+莫士比港 | 147.18 | -9.44 | 5 | 27.37 | 2.9
+莫士比港 | 147.18 | -9.44 | 6 | 26.64 | 2.29
+莫士比港 | 147.18 | -9.44 | 7 | 25.94 | 0.81
+莫士比港 | 147.18 | -9.44 | 8 | 25.71 | 1.13
+莫士比港 | 147.18 | -9.44 | 9 | 26.16 | 1.16
+莫士比港 | 147.18 | -9.44 | 10 | 26.95 | 1.43
+莫士比港 | 147.18 | -9.44 | 11 | 27.67 | 2.31
+莫士比港 | 147.18 | -9.44 | 12 | 28.38 | 3.62
+馬當 | 145.8 | -5.22 | 1 | 25.48 | 6.73
+馬當 | 145.8 | -5.22 | 2 | 25.27 | 5.98
+馬當 | 145.8 | -5.22 | 3 | 25.19 | 7.14
+馬當 | 145.8 | -5.22 | 4 | 25.31 | 6.4
+馬當 | 145.8 | -5.22 | 5 | 25.41 | 5.64
+馬當 | 145.8 | -5.22 | 6 | 25.23 | 4.15
+馬當 | 145.8 | -5.22 | 7 | 25.03 | 3.04
+馬當 | 145.8 | -5.22 | 8 | 25.14 | 2.45
+馬當 | 145.8 | -5.22 | 9 | 25.39 | 3.75
+馬當 | 145.8 | -5.22 | 10 | 25.68 | 3.87
+馬當 | 145.8 | -5.22 | 11 | 25.66 | 5.61
+馬當 | 145.8 | -5.22 | 12 | 25.72 | 5.51
+【結束 CL52】
+【CL53】大洋洲｜美拉尼西亞
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=-17.73,-9.43&longitude=168.32,159.95&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL53.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL53 大洋洲｜美拉尼西亞
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=168.32&latitude=-17.73&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=159.95&latitude=-9.43&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL53.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL53 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL53-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL53.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL53.csv
+共 24 筆。第一列核對 維拉港 | 168.32 | -17.73 | 1 | 27.66 | 6.35
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL53.json
+畫圖 1 維拉港｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL53&year=2001-2025&chart=climate&place=%E7%B6%AD%E6%8B%89%E6%B8%AF
+畫圖 2 荷尼阿拉｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL53&year=2001-2025&chart=climate&place=%E8%8D%B7%E5%B0%BC%E9%98%BF%E6%8B%89
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+維拉港 | 168.32 | -17.73 | 1 | 27.66 | 6.35
+維拉港 | 168.32 | -17.73 | 2 | 28.08 | 6.14
+維拉港 | 168.32 | -17.73 | 3 | 27.92 | 7.47
+維拉港 | 168.32 | -17.73 | 4 | 27.41 | 6.79
+維拉港 | 168.32 | -17.73 | 5 | 26.32 | 3.55
+維拉港 | 168.32 | -17.73 | 6 | 25.48 | 3.25
+維拉港 | 168.32 | -17.73 | 7 | 24.5 | 2.22
+維拉港 | 168.32 | -17.73 | 8 | 24.28 | 1.96
+維拉港 | 168.32 | -17.73 | 9 | 24.71 | 1.95
+維拉港 | 168.32 | -17.73 | 10 | 25.37 | 3.04
+維拉港 | 168.32 | -17.73 | 11 | 26.13 | 3.66
+維拉港 | 168.32 | -17.73 | 12 | 27.09 | 4.48
+荷尼阿拉 | 159.95 | -9.43 | 1 | 26.68 | 8.48
+荷尼阿拉 | 159.95 | -9.43 | 2 | 26.44 | 10.8
+荷尼阿拉 | 159.95 | -9.43 | 3 | 26.43 | 8.94
+荷尼阿拉 | 159.95 | -9.43 | 4 | 26.45 | 7.32
+荷尼阿拉 | 159.95 | -9.43 | 5 | 26.4 | 6.9
+荷尼阿拉 | 159.95 | -9.43 | 6 | 26.07 | 4.78
+荷尼阿拉 | 159.95 | -9.43 | 7 | 25.68 | 4.36
+荷尼阿拉 | 159.95 | -9.43 | 8 | 25.69 | 3.67
+荷尼阿拉 | 159.95 | -9.43 | 9 | 26.15 | 3.58
+荷尼阿拉 | 159.95 | -9.43 | 10 | 26.32 | 5.16
+荷尼阿拉 | 159.95 | -9.43 | 11 | 26.63 | 5.55
+荷尼阿拉 | 159.95 | -9.43 | 12 | 26.84 | 7.14
+【結束 CL53】
+【CL54】大洋洲｜赤道太平洋
+來源查證 候選可讀，仍待比對｜Copernicus ERA5 / Open-Meteo · 產品不同，原始獨立性未證。已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+延伸核對 Copernicus ERA5 / Open-Meteo｜產品不同，原始獨立性未證
+https://archive-api.open-meteo.com/v1/archive?latitude=1.45,-8.52&longitude=172.98,179.2&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT&elevation=nan,nan
+已批次實讀各點 2023 年每日均溫、降水總量欄位 365 日。另列逐卡查詢。查詢格心與指定位置可有偏差。僅核取值，不能用一年取代 NASA POWER 多年平均，其他指標未核。
+https://hch-stack.github.io/GeoTeachAI/review/CL54.json
+完整固定表 24 筆
+圖上單位 climate 平均氣溫 °C、估計月雨量 mm
+CL54 大洋洲｜赤道太平洋
+2001–2025 年格網氣候統計｜攝氏度、毫米／日、度
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.98&latitude=1.45&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=179.2&latitude=-8.52&format=JSON
+估計月降水量用毫米／日乘當月天數，2001–2025 年二月平均 28.24 日。日平均量不能推算雨日機率。
+建議 依月份比較氣溫與降水的季節變化，分別讀取兩軸。 留意 格網日平均降水量須換算才是估計月量。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/CL54.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py CL54 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/CL54-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/CL54.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/CL54.csv
+共 24 筆。第一列核對 塔拉瓦 | 172.98 | 1.45 | 1 | 27.99 | 6.83
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/CL54.json
+畫圖 1 塔拉瓦｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL54&year=2001-2025&chart=climate&place=%E5%A1%94%E6%8B%89%E7%93%A6
+畫圖 2 富納富提｜2001–2025 年格網氣候圖 climate  https://hch-stack.github.io/GeoTeachAI/?id=CL54&year=2001-2025&chart=climate&place=%E5%AF%8C%E7%B4%8D%E5%AF%8C%E6%8F%90
+樣點 | 查詢經度 | 查詢緯度 | 月 | 二公尺均溫攝氏 | 平均每日降水毫米
+塔拉瓦 | 172.98 | 1.45 | 1 | 27.99 | 6.83
+塔拉瓦 | 172.98 | 1.45 | 2 | 27.85 | 5.54
+塔拉瓦 | 172.98 | 1.45 | 3 | 27.83 | 7.08
+塔拉瓦 | 172.98 | 1.45 | 4 | 27.92 | 5.69
+塔拉瓦 | 172.98 | 1.45 | 5 | 28.14 | 3.31
+塔拉瓦 | 172.98 | 1.45 | 6 | 28.23 | 4.52
+塔拉瓦 | 172.98 | 1.45 | 7 | 28.19 | 3.84
+塔拉瓦 | 172.98 | 1.45 | 8 | 28.17 | 3.44
+塔拉瓦 | 172.98 | 1.45 | 9 | 28.26 | 3.07
+塔拉瓦 | 172.98 | 1.45 | 10 | 28.12 | 3.05
+塔拉瓦 | 172.98 | 1.45 | 11 | 28.21 | 3.17
+塔拉瓦 | 172.98 | 1.45 | 12 | 28.07 | 6.72
+富納富提 | 179.2 | -8.52 | 1 | 28.53 | 10.49
+富納富提 | 179.2 | -8.52 | 2 | 28.34 | 11.21
+富納富提 | 179.2 | -8.52 | 3 | 28.21 | 7.65
+富納富提 | 179.2 | -8.52 | 4 | 28.41 | 5.49
+富納富提 | 179.2 | -8.52 | 5 | 28.57 | 5.32
+富納富提 | 179.2 | -8.52 | 6 | 28.61 | 5.49
+富納富提 | 179.2 | -8.52 | 7 | 28.41 | 5.52
+富納富提 | 179.2 | -8.52 | 8 | 28.25 | 5.4
+富納富提 | 179.2 | -8.52 | 9 | 28.4 | 4.55
+富納富提 | 179.2 | -8.52 | 10 | 28.38 | 5.94
+富納富提 | 179.2 | -8.52 | 11 | 28.5 | 7.18
+富納富提 | 179.2 | -8.52 | 12 | 28.48 | 9.16
+【結束 CL54】

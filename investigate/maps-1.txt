@@ -1,0 +1,419 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【CU23】誰在維護地圖
+來源查證 候選可讀，仍待比對｜Open Data Commons · 僅補充背景或方法。核對授權原文與再利用義務，無法驗證個別編輯者身分。
+延伸核對 Open Data Commons｜僅補充背景或方法
+https://opendatacommons.org/licenses/odbl/1-0/
+核對授權原文與再利用義務，無法驗證個別編輯者身分。
+https://hch-stack.github.io/GeoTeachAI/review/CU23.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.openstreetmap.org/about
+【結束 CU23】
+【G-GE5108】圖層中的八千公尺山峰分布
+來源查證 多站待判定｜另找有測繪年代的原圖。核對座標、比例尺、界線版本和授權。
+核查線索（未必獨立）
+https://github.com/nvkelso/natural-earth-vector/blob/master/README.md
+https://hch-stack.github.io/GeoTeachAI/review/G-GE5108.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+https://github.com/nvkelso/natural-earth-vector/blob/master/README.md
+【結束 G-GE5108】
+【G-HM5320】澳洲殖民行政區劃提案
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Australia 1838」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Australia 1838」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5320.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/australia_1838.jpg
+https://maps.lib.utexas.edu/maps/historical/history_austral_pacific.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5320】
+【G-HM5332】早期地圖中的假想南方大陸
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Terra Australis」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Terra Australis」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5332.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/wytfliets_south_1597.jpg
+https://maps.lib.utexas.edu/maps/historical/history_polar.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5332】
+【G3802】群眾地圖授權
+來源查證 候選可讀，仍待比對｜Open Data Commons · 僅補充背景或方法。核對授權原文與再利用義務，無法驗證個別編輯者身分。
+延伸核對 Open Data Commons｜僅補充背景或方法
+https://opendatacommons.org/licenses/odbl/1-0/
+核對授權原文與再利用義務，無法驗證個別編輯者身分。
+https://hch-stack.github.io/GeoTeachAI/review/G3802.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.openstreetmap.org/copyright
+【結束 G3802】
+【M-03】地圖投影與面積變形
+來源查證 多站待判定｜另找有測繪年代的原圖。核對座標、比例尺、界線版本和授權。
+核查線索（未必獨立）
+https://pubs.usgs.gov/pp/1395/report.pdf
+https://hch-stack.github.io/GeoTeachAI/review/M-03.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.usgs.gov/publications/map-projections-a-working-manual
+https://pubs.usgs.gov/pp/1395/report.pdf
+【結束 M-03】
+【M-11】主題地圖如何呈現國界
+來源查證 候選可讀，仍待比對｜geoBoundaries · 僅補充背景或方法。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。
+延伸核對 geoBoundaries｜僅補充背景或方法
+https://www.geoboundaries.org/
+核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。
+https://hch-stack.github.io/GeoTeachAI/review/M-11.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.un.org/geospatial/mapsgeo
+【結束 M-11】
+【M-12】衛星如何觀察地表
+來源查證 候選可讀，仍待比對｜Google／WRI Dynamic World · 僅補充背景或方法。利用 Sentinel-2 衍生分類圖輔助核對地表特徵與日期，不驗證 WMTS 參數。
+延伸核對 Google／WRI Dynamic World｜僅補充背景或方法
+https://dynamicworld.app/
+利用 Sentinel-2 衍生分類圖輔助核對地表特徵與日期，不驗證 WMTS 參數。
+https://hch-stack.github.io/GeoTeachAI/review/M-12.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-satellite-image/
+【結束 M-12】
+【M-13】校園田野調查與地圖標記
+來源查證 候選可讀，仍待比對｜Google／WRI Dynamic World · 僅補充背景或方法。用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。
+延伸核對 Google／WRI Dynamic World｜僅補充背景或方法
+https://dynamicworld.app/
+用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。
+https://hch-stack.github.io/GeoTeachAI/review/M-13.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.nlsc.gov.tw/
+【結束 M-13】
+【M-15】選擇地圖的分析方式
+來源查證 候選可讀，仍待比對｜Esri ArcGIS Pro · 僅補充背景或方法。比較分析原理及參數。只讀公開文件，不要求付費軟體。
+延伸核對 Esri ArcGIS Pro｜僅補充背景或方法
+https://pro.arcgis.com/en/pro-app/latest/tool-reference/main/arcgis-pro-tool-reference.htm
+比較分析原理及參數。只讀公開文件，不要求付費軟體。
+https://hch-stack.github.io/GeoTeachAI/review/M-15.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://docs.qgis.org/3.40/en/docs/training_manual/vector_analysis/basic_analysis.html
+【結束 M-15】
+【T3805】行政界線及國土利用現況 WMTS 目錄
+來源查證 候選可讀，仍待比對｜Google／WRI Dynamic World · 僅補充背景或方法。用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。
+延伸核對 Google／WRI Dynamic World｜僅補充背景或方法
+https://dynamicworld.app/
+用同季地表分類辨識建成區、道路周圍地物，無法驗證行政邊界、通勤範圍或建物用途。
+https://hch-stack.github.io/GeoTeachAI/review/T3805.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.nlsc.gov.tw/S_Maps/wmts?SERVICE=WMTS&REQUEST=GetCapabilities
+【結束 T3805】
+【V3901】全球小比例尺行政及自然向量
+來源查證 多站待判定｜另找有測繪年代的原圖。核對座標、比例尺、界線版本和授權。
+核查線索（未必獨立）
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_lakes.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip
+https://www.naturalearthdata.com/about/terms-of-use/
+https://hch-stack.github.io/GeoTeachAI/review/V3901.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_lakes.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_rivers_lake_centerlines.zip
+https://www.naturalearthdata.com/about/terms-of-use/
+【結束 V3901】
+【EXT039】日本｜地形與歷史航照圖磚
+來源查證 候選可讀，仍待比對｜日本國立國會圖書館 · 尚未定位對應資料。以舊圖核對地名年代，館藏影像不保證提供圖磚。
+延伸核對 日本國立國會圖書館｜尚未定位對應資料
+https://dl.ndl.go.jp/
+以舊圖核對地名年代，館藏影像不保證提供圖磚。
+https://hch-stack.github.io/GeoTeachAI/review/EXT039.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.gsi.go.jp/development/ichiran.html
+【結束 EXT039】
+【EXT061】肯亞｜次國家行政區界線
+來源查證 候選可讀，仍待比對｜geoBoundaries · 可能共用資料，待追溯。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。
+延伸核對 geoBoundaries｜可能共用資料，待追溯
+https://www.geoboundaries.org/
+核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。
+https://hch-stack.github.io/GeoTeachAI/review/EXT061.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.humdata.org/api/3/action/package_show?id=cod-ab-ken
+【結束 EXT061】
+【EXT114】阿根廷｜省級行政區中心點
+來源查證 候選可讀，仍待比對｜geoBoundaries · 可能共用資料，待追溯。核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。
+延伸核對 geoBoundaries｜可能共用資料，待追溯
+https://www.geoboundaries.org/
+核對同級行政區與版本，幾何中心不等於首府，不作主權裁決。
+https://hch-stack.github.io/GeoTeachAI/review/EXT114.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://apis.datos.gob.ar/georef/api/provincias
+【結束 EXT114】
+【EXT144】美國｜USGS地形底圖服務
+來源查證 候選可讀，仍待比對｜美國人口普查局 TIGER · 可能共用資料，待追溯。核對行政線、道路與地名位置，非高程來源。
+延伸核對 美國人口普查局 TIGER｜可能共用資料，待追溯
+https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html
+核對行政線、道路與地名位置，非高程來源。
+https://hch-stack.github.io/GeoTeachAI/review/EXT144.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer?f=pjson
+【結束 EXT144】
+【EXT145】全球｜衛星底圖WMTS服務
+來源查證 候選可讀，仍待比對｜NASA Earthdata GIBS · 可能共用資料，待追溯。比較全球影像 WMTS 圖層、日期與坐標系，不能假設原始衛星或解析度相同。
+延伸核對 NASA Earthdata GIBS｜可能共用資料，待追溯
+https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml
+比較全球影像 WMTS 圖層、日期與坐標系，不能假設原始衛星或解析度相同。
+https://hch-stack.github.io/GeoTeachAI/review/EXT145.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://tiles.maps.eox.at/wmts/1.0.0/WMTSCapabilities.xml
+【結束 EXT145】
+【EXT147】全球｜地球觀測WMTS圖磚
+來源查證 候選可讀，仍待比對｜Google／WRI Dynamic World · 僅補充背景或方法。利用 Sentinel-2 衍生分類圖輔助核對地表特徵與日期，不驗證 WMTS 參數。
+延伸核對 Google／WRI Dynamic World｜僅補充背景或方法
+https://dynamicworld.app/
+利用 Sentinel-2 衍生分類圖輔助核對地表特徵與日期，不驗證 WMTS 參數。
+https://hch-stack.github.io/GeoTeachAI/review/EXT147.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://gibs.earthdata.nasa.gov/wmts/epsg4326/best/1.0.0/WMTSCapabilities.xml
+【結束 EXT147】
+【G-A03】全球城市位置
+來源查證 候選可讀，仍待比對｜GeoNames · 可能共用資料，待追溯。已讀 GeoNames 地名下載目錄。以地名、要素類別及地區配對座標，避免同名誤配；須追查共用地名上游。
+延伸核對 GeoNames｜可能共用資料，待追溯
+https://download.geonames.org/export/dump/
+已讀 GeoNames 地名下載目錄。以地名、要素類別及地區配對座標，避免同名誤配；須追查共用地名上游。
+https://hch-stack.github.io/GeoTeachAI/review/G-A03.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_populated_places.zip
+【結束 G-A03】
+【G-A04】世界國界與代碼
+來源查證 候選可讀，仍待比對｜聯合國統計司 · 僅補充背景或方法。已讀聯合國 M49 統計區域及國碼表。可核名稱及代碼，無法核對國界線或主權歸屬。
+延伸核對 聯合國統計司｜僅補充背景或方法
+https://unstats.un.org/unsd/methodology/m49/
+已讀聯合國 M49 統計區域及國碼表。可核名稱及代碼，無法核對國界線或主權歸屬。
+https://hch-stack.github.io/GeoTeachAI/review/G-A04.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip
+【結束 G-A04】
+【G-A06】海岸線與離島
+來源查證 候選可讀，仍待比對｜GSHHG · 產品不同，原始獨立性未證。已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+延伸核對 GSHHG｜產品不同，原始獨立性未證
+https://www.soest.hawaii.edu/pwessel/gshhg/
+已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+https://hch-stack.github.io/GeoTeachAI/review/G-A06.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_coastline.zip
+【結束 G-A06】
+【G-A07】地球經緯網
+來源查證 候選可讀，仍待比對｜PROJ · 僅補充背景或方法。已讀 PROJ 等距圓柱投影定義，以相同基準重建經緯網。此為方法核對，非第二個觀測資料集。
+延伸核對 PROJ｜僅補充背景或方法
+https://proj.org/en/stable/operations/projections/eqc.html
+已讀 PROJ 等距圓柱投影定義，以相同基準重建經緯網。此為方法核對，非第二個觀測資料集。
+https://hch-stack.github.io/GeoTeachAI/review/G-A07.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip
+【結束 G-A07】
+【G-CT5201】斜角相接算同一片街區嗎？
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5201.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5201】
+【G-CT5202】粗格網如何改寫建成區比例
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5202.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5202】
+【G-CT5203】兩版建成區的淨差與雙向差異
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5203.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v100/2020/map/ESA_WorldCover_10m_2020_v100_N24E120_Map.tif
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5203】
+【G-CT5205】海岸樣區的水面分母
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5205.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5205】
+【G-CT5206】樹木覆蓋的內部與邊緣
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5206.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5206】
+【G-CT5208】丘陵地景的覆蓋多樣性
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5208.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5208】
+【G-CT5209】建成格離永久水體多近
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5209.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5209】
+【G-HM5301】1598年世界圖的海陸輪廓
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Wytfliet world 1598」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Wytfliet world 1598」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5301.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/wytfliets_world_1598.jpg
+https://maps.lib.utexas.edu/maps/historical/history_world.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5301】
+【G-HM5302】麥卡托投影下的高緯度陸地
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「world 1820 Mercator」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「world 1820 Mercator」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5302.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/world_cyclopedia_1820.jpg
+https://maps.lib.utexas.edu/maps/historical/history_world.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5302】
+【G-HM5303】跨洋航行的路線與轉折
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「exploration routes」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「exploration routes」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5303.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/shepherd_1911/shepherd-c-107-110.jpg
+https://maps.lib.utexas.edu/maps/historical/history_world.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5303】
+【G-HM5304】帝國版圖與世界商路
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「trade routes 1910」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「trade routes 1910」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5304.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/ward_1912/world_1910.jpg
+https://maps.lib.utexas.edu/maps/historical/history_world.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5304】
+【G-HM5308】剛果河下游的河道走向
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Congo River 1883」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Congo River 1883」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5308.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/txu-oclc-192049240-zaire_1-1883.jpg
+https://maps.lib.utexas.edu/maps/historical/history_africa.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5308】
+【G-HM5309】紅海西岸港灣與海域
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Red Sea 1860」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Red Sea 1860」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5309.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/red_sea_1860.jpg
+https://maps.lib.utexas.edu/maps/historical/history_africa.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5309】
+【G-HM5311】哈瓦那港口與城牆
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Havana 1858」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Havana 1858」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5311.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/havana_harbour_city_1858.jpg
+https://maps.lib.utexas.edu/maps/historical/history_americas.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5311】
+【G-HM5312】墨西哥城街廓與測繪年代
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Mexico City Garcia Conde」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Mexico City Garcia Conde」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5312.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/garcia_conde-mexico-1811.jpg
+https://maps.lib.utexas.edu/maps/historical/history_americas.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5312】
+【G-HM5314】汽車時代的公路導引
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Vancouver Mission road」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Vancouver Mission road」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5314.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/vancouver_mission_1917.jpg
+https://maps.lib.utexas.edu/maps/historical/history_americas.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5314】
+【G-HM5315】中世紀亞洲商業節點
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Asia medieval trade」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Asia medieval trade」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5315.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/shepherd/asia_mediaeval_commerce.jpg
+https://maps.lib.utexas.edu/maps/historical/history_asia.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5315】
+【G-HM5317】長崎出島的荷蘭商館
+來源查證 候選可讀，仍待比對｜日本國立國會圖書館 · 尚未定位對應資料。已讀日本國會圖書館出島圖像展頁。以長崎出島位置、海岸線與商館圖像對照。須逐張核對畫作年代與視角，非現地測繪。
+延伸核對 日本國立國會圖書館｜尚未定位對應資料
+https://www.ndl.go.jp/en/landmarks/sights/dejima
+已讀日本國會圖書館出島圖像展頁。以長崎出島位置、海岸線與商館圖像對照。須逐張核對畫作年代與視角，非現地測繪。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5317.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/titsingh_dutch.jpg
+https://maps.lib.utexas.edu/maps/historical/history_asia.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5317】
+【G-HM5319】東亞港口總覽與江戶灣詳圖
+來源查證 候選可讀，仍待比對｜日本國立國會圖書館 · 尚未定位對應資料。已讀品川宿、東海道與江戶關係的圖像展頁，只能補江戶灣西岸局部脈絡，不能用以校正整張港灣圖。
+延伸核對 日本國立國會圖書館｜尚未定位對應資料
+https://www.ndl.go.jp/en/landmarks/sights/shinagawa
+已讀品川宿、東海道與江戶關係的圖像展頁，只能補江戶灣西岸局部脈絡，不能用以校正整張港灣圖。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5319.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/jedo_bay_1858.jpg
+https://maps.lib.utexas.edu/maps/historical/history_asia.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5319】
+【G-HM5321】奧特里烏斯筆下的太平洋
+來源查證 候選可讀，仍待比對｜David-Rumsey · 尚未定位對應資料。已讀典藏入口，以「Ortelius Pacifici」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 David-Rumsey｜尚未定位對應資料
+https://www.davidrumsey.com/
+已讀典藏入口，以「Ortelius Pacifici」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5321.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/ortelius-pacifici-1589.jpg
+https://maps.lib.utexas.edu/maps/historical/history_austral_pacific.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5321】

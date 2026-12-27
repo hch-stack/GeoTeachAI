@@ -1,0 +1,369 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-G5028】軍事支出占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"MS.MIL.XPND.GD.ZS": "SIPRI Military Expenditure Database, Stockholm International Peace Research Institute (SIPRI), uri: https://www.sipri.org/databases"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/MS.MIL.XPND.GD.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-G5028.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/MS.MIL.XPND.GD.ZS
+https://api.worldbank.org/v2/country/all/indicator/MS.MIL.XPND.GD.ZS?date=2022&format=json&per_page=400
+【結束 G-G5028】
+【G-NT12】就業者的服務業占比
+來源查證 已辨認提供機關｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/125849
+https://hch-stack.github.io/GeoTeachAI/review/G-NT12.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/125849
+https://data.ntpc.gov.tw/api/datasets/c839a9a7-3a90-48a5-8a55-467399e1fb11/csv/file
+【結束 G-NT12】
+【G-NT13】服務業就業結構的短期變動
+來源查證 已辨認提供機關｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/125849
+https://hch-stack.github.io/GeoTeachAI/review/G-NT13.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/125849
+https://data.ntpc.gov.tw/api/datasets/c839a9a7-3a90-48a5-8a55-467399e1fb11/csv/file
+【結束 G-NT13】
+【G-SI5214】脆弱就業占比（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.EMP.VULN.ZS": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: estimates based on external database;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.EMP.VULN.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5214.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.EMP.VULN.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.EMP.VULN.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5214】
+【G-SI5215】自僱就業占比（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.EMP.SELF.ZS": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.EMP.SELF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5215.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.EMP.SELF.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.EMP.SELF.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5215】
+【G-SI5216】受薪就業占比（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.EMP.WORK.ZS": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.EMP.WORK.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5216.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.EMP.WORK.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.EMP.WORK.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5216】
+【G-SI5217】未就學、就業或受訓青年占比（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.UEM.NEET.ZS": "Labour Force Statistics database (LFS), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: September 28, 2026"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.UEM.NEET.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5217.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.UEM.NEET.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.UEM.NEET.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5217】
+【G-W1101】人均國民所得，世界銀行 Atlas 法，當年美元
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GNP.PCAP.CD": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GNP.PCAP.CD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1101.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/NY.GNP.PCAP.CD?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/NY.GNP.PCAP.CD
+【結束 G-W1101】
+【G-W1304】製造業附加價值占 GDP（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1304.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+【結束 G-W1304】
+【G-W1501】商品與服務進出口合計占 GDP（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.TRD.GNFS.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1501.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS
+【結束 G-W1501】
+【G-W1502】高科技產品占製造品出口（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.TECH.MF.ZS": "Comtrade database, United Nations (UN), uri: comtrade.un.org, publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB), uri: https://wits.worldbank.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.TECH.MF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1502.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.TECH.MF.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.TECH.MF.ZS
+【結束 G-W1502】
+【G-W1503】燃料占商品出口（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.FUEL.ZS.UN": "Staff estimates, World Bank (WB);\nComtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS), World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.FUEL.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1503.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.FUEL.ZS.UN?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.FUEL.ZS.UN
+【結束 G-W1503】
+【G-W1504】食品占商品進口（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.FOOD.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.FOOD.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1504.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.FOOD.ZS.UN?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TM.VAL.FOOD.ZS.UN
+【結束 G-W1504】
+【G-W1505】礦石與金屬占商品出口（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.MMTL.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.MMTL.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1505.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MMTL.ZS.UN?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN
+【結束 G-W1505】
+【G-WB5100】肥料消耗量相對生產量（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.CON.FERT.PT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.CON.FERT.PT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5100.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.CON.FERT.PT.ZS
+https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.PT.ZS?date=2022&format=json&per_page=400
+【結束 G-WB5100】
+【G-WD5300】政府最終消費占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.CON.GOVT.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.CON.GOVT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5300.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.CON.GOVT.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.CON.GOVT.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5300】
+【G-WD5301】家戶及服務家戶的非營利機構最終消費占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.CON.PRVT.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.CON.PRVT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5301.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.CON.PRVT.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.CON.PRVT.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5301】
+【G-WD5302】最終消費合計占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.CON.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.CON.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5302.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.CON.TOTL.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.CON.TOTL.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5302】
+【G-WD5303】商品及服務出口占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5303.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5303】
+【G-WD5304】商品及服務進口占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.IMP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.IMP.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5304.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.IMP.GNFS.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.IMP.GNFS.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5304】
+【G-WD5305】商品及服務淨出口占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.RSB.GNFS.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.RSB.GNFS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5305.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.RSB.GNFS.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.RSB.GNFS.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5305】
+【G-WD5306】固定資本形成毛額占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.GDI.FTOT.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.GDI.FTOT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5306.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.GDI.FTOT.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.GDI.FTOT.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5306】
+【G-WD5307】資本形成毛額占GDP比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.GDI.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.GDI.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5307.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NE.GDI.TOTL.ZS
+https://api.worldbank.org/v2/country/all/indicator/NE.GDI.TOTL.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5307】
+【G-WD5309】工業每位就業者附加價值（2015年不變美元）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.EMPL.KD": "World Development Indicators database, World Bank (WB);\nILOSTAT database, International Labour Organization (ILO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.EMPL.KD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5309.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.IND.EMPL.KD
+https://api.worldbank.org/v2/country/all/indicator/NV.IND.EMPL.KD?date=2022&format=json&per_page=400
+【結束 G-WD5309】
+【G-WD5310】服務業每位就業者附加價值（2015年不變美元）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.SRV.EMPL.KD": "World Development Indicators database, World Bank (WB);\nILOSTAT database, International Labour Organization (ILO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.SRV.EMPL.KD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5310.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.SRV.EMPL.KD
+https://api.worldbank.org/v2/country/all/indicator/NV.SRV.EMPL.KD?date=2022&format=json&per_page=400
+【結束 G-WD5310】
+【G-WD5311】製造業附加價值年增率（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.MANF.KD.ZG": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.KD.ZG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5311.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.IND.MANF.KD.ZG
+https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.KD.ZG?date=2022&format=json&per_page=400
+【結束 G-WD5311】
+【G-WD5312】化學工業占製造業附加價值比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.MNF.CHEM.ZS.UN": "International Yearbook of Industrial Statistics, UN Industrial Development Organization (UNIDO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.MNF.CHEM.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5312.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.MNF.CHEM.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/NV.MNF.CHEM.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-WD5312】
+【G-WD5313】食品飲料及菸草業占製造業附加價值比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.MNF.FBTO.ZS.UN": "International Yearbook of Industrial Statistics, UN Industrial Development Organization (UNIDO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.MNF.FBTO.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5313.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.MNF.FBTO.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/NV.MNF.FBTO.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-WD5313】
+【G-WD5314】紡織成衣業占製造業附加價值比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.MNF.TXTL.ZS.UN": "International Yearbook of Industrial Statistics, UN Industrial Development Organization (UNIDO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.MNF.TXTL.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5314.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.MNF.TXTL.ZS.UN
+https://api.worldbank.org/v2/country/all/indicator/NV.MNF.TXTL.ZS.UN?date=2022&format=json&per_page=400
+【結束 G-WD5314】
+【G-WD5327】無酬家屬工作者占就業者比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.FAM.WORK.ZS": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.FAM.WORK.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5327.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.FAM.WORK.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.FAM.WORK.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5327】
+【G-WD5328】每位就業者的GDP（2021年不變購買力平價國際元）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.GDP.PCAP.EM.KD": "Staff estimates, World Bank (WB), note: Estimates are based on employment, population, GDP, and PPP data obtained from International Labour Organization, United Nations Population Division, Eurostat, OECD, and World Bank., type: estimates based on external database;\nInternational Labour Organization (ILO);\nUnited Nations (UN), publisher: UN Population Division;\nEurostat (ESTAT);\nOrganisation for Economic Co-operation and Development (OECD);\nWorld Development Indicators database, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.GDP.PCAP.EM.KD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5328.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.GDP.PCAP.EM.KD
+https://api.worldbank.org/v2/country/all/indicator/SL.GDP.PCAP.EM.KD?date=2022&format=json&per_page=400
+【結束 G-WD5328】
+【G-WD5336】運輸服務占商業服務進口比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.TRAN.ZS.WT": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.TRAN.ZS.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5336.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.TRAN.ZS.WT
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.TRAN.ZS.WT?date=2022&format=json&per_page=400
+【結束 G-WD5336】
+【G-WD5337】旅行服務占商業服務進口比例（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.TRVL.ZS.WT": "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.TRVL.ZS.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5337.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.TRVL.ZS.WT
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.TRVL.ZS.WT?date=2022&format=json&per_page=400
+【結束 G-WD5337】
+【G-WD5339】銷往高所得經濟體的商品出口占比（%）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.MRCH.HI.ZS": "Staff estimates, World Bank (WB);\nDirection of Trade database, International Monetary Fund (IMF)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.MRCH.HI.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5339.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TX.VAL.MRCH.HI.ZS
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.HI.ZS?date=2022&format=json&per_page=400
+【結束 G-WD5339】
+【G-WD5341】商品出口額（當年美元）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TX.VAL.MRCH.CD.WT": "World Trade Organization (WTO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TX.VAL.MRCH.CD.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5341.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TX.VAL.MRCH.CD.WT
+https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MRCH.CD.WT?date=2022&format=json&per_page=400
+【結束 G-WD5341】
+【G-WD5342】商品進口額（當年美元）
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"TM.VAL.MRCH.CD.WT": "World Trade Organization (WTO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/TM.VAL.MRCH.CD.WT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WD5342.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/TM.VAL.MRCH.CD.WT
+https://api.worldbank.org/v2/country/all/indicator/TM.VAL.MRCH.CD.WT?date=2022&format=json&per_page=400
+【結束 G-WD5342】
+【G-Y009】食物生產指數
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.PRD.FOOD.XD": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.PRD.FOOD.XD?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y009.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.PRD.FOOD.XD
+https://api.worldbank.org/v2/country/all/indicator/AG.PRD.FOOD.XD?date=2022&format=json&per_page=400
+【結束 G-Y009】

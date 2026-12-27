@@ -1,0 +1,422 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG97】大洋洲｜農業與服務
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG97.json
+完整固定表 45 筆
+圖上單位 line 農林漁業附加價值占 GDP（%）
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG97 大洋洲｜農業與服務
+巴布亞紐幾內亞、斐濟、薩摩亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG97.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG97 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG97-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG97.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG97.csv
+共 45 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 19.6083870979546 | 44.1440002030136
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG97.json
+畫圖 1 斐濟｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=FJI&metric=NV.AGR.TOTL.ZS
+畫圖 2 斐濟｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=FJI&metric=NV.SRV.TOTL.ZS
+畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=FJI
+畫圖 4 巴布亞紐幾內亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=PNG&metric=NV.AGR.TOTL.ZS
+畫圖 5 巴布亞紐幾內亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=PNG&metric=NV.SRV.TOTL.ZS
+畫圖 6 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=PNG
+畫圖 7 薩摩亞｜農林漁業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=WSM&metric=NV.AGR.TOTL.ZS
+畫圖 8 薩摩亞｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=WSM&metric=NV.SRV.TOTL.ZS
+畫圖 9 薩摩亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=WSM
+經濟體 | 代碼 | 年份 | 農林漁業附加價值占 GDP（%） | 服務業附加價值占 GDP（%）
+巴布亞紐幾內亞 | PNG | 2010 | 19.6083870979546 | 44.1440002030136
+巴布亞紐幾內亞 | PNG | 2011 | 19.1997113715188 | 47.0232947143647
+巴布亞紐幾內亞 | PNG | 2012 | 19.2739507668723 | 49.6021773873939
+巴布亞紐幾內亞 | PNG | 2013 | 19.2600193533343 | 50.4989633986372
+巴布亞紐幾內亞 | PNG | 2014 | 17.6919442750767 | 44.4755050929294
+巴布亞紐幾內亞 | PNG | 2015 | 17.4570148144855 | 43.2812207145237
+巴布亞紐幾內亞 | PNG | 2016 | 17.8663092779446 | 43.4305809537829
+巴布亞紐幾內亞 | PNG | 2017 | 17.649568905745 | 41.5021183585627
+巴布亞紐幾內亞 | PNG | 2018 | 16.9738355202322 | 41.6473438003943
+巴布亞紐幾內亞 | PNG | 2019 | 16.9764457469667 | 41.8361672652699
+巴布亞紐幾內亞 | PNG | 2020 | 18.7553254780877 | 44.0310760674396
+巴布亞紐幾內亞 | PNG | 2021 | 18.9927879202426 | 42.6087360883136
+巴布亞紐幾內亞 | PNG | 2022 | 16.9085919325011 | 38.9579007220385
+巴布亞紐幾內亞 | PNG | 2023 | 16.9595908086069 | 42.0273807046412
+巴布亞紐幾內亞 | PNG | 2024 | 17.0217320294142 | 41.9638883311025
+斐濟 | FJI | 2010 | 9.38189737562413 | 57.4879987562657
+斐濟 | FJI | 2011 | 9.21771557173261 | 58.1562651146195
+斐濟 | FJI | 2012 | 9.67577870713452 | 57.995596402467
+斐濟 | FJI | 2013 | 10.1131069949223 | 56.8721322624871
+斐濟 | FJI | 2014 | 8.0985227018506 | 55.5436806354039
+斐濟 | FJI | 2015 | 7.8716240846939 | 55.437236334029
+斐濟 | FJI | 2016 | 10.6643336396929 | 54.535348585053
+斐濟 | FJI | 2017 | 10.5318273601847 | 54.4863657605154
+斐濟 | FJI | 2018 | 10.9065639753696 | 53.9248445799443
+斐濟 | FJI | 2019 | 12.4003469440589 | 55.445061903903
+斐濟 | FJI | 2020 | 15.6908685991532 | 54.1452879555266
+斐濟 | FJI | 2021 | 17.2534360047731 | 53.5007826780889
+斐濟 | FJI | 2022 | 14.1933493908723 | 55.014598638624
+斐濟 | FJI | 2023 | 12.8435874113725 | 56.3863712943481
+斐濟 | FJI | 2024 | 12.7879803754509 | 54.9553387234938
+薩摩亞 | WSM | 2010 | 10.1420948693988 | 68.0848831828917
+薩摩亞 | WSM | 2011 | 8.74914768052862 | 70.5098110253002
+薩摩亞 | WSM | 2012 | 8.99062542491428 | 68.8172629289593
+薩摩亞 | WSM | 2013 | 9.36698695177158 | 68.2075602851152
+薩摩亞 | WSM | 2014 | 8.97743064055918 | 67.3450833690281
+薩摩亞 | WSM | 2015 | 8.32395364948745 | 69.3591744269817
+薩摩亞 | WSM | 2016 | 8.64439767739187 | 67.6444407007429
+薩摩亞 | WSM | 2017 | 9.90757564175906 | 67.0490950221707
+薩摩亞 | WSM | 2018 | 9.14766033843446 | 69.5741752697084
+薩摩亞 | WSM | 2019 | 9.10454875149409 | 68.9795416806271
+薩摩亞 | WSM | 2020 | 9.53642989262121 | 69.4440522057518
+薩摩亞 | WSM | 2021 | 9.67170140141047 | 70.0672339660755
+薩摩亞 | WSM | 2022 | 9.35673735856576 | 72.2158309531651
+薩摩亞 | WSM | 2023 | 9.85408517045162 | 70.7373740209545
+薩摩亞 | WSM | 2024 | 9.79503060602777 | 69.3629975714968
+【結束 RG97】
+【W3705】核能發電占比%
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.NUCL.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.NUCL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3705.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EG.ELC.NUCL.ZS?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/EG.ELC.NUCL.ZS?format=json
+【結束 W3705】
+【ZW04】全球經濟體｜可耕地占陸地面積
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/ZW04.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2000&format=json&per_page=400
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2020&format=json&per_page=400
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://api.worldbank.org/v2/country?per_page=400&format=json
+https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+【結束 ZW04】
+【ZW06】全球經濟體｜農林漁業附加價值占GDP
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/ZW06.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?date=2000&format=json&per_page=400
+https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?date=2020&format=json&per_page=400
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://api.worldbank.org/v2/country?per_page=400&format=json
+https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+【結束 ZW06】
+【EXT101】大不列顛｜各區電力碳強度預報
+來源查證 候選可讀，仍待比對｜Ember · 可能共用資料，待追溯。核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。
+延伸核對 Ember｜可能共用資料，待追溯
+https://ember-energy.org/data/
+核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。
+https://hch-stack.github.io/GeoTeachAI/review/EXT101.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.carbonintensity.org.uk/regional
+【結束 EXT101】
+【EXT102】德國｜公共電力供應結構
+來源查證 候選可讀，仍待比對｜Ember · 可能共用資料，待追溯。核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。
+延伸核對 Ember｜可能共用資料，待追溯
+https://ember-energy.org/data/
+核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。
+https://hch-stack.github.io/GeoTeachAI/review/EXT102.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.energy-charts.info/public_power?country=de&start=2024-01-01&end=2024-01-02
+【結束 EXT102】
+【EXT103】美國｜發電燃料與能源統計
+來源查證 候選可讀，仍待比對｜Ember · 可能共用資料，待追溯。核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。
+延伸核對 Ember｜可能共用資料，待追溯
+https://ember-energy.org/data/
+核對各國發電來源與實績碳強度。不可替代區域預報或即時調度。
+https://hch-stack.github.io/GeoTeachAI/review/EXT103.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.eia.gov/opendata/
+【結束 EXT103】
+【EXT127】烏茲別克｜農業及地區統計
+來源查證 候選可讀，仍待比對｜FAOSTAT · 可能同源。按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。
+延伸核對 FAOSTAT｜可能同源
+https://bulks-faostat.fao.org/production/datasets_E.json
+按作物、加工用途與畜種核對全國量；細區資料可能缺，國家統計可能同源。
+https://hch-stack.github.io/GeoTeachAI/review/EXT127.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://stat.uz/en/
+【結束 EXT127】
+【C83】南美洲南部｜穀物單位面積產量
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C83.json
+完整固定表 3 筆
+圖上單位 bar 公斤／公頃
+C83 南美洲南部｜穀物單位面積產量
+2024 年｜阿根廷、智利、烏拉圭｜公斤／公頃
+只比較所列三地，不代表整個區域。穀物合計，不能代替稻米單產，極值須核對分母與原供稿
+The World Bank: World Development Indicators: AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C83.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C83 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C83-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C83.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C83.csv
+共 3 筆。第一列核對 阿根廷 | ARG | 2024 | 4854.2 | 公斤／公頃
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C83.json
+畫圖 1 南美洲南部｜穀物單位面積產量 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C83&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+阿根廷 | ARG | 2024 | 4854.2 | 公斤／公頃
+智利 | CHL | 2024 | 6606.1 | 公斤／公頃
+烏拉圭 | URY | 2024 | 5057.7 | 公斤／公頃
+【結束 C83】
+【C85】肥料施用強度
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.CON.FERT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.CON.FERT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C85.json
+完整固定表 199 筆
+圖上單位 map 公斤／公頃可耕地
+圖上單位 bar 公斤／公頃可耕地
+C85 肥料施用強度
+2020 年，199 個經濟體｜公斤／公頃可耕地
+經濟體包含地區，不能當成主權國家清單。未列者不補零。分母是可耕地，非總土地，極值須核對分母與原供稿
+The World Bank: World Development Indicators: AG.CON.FERT.ZS Fertilizer consumption (kilograms per hectare of arable land) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.ZS?format=json&per_page=20000&date=2010:2024
+建議 比較比例或密度，跨圖比較要使用相同級距，未配對留灰。 留意 比率須核對分母，分位數同色不保證跨圖數值相同。
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C85.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C85 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
+Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C85-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C85.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C85.csv
+共 199 筆。第一列核對 荷屬阿魯巴 | ABW | 2020 | 12.5
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C85.json
+配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
+畫圖 1 肥料施用強度（公斤／公頃可耕地） · 2020 map world https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=map&method=quantile
+畫圖 2 肥料施用強度（公斤／公頃可耕地） · 2020 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=bar&top=5
+畫圖 3 肥料施用強度（公斤／公頃可耕地） · 2020 · 有值前10名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=bar&top=10
+經濟體 | 代碼 | 年份 | 數值
+荷屬阿魯巴 | ABW | 2020 | 12.5
+阿富汗 | AFG | 2020 | 8.71426746710947
+安哥拉 | AGO | 2020 | 9.22491895107463
+阿爾巴尼亞 | ALB | 2020 | 101.425950633756
+阿拉伯聯合大公國 | ARE | 2020 | 2076.48979591837
+阿根廷 | ARG | 2020 | 51.2722949501842
+亞美尼亞 | ARM | 2020 | 64.8378378378378
+美屬薩摩亞 | ASM | 2020 | 14.3682170542636
+安地卡及巴布達 | ATG | 2020 | 8.25
+澳洲 | AUS | 2020 | 103.383468215638
+奧地利 | AUT | 2020 | 137.969770517311
+亞塞拜然 | AZE | 2020 | 73.3085448351965
+蒲隆地 | BDI | 2020 | 19.4867256637168
+比利時 | BEL | 2020 | 257.642535362848
+貝南 | BEN | 2020 | 32.9968964577417
+布吉納法索 | BFA | 2020 | 13.4652084125224
+孟加拉 | BGD | 2020 | 322.48692146144
+保加利亞 | BGR | 2020 | 136.302978235968
+巴林 | BHR | 2020 | 1394.7619047619
+巴哈馬 | BHS | 2020 | 102.125
+波士尼亞與赫塞哥維納 | BIH | 2020 | 82.4551724137931
+白俄羅斯 | BLR | 2020 | 180.728268551237
+貝里斯 | BLZ | 2020 | 402.602040816327
+百慕達 | BMU | 2020 | 176.666666666667
+玻利維亞 | BOL | 2020 | 9.26711922368967
+巴西 | BRA | 2020 | 365.713108277967
+巴貝多 | BRB | 2020 | 50.4285714285714
+汶萊 | BRN | 2020 | 177.25
+不丹 | BTN | 2020 | 18.6073298429319
+波札那 | BWA | 2020 | 66.1884615384615
+中非共和國 | CAF | 2020 | 0.237777777777778
+加拿大 | CAN | 2020 | 129.488688374526
+瑞士 | CHE | 2020 | 175.12689403176
+智利 | CHL | 2020 | 291.550658229689
+中國 | CHN | 2020 | 414.590583918268
+象牙海岸 | CIV | 2020 | 36.4438085980728
+喀麥隆 | CMR | 2020 | 16.1717741935484
+剛果（金夏沙） | COD | 2020 | 1.91725766577869
+剛果（布拉薩） | COG | 2020 | 9.95454545454546
+哥倫比亞 | COL | 2020 | 524.541999547865
+葛摩 | COM | 2020 | 7.40343347639485
+維德角 | CPV | 2020 | 3.74154355929863
+哥斯大黎加 | CRI | 2020 | 960.382544721761
+古巴 | CUB | 2020 | 25.5734717733618
+開曼群島 | CYM | 2020 | 181.95
+賽普勒斯 | CYP | 2020 | 167.536476716241
+捷克 | CZE | 2020 | 144.216501875488
+德國 | DEU | 2020 | 163.242026748971
+吉布地 | DJI | 2020 | 32.5657894736842
+多米尼克 | DMA | 2020 | 78.3636363636364
+丹麥 | DNK | 2020 | 151.279033965575
+多明尼加共和國 | DOM | 2020 | 172.029147982063
+阿爾及利亞 | DZA | 2020 | 20.6745452131191
+厄瓜多 | ECU | 2020 | 362.88246628131
+埃及 | EGY | 2020 | 574.068945022288
+厄利垂亞 | ERI | 2020 | 5.05797101449275
+西班牙 | ESP | 2020 | 167.144467719512
+愛沙尼亞 | EST | 2020 | 94.7795389048991
+衣索比亞 | ETH | 2020 | 39.8850269525968
+芬蘭 | FIN | 2020 | 92.7917967008471
+斐濟 | FJI | 2020 | 97.6953125
+法國 | FRA | 2020 | 179.54006278369
+法羅群島 | FRO | 2020 | 814.285714285714
+密克羅尼西亞 | FSM | 2020 | 0.0
+加彭 | GAB | 2020 | 21.2676923076923
+英國 | GBR | 2020 | 233.168769261304
+喬治亞 | GEO | 2020 | 183.521594684385
+迦納 | GHA | 2020 | 50.1118919722287
+幾內亞 | GIN | 2020 | 4.3107766374036
+甘比亞 | GMB | 2020 | 0.625917767988253
+幾內亞比索 | GNB | 2020 | 24.0819471754265
+赤道幾內亞 | GNQ | 2020 | 9.50943396226415
+希臘 | GRC | 2020 | 177.258998119491
+格瑞那達 | GRD | 2020 | 91.3333333333333
+瓜地馬拉 | GTM | 2020 | 196.404450059437
+蓋亞那 | GUY | 2020 | 228.319587628866
+香港 | HKG | 2020 | 512.5
+宏都拉斯 | HND | 2020 | 238.372298624754
+克羅埃西亞 | HRV | 2020 | 199.725534308211
+海地 | HTI | 2020 | 11.367
+匈牙利 | HUN | 2020 | 162.616731199777
+印尼 | IDN | 2020 | 336.107933604214
+印度 | IND | 2020 | 210.299243809279
+愛爾蘭 | IRL | 2020 | 1220.25675675676
+伊朗 | IRN | 2020 | 68.4593869731801
+伊拉克 | IRQ | 2020 | 56.3199967372242
+冰島 | ISL | 2020 | 130.099173553719
+以色列 | ISR | 2020 | 240.301379811184
+義大利 | ITA | 2020 | 129.283161101723
+牙買加 | JAM | 2020 | 62.656
+約旦 | JOR | 2020 | 84.7864077669903
+日本 | JPN | 2020 | 216.008771929825
+哈薩克 | KAZ | 2020 | 5.48713063867203
+肯亞 | KEN | 2020 | 59.1421355974219
+吉爾吉斯 | KGZ | 2020 | 22.6456423799907
+柬埔寨 | KHM | 2020 | 44.2410136930708
+吉里巴斯 | KIR | 2020 | 0.0
+聖克里斯多福及尼維斯 | KNA | 2020 | 4.8
+韓國 | KOR | 2020 | 304.810650887574
+科威特 | KWT | 2020 | 1218.53720050441
+寮國 | LAO | 2020 | 72.1356209150327
+黎巴嫩 | LBN | 2020 | 191.118535532818
+賴比瑞亞 | LBR | 2020 | 20.384
+利比亞 | LBY | 2020 | 18.4825581395349
+聖露西亞 | LCA | 2020 | 198.12030075188
+斯里蘭卡 | LKA | 2020 | 298.953352769679
+賴索托 | LSO | 2020 | 10.7701215981471
+立陶宛 | LTU | 2020 | 140.003556503957
+盧森堡 | LUX | 2020 | 218.70272010301
+拉脫維亞 | LVA | 2020 | 113.426536731634
+摩洛哥 | MAR | 2020 | 61.550558555882
+摩爾多瓦 | MDA | 2020 | 44.744060475162
+馬達加斯加 | MDG | 2020 | 10.58
+馬爾地夫 | MDV | 2020 | 90.5128205128205
+墨西哥 | MEX | 2020 | 95.5545188778542
+北馬其頓 | MKD | 2020 | 82.8100961538462
+馬利 | MLI | 2020 | 22.2302214017586
+馬爾他 | MLT | 2020 | 147.564102564103
+緬甸 | MMR | 2020 | 67.8505809430047
+蒙特內哥羅 | MNE | 2020 | 306.703296703297
+蒙古 | MNG | 2020 | 38.4507407536142
+北馬利安納群島 | MNP | 2020 | 0.0909090909090909
+莫三比克 | MOZ | 2020 | 8.00132353479773
+茅利塔尼亞 | MRT | 2020 | 14.8822222222222
+模里西斯 | MUS | 2020 | 159.770603228547
+馬拉威 | MWI | 2020 | 47.4867819013727
+馬來西亞 | MYS | 2020 | 1441.51042810099
+納米比亞 | NAM | 2020 | 3.725
+新喀里多尼亞 | NCL | 2020 | 248.91122278057
+尼日 | NER | 2020 | 0.585616262516779
+奈及利亞 | NGA | 2020 | 23.0463005139083
+尼加拉瓜 | NIC | 2020 | 77.0612109115103
+荷蘭 | NLD | 2020 | 276.613954599285
+挪威 | NOR | 2020 | 208.41096983581
+尼泊爾 | NPL | 2020 | 115.325432706455
+紐西蘭 | NZL | 2020 | 1725.8880455408
+阿曼 | OMN | 2020 | 424.971098265896
+巴基斯坦 | PAK | 2020 | 155.150824442289
+巴拿馬 | PAN | 2020 | 105.063503922301
+秘魯 | PER | 2020 | 141.494589938149
+菲律賓 | PHL | 2020 | 217.111270125224
+帛琉 | PLW | 2020 | 26.6666666666667
+巴布亞紐幾內亞 | PNG | 2020 | 108.927272727273
+波蘭 | POL | 2020 | 155.067264573991
+波多黎各 | PRI | 2020 | 52.1115537848606
+北韓 | PRK | 2020 | 18.9403050108932
+葡萄牙 | PRT | 2020 | 181.521601711979
+巴拉圭 | PRY | 2020 | 131.393957657727
+巴勒斯坦自治區 | PSE | 2020 | 289.599236641221
+法屬玻里尼西亞 | PYF | 2020 | 266.0
+卡達 | QAT | 2020 | 242.904761904762
+羅馬尼亞 | ROU | 2020 | 87.0509253801721
+俄羅斯 | RUS | 2020 | 25.3278119836579
+盧安達 | RWA | 2020 | 29.096821999012
+沙烏地阿拉伯 | SAU | 2020 | 159.499267873264
+蘇丹 | SDN | 2020 | 13.8472493450822
+塞內加爾 | SEN | 2020 | 21.5648
+新加坡 | SGP | 2020 | 146.428571428571
+索羅門群島 | SLB | 2020 | 47.267292912041
+獅子山 | SLE | 2020 | 2.66603535353535
+薩爾瓦多 | SLV | 2020 | 80.9625520110957
+聖馬利諾 | SMR | 2020 | 232.035714285714
+索馬利亞 | SOM | 2020 | 1.84596363636364
+塞爾維亞 | SRB | 2020 | 160.3133640553
+南蘇丹 | SSD | 2020 | 0.0750335149700199
+聖多美普林西比 | STP | 2020 | 51.5
+蘇利南 | SUR | 2020 | 252.333333333333
+斯洛伐克 | SVK | 2020 | 129.809806835067
+斯洛維尼亞 | SVN | 2020 | 258.57621440536
+瑞典 | SWE | 2020 | 116.948798739661
+史瓦帝尼 | SWZ | 2020 | 82.4406779661017
+塞席爾 | SYC | 2020 | 526.666666666667
+敘利亞 | SYR | 2020 | 6.61946872388135
+查德 | TCD | 2020 | 5.07584905660377
+多哥 | TGO | 2020 | 2.67509433962264
+泰國 | THA | 2020 | 136.504751866773
+塔吉克 | TJK | 2020 | 96.7464855849416
+土庫曼 | TKM | 2020 | 292.253082575663
+東帝汶 | TLS | 2020 | 0.78932735426009
+東加 | TON | 2020 | 10.8344859382204
+千里達及托巴哥 | TTO | 2020 | 108.569523174391
+突尼西亞 | TUN | 2020 | 35.7938049659167
+土耳其 | TUR | 2020 | 149.642040232819
+坦尚尼亞 | TZA | 2020 | 16.7406537178951
+烏干達 | UGA | 2020 | 2.00874549373414
+烏克蘭 | UKR | 2020 | 75.5888409670757
+烏拉圭 | URY | 2020 | 195.232530965179
+美國 | USA | 2020 | 134.602523917569
+烏茲別克 | UZB | 2020 | 268.25602783992
+聖文森及格瑞那丁 | VCT | 2020 | 98.0
+委內瑞拉 | VEN | 2020 | 53.9753846153846
+美屬維京群島 | VIR | 2020 | 68.0833333333333
+越南 | VNM | 2020 | 456.874318550169
+萬那杜 | VUT | 2020 | 42.15
+薩摩亞 | WSM | 2020 | 2.39149689991143
+葉門 | YEM | 2020 | 10.7870038624884
+南非 | ZAF | 2020 | 102.4535
+尚比亞 | ZMB | 2020 | 79.7636842105263
+辛巴威 | ZWE | 2020 | 20.1968988554354
+【結束 C85】

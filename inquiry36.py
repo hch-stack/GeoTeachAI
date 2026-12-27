@@ -34,7 +34,7 @@ def units(p, r):
 
 def handout(site):
     areas=json.loads(Path('spatial/areas35.json').read_text())
-    lines=['GeoTeachAI v36｜先用本頁逐列重算，列出選樣、分母、缺值、來源與限制。區分自行重算、本站摘要及已查原站。未實際執行 Python 請原樣附對應網址，不可說已畫圖。',
+    lines=['GeoTeachAI 空間探究｜先用本頁逐列重算，列出選樣、分母、缺值、來源與限制。區分自行重算、本站摘要及已查原站。未實際執行 Python 請原樣附對應網址，不可說已畫圖。',
            '無法開下一頁就用下表。若內容截斷，請老師於「交給我的 AI」下載探究包貼上。缺值不補零。',CLIMATE,
            '行政區土地覆蓋｜2021 ESA WorldCover，內政部簡化界線（2025），各類格數÷有效格×100%。全市抽樣不能當精確面積，勿以中區代表全市。開啟後按「統計土地覆蓋」。',
            areas[0]['credit']]

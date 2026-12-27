@@ -1,0 +1,446 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-HM5316】臺灣本島、澎湖與東亞位置圖
+來源查證 候選可讀，仍待比對｜中研院 · 尚未定位對應資料。已讀典藏入口，以「Formosa 1896」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+延伸核對 中研院｜尚未定位對應資料
+https://gissrv4.sinica.edu.tw/gis/twhgis/
+已讀典藏入口，以「Formosa 1896」另查。核對年代、圖例、繪者與版本，未確認有同題圖；相同底圖或普查轉載不算獨立來源。
+https://hch-stack.github.io/GeoTeachAI/review/G-HM5316.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://maps.lib.utexas.edu/maps/historical/formosa_1896.jpg
+https://maps.lib.utexas.edu/maps/historical/history_asia.html
+https://maps.lib.utexas.edu/maps/faq.html#3.html
+【結束 G-HM5316】
+【G-L02】臺中附近衛星影像與雲量
+來源查證 多站待判定｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。
+核查線索（未必獨立）
+https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/Q/TG/2024/12/S2A_51QTG_20241205_0_L2A/thumbnail.jpg
+https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+https://hch-stack.github.io/GeoTeachAI/review/G-L02.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2A_51QTG_20241205_0_L2A
+https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/51/Q/TG/2024/12/S2A_51QTG_20241205_0_L2A/thumbnail.jpg
+https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+【結束 G-L02】
+【G-LC53102775】臺南市公有免費停車場
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/102775
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53102775.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/102775
+https://soa.tainan.gov.tw/Api/Service/Get/d7349de7-2260-436f-afcb-6699373f0460
+【結束 G-LC53102775】
+【G-LC53104575】高雄市空氣品質人工監測站位置
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/104575
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53104575.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/104575
+https://openapi.kcg.gov.tw/Api/Service/Get/8017cdf1-268e-4908-a980-7430acedfcd2
+【結束 G-LC53104575】
+【G-LC53109294】新竹縣公廁資訊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/109294
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53109294.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/109294
+https://ws.hsinchu.gov.tw/001/Upload/1/opendata/8774/251/4ebe5e43-a10a-47f4-a138-b04e42f579cf.xlsx
+【結束 G-LC53109294】
+【G-LC53121191】臺北市營業場所衛生優良自主管理分級認證業者名冊【旅館業】
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/121191
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53121191.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/121191
+https://data.taipei/api/dataset/38d691f2-3755-44e3-8aec-558703af5403/resource/a78e318b-3553-417f-bc55-e816e909af30/download
+【結束 G-LC53121191】
+【G-LC53123996】新北市合法民宿名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/123996
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53123996.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/123996
+https://data.ntpc.gov.tw/api/datasets/137e071b-f315-43bb-adc8-90fafa014c4a/csv/file
+【結束 G-LC53123996】
+【G-LC53124102】新北市醫療器材販賣商名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/124102
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53124102.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/124102
+https://data.ntpc.gov.tw/api/datasets/3cf8c04a-9726-4cdd-a5b4-5286df536921/csv/file
+【結束 G-LC53124102】
+【G-LC53125359】新北市實施耕地三七五減租成果統計年報
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/125359
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53125359.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/125359
+https://data.ntpc.gov.tw/api/datasets/a825c830-64bb-4f15-ada1-45c17d750052/csv/file
+【結束 G-LC53125359】
+【G-LC53125573】新北市社區照顧關懷據點名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/125573
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53125573.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/125573
+https://data.ntpc.gov.tw/api/datasets/abfde51a-e8c1-4b2b-bd8f-eeb548a793b7/csv/file
+【結束 G-LC53125573】
+【G-LC53125808】新北市立圖書館地址電話一覽表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/125808
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53125808.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/125808
+https://data.ntpc.gov.tw/api/datasets/6be524a8-ef72-4cd7-82de-e75c9f46821d/csv/file
+【結束 G-LC53125808】
+【G-LC53127890】新北市自行車道建設統計資料(新)
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/127890
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53127890.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/127890
+https://data.ntpc.gov.tw/api/datasets/a409e68a-9155-4c87-a535-6c3c3ba3815d/csv/file
+【結束 G-LC53127890】
+【G-LC53128678】基隆市環保局垃圾清運相關資料
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/128678
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53128678.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/128678
+https://opendata-kl.askeycloud.com/route_klepb.csv
+【結束 G-LC53128678】
+【G-LC53128700】桃園市防災教育館暨消防分隊駐地位置圖
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/128700
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53128700.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/128700
+https://opendata.tycg.gov.tw/api/dataset/587d36d7-b42a-4ab6-a95f-f14cad17cbef/resource/26ab571a-688f-4d6d-a770-b64ca7c4b889/download
+【結束 G-LC53128700】
+【G-LC53128928】宜蘭縣公園清冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/128928
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53128928.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/128928
+https://opendataap2.e-land.gov.tw/./resource/files/2020-08-06/0d6899913d9323aa4facab11efc24260.csv
+【結束 G-LC53128928】
+【G-LC53132378】臺北市政府衛生局指定開設身心障礙牙科門診醫院一覽表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132378
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53132378.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/132378
+https://data.taipei/api/dataset/cf4cc8cd-81b9-4440-8b9a-a0063f252b93/resource/2bee279b-2848-47c1-bb40-0607c3e6e88d/download
+【結束 G-LC53132378】
+【G-LC53133873】嘉義縣｜歷年辦理農地重劃成果統計表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133873
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53133873.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133873
+https://ws-tm.cyhg.gov.tw/001/Upload/1344/relfile/12560/146780/354df58f-f4d0-415b-aee9-3ca9b9806aa4.csv
+【結束 G-LC53133873】
+【G-LC53137770】體育局列管臺北市各類運動場館一覽表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/137770
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53137770.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/137770
+https://data.taipei/api/dataset/d2db2371-4bca-44cb-ac61-9a50e80c1873/resource/112521a2-7ee3-4c15-8495-9ddb3278ce75/download
+【結束 G-LC53137770】
+【G-LC53138059】宜蘭縣勞工一般、特殊、巡迴體格及健康檢查指定醫院
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/138059
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53138059.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/138059
+https://opendataap2.e-land.gov.tw/./resource/files/2021-03-08/55c500a846c26b614d18a4248a456578.csv
+【結束 G-LC53138059】
+【G-LC53138733】屏東縣公民營登記有案路外停車場
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/138733
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53138733.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/138733
+https://www-ws.pthg.gov.tw/Upload/2015pthg/0/relfile/0/0/0a83a598-d9a2-4a00-814c-9c255ea02ae9.csv
+【結束 G-LC53138733】
+【G-LC53146697】屏東縣消防分隊駐地名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/146697
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53146697.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/146697
+https://www-ws.pthg.gov.tw/Upload/2015pthg/0/relfile/0/0/5cee7525-704e-438a-82c6-6805c1f99e34.csv
+【結束 G-LC53146697】
+【G-LC53150885】桃園市各行政區公共自行車站位數
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/150885
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53150885.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/150885
+https://opendata.tycg.gov.tw/api/dataset/a2bb6eb3-04dd-4314-a507-0bbc728b7e51/resource/97705b4a-1e08-4d43-b9b1-a493be97f9c3/download
+【結束 G-LC53150885】
+【G-LC53160687】雲林縣｜停車場基本資料表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/160687
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53160687.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/160687
+https://ws.yunlin.gov.tw/001/Upload/539/opendata/15369/1518/015d7bf0-48f5-41af-a2f3-c03826b122de.csv
+【結束 G-LC53160687】
+【G-LC53165586】臺東縣流感疫苗合約醫療院所
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/165586
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53165586.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/165586
+https://ttone.taitung.gov.tw/download?id=kEQ83p5wUDl1nxz9zg1E6w%3D%3D
+【結束 G-LC53165586】
+【G-LC53165635】臺東縣農地重劃區
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/165635
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53165635.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/165635
+https://ttone.taitung.gov.tw/download?id=s%2BqYBheLPiRjNXNU%2FWeolg%3D%3D
+【結束 G-LC53165635】
+【G-LC53166370】高雄市國民小學學區劃分一覽表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/166370
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53166370.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/166370
+https://openapi.kcg.gov.tw/Api/Service/Get/8ffaa533-6e53-482d-8935-5f6f3b6106a2
+【結束 G-LC53166370】
+【G-LC53166892】臺北市河濱公園自行車道里程牌
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/166892
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53166892.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/166892
+https://data.taipei/api/dataset/11882f4b-a41c-447a-b7cf-aec61bd4aac7/resource/3e0fd8fb-1079-4b5a-8344-c73b0ecc600a/download
+【結束 G-LC53166892】
+【G-LC53168016】嘉義市水污染列管事業分布
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/168016
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53168016.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/168016
+https://data.chiayi.gov.tw/opendata/api/getResource?oid=7800e897-a4ce-41be-95b3-f036f4e60f88&rid=ffcd3040-09fe-433f-a99e-402cbc62837b
+【結束 G-LC53168016】
+【G-LC53169607】新竹縣立案補習班名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/169607
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53169607.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/169607
+https://ws.hsinchu.gov.tw/001/Upload/1/opendata/8774/2560/0361613d-d1be-438a-8fe5-6a67dd915a30.xlsx
+【結束 G-LC53169607】
+【G-LC53171540】桃園市觀光遊憩區遊客人次每月統計
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/171540
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53171540.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/171540
+https://opendata.tycg.gov.tw/api/dataset/b8d5d830-8dcf-4e3a-80d4-f30b5c950f85/resource/f2f104a6-0dc0-42c0-b4a9-ea7b0bf09358/download
+【結束 G-LC53171540】
+【G-LC53173056】苗栗縣藥局名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/173056
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53173056.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/173056
+https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTgwNi8zYmNlM2UzZi1jYzVjLTRiOWUtODQxNS00ZDhkNTA0MzJkMTIuY3N2&n=6IuX5qCX57ij6Jel5bGA5ZCN5YaKXzExNDAyMTfniYguY3N2&icon=.csv
+【結束 G-LC53173056】
+【G-LC53173202】苗栗縣農業事業廢棄物再利用機構資料
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/173202
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53173202.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/173202
+https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTg2NC80NGJiZjFlOS05OTQzLTRhZDctOWUzOC1kMDRhM2M1ZmVjYjEuY3N2&n=55Kw5aKD6YOo5o%2bQ5L6b5o%2bQ5L6b6L6y5aeU5pyD5YaN5Yip55So6Kmm6amX6KiI55Wr44CB5YCL5qGI5YaN5Yip55So44CB6YCa5qGI5Y%2bK5YaN5Yip55So5qmf5qeL55m76KiY5qqi5qC46LOH5paZ77yM5L2N5pa86IuX5qCX57ij5LmL6L6y5qWt5LqL5qWt5buiLmNzdg%3d%3d&icon=.csv
+【結束 G-LC53173202】
+【G-LC53173213】苗栗縣合法旅館民宿
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/173213
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53173213.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/173213
+https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMTg3MC85NjlhZDg1MS0wZjMwLTQyNDMtOGY4OC03Mzc5MzAzYzFlNzMuY3N2&n=6IuX5qCX57ij5ZCI5rOV5peF6aSo5rCR5a6%2fLmNzdg%3d%3d&icon=.csv
+【結束 G-LC53173213】
+【G-LC53173691】彰化縣公車候車亭點位資料
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/173691
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53173691.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/173691
+https://email.chcg.gov.tw/df/16tzwzylhw1wkl3syy9gac2zb1zt64
+【結束 G-LC53173691】
+【G-LC53176090】苗栗縣醫療事業廢棄物再利用機構資料
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/176090
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53176090.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/176090
+https://webws.miaoli.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvb3BlbmRhdGEvMjAyOC83YjhmYmEyOC1lYTdkLTQ0OTQtYmNmNi1mZTRlMjZjNmJkNGUuY3N2&n=55Kw5aKD6YOo5o%2bQ5L6b6KGb55Sf56aP5Yip6YOo5YaN5Yip55So6Kmm6amX6KiI55Wr44CB5YCL5qGI5YaN5Yip55So44CB6YCa5qGI5Y%2bK5YaN5Yip55So5qmf5qeL55m76KiY5qqi5qC46LOH5paZ77yM5L2N5pa86IuX5qCX57ij6Yar55mC5LqL5qWt5bui5qOELmNzdg%3d%3d&icon=.csv
+【結束 G-LC53176090】
+【G-LC53176371】臺南市政府消防局各單位地址名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/176371
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53176371.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/176371
+https://soa.tainan.gov.tw/Api/Service/Get/ee62a79d-f522-46d3-99f7-c0c6040c5be4
+【結束 G-LC53176371】
+【G-LC53177832】高雄市｜高雄觀光旅館名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/177832
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53177832.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/177832
+https://openapi.kcg.gov.tw/Api/Service/Get/cb50902c-3681-43ec-89da-705f68eafb88
+【結束 G-LC53177832】
+【G-LC53178426】新竹縣115年第三季港區水質監測報告
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/178426
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53178426.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/178426
+https://ws.hsinchu.gov.tw/001/Upload/1/opendata/8774/3219/3a287d2e-c95d-46e1-942c-53363ef60e91.xlsx
+【結束 G-LC53178426】
+【G-LC53178436】臺北市立圖書館入館人數及借閱冊數一覽表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/178436
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53178436.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/178436
+https://data.taipei/api/dataset/b0cb16e2-4c9e-4829-afd0-6267c7dde3dc/resource/5261d7f1-8d53-46a4-a6e6-0325fd9a6eb5/download
+【結束 G-LC53178436】
+【G-LC53178941】嘉義市設有特殊教育班級之學校
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/178941
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53178941.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/178941
+https://data.chiayi.gov.tw/opendata/api/getResource?oid=98c0cc96-908e-4240-8017-fb59c41c62ae&rid=d5095c36-998c-4dc4-bc9d-dc846d67c3f4
+【結束 G-LC53178941】
+【G-LC53179563】彰化縣舊濁水溪畜牧廢水總量管制區-範圍(依行政區)
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/179563
+https://hch-stack.github.io/GeoTeachAI/review/G-LC53179563.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/179563
+https://www.chepb.gov.tw/opendata/彰化縣舊濁水溪畜牧廢水總量管制區-範圍(依行政區).csv
+【結束 G-LC53179563】
+【G-LC5326090】桃園市各級農會通訊資料
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/26090
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5326090.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/26090
+https://opendata.tycg.gov.tw/api/dataset/102a51e8-f4ff-47ab-b32b-48b7802214d7/resource/4e4db78e-9f80-4990-9f87-0da0f9c4902a/download
+【結束 G-LC5326090】
+【G-LC5336636】雲林縣公告無菸休憩空間(非公園綠地)
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/36636
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5336636.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/36636
+https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTM1NjMvMjcxMjc1LzlmMTExZTk2LTU1NjgtNDcwYS05YWI1LTAwZmU2Y2FlN2EwMy5jc3Y%3d&n=6Zuy5p6X57ij5YWs5ZGK54Sh6I%2b45LyR5oap56m66ZaTKOmdnuWFrOWckue2oOWcsCkuY3N2&icon=.csv
+【結束 G-LC5336636】
+【G-LC5336639】雲林縣公告無菸環境-國中無菸人行道
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/36639
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5336639.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/36639
+https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTM1NjMvMjcxMjc3LzZjYTE2ZjY5LTI3OGMtNGFjOC04NzY2LWIyMjY3NTc4NThmMS5jc3Y%3d&n=6Zuy5p6X57ij5YWs5ZGK54Sh6I%2b455Kw5aKDLeWci%2bS4reeEoeiPuOS6uuihjOmBky5jc3Y%3d&icon=.csv
+【結束 G-LC5336639】
+【G-LC5342170】宜蘭縣旅館名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/42170
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5342170.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/42170
+https://opendataap2.e-land.gov.tw/./resource/files/2024-12-09/acdcfaaa55c3cda1af3eeea21298235d.csv
+【結束 G-LC5342170】
+【G-LC5342226】宜蘭縣已核發應回收廢棄物回收處理業登記名冊
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/42226
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5342226.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/42226
+https://opendata.ilepb.gov.tw/ILEPB03003?format=csv&media=file
+【結束 G-LC5342226】
+【G-LC5342294】宜蘭縣公共圖書館
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/42294
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5342294.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/42294
+https://opendataap2.e-land.gov.tw/./resource/files/2024-12-12/ccc92675414f05797e3ce1cf97f5296c.csv
+【結束 G-LC5342294】
+【G-LC5343458】桃園市公私立暨國中小學游泳池一覽表
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/43458
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5343458.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/43458
+https://opendata.tycg.gov.tw/api/dataset/9815e278-3760-4e72-aa7c-f4718965d3f5/resource/e0412b75-3da8-49ad-9b71-4458cb409c0d/download
+【結束 G-LC5343458】
+【G-LC5343828】高雄市消防分隊駐地位置圖
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/43828
+https://hch-stack.github.io/GeoTeachAI/review/G-LC5343828.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/43828
+https://openapi.kcg.gov.tw/Api/Service/Get/f8da8ad2-fae4-4d50-bf3b-cbbd83010032
+【結束 G-LC5343828】

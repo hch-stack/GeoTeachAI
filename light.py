@@ -100,7 +100,8 @@ def first_page(site,packets,groups):
         if line.startswith('CL01 ') or ('CL01&' in line and '新潟' in line):
             out.append('CL01 網站成圖圖例固定為左軸「平均氣溫 °C」、右軸「估計月雨量 mm」。mm/day 僅用於原表，不能寫進圖例。請印出完整製圖網址。')
         out.append(line)
-    text=out
+    import inquiry37
+    text=inquiry37.compact(out,site,packets)
     write(path,text)
 
 
@@ -181,6 +182,8 @@ def publish(cards,groups,site,dump):
     import access34
     access34.publish(site,packets)
     first_page(site,packets,groups)
+    import inquiry37
+    inquiry37.publish(cards,groups,packets)
     dump(root/'index.json',index)
     # Split file checks so a single request doesn't need every card's digests.
     buckets=[{k:v for k,v in files.items() if not k.startswith('api/')} for _ in range(16)]

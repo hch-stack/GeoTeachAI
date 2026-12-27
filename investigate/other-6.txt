@@ -1,0 +1,345 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-Y072】原籍地庇護申請者
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SM.POP.ASYS.EO": "Refugee Population Statistics Database, UN High Commissioner for Refugees (UNHCR), uri: https://www.unhcr.org/refugee-statistics/download"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SM.POP.ASYS.EO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y072.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SM.POP.ASYS.EO?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SM.POP.ASYS.EO
+【結束 G-Y072】
+【G-Y083】含死因資料的死亡登記完整性（%）
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.REG.DTHS.ZS": "Global Health Observatory Data Repository/World Health Statistics, World Health Organization (WHO), uri: http://apps.who.int/gho/data/node.main.1?lang=en"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.REG.DTHS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y083.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SP.REG.DTHS.ZS?date=2016&format=json&per_page=400
+https://data.worldbank.org/indicator/SP.REG.DTHS.ZS
+【結束 G-Y083】
+【G3801】海域管轄與邊界
+來源查證 候選可讀，仍待比對｜聯合國條約彙編 · 法規背景。比較基線與海域法律定義。不能推定各方主權或具體界線。
+延伸核對 聯合國條約彙編｜法規背景
+https://treaties.un.org/doc/Publication/UNTS/Volume%201833/volume-1833-A-31363-English.pdf
+比較基線與海域法律定義。不能推定各方主權或具體界線。
+https://hch-stack.github.io/GeoTeachAI/review/G3801.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.marineregions.org/eez.php
+【結束 G3801】
+【G3803】美國食品召回執法資料分州筆數
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://open.fda.gov/apis/food/enforcement/
+https://hch-stack.github.io/GeoTeachAI/review/G3803.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.fda.gov/food/enforcement.json?search=report_date:%5B20230101+TO+20231231%5D&count=state.exact
+https://open.fda.gov/apis/food/enforcement/
+【結束 G3803】
+【H3907】全球價值鏈
+來源查證 候選可讀，仍待比對｜OECD · 可能共用資料，待追溯。比較附加價值貿易及產業分類，勿與總額貿易混用。
+延伸核對 OECD｜可能共用資料，待追溯
+https://www.oecd.org/en/topics/sub-issues/trade-in-value-added.html
+比較附加價值貿易及產業分類，勿與總額貿易混用。
+https://hch-stack.github.io/GeoTeachAI/review/H3907.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.wto.org/english/res_e/statis_e/miwi_e/miwi_e.htm
+【結束 H3907】
+【H3908】定期航運連通性
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 同源或同系列。核對航運連通性年度及基期；可能直接採用 UNCTAD。
+延伸核對 世界銀行 WDI｜同源或同系列
+https://data.worldbank.org/indicator/IS.SHP.GCNW.XQ
+核對航運連通性年度及基期；可能直接採用 UNCTAD。
+https://hch-stack.github.io/GeoTeachAI/review/H3908.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://unctadstat.unctad.org/datacentre/dataviewer/US.LSCI
+【結束 H3908】
+【M-02】時區與跨日旅行
+來源查證 候選可讀，仍待比對｜Time and Date · 可能共用資料，待追溯。比較指定城市與日期在地時間；可能使用相同時區資料庫。
+延伸核對 Time and Date｜可能共用資料，待追溯
+https://www.timeanddate.com/worldclock/
+比較指定城市與日期在地時間；可能使用相同時區資料庫。
+https://hch-stack.github.io/GeoTeachAI/review/M-02.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.iana.org/time-zones
+【結束 M-02】
+【M-04】等高線與坡度
+來源查證 候選可讀，仍待比對｜NOAA NCEI ETOPO · 尚未定位對應資料。以同點高程比對大尺度地形，不能代替光達或地方等高線。
+延伸核對 NOAA NCEI ETOPO｜尚未定位對應資料
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+以同點高程比對大尺度地形，不能代替光達或地方等高線。
+https://hch-stack.github.io/GeoTeachAI/review/M-04.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.usgs.gov/programs/national-geospatial-program/topographic-maps
+【結束 M-04】
+【M-07】地軸傾斜與四季
+來源查證 候選可讀，仍待比對｜NOAA · 僅補充背景或方法。核對地軸傾斜與季節，區分氣象季節及天文季節。
+延伸核對 NOAA｜僅補充背景或方法
+https://www.weather.gov/cle/seasons
+核對地軸傾斜與季節，區分氣象季節及天文季節。
+https://hch-stack.github.io/GeoTeachAI/review/M-07.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://spaceplace.nasa.gov/seasons/en/
+【結束 M-07】
+【M-14】極地海冰與冰蓋
+來源查證 候選可讀，仍待比對｜NSIDC · 尚未定位對應資料。比較海冰範圍，不能與陸上冰蓋體積直接相比。
+延伸核對 NSIDC｜尚未定位對應資料
+https://nsidc.org/sea-ice-today
+比較海冰範圍，不能與陸上冰蓋體積直接相比。
+https://hch-stack.github.io/GeoTeachAI/review/M-14.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://climate.nasa.gov/vital-signs/arctic-sea-ice/
+【結束 M-14】
+【M-17】熱帶雨林和熱帶草原的乾季
+來源查證 候選可讀，仍待比對｜NASA POWER · 尚未定位對應資料。以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。
+延伸核對 NASA POWER｜尚未定位對應資料
+https://power.larc.nasa.gov/data-access-viewer/
+以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。
+https://hch-stack.github.io/GeoTeachAI/review/M-17.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://climateknowledgeportal.worldbank.org/
+【結束 M-17】
+【M-18】沙漠一定很熱嗎？
+來源查證 候選可讀，仍待比對｜NASA POWER · 產品不同，原始獨立性未證。以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。
+延伸核對 NASA POWER｜產品不同，原始獨立性未證
+https://power.larc.nasa.gov/data-access-viewer/
+以相同時段選南北半球樣點比較月溫雨，乾季門檻要一致。
+https://hch-stack.github.io/GeoTeachAI/review/M-18.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.worldclim.org/data/worldclim21.html
+【結束 M-18】
+【M-20】冰河與冰蝕谷
+來源查證 候選可讀，仍待比對｜RGI Consortium · 僅補充背景或方法。核對冰川分區與面積，原清冊同源。無法從面積確認冰蝕谷成因。
+延伸核對 RGI Consortium｜僅補充背景或方法
+https://rgidata.org/user_guide/regions/overview.html
+核對冰川分區與面積，原清冊同源。無法從面積確認冰蝕谷成因。
+https://hch-stack.github.io/GeoTeachAI/review/M-20.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nps.gov/subjects/glaciers/index.htm
+【結束 M-20】
+【M-25】水循環與地下水補注
+來源查證 候選可讀，仍待比對｜FAO AQUASTAT · 僅補充背景或方法。查地表水、地下水及補注量定義，國家匯總不能代替站點。
+延伸核對 FAO AQUASTAT｜僅補充背景或方法
+https://www.fao.org/aquastat/en/
+查地表水、地下水及補注量定義，國家匯總不能代替站點。
+https://hch-stack.github.io/GeoTeachAI/review/M-25.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.usgs.gov/special-topics/water-science-school/science/water-cycle
+【結束 M-25】
+【M-32】全球化與發展差距
+來源查證 候選可讀，仍待比對｜世界銀行 WDI · 僅補充背景或方法。以人均 GDP 對照發展差距，非 HDI 替代值。
+延伸核對 世界銀行 WDI｜僅補充背景或方法
+https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+以人均 GDP 對照發展差距，非 HDI 替代值。
+https://hch-stack.github.io/GeoTeachAI/review/M-32.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://hdr.undp.org/data-center/human-development-index
+【結束 M-32】
+【M-35】交通可達性與通勤
+來源查證 候選可讀，仍待比對｜臺鐵公司 · 可能同源。核對站碼、班次與時間版本；可能同源，部分查詢需註冊。
+延伸核對 臺鐵公司｜可能同源
+https://www.railway.gov.tw/tra-tip-web/tip/tip00H/tipH41/viewStaInfo/1000
+核對站碼、班次與時間版本；可能同源，部分查詢需註冊。
+https://hch-stack.github.io/GeoTeachAI/review/M-35.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.thsrc.com.tw/
+【結束 M-35】
+【M-36】全球供應鏈與國際分工
+來源查證 候選可讀，仍待比對｜聯合國貿易與發展會議 · 可能共用資料，待追溯。按同年、產品、夥伴及貿易方向核對，可能共享海關資料。
+延伸核對 聯合國貿易與發展會議｜可能共用資料，待追溯
+https://unctadstat.unctad.org/
+按同年、產品、夥伴及貿易方向核對，可能共享海關資料。
+https://hch-stack.github.io/GeoTeachAI/review/M-36.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://comtradeplus.un.org/
+【結束 M-36】
+【M-42】地理探究與問卷抽樣
+來源查證 候選可讀，仍待比對｜Pew Research Center · 可能共用資料，待追溯。比對族群自我認同及調查設計；問卷選項與普查可能不同，部分研究沿用普查。
+延伸核對 Pew Research Center｜可能共用資料，待追溯
+https://www.pewresearch.org/topic/race-ethnicity/
+比對族群自我認同及調查設計；問卷選項與普查可能不同，部分研究沿用普查。
+https://hch-stack.github.io/GeoTeachAI/review/M-42.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.census.gov/programs-surveys/acs/methodology.html
+【結束 M-42】
+【N09】無國界陸地面
+來源查證 候選可讀，仍待比對｜GSHHG · 產品不同，原始獨立性未證。已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+延伸核對 GSHHG｜產品不同，原始獨立性未證
+https://www.soest.hawaii.edu/pwessel/gshhg/
+已讀夏威夷大學 GSHHG 海岸線層級說明。以同樣比例尺、經度範圍及島嶼門檻比較輪廓。來源圖資可能重疊。
+https://hch-stack.github.io/GeoTeachAI/review/N09.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip
+【結束 N09】
+【Q07】測站周邊土地覆蓋樣區
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/106682
+https://hch-stack.github.io/GeoTeachAI/review/Q07.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://doi.org/10.5281/zenodo.7254221
+https://data.gov.tw/dataset/106682
+【結束 Q07】
+【Q11】濁水溪河道面與縣界套疊
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/25781
+https://hch-stack.github.io/GeoTeachAI/review/Q11.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/25781
+【結束 Q11】
+【RG102】大洋洲｜自然增減
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.CBRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT);\nPopulation and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division", "SP.DYN.CDRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT);\nPopulation and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.CBRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.DYN.CDRT.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG102.json
+完整固定表 45 筆
+圖上單位 line 粗出生率（‰）
+圖上單位 line 粗死亡率（‰）
+圖上單位 scatter ‰、‰
+RG102 大洋洲｜自然增減
+巴布亞紐幾內亞、萬那杜、索羅門群島｜2010–2024，共同有值 15 年｜‰、‰
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。粗出生率：SP.DYN.CBRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。粗死亡率：SP.DYN.CDRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。
+The World Bank: World Development Indicators: SP.DYN.CBRT.IN Birth rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division | SP.DYN.CDRT.IN Death rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.CBRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.CDRT.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG102.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG102 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG102-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG102.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG102.csv
+共 45 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 30.734 | 7.285
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG102.json
+畫圖 1 巴布亞紐幾內亞｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CBRT.IN
+畫圖 2 巴布亞紐幾內亞｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CDRT.IN
+畫圖 3 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=PNG
+畫圖 4 索羅門群島｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=SLB&metric=SP.DYN.CBRT.IN
+畫圖 5 索羅門群島｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=SLB&metric=SP.DYN.CDRT.IN
+畫圖 6 索羅門群島｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=SLB
+畫圖 7 萬那杜｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=VUT&metric=SP.DYN.CBRT.IN
+畫圖 8 萬那杜｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=VUT&metric=SP.DYN.CDRT.IN
+畫圖 9 萬那杜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=VUT
+經濟體 | 代碼 | 年份 | 粗出生率（‰） | 粗死亡率（‰）
+巴布亞紐幾內亞 | PNG | 2010 | 30.734 | 7.285
+巴布亞紐幾內亞 | PNG | 2011 | 30.304 | 7.167
+巴布亞紐幾內亞 | PNG | 2012 | 29.802 | 7.076
+巴布亞紐幾內亞 | PNG | 2013 | 29.354 | 6.977
+巴布亞紐幾內亞 | PNG | 2014 | 28.899 | 6.89
+巴布亞紐幾內亞 | PNG | 2015 | 28.375 | 6.804
+巴布亞紐幾內亞 | PNG | 2016 | 27.865 | 6.744
+巴布亞紐幾內亞 | PNG | 2017 | 27.361 | 6.692
+巴布亞紐幾內亞 | PNG | 2018 | 26.956 | 6.661
+巴布亞紐幾內亞 | PNG | 2019 | 26.466 | 6.624
+巴布亞紐幾內亞 | PNG | 2020 | 26.092 | 6.824
+巴布亞紐幾內亞 | PNG | 2021 | 25.582 | 7.229
+巴布亞紐幾內亞 | PNG | 2022 | 25.16 | 6.846
+巴布亞紐幾內亞 | PNG | 2023 | 24.576 | 6.516
+巴布亞紐幾內亞 | PNG | 2024 | 24.291 | 6.554
+萬那杜 | VUT | 2010 | 32.951 | 5.468
+萬那杜 | VUT | 2011 | 33.094 | 5.513
+萬那杜 | VUT | 2012 | 33.172 | 5.539
+萬那杜 | VUT | 2013 | 33.235 | 5.586
+萬那杜 | VUT | 2014 | 33.085 | 5.638
+萬那杜 | VUT | 2015 | 32.788 | 5.654
+萬那杜 | VUT | 2016 | 32.506 | 5.621
+萬那杜 | VUT | 2017 | 32.083 | 5.619
+萬那杜 | VUT | 2018 | 31.429 | 5.56
+萬那杜 | VUT | 2019 | 30.717 | 5.494
+萬那杜 | VUT | 2020 | 29.941 | 5.739
+萬那杜 | VUT | 2021 | 29.334 | 5.797
+萬那杜 | VUT | 2022 | 28.673 | 5.167
+萬那杜 | VUT | 2023 | 28.05 | 5.083
+萬那杜 | VUT | 2024 | 27.651 | 5.018
+索羅門群島 | SLB | 2010 | 33.203 | 5.802
+索羅門群島 | SLB | 2011 | 32.962 | 5.663
+索羅門群島 | SLB | 2012 | 32.734 | 5.564
+索羅門群島 | SLB | 2013 | 32.486 | 5.529
+索羅門群島 | SLB | 2014 | 32.554 | 5.56
+索羅門群島 | SLB | 2015 | 31.895 | 5.451
+索羅門群島 | SLB | 2016 | 31.137 | 5.431
+索羅門群島 | SLB | 2017 | 30.083 | 5.44
+索羅門群島 | SLB | 2018 | 29.147 | 5.47
+索羅門群島 | SLB | 2019 | 28.413 | 5.547
+索羅門群島 | SLB | 2020 | 27.966 | 5.82
+索羅門群島 | SLB | 2021 | 27.699 | 5.898
+索羅門群島 | SLB | 2022 | 27.283 | 5.194
+索羅門群島 | SLB | 2023 | 26.935 | 5.141
+索羅門群島 | SLB | 2024 | 26.707 | 5.083
+【結束 RG102】
+【RG12】東南亞島嶼｜通電與上網
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023", "IT.NET.USER.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG12.json
+完整固定表 30 筆
+圖上單位 line 可使用電力人口比例（%）
+圖上單位 line 使用網際網路人口占比（%）
+圖上單位 scatter %、%
+RG12 東南亞島嶼｜通電與上網
+印尼、菲律賓｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG12.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG12 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG12-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG12.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG12.csv
+共 30 筆。第一列核對 印尼 | IDN | 2010 | 94.2 | 10.92
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG12.json
+畫圖 1 印尼｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=IDN&metric=EG.ELC.ACCS.ZS
+畫圖 2 印尼｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=IDN&metric=IT.NET.USER.ZS
+畫圖 3 印尼｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=scatter&country=IDN
+畫圖 4 菲律賓｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=PHL&metric=EG.ELC.ACCS.ZS
+畫圖 5 菲律賓｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=PHL&metric=IT.NET.USER.ZS
+畫圖 6 菲律賓｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=scatter&country=PHL
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 使用網際網路人口占比（%）
+印尼 | IDN | 2010 | 94.2 | 10.92
+印尼 | IDN | 2011 | 94.8 | 12.28
+印尼 | IDN | 2012 | 96.0 | 14.52
+印尼 | IDN | 2013 | 96.5 | 14.94
+印尼 | IDN | 2014 | 97.0 | 17.1431598351
+印尼 | IDN | 2015 | 97.5 | 22.0627426034
+印尼 | IDN | 2016 | 97.6 | 25.4473537018
+印尼 | IDN | 2017 | 98.1 | 32.3358062507
+印尼 | IDN | 2018 | 98.5 | 39.9046386386
+印尼 | IDN | 2019 | 98.8 | 47.6906489788
+印尼 | IDN | 2020 | 97.0 | 53.72649449
+印尼 | IDN | 2021 | 99.2 | 62.10447842
+印尼 | IDN | 2022 | 100.0 | 66.48461277
+印尼 | IDN | 2023 | 99.4 | 69.20836554
+印尼 | IDN | 2024 | 99.9 | 72.78075544
+菲律賓 | PHL | 2010 | 85.5 | 25.0
+菲律賓 | PHL | 2011 | 87.2 | 29.0
+菲律賓 | PHL | 2012 | 87.1 | 30.79999924
+菲律賓 | PHL | 2013 | 87.5 | 32.70000076
+菲律賓 | PHL | 2014 | 89.8 | 34.70000076
+菲律賓 | PHL | 2015 | 89.1 | 36.90000153
+菲律賓 | PHL | 2016 | 92.0 | 39.20000076
+菲律賓 | PHL | 2017 | 93.0 | 41.59999847
+菲律賓 | PHL | 2018 | 94.2 | 44.09999847
+菲律賓 | PHL | 2019 | 95.3 | 43.026611868
+菲律賓 | PHL | 2020 | 96.4 | 53.76490021
+菲律賓 | PHL | 2021 | 97.5 | 66.90779877
+菲律賓 | PHL | 2022 | 94.8 | 75.21114422
+菲律賓 | PHL | 2023 | 98.0 | 77.86699677
+菲律賓 | PHL | 2024 | 94.8 | 67.26300914
+【結束 RG12】

@@ -1,0 +1,259 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG47】非洲之角｜健康與壽命
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.IMRT.IN": "UN Inter-agency Group for Child Mortality Estimation, UN Children's Fund (UNICEF), uri: www.childmortality.org;\nWorld Health Organization (WHO), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nWorld Bank (WB), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nUnited Nations (UN), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation, publisher: UN Population Division", "SP.DYN.LE00.IN": "World Population Prospects, United Nations (UN), uri: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics."}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.IMRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG47.json
+完整固定表 45 筆
+圖上單位 line 嬰兒死亡率（每千活產）
+圖上單位 line 出生時平均餘命（歲）
+圖上單位 scatter 每千活產、歲
+RG47 非洲之角｜健康與壽命
+衣索比亞、吉布地、索馬利亞｜2010–2024，共同有值 15 年｜每千活產、歲
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。嬰兒死亡率：未滿一歲，非百分比。出生時平均餘命：SP.DYN.LE00.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C17 重疊，勿重計。
+The World Bank: World Development Indicators: SP.DYN.IMRT.IN Mortality rate, infant (per 1,000 live births) — UN Inter-agency Group for Child Mortality Estimation, UN Children's Fund (UNICEF), uri: www.childmortality.org; World Health Organization (WHO), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation; World Bank (WB), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation; United Nations (UN), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation, publisher: UN Population Division | SP.DYN.LE00.IN Life expectancy at birth, total (years) — World Population Prospects, United Nations (UN), uri: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.; Demographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics.。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.IMRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG47.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG47 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG47-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG47.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG47.csv
+共 45 筆。第一列核對 衣索比亞 | ETH | 2010 | 59.2 | 59.709
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG47.json
+畫圖 1 吉布地｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=DJI&metric=SP.DYN.IMRT.IN
+畫圖 2 吉布地｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=DJI&metric=SP.DYN.LE00.IN
+畫圖 3 吉布地｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=scatter&country=DJI
+畫圖 4 衣索比亞｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=ETH&metric=SP.DYN.IMRT.IN
+畫圖 5 衣索比亞｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=ETH&metric=SP.DYN.LE00.IN
+畫圖 6 衣索比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=scatter&country=ETH
+畫圖 7 索馬利亞｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=SOM&metric=SP.DYN.IMRT.IN
+畫圖 8 索馬利亞｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=SOM&metric=SP.DYN.LE00.IN
+畫圖 9 索馬利亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=scatter&country=SOM
+經濟體 | 代碼 | 年份 | 嬰兒死亡率（每千活產） | 出生時平均餘命（歲）
+衣索比亞 | ETH | 2010 | 59.2 | 59.709
+衣索比亞 | ETH | 2011 | 56.8 | 60.595
+衣索比亞 | ETH | 2012 | 54.4 | 61.443
+衣索比亞 | ETH | 2013 | 52.2 | 62.161
+衣索比亞 | ETH | 2014 | 50.0 | 62.927
+衣索比亞 | ETH | 2015 | 47.9 | 63.592
+衣索比亞 | ETH | 2016 | 45.9 | 64.162
+衣索比亞 | ETH | 2017 | 44.0 | 64.766
+衣索比亞 | ETH | 2018 | 42.3 | 65.257
+衣索比亞 | ETH | 2019 | 40.8 | 65.741
+衣索比亞 | ETH | 2020 | 39.4 | 65.969
+衣索比亞 | ETH | 2021 | 49.9 | 65.33
+衣索比亞 | ETH | 2022 | 48.3 | 66.897
+衣索比亞 | ETH | 2023 | 38.7 | 67.315
+衣索比亞 | ETH | 2024 | 34.5 | 67.603
+吉布地 | DJI | 2010 | 64.6 | 60.743
+吉布地 | DJI | 2011 | 63.1 | 61.337
+吉布地 | DJI | 2012 | 61.5 | 61.719
+吉布地 | DJI | 2013 | 59.8 | 62.116
+吉布地 | DJI | 2014 | 58.2 | 62.427
+吉布地 | DJI | 2015 | 56.6 | 62.833
+吉布地 | DJI | 2016 | 55.0 | 63.335
+吉布地 | DJI | 2017 | 53.3 | 63.71
+吉布地 | DJI | 2018 | 51.8 | 64.105
+吉布地 | DJI | 2019 | 50.2 | 64.381
+吉布地 | DJI | 2020 | 48.7 | 64.2
+吉布地 | DJI | 2021 | 47.3 | 63.83
+吉布地 | DJI | 2022 | 45.8 | 65.54
+吉布地 | DJI | 2023 | 44.4 | 65.987
+吉布地 | DJI | 2024 | 43.0 | 66.202
+索馬利亞 | SOM | 2010 | 112.5 | 48.9
+索馬利亞 | SOM | 2011 | 217.6 | 32.453
+索馬利亞 | SOM | 2012 | 112.2 | 49.138
+索馬利亞 | SOM | 2013 | 88.4 | 54.016
+索馬利亞 | SOM | 2014 | 86.0 | 54.442
+索馬利亞 | SOM | 2015 | 83.7 | 55.056
+索馬利亞 | SOM | 2016 | 81.5 | 55.283
+索馬利亞 | SOM | 2017 | 96.5 | 52.19
+索馬利亞 | SOM | 2018 | 85.1 | 54.767
+索馬利亞 | SOM | 2019 | 75.0 | 57.249
+索馬利亞 | SOM | 2020 | 72.9 | 57.095
+索馬利亞 | SOM | 2021 | 70.9 | 55.703
+索馬利亞 | SOM | 2022 | 89.2 | 53.931
+索馬利亞 | SOM | 2023 | 67.3 | 58.816
+索馬利亞 | SOM | 2024 | 65.4 | 58.967
+【結束 RG47】
+【RG51】南部非洲｜年齡結構
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.0014.TO.ZS": "United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division", "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG51.json
+完整固定表 45 筆
+圖上單位 line 零至十四歲人口占比（%）
+圖上單位 line 65 歲以上人口占比（%）
+圖上單位 scatter %、%
+RG51 南部非洲｜年齡結構
+賴索托、史瓦帝尼、南非｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。零至十四歲人口占比：含14歲。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+The World Bank: World Development Indicators: SP.POP.0014.TO.ZS Population ages 0-14 (% of total population) — United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division | SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG51.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG51 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG51-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG51.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG51.csv
+共 45 筆。第一列核對 賴索托 | LSO | 2010 | 36.5415972239964 | 4.23461278165922
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG51.json
+畫圖 1 賴索托｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=line&country=LSO&metric=SP.POP.0014.TO.ZS
+畫圖 2 賴索托｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=line&country=LSO&metric=SP.POP.65UP.TO.ZS
+畫圖 3 賴索托｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=scatter&country=LSO
+畫圖 4 史瓦帝尼｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=line&country=SWZ&metric=SP.POP.0014.TO.ZS
+畫圖 5 史瓦帝尼｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=line&country=SWZ&metric=SP.POP.65UP.TO.ZS
+畫圖 6 史瓦帝尼｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=scatter&country=SWZ
+畫圖 7 南非｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=line&country=ZAF&metric=SP.POP.0014.TO.ZS
+畫圖 8 南非｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=line&country=ZAF&metric=SP.POP.65UP.TO.ZS
+畫圖 9 南非｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG51&year=2010-2024&chart=scatter&country=ZAF
+經濟體 | 代碼 | 年份 | 零至十四歲人口占比（%） | 65 歲以上人口占比（%）
+賴索托 | LSO | 2010 | 36.5415972239964 | 4.23461278165922
+賴索托 | LSO | 2011 | 36.5198715596604 | 4.12731522053774
+賴索托 | LSO | 2012 | 36.5173572255966 | 4.03518659112755
+賴索托 | LSO | 2013 | 36.5339187280939 | 3.97003847305913
+賴索托 | LSO | 2014 | 36.5848288222283 | 3.93997564527287
+賴索托 | LSO | 2015 | 36.6271637306933 | 3.89919944844927
+賴索托 | LSO | 2016 | 36.6129809023752 | 3.8399903868811
+賴索托 | LSO | 2017 | 36.4940970803304 | 3.80087158261016
+賴索托 | LSO | 2018 | 36.2917847246042 | 3.78136501919076
+賴索托 | LSO | 2019 | 36.0717170297621 | 3.77981769304005
+賴索托 | LSO | 2020 | 35.8421971560475 | 3.78888025883309
+賴索托 | LSO | 2021 | 35.5971058684738 | 3.78511652668843
+賴索托 | LSO | 2022 | 35.2967409055687 | 3.7929706372461
+賴索托 | LSO | 2023 | 34.9236330788346 | 3.82680387216458
+賴索托 | LSO | 2024 | 34.5192835270474 | 3.8564059343144
+史瓦帝尼 | SWZ | 2010 | 38.8011064633653 | 2.95461701074979
+史瓦帝尼 | SWZ | 2011 | 38.352357484366 | 3.05067794085613
+史瓦帝尼 | SWZ | 2012 | 37.9710258407716 | 3.1441540720915
+史瓦帝尼 | SWZ | 2013 | 37.616262090815 | 3.22870113894813
+史瓦帝尼 | SWZ | 2014 | 37.2169208984607 | 3.31484054813038
+史瓦帝尼 | SWZ | 2015 | 36.7817992890347 | 3.39635767022149
+史瓦帝尼 | SWZ | 2016 | 36.376187193211 | 3.47505344680222
+史瓦帝尼 | SWZ | 2017 | 35.9795353889178 | 3.57586743850018
+史瓦帝尼 | SWZ | 2018 | 35.5570203335616 | 3.68640709298551
+史瓦帝尼 | SWZ | 2019 | 35.1175210234313 | 3.79565953652678
+史瓦帝尼 | SWZ | 2020 | 34.6861547400312 | 3.87485175808932
+史瓦帝尼 | SWZ | 2021 | 34.2849932475187 | 3.92290361252568
+史瓦帝尼 | SWZ | 2022 | 33.9505618309376 | 4.01504122718824
+史瓦帝尼 | SWZ | 2023 | 33.6689947062428 | 4.14687128709653
+史瓦帝尼 | SWZ | 2024 | 33.3522553319202 | 4.26195555838067
+南非 | ZAF | 2010 | 29.4031990378429 | 5.24736994467623
+南非 | ZAF | 2011 | 29.1248859212829 | 5.24152232263277
+南非 | ZAF | 2012 | 28.90203928814 | 5.25022267206233
+南非 | ZAF | 2013 | 28.6881386176942 | 5.28784272783352
+南非 | ZAF | 2014 | 28.5045913030218 | 5.3311549776334
+南非 | ZAF | 2015 | 28.3085126400749 | 5.36961143105032
+南非 | ZAF | 2016 | 28.3271458066446 | 5.47353488678247
+南非 | ZAF | 2017 | 28.2635806593204 | 5.62805566504697
+南非 | ZAF | 2018 | 27.8564496966846 | 5.77660923535215
+南非 | ZAF | 2019 | 27.4300151160759 | 5.94522019077183
+南非 | ZAF | 2020 | 26.9991523285718 | 6.10948899119405
+南非 | ZAF | 2021 | 26.6135516247987 | 6.23462554910074
+南非 | ZAF | 2022 | 26.3211830824158 | 6.3616265627803
+南非 | ZAF | 2023 | 26.0848983807105 | 6.51509367622564
+南非 | ZAF | 2024 | 25.8837591619497 | 6.69054794339382
+【結束 RG51】
+【RG53】剛果盆地周邊｜土地利用
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG53.json
+完整固定表 45 筆
+圖上單位 line 森林占土地面積（%）
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 scatter %、%
+RG53 剛果盆地周邊｜土地利用
+喀麥隆、中非共和國、剛果民主共和國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。森林占土地面積：不等同原始森林比例。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG53.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG53 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG53-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG53.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG53.csv
+共 45 筆。第一列核對 喀麥隆 | CMR | 2010 | 44.2141693638806 | 20.5199805377504
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG53.json
+畫圖 1 中非共和國｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=CAF&metric=AG.LND.FRST.ZS
+畫圖 2 中非共和國｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=CAF&metric=AG.LND.AGRI.ZS
+畫圖 3 中非共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=scatter&country=CAF
+畫圖 4 喀麥隆｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=CMR&metric=AG.LND.FRST.ZS
+畫圖 5 喀麥隆｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=CMR&metric=AG.LND.AGRI.ZS
+畫圖 6 喀麥隆｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=scatter&country=CMR
+畫圖 7 剛果民主共和國｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=COD&metric=AG.LND.FRST.ZS
+畫圖 8 剛果民主共和國｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=line&country=COD&metric=AG.LND.AGRI.ZS
+畫圖 9 剛果民主共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG53&year=2010-2024&chart=scatter&country=COD
+經濟體 | 代碼 | 年份 | 森林占土地面積（%） | 農業用地占土地面積（%）
+喀麥隆 | CMR | 2010 | 44.2141693638806 | 20.5199805377504
+喀麥隆 | CMR | 2011 | 44.0957034968585 | 20.6257536333058
+喀麥隆 | CMR | 2012 | 43.9772376298365 | 20.6257536333058
+喀麥隆 | CMR | 2013 | 43.8587717628144 | 20.6257536333058
+喀麥隆 | CMR | 2014 | 43.7403058957923 | 20.6257536333058
+喀麥隆 | CMR | 2015 | 43.6218400287703 | 20.6257536333058
+喀麥隆 | CMR | 2016 | 43.2442300776375 | 20.6257536333058
+喀麥隆 | CMR | 2017 | 42.8666412811237 | 20.67015717882
+喀麥隆 | CMR | 2018 | 42.4890313299909 | 20.714539569715
+喀麥隆 | CMR | 2019 | 42.1114425334772 | 20.7589431152292
+喀麥隆 | CMR | 2020 | 41.7338325823444 | 20.8033255061243
+喀麥隆 | CMR | 2021 | 41.4864081572211 | 20.8477290516384
+喀麥隆 | CMR | 2022 | 41.239004886717 | 20.8921114425335
+喀麥隆 | CMR | 2023 | 40.9915804615938 | 20.9365149880476
+喀麥隆 | CMR | 2024 | 40.7441771910897 | 21.0848511772546
+中非共和國 | CAF | 2010 | 73.4133840572731 | 7.89685062120774
+中非共和國 | CAF | 2011 | 73.3572185302899 | 7.84810106263443
+中非共和國 | CAF | 2012 | 73.3010530033067 | 7.85225849947029
+中非共和國 | CAF | 2013 | 73.2448714244438 | 7.8614080708851
+中非共和國 | CAF | 2014 | 73.1887058974606 | 7.87778098815371
+中非共和國 | CAF | 2015 | 73.1325403704774 | 7.89351183023532
+中非共和國 | CAF | 2016 | 73.0578670262288 | 7.89270923625156
+中非共和國 | CAF | 2017 | 72.9831776301005 | 7.89399338662557
+中非共和國 | CAF | 2018 | 72.9085042858519 | 8.30203216796687
+中非共和國 | CAF | 2019 | 72.8338148897236 | 8.81890269350541
+中非共和國 | CAF | 2020 | 72.759141545475 | 8.96866673087418
+中非共和國 | CAF | 2021 | 72.6844682012264 | 9.00521686089441
+中非共和國 | CAF | 2022 | 72.6097788050981 | 9.04192750971139
+中非共和國 | CAF | 2023 | 72.5351054608495 | 9.09913640887348
+中非共和國 | CAF | 2024 | 72.4604160647212 | 9.34177662204244
+剛果民主共和國 | COD | 2010 | 64.8598134139079 | 13.7251758893716
+剛果民主共和國 | COD | 2011 | 64.4167265830043 | 14.000079398337
+剛果民主共和國 | COD | 2012 | 63.9736441631195 | 14.0603692022673
+剛果民主共和國 | COD | 2013 | 63.5305573322159 | 14.3541033501687
+剛果民主共和國 | COD | 2014 | 63.087474912331 | 14.6343265477162
+剛果民主共和國 | COD | 2015 | 62.6443880814274 | 14.7186255265654
+剛果民主共和國 | COD | 2016 | 62.5196047727223 | 14.8602986259677
+剛果民主共和國 | COD | 2017 | 62.3948214640171 | 15.1334862486491
+剛果民主共和國 | COD | 2018 | 62.270038155312 | 15.2626320548731
+剛果民主共和國 | COD | 2019 | 62.1452548466068 | 15.3141042323725
+剛果民主共和國 | COD | 2020 | 62.0204715379017 | 15.4719701815134
+剛果民主共和國 | COD | 2021 | 61.8956882291965 | 15.4535321232439
+剛果民主共和國 | COD | 2022 | 61.7709049204914 | 15.7911073862509
+剛果民主共和國 | COD | 2023 | 61.6461172007675 | 15.976793630489
+剛果民主共和國 | COD | 2024 | 61.5213338920624 | 16.1926159546547
+【結束 RG53】

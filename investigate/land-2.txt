@@ -1,0 +1,339 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-TW48D】土壤液化圖能用來判定一棟房屋嗎？
+來源查證 已辨認提供機關｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/28708
+https://hch-stack.github.io/GeoTeachAI/review/G-TW48D.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/28708
+https://www.gsmma.gov.tw/uploads/1797487055853L6fRJ1uB.csv
+https://gis.liquid.net.tw/arcgis/rest/services/P04032/Soil_cgs_2026/MapServer/WMTS/1.0.0/WMTSCapabilities.xml
+【結束 G-TW48D】
+【G-Y013】農村低海拔土地面積
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.EL5M.RU.K2": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-lecz-urplaev3-3.00, publisher: NASA Socioeconomic Data and Applications Center (SEDAC), date published: 2021"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.EL5M.RU.K2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y013.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.EL5M.RU.K2?date=2015&format=json&per_page=350
+https://data.worldbank.org/indicator/AG.LND.EL5M.RU.K2
+【結束 G-Y013】
+【G-Y014】都市低海拔土地面積
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.EL5M.UR.K2": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-lecz-urplaev3-3.00, publisher: NASA Socioeconomic Data and Applications Center (SEDAC), date published: 2021"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.EL5M.UR.K2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y014.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.EL5M.UR.K2?date=2015&format=json&per_page=400
+https://data.worldbank.org/indicator/AG.LND.EL5M.UR.K2
+【結束 G-Y014】
+【G-Y015】低海拔土地占比
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.EL5M.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-lecz-urplaev3-3.00, publisher: NASA Socioeconomic Data and Applications Center (SEDAC), date published: 2021"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.EL5M.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y015.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.EL5M.ZS?date=2015&format=json&per_page=400
+https://data.worldbank.org/indicator/AG.LND.EL5M.ZS
+【結束 G-Y015】
+【G-Y016】低海拔鄉村人口暴露
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.EL5M.RU.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112;\nCUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.EL5M.RU.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y016.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EN.POP.EL5M.RU.ZS?date=2015&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.POP.EL5M.RU.ZS
+【結束 G-Y016】
+【G-Y017】低海拔都市人口暴露
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.EL5M.UR.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112;\nCUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.EL5M.UR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y017.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EN.POP.EL5M.UR.ZS?date=2015&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.POP.EL5M.UR.ZS
+【結束 G-Y017】
+【G-Y018】居於海拔低於 5 公尺地區人口占比（%）
+來源查證 已追溯指標上游｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.EL5M.ZS": "Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112, date published: 202112;\nCUNY Institute for Demographic Research (CIDR) - City University of New York, uri: https://doi.org/10.7927/d1x1-d702, publisher: NASA Earthdata GIS, date accessed: 202112"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.EL5M.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y018.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EN.POP.EL5M.ZS?date=2015&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.POP.EL5M.ZS
+【結束 G-Y018】
+【HT01】東非｜山峰位置與高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 22 個格點。差距最大處為 Mount Batu，圖載 4307 m、格點 2210 m。概化位置非精確地貌點，勿用格網逕改標高。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=-3.0426744359581335,13.392416062475505,-7.100493085664539,-5.139966701365509,6.666693333298667,6.109814655554828,3.9550855670712366,9.268880316323958,13.236746923139563,1.1231512917410953,10.656694524534643,-0.32480597523223764,-0.15007201135902903,0.38010783371717594,-3.075714746279047,-1.5000393115370798,-9.179851490702134,-9.080003511346021,-2.950016157380901,-3.5999974210534873,8.210095897690493,10.95009894283676&longitude=35.83953689203574,41.72782104678279,37.61822039483749,29.050682127367935,39.4167765537247,36.747297202735325,32.90129198496396,41.73355665077494,38.3723311450716,34.5341618933177,37.882219744785544,36.623618192707625,37.29993476485117,29.872085245566154,37.35325164703161,29.449912478482787,31.58000270474662,34.02005789605042,28.78005855872476,29.49999803447048,39.959962486726766,39.099945020525126
+依卡片點序讀取 22 個格點。差距最大處為 Mount Batu，圖載 4307 m、格點 2210 m。概化位置非精確地貌點，勿用格網逕改標高。
+https://hch-stack.github.io/GeoTeachAI/review/HT01.json
+完整固定表 22 筆
+圖上單位 coordinates 經度、緯度（度）
+HT01 東非｜山峰位置與高程
+一千萬分之一，經度 28 至 42、緯度 -10 至 14 之內，不含端點｜度、公尺
+經緯度框內圖層分類為 mountain 且有名稱與高程的點，非行政範圍或完整山系。僅供圖載高程比較，不能宣稱是區內最高峰。
+Natural Earth 10m geography regions elevation points，GeoTeachAI 框選與譯欄。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/HT01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py HT01 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/HT01-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/HT01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/HT01.csv
+共 22 筆。第一列核對 Loolmalasin | 35.83953689203574 | -3.0426744359581335 | 3682.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/HT01.json
+畫圖 1 東非｜山峰位置與高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=HT01&year=snapshot&chart=coordinates
+圖載山名 | 經度 | 緯度 | 圖載高程公尺
+Loolmalasin | 35.83953689203574 | -3.0426744359581335 | 3682.0
+Mount Ramlo | 41.72782104678279 | 13.392416062475505 | 2248.0
+Kimhandu | 37.61822039483749 | -7.100493085664539 | 2653.0
+Kabobo | 29.050682127367935 | -5.139966701365509 | 2725.0
+Mount Batu | 39.4167765537247 | 6.666693333298667 | 4307.0
+Argun | 36.747297202735325 | 6.109814655554828 | 3418.0
+Kinyeti | 32.90129198496396 | 3.9550855670712366 | 3187.0
+Muleta | 41.73355665077494 | 9.268880316323958 | 3405.0
+Ras Dejen | 38.3723311450716 | 13.236746923139563 | 4533.0
+Mount Elgon | 34.5341618933177 | 1.1231512917410953 | 4321.0
+Talo | 37.882219744785544 | 10.656694524534643 | 4413.0
+Lesatima | 36.623618192707625 | -0.32480597523223764 | 4001.0
+Mount Kenya | 37.29993476485117 | -0.15007201135902903 | 5199.0
+Mount Stanley | 29.872085245566154 | 0.38010783371717594 | 4979.0
+Mount Kilimanjaro | 37.35325164703161 | -3.075714746279047 | 5895.0
+Volcan Karisimbi | 29.449912478482787 | -1.5000393115370798 | 4519.0
+Sunzu | 31.58000270474662 | -9.179851490702134 | 2067.0
+Mtorwi | 34.02005789605042 | -9.080003511346021 | 2980.0
+Mont Mohi | 28.78005855872476 | -2.950016157380901 | 3480.0
+Mont Heha | 29.49999803447048 | -3.5999974210534873 | 2670.0
+Gugu | 39.959962486726766 | 8.210095897690493 | 3626.0
+Amba Farit | 39.099945020525126 | 10.95009894283676 | 4270.0
+【結束 HT01】
+【HT02】安地斯山中段｜山峰位置與高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 11 個格點。差距最大處為 Nevado Sajama，圖載 6542 m、格點 5651 m。概化位置非精確地貌點，勿用格網逕改標高。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=-27.109591919594422,-24.719703067433116,-16.653828191388712,-18.10186624151686,-21.228416682471405,-13.800082464257486,-15.516643721003547,-9.121364486613274,-1.4692609295510977,-32.65567863052878,-0.7300142798036688&longitude=-68.54223546198067,-68.53678259903039,-67.78473181924417,-68.89420766752646,-68.47203490044308,-71.23332430688411,-72.65001849294255,-77.6090136262308,-78.81748923074362,-70.01580098903159,-73.0900039456635
+依卡片點序讀取 11 個格點。差距最大處為 Nevado Sajama，圖載 6542 m、格點 5651 m。概化位置非精確地貌點，勿用格網逕改標高。
+https://hch-stack.github.io/GeoTeachAI/review/HT02.json
+完整固定表 11 筆
+圖上單位 coordinates 經度、緯度（度）
+HT02 安地斯山中段｜山峰位置與高程
+一千萬分之一，經度 -80 至 -65、緯度 -33 至 0 之內，不含端點｜度、公尺
+經緯度框內圖層分類為 mountain 且有名稱與高程的點，非行政範圍或完整山系。僅供圖載高程比較，不能宣稱是區內最高峰。
+Natural Earth 10m geography regions elevation points，GeoTeachAI 框選與譯欄。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/HT02.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py HT02 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/HT02-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/HT02.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/HT02.csv
+共 11 筆。第一列核對 Nevado Ojos del Salado | -68.54223546198067 | -27.109591919594422 | 6880.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/HT02.json
+畫圖 1 安地斯山中段｜山峰位置與高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=HT02&year=snapshot&chart=coordinates
+圖載山名 | 經度 | 緯度 | 圖載高程公尺
+Nevado Ojos del Salado | -68.54223546198067 | -27.109591919594422 | 6880.0
+Volcán Llullaillaco | -68.53678259903039 | -24.719703067433116 | 6739.0
+Nevado Illimani | -67.78473181924417 | -16.653828191388712 | 6402.0
+Nevado Sajama | -68.89420766752646 | -18.10186624151686 | 6542.0
+Aucanquilcha | -68.47203490044308 | -21.228416682471405 | 6176.0
+Nevado Auzangate | -71.23332430688411 | -13.800082464257486 | 6372.0
+Nevado Coropuna | -72.65001849294255 | -15.516643721003547 | 6425.0
+Nevado Huascarán | -77.6090136262308 | -9.121364486613274 | 6768.0
+Chimborazo | -78.81748923074362 | -1.4692609295510977 | 6267.0
+Cerro Aconcagua | -70.01580098903159 | -32.65567863052878 | 6959.0
+Cerro Maine Hanari | -73.0900039456635 | -0.7300142798036688 | 860.0
+【結束 HT02】
+【HT03】中亞至南亞山地｜山峰位置與高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 14 個格點。差距最大處為 Nowshak，圖載 7492 m、格點 5046 m。概化位置非精確地貌點，勿用格網逕改標高。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=43.10547019428932,36.538284406444504,38.93237398265639,42.290004637970284,34.64210180495869,35.88240597247014,36.25000971847338,34.03998456051628,35.169979330122565,42.159984150289326,36.42211822981498,35.23997793377311,38.59009575568886,37.83008783515297&longitude=77.33121930379156,74.56043787665931,72.02174645332167,71.05420660805612,67.62770831325915,76.51320907809574,71.83998435497921,69.90005767515899,77.82997450164325,78.45992154292074,71.78109343511628,74.59000451132303,75.30986320391392,66.56993368406091
+依卡片點序讀取 14 個格點。差距最大處為 Nowshak，圖載 7492 m、格點 5046 m。概化位置非精確地貌點，勿用格網逕改標高。
+https://hch-stack.github.io/GeoTeachAI/review/HT03.json
+完整固定表 14 筆
+圖上單位 coordinates 經度、緯度（度）
+HT03 中亞至南亞山地｜山峰位置與高程
+一千萬分之一，經度 65 至 80、緯度 34 至 45 之內，不含端點｜度、公尺
+經緯度框內圖層分類為 mountain 且有名稱與高程的點，非行政範圍或完整山系。僅供圖載高程比較，不能宣稱是區內最高峰。
+Natural Earth 10m geography regions elevation points，GeoTeachAI 框選與譯欄。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/HT03.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py HT03 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/HT03-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/HT03.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/HT03.csv
+共 14 筆。第一列核對 Pik Talghar | 77.33121930379156 | 43.10547019428932 | 4979.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/HT03.json
+畫圖 1 中亞至南亞山地｜山峰位置與高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=HT03&year=snapshot&chart=coordinates
+圖載山名 | 經度 | 緯度 | 圖載高程公尺
+Pik Talghar | 77.33121930379156 | 43.10547019428932 | 4979.0
+Batura Mustagh I | 74.56043787665931 | 36.538284406444504 | 7795.0
+Pik Imeni Ismail Samani | 72.02174645332167 | 38.93237398265639 | 7495.0
+Gora Manas | 71.05420660805612 | 42.290004637970284 | 4482.0
+Shah Fuladi | 67.62770831325915 | 34.64210180495869 | 5048.0
+K2 | 76.51320907809574 | 35.88240597247014 | 8611.0
+Tirich Mir | 71.83998435497921 | 36.25000971847338 | 7708.0
+Sikaram | 69.90005767515899 | 34.03998456051628 | 4755.0
+Shahi Kangri | 77.82997450164325 | 35.169979330122565 | 6934.0
+Pik Karakol | 78.45992154292074 | 42.159984150289326 | 5216.0
+Nowshak | 71.78109343511628 | 36.42211822981498 | 7492.0
+Nanga Parbat | 74.59000451132303 | 35.23997793377311 | 8125.0
+Kongkoerh | 75.30986320391392 | 38.59009575568886 | 7649.0
+Ayrybaba | 66.56993368406091 | 37.83008783515297 | 3137.0
+【結束 HT03】
+【HT04】澳洲至西南太平洋｜山峰位置與高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 27 個格點。差距最大處為 Mount Tabwemasana，圖載 1877 m、格點 1069 m。概化位置非精確地貌點，勿用格網逕改標高。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=-17.61417833587538,-13.379040661341563,-24.953166384859628,-41.871017016490825,-37.15643131810704,-30.440362175931043,-32.0069898973333,-28.397113841097493,-36.45587979951783,-21.02993247108145,-36.730057826973066,-17.39994140929575,-6.479189841952646,-9.7021145866061,-5.050135833206923,-15.35233078410198,-21.887768792102975,-8.896060267823458,-5.80012664254528,-29.03530076416652,-5.909991733098934,-20.589987409937905,-43.59565658871877,-39.283290218178095,-39.29629630610394,-42.00002771473653,-46.740060106888265&longitude=178.01675840907077,143.49682382449262,148.11988220846663,146.03333410265017,146.4398349376987,152.23465298232034,151.47044433773388,153.27085850918198,148.26319152511533,148.63002783114777,147.2999331870552,145.8199857907736,155.6052493339827,160.0648026126033,151.33327454085148,166.7512243369608,166.43681629840577,147.5427673504407,145.03323864599267,167.95974033305103,154.9799877156847,164.77001746502813,170.1411278626248,175.56676688972428,174.0648464753319,173.6599613033798,167.9199142377253
+依卡片點序讀取 27 個格點。差距最大處為 Mount Tabwemasana，圖載 1877 m、格點 1069 m。概化位置非精確地貌點，勿用格網逕改標高。
+https://hch-stack.github.io/GeoTeachAI/review/HT04.json
+完整固定表 27 筆
+圖上單位 coordinates 經度、緯度（度）
+HT04 澳洲至西南太平洋｜山峰位置與高程
+一千萬分之一，經度 140 至 179、緯度 -48 至 -3 之內，不含端點｜度、公尺
+經緯度框內圖層分類為 mountain 且有名稱與高程的點，非行政範圍或完整山系。僅供圖載高程比較，不能宣稱是區內最高峰。
+Natural Earth 10m geography regions elevation points，GeoTeachAI 框選與譯欄。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/HT04.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py HT04 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/HT04-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/HT04.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/HT04.csv
+共 27 筆。第一列核對 Tomanivi | 178.01675840907077 | -17.61417833587538 | 1323.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/HT04.json
+畫圖 1 澳洲至西南太平洋｜山峰位置與高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=HT04&year=snapshot&chart=coordinates
+圖載山名 | 經度 | 緯度 | 圖載高程公尺
+Tomanivi | 178.01675840907077 | -17.61417833587538 | 1323.0
+Cone Peak | 143.49682382449262 | -13.379040661341563 | 506.0
+Consuelo Peak | 148.11988220846663 | -24.953166384859628 | 1174.0
+Mount Ossa | 146.03333410265017 | -41.871017016490825 | 1617.0
+Mount Buller | 146.4398349376987 | -37.15643131810704 | 1805.0
+Round Mountain | 152.23465298232034 | -30.440362175931043 | 1608.0
+Barrington Tops | 151.47044433773388 | -32.0069898973333 | 1555.0
+Mount Warning | 153.27085850918198 | -28.397113841097493 | 1156.0
+Mount Kosciuszko | 148.26319152511533 | -36.45587979951783 | 2228.0
+Mount Dalrymple | 148.63002783114777 | -21.02993247108145 | 1259.0
+Mount Bogong | 147.2999331870552 | -36.730057826973066 | 1986.0
+Mount Bartle Frere | 145.8199857907736 | -17.39994140929575 | 1622.0
+Takuan | 155.6052493339827 | -6.479189841952646 | 2243.0
+Mount Popomanaseu | 160.0648026126033 | -9.7021145866061 | 2335.0
+Ulawun | 151.33327454085148 | -5.050135833206923 | 2334.0
+Mount Tabwemasana | 166.7512243369608 | -15.35233078410198 | 1877.0
+Mont Humboldt | 166.43681629840577 | -21.887768792102975 | 1618.0
+Mount Victoria | 147.5427673504407 | -8.896060267823458 | 4038.0
+Mount Wilhelm | 145.03323864599267 | -5.80012664254528 | 4509.0
+Mount Bates | 167.95974033305103 | -29.03530076416652 | 319.0
+Mount Balbi | 154.9799877156847 | -5.909991733098934 | 2715.0
+Mont Panié | 164.77001746502813 | -20.589987409937905 | 1628.0
+Aoraki (Mount Cook) | 170.1411278626248 | -43.59565658871877 | 3754.0
+Mount Ruapehu | 175.56676688972428 | -39.283290218178095 | 2797.0
+Mount Taranaki | 174.0648464753319 | -39.29629630610394 | 2518.0
+Mount Tapuaenuku | 173.6599613033798 | -42.00002771473653 | 2885.0
+Mount Anglem | 167.9199142377253 | -46.740060106888265 | 980.0
+【結束 HT04】
+【M-05】板塊運動與海底擴張
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://pubs.usgs.gov/gip/dynamic/understanding.html
+https://hch-stack.github.io/GeoTeachAI/review/M-05.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.usgs.gov/publications/dynamic-earth-story-plate-tectonics
+https://pubs.usgs.gov/gip/dynamic/understanding.html
+【結束 M-05】
+【M-06】火山島鏈與熱點
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://pubs.usgs.gov/gip/dynamic/hotspots.html
+https://hch-stack.github.io/GeoTeachAI/review/M-06.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.usgs.gov/programs/VHP
+https://pubs.usgs.gov/gip/dynamic/hotspots.html
+【結束 M-06】
+【M-21】喀斯特地形與地下水
+來源查證 候選可讀，仍待比對｜Britannica · 互補。核對地下水補注與岩溶機制，不從地表逕流直接推算補注量。
+延伸核對 Britannica｜互補
+https://www.britannica.com/science/karst-geology
+核對地下水補注與岩溶機制，不從地表逕流直接推算補注量。
+https://hch-stack.github.io/GeoTeachAI/review/M-21.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nps.gov/subjects/caves/index.htm
+【結束 M-21】
+【M-27】地震規模和震度
+來源查證 候選可讀，仍待比對｜USGS · 可能共用資料，待追溯。比對感震回報與震度，與臺灣震度分級不同；不作防震操作規範。
+延伸核對 USGS｜可能共用資料，待追溯
+https://earthquake.usgs.gov/data/dyfi/
+比對感震回報與震度，與臺灣震度分級不同；不作防震操作規範。
+https://hch-stack.github.io/GeoTeachAI/review/M-27.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://scweb.cwa.gov.tw/
+【結束 M-27】
+【N36A】全球岩性與地層年代｜跨洲樣點
+來源查證 候選可讀，仍待比對｜OneGeology · 可能共用資料，待追溯。找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。
+延伸核對 OneGeology｜可能共用資料，待追溯
+https://onegeology.org/
+找對應地質圖幅，比對岩性、地層年代及原圖作者；來源可能重疊。
+https://hch-stack.github.io/GeoTeachAI/review/N36A.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://macrostrat.org/api/v2/geologic_units/map?lat=25.17&lng=121.55
+https://macrostrat.org/api/v2/geologic_units/map?lat=23.47&lng=120.96
+https://macrostrat.org/api/v2/geologic_units/map?lat=27.99&lng=86.92
+https://macrostrat.org/api/v2/geologic_units/map?lat=-3.07&lng=37.35
+https://macrostrat.org/api/v2/geologic_units/map?lat=63.63&lng=-19.1
+https://macrostrat.org/api/v2/geologic_units/map?lat=19.42&lng=-155.28
+https://macrostrat.org/api/v2/geologic_units/map?lat=37.75&lng=15
+https://macrostrat.org/api/v2/geologic_units/map?lat=-25.34&lng=131.03
+https://macrostrat.org/api/v2/geologic_units/map?lat=-32.5&lng=-70
+https://macrostrat.org/api/v2/geologic_units/map?lat=-33.96&lng=18.4
+https://macrostrat.org/api/v2/geologic_units/map?lat=43.65&lng=-79.38
+https://macrostrat.org/api/v2/geologic_units/map?lat=-77.53&lng=166.6
+【結束 N36A】
+【N36B】國際地質年代｜22 個紀
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf
+https://hch-stack.github.io/GeoTeachAI/review/N36B.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://macrostrat.org/api/v2/defs/intervals?scale_id=1&all
+https://stratigraphy.org/ICSchart/ChronostratChart2024-12.pdf
+【結束 N36B】
+【N36C】全球板塊邊界與來源追蹤
+來源查證 候選可讀，仍待比對｜USGS · 僅補充背景或方法。2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。
+延伸核對 USGS｜僅補充背景或方法
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&eventid=official20100227063411530_30
+2010 智利事件 general-text 提供南美俯衝機制與現代板塊相對運動背景，不驗證整套邊界或古地理。
+https://hch-stack.github.io/GeoTeachAI/review/N36C.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+【結束 N36C】
+【N36D】全球全新世火山｜岩性與地貌
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type
+https://volcano.si.edu/volcanolist_countries.cfm?country=Japan
+https://hch-stack.github.io/GeoTeachAI/review/N36D.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://volcano.si.edu/volcanolist_holocene.cfm
+https://webservices.volcano.si.edu/geoserver/GVP-VOTW/ows?service=WFS&version=1.0.0&request=GetFeature&typeName=GVP-VOTW:Smithsonian_VOTW_Holocene_Volcanoes&outputFormat=application/json&maxFeatures=2500&propertyName=Volcano_Number,Volcano_Name,Country,Latitude,Longitude,Major_Rock_Type
+https://volcano.si.edu/volcanolist_countries.cfm?country=Japan
+【結束 N36D】
+【N3801】大峽谷附近地質單元
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://www.nps.gov/grca/learn/nature/geologicformations.htm
+https://hch-stack.github.io/GeoTeachAI/review/N3801.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://macrostrat.org/api/v2/geologic_units/map?lat=36.05&lng=-112.14
+https://www.nps.gov/grca/learn/nature/geologicformations.htm
+【結束 N3801】

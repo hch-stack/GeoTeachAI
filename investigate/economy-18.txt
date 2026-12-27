@@ -1,0 +1,250 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG63】北非沿岸｜貿易與製造
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.TRD.GNFS.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.TRD.GNFS.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG63.json
+完整固定表 45 筆
+圖上單位 line 商品服務貿易占GDP（%）
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG63 北非沿岸｜貿易與製造
+突尼西亞、摩洛哥、埃及｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務貿易占GDP：進出口相加，非貿易差額。排除區域合計和缺值。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。
+The World Bank: World Development Indicators: NE.TRD.GNFS.ZS Trade (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.TRD.GNFS.ZS
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.TRD.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG63.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG63 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG63-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG63.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG63.csv
+共 45 筆。第一列核對 突尼西亞 | TUN | 2010 | 100.151009836799 | 15.7239104074122
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG63.json
+畫圖 1 埃及｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=line&country=EGY&metric=NE.TRD.GNFS.ZS
+畫圖 2 埃及｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=line&country=EGY&metric=NV.IND.MANF.ZS
+畫圖 3 埃及｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=scatter&country=EGY
+畫圖 4 摩洛哥｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=line&country=MAR&metric=NE.TRD.GNFS.ZS
+畫圖 5 摩洛哥｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=line&country=MAR&metric=NV.IND.MANF.ZS
+畫圖 6 摩洛哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=scatter&country=MAR
+畫圖 7 突尼西亞｜商品服務貿易占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=line&country=TUN&metric=NE.TRD.GNFS.ZS
+畫圖 8 突尼西亞｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=line&country=TUN&metric=NV.IND.MANF.ZS
+畫圖 9 突尼西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG63&year=2010-2024&chart=scatter&country=TUN
+經濟體 | 代碼 | 年份 | 商品服務貿易占GDP（%） | 製造業附加價值占 GDP（%）
+突尼西亞 | TUN | 2010 | 100.151009836799 | 15.7239104074122
+突尼西亞 | TUN | 2011 | 100.106379304237 | 15.9695160833215
+突尼西亞 | TUN | 2012 | 101.550723929668 | 15.4349464715618
+突尼西亞 | TUN | 2013 | 98.9549566862038 | 15.008243022509
+突尼西亞 | TUN | 2014 | 96.1071038558701 | 14.5464536962829
+突尼西亞 | TUN | 2015 | 87.2485306596052 | 14.0105698969513
+突尼西亞 | TUN | 2016 | 87.0926643641466 | 13.8091385069721
+突尼西亞 | TUN | 2017 | 95.8091979825804 | 14.2010459605045
+突尼西亞 | TUN | 2018 | 103.871824260635 | 14.5169070367437
+突尼西亞 | TUN | 2019 | 102.332614725789 | 14.3189397678933
+突尼西亞 | TUN | 2020 | 84.3333297071767 | 13.6939016134445
+突尼西亞 | TUN | 2021 | 93.6334140664079 | 14.4468111955945
+突尼西亞 | TUN | 2022 | 116.095794384146 | 15.6275077181244
+突尼西亞 | TUN | 2023 | 112.084094380534 | 15.2342289657235
+突尼西亞 | TUN | 2024 | 106.307181549014 | 14.5668481045362
+摩洛哥 | MAR | 2010 | 69.541979610144 | 14.8171920253699
+摩洛哥 | MAR | 2011 | 76.8258714906247 | 14.6656401995519
+摩洛哥 | MAR | 2012 | 78.2221018956072 | 14.3615270032686
+摩洛哥 | MAR | 2013 | 73.8577565315318 | 14.5581548719729
+摩洛哥 | MAR | 2014 | 71.8935667539398 | 15.3452879513188
+摩洛哥 | MAR | 2015 | 67.2886759253849 | 14.984152955286
+摩洛哥 | MAR | 2016 | 71.1226603816864 | 14.7595291382492
+摩洛哥 | MAR | 2017 | 74.1733578786573 | 14.5941970328011
+摩洛哥 | MAR | 2018 | 77.2548875243989 | 14.8703562557049
+摩洛哥 | MAR | 2019 | 75.9981158798422 | 14.7633235363387
+摩洛哥 | MAR | 2020 | 68.8438033904364 | 15.177396164956
+摩洛哥 | MAR | 2021 | 75.5234171756506 | 15.2356757950841
+摩洛哥 | MAR | 2022 | 100.906310201651 | 16.0498493107438
+摩洛哥 | MAR | 2023 | 92.7522574522006 | 15.6762596465484
+摩洛哥 | MAR | 2024 | 91.2789729023659 | 15.2707626617382
+埃及 | EGY | 2010 | 47.9363500745898 | 16.102270843693
+埃及 | EGY | 2011 | 45.2556341623514 | 15.7671942236161
+埃及 | EGY | 2012 | 40.7117692721084 | 16.1654744133278
+埃及 | EGY | 2013 | 40.373038056332 | 16.608374543109
+埃及 | EGY | 2014 | 36.9201877934272 | 16.7744460093897
+埃及 | EGY | 2015 | 34.8459429600229 | 16.6974467040386
+埃及 | EGY | 2016 | 30.2465490514505 | 16.8413264929505
+埃及 | EGY | 2017 | 42.8321343581608 | 16.59352061052
+埃及 | EGY | 2018 | 45.9110196733959 | 16.3508895889589
+埃及 | EGY | 2019 | 41.1240171551108 | 15.9882989635454
+埃及 | EGY | 2020 | 32.1262555667523 | 16.3804560673536
+埃及 | EGY | 2021 | 29.8569734808122 | 15.4852838768741
+埃及 | EGY | 2022 | 36.9831048772713 | 15.9705322282435
+埃及 | EGY | 2023 | 40.4504007720031 | 15.0639098410698
+埃及 | EGY | 2024 | 39.6007520873733 | 13.8934615296088
+【結束 RG63】
+【RG65】南部非洲｜經濟波動
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.MKTP.KD.ZG": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)", "SP.POP.GROW": "World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from total population;\nPopulation and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.MKTP.KD.ZG?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG65.json
+完整固定表 45 筆
+圖上單位 line 實質 GDP 年增率（%）
+圖上單位 line 人口年成長率（%）
+圖上單位 scatter %、%
+RG65 南部非洲｜經濟波動
+南非、尚比亞、辛巴威｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。實質 GDP 年增率：NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。人口年成長率：可為負值。排除區域合計和缺值。
+The World Bank: World Development Indicators: NY.GDP.MKTP.KD.ZG GDP (annual % growth) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG65.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG65 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG65-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG65.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG65.csv
+共 45 筆。第一列核對 南非 | ZAF | 2010 | 3.03973288127955 | 1.1829095702162
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG65.json
+畫圖 1 南非｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZAF&metric=NY.GDP.MKTP.KD.ZG
+畫圖 2 南非｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZAF&metric=SP.POP.GROW
+畫圖 3 南非｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=scatter&country=ZAF
+畫圖 4 尚比亞｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZMB&metric=NY.GDP.MKTP.KD.ZG
+畫圖 5 尚比亞｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZMB&metric=SP.POP.GROW
+畫圖 6 尚比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=scatter&country=ZMB
+畫圖 7 辛巴威｜實質 GDP 年增率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZWE&metric=NY.GDP.MKTP.KD.ZG
+畫圖 8 辛巴威｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZWE&metric=SP.POP.GROW
+畫圖 9 辛巴威｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=scatter&country=ZWE
+經濟體 | 代碼 | 年份 | 實質 GDP 年增率（%） | 人口年成長率（%）
+南非 | ZAF | 2010 | 3.03973288127955 | 1.1829095702162
+南非 | ZAF | 2011 | 3.1685562785881 | 1.23631458705301
+南非 | ZAF | 2012 | 2.39623238465747 | 1.47479434391075
+南非 | ZAF | 2013 | 2.48546800826593 | 1.65265199501405
+南非 | ZAF | 2014 | 1.41382645223793 | 1.66144540694123
+南非 | ZAF | 2015 | 1.32186223678232 | 2.00988840160514
+南非 | ZAF | 2016 | 0.664552307858088 | 0.940521897823675
+南非 | ZAF | 2017 | 1.15794695181739 | 0.653837462693277
+南非 | ZAF | 2018 | 1.55678384721669 | 1.68236992028419
+南非 | ZAF | 2019 | 0.0613126059598699 | 1.64957495527878
+南非 | ZAF | 2020 | -6.78301210335962 | 1.62216431400652
+南非 | ZAF | 2021 | 4.53309144704205 | 1.54055743832642
+南非 | ZAF | 2022 | 2.19486314352848 | 1.41397227960081
+南非 | ZAF | 2023 | 0.604036850819398 | 1.32810094082844
+南非 | ZAF | 2024 | 0.458708965890708 | 1.24951426055192
+尚比亞 | ZMB | 2010 | 10.2982233241213 | 3.46192274224024
+尚比亞 | ZMB | 2011 | 5.56925219263019 | 3.32527568350911
+尚比亞 | ZMB | 2012 | 7.59738104901994 | 3.24260026203654
+尚比亞 | ZMB | 2013 | 5.05753695047252 | 3.20268845716982
+尚比亞 | ZMB | 2014 | 4.69328316376705 | 3.17220342906789
+尚比亞 | ZMB | 2015 | 2.92037511217961 | 3.12013727876838
+尚比亞 | ZMB | 2016 | 3.75510031678988 | 3.09409054089327
+尚比亞 | ZMB | 2017 | 3.52586277149926 | 3.06754137743233
+尚比亞 | ZMB | 2018 | 4.03449389667165 | 3.0060186177754
+尚比亞 | ZMB | 2019 | 1.44130602603785 | 2.96162166175699
+尚比亞 | ZMB | 2020 | -2.78505506545167 | 2.9041649369132
+尚比亞 | ZMB | 2021 | 6.23492204726448 | 2.81534240626742
+尚比亞 | ZMB | 2022 | 5.21122360356247 | 2.76365042984169
+尚比亞 | ZMB | 2023 | 5.36794285493059 | 2.79406758723844
+尚比亞 | ZMB | 2024 | 3.82004825518591 | 2.81182258530958
+辛巴威 | ZWE | 2010 | 19.6754077019323 | 1.61334322032425
+辛巴威 | ZWE | 2011 | 14.1939156801139 | 1.7726514046574
+辛巴威 | ZWE | 2012 | 16.6654290410338 | 1.62306467591426
+辛巴威 | ZWE | 2013 | 1.98948554025236 | 1.40792169753746
+辛巴威 | ZWE | 2014 | 2.3769856166342 | 1.37169405347957
+辛巴威 | ZWE | 2015 | 1.77985356392159 | 1.3399592762046
+辛巴威 | ZWE | 2016 | 0.755794058552326 | 1.38820029316449
+辛巴威 | ZWE | 2017 | 4.73441117758451 | 1.44285382068925
+辛巴威 | ZWE | 2018 | 5.00992154297609 | 1.48741637841697
+辛巴威 | ZWE | 2019 | -6.33244976028537 | 1.56353351552455
+辛巴威 | ZWE | 2020 | -7.81695060188795 | 1.65935280874134
+辛巴威 | ZWE | 2021 | 8.46801676808026 | 1.72601114303872
+辛巴威 | ZWE | 2022 | 6.13926327570195 | 1.7062092862652
+辛巴威 | ZWE | 2023 | 5.35086879098343 | 1.67709591394986
+辛巴威 | ZWE | 2024 | 1.74206482472641 | 1.7804822981922
+【結束 RG65】
+【RG72】太平洋沿岸｜礦產與製造
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.MINR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.", "NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.MINR.RT.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG72.json
+完整固定表 36 筆
+圖上單位 line 礦產租占GDP（%）
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG72 太平洋沿岸｜礦產與製造
+智利、秘魯、厄瓜多｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。礦產租占GDP：經濟租不等於產值或礦藏量。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。
+The World Bank: World Development Indicators: NY.GDP.MINR.RT.ZS Mineral rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations. | NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MINR.RT.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG72.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG72 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG72-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG72.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG72.csv
+共 36 筆。第一列核對 智利 | CHL | 2010 | 11.317663311545 | 9.88717359213424
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG72.json
+畫圖 1 智利｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=CHL&metric=NY.GDP.MINR.RT.ZS
+畫圖 2 智利｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=CHL&metric=NV.IND.MANF.ZS
+畫圖 3 智利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=scatter&country=CHL
+畫圖 4 厄瓜多｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=ECU&metric=NY.GDP.MINR.RT.ZS
+畫圖 5 厄瓜多｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=ECU&metric=NV.IND.MANF.ZS
+畫圖 6 厄瓜多｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=scatter&country=ECU
+畫圖 7 秘魯｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=PER&metric=NY.GDP.MINR.RT.ZS
+畫圖 8 秘魯｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=PER&metric=NV.IND.MANF.ZS
+畫圖 9 秘魯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=scatter&country=PER
+經濟體 | 代碼 | 年份 | 礦產租占GDP（%） | 製造業附加價值占 GDP（%）
+智利 | CHL | 2010 | 11.317663311545 | 9.88717359213424
+智利 | CHL | 2011 | 11.524686737595 | 9.90905317308925
+智利 | CHL | 2012 | 8.45777139773805 | 9.82773289412941
+智利 | CHL | 2013 | 7.00031067490142 | 9.98503290205937
+智利 | CHL | 2014 | 6.15970096777187 | 9.92046571303201
+智利 | CHL | 2015 | 3.28771652306778 | 10.3988646679795
+智利 | CHL | 2016 | 2.42915567711849 | 9.70592438632348
+智利 | CHL | 2017 | 4.40604754508335 | 9.16084501298879
+智利 | CHL | 2018 | 4.99157894253016 | 9.6042139700833
+智利 | CHL | 2019 | 1.75323566107489 | 8.97674256400038
+智利 | CHL | 2020 | 4.60239970949196 | 9.01832546015944
+智利 | CHL | 2021 | 16.2274265774554 | 8.55784652499058
+秘魯 | PER | 2010 | 10.0296551530023 | 15.5564992898
+秘魯 | PER | 2011 | 11.0671310820787 | 15.0914598699078
+秘魯 | PER | 2012 | 8.51955189006804 | 15.164396582771
+秘魯 | PER | 2013 | 6.26699281690755 | 14.831406515612
+秘魯 | PER | 2014 | 4.26013490615039 | 13.9596976357841
+秘魯 | PER | 2015 | 3.23811085118362 | 13.7880201715375
+秘魯 | PER | 2016 | 3.9330093820778 | 13.3440281131691
+秘魯 | PER | 2017 | 5.39664382886919 | 12.9708469176106
+秘魯 | PER | 2018 | 5.21656664025148 | 13.1690240955292
+秘魯 | PER | 2019 | 1.79031604115199 | 12.8493511674786
+秘魯 | PER | 2020 | 3.56025191286865 | 12.2526157277512
+秘魯 | PER | 2021 | 12.0963602788012 | 12.061722254408
+厄瓜多 | ECU | 2010 | 0.144998503952396 | 13.4157104992039
+厄瓜多 | ECU | 2011 | 0.193071406393461 | 12.8501503190767
+厄瓜多 | ECU | 2012 | 0.183332769961552 | 12.5996773832049
+厄瓜多 | ECU | 2013 | 0.164424799645526 | 12.2611805401854
+厄瓜多 | ECU | 2014 | 0.0892047794978054 | 13.1351000392395
+厄瓜多 | ECU | 2015 | 0.0643810131639396 | 14.2997317197965
+厄瓜多 | ECU | 2016 | 0.0828958421781742 | 14.5926588381272
+厄瓜多 | ECU | 2017 | 0.0849569513997177 | 13.9316523803397
+厄瓜多 | ECU | 2018 | 0.0 | 13.3663080349279
+厄瓜多 | ECU | 2019 | 0.0 | 12.6784857740305
+厄瓜多 | ECU | 2020 | 0.0 | 12.9418127421121
+厄瓜多 | ECU | 2021 | 0.0 | 13.0100405607162
+【結束 RG72】

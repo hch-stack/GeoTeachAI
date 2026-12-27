@@ -1,0 +1,259 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG64】非洲西岸｜人口與連網
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)", "IT.NET.USER.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG64.json
+完整固定表 45 筆
+圖上單位 line 人口密度（人／平方公里陸地）
+圖上單位 line 使用網際網路人口占比（%）
+圖上單位 scatter 人／平方公里陸地、%
+RG64 非洲西岸｜人口與連網
+茅利塔尼亞、塞內加爾、維德角｜2010–2024，共同有值 15 年｜人／平方公里陸地、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+The World Bank: World Development Indicators: EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB) | IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG64.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG64 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG64-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG64.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG64.csv
+共 45 筆。第一列核對 茅利塔尼亞 | MRT | 2010 | 3.28996313185214 | 4.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG64.json
+畫圖 1 維德角｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=line&country=CPV&metric=EN.POP.DNST
+畫圖 2 維德角｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=line&country=CPV&metric=IT.NET.USER.ZS
+畫圖 3 維德角｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=scatter&country=CPV
+畫圖 4 茅利塔尼亞｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=line&country=MRT&metric=EN.POP.DNST
+畫圖 5 茅利塔尼亞｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=line&country=MRT&metric=IT.NET.USER.ZS
+畫圖 6 茅利塔尼亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=scatter&country=MRT
+畫圖 7 塞內加爾｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=line&country=SEN&metric=EN.POP.DNST
+畫圖 8 塞內加爾｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=line&country=SEN&metric=IT.NET.USER.ZS
+畫圖 9 塞內加爾｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG64&year=2010-2024&chart=scatter&country=SEN
+經濟體 | 代碼 | 年份 | 人口密度（人／平方公里陸地） | 使用網際網路人口占比（%）
+茅利塔尼亞 | MRT | 2010 | 3.28996313185214 | 4.0
+茅利塔尼亞 | MRT | 2011 | 3.39847773357912 | 4.5
+茅利塔尼亞 | MRT | 2012 | 3.511238963811 | 5.0
+茅利塔尼亞 | MRT | 2013 | 3.62308916270496 | 6.199999809
+茅利塔尼亞 | MRT | 2014 | 3.7338837683128 | 11.80000019
+茅利塔尼亞 | MRT | 2015 | 3.84783060056272 | 17.60000038
+茅利塔尼亞 | MRT | 2016 | 3.96493354031241 | 19.23279953
+茅利塔尼亞 | MRT | 2017 | 4.08518482584651 | 21.01720047
+茅利塔尼亞 | MRT | 2018 | 4.20848452508004 | 22.96699905
+茅利塔尼亞 | MRT | 2019 | 4.33463471427185 | 25.0977993
+茅利塔尼亞 | MRT | 2020 | 4.46311341806539 | 29.90649986
+茅利塔尼亞 | MRT | 2021 | 4.59384301930727 | 35.63660049
+茅利塔尼亞 | MRT | 2022 | 4.73041331134181 | 42.46450043
+茅利塔尼亞 | MRT | 2023 | 4.87284466867178 | 44.95629883
+茅利塔尼亞 | MRT | 2024 | 5.01542155816435 | 45.77939987
+塞內加爾 | SEN | 2010 | 65.6282813068093 | 8.0
+塞內加爾 | SEN | 2011 | 67.3084558250662 | 9.800000191
+塞內加爾 | SEN | 2012 | 69.1346543395834 | 10.80000019
+塞內加爾 | SEN | 2013 | 71.2140913104451 | 13.10000038
+塞內加爾 | SEN | 2014 | 73.5059575131148 | 17.70000076
+塞內加爾 | SEN | 2015 | 75.7976990598868 | 21.70000076
+塞內加爾 | SEN | 2016 | 78.0892380408248 | 25.66480064
+塞內加爾 | SEN | 2017 | 80.3770944787825 | 29.64310074
+塞內加爾 | SEN | 2018 | 82.6598348309354 | 35.29999924
+塞內加爾 | SEN | 2019 | 84.9370072196541 | 43.37969971
+塞內加爾 | SEN | 2020 | 87.2031319794318 | 53.30879974
+塞內加爾 | SEN | 2021 | 89.4451098530099 | 55.04040146
+塞內加爾 | SEN | 2022 | 91.6797538046019 | 56.82830048
+塞內加爾 | SEN | 2023 | 93.8948371682335 | 59.18740082
+塞內加爾 | SEN | 2024 | 96.0992260946346 | 62.25700961
+維德角 | CPV | 2010 | 126.497270471464 | 30.0
+維德角 | CPV | 2011 | 126.909925558313 | 32.0
+維德角 | CPV | 2012 | 127.035980148883 | 34.74
+維德角 | CPV | 2013 | 127.102977667494 | 37.5
+維德角 | CPV | 2014 | 127.128039702233 | 40.25999832
+維德角 | CPV | 2015 | 127.144913151365 | 42.6830141583
+維德角 | CPV | 2016 | 127.184615384615 | 50.3228178677
+維德角 | CPV | 2017 | 127.268734491315 | 57.1621463485
+維德角 | CPV | 2018 | 127.398263027295 | 59.5
+維德角 | CPV | 2019 | 127.569230769231 | 61.9433977593
+維德角 | CPV | 2020 | 127.711910669975 | 69.37339783
+維德角 | CPV | 2021 | 128.200744416873 | 70.28250122
+維德角 | CPV | 2022 | 128.967990074442 | 73.32740021
+維德角 | CPV | 2023 | 129.610669975186 | 74.59919739
+維德角 | CPV | 2024 | 130.242431761787 | 74.73519897
+【結束 RG64】
+【RG73】安地斯｜都市成長與全國成長
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.URB.GROW": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions", "SP.POP.GROW": "World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from total population;\nPopulation and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.URB.GROW?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.GROW?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG73.json
+完整固定表 45 筆
+圖上單位 line 都市人口年成長率（%）
+圖上單位 line 人口年成長率（%）
+圖上單位 scatter %、%
+RG73 安地斯｜都市成長與全國成長
+秘魯、玻利維亞、哥倫比亞｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。都市人口年成長率：非都市人口占比，都市定義依各地。人口年成長率：可為負值。排除區域合計和缺值。
+The World Bank: World Development Indicators: SP.URB.GROW Urban population growth (annual %) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division; Staff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.URB.GROW
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.GROW?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.GROW?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG73.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG73 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG73-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG73.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG73.csv
+共 45 筆。第一列核對 秘魯 | PER | 2010 | 1.40472259309594 | 0.652636898148331
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG73.json
+畫圖 1 玻利維亞｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=BOL&metric=SP.URB.GROW
+畫圖 2 玻利維亞｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=BOL&metric=SP.POP.GROW
+畫圖 3 玻利維亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=scatter&country=BOL
+畫圖 4 哥倫比亞｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=COL&metric=SP.URB.GROW
+畫圖 5 哥倫比亞｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=COL&metric=SP.POP.GROW
+畫圖 6 哥倫比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=scatter&country=COL
+畫圖 7 秘魯｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=PER&metric=SP.URB.GROW
+畫圖 8 秘魯｜人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=line&country=PER&metric=SP.POP.GROW
+畫圖 9 秘魯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG73&year=2010-2024&chart=scatter&country=PER
+經濟體 | 代碼 | 年份 | 都市人口年成長率（%） | 人口年成長率（%）
+秘魯 | PER | 2010 | 1.40472259309594 | 0.652636898148331
+秘魯 | PER | 2011 | 1.53158210735258 | 0.746934823460309
+秘魯 | PER | 2012 | 1.65012986836828 | 0.83691693370644
+秘魯 | PER | 2013 | 1.7392122539791 | 0.901339196033327
+秘魯 | PER | 2014 | 1.85285608006918 | 0.994129278893009
+秘魯 | PER | 2015 | 2.00435407291766 | 1.12847381931302
+秘魯 | PER | 2016 | 2.22300340771197 | 1.33357065112944
+秘魯 | PER | 2017 | 2.41942420578236 | 1.47336535107465
+秘魯 | PER | 2018 | 2.40973786489593 | 1.81253577188754
+秘魯 | PER | 2019 | 2.21889346430251 | 1.71486934751345
+秘魯 | PER | 2020 | 1.70074979308796 | 1.19250495254373
+秘魯 | PER | 2021 | 1.46469584459603 | 0.961612354333265
+秘魯 | PER | 2022 | 1.45628190395357 | 0.959183909355287
+秘魯 | PER | 2023 | 1.59005980808498 | 1.09975320783678
+秘魯 | PER | 2024 | 1.57651042813743 | 1.0937871324756
+玻利維亞 | BOL | 2010 | 2.29309010425276 | 1.64440681785103
+玻利維亞 | BOL | 2011 | 2.26243348520799 | 1.62276978666345
+玻利維亞 | BOL | 2012 | 2.23269733778787 | 1.59965176170266
+玻利維亞 | BOL | 2013 | 2.18378253730469 | 1.57374447646261
+玻利維亞 | BOL | 2014 | 2.08649576914007 | 1.54455877769864
+玻利維亞 | BOL | 2015 | 2.04221674881054 | 1.51686119793977
+玻利維亞 | BOL | 2016 | 1.99842910811731 | 1.48970583998181
+玻利維亞 | BOL | 2017 | 1.95340392867073 | 1.46124572329841
+玻利維亞 | BOL | 2018 | 1.90931653258492 | 1.43337090655267
+玻利維亞 | BOL | 2019 | 1.86668783176649 | 1.40657823805422
+玻利維亞 | BOL | 2020 | 1.67862306674807 | 1.23396442673807
+玻利維亞 | BOL | 2021 | 1.44780191806532 | 1.01931284088344
+玻利維亞 | BOL | 2022 | 1.57597128048926 | 1.16425907336882
+玻利維亞 | BOL | 2023 | 1.76880089460433 | 1.37334382280772
+玻利維亞 | BOL | 2024 | 1.82370068528301 | 1.37206798819615
+哥倫比亞 | COL | 2010 | 1.30148378099655 | 1.13596836363633
+哥倫比亞 | COL | 2011 | 1.22203107314956 | 1.07133727666266
+哥倫比亞 | COL | 2012 | 1.13713538990829 | 1.00290782655336
+哥倫比亞 | COL | 2013 | 1.06481703774622 | 0.948709328751527
+哥倫比亞 | COL | 2014 | 0.989047886543664 | 0.892711563926366
+哥倫比亞 | COL | 2015 | 0.939856195848094 | 0.864942376762699
+哥倫比亞 | COL | 2016 | 1.04237157660807 | 0.990548549326914
+哥倫比亞 | COL | 2017 | 1.478535433614 | 1.45147726169193
+哥倫比亞 | COL | 2018 | 1.91157850356555 | 1.83913784861099
+哥倫比亞 | COL | 2019 | 2.01760208281262 | 1.78615507724394
+哥倫比亞 | COL | 2020 | 1.66675683392305 | 1.43632167326968
+哥倫比亞 | COL | 2021 | 1.34818422237933 | 1.09642825395961
+哥倫比亞 | COL | 2022 | 1.34094381830841 | 1.06829295530618
+哥倫比亞 | COL | 2023 | 1.4140540184926 | 1.12092864340999
+哥倫比亞 | COL | 2024 | 1.3876355674663 | 1.07447920962035
+【結束 RG73】
+【RG74】南錐地區｜生育與壽命
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.TFRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT)", "SP.DYN.LE00.IN": "World Population Prospects, United Nations (UN), uri: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics."}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.TFRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG74.json
+完整固定表 45 筆
+圖上單位 line 總生育率（每名婦女平均子女數）
+圖上單位 line 出生時平均餘命（歲）
+圖上單位 scatter 每名婦女平均子女數、歲
+RG74 南錐地區｜生育與壽命
+阿根廷、烏拉圭、智利｜2010–2024，共同有值 15 年｜每名婦女平均子女數、歲
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。總生育率：SP.DYN.TFRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。出生時平均餘命：SP.DYN.LE00.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C17 重疊，勿重計。
+The World Bank: World Development Indicators: SP.DYN.TFRT.IN Fertility rate, total (births per woman) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT) | SP.DYN.LE00.IN Life expectancy at birth, total (years) — World Population Prospects, United Nations (UN), uri: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.; Demographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics.。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.TFRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG74.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG74 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG74-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG74.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG74.csv
+共 45 筆。第一列核對 阿根廷 | ARG | 2010 | 2.411 | 75.68
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG74.json
+畫圖 1 阿根廷｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=ARG&metric=SP.DYN.TFRT.IN
+畫圖 2 阿根廷｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=ARG&metric=SP.DYN.LE00.IN
+畫圖 3 阿根廷｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=scatter&country=ARG
+畫圖 4 智利｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=CHL&metric=SP.DYN.TFRT.IN
+畫圖 5 智利｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=CHL&metric=SP.DYN.LE00.IN
+畫圖 6 智利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=scatter&country=CHL
+畫圖 7 烏拉圭｜總生育率（每名婦女平均子女數） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=URY&metric=SP.DYN.TFRT.IN
+畫圖 8 烏拉圭｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=line&country=URY&metric=SP.DYN.LE00.IN
+畫圖 9 烏拉圭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG74&year=2010-2024&chart=scatter&country=URY
+經濟體 | 代碼 | 年份 | 總生育率（每名婦女平均子女數） | 出生時平均餘命（歲）
+阿根廷 | ARG | 2010 | 2.411 | 75.68
+阿根廷 | ARG | 2011 | 2.393 | 76.1
+阿根廷 | ARG | 2012 | 2.304 | 75.802
+阿根廷 | ARG | 2013 | 2.335 | 75.829
+阿根廷 | ARG | 2014 | 2.386 | 76.268
+阿根廷 | ARG | 2015 | 2.35 | 76.6
+阿根廷 | ARG | 2016 | 2.241 | 76.105
+阿根廷 | ARG | 2017 | 2.168 | 76.543
+阿根廷 | ARG | 2018 | 2.067 | 76.77
+阿根廷 | ARG | 2019 | 1.882 | 76.847
+阿根廷 | ARG | 2020 | 1.601 | 75.878
+阿根廷 | ARG | 2021 | 1.585 | 73.948
+阿根廷 | ARG | 2022 | 1.482 | 75.806
+阿根廷 | ARG | 2023 | 1.5 | 77.395
+阿根廷 | ARG | 2024 | 1.504 | 77.543
+烏拉圭 | URY | 2010 | 2.011 | 76.691
+烏拉圭 | URY | 2011 | 1.987 | 76.614
+烏拉圭 | URY | 2012 | 2.012 | 76.691
+烏拉圭 | URY | 2013 | 2.034 | 76.953
+烏拉圭 | URY | 2014 | 2.026 | 77.194
+烏拉圭 | URY | 2015 | 2.041 | 77.285
+烏拉圭 | URY | 2016 | 1.966 | 77.351
+烏拉圭 | URY | 2017 | 1.824 | 77.618
+烏拉圭 | URY | 2018 | 1.681 | 77.527
+烏拉圭 | URY | 2019 | 1.567 | 77.503
+烏拉圭 | URY | 2020 | 1.497 | 78.381
+烏拉圭 | URY | 2021 | 1.446 | 75.434
+烏拉圭 | URY | 2022 | 1.425 | 76.468
+烏拉圭 | URY | 2023 | 1.409 | 78.138
+烏拉圭 | URY | 2024 | 1.397 | 78.287
+智利 | CHL | 2010 | 1.844 | 79.095
+智利 | CHL | 2011 | 1.823 | 79.236
+智利 | CHL | 2012 | 1.798 | 79.221
+智利 | CHL | 2013 | 1.786 | 79.551
+智利 | CHL | 2014 | 1.774 | 79.714
+智利 | CHL | 2015 | 1.737 | 80.008
+智利 | CHL | 2016 | 1.686 | 80.295
+智利 | CHL | 2017 | 1.563 | 80.61
+智利 | CHL | 2018 | 1.543 | 80.559
+智利 | CHL | 2019 | 1.43 | 80.324
+智利 | CHL | 2020 | 1.307 | 79.349
+智利 | CHL | 2021 | 1.176 | 78.876
+智利 | CHL | 2022 | 1.255 | 79.176
+智利 | CHL | 2023 | 1.167 | 81.167
+智利 | CHL | 2024 | 1.14 | 81.359
+【結束 RG74】

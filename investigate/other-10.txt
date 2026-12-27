@@ -1,0 +1,273 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG78】墨西哥及其南鄰｜嬰兒死亡與壽命
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.IMRT.IN": "UN Inter-agency Group for Child Mortality Estimation, UN Children's Fund (UNICEF), uri: www.childmortality.org;\nWorld Health Organization (WHO), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nWorld Bank (WB), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation;\nUnited Nations (UN), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation, publisher: UN Population Division", "SP.DYN.LE00.IN": "World Population Prospects, United Nations (UN), uri: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.;\nDemographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics."}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.IMRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG78.json
+完整固定表 45 筆
+圖上單位 line 嬰兒死亡率（每千活產）
+圖上單位 line 出生時平均餘命（歲）
+圖上單位 scatter 每千活產、歲
+RG78 墨西哥及其南鄰｜嬰兒死亡與壽命
+墨西哥、瓜地馬拉、貝里斯｜2010–2024，共同有值 15 年｜每千活產、歲
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。嬰兒死亡率：未滿一歲，非百分比。出生時平均餘命：SP.DYN.LE00.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C17 重疊，勿重計。
+The World Bank: World Development Indicators: SP.DYN.IMRT.IN Mortality rate, infant (per 1,000 live births) — UN Inter-agency Group for Child Mortality Estimation, UN Children's Fund (UNICEF), uri: www.childmortality.org; World Health Organization (WHO), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation; World Bank (WB), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation; United Nations (UN), uri: www.childmortality.org, note: UN Inter-agency Group for Child Mortality Estimation, publisher: UN Population Division | SP.DYN.LE00.IN Life expectancy at birth, total (years) — World Population Prospects, United Nations (UN), uri: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.; Demographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics.。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.IMRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.IMRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.LE00.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG78.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG78 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG78-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG78.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG78.csv
+共 45 筆。第一列核對 墨西哥 | MEX | 2010 | 17.0 | 73.718
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG78.json
+畫圖 1 貝里斯｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=BLZ&metric=SP.DYN.IMRT.IN
+畫圖 2 貝里斯｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=BLZ&metric=SP.DYN.LE00.IN
+畫圖 3 貝里斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=scatter&country=BLZ
+畫圖 4 瓜地馬拉｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=GTM&metric=SP.DYN.IMRT.IN
+畫圖 5 瓜地馬拉｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=GTM&metric=SP.DYN.LE00.IN
+畫圖 6 瓜地馬拉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=scatter&country=GTM
+畫圖 7 墨西哥｜嬰兒死亡率（每千活產） line  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=MEX&metric=SP.DYN.IMRT.IN
+畫圖 8 墨西哥｜出生時平均餘命（歲） line  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=line&country=MEX&metric=SP.DYN.LE00.IN
+畫圖 9 墨西哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG78&year=2010-2024&chart=scatter&country=MEX
+經濟體 | 代碼 | 年份 | 嬰兒死亡率（每千活產） | 出生時平均餘命（歲）
+墨西哥 | MEX | 2010 | 17.0 | 73.718
+墨西哥 | MEX | 2011 | 16.6 | 73.921
+墨西哥 | MEX | 2012 | 16.2 | 74.128
+墨西哥 | MEX | 2013 | 15.8 | 74.289
+墨西哥 | MEX | 2014 | 15.4 | 74.404
+墨西哥 | MEX | 2015 | 15.0 | 74.431
+墨西哥 | MEX | 2016 | 14.7 | 74.376
+墨西哥 | MEX | 2017 | 14.4 | 74.261
+墨西哥 | MEX | 2018 | 14.0 | 74.301
+墨西哥 | MEX | 2019 | 13.7 | 74.53
+墨西哥 | MEX | 2020 | 13.4 | 70.449
+墨西哥 | MEX | 2021 | 13.1 | 69.75
+墨西哥 | MEX | 2022 | 12.8 | 73.973
+墨西哥 | MEX | 2023 | 12.4 | 75.069
+墨西哥 | MEX | 2024 | 12.1 | 75.264
+瓜地馬拉 | GTM | 2010 | 28.0 | 69.885
+瓜地馬拉 | GTM | 2011 | 27.0 | 70.321
+瓜地馬拉 | GTM | 2012 | 26.0 | 70.722
+瓜地馬拉 | GTM | 2013 | 24.9 | 70.878
+瓜地馬拉 | GTM | 2014 | 24.0 | 70.942
+瓜地馬拉 | GTM | 2015 | 23.1 | 70.915
+瓜地馬拉 | GTM | 2016 | 22.3 | 71.215
+瓜地馬拉 | GTM | 2017 | 21.6 | 71.583
+瓜地馬拉 | GTM | 2018 | 20.8 | 71.496
+瓜地馬拉 | GTM | 2019 | 20.2 | 71.639
+瓜地馬拉 | GTM | 2020 | 19.5 | 69.971
+瓜地馬拉 | GTM | 2021 | 18.9 | 67.858
+瓜地馬拉 | GTM | 2022 | 18.3 | 71.206
+瓜地馬拉 | GTM | 2023 | 17.7 | 72.602
+瓜地馬拉 | GTM | 2024 | 17.2 | 72.746
+貝里斯 | BLZ | 2010 | 15.5 | 70.875
+貝里斯 | BLZ | 2011 | 15.1 | 70.975
+貝里斯 | BLZ | 2012 | 14.7 | 71.134
+貝里斯 | BLZ | 2013 | 14.2 | 71.276
+貝里斯 | BLZ | 2014 | 13.6 | 71.437
+貝里斯 | BLZ | 2015 | 13.1 | 71.647
+貝里斯 | BLZ | 2016 | 12.6 | 71.843
+貝里斯 | BLZ | 2017 | 12.1 | 72.062
+貝里斯 | BLZ | 2018 | 11.7 | 72.322
+貝里斯 | BLZ | 2019 | 11.4 | 72.577
+貝里斯 | BLZ | 2020 | 11.1 | 71.58
+貝里斯 | BLZ | 2021 | 11.0 | 70.917
+貝里斯 | BLZ | 2022 | 10.9 | 72.19
+貝里斯 | BLZ | 2023 | 10.9 | 73.566
+貝里斯 | BLZ | 2024 | 10.8 | 73.739
+【結束 RG78】
+【RG94】太平洋島國｜年齡結構
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.0014.TO.ZS": "United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division", "SP.POP.65UP.TO.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.0014.TO.ZS?format=json
+https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG94.json
+完整固定表 45 筆
+圖上單位 line 零至十四歲人口占比（%）
+圖上單位 line 65 歲以上人口占比（%）
+圖上單位 scatter %、%
+RG94 太平洋島國｜年齡結構
+薩摩亞、東加、斐濟｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。零至十四歲人口占比：含14歲。65 歲以上人口占比：SP.POP.65UP.TO.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C02 重疊，勿重計。
+The World Bank: World Development Indicators: SP.POP.0014.TO.ZS Population ages 0-14 (% of total population) — United Nations Population Division. World Population Prospects., United Nations Population Division, uri: https://population.un.org/wpp/, publisher: United Nations Population Division | SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG94.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG94 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG94-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG94.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG94.csv
+共 45 筆。第一列核對 薩摩亞 | WSM | 2010 | 38.440078229222 | 4.88155525910192
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG94.json
+畫圖 1 斐濟｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=FJI&metric=SP.POP.0014.TO.ZS
+畫圖 2 斐濟｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=FJI&metric=SP.POP.65UP.TO.ZS
+畫圖 3 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=scatter&country=FJI
+畫圖 4 東加｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=TON&metric=SP.POP.0014.TO.ZS
+畫圖 5 東加｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=TON&metric=SP.POP.65UP.TO.ZS
+畫圖 6 東加｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=scatter&country=TON
+畫圖 7 薩摩亞｜零至十四歲人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=WSM&metric=SP.POP.0014.TO.ZS
+畫圖 8 薩摩亞｜65 歲以上人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=line&country=WSM&metric=SP.POP.65UP.TO.ZS
+畫圖 9 薩摩亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG94&year=2010-2024&chart=scatter&country=WSM
+經濟體 | 代碼 | 年份 | 零至十四歲人口占比（%） | 65 歲以上人口占比（%）
+薩摩亞 | WSM | 2010 | 38.440078229222 | 4.88155525910192
+薩摩亞 | WSM | 2011 | 38.4052425878087 | 4.90182987268441
+薩摩亞 | WSM | 2012 | 38.2787611069833 | 4.89826868466855
+薩摩亞 | WSM | 2013 | 38.1169979094006 | 4.88151168743396
+薩摩亞 | WSM | 2014 | 38.0784554857351 | 4.87384833805746
+薩摩亞 | WSM | 2015 | 38.065337839847 | 4.87332864180155
+薩摩亞 | WSM | 2016 | 38.1051012535688 | 4.87889375377766
+薩摩亞 | WSM | 2017 | 38.2149264049033 | 4.94609679453008
+薩摩亞 | WSM | 2018 | 38.3294312608993 | 5.05631509475773
+薩摩亞 | WSM | 2019 | 38.4572849110614 | 5.17090564139966
+薩摩亞 | WSM | 2020 | 38.598167440456 | 5.29833352206243
+薩摩亞 | WSM | 2021 | 38.7091341993367 | 5.42078501630188
+薩摩亞 | WSM | 2022 | 38.7857967439451 | 5.55629109845977
+薩摩亞 | WSM | 2023 | 38.7278861642274 | 5.70563501843877
+薩摩亞 | WSM | 2024 | 38.4642199436289 | 5.88089597490133
+東加 | TON | 2010 | 37.5835083031113 | 5.76957993286747
+東加 | TON | 2011 | 37.3846675870019 | 5.85481944231404
+東加 | TON | 2012 | 37.2410070770849 | 5.93572462183427
+東加 | TON | 2013 | 37.0880904018118 | 5.98538441782821
+東加 | TON | 2014 | 36.9462240523783 | 5.99714845838531
+東加 | TON | 2015 | 36.7307601677742 | 6.0082944530845
+東加 | TON | 2016 | 36.511599257041 | 6.02896023653387
+東加 | TON | 2017 | 36.3773130021688 | 6.06850140714059
+東加 | TON | 2018 | 36.2065617407037 | 6.14636271923385
+東加 | TON | 2019 | 35.9919371247143 | 6.23547949029758
+東加 | TON | 2020 | 35.7722308154413 | 6.3351733859333
+東加 | TON | 2021 | 35.6514155437271 | 6.42196616724887
+東加 | TON | 2022 | 35.6419337027094 | 6.50073304011729
+東加 | TON | 2023 | 35.623700375248 | 6.60245225746313
+東加 | TON | 2024 | 35.4032378054341 | 6.71559051792408
+斐濟 | FJI | 2010 | 30.7503468183331 | 4.5022676372088
+斐濟 | FJI | 2011 | 30.4599126933143 | 4.65088004942012
+斐濟 | FJI | 2012 | 30.1956950263876 | 4.79425216563005
+斐濟 | FJI | 2013 | 29.9824030599578 | 4.93450937275775
+斐濟 | FJI | 2014 | 29.796111420801 | 5.08225672948922
+斐濟 | FJI | 2015 | 29.6312887963788 | 5.20837642530085
+斐濟 | FJI | 2016 | 29.4539832848473 | 5.32890685686807
+斐濟 | FJI | 2017 | 29.2227500480268 | 5.47733708041885
+斐濟 | FJI | 2018 | 28.9395756558146 | 5.64436642752786
+斐濟 | FJI | 2019 | 28.6223240913346 | 5.8208579193671
+斐濟 | FJI | 2020 | 28.3052975912687 | 5.98707270130049
+斐濟 | FJI | 2021 | 28.0081181528312 | 6.10366844076268
+斐濟 | FJI | 2022 | 27.7023499546454 | 6.20928148336672
+斐濟 | FJI | 2023 | 27.3852980942936 | 6.34304879480558
+斐濟 | FJI | 2024 | 27.0932746472807 | 6.48697651983669
+【結束 RG94】
+【RG95】美拉尼西亞｜供電與連網
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023", "IT.NET.USER.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG95.json
+完整固定表 18 筆
+圖上單位 line 可使用電力人口比例（%）
+圖上單位 line 使用網際網路人口占比（%）
+圖上單位 scatter %、%
+RG95 美拉尼西亞｜供電與連網
+巴布亞紐幾內亞、索羅門群島、萬那杜｜2010–2015，共同有值 6 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。使用網際網路人口占比：非固定寬頻戶數。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | IT.NET.USER.ZS Individuals using the Internet (% of population) — World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/IT.NET.USER.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG95.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG95 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG95-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG95.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG95.csv
+共 18 筆。第一列核對 巴布亞紐幾內亞 | PNG | 2010 | 19.5 | 1.28
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG95.json
+畫圖 1 巴布亞紐幾內亞｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=PNG&metric=EG.ELC.ACCS.ZS
+畫圖 2 巴布亞紐幾內亞｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=PNG&metric=IT.NET.USER.ZS
+畫圖 3 巴布亞紐幾內亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=scatter&country=PNG
+畫圖 4 索羅門群島｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=SLB&metric=EG.ELC.ACCS.ZS
+畫圖 5 索羅門群島｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=SLB&metric=IT.NET.USER.ZS
+畫圖 6 索羅門群島｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=scatter&country=SLB
+畫圖 7 萬那杜｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=VUT&metric=EG.ELC.ACCS.ZS
+畫圖 8 萬那杜｜使用網際網路人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=line&country=VUT&metric=IT.NET.USER.ZS
+畫圖 9 萬那杜｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG95&year=2010-2015&chart=scatter&country=VUT
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 使用網際網路人口占比（%）
+巴布亞紐幾內亞 | PNG | 2010 | 19.5 | 1.28
+巴布亞紐幾內亞 | PNG | 2011 | 17.3 | 2.0
+巴布亞紐幾內亞 | PNG | 2012 | 17.5 | 3.5
+巴布亞紐幾內亞 | PNG | 2013 | 17.8 | 5.099999905
+巴布亞紐幾內亞 | PNG | 2014 | 18.1 | 6.5
+巴布亞紐幾內亞 | PNG | 2015 | 18.4 | 7.900000095
+索羅門群島 | SLB | 2010 | 35.4 | 5.0
+索羅門群島 | SLB | 2011 | 39.1 | 6.0
+索羅門群島 | SLB | 2012 | 42.9 | 6.997399807
+索羅門群島 | SLB | 2013 | 44.7 | 8.0
+索羅門群島 | SLB | 2014 | 50.5 | 9.0
+索羅門群島 | SLB | 2015 | 55.1 | 10.00049973
+萬那杜 | VUT | 2010 | 44.1 | 8.0
+萬那杜 | VUT | 2011 | 42.0 | 9.199999809
+萬那杜 | VUT | 2012 | 43.9 | 10.59799957
+萬那杜 | VUT | 2013 | 31.7 | 11.30000019
+萬那杜 | VUT | 2014 | 49.1 | 18.79999924
+萬那杜 | VUT | 2015 | 52.3 | 22.35140038
+【結束 RG95】
+【V3902】全球陸海面積估計
+來源查證 多站待判定｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。
+核查線索（未必獨立）
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip
+https://www.naturalearthdata.com/about/terms-of-use/
+https://hch-stack.github.io/GeoTeachAI/review/V3902.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_land.zip
+https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_ocean.zip
+https://www.naturalearthdata.com/about/terms-of-use/
+【結束 V3902】
+【W3704】國際旅客入境人次
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"ST.INT.ARVL": "Yearbook of Tourism Statistics, Compendium of Tourism Statistics and data files, UN Tourism"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/ST.INT.ARVL?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3704.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/ST.INT.ARVL?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/ST.INT.ARVL?format=json
+【結束 W3704】
+【W3706】營養不足盛行率%
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SN.ITK.DEFC.ZS": "Food and Agriculture Organization of the United Nations (FAO), uri: http://www.fao.org/faostat/en/#home"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SN.ITK.DEFC.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3706.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SN.ITK.DEFC.ZS?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/SN.ITK.DEFC.ZS?format=json
+【結束 W3706】
+【W3709】未滿五歲兒童發育遲緩率%
+來源查證 已追溯指標上游｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.STA.STNT.ZS": "UNICEF, WHO, World Bank: Joint child Malnutrition Estimates (JME). Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology., UN Children's Fund (UNICEF), note: Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology;\nWorld Health Organization (WHO), note: Joint child Malnutrition Estimates (JME); Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology;\nWorld Bank (WB), note: Joint child Malnutrition Estimates (JME); Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.STA.STNT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/W3709.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SH.STA.STNT.ZS?format=json&date=2010:2024&per_page=5000
+https://api.worldbank.org/v2/indicator/SH.STA.STNT.ZS?format=json
+【結束 W3709】

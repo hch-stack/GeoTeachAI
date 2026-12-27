@@ -1,0 +1,374 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【N3802】北緯36度地形剖面
+來源查證 多站待判定｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。
+核查線索（未必獨立）
+https://api.opentopodata.org/v1/srtm90m?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+https://hch-stack.github.io/GeoTeachAI/review/N3802.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.opentopodata.org/v1/etopo1?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110
+https://api.opentopodata.org/v1/srtm90m?locations=36,-115|36,-114|36,-113|36,-112|36,-111|36,-110
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+【結束 N3802】
+【N3806】全球規模至少7地震震央
+來源查證 候選可讀，仍待比對｜GFZ GEOFON · 可能共用資料，待追溯。示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。
+延伸核對 GFZ GEOFON｜可能共用資料，待追溯
+https://geofon.gfz.de/fdsnws/event/1/query?format=text&starttime=2024-01-01&endtime=2025-01-01&minmagnitude=5.5
+示範查詢，依原題改年與門檻；用時刻與球面距離對位，不能由目錄直接驗證測站覆蓋率。
+https://hch-stack.github.io/GeoTeachAI/review/N3806.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2023-01-01&endtime=2024-01-01&minmagnitude=7&eventtype=earthquake
+【結束 N3806】
+【PH11】歐洲山地的高程差
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 3 個格點。差距最大處為 羅莎峰，圖載 4634 m、格點 4456 m。概化位置非精確地貌點，勿用格網逕改標高。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501
+依卡片點序讀取 3 個格點。差距最大處為 羅莎峰，圖載 4634 m、格點 4456 m。概化位置非精確地貌點，勿用格網逕改標高。
+既有比對 [{"card":"PH11","name":"白朗峰","lon":6.865,"lat":45.8337,"NaturalEarth_m":4807.0,"GLO90_m":4716.0,"difference_m":-91.0,"url":"https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501","warning":"圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"},{"card":"PH11","name":"羅莎峰","lon":7.87,"lat":45.94,"NaturalEarth_m":4634.0,"GLO90_m":4456.0,"difference_m":-178.0,"url":"https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501","warning":"圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"},{"card":"PH11","name":"奧林帕斯山","lon":22.3501,"lat":40.0833,"NaturalEarth_m":2917.0,"GLO90_m":2754.0,"difference_m":-163.0,"url":"https://api.open-meteo.com/v1/elevation?latitude=45.8337,45.94,40.0833&longitude=6.865,7.87,22.3501","warning":"圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"}]
+https://hch-stack.github.io/GeoTeachAI/review/PH11.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+PH11 歐洲山地的高程差
+圖資 5.0.0，比例尺 1:10,000,000｜度、公尺
+圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。
+Natural Earth，圖資 5.0.0，比例尺 1:10,000,000，GeoTeachAI 篩選、譯註及整理。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/PH11.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py PH11 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/PH11-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/PH11.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/PH11.csv
+共 3 筆。第一列核對 白朗峰 | Mont Blanc | 341 | 6.865 | 45.8337 | 4807.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/PH11.json
+畫圖 1 歐洲山地的高程差 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=PH11&year=snapshot&chart=coordinates
+地名 | 原名 | 索引 | 經度 | 緯度 | 圖載高程公尺
+白朗峰 | Mont Blanc | 341 | 6.865 | 45.8337 | 4807.0
+羅莎峰 | Monte Rosa | 357 | 7.87 | 45.94 | 4634.0
+奧林帕斯山 | Mount Olympus | 336 | 22.3501 | 40.0833 | 2917.0
+【結束 PH11】
+【PH44】北美板塊邊界的空值
+來源查證 候選可讀，仍待比對｜Britannica · 互補。核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。
+延伸核對 Britannica｜互補
+https://www.britannica.com/science/plate-tectonics
+核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。
+https://hch-stack.github.io/GeoTeachAI/review/PH44.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+【結束 PH44】
+【PH45】北大西洋與北極的板塊邊界
+來源查證 候選可讀，仍待比對｜Britannica · 互補。核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。
+延伸核對 Britannica｜互補
+https://www.britannica.com/science/plate-tectonics
+核對板塊位置、邊界類型及運動機制。缺值須回溯模型，不得補猜運動速率。
+https://hch-stack.github.io/GeoTeachAI/review/PH45.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json
+【結束 PH45】
+【R24A】東亞山峰的地圖高程
+來源查證 候選可讀，仍待比對｜Copernicus GLO-90（經 Open-Meteo） · 產品不同，原始獨立性未證。依卡片點序讀取 3 個格點。差距最大處為 Taibai Shan，圖載 3767 m、格點 3527 m。概化位置非精確地貌點，勿用格網逕改標高。
+延伸核對 Copernicus GLO-90（經 Open-Meteo）｜產品不同，原始獨立性未證
+https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501
+依卡片點序讀取 3 個格點。差距最大處為 Taibai Shan，圖載 3767 m、格點 3527 m。概化位置非精確地貌點，勿用格網逕改標高。
+既有比對 [{"card":"R24A","name":"Fuji","lon":138.7309,"lat":35.3579,"NaturalEarth_m":3776.0,"GLO90_m":3645.0,"difference_m":-131.0,"url":"https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501","warning":"圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"},{"card":"R24A","name":"Tai Mo Shan","lon":114.12,"lat":22.41,"NaturalEarth_m":957.0,"GLO90_m":765.0,"difference_m":-192.0,"url":"https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501","warning":"圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"},{"card":"R24A","name":"Taibai Shan","lon":107.7501,"lat":33.9501,"NaturalEarth_m":3767.0,"GLO90_m":3527.0,"difference_m":-240.0,"url":"https://api.open-meteo.com/v1/elevation?latitude=35.3579,22.41,33.9501&longitude=138.7309,114.12,107.7501","warning":"圖載標高與同點 DEM 為不同量，先核對代表點與實際地貌，不能直接替代。"}]
+https://hch-stack.github.io/GeoTeachAI/review/R24A.json
+完整固定表 3 筆
+圖上單位 coordinates 經度、緯度（度）
+R24A 東亞山峰的地圖高程
+Natural Earth 5.0.0，1:1000 萬｜度、公尺
+僅限逐點比對過的七處中本題所列山峰。座標四捨五入至小數四位。高程採該版圖載值，非最新測高。選點為教學分類，原表標為山地，未提供火山活動狀態、年代或危險性。
+Natural Earth 5.0.0，1:10,000,000，高程點。地理教學AI 篩選、整理欄名及地名。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/R24A.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py R24A 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/R24A-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/R24A.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/R24A.csv
+共 3 筆。第一列核對 Fuji | 138.7309 | 35.3579 | 3776
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/R24A.json
+畫圖 1 東亞山峰的地圖高程 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=R24A&year=snapshot&chart=coordinates
+原圖名稱 | 經度 | 緯度 | 圖載高程公尺
+Fuji | 138.7309 | 35.3579 | 3776
+Tai Mo Shan | 114.12 | 22.41 | 957
+Taibai Shan | 107.7501 | 33.9501 | 3767
+【結束 R24A】
+【SL01】亞利桑那圖森附近｜土壤水熱日變化
+來源查證 候選可讀，仍待比對｜Open-Meteo · 產品不同，原始獨立性未證。已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+延伸核對 Open-Meteo｜產品不同，原始獨立性未證
+https://open-meteo.com/en/docs/historical-weather-api
+已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+https://hch-stack.github.io/GeoTeachAI/review/SL01.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-AZ_Tucson_11_W.txt
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt
+【結束 SL01】
+【SL02】北卡羅來納艾許維爾附近｜土壤水熱日變化
+來源查證 候選可讀，仍待比對｜Open-Meteo · 產品不同，原始獨立性未證。已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+延伸核對 Open-Meteo｜產品不同，原始獨立性未證
+https://open-meteo.com/en/docs/historical-weather-api
+已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+https://hch-stack.github.io/GeoTeachAI/review/SL02.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-NC_Asheville_8_SSW.txt
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt
+【結束 SL02】
+【SL03】奧克拉荷馬斯蒂爾沃特附近｜土壤水熱日變化
+來源查證 候選可讀，仍待比對｜Open-Meteo · 產品不同，原始獨立性未證。已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+延伸核對 Open-Meteo｜產品不同，原始獨立性未證
+https://open-meteo.com/en/docs/historical-weather-api
+已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+https://hch-stack.github.io/GeoTeachAI/review/SL03.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-OK_Stillwater_5_WNW.txt
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt
+【結束 SL03】
+【SL04】加州默塞德附近｜土壤水熱日變化
+來源查證 候選可讀，仍待比對｜Open-Meteo · 產品不同，原始獨立性未證。已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+延伸核對 Open-Meteo｜產品不同，原始獨立性未證
+https://open-meteo.com/en/docs/historical-weather-api
+已讀歷史天氣服務的土溫及土壤水分欄位。以相同日期、座標及深度取格網資料；與地面探針僅作對照。
+https://hch-stack.github.io/GeoTeachAI/review/SL04.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-CA_Merced_23_WSW.txt
+https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt
+【結束 SL04】
+【T3904】收容處所與斷層線的平面距離分組
+來源查證 已辨認提供機關｜另查地調機構或不同地形產品。核對垂直基準、觀測日期及解析度。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/73242
+https://hch-stack.github.io/GeoTeachAI/review/T3904.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/ED6CF735-6C03-4573-A882-72C1BEC799CB/resource/54550E2F-4567-4C8F-BD2E-E54E9D0386B8/download
+https://data.gov.tw/api/v2/rest/dataset/73242
+https://www.geologycloud.tw/api/v1/zh-tw/ActiveFault?t=.json&all=true
+【結束 T3904】
+【V01】火山位置判讀｜日本、義大利與夏威夷
+來源查證 候選可讀，仍待比對｜Smithsonian-GVP · 尚未定位對應資料。已讀 GVP 全新世火山表，另依火山編號核對火山位置。注意火山群與單一噴口差異。
+延伸核對 Smithsonian-GVP｜尚未定位對應資料
+https://volcano.si.edu/volcanolist_holocene.cfm
+已讀 GVP 全新世火山表，另依火山編號核對火山位置。注意火山群與單一噴口差異。
+https://hch-stack.github.io/GeoTeachAI/review/V01.json
+完整固定表 4 筆
+圖上單位 coordinates 經度、緯度（度）
+V01 火山位置判讀｜日本、義大利與夏威夷
+Natural Earth 5.0.0，1:1000 萬｜度、公尺
+僅限逐點比對過的七處中本題所列山峰。座標四捨五入至小數四位。高程採該版圖載值，非最新測高。選點為教學分類，原表標為山地，未提供火山活動狀態、年代或危險性。
+Natural Earth 5.0.0，1:10,000,000，高程點。地理教學AI 篩選、整理欄名及地名。
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+建議 按經緯度定位，不能據單點推論區域分布。 留意 樣點不等於全區，先核對經緯度順序。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/V01.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py V01 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/V01-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/V01.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/V01.csv
+共 4 筆。第一列核對 Fuji | 138.7309 | 35.3579 | 3776
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/V01.json
+畫圖 1 火山位置判讀｜日本、義大利與夏威夷 · 經緯度示意 coordinates  https://hch-stack.github.io/GeoTeachAI/?id=V01&year=snapshot&chart=coordinates
+原圖名稱 | 經度 | 緯度 | 圖載高程公尺
+Fuji | 138.7309 | 35.3579 | 3776
+Vesuvio | 14.4334 | 40.8167 | 1281
+Monte Etna | 14.9951 | 37.7551 | 3322
+Mauna Kea | -155.4681 | 19.8205 | 4205
+【結束 V01】
+【ZE02】巴士海峽｜地形與海底剖面
+來源查證 候選可讀，仍待比對｜NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（121.0°, 21.0°）。ETOPO1 -1749 m，ETOPO 2022 最近格心 -2079.5 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+延伸核對 NOAA ETOPO 2022｜同源或同系列
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6660][18060]
+僅比剖面第 21 點（121.0°, 21.0°）。ETOPO1 -1749 m，ETOPO 2022 最近格心 -2079.5 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+https://hch-stack.github.io/GeoTeachAI/review/ZE02.json
+完整固定表 41 筆
+圖上單位 line 公里、公尺、度
+ZE02 巴士海峽｜地形與海底剖面
+ETOPO1（2009 版）｜公里、公尺、度
+依表序沿線取樣，球面距離以半徑6371公里估計。1角分格網經內插，負值為海平面以下。垂直軸放大，非實測坡度或航海圖。
+NOAA NGDC via OpenTopoData · ETOPO1 · 巴士海峽｜地形與海底剖面 · GeoTeachAI 教學節錄及整理
+NOAA 公眾領域資料 · Amante & Eakins (2009) https://doi.org/10.7289/V5C8276M
+來源 https://api.opentopodata.org/v1/etopo1?locations=21.0,116.00000|21.0,116.25000|21.0,116.50000|21.0,116.75000|21.0,117.00000|21.0,117.25000|21.0,117.50000|21.0,117.75000|21.0,118.00000|21.0,118.25000|21.0,118.50000|21.0,118.75000|21.0,119.00000|21.0,119.25000|21.0,119.50000|21.0,119.75000|21.0,120.00000|21.0,120.25000|21.0,120.50000|21.0,120.75000|21.0,121.00000|21.0,121.25000|21.0,121.50000|21.0,121.75000|21.0,122.00000|21.0,122.25000|21.0,122.50000|21.0,122.75000|21.0,123.00000|21.0,123.25000|21.0,123.50000|21.0,123.75000|21.0,124.00000|21.0,124.25000|21.0,124.50000|21.0,124.75000|21.0,125.00000|21.0,125.25000|21.0,125.50000|21.0,125.75000|21.0,126.00000
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/ZE02.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py ZE02 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/ZE02-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE02.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE02.csv
+共 41 筆。第一列核對 0 | -128.0 | 116.0 | 21.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE02.json
+畫圖 1 巴士海峽 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE02&year=snapshot&chart=line
+距起點公里 | 高程公尺 | 經度 | 緯度
+0 | -128.0 | 116.0 | 21.0
+25.95 | -396.0 | 116.25 | 21.0
+51.9 | -307.0 | 116.5 | 21.0
+77.86 | -324.0 | 116.75 | 21.0
+103.81 | -237.0 | 117.0 | 21.0
+129.76 | -483.0 | 117.25 | 21.0
+155.71 | -668.0 | 117.5 | 21.0
+181.67 | -1082.0 | 117.75 | 21.0
+207.62 | -1752.0 | 118.0 | 21.0
+233.57 | -2265.0 | 118.25 | 21.0
+259.52 | -2466.0 | 118.5 | 21.0
+285.48 | -2627.0 | 118.75 | 21.0
+311.43 | -2734.0 | 119.0 | 21.0
+337.38 | -2782.0 | 119.25 | 21.0
+363.33 | -3035.0 | 119.5 | 21.0
+389.29 | -3244.0 | 119.75 | 21.0
+415.24 | -3634.0 | 120.0 | 21.0
+441.19 | -3100.0 | 120.25 | 21.0
+467.14 | -1789.0 | 120.5 | 21.0
+493.09 | -1198.0 | 120.75 | 21.0
+519.05 | -1749.0 | 121.0 | 21.0
+545.0 | -3575.0 | 121.25 | 21.0
+570.95 | -2425.0 | 121.5 | 21.0
+596.9 | -1982.0 | 121.75 | 21.0
+622.86 | -1305.0 | 122.0 | 21.0
+648.81 | -3436.0 | 122.25 | 21.0
+674.76 | -4662.0 | 122.5 | 21.0
+700.71 | -4701.0 | 122.75 | 21.0
+726.67 | -5133.0 | 123.0 | 21.0
+752.62 | -5640.0 | 123.25 | 21.0
+778.57 | -5561.0 | 123.5 | 21.0
+804.52 | -5470.0 | 123.75 | 21.0
+830.48 | -5596.0 | 124.0 | 21.0
+856.43 | -5670.0 | 124.25 | 21.0
+882.38 | -5434.0 | 124.5 | 21.0
+908.33 | -5717.0 | 124.75 | 21.0
+934.28 | -5732.0 | 125.0 | 21.0
+960.24 | -5178.0 | 125.25 | 21.0
+986.19 | -5613.0 | 125.5 | 21.0
+1012.14 | -5562.0 | 125.75 | 21.0
+1038.09 | -5492.0 | 126.0 | 21.0
+【結束 ZE02】
+【ZE03】日本海溝｜地形與海底剖面
+來源查證 候選可讀，仍待比對｜NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（142.5°, 38.0°）。ETOPO1 -1096 m，ETOPO 2022 最近格心 -1118.7 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+延伸核對 NOAA ETOPO 2022｜同源或同系列
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7680][19350]
+僅比剖面第 21 點（142.5°, 38.0°）。ETOPO1 -1096 m，ETOPO 2022 最近格心 -1118.7 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+https://hch-stack.github.io/GeoTeachAI/review/ZE03.json
+完整固定表 41 筆
+圖上單位 line 公里、公尺、度
+ZE03 日本海溝｜地形與海底剖面
+ETOPO1（2009 版）｜公里、公尺、度
+依表序沿線取樣，球面距離以半徑6371公里估計。1角分格網經內插，負值為海平面以下。垂直軸放大，非實測坡度或航海圖。
+NOAA NGDC via OpenTopoData · ETOPO1 · 日本海溝｜地形與海底剖面 · GeoTeachAI 教學節錄及整理
+NOAA 公眾領域資料 · Amante & Eakins (2009) https://doi.org/10.7289/V5C8276M
+來源 https://api.opentopodata.org/v1/etopo1?locations=38.0,137.00000|38.0,137.27500|38.0,137.55000|38.0,137.82500|38.0,138.10000|38.0,138.37500|38.0,138.65000|38.0,138.92500|38.0,139.20000|38.0,139.47500|38.0,139.75000|38.0,140.02500|38.0,140.30000|38.0,140.57500|38.0,140.85000|38.0,141.12500|38.0,141.40000|38.0,141.67500|38.0,141.95000|38.0,142.22500|38.0,142.50000|38.0,142.77500|38.0,143.05000|38.0,143.32500|38.0,143.60000|38.0,143.87500|38.0,144.15000|38.0,144.42500|38.0,144.70000|38.0,144.97500|38.0,145.25000|38.0,145.52500|38.0,145.80000|38.0,146.07500|38.0,146.35000|38.0,146.62500|38.0,146.90000|38.0,147.17500|38.0,147.45000|38.0,147.72500|38.0,148.00000
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/ZE03.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py ZE03 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/ZE03-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE03.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE03.csv
+共 41 筆。第一列核對 0 | -250.0 | 137.0 | 38.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE03.json
+畫圖 1 日本海溝 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE03&year=snapshot&chart=line
+距起點公里 | 高程公尺 | 經度 | 緯度
+0 | -250.0 | 137.0 | 38.0
+24.1 | -377.0 | 137.275 | 38.0
+48.19 | -1436.0 | 137.55 | 38.0
+72.29 | -1969.0 | 137.825 | 38.0
+96.39 | -1148.0 | 138.1 | 38.0
+120.48 | 3.0 | 138.375 | 38.0
+144.58 | -192.0 | 138.65 | 38.0
+168.67 | -92.0 | 138.925 | 38.0
+192.77 | -21.0 | 139.2 | 38.0
+216.87 | 155.0 | 139.475 | 38.0
+240.96 | 393.0 | 139.75 | 38.0
+265.06 | 257.0 | 140.025 | 38.0
+289.16 | 663.0 | 140.3 | 38.0
+313.25 | 234.0 | 140.575 | 38.0
+337.35 | 99.0 | 140.85 | 38.0
+361.44 | -34.0 | 141.125 | 38.0
+385.54 | -97.0 | 141.4 | 38.0
+409.64 | -146.0 | 141.675 | 38.0
+433.73 | -300.0 | 141.95 | 38.0
+457.83 | -814.0 | 142.225 | 38.0
+481.93 | -1096.0 | 142.5 | 38.0
+506.02 | -1467.0 | 142.775 | 38.0
+530.12 | -2000.0 | 143.05 | 38.0
+554.21 | -3317.0 | 143.325 | 38.0
+578.31 | -5115.0 | 143.6 | 38.0
+602.41 | -6526.0 | 143.875 | 38.0
+626.5 | -6593.0 | 144.15 | 38.0
+650.6 | -5937.0 | 144.425 | 38.0
+674.7 | -5558.0 | 144.7 | 38.0
+698.79 | -5418.0 | 144.975 | 38.0
+722.89 | -5309.0 | 145.25 | 38.0
+746.98 | -5359.0 | 145.525 | 38.0
+771.08 | -5221.0 | 145.8 | 38.0
+795.18 | -5027.0 | 146.075 | 38.0
+819.27 | -5388.0 | 146.35 | 38.0
+843.37 | -5399.0 | 146.625 | 38.0
+867.47 | -5371.0 | 146.9 | 38.0
+891.56 | -5552.0 | 147.175 | 38.0
+915.66 | -5638.0 | 147.45 | 38.0
+939.75 | -5674.0 | 147.725 | 38.0
+963.85 | -5709.0 | 148.0 | 38.0
+【結束 ZE03】
+【ZE04】馬里亞納海溝｜地形與海底剖面
+來源查證 候選可讀，仍待比對｜NOAA ETOPO 2022 · 同源或同系列。僅比剖面第 21 點（144.5°, 12.0°）。ETOPO1 -9971 m，ETOPO 2022 最近格心 -10511.0 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+延伸核對 NOAA ETOPO 2022｜同源或同系列
+https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6120][19470]
+僅比剖面第 21 點（144.5°, 12.0°）。ETOPO1 -9971 m，ETOPO 2022 最近格心 -10511.0 m。兩版可能共用資料，取樣、解析度與基準不同，不得當成地形變遷。
+https://hch-stack.github.io/GeoTeachAI/review/ZE04.json
+完整固定表 41 筆
+圖上單位 line 公里、公尺、度
+ZE04 馬里亞納海溝｜地形與海底剖面
+ETOPO1（2009 版）｜公里、公尺、度
+依表序沿線取樣，球面距離以半徑6371公里估計。1角分格網經內插，負值為海平面以下。垂直軸放大，非實測坡度或航海圖。
+NOAA NGDC via OpenTopoData · ETOPO1 · 馬里亞納海溝｜地形與海底剖面 · GeoTeachAI 教學節錄及整理
+NOAA 公眾領域資料 · Amante & Eakins (2009) https://doi.org/10.7289/V5C8276M
+來源 https://api.opentopodata.org/v1/etopo1?locations=12.0,139.00000|12.0,139.27500|12.0,139.55000|12.0,139.82500|12.0,140.10000|12.0,140.37500|12.0,140.65000|12.0,140.92500|12.0,141.20000|12.0,141.47500|12.0,141.75000|12.0,142.02500|12.0,142.30000|12.0,142.57500|12.0,142.85000|12.0,143.12500|12.0,143.40000|12.0,143.67500|12.0,143.95000|12.0,144.22500|12.0,144.50000|12.0,144.77500|12.0,145.05000|12.0,145.32500|12.0,145.60000|12.0,145.87500|12.0,146.15000|12.0,146.42500|12.0,146.70000|12.0,146.97500|12.0,147.25000|12.0,147.52500|12.0,147.80000|12.0,148.07500|12.0,148.35000|12.0,148.62500|12.0,148.90000|12.0,149.17500|12.0,149.45000|12.0,149.72500|12.0,150.00000
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/ZE04.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py ZE04 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/ZE04-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/ZE04.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/ZE04.csv
+共 41 筆。第一列核對 0 | -5460.0 | 139.0 | 12.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/ZE04.json
+畫圖 1 馬里亞納海溝 · 高程（公尺）／沿線距離（公里） line  https://hch-stack.github.io/GeoTeachAI/?id=ZE04&year=snapshot&chart=line
+距起點公里 | 高程公尺 | 經度 | 緯度
+0 | -5460.0 | 139.0 | 12.0
+29.91 | -4338.0 | 139.275 | 12.0
+59.82 | -3694.0 | 139.55 | 12.0
+89.73 | -3418.0 | 139.825 | 12.0
+119.64 | -3693.0 | 140.1 | 12.0
+149.55 | -3947.0 | 140.375 | 12.0
+179.46 | -4044.0 | 140.65 | 12.0
+209.37 | -4511.0 | 140.925 | 12.0
+239.28 | -4349.0 | 141.2 | 12.0
+269.19 | -1736.0 | 141.475 | 12.0
+299.1 | -2824.0 | 141.75 | 12.0
+329.01 | -4574.0 | 142.025 | 12.0
+358.92 | -2715.0 | 142.3 | 12.0
+388.84 | -3322.0 | 142.575 | 12.0
+418.75 | -3078.0 | 142.85 | 12.0
+448.66 | -3924.0 | 143.125 | 12.0
+478.57 | -3257.0 | 143.4 | 12.0
+508.48 | -3865.0 | 143.675 | 12.0
+538.39 | -7657.0 | 143.95 | 12.0
+568.3 | -8404.0 | 144.225 | 12.0
+598.21 | -9971.0 | 144.5 | 12.0
+628.12 | -8919.0 | 144.775 | 12.0
+658.03 | -7961.0 | 145.05 | 12.0
+687.94 | -6898.0 | 145.325 | 12.0
+717.85 | -6521.0 | 145.6 | 12.0
+747.76 | -6232.0 | 145.875 | 12.0
+777.67 | -6163.0 | 146.15 | 12.0
+807.58 | -5703.0 | 146.425 | 12.0
+837.49 | -3557.0 | 146.7 | 12.0
+867.4 | -5733.0 | 146.975 | 12.0
+897.31 | -5523.0 | 147.25 | 12.0
+927.22 | -5666.0 | 147.525 | 12.0
+957.13 | -5647.0 | 147.8 | 12.0
+987.04 | -5652.0 | 148.075 | 12.0
+1016.95 | -5737.0 | 148.35 | 12.0
+1046.86 | -5699.0 | 148.625 | 12.0
+1076.77 | -5756.0 | 148.9 | 12.0
+1106.68 | -5845.0 | 149.175 | 12.0
+1136.59 | -5881.0 | 149.45 | 12.0
+1166.51 | -5913.0 | 149.725 | 12.0
+1196.42 | -5919.0 | 150.0 | 12.0
+【結束 ZE04】

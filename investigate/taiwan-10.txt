@@ -1,0 +1,300 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【AG306】農情調查｜單一作物規模排名-按產量
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/7302
+已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG306.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgcropsigqty_cond.jsp
+【結束 AG306】
+【AG307】農情調查｜單一年度作物種植面積排名-依作物類別
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/7302
+已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG307.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgprodcrop_cond.jsp
+【結束 AG307】
+【AG308】農情調查｜單一年度作物產量排名-依作物類別
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/7302
+已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG308.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgprodcropqty_cond.jsp
+【結束 AG308】
+【AG309】農情調查｜全鄉鎮單一作物規模排名-按種植面積
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/7302
+已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG309.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgcropmeaqty_all_cond.jsp
+【結束 AG309】
+【AG310】農情調查｜全鄉鎮單一作物規模排名-按產量
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/7302
+已讀「農情調查」欄位說明。核對作物代碼、單位、期作與鄉鎮後再彙總。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG310.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgcropmea_all_cond.jsp
+【結束 AG310】
+【AG311】農情調查｜鄉鎮稻作查詢
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「臺灣地區稻作種植、收穫面積及產量」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/94976
+已讀「臺灣地區稻作種植、收穫面積及產量」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG311.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgricetown_cond.jsp
+【結束 AG311】
+【AG312】農情調查｜縣市稻作查詢
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「臺灣各縣市稻米生產－種植及收穫面積(年)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/95741
+已讀「臺灣各縣市稻米生產－種植及收穫面積(年)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG312.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgricecity_cond.jsp
+【結束 AG312】
+【AG313】農情調查｜各項稻作同期比較查詢
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「稻米按種類分生產量(稻穀)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/95736
+已讀「稻米按種類分生產量(稻穀)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG313.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgricecomp_cond.jsp
+【結束 AG313】
+【AG314】農情調查｜各項稻作產量排序查詢
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「稻米按種類分生產量(稻穀)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/95736
+已讀「稻米按種類分生產量(稻穀)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG314.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgricesigqty_cond.jsp
+【結束 AG314】
+【AG315】農情調查｜各項稻作規模別排序查詢
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「臺灣各縣市稻米生產－種植及收穫面積(年)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/95741
+已讀「臺灣各縣市稻米生產－種植及收穫面積(年)」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG315.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgricemeaqty_cond.jsp
+【結束 AG315】
+【AG316】農情調查｜各項稻作規模別排序查詢(全部鄉鎮)
+來源查證 候選可讀，仍待比對｜農業部 · 可能共用資料，待追溯。已讀「臺灣地區稻作種植、收穫面積及產量」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+延伸核對 農業部｜可能共用資料，待追溯
+https://data.gov.tw/api/v2/rest/dataset/94976
+已讀「臺灣地區稻作種植、收穫面積及產量」欄位說明。只比較總量或地區，先查種類、稻穀與糙米及期作；若無鄉鎮欄不能核地方排名。農業部資料可能同源，未核對數值。
+https://hch-stack.github.io/GeoTeachAI/review/AG316.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://agr.afa.gov.tw/afa/pgricemeaqty_all_cond.jsp
+【結束 AG316】
+【AG403】臺北市農情調查｜分區果品面積與產量
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/121529
+https://hch-stack.github.io/GeoTeachAI/review/AG403.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.taipei/api/dataset/bdf63e66-1d96-459c-bb6d-48ec6209dcf8/resource/84938afa-1216-49ad-b746-09dd187aac71/download
+https://data.gov.tw/dataset/121529
+【結束 AG403】
+【AG409】臺南市農產面積及產量
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/52989
+https://hch-stack.github.io/GeoTeachAI/review/AG409.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://soa.tainan.gov.tw/Api/Service/Get/c26e9c10-ac94-471a-aaae-a667d188ef4e
+https://data.gov.tw/dataset/52989
+【結束 AG409】
+【AG410】全臺縣市農產作物產量
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/113776
+https://hch-stack.github.io/GeoTeachAI/review/AG410.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS8zOTE5NC8zZDA5N2Y4OS1mNzNjLTQ0ZDItYmIwOC03YmQ3NDI0OTEyNTMuY3N2&n=5Zyw5pa55Ym155Sf6LOH5paZ5bqrX%2bi%2bsueUouS9nOeJqeeUoumHjy5jc3Y%3d&icon=.csv
+https://data.gov.tw/dataset/113776
+【結束 AG410】
+【AG411】全臺縣市作物結構及收穫面積
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/113774
+https://hch-stack.github.io/GeoTeachAI/review/AG411.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://ws.ndc.gov.tw/Download.ashx?u=LzAwMS9hZG1pbmlzdHJhdG9yLzEwL3JlbGZpbGUvNTc4MS8zOTE5Ni84NGE5OTc3YS1jZDA1LTQ0MjctYTQ1MS1jYTg4ZDJhNmIxNTMuY3N2&n=5Zyw5pa55Ym155Sf6LOH5paZ5bqrX%2bi%2bsueUouWPiuS9nOeJqee1kOaniy5jc3Y%3d&icon=.csv
+https://data.gov.tw/dataset/113774
+【結束 AG411】
+【AG412】臺中市各區雜糧生產
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/91786
+https://hch-stack.github.io/GeoTeachAI/review/AG412.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=7f177572-fd99-4974-830d-f35973b958a9
+https://data.gov.tw/dataset/91786
+【結束 AG412】
+【AG416】臺中市各區花卉生產
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/91790
+https://hch-stack.github.io/GeoTeachAI/review/AG416.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=4269e7a6-8fd4-4f4d-9f9e-a6c2a772ebab
+https://data.gov.tw/dataset/91790
+【結束 AG416】
+【AG417】桃園市107年農產面積及產量
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/105746
+https://hch-stack.github.io/GeoTeachAI/review/AG417.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://opendata.tycg.gov.tw/api/dataset/4a4159d2-3d50-4b24-b3c3-547e015ae504/resource/940c9ca9-fe7e-4cb7-b23b-511c4d148c85/download
+https://data.gov.tw/dataset/105746
+【結束 AG417】
+【AG419】臺灣104年農牧戶稻作規模
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/72572
+https://hch-stack.github.io/GeoTeachAI/review/AG419.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231812/MP01022.xml
+https://data.gov.tw/dataset/72572
+【結束 AG419】
+【AG420】臺灣104年農牧場作物種植情形
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/72611
+https://hch-stack.github.io/GeoTeachAI/review/AG420.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231809/MP01061.xml
+https://data.gov.tw/dataset/72611
+【結束 AG420】
+【AG421】臺灣104年農牧戶作物種植情形
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/72581
+https://hch-stack.github.io/GeoTeachAI/review/AG421.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://ws.dgbas.gov.tw/001/Upload/461/relfile/11525/231812/MP01031.xml
+https://data.gov.tw/dataset/72581
+【結束 AG421】
+【AG423】臺南白河區蓮子作物分布
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/100203
+https://hch-stack.github.io/GeoTeachAI/review/AG423.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.tainan.gov.tw/Resource/b186dc65-d9ec-45ac-adab-f499d3e689dc?fileId=1f9061a8-3c75-4ea8-844d-68665143519f&importFileType=ShapeFile&handler=DLGisFile
+https://data.gov.tw/dataset/100203
+【結束 AG423】
+【AG424】臺南白河區香蕉作物分布
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/100204
+https://hch-stack.github.io/GeoTeachAI/review/AG424.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.tainan.gov.tw/Resource/b32cda27-4513-4b41-a025-86e8d6d4ea14?fileId=6b856f98-e3f4-4d43-82d2-13624213113f&importFileType=ShapeFile&handler=DLGisFile
+https://data.gov.tw/dataset/100204
+【結束 AG424】
+【AG425】臺南白河區二期稻米分布
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/100205
+https://hch-stack.github.io/GeoTeachAI/review/AG425.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.tainan.gov.tw/Resource/cd86380b-8452-4878-b87b-b6504782d255?fileId=bb37552d-2d7b-43c3-a656-535223546a62&importFileType=ShapeFile&handler=DLGisFile
+https://data.gov.tw/dataset/100205
+【結束 AG425】
+【AG426】臺北市各區主要果實種植面積及產量
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/138151
+https://hch-stack.github.io/GeoTeachAI/review/AG426.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014304&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+https://data.gov.tw/dataset/138151
+【結束 AG426】
+【AG427】臺北市各區特用作物種植面積及產量
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/138153
+https://hch-stack.github.io/GeoTeachAI/review/AG427.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014202&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+https://data.gov.tw/dataset/138153
+【結束 AG427】
+【AG428】高雄市鳥松區農作物生產報告
+來源查證 已辨認提供機關｜另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/166414
+https://hch-stack.github.io/GeoTeachAI/review/AG428.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://openapi.kcg.gov.tw/Api/Service/Get/10eae163-5dac-45ed-a348-49f814feba2e
+https://data.gov.tw/dataset/166414
+【結束 AG428】
+【FARMRICEC】2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量
+來源查證 同源核算｜農糧署全年作縣市減鄉鎮合計，保留收量公斤差額。
+同源核算 https://hch-stack.github.io/GeoTeachAI/investigate/crops.txt
+核查線索（未必獨立）
+https://hch-stack.github.io/GeoTeachAI/api/FARMRICEC.json
+https://hch-stack.github.io/GeoTeachAI/api/FARMRICET.json
+既有比對 {"cards":["FARMRICEC","FARMRICET"],"matched":18,"unmatched":[],"county_minus_towns_kg":{}}
+https://hch-stack.github.io/GeoTeachAI/review/FARMRICEC.json
+完整固定表 18 筆
+圖上單位 symbol 公頃
+圖上單位 symbol 公斤
+FARMRICEC 2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量
+2025 年全年作｜公頃、公斤
+未列地區不是零。全年面積可重複計作，不等於土地面積。勿混加縣市與鄉鎮。稉稻、硬秈稻、軟秈稻、稉糯稻、秈糯稻、陸稻逐區加總，非糙米。
+農業部農糧署農情報告資源網，GeoTeachAI 整理及配對行政區。
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://agr.afa.gov.tw/afa/pgricecity_cond.jsp
+來源 https://data.gov.tw/dataset/174507
+查核 https://hch-stack.github.io/GeoTeachAI/api/crop-audit.json
+計算官方單產前需查收穫或結實面積，不可直接採用種植面積。
+建議 以圓面積比較總量，半徑與數值平方根成正比，圓心是代表點。 留意 比較圓面積，不比較半徑或行政區面積。未列不補零。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/FARMRICEC.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py FARMRICEC 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/county.txt
+另取界線 county https://hch-stack.github.io/GeoTeachAI/geo/county.json
+內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/FARMRICEC-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/FARMRICEC.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/FARMRICEC.csv
+共 18 筆。第一列核對 宜蘭縣 | 10002 | 11078.87 | 73096110
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/FARMRICEC.json
+配對 按代碼及全名配對，圓面積代表第3欄實際種植面積。灰色未列，不得填零。
+配對 按代碼及全名配對，圓面積代表第4欄稻穀總產量。灰色未列，不得填零。
+畫圖 1 2025 稻米（六類稻作）｜各縣市實際種植面積（公頃） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARMRICEC&year=2025&chart=symbol&metric=%E5%AF%A6%E9%9A%9B%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=county
+畫圖 2 2025 稻米（六類稻作）｜各縣市稻穀總產量（公斤） symbol county https://hch-stack.github.io/GeoTeachAI/?id=FARMRICEC&year=2025&chart=symbol&metric=%E7%A8%BB%E7%A9%80%E7%B8%BD%E7%94%A2%E9%87%8F&scale=county
+行政區 | 行政區代碼 | 實際種植面積_公頃 | 稻穀總產量_公斤
+宜蘭縣 | 10002 | 11078.87 | 73096110
+新竹縣 | 10004 | 7193.84 | 38225318
+苗栗縣 | 10005 | 10565.94 | 66821186
+彰化縣 | 10007 | 44275.61 | 314153151
+南投縣 | 10008 | 4127.20 | 29257966
+雲林縣 | 10009 | 34777.26 | 266868288
+嘉義縣 | 10010 | 25287.92 | 184436524
+屏東縣 | 10013 | 6802.69 | 44374327
+臺東縣 | 10014 | 12606.97 | 69787463
+花蓮縣 | 10015 | 15781.76 | 91828616
+新竹市 | 10018 | 1088.02 | 5892255
+嘉義市 | 10020 | 1263.92 | 8874094
+臺北市 | 63000 | 428.78 | 1736647
+高雄市 | 64000 | 4933.21 | 29813422
+新北市 | 65000 | 137.45 | 772699
+臺中市 | 66000 | 21850.52 | 137487034
+臺南市 | 67000 | 17919.54 | 124182690
+桃園市 | 68000 | 13718.84 | 79275949
+【結束 FARMRICEC】

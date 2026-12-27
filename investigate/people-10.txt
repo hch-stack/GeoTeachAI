@@ -1,0 +1,354 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-SI5201】都市安全管理衛生服務比例（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SH.STA.SMSS.UR.ZS": "WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene, World Health Organization (WHO), uri: washdata.org, note: Aggregate data by groups are computed based on the groupings for the World Bank fiscal year in which the data was released by the WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene., publisher: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene (washdata.org), date accessed: 2025-09-30, date published: 2025-08-25;\nUN Children's Fund (UNICEF), uri: washdata.org, note: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SH.STA.SMSS.UR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5201.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SH.STA.SMSS.UR.ZS
+https://api.worldbank.org/v2/country/all/indicator/SH.STA.SMSS.UR.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5201】
+【G-SI5205】15至19歲女性生育率（‰）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.ADO.TFRT": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.ADO.TFRT?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5205.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.ADO.TFRT
+https://api.worldbank.org/v2/country/all/indicator/SP.ADO.TFRT?date=2022&format=json&per_page=400
+【結束 G-SI5205】
+【G-SI5208】女性人口占比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.TOTL.FE.ZS": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on age/sex distributions of United Nations Population Division's World Population Prospects: 2022 Revision"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.TOTL.FE.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5208.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.TOTL.FE.ZS
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.TOTL.FE.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5208】
+【G-SI5209】女性中80歲以上人口占比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.80UP.FE.5Y": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.80UP.FE.5Y?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5209.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.80UP.FE.5Y
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.80UP.FE.5Y?date=2022&format=json&per_page=400
+【結束 G-SI5209】
+【G-SI5210】男性中80歲以上人口占比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.80UP.MA.5Y": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.80UP.MA.5Y?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5210.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.80UP.MA.5Y
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.80UP.MA.5Y?date=2022&format=json&per_page=400
+【結束 G-SI5210】
+【G-SI5213】15歲以上就業人口比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SL.EMP.TOTL.SP.ZS": "ILO Modelled Estimates database (ILOEST), International Labour Organization (ILO), uri: https://ilostat.ilo.org/data/bulk/, publisher: ILOSTAT, type: external database, date accessed: January 17, 2026"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SL.EMP.TOTL.SP.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5213.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SL.EMP.TOTL.SP.ZS
+https://api.worldbank.org/v2/country/all/indicator/SL.EMP.TOTL.SP.ZS?date=2022&format=json&per_page=400
+【結束 G-SI5213】
+【G-SI5219】0至14歲人口數（人）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.0014.TO": "Staff estimates, World Bank (WB), note: Staff estimates using the World Bank's total population and age/sex distributions of the United Nations Population Division's World Population Prospects., publisher: World Bank staff estimates using the World Bank's total population and age/sex distributions of the United Nations Population Division's data.;\nWorld Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.0014.TO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5219.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.0014.TO
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.0014.TO?date=2022&format=json&per_page=400
+【結束 G-SI5219】
+【G-SI5220】65歲以上人口數（人）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.65UP.TO": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.65UP.TO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5220.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.65UP.TO
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO?date=2022&format=json&per_page=400
+【結束 G-SI5220】
+【G-SI5221】15至64歲人口數（人）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.1564.TO": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.1564.TO?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5221.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.POP.1564.TO
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.1564.TO?date=2022&format=json&per_page=400
+【結束 G-SI5221】
+【G-SI5222】鄉村人口數（人）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.RUR.TOTL": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.RUR.TOTL?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-SI5222.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.RUR.TOTL
+https://api.worldbank.org/v2/country/all/indicator/SP.RUR.TOTL?date=2022&format=json&per_page=400
+【結束 G-SI5222】
+【G-TH5301】都市地表熱島的城郊對照
+來源查證 多站待判定｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。
+核查線索（未必獨立）
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://doi.org/10.5066/P9OGBGM6
+https://www.usgs.gov/landsat-missions/landsat-data-access
+https://hch-stack.github.io/GeoTeachAI/review/G-TH5301.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC08_L2SP_117043_20240804_02_T1
+https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC08_L2SP_117043_20240804_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+https://doi.org/10.5066/P9OGBGM6
+https://www.usgs.gov/landsat-missions/landsat-data-access
+【結束 G-TH5301】
+【G-TW5102】6 歲與 12 歲戶籍人口差距
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5102.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5102】
+【G-TW5103】青少年在學齡人口中的比重
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5103.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5103】
+【G-TW5104】青年人口的區位商數
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5104.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5104】
+【G-TW5106】中年人口在工作年齡層中的占比
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5106.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5106】
+【G-TW5107】每百名長者中的高齡長者
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5107.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5107】
+【G-TW5108】百歲人口的相對規模
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5108.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5108】
+【G-TW5112】縣內人口最多兩地的集中程度
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5112.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5112】
+【G-TW5113】縣內人口前兩名鄉鎮市的規模比
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5113.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5113】
+【G-TW5114】設籍高密度行政區的人口比重
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5114.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5114】
+【G-TW5115】涵蓋半數人口所需的最少行政區占比
+來源查證 已辨認提供機關｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5115.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5115】
+【G-W1301】可用電人口占比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1301.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+【結束 G-W1301】
+【G-W1603】小學末年級新入讀人數與該年級適齡人口之比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SE.PRM.CMPT.ZS": "Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SE.PRM.CMPT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-W1603.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SE.PRM.CMPT.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SE.PRM.CMPT.ZS
+【結束 G-W1603】
+【G-WB5117】淨遷移人數（人）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SM.POP.NETM": "World Population Prospects, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SM.POP.NETM?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5117.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SM.POP.NETM
+https://api.worldbank.org/v2/country/all/indicator/SM.POP.NETM?date=2022&format=json&per_page=400
+【結束 G-WB5117】
+【G-Y036】都市供電普及率
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.UR.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.UR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y036.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS
+https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.UR.ZS?date=2022&format=json&per_page=400
+【結束 G-Y036】
+【G-Y054】貧民區人口占比
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.SLUM.UR.ZS": "Urban Indicators Database, UN Human Settlements Programme (UN-Habitat), uri: https://data.unhabitat.org/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.SLUM.UR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y054.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EN.POP.SLUM.UR.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.POP.SLUM.UR.ZS
+【結束 G-Y054】
+【G-Y055】最大城市人口占都市人口（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.URB.LCTY.UR.ZS": "World Urbanization Prospects 2018, United Nations (UN), uri: https://population.un.org/wup/, publisher: UN Population Division, date published: 2018"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.URB.LCTY.UR.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y055.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/EN.URB.LCTY.UR.ZS
+https://api.worldbank.org/v2/country/all/indicator/EN.URB.LCTY.UR.ZS?date=2022&format=json&per_page=400
+【結束 G-Y055】
+【G-Y056】逾百萬人口都市群人口占總人口比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.URB.MCTY.TL.ZS": "World Urbanization Prospects 2018, United Nations (UN), uri: https://population.un.org/wup/, publisher: UN Population Division, date published: 2018"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.URB.MCTY.TL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y056.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/EN.URB.MCTY.TL.ZS?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/EN.URB.MCTY.TL.ZS
+【結束 G-Y056】
+【G-Y057】鄉村人口年成長率（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.RUR.TOTL.ZG": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.RUR.TOTL.ZG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y057.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.RUR.TOTL.ZG
+https://api.worldbank.org/v2/country/all/indicator/SP.RUR.TOTL.ZG?date=2022&format=json&per_page=400
+【結束 G-Y057】
+【G-Y058】都市人口年成長率（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.URB.GROW": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.URB.GROW?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y058.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/SP.URB.GROW
+https://api.worldbank.org/v2/country/all/indicator/SP.URB.GROW?date=2022&format=json&per_page=400
+【結束 G-Y058】
+【G-Y068】上網人口占比（%）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"IT.NET.USER.ZS": "World Telecommunication/ICT Indicators Database, International Telecommunication Union (ITU), uri: https://datahub.itu.int/"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/IT.NET.USER.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y068.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/IT.NET.USER.ZS
+https://api.worldbank.org/v2/country/all/indicator/IT.NET.USER.ZS?date=2022&format=json&per_page=400
+【結束 G-Y068】
+【G-Y069】每百萬人口研發研究人員（全時約當量）
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.POP.SCIE.RD.P6": "Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources/bulk, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2025-03-26, date published: 2025-02"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.POP.SCIE.RD.P6?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y069.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SP.POP.SCIE.RD.P6?date=2022&format=json&per_page=400
+https://data.worldbank.org/indicator/SP.POP.SCIE.RD.P6
+【結束 G-Y069】
+【G-Y074】國際移民存量占比
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SM.POP.TOTL.ZS": "International Migrant Stock, United Nations (UN), publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SM.POP.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-Y074.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://api.worldbank.org/v2/country/all/indicator/SM.POP.TOTL.ZS?date=2024&format=json&per_page=400
+https://data.worldbank.org/indicator/SM.POP.TOTL.ZS
+【結束 G-Y074】

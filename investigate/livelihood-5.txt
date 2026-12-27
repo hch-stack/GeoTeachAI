@@ -1,0 +1,309 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG17】西亞｜石油租與產業占比
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.PETR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.", "NV.IND.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.PETR.RT.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.IND.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG17.json
+完整固定表 33 筆
+圖上單位 line 石油租占GDP（%）
+圖上單位 line 工業含營造業增加值占GDP（%）
+圖上單位 scatter %、%
+RG17 西亞｜石油租與產業占比
+沙烏地阿拉伯、阿曼、科威特｜2010–2020，共同有值 11 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。石油租占GDP：受成本和價格影響，非產油量。工業含營造業增加值占GDP：包括採礦與營造。
+The World Bank: World Development Indicators: NY.GDP.PETR.RT.ZS Oil rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations. | NV.IND.TOTL.ZS Industry, including construction, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS
+來源 https://data.worldbank.org/indicator/NV.IND.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PETR.RT.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG17.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG17 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG17-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG17.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG17.csv
+共 33 筆。第一列核對 沙烏地阿拉伯 | SAU | 2010 | 37.9011314342465 | 58.0314401714882
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG17.json
+畫圖 1 科威特｜石油租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=line&country=KWT&metric=NY.GDP.PETR.RT.ZS
+畫圖 2 科威特｜工業含營造業增加值占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=line&country=KWT&metric=NV.IND.TOTL.ZS
+畫圖 3 科威特｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=scatter&country=KWT
+畫圖 4 阿曼｜石油租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=line&country=OMN&metric=NY.GDP.PETR.RT.ZS
+畫圖 5 阿曼｜工業含營造業增加值占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=line&country=OMN&metric=NV.IND.TOTL.ZS
+畫圖 6 阿曼｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=scatter&country=OMN
+畫圖 7 沙烏地阿拉伯｜石油租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=line&country=SAU&metric=NY.GDP.PETR.RT.ZS
+畫圖 8 沙烏地阿拉伯｜工業含營造業增加值占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=line&country=SAU&metric=NV.IND.TOTL.ZS
+畫圖 9 沙烏地阿拉伯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG17&year=2010-2020&chart=scatter&country=SAU
+經濟體 | 代碼 | 年份 | 石油租占GDP（%） | 工業含營造業增加值占GDP（%）
+沙烏地阿拉伯 | SAU | 2010 | 37.9011314342465 | 58.0314401714882
+沙烏地阿拉伯 | SAU | 2011 | 49.1612188808623 | 63.0803869808085
+沙烏地阿拉伯 | SAU | 2012 | 47.4093852263553 | 61.9428982819125
+沙烏地阿拉伯 | SAU | 2013 | 44.4564985480281 | 58.9702568849547
+沙烏地阿拉伯 | SAU | 2014 | 40.3219689900701 | 56.1653404810043
+沙烏地阿拉伯 | SAU | 2015 | 23.9567993223384 | 44.6011697093878
+沙烏地阿拉伯 | SAU | 2016 | 20.0051771356735 | 42.5305962013279
+沙烏地阿拉伯 | SAU | 2017 | 23.6170719123709 | 44.8899324686986
+沙烏地阿拉伯 | SAU | 2018 | 28.0842811588989 | 49.0147439495304
+沙烏地阿拉伯 | SAU | 2019 | 24.3295780055005 | 45.7234459871756
+沙烏地阿拉伯 | SAU | 2020 | 15.9789107766923 | 38.3004545080469
+阿曼 | OMN | 2010 | 32.5688653439524 | 63.2733093237295
+阿曼 | OMN | 2011 | 40.4074409203453 | 68.1872487230601
+阿曼 | OMN | 2012 | 37.5396768679582 | 67.5378696587491
+阿曼 | OMN | 2013 | 35.9895065337986 | 64.9283987461105
+阿曼 | OMN | 2014 | 31.6791185960483 | 62.0562918738146
+阿曼 | OMN | 2015 | 18.8680645519097 | 53.0988656602003
+阿曼 | OMN | 2016 | 16.2724873177614 | 47.9402499394191
+阿曼 | OMN | 2017 | 19.3050063067708 | 49.5943955174432
+阿曼 | OMN | 2018 | 23.7087990780384 | 53.893815370623
+阿曼 | OMN | 2019 | 21.6117797561797 | 51.3792329456517
+阿曼 | OMN | 2020 | 14.994277961787 | 47.1477222892227
+科威特 | KWT | 2010 | 48.1906069290048 | 66.0655582815397
+科威特 | KWT | 2011 | 58.3689295808333 | 72.7249733972566
+科威特 | KWT | 2012 | 57.4129637304674 | 74.8123207433144
+科威特 | KWT | 2013 | 55.5579394462588 | 73.0986938777857
+科威特 | KWT | 2014 | 53.239569150436 | 70.5483167543953
+科威特 | KWT | 2015 | 36.4482994431389 | 55.9358456541559
+科威特 | KWT | 2016 | 31.6732106195044 | 52.134780154177
+科威特 | KWT | 2017 | 36.0090908245608 | 55.6192158978196
+科威特 | KWT | 2018 | 44.0490671354298 | 60.1276537174576
+科威特 | KWT | 2019 | 38.6553473115018 | 57.7186566770031
+科威特 | KWT | 2020 | 27.5816891390019 | 48.4612101735294
+【結束 RG17】
+【RG20】北非｜可耕地與穀物產量效率
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.ARBL.ZS": "FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.YLD.CREL.KG": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.ARBL.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.YLD.CREL.KG?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG20.json
+完整固定表 45 筆
+圖上單位 line 可耕地占土地面積（%）
+圖上單位 line 穀物單位面積產量（公斤／公頃）
+圖上單位 scatter %、公斤／公頃
+RG20 北非｜可耕地與穀物產量效率
+埃及、突尼西亞、摩洛哥｜2010–2024，共同有值 15 年｜%、公斤／公頃
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+The World Bank: World Development Indicators: AG.LND.ARBL.ZS Arable land (% of land area) — FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.YLD.CREL.KG?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG20.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG20 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG20-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG20.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG20.csv
+共 45 筆。第一列核對 埃及 | EGY | 2010 | 2.88613190014566 | 6504.3
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG20.json
+畫圖 1 埃及｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=EGY&metric=AG.LND.ARBL.ZS
+畫圖 2 埃及｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=EGY&metric=AG.YLD.CREL.KG
+畫圖 3 埃及｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=scatter&country=EGY
+畫圖 4 摩洛哥｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=MAR&metric=AG.LND.ARBL.ZS
+畫圖 5 摩洛哥｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=MAR&metric=AG.YLD.CREL.KG
+畫圖 6 摩洛哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=scatter&country=MAR
+畫圖 7 突尼西亞｜可耕地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=TUN&metric=AG.LND.ARBL.ZS
+畫圖 8 突尼西亞｜穀物單位面積產量（公斤／公頃） line  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=TUN&metric=AG.YLD.CREL.KG
+畫圖 9 突尼西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=scatter&country=TUN
+經濟體 | 代碼 | 年份 | 可耕地占土地面積（%） | 穀物單位面積產量（公斤／公頃）
+埃及 | EGY | 2010 | 2.88613190014566 | 6504.3
+埃及 | EGY | 2011 | 2.82083479833241 | 7246.3
+埃及 | EGY | 2012 | 2.84193078507208 | 7269.0
+埃及 | EGY | 2013 | 2.72034758149581 | 7285.3
+埃及 | EGY | 2014 | 2.65225777286654 | 7085.0
+埃及 | EGY | 2015 | 2.87897644281481 | 7117.3
+埃及 | EGY | 2016 | 2.79950313928374 | 7251.5
+埃及 | EGY | 2017 | 2.92527881862474 | 7400.6
+埃及 | EGY | 2018 | 3.06293636044 | 6776.0
+埃及 | EGY | 2019 | 3.23371339595158 | 6043.8
+埃及 | EGY | 2020 | 3.38038073233211 | 7164.2
+埃及 | EGY | 2021 | 3.09206891355668 | 7335.7
+埃及 | EGY | 2022 | 3.11818775428198 | 7077.6
+埃及 | EGY | 2023 | 3.17745743131247 | 7356.3
+埃及 | EGY | 2024 | 3.28896478979356 | 7360.4
+突尼西亞 | TUN | 2010 | 18.1707003089598 | 1694.1
+突尼西亞 | TUN | 2011 | 18.2736869207003 | 1710.8
+突尼西亞 | TUN | 2012 | 18.3316168898043 | 1674.3
+突尼西亞 | TUN | 2013 | 18.3638002059732 | 1136.2
+突尼西亞 | TUN | 2014 | 16.6580844490216 | 1805.8
+突尼西亞 | TUN | 2015 | 16.5422245108136 | 1102.7
+突尼西亞 | TUN | 2016 | 16.5010298661174 | 1541.2
+突尼西亞 | TUN | 2017 | 16.7797373841401 | 1304.0
+突尼西亞 | TUN | 2018 | 16.5396498455201 | 1223.4
+突尼西亞 | TUN | 2019 | 16.5396498455201 | 1946.8
+突尼西亞 | TUN | 2020 | 18.2241246138002 | 1324.4
+突尼西亞 | TUN | 2021 | 18.2241246138002 | 1451.5
+突尼西亞 | TUN | 2022 | 17.8437178166838 | 1640.1
+突尼西亞 | TUN | 2023 | 17.8437178166838 | 1300.5
+突尼西亞 | TUN | 2024 | 17.8437178166838 | 1891.1
+摩洛哥 | MAR | 2010 | 17.3186197624916 | 1547.5
+摩洛哥 | MAR | 2011 | 17.4855478377773 | 1614.4
+摩洛哥 | MAR | 2012 | 18.0304727761595 | 1016.6
+摩洛哥 | MAR | 2013 | 17.5309209052207 | 1828.3
+摩洛哥 | MAR | 2014 | 17.0313690342819 | 1454.3
+摩洛哥 | MAR | 2015 | 16.7987900515348 | 2140.7
+摩洛哥 | MAR | 2016 | 18.4203450593771 | 936.0
+摩洛哥 | MAR | 2017 | 18.8634532825454 | 1757.4
+摩洛哥 | MAR | 2018 | 17.5939305399955 | 2263.2
+摩洛哥 | MAR | 2019 | 15.4581313018149 | 1453.6
+摩洛哥 | MAR | 2020 | 15.68695944432 | 747.4
+摩洛哥 | MAR | 2021 | 15.7640600492942 | 2328.7
+摩洛哥 | MAR | 2022 | 15.9299563074165 | 943.3
+摩洛哥 | MAR | 2023 | 16.0508709388304 | 1482.1
+摩洛哥 | MAR | 2024 | 15.836029576518 | 1240.1
+【結束 RG20】
+【RG23】非洲之角｜電力近用與發電結構
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.ELC.ACCS.ZS": "SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023", "EG.ELC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.ELC.ACCS.ZS?format=json
+https://api.worldbank.org/v2/indicator/EG.ELC.RNEW.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG23.json
+完整固定表 18 筆
+圖上單位 line 可使用電力人口比例（%）
+圖上單位 line 再生能源發電占總發電（%）
+圖上單位 scatter %、%
+RG23 非洲之角｜電力近用與發電結構
+衣索比亞、肯亞｜2010–2020，共同有值 9 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可使用電力人口比例：EG.ELC.ACCS.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C19 重疊，勿重計。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+The World Bank: World Development Indicators: EG.ELC.ACCS.ZS Access to electricity (% of population) — SDG 7.1.1 Electrification Dataset, World Bank (WB), uri: https://trackingsdg7.esmap.org/downloads, note: Data is downloaded from ESMAP website. Data is released when a new Tracking SDG7 report is released., publisher: World Bank (WB), date accessed: 2024-05-16, date published: 2023 | EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.ACCS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG23.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG23 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG23-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG23.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG23.csv
+共 18 筆。第一列核對 衣索比亞 | ETH | 2010 | 25.5 | 99.5631378827296
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG23.json
+畫圖 1 衣索比亞｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=ETH&metric=EG.ELC.ACCS.ZS
+畫圖 2 衣索比亞｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=ETH&metric=EG.ELC.RNEW.ZS
+畫圖 3 衣索比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=scatter&country=ETH
+畫圖 4 肯亞｜可使用電力人口比例（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=KEN&metric=EG.ELC.ACCS.ZS
+畫圖 5 肯亞｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=line&country=KEN&metric=EG.ELC.RNEW.ZS
+畫圖 6 肯亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG23&year=2010-2020&chart=scatter&country=KEN
+經濟體 | 代碼 | 年份 | 可使用電力人口比例（%） | 再生能源發電占總發電（%）
+衣索比亞 | ETH | 2010 | 25.5 | 99.5631378827296
+衣索比亞 | ETH | 2011 | 23.0 | 99.8761438939729
+衣索比亞 | ETH | 2014 | 27.2 | 77.6623963036858
+衣索比亞 | ETH | 2015 | 29.0 | 91.560172331259
+衣索比亞 | ETH | 2016 | 42.9 | 83.6703821656051
+衣索比亞 | ETH | 2017 | 44.3 | 94.8154205607477
+衣索比亞 | ETH | 2018 | 44.8 | 91.046487674243
+衣索比亞 | ETH | 2019 | 48.0 | 96.5295834438843
+衣索比亞 | ETH | 2020 | 51.1 | 95.2654699450098
+肯亞 | KEN | 2010 | 19.2 | 62.7448651669694
+肯亞 | KEN | 2011 | 36.2 | 67.8164983164983
+肯亞 | KEN | 2014 | 36.0 | 77.1617567126862
+肯亞 | KEN | 2015 | 41.6 | 85.6406490705556
+肯亞 | KEN | 2016 | 53.1 | 83.5605809533093
+肯亞 | KEN | 2017 | 55.8 | 81.4669820428654
+肯亞 | KEN | 2018 | 61.2 | 79.3964402727353
+肯亞 | KEN | 2019 | 69.7 | 81.5853236413984
+肯亞 | KEN | 2020 | 71.5 | 83.1580658964484
+【結束 RG23】
+【RG27】北歐｜再生能源的兩種比例
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.FEC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25", "EG.ELC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.FEC.RNEW.ZS?format=json
+https://api.worldbank.org/v2/indicator/EG.ELC.RNEW.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG27.json
+完整固定表 48 筆
+圖上單位 line 再生能源占最終能源消費（%）
+圖上單位 line 再生能源發電占總發電（%）
+圖上單位 scatter %、%
+RG27 北歐｜再生能源的兩種比例
+丹麥、瑞典、挪威、芬蘭｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+The World Bank: World Development Indicators: EG.FEC.RNEW.ZS Renewable energy consumption (% of total final energy consumption) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.FEC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EG.ELC.RNEW.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG27.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG27 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG27-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG27.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG27.csv
+共 48 筆。第一列核對 丹麥 | DNK | 2010 | 21.2 | 31.9833770778653
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG27.json
+畫圖 1 丹麥｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=DNK&metric=EG.FEC.RNEW.ZS
+畫圖 2 丹麥｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=DNK&metric=EG.ELC.RNEW.ZS
+畫圖 3 丹麥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=DNK
+畫圖 4 芬蘭｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=FIN&metric=EG.FEC.RNEW.ZS
+畫圖 5 芬蘭｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=FIN&metric=EG.ELC.RNEW.ZS
+畫圖 6 芬蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=FIN
+畫圖 7 挪威｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=NOR&metric=EG.FEC.RNEW.ZS
+畫圖 8 挪威｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=NOR&metric=EG.ELC.RNEW.ZS
+畫圖 9 挪威｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=NOR
+畫圖 10 瑞典｜再生能源占最終能源消費（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=SWE&metric=EG.FEC.RNEW.ZS
+畫圖 11 瑞典｜再生能源發電占總發電（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=SWE&metric=EG.ELC.RNEW.ZS
+畫圖 12 瑞典｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=SWE
+經濟體 | 代碼 | 年份 | 再生能源占最終能源消費（%） | 再生能源發電占總發電（%）
+丹麥 | DNK | 2010 | 21.2 | 31.9833770778653
+丹麥 | DNK | 2011 | 23.8 | 40.2539385165631
+丹麥 | DNK | 2012 | 26.9 | 48.3304234527687
+丹麥 | DNK | 2013 | 27.0 | 45.9608542973922
+丹麥 | DNK | 2014 | 30.2 | 55.8777032065623
+丹麥 | DNK | 2015 | 32.5 | 65.4356254319281
+丹麥 | DNK | 2016 | 32.0 | 60.2201191957561
+丹麥 | DNK | 2017 | 35.0 | 70.2659725356199
+丹麥 | DNK | 2018 | 34.6 | 68.3574368599559
+丹麥 | DNK | 2019 | 37.2 | 78.1718390025749
+丹麥 | DNK | 2020 | 39.5 | 81.6167850181008
+丹麥 | DNK | 2021 | 39.5 | 78.958880484115
+瑞典 | SWE | 2010 | 44.7 | 55.3279007458869
+瑞典 | SWE | 2011 | 45.4 | 55.9888966457232
+瑞典 | SWE | 2012 | 48.3 | 59.0985284670481
+瑞典 | SWE | 2013 | 47.3 | 54.0739916169385
+瑞典 | SWE | 2014 | 48.6 | 55.8687061947248
+瑞典 | SWE | 2015 | 51.9 | 63.3042896269246
+瑞典 | SWE | 2016 | 50.9 | 57.205089417345
+瑞典 | SWE | 2017 | 51.8 | 57.8892541856925
+瑞典 | SWE | 2018 | 51.6 | 55.8097307221542
+瑞典 | SWE | 2019 | 52.9 | 58.7482708873836
+瑞典 | SWE | 2020 | 57.8 | 68.4807090146674
+瑞典 | SWE | 2021 | 57.9 | 67.3919370423404
+挪威 | NOR | 2010 | 56.0 | 95.7593160291513
+挪威 | NOR | 2011 | 56.0 | 96.5850132116451
+挪威 | NOR | 2012 | 56.9 | 97.9886633753886
+挪威 | NOR | 2013 | 56.6 | 97.6981696401933
+挪威 | NOR | 2014 | 55.8 | 97.673290131718
+挪威 | NOR | 2015 | 56.5 | 97.7069237474576
+挪威 | NOR | 2016 | 57.7 | 97.8179707733391
+挪威 | NOR | 2017 | 58.9 | 97.8492507358844
+挪威 | NOR | 2018 | 58.9 | 97.7968415399362
+挪威 | NOR | 2019 | 59.8 | 97.7822483803537
+挪威 | NOR | 2020 | 60.9 | 98.4304584554915
+挪威 | NOR | 2021 | 61.4 | 99.1038297387318
+芬蘭 | FIN | 2010 | 33.4 | 29.9911371693482
+芬蘭 | FIN | 2011 | 35.1 | 32.8917021537122
+芬蘭 | FIN | 2012 | 38.7 | 40.5621280765789
+芬蘭 | FIN | 2013 | 38.5 | 35.9680312109687
+芬蘭 | FIN | 2014 | 41.2 | 38.5804329309484
+芬蘭 | FIN | 2015 | 43.2 | 44.5011880639659
+芬蘭 | FIN | 2016 | 42.4 | 44.2314818854807
+芬蘭 | FIN | 2017 | 44.4 | 46.6140130029768
+芬蘭 | FIN | 2018 | 44.2 | 45.7410016651723
+芬蘭 | FIN | 2019 | 45.4 | 46.4434231609614
+芬蘭 | FIN | 2020 | 47.3 | 51.8681190177141
+芬蘭 | FIN | 2021 | 50.2 | 52.9302986606029
+【結束 RG27】

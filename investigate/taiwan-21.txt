@@ -1,0 +1,288 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【G-TN53002】國中和一般高中名錄重疊多少？
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6088
+https://data.gov.tw/api/v2/rest/dataset/6089
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN53002.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6088
+https://data.gov.tw/dataset/6089
+https://data.gov.tw/dataset/8410
+https://stats.moe.gov.tw/files/opendata/j1_new.csv
+https://stats.moe.gov.tw/files/school/114/high.csv
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TN53002】
+【G-TN53006】兩個東區若合併會怎樣？
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6089
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN53006.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6089
+https://data.gov.tw/dataset/8410
+https://stats.moe.gov.tw/files/school/114/high.csv
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TN53006】
+【G-TN53008】只保留兩表共有鄉鎮會漏掉多少國小？
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6087
+https://data.gov.tw/api/v2/rest/dataset/6088
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN53008.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6087
+https://data.gov.tw/dataset/6088
+https://data.gov.tw/dataset/8410
+https://stats.moe.gov.tw/files/school/114/e1_new.csv
+https://stats.moe.gov.tw/files/opendata/j1_new.csv
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TN53008】
+【G-TN54001】交通要衝的 AED 分布
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/12063
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54001.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/12063
+https://data.gov.tw/dataset/8410
+https://tw-aed.mohw.gov.tw/openData?t=csv
+【結束 G-TN54001】
+【G-TN54002】醫院評鑑與障礙鑑定
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6271
+https://data.gov.tw/api/v2/rest/dataset/6266
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54002.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6271
+https://data.gov.tw/dataset/6266
+https://data.gov.tw/dataset/8410
+https://apiservice.mol.gov.tw/OdService/download/A17000000J-020028-cAw
+https://apiservice.mol.gov.tw/OdService/download/A17000000J-020022-VLx
+【結束 G-TN54002】
+【G-TN54003】AED 與評鑑醫院名冊
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/12063
+https://data.gov.tw/api/v2/rest/dataset/6271
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54003.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/12063
+https://data.gov.tw/dataset/6271
+https://data.gov.tw/dataset/8410
+https://tw-aed.mohw.gov.tw/openData?t=csv
+https://apiservice.mol.gov.tw/OdService/download/A17000000J-020028-cAw
+【結束 G-TN54003】
+【G-TN54005】鐵路與換電設施
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/33425
+https://data.gov.tw/api/v2/rest/dataset/106247
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54005.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/33425
+https://data.gov.tw/dataset/106247
+https://data.gov.tw/dataset/8410
+https://ods.railway.gov.tw/tra-ods-web/ods/download/dataResource/0518b833e8964d53bfea3f7691aea0ee
+https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn
+【結束 G-TN54005】
+【G-TN54006】中油據點與機車換電
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6065
+https://data.gov.tw/api/v2/rest/dataset/106247
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54006.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6065
+https://data.gov.tw/dataset/106247
+https://data.gov.tw/dataset/8410
+https://vipmbr.cpc.com.tw/openData/getStationInfo
+https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn
+【結束 G-TN54006】
+【G-TN54007】加油站的兩項附加服務
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/106247
+https://data.gov.tw/api/v2/rest/dataset/59744
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54007.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/106247
+https://data.gov.tw/dataset/59744
+https://data.gov.tw/dataset/8410
+https://vipmbr.cpc.com.tw/openData/ElectricMotorcycleBatterySwappingStn
+https://vipmbr.cpc.com.tw/CPCSTN/Accessibletoilets.asmx/getAccessibletoiletsData_XML
+【結束 G-TN54007】
+【G-TN54008】週六郵務服務
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/5950
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54008.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/5950
+https://data.gov.tw/dataset/8410
+【結束 G-TN54008】
+【G-TN54009】延時與週六服務
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/5950
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54009.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/5950
+https://data.gov.tw/dataset/8410
+【結束 G-TN54009】
+【G-TN54010】自助郵局與延時服務
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/7965
+https://data.gov.tw/api/v2/rest/dataset/5950
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54010.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/7965
+https://data.gov.tw/dataset/5950
+https://data.gov.tw/dataset/8410
+【結束 G-TN54010】
+【G-TN54011】郵政據點和無障礙公廁
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/5950
+https://data.gov.tw/api/v2/rest/dataset/59744
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54011.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/5950
+https://data.gov.tw/dataset/59744
+https://data.gov.tw/dataset/8410
+https://vipmbr.cpc.com.tw/CPCSTN/Accessibletoilets.asmx/getAccessibletoiletsData_XML
+【結束 G-TN54011】
+【G-TW48A】淹水潛勢和公園代表點
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/25766
+https://data.gov.tw/api/v2/rest/dataset/26352
+https://hch-stack.github.io/GeoTeachAI/review/G-TW48A.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/25766
+https://data.gov.tw/dataset/26352
+https://opendata.wra.gov.tw/api/v2/de9578fe-b014-4f00-b8ca-e6280324f08d?sort=_importdate%20asc&format=CSV
+https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=flood_300mm_12hr&filetype=SHP
+https://gic.wra.gov.tw/gis/gic/API/Google/DownLoad.aspx?fname=flood_200mm_24hr&filetype=SHP
+https://opendata.tycg.gov.tw/api/dataset/bed8a800-be39-4750-89a6-324b71f5d5fa/resource/bd906b29-9006-40ed-8bd7-67597c2577fc/download
+【結束 G-TW48A】
+【G-TW48B】土石流潛勢溪流的編號與分布
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/176524
+https://hch-stack.github.io/GeoTeachAI/review/G-TW48B.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/176524
+https://246.ardswc.gov.tw/DebrisFlow/List
+https://246.ardswc.gov.tw/data/Debris.json
+【結束 G-TW48B】
+【G-TW48C】山崩與地滑敏感區的證據
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/77888
+https://hch-stack.github.io/GeoTeachAI/review/G-TW48C.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/77888
+https://www.gsmma.gov.tw/uploads/1766043686740w83ZINA0.csv
+https://www.gsmma.gov.tw/uploads/1695382324229MxzUG54H.pdf
+【結束 G-TW48C】
+【G-TW5101】每百名幼兒對應的嬰兒數
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5101.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5101】
+【G-TW5105】勞動年齡兩端的人數比
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5105.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5105】
+【G-TW5110】每平方公里登記戶數
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://data.gov.tw/api/v2/rest/dataset/77132
+https://hch-stack.github.io/GeoTeachAI/review/G-TW5110.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/8410
+https://data.gov.tw/dataset/77132
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TW5110】
+【T07】國小名錄按區彙整
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6087
+https://hch-stack.github.io/GeoTeachAI/review/T07.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6087
+【結束 T07】
+【T08】國中名錄按區彙整
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6088
+https://hch-stack.github.io/GeoTeachAI/review/T08.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6088
+【結束 T08】
+【T3804】六都外籍勞工分類
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/84911
+https://hch-stack.github.io/GeoTeachAI/review/T3804.json
+完整固定表 6 筆
+圖上單位 bar 人
+T3804 六都外籍勞工分類
+2023 年 11 月｜人
+原表僅選六都，人口基數不同，不能推論勞動參與率。
+臺中市政府勞工局，臺中市產業及社福外籍勞工人數，資料集 84911。GeoTeachAI 篩選、彙整與欄位整理。
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=caf6730e-efc1-4ea1-9ab3-1bb91bc26f34
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/T3804.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py T3804 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/T3804-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/T3804.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/T3804.csv
+共 6 筆。第一列核對 桃園市 | 112449 | 20263 | 5364 | 138076
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/T3804.json
+畫圖 1 2023 年 11 月｜六都外籍勞工 · 產業人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%94%A2%E6%A5%AD%E4%BA%BA%E6%95%B8
+畫圖 2 2023 年 11 月｜六都外籍勞工 · 社福人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%A4%BE%E7%A6%8F%E4%BA%BA%E6%95%B8
+畫圖 3 2023 年 11 月｜六都外籍勞工 · 白領人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%99%BD%E9%A0%98%E4%BA%BA%E6%95%B8
+畫圖 4 2023 年 11 月｜六都外籍勞工 · 總人數（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=T3804&year=2023-11&chart=bar&metric=%E7%B8%BD%E4%BA%BA%E6%95%B8
+城市 | 產業人數 | 社福人數 | 白領人數 | 總人數
+桃園市 | 112449 | 20263 | 5364 | 138076
+新北市 | 58464 | 38715 | 5546 | 102725
+臺中市 | 83860 | 24696 | 5385 | 113941
+臺南市 | 49587 | 14930 | 1907 | 66424
+高雄市 | 48406 | 20564 | 3628 | 72598
+臺北市 | 3000 | 37799 | 17819 | 58618
+【結束 T3804】

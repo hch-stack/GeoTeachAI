@@ -1,0 +1,295 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG84】中亞五國｜人口轉型
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.DYN.CBRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT);\nPopulation and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division", "SP.DYN.CDRT.IN": "World Population Prospects, United Nations (UN), publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs);\nDemographic Statistics, Eurostat (ESTAT);\nPopulation and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.DYN.CBRT.IN?format=json
+https://api.worldbank.org/v2/indicator/SP.DYN.CDRT.IN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG84.json
+完整固定表 75 筆
+圖上單位 line 粗出生率（‰）
+圖上單位 line 粗死亡率（‰）
+圖上單位 scatter ‰、‰
+RG84 中亞五國｜人口轉型
+哈薩克、吉爾吉斯、塔吉克、土庫曼、烏茲別克｜2010–2024，共同有值 15 年｜‰、‰
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。粗出生率：SP.DYN.CBRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。粗死亡率：SP.DYN.CDRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。
+The World Bank: World Development Indicators: SP.DYN.CBRT.IN Birth rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division | SP.DYN.CDRT.IN Death rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.DYN.CBRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.CDRT.IN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CBRT.IN?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.DYN.CDRT.IN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG84.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG84 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG84-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG84.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG84.csv
+共 75 筆。第一列核對 哈薩克 | KAZ | 2010 | 22.615 | 8.926
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG84.json
+畫圖 1 哈薩克｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=KAZ&metric=SP.DYN.CBRT.IN
+畫圖 2 哈薩克｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=KAZ&metric=SP.DYN.CDRT.IN
+畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=scatter&country=KAZ
+畫圖 4 吉爾吉斯｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=KGZ&metric=SP.DYN.CBRT.IN
+畫圖 5 吉爾吉斯｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=KGZ&metric=SP.DYN.CDRT.IN
+畫圖 6 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=scatter&country=KGZ
+畫圖 7 塔吉克｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=TJK&metric=SP.DYN.CBRT.IN
+畫圖 8 塔吉克｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=TJK&metric=SP.DYN.CDRT.IN
+畫圖 9 塔吉克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=scatter&country=TJK
+畫圖 10 土庫曼｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=TKM&metric=SP.DYN.CBRT.IN
+畫圖 11 土庫曼｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=TKM&metric=SP.DYN.CDRT.IN
+畫圖 12 土庫曼｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=scatter&country=TKM
+畫圖 13 烏茲別克｜粗出生率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=UZB&metric=SP.DYN.CBRT.IN
+畫圖 14 烏茲別克｜粗死亡率（‰） line  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=line&country=UZB&metric=SP.DYN.CDRT.IN
+畫圖 15 烏茲別克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG84&year=2010-2024&chart=scatter&country=UZB
+經濟體 | 代碼 | 年份 | 粗出生率（‰） | 粗死亡率（‰）
+哈薩克 | KAZ | 2010 | 22.615 | 8.926
+哈薩克 | KAZ | 2011 | 22.489 | 8.55
+哈薩克 | KAZ | 2012 | 22.643 | 8.198
+哈薩克 | KAZ | 2013 | 22.646 | 7.88
+哈薩克 | KAZ | 2014 | 23.017 | 7.615
+哈薩克 | KAZ | 2015 | 22.513 | 7.388
+哈薩克 | KAZ | 2016 | 22.34 | 7.208
+哈薩克 | KAZ | 2017 | 21.435 | 7.063
+哈薩克 | KAZ | 2018 | 21.702 | 6.97
+哈薩克 | KAZ | 2019 | 21.424 | 6.911
+哈薩克 | KAZ | 2020 | 22.57 | 8.585
+哈薩克 | KAZ | 2021 | 23.271 | 9.645
+哈薩克 | KAZ | 2022 | 20.819 | 6.992
+哈薩克 | KAZ | 2023 | 20.138 | 6.709
+哈薩克 | KAZ | 2024 | 19.521 | 6.697
+吉爾吉斯 | KGZ | 2010 | 26.8 | 6.6
+吉爾吉斯 | KGZ | 2011 | 27.1 | 6.5
+吉爾吉斯 | KGZ | 2012 | 27.6 | 6.5
+吉爾吉斯 | KGZ | 2013 | 27.2 | 6.1
+吉爾吉斯 | KGZ | 2014 | 27.7 | 6.1
+吉爾吉斯 | KGZ | 2015 | 27.4 | 5.8
+吉爾吉斯 | KGZ | 2016 | 26.0 | 5.5
+吉爾吉斯 | KGZ | 2017 | 24.8 | 5.4
+吉爾吉斯 | KGZ | 2018 | 27.1 | 5.2
+吉爾吉斯 | KGZ | 2019 | 26.9 | 5.2
+吉爾吉斯 | KGZ | 2020 | 24.0 | 6.1
+吉爾吉斯 | KGZ | 2021 | 22.4 | 5.8
+吉爾吉斯 | KGZ | 2022 | 21.5 | 4.5
+吉爾吉斯 | KGZ | 2023 | 20.6 | 4.4
+吉爾吉斯 | KGZ | 2024 | 19.4 | 4.4
+塔吉克 | TJK | 2010 | 31.984 | 5.666
+塔吉克 | TJK | 2011 | 32.205 | 5.568
+塔吉克 | TJK | 2012 | 32.012 | 5.424
+塔吉克 | TJK | 2013 | 32.145 | 5.286
+塔吉克 | TJK | 2014 | 32.233 | 5.255
+塔吉克 | TJK | 2015 | 31.994 | 5.281
+塔吉克 | TJK | 2016 | 30.941 | 5.162
+塔吉克 | TJK | 2017 | 29.65 | 4.953
+塔吉克 | TJK | 2018 | 29.459 | 4.898
+塔吉克 | TJK | 2019 | 29.168 | 4.843
+塔吉克 | TJK | 2020 | 28.361 | 5.85
+塔吉克 | TJK | 2021 | 27.744 | 5.385
+塔吉克 | TJK | 2022 | 27.043 | 4.618
+塔吉克 | TJK | 2023 | 26.124 | 4.581
+塔吉克 | TJK | 2024 | 25.333 | 4.591
+土庫曼 | TKM | 2010 | 25.713 | 6.067
+土庫曼 | TKM | 2011 | 26.298 | 6.029
+土庫曼 | TKM | 2012 | 26.876 | 6.052
+土庫曼 | TKM | 2013 | 27.351 | 6.1
+土庫曼 | TKM | 2014 | 27.466 | 6.121
+土庫曼 | TKM | 2015 | 27.466 | 6.123
+土庫曼 | TKM | 2016 | 26.941 | 6.095
+土庫曼 | TKM | 2017 | 26.272 | 6.076
+土庫曼 | TKM | 2018 | 25.502 | 6.039
+土庫曼 | TKM | 2019 | 24.839 | 5.986
+土庫曼 | TKM | 2020 | 24.12 | 6.276
+土庫曼 | TKM | 2021 | 23.348 | 6.044
+土庫曼 | TKM | 2022 | 22.635 | 5.787
+土庫曼 | TKM | 2023 | 21.74 | 5.781
+土庫曼 | TKM | 2024 | 20.906 | 5.836
+烏茲別克 | UZB | 2010 | 22.449 | 6.198
+烏茲別克 | UZB | 2011 | 21.929 | 6.148
+烏茲別克 | UZB | 2012 | 21.959 | 6.125
+烏茲別克 | UZB | 2013 | 22.989 | 6.109
+烏茲別克 | UZB | 2014 | 23.846 | 6.082
+烏茲別克 | UZB | 2015 | 23.982 | 6.005
+烏茲別克 | UZB | 2016 | 23.513 | 5.963
+烏茲別克 | UZB | 2017 | 23.196 | 5.962
+烏茲別克 | UZB | 2018 | 24.007 | 5.933
+烏茲別克 | UZB | 2019 | 24.722 | 5.97
+烏茲別克 | UZB | 2020 | 25.634 | 6.467
+烏茲別克 | UZB | 2021 | 26.45 | 6.32
+烏茲別克 | UZB | 2022 | 26.524 | 6.048
+烏茲別克 | UZB | 2023 | 26.465 | 6.206
+烏茲別克 | UZB | 2024 | 25.557 | 6.034
+【結束 RG84】
+【RG90】中亞｜城鎮人口結構
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division", "SP.URB.GROW": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division;\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json
+https://api.worldbank.org/v2/indicator/SP.URB.GROW?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG90.json
+完整固定表 45 筆
+圖上單位 line 都市人口占比（%）
+圖上單位 line 都市人口年成長率（%）
+圖上單位 scatter %、%
+RG90 中亞｜城鎮人口結構
+哈薩克、吉爾吉斯、烏茲別克｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。都市人口年成長率：非都市人口占比，都市定義依各地。
+The World Bank: World Development Indicators: SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division | SP.URB.GROW Urban population growth (annual %) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division; Staff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+來源 https://data.worldbank.org/indicator/SP.URB.GROW
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.GROW?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG90.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG90 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG90-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG90.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG90.csv
+共 45 筆。第一列核對 哈薩克 | KAZ | 2010 | 54.2054127497102 | 1.46076312441649
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG90.json
+畫圖 1 哈薩克｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=KAZ&metric=SP.URB.TOTL.IN.ZS
+畫圖 2 哈薩克｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=KAZ&metric=SP.URB.GROW
+畫圖 3 哈薩克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=scatter&country=KAZ
+畫圖 4 吉爾吉斯｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=KGZ&metric=SP.URB.TOTL.IN.ZS
+畫圖 5 吉爾吉斯｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=KGZ&metric=SP.URB.GROW
+畫圖 6 吉爾吉斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=scatter&country=KGZ
+畫圖 7 烏茲別克｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=UZB&metric=SP.URB.TOTL.IN.ZS
+畫圖 8 烏茲別克｜都市人口年成長率（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=line&country=UZB&metric=SP.URB.GROW
+畫圖 9 烏茲別克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG90&year=2010-2024&chart=scatter&country=UZB
+經濟體 | 代碼 | 年份 | 都市人口占比（%） | 都市人口年成長率（%）
+哈薩克 | KAZ | 2010 | 54.2054127497102 | 1.46076312441649
+哈薩克 | KAZ | 2011 | 54.3996086425518 | 1.70969330717635
+哈薩克 | KAZ | 2012 | 54.69208192838 | 1.93331414175105
+哈薩克 | KAZ | 2013 | 55.0779764821252 | 2.13959303180001
+哈薩克 | KAZ | 2014 | 55.5524361787178 | 2.32659650306526
+哈薩克 | KAZ | 2015 | 56.1106048930882 | 2.49215210825037
+哈薩克 | KAZ | 2016 | 56.7476265001667 | 2.66224799496263
+哈薩克 | KAZ | 2017 | 57.4586448748837 | 2.8030905478964
+哈薩克 | KAZ | 2018 | 58.2388038921695 | 2.84287326267534
+哈薩克 | KAZ | 2019 | 59.0832474269546 | 2.89113413798135
+哈薩克 | KAZ | 2020 | 59.9871193541692 | 2.92716065006808
+哈薩克 | KAZ | 2021 | 61.030254280267 | 3.05723949739748
+哈薩克 | KAZ | 2022 | 61.444157327248 | 2.13907622947007
+哈薩克 | KAZ | 2023 | 61.7560919499181 | 1.97053853166674
+哈薩克 | KAZ | 2024 | 62.072531584162 | 1.79385431962336
+吉爾吉斯 | KGZ | 2010 | 35.267768240398 | 1.38709054320399
+吉爾吉斯 | KGZ | 2011 | 35.2466507961984 | 1.38427837836201
+吉爾吉斯 | KGZ | 2012 | 35.218916221918 | 1.80530685434576
+吉爾吉斯 | KGZ | 2013 | 35.1850529225105 | 2.09254140514463
+吉爾吉斯 | KGZ | 2014 | 35.1455493029297 | 2.09094703167201
+吉爾吉斯 | KGZ | 2015 | 35.1008937681291 | 2.11955739103886
+吉爾吉斯 | KGZ | 2016 | 35.0515747230627 | 2.07473145162255
+吉爾吉斯 | KGZ | 2017 | 34.9980805726839 | 1.95212906842296
+吉爾吉斯 | KGZ | 2018 | 34.9408997219466 | 1.99143487070684
+吉爾吉斯 | KGZ | 2019 | 34.8805205758044 | 2.069423273233
+吉爾吉斯 | KGZ | 2020 | 34.8174315392111 | 1.86734749493336
+吉爾吉斯 | KGZ | 2021 | 34.7521210171204 | 1.6480667003564
+吉爾吉斯 | KGZ | 2022 | 34.7003053497743 | 1.64444305813084
+吉爾吉斯 | KGZ | 2023 | 34.706439175362 | 1.78721360762115
+吉爾吉斯 | KGZ | 2024 | 34.7219977865937 | 1.75024939001955
+烏茲別克 | UZB | 2010 | 51.3321647644043 | 1.04357118908823
+烏茲別克 | UZB | 2011 | 51.3395500183105 | 1.54456497984643
+烏茲別克 | UZB | 2012 | 51.3359680175781 | 1.5036175807704
+烏茲別克 | UZB | 2013 | 51.1276969909668 | 1.16053028853496
+烏茲別克 | UZB | 2014 | 50.8868713378906 | 1.19246201687132
+烏茲別克 | UZB | 2015 | 50.6597328186035 | 1.27921460824022
+烏茲別克 | UZB | 2016 | 50.6572189331055 | 1.72065539789091
+烏茲別克 | UZB | 2017 | 50.6787376403809 | 1.73689721012727
+烏茲別克 | UZB | 2018 | 50.5814971923828 | 1.53500705122047
+烏茲別克 | UZB | 2019 | 50.5920104980469 | 1.83052681601385
+烏茲別克 | UZB | 2020 | 50.7670402526855 | 2.21367285811154
+烏茲別克 | UZB | 2021 | 50.9269905090332 | 2.25278286044501
+烏茲別克 | UZB | 2022 | 50.9847412109375 | 2.12332551488887
+烏茲別克 | UZB | 2023 | 50.9964841114568 | 2.04417407723884
+烏茲別克 | UZB | 2024 | 50.9986686706543 | 1.97493793290612
+【結束 RG90】
+【RG98】密克羅尼西亞地區｜人口密度與都市
+來源查證 已追溯指標上游｜另找人口普查或戶籍主管機關。區分常住、戶籍、估計及統計時點。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)", "SP.URB.TOTL.IN.ZS": "World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json
+https://api.worldbank.org/v2/indicator/SP.URB.TOTL.IN.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG98.json
+完整固定表 45 筆
+圖上單位 line 人口密度（人／平方公里陸地）
+圖上單位 line 都市人口占比（%）
+圖上單位 scatter 人／平方公里陸地、%
+RG98 密克羅尼西亞地區｜人口密度與都市
+密克羅尼西亞、吉里巴斯、帛琉｜2010–2024，共同有值 15 年｜人／平方公里陸地、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+The World Bank: World Development Indicators: EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB) | SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/SP.URB.TOTL.IN.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG98.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG98 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG98-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG98.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG98.csv
+共 45 筆。第一列核對 密克羅尼西亞 | FSM | 2010 | 153.628571428571 | 22.2903529875138
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG98.json
+畫圖 1 密克羅尼西亞｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=FSM&metric=EN.POP.DNST
+畫圖 2 密克羅尼西亞｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=FSM&metric=SP.URB.TOTL.IN.ZS
+畫圖 3 密克羅尼西亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=FSM
+畫圖 4 吉里巴斯｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=KIR&metric=EN.POP.DNST
+畫圖 5 吉里巴斯｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=KIR&metric=SP.URB.TOTL.IN.ZS
+畫圖 6 吉里巴斯｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=KIR
+畫圖 7 帛琉｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=PLW&metric=EN.POP.DNST
+畫圖 8 帛琉｜都市人口占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=line&country=PLW&metric=SP.URB.TOTL.IN.ZS
+畫圖 9 帛琉｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG98&year=2010-2024&chart=scatter&country=PLW
+經濟體 | 代碼 | 年份 | 人口密度（人／平方公里陸地） | 都市人口占比（%）
+密克羅尼西亞 | FSM | 2010 | 153.628571428571 | 22.2903529875138
+密克羅尼西亞 | FSM | 2011 | 153.854285714286 | 22.2914664135472
+密克羅尼西亞 | FSM | 2012 | 154.128571428571 | 22.2942568788425
+密克羅尼西亞 | FSM | 2013 | 154.458571428571 | 22.2986323961146
+密克羅尼西亞 | FSM | 2014 | 154.851428571429 | 22.3046193122479
+密克羅尼西亞 | FSM | 2015 | 155.308571428571 | 22.3122336099411
+密克羅尼西亞 | FSM | 2016 | 155.821428571429 | 22.3214896137555
+密克羅尼西亞 | FSM | 2017 | 156.401428571429 | 22.332401189542
+密克羅尼西亞 | FSM | 2018 | 157.012857142857 | 22.3449820355433
+密克羅尼西亞 | FSM | 2019 | 157.545714285714 | 22.359245777081
+密克羅尼西亞 | FSM | 2020 | 158.451428571429 | 22.3752060036598
+密克羅尼西亞 | FSM | 2021 | 159.462857142857 | 22.3928762855411
+密克羅尼西亞 | FSM | 2022 | 160.162857142857 | 22.4122701819053
+密克羅尼西亞 | FSM | 2023 | 160.670470756063 | 22.4334012451903
+密克羅尼西亞 | FSM | 2024 | 161.426533523538 | 22.4562830235421
+吉里巴斯 | KIR | 2010 | 134.202469135802 | 48.4603839564718
+吉里巴斯 | KIR | 2011 | 136.601234567901 | 49.1228169536795
+吉里巴斯 | KIR | 2012 | 138.622222222222 | 49.5800786695548
+吉里巴斯 | KIR | 2013 | 140.540740740741 | 49.9687043258795
+吉里巴斯 | KIR | 2014 | 142.377777777778 | 50.3909308922385
+吉里巴斯 | KIR | 2015 | 144.216049382716 | 50.9541970402064
+吉里巴斯 | KIR | 2016 | 146.269135802469 | 51.7710553002321
+吉里巴斯 | KIR | 2017 | 148.487654320988 | 52.9734697275451
+吉里巴斯 | KIR | 2018 | 150.720987654321 | 54.5004023142497
+吉里巴斯 | KIR | 2019 | 152.988888888889 | 56.2846727145489
+吉里巴斯 | KIR | 2020 | 155.677777777778 | 58.4123714112748
+吉里巴斯 | KIR | 2021 | 158.49012345679 | 59.6364645301985
+吉里巴斯 | KIR | 2022 | 161.072839506173 | 60.5739126559419
+吉里巴斯 | KIR | 2023 | 163.415536374846 | 61.5244676194408
+吉里巴斯 | KIR | 2024 | 165.86683107275 | 62.4620431275642
+帛琉 | PLW | 2010 | 39.9913043478261 | 80.6626667312304
+帛琉 | PLW | 2011 | 39.3 | 80.9747231246263
+帛琉 | PLW | 2012 | 38.6195652173913 | 81.1285663568435
+帛琉 | PLW | 2013 | 38.3652173913043 | 81.0756895339142
+帛琉 | PLW | 2014 | 38.5108695652174 | 80.7338640362566
+帛琉 | PLW | 2015 | 38.6304347826087 | 80.388246269234
+帛琉 | PLW | 2016 | 38.6891304347826 | 80.1089335766065
+帛琉 | PLW | 2017 | 38.7217391304348 | 79.8284579022498
+帛琉 | PLW | 2018 | 38.7260869565217 | 79.5520868568744
+帛琉 | PLW | 2019 | 38.6913043478261 | 79.2803814152827
+帛琉 | PLW | 2020 | 38.7625272331155 | 79.0796884006264
+帛琉 | PLW | 2021 | 38.7429193899782 | 79.0890798782416
+帛琉 | PLW | 2022 | 38.6906318082789 | 79.1134831712956
+帛琉 | PLW | 2023 | 38.6209150326797 | 79.1531991438847
+帛琉 | PLW | 2024 | 38.4673913043478 | 79.2095042878667
+【結束 RG98】

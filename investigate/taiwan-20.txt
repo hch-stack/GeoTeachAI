@@ -1,0 +1,477 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【C06】各觀光據點逐月人次
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8116
+https://hch-stack.github.io/GeoTeachAI/review/C06.json
+完整固定表 12 筆
+圖上單位 line 人次
+C06 各觀光據點逐月人次
+2024｜人次
+節錄四據點，各月相加已核對原表全年合計。入場人次不等於不重複人數，各據點計數方式可能不同。
+交通部觀光署 · 8116 · 各觀光據點逐月人次 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/8116
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C06.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C06 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C06-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C06.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C06.csv
+共 12 筆。第一列核對 1 | 15371 | 7313 | 159124 | 52481
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C06.json
+畫圖 1 2024｜鵝鑾鼻公園逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E9%B5%9D%E9%91%BE%E9%BC%BB%E5%85%AC%E5%9C%92
+畫圖 2 2024｜貓鼻頭公園逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E8%B2%93%E9%BC%BB%E9%A0%AD%E5%85%AC%E5%9C%92
+畫圖 3 2024｜國立故宮博物院逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2
+畫圖 4 2024｜國立故宮博物院南部院區逐月人次 line  https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2%E5%8D%97%E9%83%A8%E9%99%A2%E5%8D%80
+月份 | 鵝鑾鼻公園 | 貓鼻頭公園 | 國立故宮博物院 | 國立故宮博物院南部院區
+1 | 15371 | 7313 | 159124 | 52481
+2 | 32321 | 14800 | 160560 | 85569
+3 | 23565 | 15980 | 171660 | 54347
+4 | 28497 | 18525 | 134904 | 93150
+5 | 22485 | 16102 | 138863 | 65049
+6 | 25610 | 17494 | 132141 | 78041
+7 | 28517 | 13370 | 135498 | 123997
+8 | 25575 | 8799 | 161104 | 140155
+9 | 16830 | 11733 | 133433 | 61506
+10 | 22978 | 17280 | 160396 | 85257
+11 | 24950 | 17280 | 180629 | 59415
+12 | 31741 | 20372 | 206682 | 97746
+【結束 C06】
+【C22】縣市自來水每人每日生活用水相對指數
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8316
+https://hch-stack.github.io/GeoTeachAI/review/C22.json
+完整固定表 22 筆
+圖上單位 bar 指數
+C22 縣市自來水每人每日生活用水相對指數
+2025｜指數
+依水利署每人每日生活用水原值換算。22縣市等權平均為100，並非全臺人口加權平均或公升數。
+經濟部水利署 · 8316 · 縣市自來水每人每日生活用水相對指數 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/8316
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C22.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C22 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C22-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C22.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C22.csv
+共 22 筆。第一列核對 宜蘭縣 | 110.12
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C22.json
+畫圖 1 2025｜縣市生活用水指數（等權平均＝100） bar  https://hch-stack.github.io/GeoTeachAI/?id=C22&year=2025&chart=bar
+縣市 | 每人每日生活用水相對指數
+宜蘭縣 | 110.12
+花蓮縣 | 108.378
+金門縣 | 45.59
+南投縣 | 102.193
+屏東縣 | 86.847
+苗栗縣 | 99.547
+桃園市 | 100.77
+高雄市 | 103.112
+基隆市 | 106.193
+連江縣 | 77.174
+雲林縣 | 103.561
+新北市 | 111.183
+新竹市 | 116.245
+新竹縣 | 101.453
+嘉義市 | 108.515
+嘉義縣 | 101.799
+彰化縣 | 88.517
+臺中市 | 106.207
+臺北市 | 122.44
+臺東縣 | 109.884
+臺南市 | 102.599
+澎湖縣 | 87.674
+【結束 C22】
+【C55】市區公車月運量與核定路線
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/83930
+https://hch-stack.github.io/GeoTeachAI/review/C55.json
+完整固定表 28 筆
+圖上單位 line 人次、條
+C55 市區公車月運量與核定路線
+2023-01 至 2025-04｜人次、條
+臺中市月運量，每月天數不同。核定路線數不能當作班次數。
+臺中市政府交通局 · 83930 · 市區公車月運量與核定路線 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/83930
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C55.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C55 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C55-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C55.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C55.csv
+共 28 筆。第一列核對 2023-01 | 6330864 | 240
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C55.json
+畫圖 1 2023-01 至 2025-04｜臺中市公車月運量（人次） line  https://hch-stack.github.io/GeoTeachAI/?id=C55&year=2023-01-2025-04&chart=line&metric=%E6%9C%88%E9%81%8B%E9%87%8F%E4%BA%BA%E6%AC%A1
+畫圖 2 2023-01 至 2025-04｜臺中市公車核定路線數（條） line  https://hch-stack.github.io/GeoTeachAI/?id=C55&year=2023-01-2025-04&chart=line&metric=%E6%A0%B8%E5%AE%9A%E8%B7%AF%E7%B7%9A%E6%95%B8
+年月 | 月運量人次 | 核定路線數
+2023-01 | 6330864 | 240
+2023-02 | 6545383 | 240
+2023-03 | 7904554 | 240
+2023-04 | 7085179 | 240
+2023-05 | 7643352 | 240
+2023-06 | 6763360 | 239
+2023-07 | 6150316 | 239
+2023-08 | 6547169 | 238
+2023-09 | 6997884 | 239
+2023-10 | 7313655 | 238
+2023-11 | 7454822 | 238
+2023-12 | 7673212 | 235
+2024-01 | 6867184 | 236
+2024-02 | 5944153 | 234
+2024-03 | 7439023 | 234
+2024-04 | 7094581 | 234
+2024-05 | 7559730 | 234
+2024-06 | 6686352 | 233
+2024-07 | 5878050 | 233
+2024-08 | 6388072 | 234
+2024-09 | 6942000 | 235
+2024-10 | 6972108 | 235
+2024-11 | 7170214 | 235
+2024-12 | 7645513 | 235
+2025-01 | 6246657 | 235
+2025-02 | 5999820 | 235
+2025-03 | 7180781 | 235
+2025-04 | 6965524 | 236
+【結束 C55】
+【C58】歷年13處國家風景區全區遊客人次推估表
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/8590
+https://hch-stack.github.io/GeoTeachAI/review/C58.json
+完整固定表 13 筆
+圖上單位 bar 人次
+C58 歷年13處國家風景區全區遊客人次推估表
+2025｜人次
+國際人次包含在全區估計中，跨區旅客可能重複計算，不能據此判定環境承載量。
+交通部觀光署 · 8590 · 歷年13處國家風景區全區遊客人次推估表 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/8590
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C58.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C58 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C58-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C58.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C58.csv
+共 13 筆。第一列核對 東北角 | 4498481 | 7480
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C58.json
+畫圖 1 2025｜國家風景區全區推估（人次） bar  https://hch-stack.github.io/GeoTeachAI/?id=C58&year=2025&chart=bar&metric=%E5%85%A8%E5%8D%80%E4%BC%B0%E8%A8%88%E4%BA%BA%E6%AC%A1
+畫圖 2 2025｜國家風景區國際觀光客推估（人次） bar  https://hch-stack.github.io/GeoTeachAI/?id=C58&year=2025&chart=bar&metric=%E5%9C%8B%E9%9A%9B%E4%BC%B0%E8%A8%88%E4%BA%BA%E6%AC%A1
+國家風景區 | 全區估計人次 | 國際估計人次
+東北角 | 4498481 | 7480
+東部 | 7275649 | 120500
+澎湖 | 1071668 | 35020
+大鵬灣 | 2738387 | 48466
+花東縱谷 | 7739918 | 207013
+馬祖 | 202927 | 5368
+日月潭 | 4749644 | 1358818
+參山 | 12129987 | 23837
+阿里山 | 5105843 | 105442
+茂林 | 2228071 | 1219
+北海岸 | 5786746 | 1182758
+雲嘉南 | 8264503 | 138791
+西拉雅 | 2578994 | 8337
+【結束 C58】
+【C66】22縣市戶籍遷入及遷出
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/77144
+https://hch-stack.github.io/GeoTeachAI/review/C66.json
+完整固定表 22 筆
+圖上單位 bar 人
+C66 22縣市戶籍遷入及遷出
+2018-12｜人
+村里合計。含同縣市跨鄉鎮遷徙、初設及廢止戶籍等，未納另列住址變更。僅代表當月登記，非跨縣市實際移民。
+內政部戶政司 · 77144 · 22縣市戶籍遷入及遷出 · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/77144
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C66.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C66 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C66-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C66.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C66.csv
+共 22 筆。第一列核對 新北市 | 15732 | 14519 | 1213
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C66.json
+畫圖 1 2018-12｜縣市戶籍遷入（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=C66&year=2018-12&chart=bar&metric=%E9%81%B7%E5%85%A5
+畫圖 2 2018-12｜縣市戶籍遷出（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=C66&year=2018-12&chart=bar&metric=%E9%81%B7%E5%87%BA
+畫圖 3 2018-12｜縣市戶籍淨遷入（人） bar  https://hch-stack.github.io/GeoTeachAI/?id=C66&year=2018-12&chart=bar&metric=%E6%B7%A8%E9%81%B7%E5%85%A5
+縣市 | 遷入 | 遷出 | 淨遷入
+新北市 | 15732 | 14519 | 1213
+臺北市 | 11634 | 13287 | -1653
+桃園市 | 9248 | 7058 | 2190
+臺中市 | 12330 | 10374 | 1956
+臺南市 | 6676 | 6512 | 164
+高雄市 | 11164 | 10712 | 452
+宜蘭縣 | 1601 | 1720 | -119
+新竹縣 | 2189 | 1834 | 355
+苗栗縣 | 1404 | 1837 | -433
+彰化縣 | 2930 | 3686 | -756
+南投縣 | 1205 | 1599 | -394
+雲林縣 | 1630 | 2046 | -416
+嘉義縣 | 1295 | 1519 | -224
+屏東縣 | 2116 | 2777 | -661
+臺東縣 | 613 | 790 | -177
+花蓮縣 | 1373 | 1605 | -232
+澎湖縣 | 445 | 445 | 0
+基隆市 | 1443 | 1424 | 19
+新竹市 | 2002 | 1621 | 381
+嘉義市 | 1037 | 1108 | -71
+金門縣 | 735 | 464 | 271
+連江縣 | 92 | 90 | 2
+【結束 C66】
+【G-LT5201】捷運車站的進出站差額
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133184
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5201.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133184
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8500&kind=21&type=0&funid=a05023601&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+【結束 G-LT5201】
+【G-LT5202】聯營公車每車公里客運人次
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133403
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5202.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133403
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05023701&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5202】
+【G-LT5203】市區自行車每站配車規模
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133180
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5203.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133180
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9600&kind=21&type=0&funid=a05024101&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5203】
+【G-LT5204】市有路邊停車格收費比重
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133224
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5204.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133224
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=7700&kind=21&type=0&funid=a05022701&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+【結束 G-LT5204】
+【G-LT5205】窄路占全市道路長度的比例
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132587
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5205.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/132587
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5800&kind=21&type=0&funid=a05020001&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5205】
+【G-LT5206】道路挖掘申請的來源
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132345
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5206.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/132345
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10500&kind=21&type=0&funid=a05040701&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5206】
+【G-LT5207】路燈採用 LED 的比率
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132582
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5207.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/132582
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=10400&kind=21&type=0&funid=a05020503&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5207】
+【G-LT5208】登記工廠平均廠地規模
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/131232
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5208.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/131232
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&&kind=21&type=0&funid=a05011801&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5208】
+【G-LT5209】商業設立與歇業的差額
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/131242
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5209.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/131242
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9600&kind=21&type=0&funid=a05011404&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+【結束 G-LT5209】
+【G-LT5210】公有傳統市場的平均攤位數
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/131212
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5210.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/131212
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05012701&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5210】
+【G-LT5211】直潭配水量相對總出水量
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133404
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5211.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133404
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05021601&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5211】
+【G-LT5212】二級污水處理量與收集量
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133192
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5212.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133192
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8700&kind=21&type=0&funid=a05021101&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+【結束 G-LT5212】
+【G-LT5213】公共污水下水道累計接管戶
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133194
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5213.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133194
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9000&kind=21&type=0&funid=a05021001&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5213】
+【G-LT5214】醫院加護病床的配置比重
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/130870
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5214.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/130870
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8000&kind=21&type=0&funid=a05030601&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5214】
+【G-LT5215】消防車隊中的雲梯車
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/133241
+https://hch-stack.github.io/GeoTeachAI/review/G-LT5215.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/133241
+https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8600&kind=21&type=0&funid=a05030002&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1
+【結束 G-LT5215】
+【G-NT04】同一天，四處的空氣微粒一樣多嗎？
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132063
+https://hch-stack.github.io/GeoTeachAI/review/G-NT04.json
+完整固定表 24 筆
+圖上單位 bar 微克／立方公尺
+G-NT04 同一天，四處的空氣微粒一樣多嗎？
+2024｜微克／立方公尺
+僅保留臺中四站同日都有記錄的人工採樣日，非每日連續測量。總懸浮微粒不等於 PM2.5。
+臺中市政府環境保護局 · 132063 · 同一天，四處的空氣微粒一樣多嗎？ · GeoTeachAI 教學節錄及整理
+政府資料開放授權條款第1版 https://data.gov.tw/license
+來源 https://data.gov.tw/dataset/132063
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/G-NT04.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py G-NT04 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/G-NT04-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/G-NT04.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/G-NT04.csv
+共 24 筆。第一列核對 01-05 | 34.4 | 52.6 | 88.9 | 79.7
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/G-NT04.json
+畫圖 1 2024｜中山國小總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E4%B8%AD%E5%B1%B1%E5%9C%8B%E5%B0%8F
+畫圖 2 2024｜文山國小總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E6%96%87%E5%B1%B1%E5%9C%8B%E5%B0%8F
+畫圖 3 2024｜梧棲衛生所總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E6%A2%A7%E6%A3%B2%E8%A1%9B%E7%94%9F%E6%89%80
+畫圖 4 2024｜霧峰線路中心總懸浮微粒（微克／立方公尺） bar  https://hch-stack.github.io/GeoTeachAI/?id=G-NT04&year=2024&chart=bar&metric=%E9%9C%A7%E5%B3%B0%E7%B7%9A%E8%B7%AF%E4%B8%AD%E5%BF%83
+月日 | 中山國小 | 文山國小 | 梧棲衛生所 | 霧峰線路中心
+01-05 | 34.4 | 52.6 | 88.9 | 79.7
+01-19 | 29.5 | 71.8 | 61.9 | 81.6
+02-09 | 3.9 | 23.2 | 28.3 | 23.3
+02-23 | 18.8 | 47.5 | 63.9 | 51.5
+03-08 | 54.5 | 76.8 | 151.5 | 84.6
+03-22 | 40.4 | 85.9 | 103.1 | 62.9
+04-08 | 40.0 | 55.4 | 68.1 | 63.0
+04-26 | 39.6 | 16.3 | 113.2 | 82.1
+05-08 | 51.3 | 60.5 | 78.3 | 65.1
+05-24 | 21.7 | 36.2 | 56.8 | 46.4
+06-11 | 12.6 | 33.9 | 46.3 | 26.2
+06-26 | 22.9 | 57.1 | 65.7 | 67.8
+07-12 | 24.2 | 35.7 | 44.3 | 50.7
+07-22 | 29.9 | 53.4 | 66.7 | 57.2
+08-09 | 31.7 | 40.9 | 49.8 | 41.0
+08-23 | 27.6 | 79.4 | 69.2 | 81.0
+09-06 | 22.8 | 38.5 | 53.5 | 28.2
+09-20 | 24.9 | 82.5 | 48.5 | 23.8
+10-11 | 11.7 | 83.0 | 48.0 | 26.8
+10-25 | 58.7 | 113.9 | 99.0 | 65.1
+11-08 | 23.6 | 40.0 | 101.3 | 48.1
+11-22 | 4.8 | 25.7 | 74.3 | 30.2
+12-13 | 31.7 | 50.5 | 135.5 | 58.4
+12-23 | 5.6 | 38.8 | 64.3 | 66.6
+【結束 G-NT04】
+【G-NT05】兩次採樣的變化方向
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132063
+https://hch-stack.github.io/GeoTeachAI/review/G-NT05.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/132063
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d
+【結束 G-NT05】
+【G-NT06】人工測站的採樣次數
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/132063
+https://hch-stack.github.io/GeoTeachAI/review/G-NT06.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/132063
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=c16560ae-16ca-4d4f-8c74-1c62a02efe3d
+【結束 G-NT06】
+【G-NT08】路線數和月運量變動
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/83930
+https://hch-stack.github.io/GeoTeachAI/review/G-NT08.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/83930
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=3e580b91-d7d9-4bc4-afe9-f84353d8b60a
+【結束 G-NT08】
+【G-NT09】公車運量的月份差異
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/83930
+https://hch-stack.github.io/GeoTeachAI/review/G-NT09.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/83930
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=3e580b91-d7d9-4bc4-afe9-f84353d8b60a
+【結束 G-NT09】
+【G-NT14】移工統計的分類與小計
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/84911
+https://hch-stack.github.io/GeoTeachAI/review/G-NT14.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/84911
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=36f29eae-96a1-4ee8-8622-7a1ddebbd2aa
+【結束 G-NT14】
+【G-NT15】六都與其他縣市的社福移工比重
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/84911
+https://hch-stack.github.io/GeoTeachAI/review/G-NT15.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/84911
+https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=36f29eae-96a1-4ee8-8622-7a1ddebbd2aa
+【結束 G-NT15】
+【G-TN53001】哪個鄉未出現在國小名錄？
+來源查證 已辨認提供機關｜另尋原始發布機關或獨立研究。核對指標定義、版本、地區、單位與時間。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6087
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN53001.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6087
+https://data.gov.tw/dataset/8410
+https://stats.moe.gov.tw/files/school/114/e1_new.csv
+https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+【結束 G-TN53001】

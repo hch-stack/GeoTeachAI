@@ -1,0 +1,505 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【C87】石油租占GDP
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.PETR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations."}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.PETR.RT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C87.json
+完整固定表 197 筆
+圖上單位 map %
+圖上單位 bar %
+C87 石油租占GDP
+2018 年，197 個經濟體｜%
+經濟體包含地區，不能當成主權國家清單。未列者不補零。受成本和價格影響，非產油量
+The World Bank: World Development Indicators: NY.GDP.PETR.RT.ZS Oil rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.PETR.RT.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PETR.RT.ZS?format=json&per_page=20000&date=2010:2024
+建議 比較比例或密度，跨圖比較要使用相同級距，未配對留灰。 留意 比率須核對分母，分位數同色不保證跨圖數值相同。
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C87.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C87 圖號。無法執行時只給相符的畫圖網址。
+單區小檔索引 https://hch-stack.github.io/GeoTeachAI/direct/world.txt
+另取界線 world https://hch-stack.github.io/GeoTeachAI/geo/world.json
+Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain
+[代碼,全名,代表點,環陣列]，投影公尺，y 已取負，北朝上須反轉 y 軸。奇偶填色，僅供示意。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C87-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C87.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C87.csv
+共 197 筆。第一列核對 荷屬阿魯巴 | ABW | 2018 | 0.0
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C87.json
+配對 用經濟體代碼對應底圖代碼，取第 4 欄。未配對者保留在表中，不畫入地圖。
+未配對 XKX
+畫圖 1 石油租占GDP（%） · 2018 map world https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=map&method=quantile
+畫圖 2 石油租占GDP（%） · 2018 · 有值前5名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=bar&top=5
+畫圖 3 石油租占GDP（%） · 2018 · 有值前10名 bar  https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=bar&top=10
+經濟體 | 代碼 | 年份 | 數值
+荷屬阿魯巴 | ABW | 2018 | 0.0
+阿富汗 | AFG | 2018 | 0.018854416706035
+安哥拉 | AGO | 2018 | 30.7304027285905
+阿爾巴尼亞 | ALB | 2018 | 1.46983381887842
+阿拉伯聯合大公國 | ARE | 2018 | 17.0989945007163
+阿根廷 | ARG | 2018 | 1.31095340723836
+亞美尼亞 | ARM | 2018 | 0.0
+美屬薩摩亞 | ASM | 2018 | 0.0
+安地卡及巴布達 | ATG | 2018 | 0.0
+澳洲 | AUS | 2018 | 0.264744671813473
+奧地利 | AUT | 2018 | 0.0426588456107289
+亞塞拜然 | AZE | 2018 | 24.1724100094907
+蒲隆地 | BDI | 2018 | 0.0
+比利時 | BEL | 2018 | 0.029217776231573
+貝南 | BEN | 2018 | 0.116502415263534
+布吉納法索 | BFA | 2018 | 0.0
+孟加拉 | BGD | 2018 | 0.0613027609024662
+保加利亞 | BGR | 2018 | 0.0215683047004454
+巴林 | BHR | 2018 | 11.3900811220261
+巴哈馬 | BHS | 2018 | 0.0
+波士尼亞與赫塞哥維納 | BIH | 2018 | 0.0
+白俄羅斯 | BLR | 2018 | 0.81482381135107
+貝里斯 | BLZ | 2018 | 0.502364606863084
+百慕達 | BMU | 2018 | 0.0
+玻利維亞 | BOL | 2018 | 1.4498952900262
+巴西 | BRA | 2018 | 1.90111531664903
+巴貝多 | BRB | 2018 | 0.193101287398602
+汶萊 | BRN | 2018 | 11.046476859895
+不丹 | BTN | 2018 | 0.0
+波札那 | BWA | 2018 | 0.0
+中非共和國 | CAF | 2018 | 0.0
+加拿大 | CAN | 2018 | 1.50562872928079
+瑞士 | CHE | 2018 | 0.000217357272570462
+智利 | CHL | 2018 | 0.0122096396579944
+中國 | CHN | 2018 | 0.413038667779282
+象牙海岸 | CIV | 2018 | 0.930497052970617
+喀麥隆 | CMR | 2018 | 2.78430133697793
+剛果（金夏沙） | COD | 2018 | 0.783495113502667
+剛果（布拉薩） | COG | 2018 | 38.248715891351
+哥倫比亞 | COL | 2018 | 3.64006660382347
+葛摩 | COM | 2018 | 0.0
+維德角 | CPV | 2018 | 0.0
+哥斯大黎加 | CRI | 2018 | 0.00900722494170017
+古巴 | CUB | 2018 | 0.731495348136671
+開曼群島 | CYM | 2018 | 0.0
+賽普勒斯 | CYP | 2018 | 0.0
+捷克 | CZE | 2018 | 0.0125584051035841
+德國 | DEU | 2018 | 0.0150774778092678
+吉布地 | DJI | 2018 | 0.0
+多米尼克 | DMA | 2018 | 0.0
+丹麥 | DNK | 2018 | 0.459098841781269
+多明尼加共和國 | DOM | 2018 | 0.0
+阿爾及利亞 | DZA | 2018 | 15.9428081774505
+厄瓜多 | ECU | 2018 | 6.75910009874679
+埃及 | EGY | 2018 | 5.47658822874947
+西班牙 | ESP | 2018 | 0.00176491249464509
+愛沙尼亞 | EST | 2018 | 0.995460170965617
+衣索比亞 | ETH | 2018 | 0.0
+芬蘭 | FIN | 2018 | 0.0359430063476326
+斐濟 | FJI | 2018 | 0.0
+法國 | FRA | 2018 | 0.00839113039243978
+法羅群島 | FRO | 2018 | 0.0
+加彭 | GAB | 2018 | 18.3274076798358
+英國 | GBR | 2018 | 0.495559267583983
+喬治亞 | GEO | 2018 | 0.0347328226740541
+迦納 | GHA | 2018 | 4.1465494257117
+幾內亞 | GIN | 2018 | 0.0
+甘比亞 | GMB | 2018 | 0.0
+幾內亞比索 | GNB | 2018 | 0.0
+赤道幾內亞 | GNQ | 2018 | 20.3264698484548
+希臘 | GRC | 2018 | 0.0275504477019287
+格瑞那達 | GRD | 2018 | 0.0
+格陵蘭 | GRL | 2018 | 0.0
+瓜地馬拉 | GTM | 2018 | 0.176634659797847
+關島 | GUM | 2018 | 0.0
+蓋亞那 | GUY | 2018 | 0.0
+香港 | HKG | 2018 | 0.000401062964781817
+宏都拉斯 | HND | 2018 | 0.00116801901211893
+克羅埃西亞 | HRV | 2018 | 0.320303857626588
+海地 | HTI | 2018 | 0.0
+匈牙利 | HUN | 2018 | 0.133636368428239
+印尼 | IDN | 2018 | 1.13230201999671
+印度 | IND | 2018 | 0.446629594682818
+愛爾蘭 | IRL | 2018 | 0.00222636273443113
+伊朗 | IRN | 2018 | 27.6646471563106
+伊拉克 | IRQ | 2018 | 45.7658631354446
+冰島 | ISL | 2018 | 0.0
+以色列 | ISR | 2018 | 0.00878768893694255
+義大利 | ITA | 2018 | 0.0660288682863186
+牙買加 | JAM | 2018 | 0.268056625056229
+約旦 | JOR | 2018 | 0.000980515945675632
+日本 | JPN | 2018 | 0.00254122923421228
+哈薩克 | KAZ | 2018 | 15.0881830400628
+肯亞 | KEN | 2018 | 0.00146974382203769
+吉爾吉斯 | KGZ | 2018 | 0.134682037189741
+柬埔寨 | KHM | 2018 | 0.0
+吉里巴斯 | KIR | 2018 | 0.0
+聖克里斯多福及尼維斯 | KNA | 2018 | 0.0
+韓國 | KOR | 2018 | 0.0251346708672274
+科威特 | KWT | 2018 | 44.0490671354298
+寮國 | LAO | 2018 | 0.0
+黎巴嫩 | LBN | 2018 | 0.0
+賴比瑞亞 | LBR | 2018 | 0.0
+利比亞 | LBY | 2018 | 30.0345298438813
+聖露西亞 | LCA | 2018 | 0.0
+斯里蘭卡 | LKA | 2018 | 0.0
+賴索托 | LSO | 2018 | 0.0
+立陶宛 | LTU | 2018 | 0.0267898297704848
+盧森堡 | LUX | 2018 | 0.0
+拉脫維亞 | LVA | 2018 | 0.0795369079908762
+澳門 | MAC | 2018 | 0.0
+摩洛哥 | MAR | 2018 | 0.00175486944296997
+摩爾多瓦 | MDA | 2018 | 0.0127635798638785
+馬達加斯加 | MDG | 2018 | 0.129091659780245
+馬爾地夫 | MDV | 2018 | 0.0
+墨西哥 | MEX | 2018 | 2.20735150189898
+北馬其頓 | MKD | 2018 | 0.0
+馬利 | MLI | 2018 | 0.0
+馬爾他 | MLT | 2018 | 0.0
+緬甸 | MMR | 2018 | 0.15681434683775
+蒙特內哥羅 | MNE | 2018 | 0.0
+蒙古 | MNG | 2018 | 2.22574065348702
+莫三比克 | MOZ | 2018 | 0.11025673875252
+茅利塔尼亞 | MRT | 2018 | 0.0
+模里西斯 | MUS | 2018 | 0.0
+馬拉威 | MWI | 2018 | 0.0
+馬來西亞 | MYS | 2018 | 2.71329599019211
+納米比亞 | NAM | 2018 | 0.0
+新喀里多尼亞 | NCL | 2018 | 0.0
+尼日 | NER | 2018 | 1.38714615007191
+奈及利亞 | NGA | 2018 | 7.69068153465603
+尼加拉瓜 | NIC | 2018 | 0.0215824227322452
+荷蘭 | NLD | 2018 | 0.0285323898225818
+挪威 | NOR | 2018 | 4.96722177394478
+尼泊爾 | NPL | 2018 | 0.0
+諾魯 | NRU | 2018 | 0.0
+紐西蘭 | NZL | 2018 | 0.174430202025453
+阿曼 | OMN | 2018 | 23.7087990780384
+巴基斯坦 | PAK | 2018 | 0.443490416507805
+巴拿馬 | PAN | 2018 | 0.0
+秘魯 | PER | 2018 | 0.309747444730138
+菲律賓 | PHL | 2018 | 0.0571201423493892
+巴布亞紐幾內亞 | PNG | 2018 | 2.22689061511957
+波蘭 | POL | 2018 | 0.0456118701886835
+波多黎各 | PRI | 2018 | 0.0
+葡萄牙 | PRT | 2018 | 0.0422964969836641
+巴拉圭 | PRY | 2018 | 0.0698851710974406
+巴勒斯坦自治區 | PSE | 2018 | 0.0
+法屬玻里尼西亞 | PYF | 2018 | 0.0
+卡達 | QAT | 2018 | 16.2911609453974
+羅馬尼亞 | ROU | 2018 | 0.417895750376407
+俄羅斯 | RUS | 2018 | 9.65476095672088
+盧安達 | RWA | 2018 | 0.0
+沙烏地阿拉伯 | SAU | 2018 | 28.0842811588989
+蘇丹 | SDN | 2018 | 3.36467879804277
+塞內加爾 | SEN | 2018 | 0.0
+新加坡 | SGP | 2018 | 0.0
+索羅門群島 | SLB | 2018 | 0.0
+獅子山 | SLE | 2018 | 0.0
+薩爾瓦多 | SLV | 2018 | 0.00016205248904761
+索馬利亞 | SOM | 2018 | 0.0
+塞爾維亞 | SRB | 2018 | 0.502181565265322
+聖多美普林西比 | STP | 2018 | 0.0
+蘇利南 | SUR | 2018 | 5.79745793323679
+斯洛伐克 | SVK | 2018 | 0.00198363398162276
+斯洛維尼亞 | SVN | 2018 | 0.000282754610890312
+瑞典 | SWE | 2018 | 0.0261727179380502
+史瓦帝尼 | SWZ | 2018 | 0.0
+塞席爾 | SYC | 2018 | 0.0
+敘利亞 | SYR | 2018 | 1.87604739024899
+土克斯及開科斯群島 | TCA | 2018 | 0.0
+查德 | TCD | 2018 | 16.6121673665612
+多哥 | TGO | 2018 | 0.0
+泰國 | THA | 2018 | 0.680804724043357
+塔吉克 | TJK | 2018 | 0.205073118353045
+土庫曼 | TKM | 2018 | 8.53882490078466
+東帝汶 | TLS | 2018 | 14.4948180632868
+東加 | TON | 2018 | 0.0
+千里達及托巴哥 | TTO | 2018 | 3.66055639102177
+突尼西亞 | TUN | 2018 | 1.99021548871455
+土耳其 | TUR | 2018 | 0.108111878645291
+坦尚尼亞 | TZA | 2018 | 0.0
+烏干達 | UGA | 2018 | 0.0
+烏克蘭 | UKR | 2018 | 0.484549678010453
+烏拉圭 | URY | 2018 | 0.0087147505921723
+美國 | USA | 2018 | 0.319247607054063
+烏茲別克 | UZB | 2018 | 1.12073426200572
+聖文森及格瑞那丁 | VCT | 2018 | 0.0
+美屬維京群島 | VIR | 2018 | 0.0
+越南 | VNM | 2018 | 1.12046207095372
+萬那杜 | VUT | 2018 | 0.0
+薩摩亞 | WSM | 2018 | 0.0
+科索沃 | XKX | 2018 | 0.0
+葉門 | YEM | 2018 | 4.82356153067882
+南非 | ZAF | 2018 | 0.407106590566775
+尚比亞 | ZMB | 2018 | 0.0
+辛巴威 | ZWE | 2018 | 0.0378599470385953
+【結束 C87】
+【C91】俄羅斯與北美｜人均能源使用
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"EG.USE.PCAP.KG.OE": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/EG.USE.PCAP.KG.OE?format=json
+https://hch-stack.github.io/GeoTeachAI/review/C91.json
+完整固定表 3 筆
+圖上單位 bar 公斤油當量／人
+C91 俄羅斯與北美｜人均能源使用
+2024 年｜俄羅斯、加拿大、美國｜公斤油當量／人
+只比較所列三地，不代表整個區域。以初級能源為基礎，非家庭用量
+The World Bank: World Development Indicators: EG.USE.PCAP.KG.OE Energy use (kg of oil equivalent per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE
+建議 比較同一口徑的類別或排名，先核對選定範圍及排序。 留意 先比較同年同單位，勿把選列項目合計當全體。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/C91.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py C91 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/C91-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/C91.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/C91.csv
+共 3 筆。第一列核對 俄羅斯 | RUS | 2024 | 5727.09458928298 | 公斤油當量／人
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/C91.json
+畫圖 1 俄羅斯與北美｜人均能源使用 · 2024 bar  https://hch-stack.github.io/GeoTeachAI/?id=C91&year=2024&chart=bar
+地區 | 代碼 | 年份 | 數值 | 單位
+俄羅斯 | RUS | 2024 | 5727.09458928298 | 公斤油當量／人
+加拿大 | CAN | 2024 | 7119.37723152695 | 公斤油當量／人
+美國 | USA | 2024 | 6453.63383292778 | 公斤油當量／人
+【結束 C91】
+【CU32】抗蟲作物與產量損失
+來源查證 候選可讀，仍待比對｜USDA 生技問答 · 互補。比對作物、性狀與年度採用率。採用率不能證明抗蟲造成產量變化。
+延伸核對 USDA 生技問答｜互補
+https://www.usda.gov/topics/biotechnology/biotechnology-frequently-asked-questions-faqs
+比對作物、性狀與年度採用率。採用率不能證明抗蟲造成產量變化。
+https://hch-stack.github.io/GeoTeachAI/review/CU32.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.nationalacademies.org/read/23395/chapter/2
+【結束 CU32】
+【D3803】英國小麥產量（公噸）
+來源查證 多站待判定｜另查產業主管機關年報，分清產量、面積、金額與期別。
+核查線索（未必獨立）
+https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/chapter-7-crops
+https://ourworldindata.org/grapher/wheat-production.csv
+https://ourworldindata.org/grapher/wheat-production.metadata.json
+https://hch-stack.github.io/GeoTeachAI/review/D3803.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2023/chapter-7-crops
+https://www.gov.uk/government/statistics/agriculture-in-the-united-kingdom-2024/chapter-7-crops
+https://ourworldindata.org/grapher/wheat-production.csv
+https://ourworldindata.org/grapher/wheat-production.metadata.json
+【結束 D3803】
+【D3804】美國核能發電（TWh）
+來源查證 多站待判定｜另查產業主管機關年報，分清產量、面積、金額與期別。
+核查線索（未必獨立）
+https://ourworldindata.org/grapher/nuclear-energy-generation.csv
+https://ourworldindata.org/grapher/nuclear-energy-generation.metadata.json
+https://hch-stack.github.io/GeoTeachAI/review/D3804.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A
+https://ourworldindata.org/grapher/nuclear-energy-generation.csv
+https://ourworldindata.org/grapher/nuclear-energy-generation.metadata.json
+【結束 D3804】
+【G-CR5315】小麥的收穫面積與單位面積產量
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+https://hch-stack.github.io/GeoTeachAI/review/G-CR5315.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://www.fao.org/faostat/en/#data/QCL
+【結束 G-CR5315】
+【G-CT5204】農地邊界與建成地的接觸
+來源查證 多站待判定｜另查產業主管機關年報，分清產量、面積、金額與期別。
+核查線索（未必獨立）
+https://creativecommons.org/licenses/by/4.0/
+https://hch-stack.github.io/GeoTeachAI/review/G-CT5204.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N24E120_Map.tif
+https://creativecommons.org/licenses/by/4.0/
+【結束 G-CT5204】
+【G-FA51AE】農業研發經費｜農業研發總支出（百萬標準本幣）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/AE
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51AE.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/ASTI_Expenditures_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/AE
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51AE】
+【G-FA51AF】農業研究人員｜農業研究人員（全時約當量）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/AF
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51AF.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/ASTI_Researchers_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/AF
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51AF】
+【G-FA51BE】生質能源｜木炭能源生產量（太焦耳）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/BE
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51BE.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Environment_Bioenergy_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/BE
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51BE】
+【G-FA51CS】農業資本存量｜農林漁業固定資本形成毛額（百萬標準本幣）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/CS
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51CS.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Investment_CapitalStock_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/CS
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51CS】
+【G-FA51EI】農糧系統排放強度｜不含稻米的穀物排放強度（公斤二氧化碳當量／公斤）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/EI
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51EI.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Environment_Emissions_intensities_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/EI
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51EI】
+【G-FA51ESB】耕地養分收支｜礦質肥料供應的耕地氮量（公噸）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/ESB
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51ESB.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Environment_Cropland_nutrient_budget_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/ESB
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51ESB】
+【G-FA51GCE】作物生產排放｜大麥作物殘餘物含氮量（公斤）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/GCE
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51GCE.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Emissions_crops_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/GCE
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51GCE】
+【G-FA51GN】農業能源使用排放｜農業用電能量（太焦耳）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/GN
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51GN.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Emissions_Agriculture_Energy_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/GN
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51GN】
+【G-FA51PP】農產品生產者價格｜帶殼扁桃每公噸生產者價格（當地貨幣）
+來源查證 多站待判定｜查國家農業統計。地區、作物、期作、要素碼、單位與估算旗標都須一致。FAO 可能轉載國家原表。
+核查線索（未必獨立）
+https://www.fao.org/faostat/en/#data/PP
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+https://hch-stack.github.io/GeoTeachAI/review/G-FA51PP.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://bulks-faostat.fao.org/production/Prices_E_All_Data_(Normalized).zip
+https://www.fao.org/faostat/en/#data/PP
+https://bulks-faostat.fao.org/production/datasets_E.json
+https://www.fao.org/contact-us/terms/db-terms-of-use/en/
+【結束 G-FA51PP】
+【G-G5022】農林漁業附加價值占GDP比例（%）
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.AGR.TOTL.ZS": "Country official statistics, National Statistical Organizations and/or Central Banks;\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.AGR.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-G5022.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+https://api.worldbank.org/v2/country/all/indicator/NV.AGR.TOTL.ZS?date=2022&format=json&per_page=400
+【結束 G-G5022】
+【G-TN54012】農產品整理與批發市場業
+來源查證 已辨認提供機關｜另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/102672
+https://data.gov.tw/api/v2/rest/dataset/45640
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54012.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/102672
+https://data.gov.tw/dataset/45640
+https://data.gov.tw/dataset/8410
+https://data.gcis.nat.gov.tw/od/file?oid=FA8E2373-C532-4427-9D7C-A85F94CBE37F
+https://data.gcis.nat.gov.tw/od/file?oid=F538E818-1BED-4B62-B9CE-ACC67E9EA254
+【結束 G-TN54012】
+【G-TN54013】台糖農場與整理業登記
+來源查證 已辨認提供機關｜另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/30048
+https://data.gov.tw/api/v2/rest/dataset/102672
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54013.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/30048
+https://data.gov.tw/dataset/102672
+https://data.gov.tw/dataset/8410
+https://www.taisugar.com.tw/Upload/UserFiles/台灣糖業公司_砂糖事業部各農場聯絡資訊.csv
+https://data.gcis.nat.gov.tw/od/file?oid=FA8E2373-C532-4427-9D7C-A85F94CBE37F
+【結束 G-TN54013】
+【G-TN54014】兩份公營農場名錄
+來源查證 已辨認提供機關｜另查產業主管機關年報，分清產量、面積、金額與期別。 資料平台、原表和同機關轉載仍可能同源。
+核查線索（未必獨立）
+https://data.gov.tw/api/v2/rest/dataset/6126
+https://data.gov.tw/api/v2/rest/dataset/30048
+https://data.gov.tw/api/v2/rest/dataset/8410
+https://hch-stack.github.io/GeoTeachAI/review/G-TN54014.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.gov.tw/dataset/6126
+https://data.gov.tw/dataset/30048
+https://data.gov.tw/dataset/8410
+https://www.vac.gov.tw/files/退輔會所屬農場遊憩區基本資料.CSV
+https://www.taisugar.com.tw/Upload/UserFiles/台灣糖業公司_砂糖事業部各農場聯絡資訊.csv
+【結束 G-TN54014】
+【G-WB5101】每公頃可耕地肥料消耗量（公斤）
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.CON.FERT.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.CON.FERT.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5101.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.CON.FERT.ZS
+https://api.worldbank.org/v2/country/all/indicator/AG.CON.FERT.ZS?date=2022&format=json&per_page=400
+【結束 G-WB5101】
+【G-WB5102】農業用地面積（平方公里）
+來源查證 已追溯指標上游｜另查產業主管機關年報，分清產量、面積、金額與期別。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.AGRI.K2": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.K2?format=json
+https://hch-stack.github.io/GeoTeachAI/review/G-WB5102.json
+僅列來源，須另取資料並核對授權與觀測範圍。
+https://data.worldbank.org/indicator/AG.LND.AGRI.K2
+https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.K2?date=2022&format=json&per_page=400
+【結束 G-WB5102】

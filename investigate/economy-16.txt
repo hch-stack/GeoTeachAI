@@ -1,0 +1,300 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG26】南部非洲｜礦產租和礦石出口
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NY.GDP.MINR.RT.ZS": "The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB);\nStaff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.", "TX.VAL.MMTL.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NY.GDP.MINR.RT.ZS?format=json
+https://api.worldbank.org/v2/indicator/TX.VAL.MMTL.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG26.json
+完整固定表 36 筆
+圖上單位 line 礦產租占GDP（%）
+圖上單位 line 礦石與金屬占商品出口（%）
+圖上單位 scatter %、%
+RG26 南部非洲｜礦產租和礦石出口
+南非、波札那、納米比亞｜2010–2021，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。礦產租占GDP：經濟租不等於產值或礦藏量。礦石與金屬占商品出口：分母不含服務出口。
+The World Bank: World Development Indicators: NY.GDP.MINR.RT.ZS Mineral rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations. | TX.VAL.MMTL.ZS.UN Ores and metals exports (% of merchandise exports) — Comtrade database, United Nations (UN), publisher: UN Statistics Division; World Integrated Trade Solution system (WITS); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NY.GDP.MINR.RT.ZS
+來源 https://data.worldbank.org/indicator/TX.VAL.MMTL.ZS.UN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NY.GDP.MINR.RT.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MMTL.ZS.UN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG26.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG26 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG26-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG26.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG26.csv
+共 36 筆。第一列核對 南非 | ZAF | 2010 | 2.20832164667078 | 28.2409908532572
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG26.json
+畫圖 1 波札那｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=NY.GDP.MINR.RT.ZS
+畫圖 2 波札那｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=TX.VAL.MMTL.ZS.UN
+畫圖 3 波札那｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=BWA
+畫圖 4 納米比亞｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=NAM&metric=NY.GDP.MINR.RT.ZS
+畫圖 5 納米比亞｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=NAM&metric=TX.VAL.MMTL.ZS.UN
+畫圖 6 納米比亞｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=NAM
+畫圖 7 南非｜礦產租占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=ZAF&metric=NY.GDP.MINR.RT.ZS
+畫圖 8 南非｜礦石與金屬占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=ZAF&metric=TX.VAL.MMTL.ZS.UN
+畫圖 9 南非｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=ZAF
+經濟體 | 代碼 | 年份 | 礦產租占GDP（%） | 礦石與金屬占商品出口（%）
+南非 | ZAF | 2010 | 2.20832164667078 | 28.2409908532572
+南非 | ZAF | 2011 | 2.43339625717376 | 28.0454412835201
+南非 | ZAF | 2012 | 1.93209444082154 | 25.2999847349273
+南非 | ZAF | 2013 | 2.06617800745958 | 27.8724763359246
+南非 | ZAF | 2014 | 1.41413205264697 | 24.2293790861848
+南非 | ZAF | 2015 | 0.484685252972113 | 23.2733809317436
+南非 | ZAF | 2016 | 0.908658964178643 | 22.069403504453
+南非 | ZAF | 2017 | 0.865006959954753 | 24.185244340361
+南非 | ZAF | 2018 | 0.509756015166847 | 25.6101432342632
+南非 | ZAF | 2019 | 1.38576110729649 | 28.4545998457312
+南非 | ZAF | 2020 | 1.42688004952484 | 31.4389170033873
+南非 | ZAF | 2021 | 3.83186872976266 | 37.7780356859312
+波札那 | BWA | 2010 | 1.33622855939048 | 14.8128125013666
+波札那 | BWA | 2011 | 1.20501593357667 | 8.65765255185259
+波札那 | BWA | 2012 | 1.35326347337962 | 9.36861731308661
+波札那 | BWA | 2013 | 0.617000175777391 | 9.17675940466915
+波札那 | BWA | 2014 | 0.221227865232098 | 6.87842773234643
+波札那 | BWA | 2015 | 0.0458970459055873 | 7.23455616795649
+波札那 | BWA | 2016 | 0.059400480666283 | 4.03406783470444
+波札那 | BWA | 2017 | 0.0638031677366841 | 2.5686042046248
+波札那 | BWA | 2018 | 0.062240812691455 | 1.01152178764121
+波札那 | BWA | 2019 | 0.0539100990692102 | 0.782897705093807
+波札那 | BWA | 2020 | 0.0692367788657271 | 1.48964248285021
+波札那 | BWA | 2021 | 0.242401015769655 | 2.50339632023003
+納米比亞 | NAM | 2010 | 1.90274394248915 | 27.2440537959122
+納米比亞 | NAM | 2011 | 1.58560287259435 | 27.0724156333109
+納米比亞 | NAM | 2012 | 1.17565876827297 | 28.5258009515605
+納米比亞 | NAM | 2013 | 0.56432604132088 | 27.0692376564231
+納米比亞 | NAM | 2014 | 0.94761204800766 | 24.4448866918562
+納米比亞 | NAM | 2015 | 1.00339287496743 | 26.2402867219328
+納米比亞 | NAM | 2016 | 1.63512832007077 | 20.6938330168728
+納米比亞 | NAM | 2017 | 2.5751532371798 | 19.8156734654732
+納米比亞 | NAM | 2018 | 0.772592097720402 | 28.2843145094375
+納米比亞 | NAM | 2019 | 0.814900879106456 | 32.4864115651513
+納米比亞 | NAM | 2020 | 1.03656406986947 | 31.1750030209145
+納米比亞 | NAM | 2021 | 3.16791637362429 | 27.4732735217223
+【結束 RG26】
+【RG30】中歐｜製造業與製成品出口
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "TX.VAL.MANF.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://api.worldbank.org/v2/indicator/TX.VAL.MANF.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG30.json
+完整固定表 45 筆
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 line 製成品占商品出口（%）
+圖上單位 scatter %、%
+RG30 中歐｜製造業與製成品出口
+捷克、波蘭、德國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。製成品占商品出口：與製造業增加值口徑不同。
+The World Bank: World Development Indicators: NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | TX.VAL.MANF.ZS.UN Manufactures exports (% of merchandise exports) — Comtrade database, United Nations (UN), publisher: UN Statistics Division; World Integrated Trade Solution system (WITS); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+來源 https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MANF.ZS.UN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG30.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG30 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG30-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG30.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG30.csv
+共 45 筆。第一列核對 捷克 | CZE | 2010 | 20.6982379160476 | 86.3959344740362
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG30.json
+畫圖 1 捷克｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=CZE&metric=NV.IND.MANF.ZS
+畫圖 2 捷克｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=CZE&metric=TX.VAL.MANF.ZS.UN
+畫圖 3 捷克｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=scatter&country=CZE
+畫圖 4 德國｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=DEU&metric=NV.IND.MANF.ZS
+畫圖 5 德國｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=DEU&metric=TX.VAL.MANF.ZS.UN
+畫圖 6 德國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=scatter&country=DEU
+畫圖 7 波蘭｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=POL&metric=NV.IND.MANF.ZS
+畫圖 8 波蘭｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=line&country=POL&metric=TX.VAL.MANF.ZS.UN
+畫圖 9 波蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG30&year=2010-2024&chart=scatter&country=POL
+經濟體 | 代碼 | 年份 | 製造業附加價值占 GDP（%） | 製成品占商品出口（%）
+捷克 | CZE | 2010 | 20.6982379160476 | 86.3959344740362
+捷克 | CZE | 2011 | 21.8643072456478 | 88.3942780034612
+捷克 | CZE | 2012 | 21.7136033387837 | 87.5338239374538
+捷克 | CZE | 2013 | 21.7617319791193 | 88.1581193883281
+捷克 | CZE | 2014 | 23.4691665652122 | 88.8437484917856
+捷克 | CZE | 2015 | 23.7339506123741 | 88.8382855423067
+捷克 | CZE | 2016 | 23.7610958428917 | 90.3023032296106
+捷克 | CZE | 2017 | 23.1824532218752 | 90.6582147023748
+捷克 | CZE | 2018 | 22.3060378872535 | 90.9770619211466
+捷克 | CZE | 2019 | 22.1266766165116 | 91.1692638419051
+捷克 | CZE | 2020 | 20.7968233716829 | 91.2062760528755
+捷克 | CZE | 2021 | 19.640981617073 | 89.5784172775205
+捷克 | CZE | 2022 | 19.3950613571424 | 88.2153991764686
+捷克 | CZE | 2023 | 20.4330612801752 | 90.0777465574419
+捷克 | CZE | 2024 | 19.8828069640729 | 90.2384820365443
+波蘭 | POL | 2010 | 16.1698747962404 | 79.1084335040355
+波蘭 | POL | 2011 | 16.1389060287032 | 77.914449516207
+波蘭 | POL | 2012 | 16.5564693800308 | 76.4720312302838
+波蘭 | POL | 2013 | 15.5581865074907 | 76.6388374227593
+波蘭 | POL | 2014 | 16.9081122802504 | 77.5986005491831
+波蘭 | POL | 2015 | 17.6693391336256 | 78.7541655459572
+波蘭 | POL | 2016 | 18.2752041844413 | 80.2247333184309
+波蘭 | POL | 2017 | 16.8858634359557 | 79.7937323446367
+波蘭 | POL | 2018 | 16.4851063076839 | 79.9651708120333
+波蘭 | POL | 2019 | 16.6614878848919 | 79.9118365851179
+波蘭 | POL | 2020 | 16.2083685829628 | 79.6390092688578
+波蘭 | POL | 2021 | 17.3006156636927 | 79.4018928574489
+波蘭 | POL | 2022 | 17.6513214118709 | 77.8858681485947
+波蘭 | POL | 2023 | 17.4578672165103 | 78.3071942643745
+波蘭 | POL | 2024 | 15.3997063929968 | 78.0601288941223
+德國 | DEU | 2010 | 19.4277050847717 | 83.8888111371172
+德國 | DEU | 2011 | 20.1209590821233 | 83.4415333541494
+德國 | DEU | 2012 | 20.0369196052387 | 83.374650711641
+德國 | DEU | 2013 | 19.7384195045792 | 83.394056461991
+德國 | DEU | 2014 | 20.07150816304 | 83.6405453982071
+德國 | DEU | 2015 | 20.0875188660037 | 84.234696360734
+德國 | DEU | 2016 | 20.3505914436467 | 84.8253434781644
+德國 | DEU | 2017 | 20.0166175512424 | 86.3191108266153
+德國 | DEU | 2018 | 19.7142219568884 | 85.2550400265207
+德國 | DEU | 2019 | 19.2030087445856 | 85.0743131475498
+德國 | DEU | 2020 | 18.4043914459969 | 84.8929623650951
+德國 | DEU | 2021 | 18.4359926637922 | 84.2248636533673
+德國 | DEU | 2022 | 18.2461109601235 | 82.8939619404076
+德國 | DEU | 2023 | 18.6198832883267 | 84.7993903900157
+德國 | DEU | 2024 | 18.0799372683465 | 84.1800806723865
+【結束 RG30】
+【RG35】美國｜服務業與製造業長期占比
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NV.SRV.TOTL.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "NV.IND.MANF.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NV.SRV.TOTL.ZS?format=json
+https://api.worldbank.org/v2/indicator/NV.IND.MANF.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG35.json
+完整固定表 15 筆
+圖上單位 line 服務業附加價值占 GDP（%）
+圖上單位 line 製造業附加價值占 GDP（%）
+圖上單位 scatter %、%
+RG35 美國｜服務業與製造業長期占比
+美國｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。製造業附加價值占 GDP：NV.IND.MANF.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C16 重疊，勿重計。
+The World Bank: World Development Indicators: NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | NV.IND.MANF.ZS Manufacturing, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+來源 https://data.worldbank.org/indicator/NV.IND.MANF.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.SRV.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NV.IND.MANF.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG35.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG35 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG35-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG35.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG35.csv
+共 15 筆。第一列核對 美國 | USA | 2010 | 76.3795079411077 | 11.7984146557263
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG35.json
+畫圖 1 美國｜服務業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG35&year=2010-2024&chart=line&country=USA&metric=NV.SRV.TOTL.ZS
+畫圖 2 美國｜製造業附加價值占 GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG35&year=2010-2024&chart=line&country=USA&metric=NV.IND.MANF.ZS
+畫圖 3 美國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG35&year=2010-2024&chart=scatter&country=USA
+經濟體 | 代碼 | 年份 | 服務業附加價值占 GDP（%） | 製造業附加價值占 GDP（%）
+美國 | USA | 2010 | 76.3795079411077 | 11.7984146557263
+美國 | USA | 2011 | 75.9988056205068 | 11.8452675981869
+美國 | USA | 2012 | 76.2763189546923 | 11.7402086997823
+美國 | USA | 2013 | 76.0116755939318 | 11.586320292846
+美國 | USA | 2014 | 76.085955255462 | 11.3526484174533
+美國 | USA | 2015 | 77.0675340648731 | 11.2686409344533
+美國 | USA | 2016 | 77.8053586315448 | 10.7965934221552
+美國 | USA | 2017 | 77.4790483957304 | 10.7295485206022
+美國 | USA | 2018 | 77.0560727665788 | 10.9336927873026
+美國 | USA | 2019 | 77.5606033468366 | 10.5307887443917
+美國 | USA | 2020 | 78.495014872553 | 10.1034461254568
+美國 | USA | 2021 | 77.7365589007169 | 10.1882583171079
+美國 | USA | 2022 | 77.0726060267099 | 10.2513512577849
+美國 | USA | 2023 | 77.7468916923877 | 10.1573747307635
+美國 | USA | 2024 | 78.2669118209484 | 9.88312756909487
+【結束 RG35】
+【RG36】北美｜墨西哥的出口與供應鏈
+來源查證 已追溯指標上游｜另找統計局或央行。確認幣別、當年價、基期、實質或名目。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"NE.EXP.GNFS.ZS": "Country official statistics, National Statistical Offices (NSOs);\nNational Accounts data files, Central Banks;\nStaff estimates, World Bank (WB)", "TX.VAL.MANF.ZS.UN": "Comtrade database, United Nations (UN), publisher: UN Statistics Division;\nWorld Integrated Trade Solution system (WITS);\nStaff estimates, World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/NE.EXP.GNFS.ZS?format=json
+https://api.worldbank.org/v2/indicator/TX.VAL.MANF.ZS.UN?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG36.json
+完整固定表 45 筆
+圖上單位 line 商品服務出口占GDP（%）
+圖上單位 line 製成品占商品出口（%）
+圖上單位 scatter %、%
+RG36 北美｜墨西哥的出口與供應鏈
+墨西哥、美國、加拿大｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。商品服務出口占GDP：含服務，可能超過100%。排除區域合計和缺值。製成品占商品出口：與製造業增加值口徑不同。
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB) | TX.VAL.MANF.ZS.UN Manufactures exports (% of merchandise exports) — Comtrade database, United Nations (UN), publisher: UN Statistics Division; World Integrated Trade Solution system (WITS); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+來源 https://data.worldbank.org/indicator/TX.VAL.MANF.ZS.UN
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/NE.EXP.GNFS.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/TX.VAL.MANF.ZS.UN?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG36.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG36 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG36-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG36.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG36.csv
+共 45 筆。第一列核對 墨西哥 | MEX | 2010 | 29.0174601175767 | 74.5419325570049
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG36.json
+畫圖 1 加拿大｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=CAN&metric=NE.EXP.GNFS.ZS
+畫圖 2 加拿大｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=CAN&metric=TX.VAL.MANF.ZS.UN
+畫圖 3 加拿大｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=scatter&country=CAN
+畫圖 4 墨西哥｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=MEX&metric=NE.EXP.GNFS.ZS
+畫圖 5 墨西哥｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=MEX&metric=TX.VAL.MANF.ZS.UN
+畫圖 6 墨西哥｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=scatter&country=MEX
+畫圖 7 美國｜商品服務出口占GDP（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=USA&metric=NE.EXP.GNFS.ZS
+畫圖 8 美國｜製成品占商品出口（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=line&country=USA&metric=TX.VAL.MANF.ZS.UN
+畫圖 9 美國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG36&year=2010-2024&chart=scatter&country=USA
+經濟體 | 代碼 | 年份 | 商品服務出口占GDP（%） | 製成品占商品出口（%）
+墨西哥 | MEX | 2010 | 29.0174601175767 | 74.5419325570049
+墨西哥 | MEX | 2011 | 30.4429662274867 | 70.7468724058376
+墨西哥 | MEX | 2012 | 31.5394503933211 | 72.7089988683113
+墨西哥 | MEX | 2013 | 30.7558005789068 | 75.0893659325092
+墨西哥 | MEX | 2014 | 31.4629922017226 | 76.7092825210337
+墨西哥 | MEX | 2015 | 34.1627726837704 | 80.8520050396853
+墨西哥 | MEX | 2016 | 36.8156772497073 | 80.9065097304957
+墨西哥 | MEX | 2017 | 37.5140886148936 | 80.3561587936184
+墨西哥 | MEX | 2018 | 39.0439304387032 | 79.471846811433
+墨西哥 | MEX | 2019 | 38.5296507950683 | 79.9687313715216
+墨西哥 | MEX | 2020 | 39.2353720920404 | 79.1798885226162
+墨西哥 | MEX | 2021 | 40.5691931979794 | 76.5435901540485
+墨西哥 | MEX | 2022 | 42.9322902148243 | 76.9870839555146
+墨西哥 | MEX | 2023 | 36.142412095685 | 78.3308607645389
+墨西哥 | MEX | 2024 | 37.230397679452 | 79.0221236924605
+美國 | USA | 2010 | 12.3413554322086 | 65.4495860086988
+美國 | USA | 2011 | 13.5634637825829 | 62.1334410159857
+美國 | USA | 2012 | 13.6440512687054 | 62.0211232401721
+美國 | USA | 2013 | 13.5534918818154 | 61.1842460654034
+美國 | USA | 2014 | 13.5082142132235 | 61.4220021445613
+美國 | USA | 2015 | 12.4111486301271 | 63.7146529670619
+美國 | USA | 2016 | 11.8881592273253 | 63.2604946594473
+美國 | USA | 2017 | 12.177481026766 | 61.3709365092424
+美國 | USA | 2018 | 12.2871107596266 | 58.9112087207058
+美國 | USA | 2019 | 11.7891974097286 | 59.1142323221412
+美國 | USA | 2020 | 10.1230809550527 | 60.1797719851552
+美國 | USA | 2021 | 10.8266687797107 | 57.5274298542755
+美國 | USA | 2022 | 11.6540970440015 | 53.4684413105369
+美國 | USA | 2023 | 11.0506737190927 | 56.4597327749381
+美國 | USA | 2024 | 10.97469647515 | 55.6527057342541
+加拿大 | CAN | 2010 | 29.1672768917177 | 47.3289393813729
+加拿大 | CAN | 2011 | 30.678236283533 | 44.3481032140854
+加拿大 | CAN | 2012 | 30.3531418051027 | 46.688358932623
+加拿大 | CAN | 2013 | 30.3321619042863 | 45.4899070514542
+加拿大 | CAN | 2014 | 31.7365440556138 | 44.1132971483816
+加拿大 | CAN | 2015 | 31.8499289605736 | 50.7074124871138
+加拿大 | CAN | 2016 | 31.5025413039024 | 52.6756996645379
+加拿大 | CAN | 2017 | 31.4543366815438 | 48.74193235449
+加拿大 | CAN | 2018 | 32.3253748086707 | 47.6495767638228
+加拿大 | CAN | 2019 | 32.3526259007732 | 48.2028243078681
+加拿大 | CAN | 2020 | 29.47360741517 | 47.2013622733367
+加拿大 | CAN | 2021 | 31.1750905922479 | 42.9737343864186
+加拿大 | CAN | 2022 | 33.7212083293036 | 40.5960226731841
+加拿大 | CAN | 2023 | 33.3416520498948 | 44.7120332491257
+加拿大 | CAN | 2024 | 32.4691150314085 | 42.3532172979227
+【結束 RG36】

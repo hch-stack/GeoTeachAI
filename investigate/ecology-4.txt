@@ -1,0 +1,250 @@
+先讀資料種類。只有原站連結時不可報數字。按同地區代碼、期間、定義及單位配對，列出未配對與分母，缺值不補零。兩個網址或兩個指標不證明來源獨立。區分本站重算、親自查原站及未能查證。差異不取平均，相關不推因果。用 Python 製圖，沒有實際執行就給相符的完整網址。
+【RG15】大洋洲｜森林及保護區分母
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "ER.PTD.TOTL.ZS": "Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405;\nInternational Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://api.worldbank.org/v2/indicator/ER.PTD.TOTL.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG15.json
+完整固定表 36 筆
+圖上單位 line 森林占土地面積（%）
+圖上單位 line 陸域及海洋保護區占比（%）
+圖上單位 scatter %、%
+RG15 大洋洲｜森林及保護區分母
+澳洲、紐西蘭、斐濟｜2013–2024，共同有值 12 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。森林占土地面積：不等同原始森林比例。陸域及海洋保護區占比：不代表實際保育效果，分母為總領域面積，海陸範圍依來源定義。
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO) | ER.PTD.TOTL.ZS Terrestrial and marine protected areas (% of total territorial area) — Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405; International Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+來源 https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/ER.PTD.TOTL.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG15.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG15 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG15-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG15.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG15.csv
+共 36 筆。第一列核對 澳洲 | AUS | 2013 | 17.1788357653307 | 28.1
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG15.json
+畫圖 1 澳洲｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=AUS&metric=AG.LND.FRST.ZS
+畫圖 2 澳洲｜陸域及海洋保護區占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=AUS&metric=ER.PTD.TOTL.ZS
+畫圖 3 澳洲｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=scatter&country=AUS
+畫圖 4 斐濟｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=FJI&metric=AG.LND.FRST.ZS
+畫圖 5 斐濟｜陸域及海洋保護區占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=FJI&metric=ER.PTD.TOTL.ZS
+畫圖 6 斐濟｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=scatter&country=FJI
+畫圖 7 紐西蘭｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=NZL&metric=AG.LND.FRST.ZS
+畫圖 8 紐西蘭｜陸域及海洋保護區占比（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=line&country=NZL&metric=ER.PTD.TOTL.ZS
+畫圖 9 紐西蘭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG15&year=2013-2024&chart=scatter&country=NZL
+經濟體 | 代碼 | 年份 | 森林占土地面積（%） | 陸域及海洋保護區占比（%）
+澳洲 | AUS | 2013 | 17.1788357653307 | 28.1
+澳洲 | AUS | 2014 | 17.213626127592 | 29.0
+澳洲 | AUS | 2015 | 17.2484177915468 | 28.7
+澳洲 | AUS | 2016 | 17.2469962376593 | 28.6
+澳洲 | AUS | 2017 | 17.2673705996604 | 29.7
+澳洲 | AUS | 2018 | 17.2877462617102 | 29.7
+澳洲 | AUS | 2019 | 17.3081206237113 | 29.9
+澳洲 | AUS | 2020 | 17.3284949857125 | 30.4
+澳洲 | AUS | 2021 | 17.3355269487079 | 32.1
+澳洲 | AUS | 2022 | 17.3425589117033 | 32.1
+澳洲 | AUS | 2023 | 17.3495921747473 | 32.1
+澳洲 | AUS | 2024 | 17.3650515387888 | 33.5
+紐西蘭 | NZL | 2013 | 37.3977820819566 | 27.9
+紐西蘭 | NZL | 2014 | 37.396642740496 | 30.5
+紐西蘭 | NZL | 2015 | 37.3955033990354 | 30.5
+紐西蘭 | NZL | 2016 | 37.4856632866203 | 30.5
+紐西蘭 | NZL | 2017 | 37.5757851961566 | 30.5
+紐西蘭 | NZL | 2018 | 37.6659450837416 | 30.6
+紐西蘭 | NZL | 2019 | 37.7560669932779 | 30.6
+紐西蘭 | NZL | 2020 | 37.8462268808629 | 30.6
+紐西蘭 | NZL | 2021 | 38.1027685997493 | 30.6
+紐西蘭 | NZL | 2022 | 38.3593103186358 | 30.6
+紐西蘭 | NZL | 2023 | 38.6158140594736 | 30.6
+紐西蘭 | NZL | 2024 | 38.8723557783601 | 30.6
+斐濟 | FJI | 2013 | 59.1685823754789 | 1.0
+斐濟 | FJI | 2014 | 59.4225506294472 | 1.0
+斐濟 | FJI | 2015 | 59.6759715380405 | 1.0
+斐濟 | FJI | 2016 | 59.9293924466338 | 1.0
+斐濟 | FJI | 2017 | 60.1828133552271 | 1.0
+斐濟 | FJI | 2018 | 60.4367816091954 | 1.0
+斐濟 | FJI | 2019 | 60.6902025177887 | 1.0
+斐濟 | FJI | 2020 | 60.943623426382 | 1.0
+斐濟 | FJI | 2021 | 61.1970443349754 | 1.0
+斐濟 | FJI | 2022 | 61.4504652435687 | 1.0
+斐濟 | FJI | 2023 | 61.7044334975369 | 1.0
+斐濟 | FJI | 2024 | 61.7449408171058 | 1.0
+【結束 RG15】
+【RG21】薩赫爾｜農業用地與森林
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.AGRI.ZS": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)", "AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.AGRI.ZS?format=json
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG21.json
+完整固定表 45 筆
+圖上單位 line 農業用地占土地面積（%）
+圖上單位 line 森林占土地面積（%）
+圖上單位 scatter %、%
+RG21 薩赫爾｜農業用地與森林
+尼日、塞內加爾、馬利｜2010–2024，共同有值 15 年｜%、%
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。森林占土地面積：不等同原始森林比例。
+The World Bank: World Development Indicators: AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.AGRI.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG21.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG21 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG21-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG21.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG21.csv
+共 45 筆。第一列核對 尼日 | NER | 2010 | 34.8998105313018 | 0.950422357306387
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG21.json
+畫圖 1 馬利｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=MLI&metric=AG.LND.AGRI.ZS
+畫圖 2 馬利｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=MLI&metric=AG.LND.FRST.ZS
+畫圖 3 馬利｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=scatter&country=MLI
+畫圖 4 尼日｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=NER&metric=AG.LND.AGRI.ZS
+畫圖 5 尼日｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=NER&metric=AG.LND.FRST.ZS
+畫圖 6 尼日｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=scatter&country=NER
+畫圖 7 塞內加爾｜農業用地占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=SEN&metric=AG.LND.AGRI.ZS
+畫圖 8 塞內加爾｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=SEN&metric=AG.LND.FRST.ZS
+畫圖 9 塞內加爾｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=scatter&country=SEN
+經濟體 | 代碼 | 年份 | 農業用地占土地面積（%） | 森林占土地面積（%）
+尼日 | NER | 2010 | 34.8998105313018 | 0.950422357306387
+尼日 | NER | 2011 | 35.2358016894292 | 0.940617352174943
+尼日 | NER | 2012 | 35.5390147627694 | 0.930812347043499
+尼日 | NER | 2013 | 36.1909133970159 | 0.921007341912055
+尼日 | NER | 2014 | 36.2773979632115 | 0.911202336780611
+尼日 | NER | 2015 | 36.3704665666693 | 0.901397331649167
+尼日 | NER | 2016 | 36.4569511328649 | 0.891592326517723
+尼日 | NER | 2017 | 36.5434278045315 | 0.881787321386279
+尼日 | NER | 2018 | 36.6299123707271 | 0.871982316254835
+尼日 | NER | 2019 | 36.7163969369227 | 0.862177311123392
+尼日 | NER | 2020 | 36.8033867529802 | 0.852372305991948
+尼日 | NER | 2021 | 36.8033867529802 | 0.848488197679008
+尼日 | NER | 2022 | 36.8033867529802 | 0.844604089366069
+尼日 | NER | 2023 | 36.8033867529802 | 0.84071998105313
+尼日 | NER | 2024 | 36.8033867529802 | 0.836835872740191
+塞內加爾 | SEN | 2010 | 48.1898924842882 | 46.1354594089233
+塞內加爾 | SEN | 2011 | 46.5641718173791 | 46.0547447151093
+塞內加爾 | SEN | 2012 | 46.5641718173791 | 45.973978081338
+塞內加爾 | SEN | 2013 | 46.5797538046019 | 45.893263387524
+塞內加爾 | SEN | 2014 | 46.6005297875656 | 45.8124967537527
+塞內加爾 | SEN | 2015 | 48.4495922713343 | 45.7317820599387
+塞內加爾 | SEN | 2016 | 48.2418324416974 | 45.6510673661248
+塞內加爾 | SEN | 2017 | 48.4236222926297 | 45.5703007323534
+塞內加爾 | SEN | 2018 | 48.605412143562 | 45.4895860385395
+塞內加爾 | SEN | 2019 | 48.810886615073 | 45.4088194047681
+塞內加爾 | SEN | 2020 | 48.9926764660053 | 45.3281047109541
+塞內加爾 | SEN | 2021 | 49.4081961252792 | 45.2473900171402
+塞內加爾 | SEN | 2022 | 49.4081961252792 | 45.1666753233262
+塞內加爾 | SEN | 2023 | 49.4081961252792 | 45.0859606295123
+塞內加爾 | SEN | 2024 | 49.4081961252792 | 45.0052459356983
+馬利 | MLI | 2010 | 33.3494209918127 | 9.82424048713725
+馬利 | MLI | 2011 | 33.3521664658783 | 9.74183528794696
+馬利 | MLI | 2012 | 33.3677705931044 | 9.65943828420164
+馬利 | MLI | 2013 | 33.3765806964489 | 9.57703308501135
+馬利 | MLI | 2014 | 33.3697293044526 | 9.49463608126603
+馬利 | MLI | 2015 | 33.3830469025316 | 9.41223088207574
+馬利 | MLI | 2016 | 33.3963563051656 | 9.32982568288545
+馬利 | MLI | 2017 | 33.4333587392127 | 9.24742867914013
+馬利 | MLI | 2018 | 33.7163146723051 | 9.16502347994984
+馬利 | MLI | 2019 | 33.8381563526992 | 9.08262647620453
+馬利 | MLI | 2020 | 34.1997885575197 | 9.00022127701424
+馬利 | MLI | 2021 | 34.7051852580336 | 8.91781607782394
+馬利 | MLI | 2022 | 34.1566477351888 | 8.83541907407863
+馬利 | MLI | 2023 | 34.1566477351888 | 8.75301387488834
+馬利 | MLI | 2024 | 34.1546316557258 | 8.67061687114302
+【結束 RG21】
+【RG25】剛果盆地｜森林覆蓋及人口密度
+來源查證 已追溯指標上游｜另查野外調查或不同遙測產品。記錄數不能代替族群數。 查 sourceOrganization，同一機構供給 WDI 的原表不能充當獨立證據。
+上游 {"AG.LND.FRST.ZS": "FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)", "EN.POP.DNST": "FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);\nWorld Bank population estimates, World Bank (WB), publisher: World Bank (WB)"}
+核查線索（未必獨立）
+https://api.worldbank.org/v2/indicator/AG.LND.FRST.ZS?format=json
+https://api.worldbank.org/v2/indicator/EN.POP.DNST?format=json
+https://hch-stack.github.io/GeoTeachAI/review/RG25.json
+完整固定表 45 筆
+圖上單位 line 森林占土地面積（%）
+圖上單位 line 人口密度（人／平方公里陸地）
+圖上單位 scatter %、人／平方公里陸地
+RG25 剛果盆地｜森林覆蓋及人口密度
+剛果民主共和國、剛果共和國、加彭｜2010–2024，共同有值 15 年｜%、人／平方公里陸地
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。森林占土地面積：不等同原始森林比例。人口密度：EN.POP.DNST。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C04 重疊，勿重計。
+The World Bank: World Development Indicators: AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO) | EN.POP.DNST Population density (people per sq. km of land area) — FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO); World Bank population estimates, World Bank (WB), publisher: World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+世界銀行延伸查詢，按經濟體代碼與年份配對。排除區域合計，核對分頁、指標與版本，缺年不能外推。外部更新值須重新核對。
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?format=json&per_page=20000&date=2010:2024
+原始查詢 https://api.worldbank.org/v2/country/all/indicator/EN.POP.DNST?format=json&per_page=20000&date=2010:2024
+建議 依橫軸順序讀取變化，分辨時間與剖面距離，缺值不補零。 留意 確認時間或距離間隔，不跨缺年推算趨勢。
+建議 同一觀測單位配對兩指標，觀察關聯，不推論因果。 留意 核對同一觀測單位，不用相關性證明原因。
+完整包 https://hch-stack.github.io/GeoTeachAI/api/ready/RG25.json
+Python https://hch-stack.github.io/GeoTeachAI/draw.py 搭配 https://hch-stack.github.io/GeoTeachAI/chart.py 。執行 python draw.py RG25 圖號。無法執行時只給相符的畫圖網址。
+每頁最多 40 筆，依 next 讀至末頁 https://hch-stack.github.io/GeoTeachAI/direct/rows/RG25-1.json
+僅數值 https://hch-stack.github.io/GeoTeachAI/api/RG25.json
+統計表 https://hch-stack.github.io/GeoTeachAI/samples/RG25.csv
+共 45 筆。第一列核對 剛果民主共和國 | COD | 2010 | 64.8598134139079 | 30.2432844445425
+第二來源查證 https://hch-stack.github.io/GeoTeachAI/review/RG25.json
+畫圖 1 剛果民主共和國｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=line&country=COD&metric=AG.LND.FRST.ZS
+畫圖 2 剛果民主共和國｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=line&country=COD&metric=EN.POP.DNST
+畫圖 3 剛果民主共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=scatter&country=COD
+畫圖 4 剛果共和國｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=line&country=COG&metric=AG.LND.FRST.ZS
+畫圖 5 剛果共和國｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=line&country=COG&metric=EN.POP.DNST
+畫圖 6 剛果共和國｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=scatter&country=COG
+畫圖 7 加彭｜森林占土地面積（%） line  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=line&country=GAB&metric=AG.LND.FRST.ZS
+畫圖 8 加彭｜人口密度（人／平方公里陸地） line  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=line&country=GAB&metric=EN.POP.DNST
+畫圖 9 加彭｜雙指標逐年比較 scatter  https://hch-stack.github.io/GeoTeachAI/?id=RG25&year=2010-2024&chart=scatter&country=GAB
+經濟體 | 代碼 | 年份 | 森林占土地面積（%） | 人口密度（人／平方公里陸地）
+剛果民主共和國 | COD | 2010 | 64.8598134139079 | 30.2432844445425
+剛果民主共和國 | COD | 2011 | 64.4167265830043 | 31.2517637458371
+剛果民主共和國 | COD | 2012 | 63.9736441631195 | 32.3127491674202
+剛果民主共和國 | COD | 2013 | 63.5305573322159 | 33.430844048433
+剛果民主共和國 | COD | 2014 | 63.087474912331 | 34.5838168545025
+剛果民主共和國 | COD | 2015 | 62.6443880814274 | 35.7449244613043
+剛果民主共和國 | COD | 2016 | 62.5196047727223 | 37.0333318629938
+剛果民主共和國 | COD | 2017 | 62.3948214640171 | 38.4126499194989
+剛果民主共和國 | COD | 2018 | 62.270038155312 | 39.7201843805827
+剛果民主共和國 | COD | 2019 | 62.1452548466068 | 40.9992907081891
+剛果民主共和國 | COD | 2020 | 62.0204715379017 | 42.3413678569066
+剛果民主共和國 | COD | 2021 | 61.8956882291965 | 43.7347795593392
+剛果民主共和國 | COD | 2022 | 61.7709049204914 | 45.1674943208134
+剛果民主共和國 | COD | 2023 | 61.6461172007675 | 46.6640484329856
+剛果民主共和國 | COD | 2024 | 61.5213338920624 | 48.2019651088419
+剛果共和國 | COG | 2010 | 64.4655929721816 | 13.0667349926794
+剛果共和國 | COG | 2011 | 64.4060322108346 | 13.4984597364568
+剛果共和國 | COG | 2012 | 64.3464714494876 | 13.8812591508053
+剛果共和國 | COG | 2013 | 64.2869106881406 | 14.2228374816984
+剛果共和國 | COG | 2014 | 64.2273499267936 | 14.5706588579795
+剛果共和國 | COG | 2015 | 64.1677891654465 | 14.9270307467057
+剛果共和國 | COG | 2016 | 64.0919472913616 | 15.2929311859444
+剛果共和國 | COG | 2017 | 64.0161054172767 | 15.6691390922401
+剛果共和國 | COG | 2018 | 63.9402635431918 | 16.0559824304539
+剛果共和國 | COG | 2019 | 63.8644216691069 | 16.4470307467057
+剛果共和國 | COG | 2020 | 63.788579795022 | 16.845654465593
+剛果共和國 | COG | 2021 | 63.8295754026354 | 17.2538301610542
+剛果共和國 | COG | 2022 | 63.8705710102489 | 17.6723396778917
+剛果共和國 | COG | 2023 | 63.9115666178624 | 18.1050805270864
+剛果共和國 | COG | 2024 | 63.9525622254758 | 18.544541727672
+加彭 | GAB | 2010 | 91.9131447199907 | 6.67473512632437
+加彭 | GAB | 2011 | 91.8660690029883 | 6.91576434974968
+加彭 | GAB | 2012 | 91.8190320953157 | 7.16765242364264
+加彭 | GAB | 2013 | 91.7719563783133 | 7.42445375868359
+加彭 | GAB | 2014 | 91.7249194706407 | 7.67803391935421
+加彭 | GAB | 2015 | 91.6778437536384 | 7.92094151434005
+加彭 | GAB | 2016 | 91.651725074708 | 8.15114681569449
+加彭 | GAB | 2017 | 91.6256063957776 | 8.37078433655451
+加彭 | GAB | 2018 | 91.5994489075174 | 8.58585788023441
+加彭 | GAB | 2019 | 91.573330228587 | 8.80081499592502
+加彭 | GAB | 2020 | 91.5472115496565 | 9.01361819381379
+加彭 | GAB | 2021 | 91.5210928707261 | 9.22389878526798
+加彭 | GAB | 2022 | 91.4949741917957 | 9.43356618931191
+加彭 | GAB | 2023 | 91.4688167035355 | 9.64329956921644
+加彭 | GAB | 2024 | 91.4426980246051 | 9.8535025420111
+【結束 RG25】
