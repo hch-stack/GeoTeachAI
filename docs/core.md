@@ -16,7 +16,13 @@
 
 - [東京測站](https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047662&plot=line) 可切換到同站另一時期。1,621 站符合兩段時期的門檻。以相同站號、相同月份比較 1961–1990 與 1991–2020，每個月各需至少 27 個有效年份。兩期平均差不能單獨說明逐年趨勢或成因。[氣溫查核](../library/spatial/baseline/README.md)
 - [東部與南部非洲](https://hch-stack.github.io/GeoTeachAI/core.html?id=ZONE-AFE&plot=SP.POP.TOTL) 等 10 表採用世銀彙總，涵蓋世界、七個區域和兩個非洲次區域，1990–2024 年共 10 項指標。區域可能重疊，切勿重複加總。先看[指標定義、權重與出處](../library/data/regions/sources.json)，原始 ZIP 較大。
-- [臺灣鄉鎮全年出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births) 等 8 表按 2018–2025 各登記年彙整十二個月，保留 368 區代碼。出入遷移和出生死亡分列來源。自然增減與淨遷移可為負，保留試算欄位，僅對四項登記總數提供分級符號圖。
+- [臺灣鄉鎮全年出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births) 等 8 表按 2018–2025 各登記年彙整十二個月，保留 368 區代碼。出入遷移和出生死亡分列來源。自然增減與淨遷移採雙向分層設色，橙色為負，米白為零，藍色為正。月表與年表固定在正負 100 人分級，宜比較相同期間。登記數差會受人口規模影響。另四項登記總數採分級符號圖。
+
+## 氣候圖、人口結構與延伸來源
+
+- [氣候圖](../library/spatial/weather/README.md) 取四洲 17 站 1991–2020 年逐日觀測。每月須有至少 27 個完整年。溫度是日最高、日最低的月平均，右軸是平均月降水量，兩軸獨立縮放。雨日採至少 1 mm 降水，含雪水當量。站點無法代表全洲。
+- [鄉鎮年齡結構](../library/data/ages/README.md) 取 2018–2025 年底戶籍人口。高齡占比以未四捨五入的實際人數分級。扶養比為每百名 15–64 歲人口對應的幼年及高齡人口，依各年分位設色，跨年請比較數值。
+- [延伸服務](../library/resources/README.md) 僅提供取用途徑、授權與查核層級，不列入可試算表或獨立來源計數。
 
 ## 資料與使用條件
 

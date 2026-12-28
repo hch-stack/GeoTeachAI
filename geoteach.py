@@ -33,12 +33,16 @@ def population(k,rows,opts):
  assert out
  return out
 def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
- assert values and method in ('fixed','quantile')
+ assert values and method in ('fixed','quantile','signed')
  if not world:assert set(values)<={n for _,n,*_ in shapes}
  nums=sorted(values[c if world else n] for c,n,*_ in shapes if (c if world else n) in values)
  assert nums
  cuts=[10,15,20,25] if method=='fixed' else sorted(set(nums[len(nums)*i//5] for i in range(1,5))-{nums[0]})
  colors=['#e2f4ee','#9edccd','#53baae','#1c8387','#084b5e']
+ if method=='signed':
+  assert not world and not symbol and all(float(v).is_integer() for v in nums)
+  cuts=[-99,0,1,100]
+  colors=['#914609','#edb461','#f7f5ed','#78c7cd','#14537b']
  trimmed=False
  if not world:
   # Omit remote outlying polygons only, preserving at least one polygon per unit.
@@ -74,6 +78,7 @@ def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
   legend=lambda v:fmt(v) if unit=="%" else f"{v:.4g}"
   for j in range(len(cuts)+1):
    label=('全部' if not cuts else ('< '+legend(cuts[0]) if j==0 else '≥ '+legend(cuts[-1]) if j==len(cuts) else legend(cuts[j-1])+'–<'+legend(cuts[j])))+('%' if unit=='%' else '')
+   if method=='signed':label=['≤ −100','−99 至 −1','0','1 至 99','≥ 100'][j]+' 人'
    body+=f'<rect x="{22+j*170}" y="613" width="19" height="19" fill="{colors[j]}"/>'+text(48+j*170,629,label,15 if unit=='%' else 12)
   if world or len(values)<len(shapes):body+='<rect x="880" y="613" width="19" height="19" fill="#d7dddd"/>'+text(906,629,'未配對',15)
  info='Equal Earth · Natural Earth 1:50m · 邊界依底圖，無政治立場' if world else '北 ↑　TWD97 / TM2 121 · 內政部地政司 2025-10-31 村里界合併簡化'
@@ -87,7 +92,8 @@ def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
  note=f'配對 {len(nums)} 筆。'
  if trimmed:note+='為保持主圖可讀性，省略部分遠離島圖形，仍保留各行政區統計。'
  if world and set(values)-{i[0] for i in shapes}:note+='統計表有值但未配對的代碼為 '+ '、'.join(sorted(set(values)-{i[0] for i in shapes}))+'。灰色不代表零。'
- if not symbol:note+='使用固定門檻，非官方分類。' if method=='fixed' else '依有值圖形的排序分最多五組，相同數值不拆分。圖例四捨五入，跨圖宜用固定門檻。'
+ if method=='signed':note+='橙色為負、藍色為正，米白為零。固定以 100 人分級，呈現登記數之差，未校正人口規模。'
+ elif not symbol:note+='使用固定門檻，非官方分類。' if method=='fixed' else '依有值圖形的排序分最多五組，相同數值不拆分。圖例四捨五入，跨圖宜用固定門檻。'
  return body,730,note
 def special(kind,rows,opts):
  if kind=='climate':

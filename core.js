@@ -1,6 +1,6 @@
 const $=id=>document.getElementById(id)
 const args=new URLSearchParams(location.search)
-const names={births:'出生登記',deaths:'死亡登記',population:'年底戶籍人口',move_in:'戶籍遷入',move_out:'戶籍遷出',density:'人口密度',name:'地區',code:'代碼',period:'期間',natural_change:'自然增減',net_moves:'淨遷移',original_name:'原名',area_km2:'面積（平方公里）',month:'月份',years_used:'有效年數',mean_C:'平均溫度（°C）',economy:'經濟體代碼'}
+const names={compare:'同站兩期氣溫比較',climate:'降水與日最高、最低溫',wet_days:'平均雨日數',senior_pct:'高齡人口占比（%）',dependency_ratio:'扶養比（每百人）',age0_14:'0–14 歲人口',age15_64:'15–64 歲人口',age65:'65 歲以上人口',births:'出生登記',deaths:'死亡登記',population:'年底戶籍人口',move_in:'戶籍遷入',move_out:'戶籍遷出',density:'人口密度',name:'地區',code:'代碼',period:'期間',natural_change:'自然增減',net_moves:'淨遷移',original_name:'原名',area_km2:'面積（平方公里）',month:'月份',years_used:'有效年數',mean_C:'平均溫度（°C）',economy:'經濟體代碼'}
 async function get(path,mode='json',timeout=30000){
  const resp=await fetch(path,{signal:AbortSignal.timeout(timeout)})
  if(!resp.ok)throw Error('無法讀取資料')
@@ -11,7 +11,7 @@ function browse(idx,rows){
  $('browse').hidden=false
  for(const [k,v] of Object.entries(idx.groups))$('group').add(new Option(k==='climate'?v+' 1991–2020':v,k))
  $('query').value=args.get('q')||''
- const aliases={'東京':'tokyo','日本':'japan','美國':'united states','中國':'china','加拿大':'canada','英國':'united kingdom','澳洲':'australia','印度':'india','肯亞':'kenya','巴西':'brazil','法國':'france','智利':'chile','埃及':'egypt'}
+ const aliases={'達爾文':'darwin','邁阿密':'miami','東京':'tokyo','日本':'japan','美國':'united states','中國':'china','加拿大':'canada','英國':'united kingdom','澳洲':'australia','印度':'india','肯亞':'kenya','巴西':'brazil','法國':'france','智利':'chile','埃及':'egypt'}
  const norm=x=>x.toLowerCase().replaceAll('台','臺')
  let matched,shown
  function more(){
@@ -107,7 +107,7 @@ async function openCard(c,batch){
  }
  if(c.group==='regions')$('source').textContent='世界銀行原始 ZIP（大型檔）'
  if(c.group==='regions')companion('library/data/regions/sources.json','指標定義與彙總方式')
- if(c.paired_page)companion(c.paired_page,'同站氣溫 '+(c.group==='baseline'?'1991–2020':'1961–1990'))
+ if(c.paired_page)companion(c.group==='climate'?c.paired_page+'&plot=compare':c.paired_page,'同站氣溫 '+(c.group==='baseline'?'1991–2020':'1961–1990'))
  $('json').href=c.json
  $('csv').hidden=true
  $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
@@ -116,8 +116,9 @@ async function openCard(c,batch){
  const keys=data.fields||Object.keys(data[0])
  const table=document.createElement('table')
  const tr=table.insertRow()
- for(const key of data.labels||keys){const th=document.createElement('th');th.textContent=names[key]||key;tr.append(th)}
- for(const row of data.rows||data){
+ const labels=c.comparison?['月份','1961–1990（°C）','1991–2020（°C）','後期減前期（°C）','前期有效年數','後期有效年數']:data.labels||keys
+ for(const key of labels){const th=document.createElement('th');th.textContent=names[key]||key;tr.append(th)}
+ for(const row of c.comparison?.rows||data.rows||data){
   const r=table.insertRow()
   for(const v of Array.isArray(row)?row:keys.map(k=>row[k]))r.insertCell().textContent=v??'缺值'
  }
@@ -148,7 +149,7 @@ async function openCard(c,batch){
   $('draw').disabled=true
   $('message').textContent='正在瀏覽器執行 Python，首次載入需要一些時間…'
   try{
-   const path={world:'world',taiwan:'town',annual:'town'}[c.group]
+   const path={world:'world',taiwan:'town',annual:'town',ages:'town'}[c.group]
    const [py,geo]=await Promise.all([runtime??=python().catch(e=>{runtime=null;throw e}),path?get('geo/'+path+'.json','text'):''])
    if(version!==ticket)return
    py.globals.set('payload',JSON.stringify([c,data,metric,geo]))

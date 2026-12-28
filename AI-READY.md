@@ -56,3 +56,9 @@ python geoteach.py C49 1
 - [歷史測站](https://hch-stack.github.io/GeoTeachAI/core/baseline.json) 使用 paired_json 讀另一時期，核對 station、月份及 years_used。明示差值方向與 °C 單位。兩期同源，不作獨立佐證。
 - [區域統計](https://hch-stack.github.io/GeoTeachAI/core/regions.json) 使用世銀彙總與原指標單位。核對區域版本和重疊範圍，逐欄忽略缺值並說明可比較年份。只下載所需區域的小檔即可。
 - [鄉鎮年表](https://hch-stack.github.io/GeoTeachAI/core/annual.json) 以八碼字串 code 連結界線。依 sources 分列出生死亡和戶籍遷移的依據。這些是登記總數，缺少分母不可解讀為率。使用 charts 既有設定，勿將有正負值的淨變化套入總數符號圖。
+
+### 氣候與人口圖的取用
+
+- 氣候圖請用 [weather](https://hch-stack.github.io/GeoTeachAI/core/weather.json) 中的 charts.climate，雨日用 charts.wet_days。先核對 years 和單位。歷史測站可用 charts.compare。comparison.rows 最後兩欄是兩期有效年數，差值為後期減前期。
+- [ages](https://hch-stack.github.io/GeoTeachAI/core/ages.json) 提供高齡占比及扶養比。分級請用 100 × age65 ÷ population 的未取整值。自然增減和淨遷移請分別使用 charts.natural_change、charts.net_moves，註明是登記人數差。
+- [延伸來源](https://hch-stack.github.io/GeoTeachAI/library/resources/index.json) 先讀 rights、license、method 與 limit。目錄可讀不代表已讀取觀測數據。沒有取得原值時不可回報數值。
