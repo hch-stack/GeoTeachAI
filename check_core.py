@@ -28,10 +28,10 @@ def check(render):
             assert list(c['charts'])==plots(g,c,payload)
             for plot,url in c['charts'].items():
                 assert parse_qs(urlsplit(url).query)=={'id':[k],'plot':[plot]}
-                counts['maps' if g in ('world','taiwan') else 'lines']+=1
+                counts['maps' if g in ('world','taiwan','annual') else 'lines']+=1
                 if render:
                     try:
-                        svg,note=json.loads(scope['core_chart'](c,payload,plot,geo.get('town' if g=='taiwan' else g,'')))
+                        svg,note=json.loads(scope['core_chart'](c,payload,plot,geo.get('town' if g in ('taiwan','annual') else g,'')))
                         assert ET.fromstring(svg).tag.endswith('svg') and k in svg
                     except Exception:
                         print(k,plot);raise

@@ -12,6 +12,12 @@
 | 印度與肯亞都市化進程有何不同？ | [印度](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGIND&plot=SP.URB.TOTL.IN.ZS)與[肯亞](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGKEN&plot=SP.URB.TOTL.IN.ZS) | 先核對各國都市定義，再比較共同年份。 |
 | 森林占陸地面積比率有哪些地區差異？ | [全球森林](https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020) | 跨年色階會改變。請比較原值或自行統一級距。 |
 
+## 跨期與區域比較
+
+- [東京測站](https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047662&plot=line) 可切換到同站另一時期。1,621 站符合兩段時期的門檻。以相同站號、相同月份比較 1961–1990 與 1991–2020，每個月各需至少 27 個有效年份。兩期平均差不能單獨說明逐年趨勢或成因。[氣溫查核](../library/spatial/baseline/README.md)
+- [東部與南部非洲](https://hch-stack.github.io/GeoTeachAI/core.html?id=ZONE-AFE&plot=SP.POP.TOTL) 等 10 表採用世銀彙總，涵蓋世界、七個區域和兩個非洲次區域，1990–2024 年共 10 項指標。區域可能重疊，切勿重複加總。先看[指標定義、權重與出處](../library/data/regions/sources.json)，原始 ZIP 較大。
+- [臺灣鄉鎮全年出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births) 等 8 表按 2018–2025 各登記年彙整十二個月，保留 368 區代碼。出入遷移和出生死亡分列來源。自然增減與淨遷移可為負，保留試算欄位，僅對四項登記總數提供分級符號圖。
+
 ## 資料與使用條件
 
 - [統計資料](../library/data/README.md) 的世界表取用 World Bank WDI 年度序列和各原機構資料，選取 1990 至 2025 年間的基準年份。每指標至少兩個年份、每年最少 30 個非彙總經濟體有值。非連續年度。使用時須保留來源、上游署名、CC BY 4.0、單位與加工說明。原始欄名以英文為準。出生時平均餘命序列有異常跳動，新增表已排除 SP.DYN.LE00 系列，舊資料卡須另查原站。

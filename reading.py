@@ -130,7 +130,7 @@ def publish(cards,groups,rows,paths):
     def links(group):
         return '<div class="routes">'+''.join('<a href="'+item['url']+'"><strong>'+escape(item['title'])+
               '</strong><span>'+escape(item['scope'])+'</span></a>' for item in group)+'</div>'
-    first=('<p>'+link(BASE+'core/guide.json','核心資料庫短目錄')+' · '+link(BASE+'core/nature.json','地形剖面')+'　'+link(BASE+'core/climate.json','測站月均溫')+'　'+link(BASE+'core/taiwan.json','鄉鎮人口與遷移')+'　'+link(BASE+'core/profiles.json','各國歷史資料')+'　'+link(BASE+'core/world.json','世界指標')+'。按地區或主題選卡，讀取 json 或 csv，核對期間、單位及來源，從 charts 複製對應網址。'+link(BASE+'core.html','教師查詢')+'</p><p>'+link(BASE+'api/stat-maps.json','統計地圖目錄')+' · 按卡號讀 links，核對年份與範圍後提供 url。'+link(BASE+'stats.html','瀏覽器直接畫圖')+'</p><p>'+guide+'</p><h2>一次取得多份資料</h2>'+links(packs)+
+    first=('<p>'+link(BASE+'core/guide.json','核心資料庫短目錄')+' · '+link(BASE+'core/nature.json','地形剖面')+'　'+link(BASE+'core/climate.json','測站月均溫')+'　'+link(BASE+'core/taiwan.json','鄉鎮人口與遷移')+'　'+link(BASE+'core/profiles.json','各國歷史資料')+'　'+link(BASE+'core/world.json','世界指標')+'　'+link(BASE+'core/baseline.json','歷史氣溫對照')+'　'+link(BASE+'core/regions.json','世界區域統計')+'　'+link(BASE+'core/annual.json','臺灣鄉鎮全年統計')+'。按地區或主題選卡，讀取 json 或 csv，核對期間、單位及來源，從 charts 複製對應網址。'+link(BASE+'core.html','教師查詢')+'</p><p>'+link(BASE+'api/stat-maps.json','統計地圖目錄')+' · 按卡號讀 links，核對年份與範圍後提供 url。'+link(BASE+'stats.html','瀏覽器直接畫圖')+'</p><p>'+guide+'</p><h2>一次取得多份資料</h2>'+links(packs)+
            '<h2>依主題進入資料卡</h2>'+links(topics)+
            '<h2>如何取用</h2><p>'+RULES+'</p><p>若無法連續開網頁，可把 1 至 8 個已查到的卡號用半形逗號隔開，置於 cards= 和 #multi 之間。'
            '也可用 stations、crops、co2、checks。例子為 '+link(fallback,fallback)+' 。</p>'+

@@ -50,3 +50,9 @@ python geoteach.py C49 1
 2. 各卡提供本站 JSON、CSV、來源、使用限制、SHA-256、資料筆數和相符的圖表網址。只有下載並核對數值後才能報告計算結果。標題、來源頁或製圖網址不算讀過原值。
 3. 若工具無法下載原檔，傳回 page 或 charts 的完整網址。教師瀏覽器會在讀取受阻或檔案版本不符時改試主站同版備份，再次核對摘要。備份不構成第二原始來源。固定版本與最新官方值有差異時應保留日期與差異，不自動覆寫。
 4. 新增批次須依 [維護流程](docs/core.md) 重建，檢查欄位、權利、時間與缺值，跑完整渲染測試。統計與空間資料均在主倉庫維護，全倉預算 700 MB。
+
+### 跨期與跨區域取用
+
+- [歷史測站](https://hch-stack.github.io/GeoTeachAI/core/baseline.json) 使用 paired_json 讀另一時期，核對 station、月份及 years_used。明示差值方向與 °C 單位。兩期同源，不作獨立佐證。
+- [區域統計](https://hch-stack.github.io/GeoTeachAI/core/regions.json) 使用世銀彙總與原指標單位。核對區域版本和重疊範圍，逐欄忽略缺值並說明可比較年份。只下載所需區域的小檔即可。
+- [鄉鎮年表](https://hch-stack.github.io/GeoTeachAI/core/annual.json) 以八碼字串 code 連結界線。依 sources 分列出生死亡和戶籍遷移的依據。這些是登記總數，缺少分母不可解讀為率。使用 charts 既有設定，勿將有正負值的淨變化套入總數符號圖。

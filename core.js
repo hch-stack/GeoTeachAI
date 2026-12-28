@@ -9,7 +9,7 @@ async function get(path,mode='json',timeout=30000){
 function browse(idx,rows){
  $('message').textContent=''
  $('browse').hidden=false
- for(const [k,v] of Object.entries(idx.groups))$('group').add(new Option(v,k))
+ for(const [k,v] of Object.entries(idx.groups))$('group').add(new Option(k==='climate'?v+' 1991–2020':v,k))
  $('query').value=args.get('q')||''
  const aliases={'東京':'tokyo','日本':'japan','美國':'united states','中國':'china','加拿大':'canada','英國':'united kingdom','澳洲':'australia','印度':'india','肯亞':'kenya','巴西':'brazil','法國':'france','智利':'chile','埃及':'egypt'}
  const norm=x=>x.toLowerCase().replaceAll('台','臺')
@@ -18,7 +18,7 @@ function browse(idx,rows){
   for(const [id,,g,t,title] of matched.slice(shown,shown+18)){
    const link=document.createElement('a'),meta=document.createElement('small')
    link.href='?id='+encodeURIComponent(id)
-   meta.textContent=idx.groups[g]+' · '+t+' · '+id
+   meta.textContent=idx.groups[g]+(g==='climate'?' 1991–2020':'')+' · '+t+' · '+id
    link.append(meta,title)
    $('list').append(link)
   }
@@ -95,9 +95,22 @@ async function openCard(c,batch){
  $('meta').textContent=[c.id,c.theme,c.period,c.unit,c.count+' 筆',c.lat!=null?'緯度 '+c.lat+'，經度 '+c.lon:''].filter(Boolean).join(' · ')
  $('limit').textContent=c.limit
  $('source').href=c.source
+ function companion(url,label){
+  const a=document.createElement('a')
+  a.href=url
+  a.textContent=label
+  $('source').after(a)
+ }
+ if(c.group==='annual'){
+  $('source').textContent='出生、死亡來源 '+c.source.split('/').pop()
+  for(const url of c.sources.slice(1))companion(url,url.endsWith('/77144')?'遷移來源':'出生、死亡來源 '+url.split('/').pop())
+ }
+ if(c.group==='regions')$('source').textContent='世界銀行原始 ZIP（大型檔）'
+ if(c.group==='regions')companion('library/data/regions/sources.json','指標定義與彙總方式')
+ if(c.paired_page)companion(c.paired_page,'同站氣溫 '+(c.group==='baseline'?'1991–2020':'1961–1990'))
  $('json').href=c.json
  $('csv').hidden=true
- $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.json,'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
+ $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
  const data=await packet(c,batch)
  $('csv').hidden=false
  const keys=data.fields||Object.keys(data[0])
@@ -135,7 +148,7 @@ async function openCard(c,batch){
   $('draw').disabled=true
   $('message').textContent='正在瀏覽器執行 Python，首次載入需要一些時間…'
   try{
-   const path={world:'world',taiwan:'town'}[c.group]
+   const path={world:'world',taiwan:'town',annual:'town'}[c.group]
    const [py,geo]=await Promise.all([runtime??=python().catch(e=>{runtime=null;throw e}),path?get('geo/'+path+'.json','text'):''])
    if(version!==ticket)return
    py.globals.set('payload',JSON.stringify([c,data,metric,geo]))

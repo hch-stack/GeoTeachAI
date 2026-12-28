@@ -11,7 +11,7 @@ def publish():
     maps=load('api/stat-all.json')
     items=load('api/curriculum.json')['items']
     core=load('core/index.json')['counts']
-    added=sum(core[g] for g in ('world','taiwan','nature','profiles','climate'))
+    added=sum(core[g] for g in load('core/index.json')['groups'])
     counts=[len(load('index.json')['topics']),len(load('api/cards.json'))+added,
             len(load('api/tables.json')['tables'])+added,len(items),
             sum(i['status']=='有試算表' for i in items),len(maps)+core['maps']]

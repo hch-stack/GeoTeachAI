@@ -35,7 +35,7 @@ def international(c,packet,plot,geo):
     s.append(text(18,657,'Natural Earth 1:50m · Equal Earth · '+str(len(vals))+' 個經濟體配對 · 按當年數值分位，圖例已取近似值',15))
     return ''.join(s),f'配對 {len(vals)} 個經濟體。只比較同一年，分界隨年份改變，灰色不等於零。'
 def series(c,packet,plot):
-    group=c['group']
+    group={'annual':'taiwan','regions':'profiles','baseline':'climate'}.get(c['group'],c['group'])
     if group=='nature':x,y,caption=2,3,'沿線距離（公里）／高程（公尺）'
     elif group=='climate':x,y,caption=0,1,'月份／平均氣溫（°C）'
     else:x,y,caption=0,packet['fields'].index(plot),c['indicators'][plot]
@@ -64,8 +64,9 @@ def series(c,packet,plot):
     return s+text(20,649,c['limit'][:62],14),'採原表數值，缺值不連線。'
 def core_chart(c,packet,plot,geo):
     assert plot in c['charts']
-    group=c['group']
+    group={'annual':'taiwan','regions':'profiles','baseline':'climate'}.get(c['group'],c['group'])
     footer={'nature':'NOAA NCEI · ETOPO 2022，0.25° 格心','world':'World Bank WDI · CC BY 4.0','profiles':'World Bank WDI · CC BY 4.0','taiwan':'內政部戶政司 · 政府資料開放授權條款第 1 版','climate':'NOAA NCEI · GHCNm v4 QCF · 1991–2020 本站衍生月均溫'}[group]
+    if group=='climate':footer=footer.replace('1991–2020',c['period'])
     title=c['title']
     if group=='world':
         title=plot+' ｜ '+title
@@ -80,7 +81,7 @@ def core_chart(c,packet,plot,geo):
         else:body,_,note,_=totals(shapes,vals,'symbol','人')
     else:
         if group=='profiles':title=c['name']+' ｜ '+c['period']
-        if group=='climate':title+=' ｜ '+str(c['lat'])+'°, '+str(c['lon'])+'°'
+        if group=='climate':title=c['title'].split('（1961')[0]+' ｜ '+c['period']+' ｜ '+str(c['lat'])+'°, '+str(c['lon'])+'°'
         body,note=series(c,packet,plot)
     header=''.join(text(22,30+j*23,v,17) for j,v in enumerate(textwrap.wrap(title,88)))
     return json.dumps([svg(header+body+text(20,711,footer+' · '+c['id']+' · GeoTeachAI',14),730),note])

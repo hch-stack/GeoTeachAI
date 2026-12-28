@@ -7,7 +7,7 @@ def publish():
     for row in read('core/search.json'):
         key,slug,group,theme,title,words=row
         lookup[group].setdefault(theme,{}).setdefault(slug,[]).append([key,title,words])
-    guide=dict(entry=base+'read.html',instructions='選下方主題 → 依地區或類別找到卡號與批次 → 讀批次中的 json 或 csv。先核對期間、單位、適用限制及來源，再從 charts 選對應網址。若單檔無法讀取，回傳 page 讓瀏覽器自動取同版備份。不要把同源備份視為交叉查證。',topics=[],full=base+'core/index.json')
+    guide=dict(entry=base+'read.html',instructions='選下方主題 → 依地區或類別找到卡號與批次 → 讀批次中的 json 或 csv。先核對期間、單位、適用限制及來源，再從 charts 選對應網址。同站比較請用 paired_json 對照相同月份，區域統計採官方彙總，鄉鎮全年登記數不可當作比率。若單檔無法讀取，回傳 page 讓瀏覽器自動取同版備份。不要把同源備份視為交叉查證。',topics=[],full=base+'core/index.json')
     for group,by_theme in lookup.items():
         themes=[]
         for i,(name,pages) in enumerate(by_theme.items()):
