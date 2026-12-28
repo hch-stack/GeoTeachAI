@@ -148,3 +148,27 @@ main{overflow-wrap:anywhere}.panel li{overflow-wrap:anywhere}
  .teacher .page-head .actions{display:flex;font-size:0;gap:6px}
  .teacher .page-head .actions a{font-size:14px;padding:5px 9px;background:#fff;border-radius:8px}
 }
+
+/* Keep the selected table and its verified chart choices together. */
+.card-start{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:18px 0;color:#455e50;font-size:15px}
+.lesson-start{display:inline-block;font-weight:600;padding:6px 0}
+#mapChoices,#nextStep{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+#mapChoices:not(:empty){margin:10px 0}
+#mapChoices .chip{text-align:left;white-space:normal}
+#mapChoices .chip[aria-pressed=true]{background:#214638;color:white}
+#routeHint:not(:empty){color:#214638;font-weight:600;margin:8px 0}
+#packetStatus{font-size:14px;color:#455e50}
+#nextStep{margin-bottom:16px;gap:16px}
+#nextStep a{padding-block:10px}
+@media(max-width:600px){
+ #mapChoices .chip,.card-start .btn,#nextStep a{width:100%;text-align:center}
+ #nextStep{gap:4px}
+}
+#direct:not([hidden]){display:flex;flex-wrap:wrap;gap:12px;align-items:center;font-size:0}
+#direct a{font-size:16px}
+.teacher article button:is([data-copy="liteURL"],[data-copy="readyURL"]){min-width:min(100%,230px)}
+@media(max-width:600px){
+ #direct .btn{width:100%;text-align:center}
+ #direct a:not(.btn){font-size:15px}
+ .teacher article button:is([data-copy="liteURL"],[data-copy="readyURL"]){width:100%}
+}

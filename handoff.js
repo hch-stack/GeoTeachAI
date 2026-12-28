@@ -8,8 +8,41 @@
   const choice = el('tableRoute')
   const tableId = new URLSearchParams(location.search).get('table')
   if (tableId && /^[a-zA-Z0-9_-]+$/.test(tableId)) pick.value = 'api/tables/'+tableId+'.json'
+  const mapChoices = el('mapChoices')
+  const isMap = r => ['map','symbol','points','coordinates'].includes(r.params.chart)
+  let suggested = ''
+  function clearSuggestion() {
+    if (suggested && question.value === suggested) question.value = ''
+    suggested = ''
+  }
+  function offerMaps(data) {
+    const maps = data.routes.map((route,index)=>({route,index})).filter(x=>isMap(x.route))
+    if (!maps.length || maps.length > 4) return
+    for (const {route,index} of maps) {
+      const button = document.createElement('button')
+      button.type = 'button'
+      button.className = 'chip'
+      button.dataset.route = index
+      button.textContent = '畫地圖 · ' + route.title
+      button.onclick = () => {
+        choice.value = String(index)
+        showRoute()
+      }
+      mapChoices.append(button)
+    }
+  }
   function showRoute() {
     const route = packet.route || packet.routes[choice.value]
+    clearSuggestion()
+    for (const button of mapChoices.children) {
+      button.setAttribute('aria-pressed',String(button.dataset.route === choice.value))
+    }
+    if (route && !question.value.trim()) {
+      suggested = '請用 Python 繪製「'+route.title+'」'+(isMap(route)?'地圖':'圖表')+'，說明如何讀圖，並附資料來源與限制。'
+      question.value = suggested
+    }
+    el('routeHint').textContent = route ? '已選「'+route.title+'」。請核對題目、年份與單位。'
+      : '目前只附表格，沒有製圖連結。要畫圖請先選圖表。'
     el('drawNow').hidden = !route
     if (route) el('drawNow').href = route.url
     else el('drawNow').removeAttribute('href')
@@ -21,6 +54,13 @@
     const version = ++selection
     const path = pick.value
     packet = null
+    clearSuggestion()
+    mapChoices.replaceChildren()
+    el('routeHint').textContent = ''
+    el('demos').hidden = !!path
+    el('firstTip').textContent = path ? '已選「'+pick.selectedOptions[0].textContent+'」。選圖可自動填入問題，也能自己寫。'
+      : '第一次用？按「人口老化」試試，再選學段並複製給 AI。'
+    question.placeholder = path ? '輸入你的問題，或在下方選圖自動填入範例' : '例如：臺中市哪一區的高齡人口比例最高？'
     el('chartChoice').hidden = true
     choice.replaceChildren()
     el('shortAsk').nextElementSibling.disabled = !!path
@@ -42,6 +82,7 @@
       if (!data.route) {
         choice.add(new Option('先讀完整表格，不指定圖表',''))
         data.routes.forEach((r,i) => choice.add(new Option(r.title+' · '+({map:'分級設色圖',symbol:'比例符號圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',climate:'氣候圖',points:'點位圖',radius:'範圍計數',coordinates:'位置圖'}[r.params.chart] || r.params.chart),i)))
+        offerMaps(data)
         el('chartChoice').hidden = false
       }
       packet = data
@@ -56,10 +97,14 @@
       if (version === selection) el('packetStatus').textContent = '未取得完整資料。請先選「先不附資料」，再重選資料。'
     }
   }
-  pick.onchange = loadMap
+  pick.onchange = () => {
+    if ([...form.querySelectorAll('[data-demo]')].some(b => b.dataset.demo === question.value)) question.value = ''
+    loadMap()
+  }
   function update() {
     revision++
     feedback.textContent = ''
+    el('nextStep').hidden = true
     el('shortAsk').nextElementSibling.textContent = '複製網址和問題'
     question.setCustomValidity('')
     const topic = question.value.trim() || '請先問我想教什麼。'
@@ -112,8 +157,10 @@ ${packet.rows.map(row => JSON.stringify(row)).join('\n')}
       el('personal').href = fileURL
     }
   }
+  question.addEventListener('input',()=>{ suggested = '' })
   form.addEventListener('input', update)
   let draft = ''
+  el('demos').after(el('undo'))
   el('undo').onclick = () => {
     pick.value = ''
     loadMap()
@@ -146,7 +193,16 @@ ${packet.rows.map(row => JSON.stringify(row)).join('\n')}
     const version = revision
     try {
       await navigator.clipboard.writeText(el('request').value)
-      if (version === revision) feedback.textContent = '已複製！請開啟下方的 AI，貼上並送出。'
+      if (version !== revision) return
+      const draw = el('drawNow')
+      const selected = packet && !draw.hidden
+      feedback.textContent = '已複製！尚未送出。請到 AI 對話框貼上，再按送出。' +
+        (selected ? '若 AI 無法畫圖，可以直接在這裡畫。' : packet ? '這次只附表格，若需要製圖連結，請先選圖再複製。' : '')
+      el('afterDraw').hidden = !selected
+      if (selected) el('afterDraw').href = draw.href
+      else el('afterDraw').removeAttribute('href')
+      el('nextStep').hidden = false
+      feedback.scrollIntoView({block:'center'})
     } catch {
       if (version !== revision) return
       el('preview').open = true
@@ -156,4 +212,7 @@ ${packet.rows.map(row => JSON.stringify(row)).join('\n')}
     }
   }
   loadMap()
+  if (tableId && !pick.value) {
+    el('packetStatus').textContent = '未找到指定資料。請重新選一份表格，目前不會附上數值。'
+  }
 })()

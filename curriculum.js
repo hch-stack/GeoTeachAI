@@ -41,3 +41,19 @@ el('reset').onclick=()=>{
 find(false)
 const target=el(decodeURIComponent(location.hash.slice(1)))
 if(target?.classList.contains('lesson')){target.open=true;target.scrollIntoView()}
+
+// Distinguish the suggested exercise from a teacher's own question.
+for (const {node} of lessons) {
+  const copy = node.querySelector('button[data-copy]')
+  if(copy) copy.textContent = '複製這個練習給 AI'
+  for (const item of node.querySelectorAll('li')) {
+    const card = item.querySelector('a[href^="data/"]')
+    const id = card?.getAttribute('href').match(/^data\/([A-Za-z0-9_-]+)\.html$/)?.[1]
+    if (!id || !item.querySelector('a[href="samples/'+id+'.csv"]')) continue
+    const link = document.createElement('a')
+    link.href='handoff.html?table='+id
+    link.textContent='用這份資料提問與製圖'
+    link.className='lesson-start'
+    item.append('　',link)
+  }
+}

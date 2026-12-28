@@ -7,15 +7,52 @@ document.querySelectorAll('[data-copy]').forEach(button=>button.onclick=async()=
 if(get('search')){
  const q=get('search'),topic=get('topic'),kind=get('kind')
  q.value=new URLSearchParams(location.search).get('q')||''
- const norm=x=>x.toLowerCase().replaceAll('台','臺')
+ const norm=x=>x.normalize('NFKC').toLowerCase().replaceAll('台','臺')
  const items=[...document.querySelectorAll('[data-topic]')].map(el=>[el,norm(el.textContent+" "+el.dataset.keywords)])
- function filter(){let n=0
- for(const [el,label] of items){
- const ok=(!topic.value||topic.value===el.dataset.topic)&&(!kind.value||kind.value===el.dataset.kind||kind.value==='chart'&&el.dataset.kind!=='source')&&norm(q.value.trim()).split(/\s+/).every(x=>label.includes(x))
- el.hidden=!ok;if(ok)n++}
- get('count').textContent=n?'符合 '+n+' 張':'找不到符合資料，請縮短關鍵字或改選全部主題。'}
- kind.value=new URLSearchParams(location.search).get('kind')||''
- q.oninput=topic.onchange=kind.onchange=filter;filter()
+ // Keep literal matches. Also accept adjacent place, topic and metric words
+ // in any order, requiring every term, including dates and geographic scope.
+ let maps
+ function filter(){
+   const phrase=norm(q.value.trim())
+   const exact=phrase.split(/\s+/)
+   const words=phrase.replace(/(臺灣|臺中市?|各縣市|縣市|各區|各行政區|世界|全球|各國|稻米|稻穀|水稻|高齡人口|人口老化|人口老齡化|產量|比例|占比|地圖|[12]\d{3}年?)/g,' $1 ')
+     .trim().split(/\s+/).filter(Boolean)
+   const aliases={'全球':'世界','各行政區':'各區','各縣市':'縣市','人口老齡化':'人口老化','水稻':'稻米','占比':'比例'}
+   const expand=x=>x.replace(/全球|各行政區|各縣市|人口老齡化|水稻|占比/g,m=>aliases[m])
+   if (words.length>1 && words.includes('地圖') && !maps) {
+     maps=new Set()
+     fetch('routes.json').then(r=>r.json()).then(routes=>{
+       for(const [key,types] of Object.entries(routes)){
+         if(['map','symbol','points','coordinates'].some(type=>types[type])) maps.add(key)
+       }
+       filter()
+     }).catch(()=>{ /* Keep literal matches available offline. */ })
+   }
+   let n=0
+   for(const [el,label] of items){
+     let ok=(!topic.value||topic.value===el.dataset.topic)&&(!kind.value||kind.value===el.dataset.kind||kind.value==='chart'&&el.dataset.kind!=='source')
+     if(ok && !exact.every(x=>label.includes(x))){
+       const text=expand(label)
+       ok=words.every(x=>x==='地圖' && words.length>1 ? maps.has(el.querySelector('small').textContent) :
+         text.includes(expand(x).replace(/^([12]\d{3})年$/,'$1')))
+     }
+     el.hidden=!ok
+     if(ok)n++
+   }
+   get('count').textContent=n?'符合 '+n+' 張':'找不到符合資料，請縮短關鍵字或改選全部主題。'
+ }
+ const params=new URLSearchParams(location.search)
+ kind.value=params.get('kind')||''
+ topic.value=params.get('topic')||''
+ q.oninput=topic.onchange=kind.onchange=()=>{
+   for(const [name,value] of [['q',q.value],['kind',kind.value],['topic',topic.value]]){
+     if(value)params.set(name,value)
+     else params.delete(name)
+   }
+   history.replaceState(null,'',location.pathname+(params.size?'?'+params:'')+location.hash)
+   filter()
+ }
+ filter()
 }
 
 // Enhance only teacher pages. Static HTML retains all links and source text.
@@ -71,6 +108,19 @@ function teacherLayout() {
  const intro = document.createElement('div')
  intro.className = 'page-head'
  if (card && card.querySelector('.trail')) {
+   const handoffLink=card.querySelector('a[href*="handoff.html?table="]')
+   if (handoffLink) {
+     const start=document.createElement('div')
+     start.className='card-start'
+     const go=handoffLink.cloneNode(true)
+     go.textContent='用這份資料提問與製圖'
+     go.className='btn'
+     start.append(go,' 已附數值，下一步可選圖、複製給 AI。')
+     // The shortcut belongs below the title, before the technical options.
+     const target=card.querySelector('p,details,section')
+     target.before(start)
+     cta.href=go.href
+   }
    card.prepend(intro)
    intro.append(card.querySelector('.trail'),title)
    // Include the availability badge and its adjacent plain-text description.
@@ -86,6 +136,13 @@ function teacherLayout() {
    help.append(resources)
    handoff.prepend(intro)
    intro.append(handoff.querySelector('.kicker'),title,quick)
+   // The bare entry URL cannot carry a selected table or a teacher's question.
+   if (get('mapPick').value && get('firstTip') && !location.hash) {
+     intro.append(get('firstTip'))
+     help.querySelector('summary').after(quick)
+     help.querySelector('summary').textContent='只複製入口網址（不含表格）與其他資料入口'
+     intro.after(get('prepare'))
+   }
  } else {
    const filters = document.querySelector(curriculum ? 'main > .panel' : '.filters')
    if (!filters || filters.parentNode !== title.parentNode) return
