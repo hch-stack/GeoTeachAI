@@ -26,3 +26,125 @@ main{overflow-wrap:anywhere}.panel li{overflow-wrap:anywhere}
 #handoff #undo[hidden]{display:none}
 #handoff #feedback:not(:empty){padding:10px;background:#e7f3ed;border-radius:8px}
 @media(max-width:380px){#handoff fieldset .actions{display:grid;grid-template-columns:1fr 1fr}}
+
+/* Shared teacher navigation */
+.top .wrap{width:min(1160px,90%);margin:auto}
+.top .wrap,.mark,.links,.cta{display:flex;align-items:center}
+.top a{color:inherit;text-decoration:none}
+.top a:hover{text-decoration:underline}
+.top{border-bottom:1px solid #e6e9df}
+.top .wrap{height:78px;gap:40px}
+.mark{font:bold 24px Arial;gap:11px;letter-spacing:-.6px}
+.mark :is(span,small){font:500 16px sans-serif;border-left:1px solid #ccd4c8;padding-left:13px;letter-spacing:1px}
+.mark :is(img,svg){width:40px}
+.links{margin-left:auto;gap:36px;font-weight:500}
+.i{width:20px;height:20px;flex:none}
+.menu{position:relative;padding:0}
+.menu summary{display:flex;align-items:center;color:inherit;font-weight:500;min-height:44px}
+.menu summary::-webkit-details-marker{display:none}
+.menu .i{display:none}
+.menu div{position:absolute;right:0;top:100%;background:white;padding:10px;border:1px solid #dfe5da;border-radius:12px;box-shadow:0 8px 26px #21463822;z-index:3;width:180px}
+.menu a{display:block;padding:10px}
+.top .cta{line-height:1.3;font-family:inherit;font-weight:bold;font-size:16px;color:white;background:#214638;border:0;gap:9px;justify-content:center;min-height:44px;padding:0 20px;border-radius:10px}
+.top .cta:hover{background:#163326}
+@media(max-width:960px){
+.links,.mark :is(span,small),.menu span{display:none}
+.menu{order:3;margin-left:0}
+.menu .i{display:block;width:24px}
+.menu summary{justify-content:center;width:40px}
+.top .cta{margin-left:auto}
+.top .wrap{gap:12px}
+}
+@media(max-width:800px){
+.top .wrap{height:64px;gap:6px}
+.mark{font-size:19px;gap:7px}
+.mark :is(img,svg){width:32px}
+.top .cta{font-size:14px;padding:0 11px;gap:5px;min-height:38px}
+}
+@media(max-width:365px){
+.top .cta{padding:0 7px}
+.mark{font-size:17px}
+}
+.cta:before{content:"✧";font-size:21px}@media(max-width:365px){.cta:before{display:none}}
+.top nav.wrap{padding:0;min-height:0;flex-wrap:nowrap;justify-content:flex-start}
+.top nav a:not(.mark,.cta){font-size:16px;font-weight:500}
+.top a[aria-current]{text-decoration:underline;text-underline-offset:7px}
+.top .menu div{max-height:75vh;overflow-y:auto}
+.teacher{background:white;color:#214638;font:16px/1.65 "Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
+.teacher main,.teacher footer,#studio{width:min(1160px,90%);padding-inline:0}
+.teacher main,#studio{padding-top:32px}
+.teacher main a:not(.btn),#studio a:not(.btn),.teacher footer a{color:#276344}
+.teacher main a:hover:not(.btn),#studio a:hover:not(.btn){color:#794117;text-decoration:underline}
+.teacher footer{font-size:14px;color:#455e50}
+.page-head,#studio:not([hidden])>h1{border-radius:18px;background:#e2efe4;padding:32px 36px;margin:0 0 26px}
+.page-head h1,#studio h1{font-size:clamp(26px,3vw,36px);letter-spacing:.025em;line-height:1.35;color:#214638}
+.page-head p{color:#365642}
+.page-head>:last-child{margin-bottom:0}
+.page-head>.actions+br{display:none}
+.page-head .actions{margin-bottom:20px}
+.page-head .panel{margin:20px 0 0;background:none;padding:0;border:0}
+.page-head .panel>p{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0}
+.page-head .panel>p label{margin:0;display:flex;align-items:center;gap:6px}
+.page-head input[type=checkbox]{margin:0;width:18px!important;height:18px;accent-color:#214638}
+.page-head label{min-width:0;margin-bottom:0}
+.page-head .grid{margin-bottom:14px}
+.page-head .filters{margin-top:20px}
+.teacher :is(.panel,.lesson),#studio .panel{border-color:#d6e3da;box-shadow:none;border-radius:15px}
+.teacher :is(.lesson[open],.lesson:hover){border-color:#648770}
+.teacher main summary,#studio summary,#handoff summary{color:#214638;cursor:pointer}
+.teacher main :is(input,textarea,select),#studio :is(input,textarea,select){font-size:16px;color:#214638;border-color:#adc5b5}
+.teacher :is(button,.btn),#studio :is(button,.btn){background:#214638;color:white;min-height:44px;border-radius:10px}
+.teacher button:hover,.teacher .btn:hover,#studio button:hover,#studio .btn:hover{background:#163326}
+.teacher #reset,#studio .alt,#handoff .chip{background:#f1f7f2;color:#214638;border:1px solid #bcd1c3}
+.teacher #reset:hover,#studio .alt:hover,#handoff .chip:hover{background:#d8e9dc}
+.teacher :focus-visible,#studio :focus-visible{outline:3px solid #a75a10;outline-offset:3px}
+#matches,#count{font-weight:700;display:block;color:#29513b}
+#matches{margin-top:10px}
+.teacher .listing{margin-top:10px}
+.teacher .listing li{padding:18px 14px;border-color:#dee8e1}
+.teacher .listing li:hover{background:#f3f8f4}
+.teacher .listing small{color:#52675b;font-variant-numeric:tabular-nums}
+.teacher .tag:not(.soft,.orange){background:#e2efe4;color:#214638}
+.page-head .tag{background:white!important}
+.teacher article>.panel button{margin:4px 0}
+.teacher article>p{margin:14px 0}
+.teacher .table th,#studio th{background:#e2efe4}
+.teacher .trail,#studio .trail{font-weight:600}
+#handoff .page-head .kicker{color:#41634d;margin-bottom:6px}
+#handoff .page-head button{margin-left:10px}
+#handoff fieldset label:has(:checked){background:#e2efe4;box-shadow:inset 0 0 0 2px #285b41}
+#handoff input{accent-color:#214638}
+#handoff #find37{width:100%}
+#handoff details.panel:not([open]){padding-block:14px}
+#handoff .page-head+details{margin:0;padding:0 0 14px}
+#handoff label[for=mapPick]{margin-top:18px}
+#studio .choice label{min-width:min(100%,180px)}
+#studio .plot{overflow:auto}
+@media(max-width:800px){
+ .teacher main,#studio{padding-top:18px}
+ .page-head,#studio:not([hidden])>h1{padding:20px 17px;border-radius:14px;margin-bottom:18px}
+ .page-head .grid,.page-head .filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .page-head .grid label:last-child,.page-head .filters label:first-child{grid-column:1/-1}
+ .page-head .panel>p{gap:8px;justify-content:space-between}
+ .page-head .panel>p label{font-size:14px}
+ .teacher #reset{padding:6px 10px;font-size:14px}
+ .teacher .listing li{display:grid;grid-template-columns:1fr auto;padding:15px 0;gap:6px}
+ .teacher .listing a{grid-row:2;grid-column:1/-1;font-size:16px}
+ .teacher .listing small{font-size:14px}
+ .teacher .lesson{padding:14px}
+ .teacher .lesson ul{padding-left:20px}
+ #studio .choice label{min-width:100%}
+ #handoff .page-head button{margin:6px 0}
+}
+@media(max-width:500px){
+ .teacher article>.panel button,#studio .actions :is(button,.btn){display:block;width:100%;text-align:center}
+ .teacher .page-head .panel>p{font-size:0}
+ .teacher .page-head .panel>p label{flex:1 1 140px}
+ .teacher select{padding-inline:6px}
+}
+@media(max-width:500px){
+ .teacher article>.panel button{display:inline-block;margin:5px 0}
+ .teacher article>.panel button+a{display:inline-block;padding-block:8px}
+ .teacher .page-head .actions{display:flex;font-size:0;gap:6px}
+ .teacher .page-head .actions a{font-size:14px;padding:5px 9px;background:#fff;border-radius:8px}
+}
