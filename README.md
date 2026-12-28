@@ -6,7 +6,7 @@
 
 由 **HgeoH** 開發。教師可以依課綱找資料，也能把網址交給自己的 AI。瀏覽器可免費執行 Python，無須安裝軟體或訂閱 AI。
 
-[開啟網站](https://hch-stack.github.io/GeoTeachAI/)　·　[依課綱找](https://hch-stack.github.io/GeoTeachAI/curriculum.html)　·　[搜尋資料](https://hch-stack.github.io/GeoTeachAI/directory.html)　·　[統計地圖](https://hch-stack.github.io/GeoTeachAI/stats.html)　·　[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)　·　[English](README_EN.md)
+[核心資料庫](https://hch-stack.github.io/GeoTeachAI/core.html)　·　[開啟網站](https://hch-stack.github.io/GeoTeachAI/)　·　[依課綱找](https://hch-stack.github.io/GeoTeachAI/curriculum.html)　·　[搜尋資料](https://hch-stack.github.io/GeoTeachAI/directory.html)　·　[統計地圖](https://hch-stack.github.io/GeoTeachAI/stats.html)　·　[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)　·　[English](README_EN.md)
 
 [![資料送審](https://github.com/hch-stack/GeoTeachAI/actions/workflows/quality.yml/badge.svg)](https://github.com/hch-stack/GeoTeachAI/actions/workflows/quality.yml)
 
@@ -60,10 +60,12 @@
 ## 資料庫收錄了什麼？
 
 <!-- counts -->
-| 主題 | 資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
+| 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
 |---:|---:|---:|---:|---:|---:|
-| 11 | 1,539 | 393 | 280 | 200 | 592 |
+| 11 | 6,037 | 4,891 | 280 | 200 | 8,017 |
 <!-- /counts -->
+
+全站合計含原目錄與兩個資料分倉。可直接試看[臺灣中央山脈剖面](https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&plot=line)、[印度人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGIND&plot=SP.POP.TOTL)、[臺灣鄉鎮出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=births)及[森林面積占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020)。[分倉與品質說明](docs/core.md) · [AI 核心目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。
 
 同一來源可以有多張卡。一張卡也能依地區和圖種產生多個製圖連結。只有來源線索的卡片需要到原站取值，附試算表的課綱也可能只涵蓋部分問題。
 

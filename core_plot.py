@@ -1,0 +1,86 @@
+"""Runs after chart.py and stat_plot.py in the browser. No user-supplied code."""
+from bisect import bisect_right
+from functools import lru_cache
+import textwrap
+TW_FIELDS={'population':'年底戶籍人口（人）','births':'出生登記（人）','deaths':'死亡登記（人）','move_in':'遷入登記（人）','move_out':'遷出登記（人）','density':'人口密度（人／平方公里）'}
+@lru_cache(maxsize=2)
+def geometry(encoded):
+    shapes=json.loads(encoded)
+    pts=[p for _,_,_,rings in shapes for r in rings for p in r]
+    xs,ys=zip(*pts)
+    scale=min(940/(max(xs)-min(xs)),465/(max(ys)-min(ys)))
+    dx=500-(min(xs)+max(xs))*.5*scale
+    dy=340-(min(ys)+max(ys))*.5*scale
+    return [(k,n,''.join('M'+' '.join('%.2f,%.2f'%(x*scale+dx,y*scale+dy) for x,y in r)+'Z' for r in rings)) for k,n,_,rings in shapes]
+def international(c,packet,plot,geo):
+    shapes=geometry(geo)
+    col=packet['fields'].index(plot)
+    keys={x[0] for x in shapes}
+    vals={row[0]:float(row[col]) for row in packet['rows'] if row[col]!=None and row[0] in keys}
+    assert len(vals)>=30 and all(math.isfinite(x) for x in vals.values())
+    nums=sorted(vals.values())
+    cuts=sorted(set(nums[len(nums)*i//5] for i in range(1,5))-{nums[0]})
+    colors=['#e2f4ee','#9edccd','#53baae','#1c8387','#084b5e']
+    s=[]
+    for k,n,path in shapes:
+        v=vals.get(k)
+        fill='#dadfe0' if v is None else colors[bisect_right(cuts,v)]
+        label=html.escape(k+' '+n+' '+('未配對' if v is None else str(v)))
+        s.append(f'<path d="{path}" stroke="#537674" stroke-width=".45" fill="{fill}" fill-rule="evenodd"><title>{label}</title></path>')
+    def pretty(v):return f'{v:.5g}'
+    for i in range(len(cuts)+1):
+        label=('全部' if not cuts else '< '+pretty(cuts[0]) if i==0 else '≥ '+pretty(cuts[-1]) if i==len(cuts) else pretty(cuts[i-1])+'–<'+pretty(cuts[i]))
+        s.append(f'<rect x="{20+i*173}" y="600" width="16" height="16" fill="{colors[i]}"/>'+text(40+i*173,614,label,12))
+    s.append(text(888,614,'灰色缺值',15))
+    s.append(text(18,657,'Natural Earth 1:50m · Equal Earth · '+str(len(vals))+' 個經濟體配對 · 按當年數值分位，圖例已取近似值',15))
+    return ''.join(s),f'配對 {len(vals)} 個經濟體。只比較同一年，分界隨年份改變，灰色不等於零。'
+def series(c,packet,plot):
+    group=c['group']
+    if group=='nature':x,y,caption=2,3,'沿線距離（公里）／高程（公尺）'
+    elif group=='climate':x,y,caption=0,1,'月份／平均氣溫（°C）'
+    else:x,y,caption=0,packet['fields'].index(plot),c['indicators'][plot]
+    pairs=[(r[x],r[y]) for r in packet['rows']]
+    xx=[a for a,b in pairs]
+    yy=[b for a,b in pairs if b is not None]
+    lo,hi=min(yy),max(yy)
+    if lo==hi:lo,hi=lo-1,hi+1
+    def px(v):return 128+816*(v-min(xx))/(max(xx)-min(xx))
+    def py(v):return 560-392*(v-lo)/(hi-lo)
+    s=text(122,133,caption,20)
+    for i in range(5):
+        val=lo+(hi-lo)*i/4
+        s+=f'<path d="M128 {py(val)}h816" stroke="#d8e4dc"/>'+text(117,py(val)+5,f'{val:.5g}',14,'end')
+    if lo<0<hi:s+=f'<path d="M128 {py(0)}h816" stroke="#678796" stroke-dasharray="5 3"/>'
+    last=None
+    for i,(a,b) in enumerate(pairs):
+        if i%max(1,math.ceil(len(xx)/10))==0 or i==len(xx)-1 and len(xx)<=16:s+=text(px(a),595,f'{a:g}',14,'middle')
+        if b==None:
+            last=None
+            continue
+        X,Y=px(a),py(b)
+        if last:s+=f'<path d="M{last}L{X},{Y}" stroke="#176e60" stroke-width="2.6"/>'
+        last=f'{X},{Y}'
+        s+=f'<circle cx="{X}" cy="{Y}" r="3.2" fill="#155548"><title>{a} · {b}</title></circle>'
+    return s+text(20,649,c['limit'][:62],14),'採原表數值，缺值不連線。'
+def core_chart(c,packet,plot,geo):
+    assert plot in c['charts']
+    group=c['group']
+    footer={'nature':'NOAA NCEI · ETOPO 2022，0.25° 格心','world':'World Bank WDI · CC BY 4.0','profiles':'World Bank WDI · CC BY 4.0','taiwan':'內政部戶政司 · 政府資料開放授權條款第 1 版','climate':'NOAA NCEI · GHCNm v4 QCF · 1991–2020 本站衍生月均溫'}[group]
+    title=c['title']
+    if group=='world':
+        title=plot+' ｜ '+title
+        body,note=international(c,packet,plot,geo)
+    elif group=='taiwan':
+        title=c['period']+' ｜ 臺灣鄉鎮市區 '+TW_FIELDS[plot]
+        shapes=json.loads(geo)
+        ids={g[0]:g[1] for g in shapes}
+        assert len(packet)==368 and {r['code']:r['name'] for r in packet}==ids
+        vals={r['name']:num(r[plot]) for r in packet}
+        if plot=='density':body,_,note=cartography(shapes,vals,'quantile',unit=' 人／平方公里')
+        else:body,_,note,_=totals(shapes,vals,'symbol','人')
+    else:
+        if group=='profiles':title=c['name']+' ｜ '+c['period']
+        if group=='climate':title+=' ｜ '+str(c['lat'])+'°, '+str(c['lon'])+'°'
+        body,note=series(c,packet,plot)
+    header=''.join(text(22,30+j*23,v,17) for j,v in enumerate(textwrap.wrap(title,88)))
+    return json.dumps([svg(header+body+text(20,711,footer+' · '+c['id']+' · GeoTeachAI',14),730),note])

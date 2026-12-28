@@ -1,0 +1,32 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>核心資料庫｜GeoTeachAI</title><link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css">
+<style>
+main{max-width:1080px;padding-bottom:80px}nav{gap:12px}nav strong{color:#174935}h1{margin-bottom:12px}
+.filters{display:grid;grid-template-columns:1fr 1fr 2fr;gap:14px}
+.filters>*{min-width:0}select,input{width:100%;min-width:0}#list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#list a{display:block;border:1px solid #c8dcd2;border-radius:14px;background:white;padding:18px;text-decoration:none}
+#list a:hover,#list a:focus{border-color:#1e674a;background:#f1faf4}
+#list small{display:block;margin-bottom:6px;color:#526a60}
+#figure{width:100%;background:white}#meta,#message,#credit,h1,summary{overflow-wrap:anywhere}
+#table{max-height:45vh;overflow:auto}th,td{white-space:nowrap}th{position:sticky;top:0;background:#e0efe6}#entry{min-width:0}
+@media(max-width:680px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.filters label:last-child{grid-column:1/-1}#list{grid-template-columns:1fr}nav{font-size:15px}}
+</style></head>
+<body><header><nav><a href="./"><strong>GeoTeachAI</strong></a><a href="core.html">核心資料庫</a><a href="directory.html">原始資料卡</a><a href="read.html">交給 AI</a></nav></header>
+<main>
+<section id="browse" hidden>
+<h1>核心資料庫</h1><p>從地形剖面、氣溫、人口與世界指標開始。選一張卡，看原始出處、下載試算表或在瀏覽器畫圖。</p>
+<div class="filters"><label>找哪種資料<select id="group"><option value="">全部主題</option></select></label><label>地區或類別<select id="theme"></select></label><label>搜尋<input id="query" type="search" placeholder="例：中央山脈、印度、東京、森林"></label></div>
+<p>試看看　<a href="?id=NAT016">臺灣中央山脈</a>　<a href="?id=TN-JA000047662">東京氣溫</a>　<a href="?id=TWVS202512">鄉鎮人口動態</a>　<a href="?id=REGIND">印度</a>　<a href="?id=WB-AG.LND.FRST.ZS">全球森林</a></p>
+<p id="matches" role="status"></p><div id="list"></div><button id="more" hidden>顯示更多</button>
+</section>
+<section id="entry" hidden>
+<a href="core.html">← 選其他資料</a><h1 id="title"></h1><p id="meta"></p><p id="limit"></p>
+<div class="actions"><a id="source">查原始來源</a><a id="csv" class="btn">下載 CSV</a><a id="json">給 AI 的 JSON</a><button id="copy" class="alt">複製給 AI</button></div>
+<p id="feedback" role="status"></p>
+<div id="controls" class="panel" hidden><label>選擇年份或指標<select id="metric"></select></label>
+<div class="actions"><button id="draw">用 Python 製圖</button><button id="copylink" class="alt">複製製圖連結</button></div></div>
+</section>
+<p id="message" role="status">讀取資料目錄中…</p>
+<div id="result" hidden><img id="figure" alt=""><div class="actions"><a id="svg" class="btn">下載 SVG</a><button id="large" class="alt">另開大圖</button></div></div>
+<details id="details" hidden><summary>查看數值與處理過程</summary><p id="credit"></p><div id="table"></div></details>
+<p><a href="core/index.json">AI 分層目錄</a>　<a href="https://github.com/hch-stack/GeoTeachAI/blob/main/docs/core.md">版本與方法</a></p></main><script type="module" src="core.js"></script></body></html>

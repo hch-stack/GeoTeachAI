@@ -5,7 +5,7 @@
 <details class="menu"><summary aria-label="更多選單"><span>更多</span><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>
 <div>
 <a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a>
-<a href="/GeoTeachAI/?custom=1">自備資料</a><a href="stats.html">統計地圖</a><a href="compare.html">跨年比較</a><a href="atlas.html">界線與歷史地圖</a>
+<a href="/GeoTeachAI/?custom=1">自備資料</a><a href="core.html">核心資料庫</a><a href="stats.html">統計地圖</a><a href="compare.html">跨年比較</a><a href="atlas.html">界線與歷史地圖</a>
 <a href="ai.html">AI 入口</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a></div></details>
 <a class="cta" href="handoff.html">交給我的 AI</a>
 </div></header>
@@ -14,7 +14,7 @@
 <h1>想找什麼地理資料？</h1>
 <p>查找資料、核對來源，或交給 AI 分析與製圖。</p>
 <form action="directory.html" role="search"><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" name="q" aria-label="搜尋資料" placeholder="輸入地名或地理主題"><button>搜尋</button></form>
-<div class="hot">熱門搜尋 <a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
+<div class="hot"><a href="core.html">核心資料庫</a>　熱門搜尋 <a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
 <button data-copy="entryURL" aria-live="polite"><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg>複製網址，交給我的 AI</button>
 <span hidden id="entryURL">https://hch-stack.github.io/GeoTeachAI/read.html</span>
 </div>

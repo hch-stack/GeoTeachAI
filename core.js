@@ -1,0 +1,164 @@
+const $=id=>document.getElementById(id)
+const args=new URLSearchParams(location.search)
+const names={births:'出生登記',deaths:'死亡登記',population:'年底戶籍人口',move_in:'戶籍遷入',move_out:'戶籍遷出',density:'人口密度',name:'地區',code:'代碼',period:'期間',natural_change:'自然增減',net_moves:'淨遷移',original_name:'原名',area_km2:'面積（平方公里）',month:'月份',years_used:'有效年數',mean_C:'平均溫度（°C）',economy:'經濟體代碼'}
+async function get(path,mode='json',timeout=30000){
+ const resp=await fetch(path,{signal:AbortSignal.timeout(timeout)})
+ if(!resp.ok)throw Error('無法讀取資料')
+ return resp[mode]()
+}
+function browse(idx,rows){
+ $('message').textContent=''
+ $('browse').hidden=false
+ for(const [k,v] of Object.entries(idx.groups))$('group').add(new Option(v,k))
+ $('query').value=args.get('q')||''
+ const aliases={'東京':'tokyo','日本':'japan','美國':'united states','中國':'china','加拿大':'canada','英國':'united kingdom','澳洲':'australia','印度':'india','肯亞':'kenya','巴西':'brazil','法國':'france','智利':'chile','埃及':'egypt'}
+ const norm=x=>x.toLowerCase().replaceAll('台','臺')
+ let matched,shown
+ function more(){
+  for(const [id,,g,t,title] of matched.slice(shown,shown+18)){
+   const link=document.createElement('a'),meta=document.createElement('small')
+   link.href='?id='+encodeURIComponent(id)
+   meta.textContent=idx.groups[g]+' · '+t+' · '+id
+   link.append(meta,title)
+   $('list').append(link)
+  }
+  shown+=18
+  $('more').hidden=shown>=matched.length
+ }
+ function filter(){
+  const words=norm($('query').value).trim().split(/\s+/)
+  matched=rows.filter(([id,,g,t,title,extra])=>(!$('group').value||g===$('group').value)&&(!$('theme').value||t===$('theme').value)&&words.every(w=>{const text=norm([id,idx.groups[g],t,title,extra].join(' '));return text.includes(w)||(aliases[w]&&text.includes(aliases[w]))}))
+  $('matches').textContent=matched.length?'找到 '+matched.length.toLocaleString()+' 張資料卡':'找不到資料，請試試較短的關鍵字或英文站名。'
+  $('list').replaceChildren()
+  shown=0
+  more()
+ }
+ function themes(){
+  $('theme').replaceChildren(new Option('全部',''))
+  for(const t of new Set(rows.filter(r=>r[2]===$('group').value).map(r=>r[3])))$('theme').add(new Option(t,t))
+  $('theme').disabled=!$('group').value
+  filter()
+ }
+ $('group').onchange=themes
+ $('theme').onchange=$('query').oninput=filter
+ $('more').onclick=more
+ themes()
+}
+async function copy(value){
+ try{await navigator.clipboard.writeText(value);$('feedback').textContent='已複製，可以貼上。'}
+ catch{$('feedback').textContent=value}
+}
+async function verified(bytes,hash){
+ const sha=await crypto.subtle.digest('SHA-256',bytes)
+ if(Array.from(new Uint8Array(sha),n=>n.toString(16).padStart(2,'0')).join('')!==hash)throw Error('版本不符')
+ return bytes
+}
+async function packet(c,batch){
+ let mirror
+ async function load(ext){
+  try{return await verified(await get(c[ext],'arrayBuffer',10000),c.sha256[ext])}
+  catch{
+   mirror??=get('core/'+batch+'.bin','blob').then(b=>new Response(b.stream().pipeThrough(new DecompressionStream('gzip'))).json())
+   const value=(await mirror)[c.id+'.'+ext]
+   return verified(new TextEncoder().encode(value),c.sha256[ext])
+  }
+ }
+ const [json,csv]=await Promise.all([load('json'),load('csv')])
+ if(mirror){
+  $('json').download=c.id+'.json'
+  $('json').href=URL.createObjectURL(new Blob([json],{type:'application/json'}))
+  $('json').textContent='下載同版 JSON 備份'
+ }
+ $('csv').download=c.id+'.csv'
+ $('csv').href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}))
+ const data=JSON.parse(new TextDecoder().decode(json))
+ if((data.rows||data).length!==c.count)throw Error('筆數不符')
+ $('message').textContent=(mirror?'由本站備份讀取，與資料分支同源。':'已讀取資料分支。')+'已核對檔案與筆數。'
+ return data
+}
+let runtime
+async function python(){
+ const base='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'
+ if(!window.loadPyodide)await new Promise((ok,no)=>{
+  const script=document.createElement('script')
+  script.src=base+'pyodide.js';script.onload=ok;script.onerror=no;document.head.append(script)
+ })
+ const py=await window.loadPyodide({indexURL:base})
+ for(const f of ['chart.py','stat_plot.py','core_plot.py'])py.runPython(await get(f,'text'))
+ return py
+}
+async function openCard(c,batch){
+ const requested=args.get('plot')
+ if(!c||args.size!==(args.has('plot')?2:1)||args.has('plot')&&!Object.hasOwn(c.charts,requested))throw Error('不支援這個製圖連結，請重新選擇。')
+ $('entry').hidden=false
+ $('title').textContent=document.title=c.title
+ $('meta').textContent=[c.id,c.theme,c.period,c.unit,c.count+' 筆',c.lat!=null?'緯度 '+c.lat+'，經度 '+c.lon:''].filter(Boolean).join(' · ')
+ $('limit').textContent=c.limit
+ $('source').href=c.source
+ $('json').href=c.json
+ $('csv').hidden=true
+ $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.json,'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
+ const data=await packet(c,batch)
+ $('csv').hidden=false
+ const keys=data.fields||Object.keys(data[0])
+ const table=document.createElement('table')
+ const tr=table.insertRow()
+ for(const key of data.labels||keys){const th=document.createElement('th');th.textContent=names[key]||key;tr.append(th)}
+ for(const row of data.rows||data){
+  const r=table.insertRow()
+  for(const v of Array.isArray(row)?row:keys.map(k=>row[k]))r.insertCell().textContent=v??'缺值'
+ }
+ $('table').append(table)
+ $('credit').textContent=[c.license,data.credit||c.credit,data.method,data.definition,data.limitations,c.group==='world'?'空白代表缺值。不同年份的資料覆蓋與設色分級會改變。':''].filter(Boolean).join(' · ')
+ if(c.economies){const a=document.createElement('a');a.href=c.economies;a.textContent='經濟體代碼與名稱';$('credit').append(' ',a)}
+ $('details').hidden=false
+ const options=Object.keys(c.charts)
+ if(!options.length){$('details').open=true;return}
+ $('controls').hidden=false
+ for(const key of options)$('metric').add(new Option(c.indicators?.[key]||names[key]||(key==='line'?'折線圖':key+' 年'),key))
+ $('metric').value=requested||(c.group==='world'?options.at(-1):options[0])
+ let ticket=0,blob
+ const select=()=>{
+  ticket++
+  if(blob)URL.revokeObjectURL(blob)
+  $('result').hidden=true
+  $('draw').disabled=false
+  $('message').textContent='已更換選項，請重新製圖。'
+  history.replaceState(null,'',new URL(c.charts[$('metric').value]).search)
+ }
+ $('metric').onchange=select
+ $('copylink').onclick=()=>copy(c.charts[$('metric').value])
+ $('large').onclick=()=>window.open(blob,'_blank','noopener')
+ async function draw(){
+  select()
+  const version=ticket,metric=$('metric').value
+  $('draw').disabled=true
+  $('message').textContent='正在瀏覽器執行 Python，首次載入需要一些時間…'
+  try{
+   const path={world:'world',taiwan:'town'}[c.group]
+   const [py,geo]=await Promise.all([runtime??=python().catch(e=>{runtime=null;throw e}),path?get('geo/'+path+'.json','text'):''])
+   if(version!==ticket)return
+   py.globals.set('payload',JSON.stringify([c,data,metric,geo]))
+   const [svg,note]=JSON.parse(py.runPython('core_chart(*json.loads(payload))'))
+   blob=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
+   $('figure').alt=c.title
+   $('figure').src=$('svg').href=blob
+   $('svg').download=c.id+'-'+metric+'.svg'
+   $('result').hidden=false
+   $('message').textContent=($('json').download?'本站備份已核對。':'')+note
+  }catch(e){console.warn(e);if(version===ticket)$('message').textContent='未完成製圖，請核對網路與資料，仍可下載統計表。'}
+  finally{if(ticket===version)$('draw').disabled=false}
+ }
+ $('draw').onclick=draw
+ if(requested)await draw()
+}
+try{
+ const rows=await get('core/search.json')
+ if(!args.has('id')&&!args.has('plot'))browse(await get('core/index.json'),rows)
+ else{
+  const row=rows.find(r=>r[0]===args.get('id'))
+  if(!row)throw Error('資料卡不存在，請回到核心資料庫重新選擇。')
+  const cards=await get('core/'+row[1]+'.json')
+  await openCard(cards.find(c=>c.id===row[0]),row[1])
+ }
+}catch(e){$('message').textContent='已停止取用。'+e.message}

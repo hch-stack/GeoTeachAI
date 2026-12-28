@@ -41,10 +41,12 @@ Check class breaks when comparing maps. Symbols represent size classes. Dots are
 ## Coverage and evidence
 
 <!-- counts -->
-| Topics | Cards | CSV tables | Curriculum items | With tables | Map settings |
+| Original topics | All cards | CSV tables | Curriculum items | With tables | Map settings |
 |---:|---:|---:|---:|---:|---:|
-| 11 | 1,539 | 393 | 280 | 200 | 592 |
+| 11 | 6,037 | 4,891 | 280 | 200 | 8,017 |
 <!-- /counts -->
+
+Totals include the [new core library](https://hch-stack.github.io/GeoTeachAI/core.html) and the original catalog. The [AI guide](https://hch-stack.github.io/GeoTeachAI/core/guide.json) links to terrain transects, monthly temperature averages, township records, economy profiles and world indicators.
 
 The source directory identifies publishers. The [spatial catalog](https://hch-stack.github.io/GeoTeachAI/atlas.html) points to boundaries, imagery and services. Selected tables are distributed as snapshots with provenance and reuse conditions. Several cards can share a source, and one table can support multiple maps.
 

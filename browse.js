@@ -8,6 +8,9 @@ if(get('search')){
  const q=get('search'),topic=get('topic'),kind=get('kind')
  q.value=new URLSearchParams(location.search).get('q')||''
  const norm=x=>x.normalize('NFKC').toLowerCase().replaceAll('台','臺')
+ const coreLink=document.createElement('a')
+ coreLink.textContent='在核心資料庫查詢同一主題 →'
+ get('count').after(coreLink)
  const items=[...document.querySelectorAll('[data-topic]')].map(el=>[el,norm(el.textContent+" "+el.dataset.keywords)])
  // Keep literal matches. Also accept adjacent place, topic and metric words
  // in any order, requiring every term, including dates and geographic scope.
@@ -39,6 +42,7 @@ if(get('search')){
      el.hidden=!ok
      if(ok)n++
    }
+   coreLink.href='core.html?q='+encodeURIComponent(q.value)
    get('count').textContent=n?'符合 '+n+' 張':'找不到符合資料，請縮短關鍵字或改選全部主題。'
  }
  const params=new URLSearchParams(location.search)

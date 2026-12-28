@@ -15,7 +15,7 @@
 
 ## 教師和 AI 使用
 
-教師先貼 https://hch-stack.github.io/GeoTeachAI/ready.txt 和問題。程式用 https://hch-stack.github.io/GeoTeachAI/api/ready.json 。也可以在資料卡複製單份網址，或下載 JSON。先找到 topics 的主題頁，再開啟 items 的 packet。看 routes 中的 title、params 和 number。題意不明時先確認必要條件。
+教師先貼 https://hch-stack.github.io/GeoTeachAI/read.html 和問題。原製圖文字備援為 https://hch-stack.github.io/GeoTeachAI/ready.txt 。程式用 https://hch-stack.github.io/GeoTeachAI/api/ready.json 。也可以在資料卡複製單份網址，或下載 JSON。先找到 topics 的主題頁，再開啟 items 的 packet。看 routes 中的 title、params 和 number。題意不明時先確認必要條件。
 
 例如要畫臺中市 2025 年底各區高齡人口比例，下載並審閱 [geoteach.py](geoteach.py)，用 Python 3.9 以上執行下列指令。第一行列出選項，第二行產生 C49-1.svg。無須安裝套件或申請金鑰。
 
@@ -43,3 +43,10 @@ python geoteach.py C49 1
 下載並審閱 draw.py、chart.py，存於同一資料夾，使用 Python 3.9 以上標準函式庫執行 `python draw.py C49` 列出選項，再執行 `python draw.py C49 1`。此模式需連線，按圖號下載必要數值及界線，校驗版本後輸出 SVG。巴西普查仍需即時核對原站。同版本離線使用請選 geoteach.py 與完整 JSON 包。建立版本時由 light.py 和 draw.part 自動產出，不手改 draw.py。
 
 世界銀行多年查詢只提供官方網址。重新查詢的日期、版本、範圍和缺值須另行記錄，不得當作本站已保存的新統計表。
+
+## 核心分倉取用
+
+1. 從 [統一入口](https://hch-stack.github.io/GeoTeachAI/read.html) 開啟 [分倉短目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)，再選地區或主題。若知道卡號，可直接查 [搜尋索引](https://hch-stack.github.io/GeoTeachAI/core/search.json) 的第二欄批次。
+2. 各卡提供固定 Git 提交、JSON、CSV、來源、使用限制、SHA-256、資料筆數和相符的圖表網址。只有下載並核對數值後才能報告計算結果。標題、來源頁或製圖網址不算讀過原值。
+3. 若工具不支援分倉，傳回 page 或 charts 的完整網址。教師瀏覽器會在讀取受阻或檔案版本不符時改試主站同版備份，再次核對摘要。備份不構成第二原始來源。固定版本與最新官方值有差異時應保留日期與差異，不自動覆寫。
+4. 新增批次須依 [維護流程](docs/core.md) 重建，檢查欄位、權利、時間與缺值，跑完整渲染測試。兩個資料倉均獨立維護，主站預算 300 MB。

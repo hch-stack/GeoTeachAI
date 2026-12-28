@@ -10,12 +10,14 @@ def load(name):
 def publish():
     maps=load('api/stat-all.json')
     items=load('api/curriculum.json')['items']
-    counts=[len(load('index.json')['topics']),len(load('api/cards.json')),
-            len(load('api/tables.json')['tables']),len(items),
-            sum(i['status']=='有試算表' for i in items),len(maps)]
+    core=load('core/index.json')['counts']
+    added=sum(core[g] for g in ('world','taiwan','nature','profiles','climate'))
+    counts=[len(load('index.json')['topics']),len(load('api/cards.json'))+added,
+            len(load('api/tables.json')['tables'])+added,len(items),
+            sum(i['status']=='有試算表' for i in items),len(maps)+core['maps']]
     for file,labels in [
-        ('README.md',['主題','資料卡','CSV 統計表','課綱學習內容','其中附試算表','統計地圖設定']),
-        ('README_EN.md',['Topics','Cards','CSV tables','Curriculum items','With tables','Map settings'])]:
+        ('README.md',['原目錄主題','全站資料卡','CSV 統計表','課綱學習內容','其中附試算表','統計地圖設定']),
+        ('README_EN.md',['Original topics','All cards','CSV tables','Curriculum items','With tables','Map settings'])]:
         path=Path(file)
         original=path.read_text(encoding='utf-8')
         start,end='<!-- counts -->','<!-- /counts -->'

@@ -1,4 +1,5 @@
 {
+  "core": "https://hch-stack.github.io/GeoTeachAI/core/guide.json",
   "stat_maps": "https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json",
   "entry": "https://hch-stack.github.io/GeoTeachAI/read.html",
   "instructions": "跨主題請分別開啟所需連結。先看合併表，未涵蓋時開啟主題，再點卡號讀完整資料。逐表列出讀到的數值、單位、年月與來源。尚未開啟的連結不能當作查證。讀不到時說明缺哪一表，提供已選好資料的連結。",
