@@ -65,7 +65,7 @@
 | 11 | 6,037 | 4,891 | 280 | 200 | 8,017 |
 <!-- /counts -->
 
-全站合計含原目錄與兩個資料分倉。可直接試看[臺灣中央山脈剖面](https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&plot=line)、[印度人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGIND&plot=SP.POP.TOTL)、[臺灣鄉鎮出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=births)及[森林面積占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020)。[分倉與品質說明](docs/core.md) · [AI 核心目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。
+網站、統計資料與空間資料在同一倉庫維護，追蹤檔案合計上限為 700 MB。可直接試看[臺灣中央山脈剖面](https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&plot=line)、[印度人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGIND&plot=SP.POP.TOTL)、[臺灣鄉鎮出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=births)及[森林面積占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020)。[核心資料與品質說明](docs/core.md) · [AI 核心目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。
 
 同一來源可以有多張卡。一張卡也能依地區和圖種產生多個製圖連結。只有來源線索的卡片需要到原站取值，附試算表的課綱也可能只涵蓋部分問題。
 

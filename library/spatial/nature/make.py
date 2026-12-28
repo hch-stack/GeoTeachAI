@@ -1,4 +1,4 @@
-"""From GeoTeachAI-Spatial/nature run python make.py [path/to/relief.json]."""
+"""From library/spatial/nature run python make.py [path/to/relief.json]."""
 from pathlib import Path
 from verify_noaa import load_grid
 import csv, json, math, sys
@@ -61,4 +61,4 @@ def publish(grid):
     write('index.json',cards)
     print(len(cards),'profiles',sum(i['count'] for i in cards),'profile samples')
 
-if __name__=='__main__':publish(load_grid(*sys.argv[1:]))
+if __name__=='__main__':publish(load_grid(sys.argv[1] if len(sys.argv)>1 else '../../../spatial/relief.json'))

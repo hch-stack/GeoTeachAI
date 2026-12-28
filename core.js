@@ -56,7 +56,7 @@ async function verified(bytes,hash){
 async function packet(c,batch){
  let mirror
  async function load(ext){
-  try{return await verified(await get(c[ext],'arrayBuffer',10000),c.sha256[ext])}
+  try{return await verified(await get(c[ext].replace('https://hch-stack.github.io/GeoTeachAI/',''),'arrayBuffer',10000),c.sha256[ext])}
   catch{
    mirror??=get('core/'+batch+'.bin','blob').then(b=>new Response(b.stream().pipeThrough(new DecompressionStream('gzip'))).json())
    const value=(await mirror)[c.id+'.'+ext]
@@ -73,7 +73,7 @@ async function packet(c,batch){
  $('csv').href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}))
  const data=JSON.parse(new TextDecoder().decode(json))
  if((data.rows||data).length!==c.count)throw Error('筆數不符')
- $('message').textContent=(mirror?'由本站備份讀取，與資料分支同源。':'已讀取資料分支。')+'已核對檔案與筆數。'
+ $('message').textContent=(mirror?'已讀取本站同源備份。':'已讀取本站原檔。')+'已核對檔案與筆數。'
  return data
 }
 let runtime

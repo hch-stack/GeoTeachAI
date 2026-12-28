@@ -1,5 +1,5 @@
-"""Run with checked-out data branches in ../GeoTeachAI-Data and ../GeoTeachAI-Spatial."""
-import csv,gzip,json,hashlib,re,subprocess
+"""Build the catalog from the local library in this repository."""
+import csv,gzip,json,hashlib,re
 from pathlib import Path
 from collections import defaultdict,Counter
 from urllib.parse import quote
@@ -9,7 +9,6 @@ def read(file):return json.loads(Path(file).read_bytes())
 def raw(o):return json.dumps(o,ensure_ascii=False,separators=(',',':')).encode()
 def save(file,o):Path(file).write_bytes(raw(o))
 def digest(b):return hashlib.sha256(b).hexdigest()
-def git(p,*cmd):return subprocess.check_output(['git','-C',str(p),*cmd],text=True).strip()
 groups={'nature':'自然地理剖面','climate':'世界測站氣溫','taiwan':'臺灣鄉鎮','profiles':'各國與地區','world':'世界指標'}
 indicators={'EN.POP.DNST':'人口密度','AG.YLD.CREL.KG':'穀物單位面積產量','ER.H2O.INTR.PC':'人均內部淡水資源','SP.DYN.TFRT.IN':'總生育率','NY.GDP.PCAP.CD':'人均 GDP','EG.USE.ELEC.KH.PC':'人均用電量'}
 keywords={'forest':'森林','arable':'耕地','agricultur':'農業','water':'水資源','age':'','urban':'都市','electric':'電力','unemployment':'失業','population':'人口','land area':'土地面積','female':'女性','migration':'遷移','rural':'鄉村','school':'教育','carbon':'碳排放','emission':'排放','energy':'能源','trade':'貿易','food':'糧食','GDP':'國內生產毛額','65 and above':'高齡','internet':'網路','birth':'出生','industry':'工業','manufacturing':'製造業','mortality':'死亡','natural resources':'自然資源','life expectancy':'平均餘命','renewable':'再生能源','inflation':'通膨','poverty':'貧窮','rainfall':'降水','cereal':'穀物'}
@@ -32,14 +31,11 @@ def build():
     ids=set()
     directory=[]
     search=[]
-    fips=read('../GeoTeachAI-Spatial/climate/fips.json')
+    fips=read('library/spatial/climate/fips.json')
     for group,label in groups.items():
         spatial=group in ['climate','nature']
-        root=Path('../GeoTeachAI-'+('Spatial' if spatial else 'Data'))
-        assert not git(root,'status','--porcelain'),root
-        revision=git(root,'rev-parse','HEAD')
-        repo=git(root,'remote','get-url','origin').removesuffix('.git').split('github.com/')[-1]
-        remote=f'https://raw.githubusercontent.com/{repo}/{revision}/'
+        root=Path('library')/('spatial' if spatial else 'data')
+        remote=base+root.as_posix()+'/'
         batches=defaultdict(list)
         for c in read(root/group/'index.json'):
             theme=c.get('topic') or c['region']
@@ -82,6 +78,6 @@ def build():
                 (out/(slug+'.bin')).write_bytes(gzip.compress(raw(backup),compresslevel=7,mtime=0))
                 directory.append(dict(group=group,theme=theme,count=len(cards),first=cards[0]['id'],last=cards[-1]['id'],url=base+'core/'+slug+'.json'))
     save(out/'search.json',search)
-    save(out/'index.json',dict(groups=groups,counts=counts,search=base+'core/search.json',format=['id','batch','group','theme','title','keywords'],rules='先按主題開啟批次 url，或由 search 找 id，開啟 core/{batch}.json。讀取卡片 json 或 csv 取得原值，檢查 period、unit、limit、source。charts 為已設定瀏覽器 Python 網址，原樣提供。無圖不要猜。world 鍵為年份，taiwan 為統計欄名，profiles 為指標。line 為剖面或測站月均溫。資料分支與本站備份同源，不能當獨立佐證。',batches=directory))
+    save(out/'index.json',dict(groups=groups,counts=counts,search=base+'core/search.json',format=['id','batch','group','theme','title','keywords'],rules='先按主題開啟批次 url，或由 search 找 id，開啟 core/{batch}.json。讀取卡片 json 或 csv 取得原值，檢查 period、unit、limit、source。charts 為已設定瀏覽器 Python 網址，原樣提供。無圖不要猜。world 鍵為年份，taiwan 為統計欄名，profiles 為指標。line 為剖面或測站月均溫。本站原檔與壓縮備份同源，不能當獨立佐證。',batches=directory))
     print(counts,len(directory))
 if __name__=='__main__':build()

@@ -1,7 +1,7 @@
 """Offline release tests, including fallback bytes and machine navigation."""
 import unittest
 from pathlib import Path
-from urllib.parse import urlsplit
+import hashlib
 import check_core
 from core_build import read,base
 
@@ -23,9 +23,13 @@ class CoreRelease(unittest.TestCase):
                         self.assertNotIn(c['id'],seen)
                         seen.add(c['id'])
                         for field in ('csv','json'):
-                            url=urlsplit(c[field])
-                            self.assertEqual(url.hostname,'raw.githubusercontent.com')
-                            self.assertRegex(url.path,r'^/hch-stack/GeoTeachAI-(Data|Spatial)/[0-9a-f]{40}/')
+                            folder='spatial' if c['group'] in ('nature','climate') else 'data'
+                            path=Path('library')/folder/c['group']/(c['id']+'.'+field)
+                            self.assertEqual(c[field],base+path.as_posix())
+                            self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),c['sha256'][field])
+                        if c['group']=='world':
+                            self.assertEqual(c['economies'],base+'library/data/world/economies.json')
+                            self.assertTrue(Path('library/data/world/economies.json').is_file())
                         if c['group']=='taiwan':
                             self.assertEqual(c['count'],368)
                             self.assertFalse(set(c['charts']) & {'net_moves','natural_change'})
