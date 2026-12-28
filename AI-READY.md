@@ -62,3 +62,8 @@ python geoteach.py C49 1
 - 氣候圖請用 [weather](https://hch-stack.github.io/GeoTeachAI/core/weather.json) 中的 charts.climate，雨日用 charts.wet_days。先核對 years 和單位。歷史測站可用 charts.compare。comparison.rows 最後兩欄是兩期有效年數，差值為後期減前期。
 - [ages](https://hch-stack.github.io/GeoTeachAI/core/ages.json) 提供高齡占比及扶養比。分級請用 100 × age65 ÷ population 的未取整值。自然增減和淨遷移請分別使用 charts.natural_change、charts.net_moves，註明是登記人數差。
 - [延伸來源](https://hch-stack.github.io/GeoTeachAI/library/resources/index.json) 先讀 rights、license、method 與 limit。目錄可讀不代表已讀取觀測數據。沒有取得原值時不可回報數值。
+
+### 純文字與表格讀取
+
+從原有首頁先讀數值範例，或使用[主題摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)。每個範例僅適用於列出的時間與地點。若題目不同，循[主題](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[卡號索引](https://hch-stack.github.io/GeoTeachAI/tables/cards.json)讀完整 HTML。核心批次中的 html、csv、json 都指向同一份資料，來源指引卡不含數值。
+比較多期請先查[合併表目錄](https://hch-stack.github.io/GeoTeachAI/comparedata/index.json)。高齡占比變化按未取整值相減，單位為百分點。戶籍遷移不能證明高齡化的原因。普查與年中估計應保留各自口徑。若只取得摘要或連結，說明取用限制。勿把同源轉檔當成第二份證據。

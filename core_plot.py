@@ -35,7 +35,7 @@ def international(c,packet,plot,geo):
     s.append(text(18,657,'Natural Earth 1:50m · Equal Earth · '+str(len(vals))+' 個經濟體配對 · 按當年數值分位，圖例已取近似值',15))
     return ''.join(s),f'配對 {len(vals)} 個經濟體。只比較同一年，分界隨年份改變，灰色不等於零。'
 def series(c,packet,plot):
-    group={'annual':'taiwan','ages':'taiwan','regions':'profiles','baseline':'climate'}.get(c['group'],c['group'])
+    group={'weatherplus':'weather','annual':'taiwan','ages':'taiwan','regions':'profiles','baseline':'climate'}.get(c['group'],c['group'])
     if group=='nature':x,y,caption=2,3,'沿線距離（公里）／高程（公尺）'
     elif group=='climate':x,y,caption=0,1,'月份／平均氣溫（°C）'
     else:x,y,caption=0,packet['fields'].index(plot),c['indicators'][plot]
@@ -114,7 +114,7 @@ def period_plot(c,packet,plot):
 
 def core_chart(c,packet,plot,geo):
     assert plot in c['charts']
-    group={'annual':'taiwan','ages':'taiwan','regions':'profiles','baseline':'climate'}.get(c['group'],c['group'])
+    group={'weatherplus':'weather','annual':'taiwan','ages':'taiwan','regions':'profiles','baseline':'climate'}.get(c['group'],c['group'])
     footer={'weather':'NOAA NCEI · GHCN-Daily · '+c['period']+' 本站衍生統計','nature':'NOAA NCEI · ETOPO 2022，0.25° 格心','world':'World Bank WDI · CC BY 4.0','profiles':'World Bank WDI · CC BY 4.0','taiwan':'內政部戶政司 · 政府資料開放授權條款第 1 版','climate':'NOAA NCEI · GHCNm v4 QCF · 1991–2020 本站衍生月均溫'}[group]
     if group=='climate':footer=footer.replace('1991–2020',c['period'])
     title=c['title']

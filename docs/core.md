@@ -51,3 +51,9 @@ python3 check_core.py --render
 python3 quality.py
 python3 verify.py
 ```
+
+## 靜態閱讀與比較
+
+執行上列兩個建置步驟後，plain_tables.py 依卡片原檔產生 tables/ 的靜態頁及主題摘要，comparison_pack.py 產出 comparedata/ 的跨表資料。不可直接修改生成檔。既有來源指引沿用 data/ 中的 HTML。合併表、氣候摘要與比較頁均不重複累計為資料卡。
+
+[亞洲增補](../library/spatial/weatherplus/README.md)採用相同觀測完整性規則。南美洲與非洲未通過的候選站保留逐月紀錄，不推論整洲無可用資料。[六份試算案例](../library/data/cases/README.md)只提供適合該尺度的計算表，不自動產生地圖。

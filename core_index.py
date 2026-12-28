@@ -7,7 +7,7 @@ def publish():
     for row in read('core/search.json'):
         key,slug,group,theme,title,words=row
         lookup[group].setdefault(theme,{}).setdefault(slug,[]).append([key,title,words])
-    guide=dict(resources=base+'library/resources/index.json',entry=base+'read.html',instructions='選下方主題 → 依地區或類別找到卡號與批次 → 讀批次中的 json 或 csv。先核對期間、單位、適用限制及來源，再從 charts 選對應網址。跨期氣溫請從歷史測站讀 comparison 及 charts.compare，後期減前期。氣候圖請查 weather，鄉鎮高齡化查 ages，全年淨遷移查 annual。resources 是其他來源，先取得原值再計算，區域統計採官方彙總，鄉鎮全年登記數不可當作比率。若單檔無法讀取，回傳 page 讓瀏覽器自動取同版備份。不要把同源備份視為交叉查證。',topics=[],full=base+'core/index.json')
+    guide=dict(tables=base+'tables/index.json',compare=base+'comparedata/index.json',resources=base+'library/resources/index.json',entry=base+'read.html',instructions='直接查值可讀 tables，跨期合併可讀 compare。選下方主題 → 依地區或類別找到卡號與批次 → 讀批次中的 json 或 csv。先核對期間、單位、適用限制及來源，再從 charts 選對應網址。跨期氣溫請從歷史測站讀 comparison 及 charts.compare，後期減前期。氣候圖請查 weather，鄉鎮高齡化查 ages，全年淨遷移查 annual。resources 是其他來源，先取得原值再計算，區域統計採官方彙總，鄉鎮全年登記數不可當作比率。若單檔無法讀取，回傳 page 讓瀏覽器自動取同版備份。不要把同源備份視為交叉查證。',topics=[],full=base+'core/index.json')
     for group,by_theme in lookup.items():
         themes=[]
         for i,(name,pages) in enumerate(by_theme.items()):
@@ -45,7 +45,8 @@ def publish_tables():
     from html import escape
     from pathlib import Path
     from fractions import Fraction
-    sections=['<details><summary>直接讀取氣候月表與鄉鎮高齡占比摘要</summary>',
+    import plain_tables
+    sections=[plain_tables.overview(),'<details><summary>直接讀取氣候月表與鄉鎮高齡占比摘要</summary>',
               '<h2>臺灣各年底高齡占比最高的鄉鎮市區</h2>',
               '<p>內政部戶政司（政府資料開放授權條款第 1 版）。按各年 368 區 65 歲以上人口除以年底戶籍人口排序，不先取整。點選年度下載全表。</p>']
     for c in read('library/data/ages/index.json'):
@@ -57,7 +58,7 @@ def publish_tables():
                 sections.append(f"""<p><a href="library/data/{c['csv']}">{c['period']}</a> {escape(r['name'])} {r['age65']} 人／{r['population']} 人，{r['senior_pct']}% · <a href="{c['source']}">來源</a> · <a href="?id={c['id']}&amp;plot=senior_pct">高齡占比地圖</a></p>""")
     sections.extend(['<h2>1991–2020 測站氣候月表</h2>',
                      '<p>NOAA NCEI GHCN-Daily v3，Menne et al. (2012)。每月須有至少 27 個日資料完整的年份。雨日指每日降水至少 1 mm，含雪水當量。單站統計，非官方常年值。</p>'])
-    for c in read('library/spatial/weather/index.json'):
+    for c in read('library/spatial/weather/index.json')+read('library/spatial/weatherplus/index.json'):
         d=read('library/spatial/'+c['json'])
         sections.append(f"""<h3>{escape(c['title'].split('｜')[0])} · {c['id']}</h3>
 <p><a href="?id={c['id']}&amp;plot=climate">氣候圖</a> · <a href="?id={c['id']}&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/{c['json']}">有效年份與數值</a> · <a href="{c['source']}">原始日資料</a></p>

@@ -62,12 +62,14 @@
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
 |---:|---:|---:|---:|---:|---:|
-| 11 | 7,701 | 6,555 | 280 | 200 | 8,305 |
+| 11 | 7,717 | 6,571 | 280 | 200 | 8,305 |
 <!-- /counts -->
 
 [比較東京兩期氣溫](https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047662&plot=compare) · [東部與南部非洲人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=ZONE-AFE&plot=SP.POP.TOTL) · [臺灣鄉鎮全年出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births)
 
 [達爾文氣候圖](https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&plot=climate) · [鄉鎮高齡占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct) · [淨遷移地圖](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=net_moves) · [延伸資料來源](https://hch-stack.github.io/GeoTeachAI/resources.html)
+
+[全部靜態數值表與來源](tables/index.html) · [鄉鎮八年合併表](comparedata/index.html) · [跨區人口比較](comparedata/population.html) · [巴西普查與年中估計](comparedata/brazil.html) · [河川、地質、農業及文化試算](tables/cases.html)
 
 網站、統計資料與空間資料在同一倉庫維護，追蹤檔案合計上限為 700 MB。可直接試看[臺灣中央山脈剖面](https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&plot=line)、[印度人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGIND&plot=SP.POP.TOTL)、[臺灣鄉鎮出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=births)及[森林面積占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020)。[核心資料與品質說明](docs/core.md) · [AI 核心目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。
 

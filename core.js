@@ -102,6 +102,7 @@ async function openCard(c,batch){
   a.textContent=label
   $('source').after(a)
  }
+ if(c.html)companion(c.html.replace('https://hch-stack.github.io/GeoTeachAI/',''),'讀完整靜態表')
  if(c.group==='annual'){
   $('source').textContent='出生、死亡來源 '+c.source.split('/').pop()
   for(const url of c.sources.slice(1))companion(url,url.endsWith('/77144')?'遷移來源':'出生、死亡來源 '+url.split('/').pop())
@@ -111,7 +112,7 @@ async function openCard(c,batch){
  if(c.paired_page)companion(c.group==='climate'?c.paired_page+'&plot=compare':c.paired_page,'同站氣溫 '+(c.group==='baseline'?'1991–2020':'1961–1990'))
  $('json').href=c.json
  $('csv').hidden=true
- $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
+ $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.html,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
  const data=await packet(c,batch)
  $('csv').hidden=false
  const keys=data.fields||Object.keys(data[0])

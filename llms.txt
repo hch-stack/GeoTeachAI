@@ -2,6 +2,7 @@
 
 GeoTeachAI · 11 個主題 · 1,539 張資料卡 · 393 份 CSV · 1 組連線取值。
 跨主題先讀合併表，再循主題連結讀卡號和原值 https://hch-stack.github.io/GeoTeachAI/read.html
+完整靜態表 https://hch-stack.github.io/GeoTeachAI/tables/index.html 主題數值 https://hch-stack.github.io/GeoTeachAI/tables/summary.json 跨年與跨區 https://hch-stack.github.io/GeoTeachAI/comparedata/index.html
 世界指標、各國、鄉鎮、測站、地形剖面 https://hch-stack.github.io/GeoTeachAI/core/guide.json
 統計地圖：依卡號開啟 links，核對範圍與單位後直接提供 url https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json
 AI 快速指引 https://hch-stack.github.io/GeoTeachAI/START.md

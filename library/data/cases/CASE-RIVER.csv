@@ -1,0 +1,6 @@
+﻿NHDPlus編號,頂點數,沿線長度km,端點間最短球面距離km,期間,來源,署名,限制
+13293750,11,1.7215,1.7157,NLDI 服務快照，非觀測年,https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05428500/navigation/UM/flowlines?distance=10,GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。,查詢距離 10 公里僅為搜尋參數，回傳完整河段可能超出範圍。各段球面距離近似，無河水流速或高程資訊。
+13294312,9,1.2682,1.2283,NLDI 服務快照，非觀測年,https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05428500/navigation/UM/flowlines?distance=10,GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。,查詢距離 10 公里僅為搜尋參數，回傳完整河段可能超出範圍。各段球面距離近似，無河水流速或高程資訊。
+13294310,9,2.416,2.2521,NLDI 服務快照，非觀測年,https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05428500/navigation/UM/flowlines?distance=10,GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。,查詢距離 10 公里僅為搜尋參數，回傳完整河段可能超出範圍。各段球面距離近似，無河水流速或高程資訊。
+13294304,7,3.2117,2.982,NLDI 服務快照，非觀測年,https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05428500/navigation/UM/flowlines?distance=10,GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。,查詢距離 10 公里僅為搜尋參數，回傳完整河段可能超出範圍。各段球面距離近似，無河水流速或高程資訊。
+13294298,6,1.453,1.436,NLDI 服務快照，非觀測年,https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05428500/navigation/UM/flowlines?distance=10,GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。,查詢距離 10 公里僅為搜尋參數，回傳完整河段可能超出範圍。各段球面距離近似，無河水流速或高程資訊。

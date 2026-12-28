@@ -9,7 +9,7 @@ def read(file):return json.loads(Path(file).read_bytes())
 def raw(o):return json.dumps(o,ensure_ascii=False,separators=(',',':')).encode()
 def save(file,o):Path(file).write_bytes(raw(o))
 def digest(b):return hashlib.sha256(b).hexdigest()
-groups={'nature':'自然地理剖面','climate':'世界測站氣溫','taiwan':'臺灣鄉鎮','profiles':'各國與地區','world':'世界指標','baseline':'歷史測站氣溫 1961–1990','regions':'世界區域統計','annual':'臺灣鄉鎮全年統計','ages':'臺灣鄉鎮年齡結構','weather':'世界降水與氣溫'}
+groups={'nature':'自然地理剖面','climate':'世界測站氣溫','taiwan':'臺灣鄉鎮','profiles':'各國與地區','world':'世界指標','baseline':'歷史測站氣溫 1961–1990','regions':'世界區域統計','annual':'臺灣鄉鎮全年統計','ages':'臺灣鄉鎮年齡結構','weather':'世界降水與氣溫','weatherplus':'亞洲降水與氣溫增補','cases':'河川、地質、農業與文化算例'}
 indicators={'EN.POP.DNST':'人口密度','AG.YLD.CREL.KG':'穀物單位面積產量','ER.H2O.INTR.PC':'人均內部淡水資源','SP.DYN.TFRT.IN':'總生育率','NY.GDP.PCAP.CD':'人均 GDP','EG.USE.ELEC.KH.PC':'人均用電量'}
 keywords={'forest':'森林','arable':'耕地','agricultur':'農業','water':'水資源','age':'','urban':'都市','electric':'電力','unemployment':'失業','population':'人口','land area':'土地面積','female':'女性','migration':'遷移','rural':'鄉村','school':'教育','carbon':'碳排放','emission':'排放','energy':'能源','trade':'貿易','food':'糧食','GDP':'國內生產毛額','65 and above':'高齡','internet':'網路','birth':'出生','industry':'工業','manufacturing':'製造業','mortality':'死亡','natural resources':'自然資源','life expectancy':'平均餘命','renewable':'再生能源','inflation':'通膨','poverty':'貧窮','rainfall':'降水','cereal':'穀物'}
 worldkeys={g[0] for g in read('geo/world.json') if not g[0].startswith('_')}
@@ -20,7 +20,8 @@ def plots(group,c,d):
         if not (code in indicators or ('%' in c['title'] and ('%' in c['unit'] or c['unit']=='Percentage') and 'LCU' not in c['title'])):return []
         return [year for j,year in enumerate(d['fields'][1:],1) if len({float(r[j]) for r in d['rows'] if r[0] in worldkeys and r[j]!=None})>=5 and sum(r[0] in worldkeys and r[j]!=None for r in d['rows'])>=30]
     if group=='baseline':return ['line','compare']
-    if group=='weather':
+    if group=='cases':return []
+    if group in ('weather','weatherplus'):
         assert [r[0] for r in d['rows']]==list(range(1,13))
         return ['climate','wet_days']
     if group in ('taiwan','annual','ages'):
@@ -39,7 +40,7 @@ def build():
     fips=read('library/spatial/climate/fips.json')
     prior={r['paired_id']:r['id'] for r in read('library/spatial/baseline/index.json')}
     for group,label in groups.items():
-        spatial=group in ['climate','nature','baseline','weather']
+        spatial=group in ['climate','nature','baseline','weather','weatherplus']
         root=Path('library')/('spatial' if spatial else 'data')
         remote=base+root.as_posix()+'/'
         batches=defaultdict(list)
@@ -70,7 +71,7 @@ def build():
                     counts[group]+=1
                     counts['maps' if group in ('world','taiwan','annual','ages') else 'lines']+=len(choices)
                     url=base+'core.html?id='+quote(key)
-                    record={**c,'group':group,'theme':theme,'csv':remote+c['csv'],'json':remote+c['json'],'sha256':h,'page':url,
+                    record={**c,'group':group,'theme':theme,'csv':remote+c['csv'],'json':remote+c['json'],'sha256':h,'page':url,'html':base+'tables/'+key+'.html',
                             'charts':{col:url+'&plot='+quote(col) for col in choices}}
                     if group=='world':record['economies']=remote+'world/economies.json'
                     if group in ('profiles','regions'):record['indicators']=dict(zip(d['fields'][1:],d['labels'][1:]))
@@ -94,7 +95,7 @@ def build():
                     if group in ('profiles','regions'):words='人口 農地 森林 電力 都市 生育率 GDP'
                     if group in ('climate','baseline'):words=c['period']+' 氣候 月均溫'
                     if group=='ages':words='高齡化 老化 老年 幼年 工作年齡 扶養比 人口結構'
-                    if group=='weather':words='降水量 降雨量 雨日 氣候圖 日最高溫 日最低溫'
+                    if group in ('weather','weatherplus'):words='降水量 降雨量 雨日 氣候圖 日最高溫 日最低溫'
                     if group=='annual':words='年度 人口動態 戶籍 遷入 遷出 出生 死亡 自然增減 淨遷移'
                     if group=='regions':words=' '.join(d['labels'][1:])
                     search.append([key,slug,group,theme,c['title'],words])

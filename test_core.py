@@ -23,7 +23,7 @@ class CoreRelease(unittest.TestCase):
                         self.assertNotIn(c['id'],seen)
                         seen.add(c['id'])
                         for field in ('csv','json'):
-                            folder='spatial' if c['group'] in ('nature','climate','baseline','weather') else 'data'
+                            folder='spatial' if c['group'] in ('nature','climate','baseline','weather','weatherplus') else 'data'
                             path=Path('library')/folder/c['group']/(c['id']+'.'+field)
                             self.assertEqual(c[field],base+path.as_posix())
                             self.assertEqual(hashlib.sha256(path.read_bytes()).hexdigest(),c['sha256'][field])
@@ -89,7 +89,7 @@ class CoreRelease(unittest.TestCase):
 
     def test_observations(self):
         import calendar
-        for c in read('library/spatial/weather/index.json'):
+        for c in read('library/spatial/weather/index.json')+read('library/spatial/weatherplus/index.json'):
             d=read('library/spatial/'+c['json'])
             for m,p,w,hi,lo,n in d['rows']:
                 self.assertTrue(0<=w<=calendar.monthrange(2000,m)[1] and w<=p and hi>=lo)

@@ -16,8 +16,10 @@ main{max-width:1080px;padding-bottom:80px}nav{gap:12px}nav strong{color:#174935}
 <section id="browse" hidden>
 <h1>核心資料庫</h1><p>從地形剖面、氣溫、人口與世界指標開始。選一張卡，看原始出處、下載試算表或在瀏覽器畫圖。</p>
 <div class="filters"><label>找哪種資料<select id="group"><option value="">全部主題</option></select></label><label>地區或類別<select id="theme"></select></label><label>搜尋<input id="query" type="search" placeholder="例：中央山脈、印度、東京、森林"></label></div>
+<p><a href="tables/index.html">全部靜態資料表與來源</a>　<a href="comparedata/index.html">跨年與跨區比較</a></p>
 <p>試看看　<a href="?id=WX-ASN00014015&plot=climate">達爾文氣候圖</a>　<a href="?id=AGE2025&plot=senior_pct">鄉鎮高齡化</a>　<a href="?id=TWA2025&plot=net_moves">淨遷移</a>　<a href="?id=TB-JA000047662&plot=compare">東京兩期氣溫</a>　<a href="?id=ZONE-AFE">東部與南部非洲</a>　<a href="resources.html">更多原始資料來源</a></p>
 <!-- observations -->
+<details><summary>按主題讀取數值範例與製圖連結</summary><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/NAT016.html">臺灣中央山脈與東側海盆｜東西向高程剖面</a> · ETOPO 2022 版<br>沿線取樣點最低 -4323 公尺，最高 3181 公尺，非精確山頂高度。　<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&amp;plot=line">製圖</a></p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/TN-JA000047662.html">TOKYO｜逐月平均氣溫</a> · 1991–2020<br>東京 7 月平均氣溫 26.19 °C。　<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-JA000047662&amp;plot=line">製圖</a></p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/TB-JA000047662.html">TOKYO｜逐月平均氣溫（1961–1990）</a> · 1961–1990<br>東京 1 月平均氣溫，1961–1990 年 5.09 °C，1991–2020 年 5.85 °C，後期減前期 +0.76 °C。　<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047662&amp;plot=compare">製圖</a></p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/TWPD2024.html">2024 年底臺灣各鄉鎮市區人口、面積與人口密度</a> · 2024<br>新北市平溪區年底戶籍人口 4049 人。</p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/TWA2025.html">2025 年臺灣鄉鎮市區全年出生、死亡、自然增減與戶籍遷入、遷出、淨遷移</a> · 2025<br>新北市平溪區全年自然增減 -61 人，淨遷移 -88 人。</p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/AGE2025.html">2025 年底臺灣鄉鎮市區年齡結構、高齡人口占比與扶養比</a> · 2025<br>新北市平溪區高齡占比 1413/3900＝36.23%，扶養比 65.75。　<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&amp;plot=senior_pct">製圖</a></p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00014015.html">達爾文 DARWIN AIRPORT｜月降水量、雨日與日最高最低均溫</a> · 1991–2020<br>1 月 470.73 mm（30 年）、7 月 0.97 mm（29 年）。平均月降水量，含雪水當量。　<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&amp;plot=climate">製圖</a></p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00030823.html">俄羅斯烏蘭烏德 ULAN-UDE｜月降水量、雨日與日最高最低均溫</a> · 1991–2020<br>1 月 4.68 mm（29 年）、7 月 62.98 mm（28 年）。平均月降水量，含雪水當量。　<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00030823&amp;plot=climate">製圖</a></p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/ZONE-AFE.html">東部與南部非洲（AFE）｜區域人口、土地利用、電力與經濟</a> · 1990–2024<br>2010 年 530,308,387 人、2020 年 694,446,100 人、2024 年 769,280,888 人。世銀年中人口。</p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.html">人口與健康｜Population, total</a> · 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025<br>2020 年巴西年中人口 208660842 人。</p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/REGIND.html">印度（IND）｜人口、土地利用、電力與經濟</a> · 2010–2024<br>2010 年 1,243,481,564 人、2020 年 1,402,617,695 人、2024 年 1,450,935,791 人。世銀年中人口。</p><p><a href="https://hch-stack.github.io/GeoTeachAI/tables/CASE-HERD.html">臺中市家畜數｜市合計與 29 區列值之差</a> · 2025 年<br>豬隻市列 83,337 頭，區列合計 82,738 頭，相差 599 頭。差異原因未核實。</p></details>
 <details><summary>直接讀取氣候月表與鄉鎮高齡占比摘要</summary>
 <h2>臺灣各年底高齡占比最高的鄉鎮市區</h2>
 <p>內政部戶政司（政府資料開放授權條款第 1 版）。按各年 368 區 65 歲以上人口除以年底戶籍人口排序，不先取整。點選年度下載全表。</p>
@@ -302,6 +304,166 @@ main{max-width:1080px;padding-bottom:80px}nav{gap:12px}nav strong{color:#174935}
 <tr><td>10</td><td>87.21</td><td>8.1</td><td>16.88</td><td>6.63</td><td>30</td></tr>
 <tr><td>11</td><td>61.42</td><td>7.3</td><td>8.96</td><td>0.37</td><td>30</td></tr>
 <tr><td>12</td><td>53.49</td><td>7.33</td><td>2.39</td><td>-5.04</td><td>30</td></tr>
+</table></div>
+<h3>俄羅斯 KISLOKAN · WX-RSM00024606</h3>
+<p><a href="?id=WX-RSM00024606&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00024606&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00024606.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00024606.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>12.51</td><td>4.04</td><td>-29.59</td><td>-39.93</td><td>28</td></tr>
+<tr><td>2</td><td>10.65</td><td>3.04</td><td>-22.35</td><td>-36.72</td><td>28</td></tr>
+<tr><td>3</td><td>10.01</td><td>3.18</td><td>-8.31</td><td>-26.03</td><td>28</td></tr>
+<tr><td>4</td><td>17.11</td><td>4.7</td><td>0.82</td><td>-14.63</td><td>27</td></tr>
+<tr><td>5</td><td>26.59</td><td>5.93</td><td>10.26</td><td>-2.74</td><td>27</td></tr>
+<tr><td>6</td><td>45.41</td><td>8.07</td><td>21.36</td><td>5.36</td><td>29</td></tr>
+<tr><td>7</td><td>59.27</td><td>7.96</td><td>24.44</td><td>8.1</td><td>28</td></tr>
+<tr><td>8</td><td>67.76</td><td>9.68</td><td>19.59</td><td>5.6</td><td>28</td></tr>
+<tr><td>9</td><td>34.98</td><td>7.54</td><td>10.36</td><td>-0.89</td><td>28</td></tr>
+<tr><td>10</td><td>27.93</td><td>8.32</td><td>-2.12</td><td>-11.66</td><td>28</td></tr>
+<tr><td>11</td><td>21.29</td><td>7.04</td><td>-19.26</td><td>-30.08</td><td>27</td></tr>
+<tr><td>12</td><td>15.66</td><td>5.41</td><td>-28.84</td><td>-38.82</td><td>27</td></tr>
+</table></div>
+<h3>俄羅斯 KREST-HALDZHAY · WX-RSM00024763</h3>
+<p><a href="?id=WX-RSM00024763&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00024763&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00024763.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00024763.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>7.86</td><td>3.14</td><td>-38.0</td><td>-44.62</td><td>28</td></tr>
+<tr><td>2</td><td>5.66</td><td>2.14</td><td>-30.51</td><td>-42.23</td><td>28</td></tr>
+<tr><td>3</td><td>5.14</td><td>1.86</td><td>-12.22</td><td>-29.56</td><td>28</td></tr>
+<tr><td>4</td><td>9.16</td><td>2.76</td><td>2.62</td><td>-12.12</td><td>29</td></tr>
+<tr><td>5</td><td>23.08</td><td>5.29</td><td>13.95</td><td>1.7</td><td>28</td></tr>
+<tr><td>6</td><td>42.32</td><td>7.25</td><td>23.11</td><td>9.82</td><td>28</td></tr>
+<tr><td>7</td><td>59.88</td><td>8.07</td><td>25.93</td><td>13.28</td><td>28</td></tr>
+<tr><td>8</td><td>49.39</td><td>8.07</td><td>21.68</td><td>9.27</td><td>28</td></tr>
+<tr><td>9</td><td>34.31</td><td>7.11</td><td>11.54</td><td>1.66</td><td>28</td></tr>
+<tr><td>10</td><td>27.27</td><td>8.04</td><td>-4.51</td><td>-11.95</td><td>28</td></tr>
+<tr><td>11</td><td>15.84</td><td>5.14</td><td>-25.35</td><td>-33.03</td><td>28</td></tr>
+<tr><td>12</td><td>6.45</td><td>2.71</td><td>-38.54</td><td>-44.13</td><td>28</td></tr>
+</table></div>
+<h3>俄羅斯基廉斯克 KIRENSK · WX-RSM00030230</h3>
+<p><a href="?id=WX-RSM00030230&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00030230&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00030230.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030230.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>20.03</td><td>8.11</td><td>-20.37</td><td>-31.35</td><td>28</td></tr>
+<tr><td>2</td><td>15.05</td><td>5.18</td><td>-13.78</td><td>-27.78</td><td>28</td></tr>
+<tr><td>3</td><td>10.43</td><td>3.56</td><td>-2.8</td><td>-19.93</td><td>27</td></tr>
+<tr><td>4</td><td>14.14</td><td>4.68</td><td>6.25</td><td>-7.08</td><td>28</td></tr>
+<tr><td>5</td><td>33.78</td><td>7.81</td><td>15.5</td><td>1.06</td><td>27</td></tr>
+<tr><td>6</td><td>53.08</td><td>8.57</td><td>23.66</td><td>8.91</td><td>28</td></tr>
+<tr><td>7</td><td>64.7</td><td>9.11</td><td>25.67</td><td>12.43</td><td>28</td></tr>
+<tr><td>8</td><td>57.3</td><td>9.07</td><td>22.46</td><td>9.57</td><td>28</td></tr>
+<tr><td>9</td><td>40.19</td><td>8.64</td><td>12.96</td><td>2.28</td><td>28</td></tr>
+<tr><td>10</td><td>29.46</td><td>8.68</td><td>2.9</td><td>-5.91</td><td>28</td></tr>
+<tr><td>11</td><td>26.55</td><td>9.11</td><td>-10.69</td><td>-20.6</td><td>28</td></tr>
+<tr><td>12</td><td>25.19</td><td>9.32</td><td>-20.01</td><td>-30.15</td><td>28</td></tr>
+</table></div>
+<h3>俄羅斯布拉茨克 BRATSK · WX-RSM00030309</h3>
+<p><a href="?id=WX-RSM00030309&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00030309&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00030309.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030309.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>16.21</td><td>5.83</td><td>-15.57</td><td>-23.2</td><td>29</td></tr>
+<tr><td>2</td><td>12.81</td><td>4.57</td><td>-11.07</td><td>-20.89</td><td>28</td></tr>
+<tr><td>3</td><td>12.21</td><td>4.29</td><td>-2.02</td><td>-13.51</td><td>28</td></tr>
+<tr><td>4</td><td>16.36</td><td>5.07</td><td>6.25</td><td>-3.84</td><td>28</td></tr>
+<tr><td>5</td><td>33.72</td><td>7.93</td><td>14.22</td><td>2.58</td><td>28</td></tr>
+<tr><td>6</td><td>50.34</td><td>8.0</td><td>21.34</td><td>9.87</td><td>28</td></tr>
+<tr><td>7</td><td>59.01</td><td>8.46</td><td>24.3</td><td>13.65</td><td>28</td></tr>
+<tr><td>8</td><td>62.31</td><td>8.93</td><td>21.34</td><td>11.28</td><td>28</td></tr>
+<tr><td>9</td><td>37.72</td><td>8.21</td><td>13.35</td><td>4.55</td><td>28</td></tr>
+<tr><td>10</td><td>23.55</td><td>7.61</td><td>4.74</td><td>-2.13</td><td>28</td></tr>
+<tr><td>11</td><td>25.79</td><td>8.79</td><td>-5.57</td><td>-12.34</td><td>28</td></tr>
+<tr><td>12</td><td>20.66</td><td>7.33</td><td>-13.2</td><td>-20.26</td><td>27</td></tr>
+</table></div>
+<h3>俄羅斯 KARAM · WX-RSM00030437</h3>
+<p><a href="?id=WX-RSM00030437&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00030437&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00030437.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030437.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>16.65</td><td>6.69</td><td>-19.66</td><td>-31.37</td><td>29</td></tr>
+<tr><td>2</td><td>11.55</td><td>4.14</td><td>-12.39</td><td>-28.14</td><td>28</td></tr>
+<tr><td>3</td><td>9.76</td><td>3.18</td><td>-2.12</td><td>-20.55</td><td>28</td></tr>
+<tr><td>4</td><td>14.7</td><td>4.43</td><td>6.61</td><td>-7.89</td><td>28</td></tr>
+<tr><td>5</td><td>37.37</td><td>7.56</td><td>15.86</td><td>-0.23</td><td>27</td></tr>
+<tr><td>6</td><td>61.61</td><td>8.78</td><td>23.31</td><td>6.68</td><td>27</td></tr>
+<tr><td>7</td><td>83.25</td><td>10.14</td><td>25.14</td><td>10.41</td><td>28</td></tr>
+<tr><td>8</td><td>69.11</td><td>9.39</td><td>22.19</td><td>7.97</td><td>28</td></tr>
+<tr><td>9</td><td>44.32</td><td>8.43</td><td>13.59</td><td>0.76</td><td>28</td></tr>
+<tr><td>10</td><td>24.16</td><td>7.04</td><td>3.75</td><td>-7.55</td><td>28</td></tr>
+<tr><td>11</td><td>21.1</td><td>7.32</td><td>-9.42</td><td>-20.57</td><td>28</td></tr>
+<tr><td>12</td><td>22.34</td><td>7.96</td><td>-18.35</td><td>-29.52</td><td>28</td></tr>
+</table></div>
+<h3>俄羅斯 BALAGANSK · WX-RSM00030612</h3>
+<p><a href="?id=WX-RSM00030612&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00030612&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00030612.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030612.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>9.01</td><td>3.0</td><td>-18.72</td><td>-27.36</td><td>29</td></tr>
+<tr><td>2</td><td>6.78</td><td>2.32</td><td>-13.98</td><td>-24.48</td><td>28</td></tr>
+<tr><td>3</td><td>6.05</td><td>2.18</td><td>-4.1</td><td>-16.22</td><td>28</td></tr>
+<tr><td>4</td><td>12.54</td><td>3.68</td><td>7.7</td><td>-4.16</td><td>28</td></tr>
+<tr><td>5</td><td>27.18</td><td>5.96</td><td>16.64</td><td>2.26</td><td>28</td></tr>
+<tr><td>6</td><td>48.92</td><td>7.07</td><td>23.5</td><td>9.96</td><td>28</td></tr>
+<tr><td>7</td><td>65.32</td><td>8.68</td><td>25.58</td><td>13.49</td><td>28</td></tr>
+<tr><td>8</td><td>65.31</td><td>8.18</td><td>22.76</td><td>11.14</td><td>28</td></tr>
+<tr><td>9</td><td>45.83</td><td>7.64</td><td>14.76</td><td>4.11</td><td>28</td></tr>
+<tr><td>10</td><td>16.18</td><td>4.75</td><td>5.91</td><td>-3.18</td><td>28</td></tr>
+<tr><td>11</td><td>11.79</td><td>4.04</td><td>-5.56</td><td>-13.77</td><td>28</td></tr>
+<tr><td>12</td><td>14.35</td><td>5.0</td><td>-15.42</td><td>-23.96</td><td>27</td></tr>
+</table></div>
+<h3>俄羅斯烏蘭烏德 ULAN-UDE · WX-RSM00030823</h3>
+<p><a href="?id=WX-RSM00030823&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00030823&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00030823.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030823.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>4.68</td><td>1.48</td><td>-17.6</td><td>-27.14</td><td>29</td></tr>
+<tr><td>2</td><td>2.67</td><td>0.97</td><td>-10.62</td><td>-23.52</td><td>29</td></tr>
+<tr><td>3</td><td>3.07</td><td>0.93</td><td>0.3</td><td>-13.08</td><td>29</td></tr>
+<tr><td>4</td><td>5.96</td><td>1.39</td><td>10.48</td><td>-3.03</td><td>28</td></tr>
+<tr><td>5</td><td>18.25</td><td>3.57</td><td>18.64</td><td>3.78</td><td>28</td></tr>
+<tr><td>6</td><td>32.62</td><td>5.75</td><td>25.45</td><td>11.08</td><td>28</td></tr>
+<tr><td>7</td><td>62.98</td><td>7.61</td><td>27.4</td><td>14.54</td><td>28</td></tr>
+<tr><td>8</td><td>62.09</td><td>7.43</td><td>24.3</td><td>12.22</td><td>28</td></tr>
+<tr><td>9</td><td>26.31</td><td>5.39</td><td>16.7</td><td>4.54</td><td>28</td></tr>
+<tr><td>10</td><td>7.13</td><td>2.29</td><td>6.94</td><td>-4.01</td><td>28</td></tr>
+<tr><td>11</td><td>9.43</td><td>3.11</td><td>-5.26</td><td>-14.48</td><td>28</td></tr>
+<tr><td>12</td><td>10.54</td><td>3.39</td><td>-14.79</td><td>-23.28</td><td>28</td></tr>
+</table></div>
+<h3>俄羅斯博爾賈 BORZJA · WX-RSM00030965</h3>
+<p><a href="?id=WX-RSM00030965&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00030965&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00030965.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030965.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>2.86</td><td>0.93</td><td>-17.97</td><td>-32.84</td><td>29</td></tr>
+<tr><td>2</td><td>2.19</td><td>0.48</td><td>-11.65</td><td>-28.89</td><td>29</td></tr>
+<tr><td>3</td><td>3.62</td><td>1.1</td><td>-1.7</td><td>-18.41</td><td>29</td></tr>
+<tr><td>4</td><td>8.69</td><td>2.39</td><td>9.72</td><td>-5.72</td><td>28</td></tr>
+<tr><td>5</td><td>19.43</td><td>3.93</td><td>18.53</td><td>2.11</td><td>28</td></tr>
+<tr><td>6</td><td>55.97</td><td>6.75</td><td>24.78</td><td>9.39</td><td>28</td></tr>
+<tr><td>7</td><td>80.6</td><td>9.86</td><td>26.47</td><td>13.05</td><td>28</td></tr>
+<tr><td>8</td><td>63.93</td><td>8.25</td><td>24.23</td><td>10.42</td><td>28</td></tr>
+<tr><td>9</td><td>34.21</td><td>4.5</td><td>17.46</td><td>2.45</td><td>28</td></tr>
+<tr><td>10</td><td>9.52</td><td>2.15</td><td>7.4</td><td>-7.04</td><td>27</td></tr>
+<tr><td>11</td><td>4.76</td><td>1.81</td><td>-5.56</td><td>-19.45</td><td>27</td></tr>
+<tr><td>12</td><td>4.73</td><td>1.74</td><td>-15.9</td><td>-29.92</td><td>27</td></tr>
+</table></div>
+<h3>俄羅斯 KANKU · WX-RSM00031102</h3>
+<p><a href="?id=WX-RSM00031102&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00031102&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00031102.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00031102.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>10.55</td><td>2.97</td><td>-25.16</td><td>-34.03</td><td>29</td></tr>
+<tr><td>2</td><td>9.81</td><td>3.03</td><td>-22.25</td><td>-32.09</td><td>29</td></tr>
+<tr><td>3</td><td>14.5</td><td>4.32</td><td>-14.43</td><td>-25.43</td><td>28</td></tr>
+<tr><td>4</td><td>26.22</td><td>7.1</td><td>-3.51</td><td>-14.79</td><td>29</td></tr>
+<tr><td>5</td><td>54.5</td><td>10.11</td><td>6.14</td><td>-3.24</td><td>28</td></tr>
+<tr><td>6</td><td>86.59</td><td>11.46</td><td>16.88</td><td>4.96</td><td>28</td></tr>
+<tr><td>7</td><td>113.47</td><td>12.82</td><td>19.37</td><td>8.27</td><td>28</td></tr>
+<tr><td>8</td><td>109.04</td><td>13.29</td><td>16.16</td><td>5.37</td><td>28</td></tr>
+<tr><td>9</td><td>83.04</td><td>12.71</td><td>6.51</td><td>-2.12</td><td>28</td></tr>
+<tr><td>10</td><td>44.9</td><td>11.93</td><td>-5.99</td><td>-13.83</td><td>28</td></tr>
+<tr><td>11</td><td>19.66</td><td>6.68</td><td>-18.62</td><td>-27.28</td><td>28</td></tr>
+<tr><td>12</td><td>12.35</td><td>3.79</td><td>-25.36</td><td>-33.73</td><td>28</td></tr>
+</table></div>
+<h3>俄羅斯 ELABUGA · WX-RSM00031733</h3>
+<p><a href="?id=WX-RSM00031733&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00031733&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weatherplus/WX-RSM00031733.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00031733.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>15.77</td><td>4.55</td><td>-15.76</td><td>-24.13</td><td>29</td></tr>
+<tr><td>2</td><td>13.64</td><td>4.03</td><td>-10.54</td><td>-20.71</td><td>29</td></tr>
+<tr><td>3</td><td>23.14</td><td>4.72</td><td>-1.41</td><td>-11.84</td><td>29</td></tr>
+<tr><td>4</td><td>33.38</td><td>6.21</td><td>9.82</td><td>-0.64</td><td>29</td></tr>
+<tr><td>5</td><td>60.93</td><td>9.55</td><td>18.95</td><td>7.21</td><td>29</td></tr>
+<tr><td>6</td><td>71.44</td><td>9.24</td><td>23.73</td><td>12.97</td><td>29</td></tr>
+<tr><td>7</td><td>123.54</td><td>10.11</td><td>26.67</td><td>16.92</td><td>28</td></tr>
+<tr><td>8</td><td>123.71</td><td>10.11</td><td>24.88</td><td>15.82</td><td>28</td></tr>
+<tr><td>9</td><td>83.66</td><td>9.43</td><td>19.3</td><td>9.25</td><td>28</td></tr>
+<tr><td>10</td><td>43.46</td><td>7.15</td><td>10.21</td><td>0.68</td><td>27</td></tr>
+<tr><td>11</td><td>26.92</td><td>6.14</td><td>-2.91</td><td>-10.96</td><td>28</td></tr>
+<tr><td>12</td><td>21.77</td><td>5.79</td><td>-14.11</td><td>-21.78</td><td>28</td></tr>
 </table></div>
 </details>
 <!-- /observations -->

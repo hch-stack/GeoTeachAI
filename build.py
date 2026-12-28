@@ -213,10 +213,13 @@ topic_buttons='<p><a href="spatial/explore.html">自選全球範圍與圖層</a>
 extra["light"]=site+"lite/index.json"
 import stat_catalog
 stat_links=stat_catalog.publish(R,site,dump)
-import core_index
+import core_index, plain_tables
 core_index.publish()
 extra['core']=site+'core/guide.json'
 extra['stat_maps']=site+'api/stat-maps.json'
+extra["tables_html"]=site+"tables/index.html"
+extra["tables_index"]=site+"tables/index.json"
+extra["comparisons"]=site+"comparedata/index.json"
 extra["reading"]=site+"read.html"
 extra["reading_index"]=site+"read/index.json"
 extra["ready_text"]=site+"ready.txt"
@@ -395,7 +398,7 @@ for topic,label in groups.items():
 page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@TOPICS@@',topic_buttons).replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
 for extension in ['md','txt']:
  P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
-home=P('home.part').read_text().replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+home=P('home.part').read_text().replace('@@OBSERVATIONS@@',plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
@@ -434,9 +437,14 @@ msg.extend([site+'compare.html',site+'atlas.html',site+'api/options.json'])
 page('ai.html','AI 與程式入口',body+'</div>')
 msg.insert(1,'統計地圖：依卡號開啟 links，核對範圍與單位後直接提供 url '+site+'api/stat-maps.json')
 msg.insert(1,'世界指標、各國、鄉鎮、測站、地形剖面 '+site+'core/guide.json')
+msg.insert(1,'完整靜態表 '+site+'tables/index.html 主題數值 '+site+'tables/summary.json 跨年與跨區 '+site+'comparedata/index.html')
 msg.insert(1,'跨主題先讀合併表，再循主題連結讀卡號和原值 '+site+'read.html')
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
+import comparison_pack
+comparison_pack.publish()
+urls.extend(plain_tables.publish())
+urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
 print(len(urls),'pages',len(R),'routes')
 P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，檢查 gap 和 cards。','topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
