@@ -1,5 +1,7 @@
 # GeoTeachAI 地理教學助手
 
+先讀[主題數值摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)，可直接查測站降水、同站溫差、人口等範例。未列出時查[全部靜態表](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[跨年合併表](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)。勿以不同期間或格網代替測站。
+
 全球指標、地形剖面、世界測站、各國長期表或臺灣鄉鎮請查[核心資料庫短目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。依主題開啟原表，使用 charts 所列網址。
 
 先開啟 [分層資料入口](https://hch-stack.github.io/GeoTeachAI/read.html)。需要多份資料時先找合併表，或開啟相關主題，再點卡號查看原值、來源及畫圖連結。跨主題要分別查表。無法開啟網頁時，請回傳已選好資料的合併頁。只列來源的卡片仍須取用原站。程式可讀 [精簡目錄](https://hch-stack.github.io/GeoTeachAI/read/index.json)。
