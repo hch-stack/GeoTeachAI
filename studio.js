@@ -1,7 +1,7 @@
 const $=id=>document.getElementById(id),args=new URLSearchParams(location.search)
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const own=args.size===1&&args.get('custom')==='1',id=args.get('id')
-let runtime,all,current,table,serial=0
+let continents={},runtime,all,current,table,serial=0
 const charts={coordinates:'經緯網與定位圖',map:'分級設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
 function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
 function clear(){
@@ -53,8 +53,31 @@ async function run(){
   if(type==='pyramid')rows[0]=['年齡組','男','女']
   r={params:{id:'custom',chart:type,scale:$('scale').value},title:charts[type],credit}
   if(type==='map'){
-   geo=await request('geo/'+$('scale').value+'.json')
-   if(rows[0][1].length>25)throw Error('請縮短欄名。')
+   const plan=mapPlan(rows.slice(1).map(row=>row[0]))
+   if(plan.error)throw Error(plan.error)
+   r.params.scale=plan.scale
+   geo=await request('geo/'+plan.scale+'.json')
+   if(plan.group)geo=geo.filter(g=>continents[g[0]]===plan.group)
+   if(plan.byRegion){
+    // Merge geometry only. Python classifies the teacher's values once per continent.
+    const regions=new Map()
+    for(const [code,,point,rings] of geo){
+     const region=continents[code]
+     if(!region)continue
+     if(!regions.has(region))regions.set(region,[region,region,point,[]])
+     regions.get(region)[3].push(...rings)
+    }
+    geo=[...regions.values()]
+   }
+   if(plan.county)geo=geo.filter(g=>g[1].startsWith(plan.county))
+   const names=new Set(geo.map(g=>g[plan.scale==='world'?0:1]))
+   const missing=rows.slice(1).find(([k])=>!names.has(k.trim().toUpperCase().replaceAll('台','臺')))
+   if(missing)throw Error('找不到「'+missing[0].slice(0,32)+'」的界線，請核對地名或代碼。')
+   origin=plan.label+'。'
+   if(plan.byRegion)origin+='每洲使用輸入比例，不平均各國數值。'
+   if(plan.scale==='world')origin+='洲別依 Natural Earth，跨洲國家整體歸類，未分洲島嶼僅配對全球各國圖。'
+   rows[0][1]=plan.label+' ｜ '+rows[0][1].replace(/[（(][%％][）)]$/,'')
+   if(rows[0][1].length>30)throw Error('請縮短欄名。')
   }
  }else{
   status('正在核對圖表與資料範圍…')
@@ -149,22 +172,58 @@ function settings(r){
 $('share').onclick=async()=>{try{await navigator.clipboard.writeText(current.url);$('share').textContent='已複製連結'}catch{status(current.url)}}
 $('br').onchange=run
 const examples={map:'代碼,高齡人口比例\nJPN,28\nKOR,16\nCAN,18',bar:'行政區,戶數（戶）\n甲區,20\n乙區,40',line:'年份,樹木（棵）\n2022,35\n2023,42\n2024,39',scatter:'海拔（公尺）,溫度（°C）\n10,25\n300,22\n700,20',pyramid:'年齡,男,女\n0–19,30,31\n20–39,41,35\n40–59,53,54\n60+,23,25'}
+const demos={
+ world:examples.map,asia:'ISO3,高齡人口比例（%）\nJPN,28\nKOR,16\nTWN,20',
+ continent:'大洲,高齡人口比例（%）\n亞洲,12\n非洲,5\n歐洲,21',
+ county:'縣市,高齡人口比例（%）\n臺中市,16\n臺北市,21\n高雄市,19',
+ town:'鄉鎮市區,高齡人口比例（%）\n臺中市東勢區,23\n臺中市西區,19\n彰化縣鹿港鎮,17'
+}
+function mapPlan(keys){
+ const choice=$('scale').value
+ const codes=keys.map(k=>k.trim().toUpperCase().replaceAll('台','臺'))
+ if(!continents&&codes.some(k=>/^[A-Z]{3}$|洲$/.test(k)))return {error:'洲別載入失敗，請重新整理。'}
+ if(continents&&Object.keys(continents).length===0&&codes.some(k=>/^[A-Z]{3}$|洲$/.test(k)))return {error:'正在讀取洲別，請稍後再試。'}
+ const groups=new Set(Object.values(continents||{}).filter(Boolean))
+ if(new Set(codes).size!==codes.length)return {error:'地區重複，請先選定單一年份，每區只留一筆。'}
+ if(codes.every(k=>groups.has(k))&&['auto','continent'].includes(choice))
+  return {scale:'world',label:'各洲比較',byRegion:true}
+ if(codes.every(k=>/^[A-Z]{3}$/.test(k)&&Object.hasOwn(continents,k))){
+  const set=new Set(codes.map(k=>continents[k]))
+  const group=set.size===1&&choice!=='world'?continents[codes[0]]:''
+  if(choice==='continent'&&!group)return {error:'請使用同一洲的國家代碼，或直接提供各洲的百分比。'}
+  if(['auto','world','continent'].includes(choice))return {scale:'world',group,label:group?group+'各國':'全球各國'}
+ }
+ for(const [scale,label,re] of [['county','臺灣縣市',/^.{2}[縣市]$/],['town','臺灣鄉鎮市區',/^.{2}[縣市].+[鄉鎮市區]$/]]){
+  if((choice==='auto'||choice===scale)&&codes.every(k=>re.test(k))){
+   const county=scale==='town'&&choice==='auto'&&codes.every(k=>k.startsWith(codes[0].slice(0,3)))?codes[0].slice(0,3):''
+   return {scale,county,label:county?county+'鄉鎮市區':label}
+  }
+ }
+ return {error:'無法配對。請勿混用尺度。請用 ISO 三碼、洲名或含縣市的完整地名。'}
+}
+function previewScale(){
+ const select=$('fields').querySelector('select')
+ if(!table||!select||$('type').value!=='map')return
+ const plan=mapPlan(table.slice(1).map(a=>a[select.value]))
+ $('detected').textContent=plan.error||'將繪製「'+plan.label+'」，製圖時逐筆核對界線。'
+}
 function fields(){
  clear();$('fields').replaceChildren()
  if(!table)return
  const type=$('type').value,h=table[0],used=new Set()
- $('level').hidden=type!=='map'
+ $('level').hidden=$('mapHelp').hidden=type!=='map'
  const labels=type==='map'?['地區或代碼','比例（0 至 100）']:type==='pyramid'?['年齡組（由小到大）','男（人）','女（人）']:['橫軸或名稱','數值或縱軸']
- const hints=type==='pyramid'?[/年齡|age/i,/男|^male/i,/女|female/i]:[/年|日期|地區|地名|名稱|時間|year|name/i,/數值|人數|氣溫|人口|value/i]
+ const hints=type==='map'?[/ISO|代碼|國家|縣市|鄉鎮|地區|行政區|大洲|洲名/i,/比例|占比|率|%|％/]:type==='pyramid'?[/年齡|age/i,/男|^male/i,/女|female/i]:[/年|日期|地區|地名|名稱|時間|year|name/i,/數值|人數|氣溫|人口|value/i]
  labels.forEach((v,j)=>{
  const l=document.createElement('label'),s=document.createElement('select');l.textContent=v
  h.forEach((name,i)=>s.add(new Option(name,i)))
  let best=h.findIndex((a,i)=>!used.has(i)&&hints[j].test(a))
  if(best<0)best=h.findIndex((a,i)=>!used.has(i))
  if(best>=0){used.add(best);s.value=best}
- l.append(s);$('fields').append(l);s.onchange=()=>{clear();status('已調整欄位，請重新製圖。')}
+ l.append(s);$('fields').append(l);s.onchange=()=>{clear();previewScale();status('已調整欄位，請重新製圖。')}
  })
- $('explain').textContent=type==='map'?'只接受百分比。世界請用 ISO 三碼，例如 JPN。臺灣請填臺中市或臺中市東勢區等全名。未提供的地區會留灰。':type==='pyramid'?'年齡組由小到大排列，男女均為非負整數，最多 26 組。':'欄名須包含單位，請確認系統選擇。折線圖橫軸需為遞增數值。'
+ previewScale()
+ $('explain').textContent=type==='map'?'百分比請填 20 表示 20%，不加 %。國家用 ISO 三碼（如 JPN），同洲自動放大，跨洲顯示全球。洲別請填亞洲、歐洲等，直接使用所填比例。臺灣請填臺中市或臺中市東勢區等全名。未提供的地區會留灰。':type==='pyramid'?'年齡組由小到大排列，男女均為非負整數，最多 26 組。':'欄名須包含單位，請確認系統選擇。折線圖橫軸需為遞增數值。'
  status('讀到 '+(table.length-1)+' 筆。日期及百分比以原始儲存值為準，請先核對預覽、單位與時間。')
  showRows(table.slice(0,6));$('values').querySelector('summary').textContent='資料預覽（前五筆）';$('values').querySelector('details').open=true
 }
@@ -215,7 +274,7 @@ async function read(file,demo=false){
  const h=rows[0].map(x=>x.trim())
  if(rows.length<3||rows.length>501||h.length<2||h.length>30||new Set(h).size!==h.length||h.some(x=>!x)||rows.some(a=>a.length!==h.length))throw Error()
  table=rows;table[0]=h
- if(!demo)$('type').value=h.some(x=>/男/.test(x))&&h.some(x=>/女/.test(x))?'pyramid':/年|year/i.test(h[0])?'line':'bar'
+ if(!demo)$('type').value=($('type').value==='map'||(h.some(x=>/比例|占比|%|％/.test(x))&&h.some(x=>/ISO|縣市|鄉鎮|行政區|大洲/i.test(x))))?'map':h.some(x=>/男/.test(x))&&h.some(x=>/女/.test(x))?'pyramid':/年|year/i.test(h[0])?'line':'bar'
  fields()
  }catch(e){if(token===serial)status('無法讀取。請用 UTF-8 CSV 或無公式的 .xlsx，至少兩筆、欄名不重複，勿合併儲存格。',true)}
 }
@@ -226,14 +285,23 @@ async function start(){
  $('title').textContent='用自己的資料畫圖';
  $('share').hidden=$('details').hidden=true;$('local').hidden=false
  $('process').textContent='Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
- for(const type of Object.keys(examples))$('type').add(new Option(charts[type],type))
- $('type').value='line';$('rows').value=examples.line
- $('scale').onchange=()=>{clear();status('範圍已變更，請檢查地區欄位。')}
+ for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分級設色）':charts[type],type))
+ const initial=location.hash==='#map'?'map':'line'
+ $('type').value=initial;$('rows').value=examples[initial]
+ request('geo/continents.json').then(data=>{continents=data;previewScale()}).catch(()=>{continents=null;previewScale()})
+ $('sampleScale').onchange=()=>{
+  const key=$('sampleScale').value
+  $('sampleScale').value=''
+  if(!key)return
+  if(($('file').files.length||![...Object.values(demos),...Object.values(examples)].includes($('rows').value))&&!confirm('要用範例取代目前的資料嗎？'))return
+  $('file').value='';$('scale').value='auto';$('rows').value=demos[key];read(null,true)
+ }
+ $('scale').onchange=()=>{clear();previewScale();status('範圍已變更，請檢查地區欄位。')}
  $('file').onchange=()=>{if($('file').files.length){$('rows').value='';read($('file').files[0])}}
- $('rows').oninput=()=>{clear();table=null;$('file').value='';$('fields').replaceChildren();$('author').value='';status('請按辨識欄位。')}
+ $('rows').oninput=()=>{clear();table=null;$('detected').textContent='';$('file').value='';$('fields').replaceChildren();$('author').value='';status('請按辨識欄位。')}
  $('read').onclick=()=>read(null)
  $('author').oninput=()=>{clear();status('請重新製圖。')}
- $('type').onchange=()=>{if(Object.values(examples).includes($('rows').value)&&$('author').value==='教學虛構示例'){$('rows').value=examples[$('type').value];read(null,true)}else fields()}
+ $('type').onchange=()=>{if([...Object.values(examples),...Object.values(demos)].includes($('rows').value)&&$('author').value==='教學虛構示例'){$('rows').value=examples[$('type').value];read(null,true)}else fields()}
  $('paste').open=true
  return read(null,true)
  }

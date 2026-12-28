@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>統計地圖｜GeoTeachAI</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="home.css">
+<style>
+main{max-width:1100px;padding-bottom:4rem}select{width:100%;min-width:0}label{min-width:0}
+.filters{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#preview{width:100%;height:auto;background:white}
+#legend{color:#355842}#result{overflow:auto}
+#result.large img{min-width:950px}
+@media(max-width:670px){.filters{grid-template-columns:minmax(0,1fr)}}
+</style></head>
+<body><header><nav><a href="./"><strong>GeoTeachAI</strong></a><a href="charts.html">全部圖表</a><a href="./?custom=1#map">用自己的 Excel 或 CSV</a></nav></header>
+<main><h1>統計地圖</h1>
+<p>選擇圖種，再選資料。地圖會依資料範圍配對界線，也可以切換到單一大洲或縣市。</p>
+<div class="panel">
+<div class="filters">
+<label>1　想看什麼？<select id="kind" disabled>
+<option value="shade">分層設色圖 · 比較比例或強度</option>
+<option value="symbol">分級符號圖 · 比較總量大小</option>
+<option value="dot">點子圖 · 看數量分布</option>
+<option value="contour">等值線圖 · 看高程與海深</option>
+</select></label>
+<label>2　資料與年份<select id="dataset" disabled></select></label>
+<label>3　地圖範圍<select id="area" disabled></select></label>
+<label>4　統計指標<select id="metric" disabled></select></label>
+</div><p id="legend"></p>
+<div class="actions"><button id="draw" disabled>用 Python 製圖</button><button class="alt" id="copy" disabled>複製製圖連結</button><a id="source">查資料來源</a></div>
+</div>
+<p role="status" id="status">準備資料中…</p>
+<section id="done" hidden><div class="actions"><a class="btn" id="download" download>下載 SVG 地圖</a><button class="alt" id="zoom">放大地圖</button></div>
+<div id="result"><img id="preview" alt=""></div>
+<details><summary>處理過程與數值</summary><p id="credit"></p><p id="note"></p><div class="table"><table id="values"></table></div></details></section>
+<p><a href="api/stat-maps.json">AI 製圖目錄</a>　<a href="stat_plot.py">查看 Python 程式</a></p></main>
+<script type="module" src="stats.js"></script></body></html>

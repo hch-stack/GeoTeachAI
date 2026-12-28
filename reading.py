@@ -123,14 +123,14 @@ def publish(cards,groups,rows,paths):
     guide=('跨主題請分別開啟所需連結。先看合併表，未涵蓋時開啟主題，再點卡號讀完整資料。'
            '逐表列出讀到的數值、單位、年月與來源。尚未開啟的連結不能當作查證。'
            '讀不到時說明缺哪一表，提供已選好資料的連結。')
-    index=dict(entry=BASE+'read.html',instructions=guide,checks=RULES,packs=packs,topics=topics,
+    index=dict(stat_maps=BASE+'api/stat-maps.json',entry=BASE+'read.html',instructions=guide,checks=RULES,packs=packs,topics=topics,
                files=BASE+'investigate/index.json',cards=BASE+'api/cards.json',
                handoff=dict(example=fallback,allowed='1–8 unique card IDs or stations, crops, co2, checks'))
     (DIR/'index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n')
     def links(group):
         return '<div class="routes">'+''.join('<a href="'+item['url']+'"><strong>'+escape(item['title'])+
               '</strong><span>'+escape(item['scope'])+'</span></a>' for item in group)+'</div>'
-    first=('<p>'+guide+'</p><h2>一次取得多份資料</h2>'+links(packs)+
+    first=('<p>'+link(BASE+'api/stat-maps.json','統計地圖目錄')+' · 按卡號讀 links，核對年份與範圍後提供 url。'+link(BASE+'stats.html','瀏覽器直接畫圖')+'</p><p>'+guide+'</p><h2>一次取得多份資料</h2>'+links(packs)+
            '<h2>依主題進入資料卡</h2>'+links(topics)+
            '<h2>如何取用</h2><p>'+RULES+'</p><p>若無法連續開網頁，可把 1 至 8 個已查到的卡號用半形逗號隔開，置於 cards= 和 #multi 之間。'
            '也可用 stations、crops、co2、checks。例子為 '+link(fallback,fallback)+' 。</p>'+

@@ -211,6 +211,9 @@ extra['independent_observations']=site+'review/independent.json'
 import light
 topic_buttons='<p><a href="spatial/explore.html">自選全球範圍與圖層</a>　<a href="spatial/nature.html">比較地形、河川、氣候與土壤</a>　<a href="spatial/lab.html">用 Python 畫地震與火山地圖</a>　<a href="spatial/index.html">組合地形、氣候、河川與地震</a>　<a href="review/catalog.csv">查核清單</a></p><p><a href="inquiry/index.html">從地理問題找資料與查證方法</a></p>'+short_topics+'<details><summary>原有主題長清單</summary>'+light.publish(D,groups,site,dump)+'</details>'
 extra["light"]=site+"lite/index.json"
+import stat_catalog
+stat_links=stat_catalog.publish(R,site,dump)
+extra['stat_maps']=site+'api/stat-maps.json'
 extra["reading"]=site+"read.html"
 extra["reading_index"]=site+"read/index.json"
 extra["ready_text"]=site+"ready.txt"
@@ -283,7 +286,7 @@ for slug,label in groups.items():
  body+='</details>'
 page('external.html','外部地理資料來源',body)
 page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p><a href="external.html">依主題找外部來源</a>　<a href="agriculture.html">臺灣農業資料</a>　共有 {len(D):,} 張資料卡。來源連結可能是解說、查詢平台或下載頁。</p>'+filters+listing(D))
-page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。或直接選擇<a href="stats.html">統計地圖</a>。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)
 for k,i in D.items():
@@ -356,6 +359,7 @@ for k,i in D.items():
  if layers:
   msg.append('可搭配圖層 '+'、'.join(layers)+' '+site+'spatial/README.txt')
   body+='<p><a href="../spatial/index.html">空間分析 · '+esc('、'.join(layers))+'</a></p>'
+ if k in stat_links:body+='<p><a class="btn" href="'+stat_links[k]+'">開啟統計地圖</a></p>'
  P('cards/'+k+'.txt').write_text('\n'.join(msg)+'\n')
  body+='<section class="panel"><h2>來源與使用方式</h2><p>'+esc(i.get('limit','請開啟原站確認資料定義及可否下載或轉載。'))+'</p><ol>'+''.join('<li>'+link(u,u)+'</li>' for u in i['links'])+'</ol>'
  if k in S:body+='<p>'+esc(i['terms'])+'</p><small>'+esc(rows_credit:=list(csv.reader(open('samples/'+k+'.csv',encoding='utf-8-sig')))[1][-1])+'</small>'
@@ -416,7 +420,7 @@ body+='</ul><h2>第二層 · 查原始來源與限制</h2><p>卡片內 access �
 for k in ['C02','C08','C49','R3901','N36C','N36D','N36F','M-08']:
  d=D[k];body+='<p>'+link(d['url'],k+' '+d['title'])+'<br>'+link(d['links'][0],d['links'][0])+'</p>'
  msg.append(k+' '+d['title']+' '+d['links'][0]+' '+d['url'])
-body+='<h2>第三層 · 選製圖連結</h2><p>'+link('api/charts.json','全部 '+str(len(R))+' 組選項與完整網址')+'　'+link('routes.json','常用預設')+'</p><p>確認卡號、年份、尺度、指標、圖種與分級法。沒有完全相符的組合請追問。程式在教師開啟連結後於瀏覽器執行。</p>'
+body+='<h2>第三層 · 選製圖連結</h2><p><a href="api/stat-maps.json">四種統計地圖與各洲製圖網址</a></p><p>'+link('api/charts.json','全部 '+str(len(R))+' 組選項與完整網址')+'　'+link('routes.json','常用預設')+'</p><p>確認卡號、年份、尺度、指標、圖種與分級法。沒有完全相符的組合請追問。程式在教師開啟連結後於瀏覽器執行。</p>'
 for k in ['C02','C08','C49','R3901','CL01','EQ01']:
  for r in [r for r in R if r['params']['id']==k][:5]:
   body+='<p>'+esc(k+' '+r['title'])+'<br>'+link(r['url'],r['url'])+'</p>';msg.append(r['title']+' '+r['url'])
@@ -425,6 +429,7 @@ body+='<p>'+link('quick.html','單頁摘要 · AI 無法逐層讀取時使用')+
 body+='<h2>第四層 · 空間資料與查證</h2><p>'+link('atlas.html','世界界線及地圖服務')+'　'+link('compare.html','跨年與跨來源比較')+'</p><p>'+link('api/options.json','可調年份規則')+'　'+link('api/regions.json','向量界線')+'　'+link('api/wmts.json','圖磚服務')+'　'+link('api/verified.json','原站查核網址')+'</p>'
 msg.extend([site+'compare.html',site+'atlas.html',site+'api/options.json'])
 page('ai.html','AI 與程式入口',body+'</div>')
+msg.insert(1,'統計地圖：依卡號開啟 links，核對範圍與單位後直接提供 url '+site+'api/stat-maps.json')
 msg.insert(1,'跨主題先讀合併表，再循主題連結讀卡號和原值 '+site+'read.html')
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
