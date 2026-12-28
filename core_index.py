@@ -20,6 +20,7 @@ def publish():
         guide['topics'].append(dict(label=groups[group],count=idx['counts'][group],url=base+'core/'+group+'.json'))
     save('core/guide.json',guide)
     publish_resources()
+    publish_tables()
 def publish_resources():
     from html import escape
     from pathlib import Path
@@ -38,5 +39,36 @@ def publish_resources():
           '<p>選一個主題，先看適用範圍和授權，再前往來源網站。部分服務提供大型檔案。</p>'
           '<a href="library/resources/index.json">給 AI 的來源清單</a>')
     Path('resources.html').write_text(head+''.join('<h2>'+escape(g)+'</h2>'+''.join(items) for g,items in sections.items())+'</main></html>',encoding='utf-8')
+
+def publish_tables():
+    """Keep numbers reachable even when a reader cannot run the application JS."""
+    from html import escape
+    from pathlib import Path
+    from fractions import Fraction
+    sections=['<details><summary>直接讀取氣候月表與鄉鎮高齡占比摘要</summary>',
+              '<h2>臺灣各年底高齡占比最高的鄉鎮市區</h2>',
+              '<p>內政部戶政司（政府資料開放授權條款第 1 版）。按各年 368 區 65 歲以上人口除以年底戶籍人口排序，不先取整。點選年度下載全表。</p>']
+    for c in read('library/data/ages/index.json'):
+        rows=read('library/data/'+c['json'])
+        ratio=lambda r:Fraction(r['age65'],r['population'])
+        highest=max(map(ratio,rows))
+        for r in rows:
+            if ratio(r)==highest:
+                sections.append(f"""<p><a href="library/data/{c['csv']}">{c['period']}</a> {escape(r['name'])} {r['age65']} 人／{r['population']} 人，{r['senior_pct']}% · <a href="{c['source']}">來源</a> · <a href="?id={c['id']}&amp;plot=senior_pct">高齡占比地圖</a></p>""")
+    sections.extend(['<h2>1991–2020 測站氣候月表</h2>',
+                     '<p>NOAA NCEI GHCN-Daily v3，Menne et al. (2012)。每月須有至少 27 個日資料完整的年份。雨日指每日降水至少 1 mm，含雪水當量。單站統計，非官方常年值。</p>'])
+    for c in read('library/spatial/weather/index.json'):
+        d=read('library/spatial/'+c['json'])
+        sections.append(f"""<h3>{escape(c['title'].split('｜')[0])} · {c['id']}</h3>
+<p><a href="?id={c['id']}&amp;plot=climate">氣候圖</a> · <a href="?id={c['id']}&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/{c['json']}">有效年份與數值</a> · <a href="{c['source']}">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>""")
+        for row in d['rows']:
+            sections.append('<tr>'+''.join(f'<td>{num}</td>' for num in row)+'</tr>')
+        sections.append('</table></div>')
+    sections.append('</details>')
+    p=Path('core.html')
+    left,rest=p.read_text().split('<!-- observations -->')
+    _,right=rest.split('<!-- /observations -->')
+    p.write_text(left+'<!-- observations -->\n'+'\n'.join(sections)+'\n<!-- /observations -->'+right)
 
 if __name__=='__main__':publish()

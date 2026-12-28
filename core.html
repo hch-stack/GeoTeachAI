@@ -17,6 +17,294 @@ main{max-width:1080px;padding-bottom:80px}nav{gap:12px}nav strong{color:#174935}
 <h1>核心資料庫</h1><p>從地形剖面、氣溫、人口與世界指標開始。選一張卡，看原始出處、下載試算表或在瀏覽器畫圖。</p>
 <div class="filters"><label>找哪種資料<select id="group"><option value="">全部主題</option></select></label><label>地區或類別<select id="theme"></select></label><label>搜尋<input id="query" type="search" placeholder="例：中央山脈、印度、東京、森林"></label></div>
 <p>試看看　<a href="?id=WX-ASN00014015&plot=climate">達爾文氣候圖</a>　<a href="?id=AGE2025&plot=senior_pct">鄉鎮高齡化</a>　<a href="?id=TWA2025&plot=net_moves">淨遷移</a>　<a href="?id=TB-JA000047662&plot=compare">東京兩期氣溫</a>　<a href="?id=ZONE-AFE">東部與南部非洲</a>　<a href="resources.html">更多原始資料來源</a></p>
+<!-- observations -->
+<details><summary>直接讀取氣候月表與鄉鎮高齡占比摘要</summary>
+<h2>臺灣各年底高齡占比最高的鄉鎮市區</h2>
+<p>內政部戶政司（政府資料開放授權條款第 1 版）。按各年 368 區 65 歲以上人口除以年底戶籍人口排序，不先取整。點選年度下載全表。</p>
+<p><a href="library/data/ages/AGE2018.csv">2018</a> 新北市平溪區 1349 人／4666 人，28.91% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2018&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2019.csv">2019</a> 新北市平溪區 1355 人／4546 人，29.81% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2019&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2020.csv">2020</a> 新北市平溪區 1362 人／4424 人，30.79% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2020&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2021.csv">2021</a> 新北市平溪區 1372 人／4333 人，31.66% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2021&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2022.csv">2022</a> 新北市平溪區 1376 人／4268 人，32.24% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2022&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2023.csv">2023</a> 新北市平溪區 1359 人／4134 人，32.87% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2023&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2024.csv">2024</a> 新北市平溪區 1386 人／4049 人，34.23% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2024&amp;plot=senior_pct">高齡占比地圖</a></p>
+<p><a href="library/data/ages/AGE2025.csv">2025</a> 新北市平溪區 1413 人／3900 人，36.23% · <a href="https://data.gov.tw/dataset/77132">來源</a> · <a href="?id=AGE2025&amp;plot=senior_pct">高齡占比地圖</a></p>
+<h2>1991–2020 測站氣候月表</h2>
+<p>NOAA NCEI GHCN-Daily v3，Menne et al. (2012)。每月須有至少 27 個日資料完整的年份。雨日指每日降水至少 1 mm，含雪水當量。單站統計，非官方常年值。</p>
+<h3>伯斯 PERTH AIRPORT · WX-ASN00009021</h3>
+<p><a href="?id=WX-ASN00009021&amp;plot=climate">氣候圖</a> · <a href="?id=WX-ASN00009021&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-ASN00009021.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00009021.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>15.79</td><td>1.4</td><td>32.33</td><td>17.61</td><td>30</td></tr>
+<tr><td>2</td><td>16.64</td><td>1.23</td><td>32.34</td><td>17.85</td><td>30</td></tr>
+<tr><td>3</td><td>17.94</td><td>2.5</td><td>30.1</td><td>16.3</td><td>30</td></tr>
+<tr><td>4</td><td>30.71</td><td>4.23</td><td>26.38</td><td>13.47</td><td>30</td></tr>
+<tr><td>5</td><td>81.44</td><td>8.63</td><td>22.43</td><td>10.61</td><td>30</td></tr>
+<tr><td>6</td><td>123.89</td><td>11.97</td><td>19.5</td><td>9.05</td><td>30</td></tr>
+<tr><td>7</td><td>137.65</td><td>14.03</td><td>18.5</td><td>8.19</td><td>30</td></tr>
+<tr><td>8</td><td>120.87</td><td>12.62</td><td>19.11</td><td>8.27</td><td>29</td></tr>
+<tr><td>9</td><td>78.93</td><td>10.8</td><td>20.55</td><td>9.11</td><td>30</td></tr>
+<tr><td>10</td><td>33.59</td><td>5.43</td><td>23.67</td><td>10.78</td><td>30</td></tr>
+<tr><td>11</td><td>28.68</td><td>3.93</td><td>27.05</td><td>13.41</td><td>30</td></tr>
+<tr><td>12</td><td>9.57</td><td>1.87</td><td>30.18</td><td>15.65</td><td>30</td></tr>
+</table></div>
+<h3>達爾文 DARWIN AIRPORT · WX-ASN00014015</h3>
+<p><a href="?id=WX-ASN00014015&amp;plot=climate">氣候圖</a> · <a href="?id=WX-ASN00014015&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-ASN00014015.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00014015.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>470.73</td><td>19.57</td><td>31.95</td><td>25.05</td><td>30</td></tr>
+<tr><td>2</td><td>412.35</td><td>18.23</td><td>31.71</td><td>25.05</td><td>30</td></tr>
+<tr><td>3</td><td>313.67</td><td>16.83</td><td>32.26</td><td>24.85</td><td>30</td></tr>
+<tr><td>4</td><td>98.26</td><td>7.36</td><td>33.05</td><td>24.18</td><td>28</td></tr>
+<tr><td>5</td><td>20.76</td><td>1.73</td><td>32.29</td><td>22.28</td><td>30</td></tr>
+<tr><td>6</td><td>2.37</td><td>0.22</td><td>31.16</td><td>20.04</td><td>27</td></tr>
+<tr><td>7</td><td>0.97</td><td>0.07</td><td>31.14</td><td>19.26</td><td>29</td></tr>
+<tr><td>8</td><td>0.81</td><td>0.23</td><td>31.85</td><td>19.84</td><td>30</td></tr>
+<tr><td>9</td><td>14.73</td><td>1.59</td><td>33.05</td><td>22.87</td><td>29</td></tr>
+<tr><td>10</td><td>70.19</td><td>5.57</td><td>33.79</td><td>24.77</td><td>28</td></tr>
+<tr><td>11</td><td>141.54</td><td>10.07</td><td>33.76</td><td>25.38</td><td>29</td></tr>
+<tr><td>12</td><td>271.39</td><td>14.9</td><td>32.98</td><td>25.49</td><td>29</td></tr>
+</table></div>
+<h3>阿德雷德 ADELAIDE AIRPORT · WX-ASN00023034</h3>
+<p><a href="?id=WX-ASN00023034&amp;plot=climate">氣候圖</a> · <a href="?id=WX-ASN00023034&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-ASN00023034.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00023034.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>18.29</td><td>3.07</td><td>28.63</td><td>16.85</td><td>30</td></tr>
+<tr><td>2</td><td>18.53</td><td>2.4</td><td>28.35</td><td>16.8</td><td>30</td></tr>
+<tr><td>3</td><td>20.42</td><td>3.4</td><td>25.61</td><td>14.8</td><td>30</td></tr>
+<tr><td>4</td><td>31.1</td><td>4.97</td><td>22.45</td><td>12.13</td><td>30</td></tr>
+<tr><td>5</td><td>46.76</td><td>8.0</td><td>18.74</td><td>9.92</td><td>30</td></tr>
+<tr><td>6</td><td>59.7</td><td>10.13</td><td>15.95</td><td>7.97</td><td>30</td></tr>
+<tr><td>7</td><td>52.12</td><td>10.03</td><td>15.21</td><td>7.39</td><td>30</td></tr>
+<tr><td>8</td><td>51.31</td><td>10.55</td><td>16.14</td><td>7.79</td><td>29</td></tr>
+<tr><td>9</td><td>47.4</td><td>8.03</td><td>18.71</td><td>9.39</td><td>30</td></tr>
+<tr><td>10</td><td>32.13</td><td>5.45</td><td>21.72</td><td>11.14</td><td>29</td></tr>
+<tr><td>11</td><td>24.43</td><td>4.43</td><td>24.54</td><td>13.56</td><td>30</td></tr>
+<tr><td>12</td><td>24.61</td><td>3.73</td><td>26.35</td><td>15.19</td><td>30</td></tr>
+</table></div>
+<h3>雪梨 SYDNEY AIRPORT AMO · WX-ASN00066037</h3>
+<p><a href="?id=WX-ASN00066037&amp;plot=climate">氣候圖</a> · <a href="?id=WX-ASN00066037&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-ASN00066037.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00066037.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>80.39</td><td>7.77</td><td>27.66</td><td>19.97</td><td>30</td></tr>
+<tr><td>2</td><td>120.93</td><td>8.79</td><td>27.08</td><td>19.96</td><td>29</td></tr>
+<tr><td>3</td><td>91.9</td><td>9.1</td><td>25.76</td><td>18.41</td><td>29</td></tr>
+<tr><td>4</td><td>96.04</td><td>8.03</td><td>23.37</td><td>15.16</td><td>30</td></tr>
+<tr><td>5</td><td>89.75</td><td>7.63</td><td>20.61</td><td>12.07</td><td>30</td></tr>
+<tr><td>6</td><td>123.19</td><td>8.93</td><td>18.14</td><td>9.76</td><td>30</td></tr>
+<tr><td>7</td><td>72.81</td><td>7.17</td><td>17.72</td><td>8.58</td><td>29</td></tr>
+<tr><td>8</td><td>64.49</td><td>5.36</td><td>19.19</td><td>9.35</td><td>28</td></tr>
+<tr><td>9</td><td>58.09</td><td>6.27</td><td>21.67</td><td>11.95</td><td>30</td></tr>
+<tr><td>10</td><td>55.83</td><td>7.5</td><td>23.58</td><td>14.41</td><td>30</td></tr>
+<tr><td>11</td><td>72.42</td><td>8.57</td><td>24.64</td><td>16.44</td><td>28</td></tr>
+<tr><td>12</td><td>67.89</td><td>7.96</td><td>26.28</td><td>18.38</td><td>28</td></tr>
+</table></div>
+<h3>墨爾本 MELBOURNE AIRPORT · WX-ASN00086282</h3>
+<p><a href="?id=WX-ASN00086282&amp;plot=climate">氣候圖</a> · <a href="?id=WX-ASN00086282&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-ASN00086282.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00086282.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>39.29</td><td>4.97</td><td>26.96</td><td>14.22</td><td>30</td></tr>
+<tr><td>2</td><td>41.41</td><td>4.4</td><td>26.72</td><td>14.36</td><td>30</td></tr>
+<tr><td>3</td><td>37.54</td><td>5.2</td><td>24.37</td><td>12.8</td><td>30</td></tr>
+<tr><td>4</td><td>42.53</td><td>6.38</td><td>20.5</td><td>10.1</td><td>29</td></tr>
+<tr><td>5</td><td>34.04</td><td>7.31</td><td>16.66</td><td>8.23</td><td>29</td></tr>
+<tr><td>6</td><td>42.02</td><td>8.14</td><td>14.01</td><td>6.44</td><td>29</td></tr>
+<tr><td>7</td><td>32.94</td><td>8.29</td><td>13.41</td><td>5.74</td><td>28</td></tr>
+<tr><td>8</td><td>39.16</td><td>8.83</td><td>14.72</td><td>6.0</td><td>29</td></tr>
+<tr><td>9</td><td>46.48</td><td>8.9</td><td>17.05</td><td>7.19</td><td>29</td></tr>
+<tr><td>10</td><td>49.27</td><td>8.52</td><td>19.96</td><td>8.68</td><td>29</td></tr>
+<tr><td>11</td><td>60.13</td><td>7.43</td><td>22.55</td><td>10.63</td><td>30</td></tr>
+<tr><td>12</td><td>52.47</td><td>5.9</td><td>24.79</td><td>12.28</td><td>30</td></tr>
+</table></div>
+<h3>荷巴特 HOBART AIRPORT · WX-ASN00094008</h3>
+<p><a href="?id=WX-ASN00094008&amp;plot=climate">氣候圖</a> · <a href="?id=WX-ASN00094008&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-ASN00094008.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00094008.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>40.48</td><td>5.0</td><td>23.1</td><td>12.61</td><td>30</td></tr>
+<tr><td>2</td><td>34.8</td><td>5.21</td><td>22.53</td><td>12.41</td><td>29</td></tr>
+<tr><td>3</td><td>34.07</td><td>6.23</td><td>21.07</td><td>11.03</td><td>30</td></tr>
+<tr><td>4</td><td>35.6</td><td>6.2</td><td>18.22</td><td>8.76</td><td>30</td></tr>
+<tr><td>5</td><td>30.09</td><td>6.4</td><td>15.62</td><td>6.92</td><td>30</td></tr>
+<tr><td>6</td><td>39.17</td><td>6.76</td><td>13.24</td><td>4.9</td><td>29</td></tr>
+<tr><td>7</td><td>33.92</td><td>7.52</td><td>12.94</td><td>4.44</td><td>29</td></tr>
+<tr><td>8</td><td>46.0</td><td>8.72</td><td>13.9</td><td>5.03</td><td>29</td></tr>
+<tr><td>9</td><td>39.61</td><td>7.93</td><td>15.75</td><td>6.4</td><td>30</td></tr>
+<tr><td>10</td><td>40.08</td><td>8.23</td><td>17.67</td><td>7.94</td><td>30</td></tr>
+<tr><td>11</td><td>41.99</td><td>7.53</td><td>19.45</td><td>9.65</td><td>30</td></tr>
+<tr><td>12</td><td>46.58</td><td>6.97</td><td>21.36</td><td>11.15</td><td>30</td></tr>
+</table></div>
+<h3>柏林 BERLIN-DAHLEM · WX-GM000003319</h3>
+<p><a href="?id=WX-GM000003319&amp;plot=climate">氣候圖</a> · <a href="?id=WX-GM000003319&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-GM000003319.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/GM000003319.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>46.95</td><td>10.53</td><td>3.42</td><td>-1.56</td><td>30</td></tr>
+<tr><td>2</td><td>35.67</td><td>8.17</td><td>5.07</td><td>-1.11</td><td>30</td></tr>
+<tr><td>3</td><td>40.8</td><td>9.3</td><td>9.1</td><td>1.04</td><td>30</td></tr>
+<tr><td>4</td><td>28.89</td><td>6.6</td><td>15.38</td><td>4.65</td><td>30</td></tr>
+<tr><td>5</td><td>53.8</td><td>8.73</td><td>19.7</td><td>8.59</td><td>30</td></tr>
+<tr><td>6</td><td>58.78</td><td>8.7</td><td>22.83</td><td>11.84</td><td>30</td></tr>
+<tr><td>7</td><td>77.0</td><td>9.7</td><td>24.8</td><td>14.11</td><td>30</td></tr>
+<tr><td>8</td><td>62.23</td><td>8.67</td><td>24.55</td><td>13.62</td><td>30</td></tr>
+<tr><td>9</td><td>45.82</td><td>7.5</td><td>19.68</td><td>9.91</td><td>30</td></tr>
+<tr><td>10</td><td>44.56</td><td>8.57</td><td>13.91</td><td>5.84</td><td>30</td></tr>
+<tr><td>11</td><td>42.2</td><td>9.27</td><td>7.8</td><td>2.34</td><td>30</td></tr>
+<tr><td>12</td><td>45.61</td><td>10.23</td><td>4.22</td><td>-0.37</td><td>30</td></tr>
+</table></div>
+<h3>特羅姆瑟 TROMSO · WX-NO000001026</h3>
+<p><a href="?id=WX-NO000001026&amp;plot=climate">氣候圖</a> · <a href="?id=WX-NO000001026&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-NO000001026.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/NO000001026.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>108.74</td><td>15.07</td><td>-0.96</td><td>-5.31</td><td>29</td></tr>
+<tr><td>2</td><td>94.35</td><td>12.63</td><td>-1.14</td><td>-5.65</td><td>30</td></tr>
+<tr><td>3</td><td>97.87</td><td>14.37</td><td>0.59</td><td>-4.38</td><td>30</td></tr>
+<tr><td>4</td><td>69.79</td><td>12.5</td><td>4.09</td><td>-1.64</td><td>30</td></tr>
+<tr><td>5</td><td>55.99</td><td>11.33</td><td>8.8</td><td>2.4</td><td>30</td></tr>
+<tr><td>6</td><td>57.31</td><td>10.67</td><td>13.01</td><td>6.21</td><td>30</td></tr>
+<tr><td>7</td><td>74.49</td><td>11.4</td><td>16.26</td><td>9.05</td><td>30</td></tr>
+<tr><td>8</td><td>89.12</td><td>12.93</td><td>14.95</td><td>8.34</td><td>30</td></tr>
+<tr><td>9</td><td>110.64</td><td>15.2</td><td>10.85</td><td>5.27</td><td>30</td></tr>
+<tr><td>10</td><td>128.6</td><td>16.27</td><td>5.2</td><td>0.94</td><td>30</td></tr>
+<tr><td>11</td><td>93.49</td><td>13.17</td><td>2.09</td><td>-1.87</td><td>29</td></tr>
+<tr><td>12</td><td>110.45</td><td>15.37</td><td>0.34</td><td>-3.87</td><td>30</td></tr>
+</table></div>
+<h3>卑爾根 BERGEN FLORIDA · WX-NO000050540</h3>
+<p><a href="?id=WX-NO000050540&amp;plot=climate">氣候圖</a> · <a href="?id=WX-NO000050540&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-NO000050540.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/NO000050540.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>252.05</td><td>18.87</td><td>4.72</td><td>0.56</td><td>30</td></tr>
+<tr><td>2</td><td>209.39</td><td>17.5</td><td>4.87</td><td>0.12</td><td>30</td></tr>
+<tr><td>3</td><td>202.09</td><td>17.53</td><td>6.91</td><td>1.27</td><td>30</td></tr>
+<tr><td>4</td><td>138.23</td><td>13.97</td><td>11.08</td><td>3.86</td><td>30</td></tr>
+<tr><td>5</td><td>109.08</td><td>12.93</td><td>14.96</td><td>6.93</td><td>30</td></tr>
+<tr><td>6</td><td>132.07</td><td>13.43</td><td>17.7</td><td>10.09</td><td>30</td></tr>
+<tr><td>7</td><td>158.33</td><td>15.23</td><td>19.64</td><td>12.43</td><td>30</td></tr>
+<tr><td>8</td><td>207.93</td><td>16.4</td><td>19.36</td><td>12.43</td><td>30</td></tr>
+<tr><td>9</td><td>251.13</td><td>16.9</td><td>16.13</td><td>9.91</td><td>30</td></tr>
+<tr><td>10</td><td>274.82</td><td>18.43</td><td>11.7</td><td>6.12</td><td>30</td></tr>
+<tr><td>11</td><td>272.27</td><td>18.3</td><td>7.65</td><td>3.1</td><td>30</td></tr>
+<tr><td>12</td><td>287.94</td><td>19.43</td><td>5.26</td><td>1.01</td><td>30</td></tr>
+</table></div>
+<h3>雅庫次克 JAKUTSK · WX-RSM00024959</h3>
+<p><a href="?id=WX-RSM00024959&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00024959&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-RSM00024959.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00024959.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>9.39</td><td>2.76</td><td>-34.15</td><td>-39.95</td><td>29</td></tr>
+<tr><td>2</td><td>8.33</td><td>2.66</td><td>-28.08</td><td>-37.35</td><td>29</td></tr>
+<tr><td>3</td><td>5.98</td><td>1.82</td><td>-11.9</td><td>-26.28</td><td>28</td></tr>
+<tr><td>4</td><td>7.74</td><td>2.41</td><td>2.67</td><td>-10.35</td><td>27</td></tr>
+<tr><td>5</td><td>20.06</td><td>4.75</td><td>13.7</td><td>1.41</td><td>28</td></tr>
+<tr><td>6</td><td>30.49</td><td>5.54</td><td>22.97</td><td>9.76</td><td>28</td></tr>
+<tr><td>7</td><td>41.16</td><td>6.61</td><td>25.78</td><td>13.08</td><td>28</td></tr>
+<tr><td>8</td><td>37.29</td><td>5.82</td><td>21.82</td><td>9.36</td><td>28</td></tr>
+<tr><td>9</td><td>30.45</td><td>6.0</td><td>11.67</td><td>1.23</td><td>28</td></tr>
+<tr><td>10</td><td>18.28</td><td>5.61</td><td>-3.03</td><td>-11.12</td><td>28</td></tr>
+<tr><td>11</td><td>16.63</td><td>4.82</td><td>-22.59</td><td>-29.94</td><td>28</td></tr>
+<tr><td>12</td><td>8.46</td><td>2.21</td><td>-34.23</td><td>-39.43</td><td>28</td></tr>
+</table></div>
+<h3>布拉戈維申斯克 BLAGOVESCENSK · WX-RSM00031510</h3>
+<p><a href="?id=WX-RSM00031510&amp;plot=climate">氣候圖</a> · <a href="?id=WX-RSM00031510&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-RSM00031510.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00031510.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>6.71</td><td>1.93</td><td>-15.23</td><td>-25.69</td><td>29</td></tr>
+<tr><td>2</td><td>6.98</td><td>1.86</td><td>-9.41</td><td>-21.89</td><td>29</td></tr>
+<tr><td>3</td><td>9.62</td><td>2.34</td><td>-0.32</td><td>-12.26</td><td>29</td></tr>
+<tr><td>4</td><td>24.57</td><td>4.1</td><td>11.21</td><td>-0.98</td><td>29</td></tr>
+<tr><td>5</td><td>53.46</td><td>7.62</td><td>19.85</td><td>6.92</td><td>29</td></tr>
+<tr><td>6</td><td>85.27</td><td>9.24</td><td>25.58</td><td>13.87</td><td>29</td></tr>
+<tr><td>7</td><td>139.77</td><td>10.79</td><td>27.7</td><td>17.49</td><td>28</td></tr>
+<tr><td>8</td><td>104.51</td><td>9.61</td><td>25.6</td><td>15.4</td><td>28</td></tr>
+<tr><td>9</td><td>67.11</td><td>7.25</td><td>19.35</td><td>7.83</td><td>28</td></tr>
+<tr><td>10</td><td>28.55</td><td>4.96</td><td>9.26</td><td>-1.17</td><td>28</td></tr>
+<tr><td>11</td><td>12.96</td><td>3.36</td><td>-4.64</td><td>-13.93</td><td>28</td></tr>
+<tr><td>12</td><td>11.61</td><td>3.46</td><td>-14.78</td><td>-24.02</td><td>28</td></tr>
+</table></div>
+<h3>邁阿密 MIAMI INTL AP · WX-USW00012839</h3>
+<p><a href="?id=WX-USW00012839&amp;plot=climate">氣候圖</a> · <a href="?id=WX-USW00012839&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-USW00012839.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00012839.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>46.57</td><td>5.27</td><td>24.74</td><td>16.17</td><td>30</td></tr>
+<tr><td>2</td><td>54.48</td><td>4.8</td><td>25.8</td><td>17.32</td><td>30</td></tr>
+<tr><td>3</td><td>62.5</td><td>4.5</td><td>27.12</td><td>18.69</td><td>30</td></tr>
+<tr><td>4</td><td>85.45</td><td>5.4</td><td>28.84</td><td>21.01</td><td>30</td></tr>
+<tr><td>5</td><td>160.57</td><td>8.5</td><td>30.55</td><td>23.07</td><td>30</td></tr>
+<tr><td>6</td><td>266.93</td><td>14.9</td><td>31.91</td><td>24.62</td><td>30</td></tr>
+<tr><td>7</td><td>187.03</td><td>13.97</td><td>32.66</td><td>25.31</td><td>30</td></tr>
+<tr><td>8</td><td>243.23</td><td>16.37</td><td>32.7</td><td>25.38</td><td>30</td></tr>
+<tr><td>9</td><td>259.64</td><td>15.37</td><td>31.79</td><td>24.95</td><td>30</td></tr>
+<tr><td>10</td><td>194.33</td><td>11.3</td><td>30.1</td><td>23.44</td><td>30</td></tr>
+<tr><td>11</td><td>89.58</td><td>6.33</td><td>27.51</td><td>20.2</td><td>30</td></tr>
+<tr><td>12</td><td>61.95</td><td>5.57</td><td>25.75</td><td>17.95</td><td>30</td></tr>
+</table></div>
+<h3>檀香山 HONOLULU INTL AP · WX-USW00022521</h3>
+<p><a href="?id=WX-USW00022521&amp;plot=climate">氣候圖</a> · <a href="?id=WX-USW00022521&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-USW00022521.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00022521.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>47.05</td><td>5.14</td><td>26.96</td><td>19.34</td><td>29</td></tr>
+<tr><td>2</td><td>49.38</td><td>4.9</td><td>26.96</td><td>19.51</td><td>30</td></tr>
+<tr><td>3</td><td>59.84</td><td>5.27</td><td>27.33</td><td>20.07</td><td>30</td></tr>
+<tr><td>4</td><td>19.48</td><td>3.57</td><td>28.41</td><td>21.14</td><td>30</td></tr>
+<tr><td>5</td><td>20.84</td><td>2.83</td><td>29.35</td><td>21.96</td><td>30</td></tr>
+<tr><td>6</td><td>12.99</td><td>2.03</td><td>30.49</td><td>23.2</td><td>29</td></tr>
+<tr><td>7</td><td>13.02</td><td>2.6</td><td>31.15</td><td>23.92</td><td>30</td></tr>
+<tr><td>8</td><td>21.35</td><td>2.4</td><td>31.55</td><td>24.21</td><td>30</td></tr>
+<tr><td>9</td><td>21.17</td><td>3.5</td><td>31.34</td><td>23.79</td><td>30</td></tr>
+<tr><td>10</td><td>37.2</td><td>4.07</td><td>30.49</td><td>23.25</td><td>29</td></tr>
+<tr><td>11</td><td>57.11</td><td>4.7</td><td>28.95</td><td>22.11</td><td>30</td></tr>
+<tr><td>12</td><td>54.87</td><td>4.93</td><td>27.66</td><td>20.68</td><td>30</td></tr>
+</table></div>
+<h3>洛杉磯 LOS ANGELES INTL AP · WX-USW00023174</h3>
+<p><a href="?id=WX-USW00023174&amp;plot=climate">氣候圖</a> · <a href="?id=WX-USW00023174&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-USW00023174.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00023174.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>72.63</td><td>5.07</td><td>19.06</td><td>9.69</td><td>30</td></tr>
+<tr><td>2</td><td>75.99</td><td>5.47</td><td>18.66</td><td>10.11</td><td>30</td></tr>
+<tr><td>3</td><td>43.97</td><td>4.03</td><td>18.93</td><td>11.23</td><td>30</td></tr>
+<tr><td>4</td><td>15.33</td><td>1.97</td><td>20.03</td><td>12.32</td><td>30</td></tr>
+<tr><td>5</td><td>7.43</td><td>1.28</td><td>20.9</td><td>14.26</td><td>29</td></tr>
+<tr><td>6</td><td>2.05</td><td>0.36</td><td>22.14</td><td>16.01</td><td>28</td></tr>
+<tr><td>7</td><td>1.06</td><td>0.27</td><td>23.91</td><td>17.79</td><td>30</td></tr>
+<tr><td>8</td><td>0.06</td><td>0.0</td><td>24.67</td><td>18.18</td><td>30</td></tr>
+<tr><td>9</td><td>2.68</td><td>0.27</td><td>24.61</td><td>17.63</td><td>30</td></tr>
+<tr><td>10</td><td>12.32</td><td>1.5</td><td>23.56</td><td>15.46</td><td>30</td></tr>
+<tr><td>11</td><td>20.86</td><td>2.3</td><td>21.52</td><td>12.03</td><td>30</td></tr>
+<tr><td>12</td><td>56.76</td><td>4.5</td><td>18.9</td><td>9.49</td><td>30</td></tr>
+</table></div>
+<h3>西雅圖 SEATTLE TACOMA AP · WX-USW00024233</h3>
+<p><a href="?id=WX-USW00024233&amp;plot=climate">氣候圖</a> · <a href="?id=WX-USW00024233&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-USW00024233.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00024233.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>146.73</td><td>16.2</td><td>8.38</td><td>2.88</td><td>30</td></tr>
+<tr><td>2</td><td>95.59</td><td>12.93</td><td>9.64</td><td>2.88</td><td>30</td></tr>
+<tr><td>3</td><td>105.8</td><td>14.23</td><td>11.84</td><td>4.15</td><td>30</td></tr>
+<tr><td>4</td><td>80.88</td><td>12.0</td><td>14.63</td><td>6.01</td><td>30</td></tr>
+<tr><td>5</td><td>47.72</td><td>8.37</td><td>18.55</td><td>9.0</td><td>30</td></tr>
+<tr><td>6</td><td>36.87</td><td>6.38</td><td>21.26</td><td>11.44</td><td>29</td></tr>
+<tr><td>7</td><td>15.12</td><td>2.63</td><td>24.76</td><td>13.58</td><td>30</td></tr>
+<tr><td>8</td><td>24.73</td><td>3.37</td><td>24.85</td><td>13.76</td><td>30</td></tr>
+<tr><td>9</td><td>41.17</td><td>6.07</td><td>21.57</td><td>11.78</td><td>29</td></tr>
+<tr><td>10</td><td>99.43</td><td>11.1</td><td>15.33</td><td>8.05</td><td>30</td></tr>
+<tr><td>11</td><td>160.35</td><td>16.07</td><td>10.65</td><td>4.65</td><td>30</td></tr>
+<tr><td>12</td><td>145.19</td><td>15.7</td><td>7.84</td><td>2.55</td><td>30</td></tr>
+</table></div>
+<h3>費爾班克斯 FAIRBANKS INTL AP · WX-USW00026411</h3>
+<p><a href="?id=WX-USW00026411&amp;plot=climate">氣候圖</a> · <a href="?id=WX-USW00026411&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-USW00026411.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00026411.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>15.42</td><td>4.33</td><td>-17.55</td><td>-27.32</td><td>30</td></tr>
+<tr><td>2</td><td>13.17</td><td>3.63</td><td>-11.39</td><td>-23.96</td><td>30</td></tr>
+<tr><td>3</td><td>10.07</td><td>2.73</td><td>-4.05</td><td>-19.62</td><td>30</td></tr>
+<tr><td>4</td><td>8.74</td><td>2.5</td><td>7.49</td><td>-5.69</td><td>30</td></tr>
+<tr><td>5</td><td>13.78</td><td>3.47</td><td>16.62</td><td>3.69</td><td>30</td></tr>
+<tr><td>6</td><td>37.51</td><td>7.33</td><td>22.02</td><td>10.15</td><td>30</td></tr>
+<tr><td>7</td><td>57.46</td><td>8.6</td><td>22.53</td><td>11.71</td><td>30</td></tr>
+<tr><td>8</td><td>53.44</td><td>9.33</td><td>19.0</td><td>8.68</td><td>30</td></tr>
+<tr><td>9</td><td>34.35</td><td>6.47</td><td>12.89</td><td>2.33</td><td>30</td></tr>
+<tr><td>10</td><td>19.34</td><td>5.7</td><td>1.07</td><td>-7.56</td><td>30</td></tr>
+<tr><td>11</td><td>18.75</td><td>5.1</td><td>-11.01</td><td>-20.03</td><td>30</td></tr>
+<tr><td>12</td><td>14.43</td><td>4.7</td><td>-15.48</td><td>-24.97</td><td>30</td></tr>
+</table></div>
+<h3>芝加哥 CHICAGO OHARE INTL AP · WX-USW00094846</h3>
+<p><a href="?id=WX-USW00094846&amp;plot=climate">氣候圖</a> · <a href="?id=WX-USW00094846&amp;plot=wet_days">雨日圖</a> · <a href="library/spatial/weather/WX-USW00094846.json">有效年份與數值</a> · <a href="https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094846.dly">原始日資料</a></p>
+<div style="overflow:auto"><table><tr><th>月份</th><th>平均月降水量 mm</th><th>平均雨日</th><th>日最高均溫 °C</th><th>日最低均溫 °C</th><th>有效年數</th></tr>
+<tr><td>1</td><td>50.47</td><td>7.5</td><td>-0.41</td><td>-8.19</td><td>30</td></tr>
+<tr><td>2</td><td>50.02</td><td>6.4</td><td>1.92</td><td>-6.53</td><td>30</td></tr>
+<tr><td>3</td><td>62.31</td><td>8.07</td><td>8.16</td><td>-1.38</td><td>30</td></tr>
+<tr><td>4</td><td>95.31</td><td>9.43</td><td>14.86</td><td>3.84</td><td>30</td></tr>
+<tr><td>5</td><td>114.14</td><td>10.17</td><td>21.22</td><td>9.59</td><td>30</td></tr>
+<tr><td>6</td><td>104.88</td><td>8.28</td><td>26.72</td><td>15.2</td><td>29</td></tr>
+<tr><td>7</td><td>94.35</td><td>7.43</td><td>29.02</td><td>18.29</td><td>30</td></tr>
+<tr><td>8</td><td>107.84</td><td>8.2</td><td>27.88</td><td>17.63</td><td>30</td></tr>
+<tr><td>9</td><td>80.96</td><td>7.0</td><td>24.02</td><td>13.16</td><td>30</td></tr>
+<tr><td>10</td><td>87.21</td><td>8.1</td><td>16.88</td><td>6.63</td><td>30</td></tr>
+<tr><td>11</td><td>61.42</td><td>7.3</td><td>8.96</td><td>0.37</td><td>30</td></tr>
+<tr><td>12</td><td>53.49</td><td>7.33</td><td>2.39</td><td>-5.04</td><td>30</td></tr>
+</table></div>
+</details>
+<!-- /observations -->
 <p id="matches" role="status"></p><div id="list"></div><button id="more" hidden>顯示更多</button>
 </section>
 <section id="entry" hidden>

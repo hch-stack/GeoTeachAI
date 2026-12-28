@@ -1,5 +1,6 @@
 const $=id=>document.getElementById(id)
 const args=new URLSearchParams(location.search)
+for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const names={compare:'同站兩期氣溫比較',climate:'降水與日最高、最低溫',wet_days:'平均雨日數',senior_pct:'高齡人口占比（%）',dependency_ratio:'扶養比（每百人）',age0_14:'0–14 歲人口',age15_64:'15–64 歲人口',age65:'65 歲以上人口',births:'出生登記',deaths:'死亡登記',population:'年底戶籍人口',move_in:'戶籍遷入',move_out:'戶籍遷出',density:'人口密度',name:'地區',code:'代碼',period:'期間',natural_change:'自然增減',net_moves:'淨遷移',original_name:'原名',area_km2:'面積（平方公里）',month:'月份',years_used:'有效年數',mean_C:'平均溫度（°C）',economy:'經濟體代碼'}
 async function get(path,mode='json',timeout=30000){
  const resp=await fetch(path,{signal:AbortSignal.timeout(timeout)})
