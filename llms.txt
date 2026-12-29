@@ -1,6 +1,7 @@
 # GeoTeachAI
 
 GeoTeachAI · 11 個主題 · 1,539 張資料卡 · 393 份 CSV · 1 組連線取值。
+地圖優先查各指標靜態頁，同頁讀原值、來源與完整網址 https://hch-stack.github.io/GeoTeachAI/maps/
 按問題查數值、出處與製圖網址 https://hch-stack.github.io/GeoTeachAI/answers/index.txt
 鄉鎮高齡變化、測站降水可直接讀 read.html 內文。分區 https://hch-stack.github.io/GeoTeachAI/quickdata/index.json
 跨主題先讀合併表，再循主題連結讀卡號和原值 https://hch-stack.github.io/GeoTeachAI/read.html

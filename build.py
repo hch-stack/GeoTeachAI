@@ -422,10 +422,10 @@ def age_maps():
   assert maps,card
   parts.append('<li>'+link(f'data/{card}.html',card+' 原表')+' · '+link(packet['source'][0],'戶政司來源')+'<br>'+'<br>'.join(maps)+'</li>')
  return ''.join(parts)+'</ul></details>'
-import match_index, map_finder
+import match_index, map_finder, quick_maps
 extra["map_finder"]=map_finder.GUIDE
 extra['matching']=site+'match/index.txt'
-home=P('home.part').read_text().replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+home=P('home.part').read_text().replace('@@QUICK_MAPS@@',quick_maps.publish()).replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
@@ -468,6 +468,8 @@ msg.insert(1,'完整靜態表 '+site+'tables/index.html 主題數值 '+site+'tab
 msg.insert(1,'跨主題先讀合併表，再循主題連結讀卡號和原值 '+site+'read.html')
 msg.insert(1,'鄉鎮高齡變化、測站降水可直接讀 read.html 內文。分區 '+site+'quickdata/index.json')
 msg.insert(1,'按問題查數值、出處與製圖網址 '+site+'answers/index.txt')
+msg.insert(1,'地圖優先查各指標靜態頁，同頁讀原值、來源與完整網址 '+quick_maps.START)
+urls.extend(site+p.as_posix() for p in sorted(P('maps').glob('*.html')))
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
 urls.extend(site+p.as_posix() for p in sorted(P('quickdata').glob('*.html')))

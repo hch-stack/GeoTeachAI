@@ -1,4 +1,5 @@
 GeoTeachAI｜依教師提問找原值、來源與 Python 圖表
+地圖先查指標頁，同頁附實際數值、原始來源與完整製圖連結 https://hch-stack.github.io/GeoTeachAI/maps/
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
 https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt

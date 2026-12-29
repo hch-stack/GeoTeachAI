@@ -156,3 +156,9 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
 #match summary{cursor:pointer;padding-block:8px}
 #map-finder{overflow-wrap:anywhere}
 #map-finder pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.7 system-ui,sans-serif}
+
+#home .fastmaps{margin:0 auto 1rem;overflow-wrap:anywhere;font-size:.94rem}
+#home .fastmaps summary{cursor:pointer;font-weight:600;color:#29684e}
+#home .fastmaps a{text-decoration:underline;text-underline-offset:3px;line-height:2}
+#home .fastmaps[open]{background:#f4f8f4;padding:1rem;border-radius:.8rem}
+#home .mapstart{font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
