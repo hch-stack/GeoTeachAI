@@ -20,6 +20,10 @@
 2. 換看[高齡人口占比分層設色圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)，請學生對照圖例，看看哪些區落在最高一級。
 3. 打開 [29 區數值表](https://hch-stack.github.io/GeoTeachAI/answers/C49.txt)，確認同一級裡哪一區的數值最高。要放進簡報或學習單，可在製圖頁按「下載 SVG 地圖」。
 
+**要印給學生？** 製圖完成後，按「列印預覽」，再按「列印或另存 PDF」。預覽會依圖形比例安排 A4 直向或橫向。若要放進講義並保留放大時的清晰度，按「下載黑白版 SVG」。[試看臺中市高齡人口比例黑白版](https://hch-stack.github.io/GeoTeachAI/C49-bw.svg)
+
+彩色與黑白版使用同一份資料、界線和分級。請依圖例判讀深淺、線型及紋理。使用 `draw.py` 或 `geoteach.py` 指定圖號時，會同時寫出原圖與檔名結尾為 `-黑白.svg` 的圖檔。
+
 [看 30 秒操作影片](https://hch-stack.github.io/GeoTeachAI/docs/media/taichung.mp4) · [下載臺中市試算表](https://hch-stack.github.io/GeoTeachAI/samples/C49.csv) · [查看資料卡與來源](https://hch-stack.github.io/GeoTeachAI/data/C49.html)
 
 <details>

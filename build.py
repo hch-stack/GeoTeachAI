@@ -335,7 +335,7 @@ for k,i in D.items():
  if k=='R3901':
   msg.append('第二網址是同一機構 SIDRA。第一列為欄名，以 D1C 去重，取 V 加總 27 個單位，州排名排除 53。')
   msg.extend(['原站無法讀取時，可加總五組小計，註明未逐筆讀取。',extra['brazil_summary'],'既有 Python 圖，非本次執行 '+site+'R3901.svg'])
-  body+='<p>原站暫時無法連線？可用已核對版本的 '+link('../api/R3901-summary.json','五組人口小計')+' 或 '+link('../R3901.svg','查看前五州長條圖')+'。小計含聯邦區，州排名不含聯邦區。</p>'
+  body+='<p>原站暫時無法連線？可用已核對版本的 '+link('../api/R3901-summary.json','五組人口小計')+' 或 '+link('../R3901.svg','查看前五州長條圖')+'　<a download href="../R3901-bw.svg">下載黑白版 SVG</a>'+'。小計含聯邦區，州排名不含聯邦區。</p>'
  if k in evidence:
   msg.append('核對原檔 '+evidence[k]['url'])
   body+='<p>'+link(evidence[k]['url'],'核對原始資料檔')+' · '+esc(i['period'])+'</p>'
@@ -355,7 +355,7 @@ for k,i in D.items():
    entry=next(r for r in links if r['params']['chart']=='map')
    rendered=chart.render(entry,'',json.loads(P('districts.json').read_text()),S[k])
    P('C49.svg').write_text(json.loads(rendered)[0])
-   body+='<p>'+link('../C49.svg','直接查看地圖與 29 區比例排序（SVG）')+'。同色可能有不同數值，請看圖下的百分比。</p>'
+   body+='<p>'+link('../C49.svg','直接查看地圖與 29 區比例排序（SVG）')+'　<a download href="../C49-bw.svg">下載黑白版 SVG</a>'+'。同色可能有不同數值，請看圖下的百分比。</p>'
    msg.append('靜態地圖與排序 '+site+'C49.svg')
   if k=='C08':body+='<p>'+link(links[4]['url'],'全臺 368 鄉鎮市區 · 固定級距')+'　也可開圖後再選縣市。</p>'
   msg.append('若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。')
@@ -494,3 +494,14 @@ P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index
 
 import readme_sync
 readme_sync.publish()
+
+# Keep standalone and online print exports on the same Python implementation.
+from print_svg import print_svg
+for name in ('C49','R3901'):
+    P(name+'-bw.svg').write_text(print_svg(P(name+'.svg').read_text()))
+print_code=P('print.part').read_text().replace('@@PRINT_PY@@',json.dumps(P('print_svg.py').read_text(),ensure_ascii=False))
+P('print.js').write_text(print_code)
+standalone=P('GeoTeachAI.html')
+before,rest=standalone.read_text().split('/* print-start */')
+_,after=rest.split('/* print-end */')
+standalone.write_text(before+'/* print-start */'+print_code+'/* print-end */'+after)

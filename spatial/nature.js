@@ -82,6 +82,7 @@ go.onclick=async()=>{
     if(JSON.stringify(result.values)!==JSON.stringify(o.values))throw Error('統計不符')
     const url=URL.createObjectURL(new Blob([result.svg],{type:'image/svg+xml;charset=utf-8'}))
     save.download='GeoTeachAI-'+a.key+'-'+o.id+'.svg'
+    window.attachPrint?.(save,py,result.svg)
     map.src=save.href=url;map.alt=a.label+' '+o.title+' 疊圖'
     save.hidden=map.hidden=false
     notice('Python 核算一致，已完成製圖。')

@@ -213,6 +213,7 @@ async function openCard(c,batch){
    $('figure').alt=c.title
    $('figure').src=$('svg').href=blob
    $('svg').download=c.id+'-'+metric+'.svg'
+   window.attachPrint?.($('svg'),py,svg)
    $('result').hidden=false
    $('message').textContent=($('json').download?'本站備份已核對。':'')+note
   }catch(e){console.warn(e);if(version===ticket)$('message').textContent='未完成製圖，請核對網路與資料，仍可下載統計表。'}

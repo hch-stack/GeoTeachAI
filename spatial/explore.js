@@ -123,6 +123,7 @@ $('controls').onsubmit=async e=>{
   }
   table(data.rows)
   $('save').onclick=()=>save(mapUrl,'GeoTeachAI.svg')
+  window.attachPrint?.($('save'),engine,svg,'GeoTeachAI.svg')
   $('data').onclick=()=>{
    const url=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}))
    save(url,'GeoTeachAI.json');setTimeout(()=>URL.revokeObjectURL(url),30000)

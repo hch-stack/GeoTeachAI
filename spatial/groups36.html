@@ -14,7 +14,7 @@ a{color:#10594a}h1{font-size:clamp(24px,4vw,34px)}input,button,#save{font:inheri
 <details><summary>處理過程</summary><p>用 Natural Earth 主要河線及湖心線的近似距離，搜尋上限 500 公里。排除不同河網與距離缺值，等於門檻歸入近組。各組分別排序，取中間值，偶數筆取中間兩值平均。</p>
 <p>坡度由 Mapzen 地形估算，黏土為 ISRIC SoilGrids 模型值。抽樣地點、地質、氣候和資料尺度都有影響，無法據此認定河流造成差異。</p><a href="points35.json">完整資料與署名</a> · <a href="groups36.py">查看 Python</a></details>
 <p>無法載入時，可<a download href="inquiry36.txt">下載探究包</a>，把內容貼給 AI 並指定距離。</p></main>
-<script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
+<script src="../print.js"></script><script src="https://cdn.jsdelivr.net/pyodide/v0.27.7/full/pyodide.js"></script>
 <script>
 async function draw(){
  const val=new URLSearchParams(location.search).get('km')??'100'
@@ -27,6 +27,7 @@ async function draw(){
  const [svg,notes]=JSON.parse(py.runPython(code+'\nimport json\njson.dumps(compare(json.loads(data)["rows"],km))'))
  const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
  document.querySelector('#save').href=url
+ window.attachPrint?.(document.querySelector('#save'),py,svg)
  document.querySelector('#chart').src=url
  notes.forEach((s,i)=>{const p=document.createElement('p');p.textContent=['近組　','遠組　','排除　'][i]+s;document.querySelector('#members').append(p)})
  document.querySelector('#result').hidden=false

@@ -117,7 +117,7 @@
     const lightURL = packet ? base+'lite/'+packet.card+'.txt' : readyURL
     if (packet) el('readyFile').href = 'api/ready/'+packet.card+'.json'
     const follow = packet ? '' : '先開相關合併表，或依主題點進卡號。跨主題請分別開啟各表，列出真正讀到的原值、年期與單位。'
-    el('shortAsk').textContent = lightURL+'\n'+follow+'需要圖表時請使用 Python，附來源、年份及限制。不能執行時請提供相符的瀏覽器製圖網址。'
+    el('shortAsk').textContent = lightURL+'\n'+follow+'需要圖表時請使用 Python，同時提供彩色版與黑白列印版，附來源、年份及限制。不能執行時請提供相符的瀏覽器製圖網址。'
       + (route ? '\n指定圖表 '+route.title+' '+route.url : '') + '\n教學對象　'+stage+'\n'+topic
     el('request').value = `請以繁體中文協助地理教學，簡單說明，只有影響答案時才追問。
 教學對象　${stage}
@@ -141,14 +141,14 @@ ${packet.route ? `算法 ${packet.rule}
 界線 ${packet.boundary} 是繪圖座標，非經緯度。` : '這是完整表格。請先依題意篩選年份、地區和指標。圖表可能只使用部分資料。'}
 資料包 ${base + pick.value}
 ${route ? `指定圖表 ${route.title} ${JSON.stringify(route.params)}
-請用 Python 製圖。無法執行、缺界線或無法輸出時，請先核對設定，再原樣回傳下列網址。開啟後等待自動製圖，再按「下載圖表 SVG」。不可宣稱已出圖。
-${route.url}` : '需要圖表時請用 Python。無法執行時請查資料包 routes，只提供與需求相符的網址。不能連網請我回到頁面選圖，勿猜網址。'}
+請用 Python 製圖，同時提供彩色版與黑白列印版。無法執行、缺界線或無法輸出時，請先核對設定，再原樣回傳下列網址。開啟後等待自動製圖，再按「下載圖表 SVG」。不可宣稱已出圖。
+${route.url}` : '需要圖表時請用 Python，同時提供彩色版與黑白列印版。無法執行時請查資料包 routes，只提供與需求相符的網址。不能連網請我回到頁面選圖，勿猜網址。'}
 資料共 ${packet.count} 筆，以下為欄名與資料列
 ${JSON.stringify(packet.fields)}
 ${packet.rows.map(row => JSON.stringify(row)).join('\n')}
 資料結束，共 ${packet.count} 筆。請對本題逐項回答，若同時收到多份提問，請分別列出每題的結果、原始來源與對應圖表。` : `${follow}請分清本站摘錄和實際查到的原站。無法繼續開啟時，提供已選好資料的備援連結，讓我直接複製。只用已確認的卡號，不猜網址。
 備援範例 ${base}handoff.html?cards=stations,crops#multi 。將 cards= 後的清單改成 1 至 8 個已確認的卡號或組合代號（stations 測站、crops 作物、co2 大氣觀測、checks 交叉查證），以半形逗號隔開。
-製圖用 Python。無法執行或缺界線時，回傳資料卡上相符的完整製圖網址。未取得原始數值不得製圖。`}`
+製圖用 Python，同時提供彩色版與黑白列印版。無法執行或缺界線時，回傳資料卡上相符的完整製圖網址。未取得原始數值不得製圖。`}`
     if (pending) el('request').value = ''
     if (fileURL) URL.revokeObjectURL(fileURL)
     el('personal').hidden = pending || !question.value.trim()

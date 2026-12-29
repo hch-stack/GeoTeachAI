@@ -14,6 +14,8 @@ Which district of Taichung had the most registered residents aged 65 or older at
 
 Beitun led by count with 50,133 people. Dongshi led by share with 11,821 out of 46,488, or 25.43%. The [household registration data](https://data.gov.tw/dataset/77132) alone cannot tell us how many people live there year-round or need care. See the [source card](https://hch-stack.github.io/GeoTeachAI/data/C49.html) for field definitions and a local copy.
 
+For handouts, use **下載黑白版 SVG** to download the monochrome vector chart, or **列印預覽** to print or save an A4 PDF. Both versions use the same data and class breaks. [Sample monochrome map](https://hch-stack.github.io/GeoTeachAI/C49-bw.svg)
+
 To try this with a web-enabled AI, paste the following prompt.
 
 ```text

@@ -106,6 +106,7 @@ async function run(){
  if(token!==serial)return
  $('output').src=$('save').href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
  $('output').alt=r.title;$('save').download=r.params.id+'-'+r.params.chart+'.svg'
+ window.attachPrint?.($('save'),py,svg)
  $('output').hidden=$('save').hidden=false;status(origin+note);showRows(items)
  }catch(e){
  if(token!==serial)return

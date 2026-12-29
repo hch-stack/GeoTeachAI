@@ -69,6 +69,7 @@ async function draw(){
   el('preview').alt=r.title
   el('preview').src=el('download').href=blob
   el('download').download=r.id+'-'+r.year+'-'+r.area+'-'+r.kind+'.svg'
+  window.attachPrint?.(el('download'),py,svg)
   el('values').replaceChildren()
   for(const row of table){const tr=el('values').insertRow();for(const value of row)tr.insertCell().textContent=value}
   el('credit').textContent=r.credit

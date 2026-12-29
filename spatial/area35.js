@@ -94,6 +94,7 @@ async function run35(){
   temporary35.forEach(u=>URL.revokeObjectURL(u));temporary35=[]
   $('exports35').replaceChildren()
   $('image35').src=download35(svg,'image/svg+xml','WorldCover-2021.svg','下載地圖')
+  window.attachPrint?.($('exports35').lastElementChild,p,svg)
   $('counts35').textContent=s.area+'｜2021 年　'+s.method+'。有效 '+s.valid+' 格，缺值 '+s.missing+' 格。'+s.classes.map(r=>r.label+' '+r.percent+'%').join('、')+'。'+s.limits
   $('out35').hidden=false;$('point35').textContent=''
   if(deep){

@@ -55,4 +55,7 @@ if __name__=='__main__':
     if len(sys.argv) not in (2,3):raise SystemExit('python draw.py C49 1')
     args=sys.argv[1:]
     drawing=draw(args[0],int(args[1]) if len(args)==2 else None)
-    if drawing:Path(args[0]+'-'+str(int(args[1]))+'.svg').write_text(drawing,encoding='utf-8')
+    if drawing:
+        stem=args[0]+'-'+str(int(args[1]))
+        Path(stem+'.svg').write_text(drawing,encoding='utf-8')
+        Path(stem+'-黑白.svg').write_text(print_svg(drawing),encoding='utf-8')

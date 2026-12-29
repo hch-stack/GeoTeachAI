@@ -131,6 +131,7 @@ el('windows').onsubmit=e=>{
     if(ext==='svg')img.src=link.href
     link.textContent=ext==='svg'?'下載地圖　':'下載統計與來源'
     el('maps').append(link)
+    if(ext==='svg')window.attachPrint?.(link,p,svg)
    }
   }
   el('progress').textContent='完成。比較各類有效格數占比，不能據此判定整座城市或推論成因。'

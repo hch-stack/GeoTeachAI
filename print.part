@@ -1,0 +1,102 @@
+// Generated with print_svg.py. Keep the original chart and data entirely local.
+;(() => {
+ const source = @@PRINT_PY@@
+ const booted = new WeakSet()
+ const css = document.createElement('style')
+ css.textContent = `
+   .gt-print {display:inline-flex;gap:.45rem;flex-wrap:wrap;vertical-align:middle;max-width:100%;margin:.35rem .2rem}
+   [hidden]+.gt-print,.gt-print[hidden]{display:none!important}
+   .gt-print button{font:600 .94rem/1.4 system-ui,sans-serif;border:1px solid #466453;border-radius:.65rem;background:white;color:#203e30;padding:.65rem .85rem;cursor:pointer;width:auto;min-height:44px;margin:0}
+   .gt-print button:hover,.gt-print button:focus-visible{color:#111;background:#edf4ec}
+   .gt-print [role=status]:empty{display:none}
+   @media print{.gt-print{display:none}}
+ `
+ document.head.append(css)
+ function preview(url,name) {
+   const win = window.open('','_blank')
+   if(!win) throw Error('請允許開啟預覽視窗，或先下載黑白版。')
+   win.opener=null
+   const doc=win.document
+   doc.title=name
+   const style=doc.createElement('style')
+   const btn=doc.createElement('button')
+   btn.textContent='列印或另存 PDF'
+   btn.disabled=true
+   btn.onclick=()=>win.print()
+   const img=doc.createElement('img')
+   img.alt=name
+   img.onload=()=>{
+     const landscape=img.naturalWidth>img.naturalHeight
+     style.textContent=`
+       body{margin:0;text-align:center;background:#eef1ed}button{margin:12px;padding:12px 24px;border:0;border-radius:8px;background:#244e35;color:white;font:600 1rem sans-serif;cursor:pointer}
+       img,canvas{display:block;width:min(100%,1200px);margin:auto;background:white}
+       @page{size:A4 ${landscape?'landscape':'portrait'};margin:10mm}
+       @media print{body{background:white}button{display:none}img,canvas{width:100%;height:${landscape?188:275}mm;object-fit:contain;print-color-adjust:exact}}
+     `
+     // Render at A4 print resolution. Large vector coastlines can otherwise
+     // produce enormous print jobs. The downloadable SVG remains vector.
+     const sheet=doc.createElement('canvas')
+     const scale=Math.min((landscape?3272:2220)/img.naturalWidth,(landscape?2220:3272)/img.naturalHeight)
+     sheet.width=Math.max(1,Math.round(img.naturalWidth*scale))
+     sheet.height=Math.max(1,Math.round(img.naturalHeight*scale))
+     const ctx=sheet.getContext('2d')
+     if(ctx){
+       ctx.fillStyle='white'
+       ctx.fillRect(0,0,sheet.width,sheet.height)
+       ctx.drawImage(img,0,0,sheet.width,sheet.height)
+       sheet.setAttribute('aria-label',name)
+       img.replaceWith(sheet)
+     }
+     btn.disabled=false
+   }
+   doc.head.append(style)
+   doc.body.append(btn,img)
+   img.onerror=()=>{btn.textContent='預覽載入失敗，請改用黑白 SVG'}
+   img.src=url
+ }
+ window.attachPrint = (original,py,svg,filename) => {
+   const group=document.createElement('span')
+   group.className='gt-print'
+   const info=document.createElement('span')
+   info.setAttribute('role','status')
+   const name=(filename||original.download||'GeoTeachAI.svg').replace(/\.svg$/i,'')+'-黑白.svg'
+   let converted
+   function getFile(){
+     if(!converted){
+       if(!booted.has(py)){py.runPython(source);booted.add(py)}
+       py.globals.set('_gt_original',svg)
+       try{
+         const text=py.runPython('print_svg(_gt_original)')
+         converted=new Blob([text],{type:'image/svg+xml;charset=utf-8'})
+       }finally{py.globals.delete('_gt_original')}
+     }
+     return converted
+   }
+   for(const title of ['下載黑白版 SVG','列印預覽']){
+     const button=document.createElement('button')
+     button.type='button'
+     button.textContent=title
+     button.onclick=()=>{
+       info.textContent=''
+       try{
+         const url=URL.createObjectURL(getFile())
+         setTimeout(()=>URL.revokeObjectURL(url),120000)
+         if(title==='列印預覽')preview(url,name)
+         else{
+           const link=document.createElement('a')
+           link.href=url
+           link.download=name
+           link.click()
+         }
+       }catch(error){
+         info.textContent=error.message.startsWith('請允許')?error.message:'黑白版產生失敗，請重新製圖。'
+         console.error(error)
+       }
+     }
+     group.append(button)
+   }
+   group.append(info)
+   if(original.nextElementSibling?.classList.contains('gt-print'))original.nextElementSibling.remove()
+   original.after(group)
+ }
+})()

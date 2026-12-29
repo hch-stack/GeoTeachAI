@@ -68,6 +68,7 @@ go.onclick=async()=>{
     map.alt=topic.selectedOptions[0].text+'與板塊邊界，'+r.km+' 公里內占 '+r.percent+'%'
     map.src=save.href=url
     save.download='GeoTeachAI-'+r.topic+'-'+r.year+'-'+r.km+'km.svg'
+    window.attachPrint?.(save,py,result.svg)
     save.hidden=map.hidden=false
     notice('Python 已完成製圖，筆數及比例與預先統計一致。')
     map.scrollIntoView({block:'nearest'})

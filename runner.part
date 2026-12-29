@@ -48,6 +48,7 @@ def main(args):
     route=packet['routes'][number-1]
     out=Path(f'{key}-{number}.svg')
     out.write_text(drawing,encoding='utf-8')
+    out.with_name(out.stem+'-黑白.svg').write_text(print_svg(drawing),encoding='utf-8')
     print(route['analysis'],route.get('rule',''),note,route['url'],out,sep='\n')
 
 if __name__=='__main__':

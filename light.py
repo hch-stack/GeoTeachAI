@@ -196,7 +196,7 @@ def publish(cards,groups,site,dump):
         path=root/f'files-{n}.json'
         dump(path,bucket)
         hashes.append(sha256(path.read_bytes()).hexdigest())
-    Path('draw.py').write_text(Path('draw.part').read_text().replace('@@HASH@@',repr(hashes)))
+    Path('draw.py').write_text(Path('draw.part').read_text().replace('@@HASH@@',repr(hashes)).replace('def verify(',Path('print_svg.py').read_text()+'\ndef verify('))
     return ''.join(f'<p><button type="button" data-copy="topic{i}">複製</button>　<a href="{item["url"]}">{escape(item["topic"])}（{item["count"]} 份）</a><span hidden id="topic{i}">{item["url"]}</span></p>' for i,item in enumerate(index))
 
 
