@@ -10,6 +10,6 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/T36109.json
 https://hch-stack.github.io/GeoTeachAI/samples/T36109.csv
 依戶政司原表密度，早期數字已取整。用 2025 年界線按同名地區示意，不含東沙與南沙無人口值列，跨年須查界線及面積變動。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-2020 年底｜臺灣鄉鎮市區人口密度（人／平方公里） · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=T36109&year=2020&chart=map&method=quantile&scale=town
+2020 年底｜臺灣鄉鎮市區人口密度（人／平方公里） · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=T36109&year=2020&chart=map&method=quantile&scale=town
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
 來源查證 · 已辨認提供機關 另查地方政府原表。確認行政區代碼、民國年及統計基準日。 資料平台、原表和同機關轉載仍可能同源。 https://hch-stack.github.io/GeoTeachAI/review/T36109.json

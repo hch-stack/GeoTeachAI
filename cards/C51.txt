@@ -8,7 +8,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C51.json
 https://hch-stack.github.io/GeoTeachAI/samples/C51.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。限列示年度及有值經濟體。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=map&method=quantile
+作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=map&method=quantile
 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=bar&top=5
 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

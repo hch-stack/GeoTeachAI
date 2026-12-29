@@ -145,7 +145,7 @@
   ],
   "chart_types": {
     "coordinates": "經緯網與定位圖",
-    "map": "分級設色圖",
+    "map": "分層設色圖",
     "symbol": "比例符號圖",
     "climate": "氣候圖",
     "radius": "範圍計數",

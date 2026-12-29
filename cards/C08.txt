@@ -8,33 +8,33 @@ https://hch-stack.github.io/GeoTeachAI/samples/C08.csv
 ODRP014 同月份各四頁彙整。占比用高齡人數除以總人口。2025 與 C01 同源，跨年須核行政區。 C08 與 C49 所列臺中市 29 區同年人數重疊，不得相加。 臺中列與 C49 重疊。
 高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-臺灣 22 縣市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=county
-臺灣 22 縣市｜2025 年底高齡人口比例（%）· 分位數 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=county
+臺灣 22 縣市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=county
+臺灣 22 縣市｜2025 年底高齡人口比例（%）· 分位數 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=county
 臺灣 22 縣市｜2025 年底總人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=county
 臺灣 22 縣市｜2025 年底65 歲以上人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=county
-臺灣 368 鄉鎮市區｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town
-連江縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%80%A3%E6%B1%9F%E7%B8%A3
-金門縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%87%91%E9%96%80%E7%B8%A3
-宜蘭縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%AE%9C%E8%98%AD%E7%B8%A3
-新竹縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E7%AB%B9%E7%B8%A3
-苗栗縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%8B%97%E6%A0%97%E7%B8%A3
-彰化縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%BD%B0%E5%8C%96%E7%B8%A3
-南投縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%8D%97%E6%8A%95%E7%B8%A3
-雲林縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%9B%B2%E6%9E%97%E7%B8%A3
-嘉義縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%98%89%E7%BE%A9%E7%B8%A3
-屏東縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%B1%8F%E6%9D%B1%E7%B8%A3
-臺東縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E6%9D%B1%E7%B8%A3
-花蓮縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%8A%B1%E8%93%AE%E7%B8%A3
-澎湖縣｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%BE%8E%E6%B9%96%E7%B8%A3
-基隆市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%9F%BA%E9%9A%86%E5%B8%82
-新竹市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E7%AB%B9%E5%B8%82
-嘉義市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%98%89%E7%BE%A9%E5%B8%82
-臺北市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E5%8C%97%E5%B8%82
-高雄市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%AB%98%E9%9B%84%E5%B8%82
-新北市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E5%8C%97%E5%B8%82
-臺中市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E4%B8%AD%E5%B8%82
-臺南市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E5%8D%97%E5%B8%82
-桃園市｜2025 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82
+臺灣 368 鄉鎮市區｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town
+連江縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%80%A3%E6%B1%9F%E7%B8%A3
+金門縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%87%91%E9%96%80%E7%B8%A3
+宜蘭縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%AE%9C%E8%98%AD%E7%B8%A3
+新竹縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E7%AB%B9%E7%B8%A3
+苗栗縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%8B%97%E6%A0%97%E7%B8%A3
+彰化縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%BD%B0%E5%8C%96%E7%B8%A3
+南投縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%8D%97%E6%8A%95%E7%B8%A3
+雲林縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%9B%B2%E6%9E%97%E7%B8%A3
+嘉義縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%98%89%E7%BE%A9%E7%B8%A3
+屏東縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%B1%8F%E6%9D%B1%E7%B8%A3
+臺東縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E6%9D%B1%E7%B8%A3
+花蓮縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%8A%B1%E8%93%AE%E7%B8%A3
+澎湖縣｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%BE%8E%E6%B9%96%E7%B8%A3
+基隆市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%9F%BA%E9%9A%86%E5%B8%82
+新竹市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E7%AB%B9%E5%B8%82
+嘉義市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%98%89%E7%BE%A9%E5%B8%82
+臺北市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E5%8C%97%E5%B8%82
+高雄市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%AB%98%E9%9B%84%E5%B8%82
+新北市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E5%8C%97%E5%B8%82
+臺中市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E4%B8%AD%E5%B8%82
+臺南市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E5%8D%97%E5%B8%82
+桃園市｜2025 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82
 https://hch-stack.github.io/GeoTeachAI/api/C08-links.json
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。
 來源查證 · 同源核算 同為戶政司，僅比 2025 年底總人口，未驗證高齡人數。 https://hch-stack.github.io/GeoTeachAI/review/C08.json

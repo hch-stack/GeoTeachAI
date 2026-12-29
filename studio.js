@@ -2,7 +2,7 @@ const $=id=>document.getElementById(id),args=new URLSearchParams(location.search
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const own=args.size===1&&args.get('custom')==='1',id=args.get('id')
 let continents={},runtime,all,current,table,serial=0
-const charts={coordinates:'經緯網與定位圖',map:'分級設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
+const charts={coordinates:'經緯網與定位圖',map:'分層設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
 function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
 function clear(){
  serial++
@@ -285,7 +285,7 @@ async function start(){
  $('title').textContent='用自己的資料畫圖';
  $('share').hidden=$('details').hidden=true;$('local').hidden=false
  $('process').textContent='Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
- for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分級設色）':charts[type],type))
+ for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分層設色圖）':charts[type],type))
  const initial=location.hash==='#map'?'map':'line'
  $('type').value=initial;$('rows').value=examples[initial]
  request('geo/continents.json').then(data=>{continents=data;previewScale()}).catch(()=>{continents=null;previewScale()})

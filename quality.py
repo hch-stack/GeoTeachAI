@@ -10,6 +10,11 @@ def public(url):
         raise ValueError('需要不含登入資訊的公開 HTTPS 網址')
 
 def check():
+    # 臺灣地理教學用語。分級符號圖與數值分級另有用途。
+    old_label = '分級' + '設色'
+    result = subprocess.run(['git','grep','-IlF',old_label,'--','.'],capture_output=True,text=True)
+    if result.returncode != 1:
+        raise ValueError('請統一使用「分層設色圖」\n'+(result.stdout or result.stderr))
     cards=json.loads(Path('api/cards.json').read_text())
     for k,d in cards.items():
         assert d['id']==k and d['title'].strip() and d['links'],k

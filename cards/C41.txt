@@ -31,8 +31,8 @@ https://hch-stack.github.io/GeoTeachAI/samples/C41.csv
 連江縣 | 2017 | 12880 | 1574 | 1361
 高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-臺灣 22 縣市｜2017 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=map&method=fixed&scale=county
-臺灣 22 縣市｜2017 年底高齡人口比例（%）· 分位數 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=map&method=quantile&scale=county
+臺灣 22 縣市｜2017 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=map&method=fixed&scale=county
+臺灣 22 縣市｜2017 年底高齡人口比例（%）· 分位數 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=map&method=quantile&scale=county
 臺灣 22 縣市｜2017 年底總人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=symbol&metric=total&scale=county
 臺灣 22 縣市｜2017 年底65 歲以上人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=symbol&metric=age65&scale=county
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

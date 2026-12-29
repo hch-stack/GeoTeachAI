@@ -8,8 +8,8 @@ https://hch-stack.github.io/GeoTeachAI/samples/C42.csv
 各年 12 月逐齡加總，與現住人口概念不同，2017 年以前以區域與村里名核重。
 高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-臺灣 22 縣市｜2018 年底高齡人口比例（%）· 固定級距 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=map&method=fixed&scale=county
-臺灣 22 縣市｜2018 年底高齡人口比例（%）· 分位數 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=map&method=quantile&scale=county
+臺灣 22 縣市｜2018 年底高齡人口比例（%）· 固定級距 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=map&method=fixed&scale=county
+臺灣 22 縣市｜2018 年底高齡人口比例（%）· 分位數 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=map&method=quantile&scale=county
 臺灣 22 縣市｜2018 年底總人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=symbol&metric=total&scale=county
 臺灣 22 縣市｜2018 年底65 歲以上人口（人） · 比例符號圖 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=symbol&metric=age65&scale=county
 https://hch-stack.github.io/GeoTeachAI/api/C42-links.json

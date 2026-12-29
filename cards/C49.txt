@@ -40,7 +40,7 @@ https://hch-stack.github.io/GeoTeachAI/samples/C49.csv
 高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。
 靜態地圖與排序 https://hch-stack.github.io/GeoTeachAI/C49.svg
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-臺中市｜2025 年底高齡人口比例 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=map
+臺中市｜2025 年底高齡人口比例 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=map
 臺中市｜2025 年底高齡人口比例前五區 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=bar
 臺中市｜2025 年底總人口與高齡人數 · 散布圖 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=scatter
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

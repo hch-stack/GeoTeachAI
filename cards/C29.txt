@@ -8,7 +8,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C29.json
 https://hch-stack.github.io/GeoTeachAI/samples/C29.csv
 經濟體包含地區，不能當成主權國家清單。未列者不補零。SP.DYN.LE00.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C17 重疊，勿重計。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
-出生時平均餘命（歲） · 2024 · 分級設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C29&year=2024&chart=map&method=quantile
+出生時平均餘命（歲） · 2024 · 分層設色圖 https://hch-stack.github.io/GeoTeachAI/?id=C29&year=2024&chart=map&method=quantile
 出生時平均餘命（歲） · 2024 · 有值前5名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C29&year=2024&chart=bar&top=5
 出生時平均餘命（歲） · 2024 · 有值前10名 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C29&year=2024&chart=bar&top=10
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

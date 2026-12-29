@@ -81,7 +81,7 @@
             r.params.id === data.card && r.url.startsWith('https://hch-stack.github.io/GeoTeachAI/?id='+data.card+'&'))) throw Error()
       if (!data.route) {
         choice.add(new Option('先讀完整表格，不指定圖表',''))
-        data.routes.forEach((r,i) => choice.add(new Option(r.title+' · '+({map:'分級設色圖',symbol:'比例符號圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',climate:'氣候圖',points:'點位圖',radius:'範圍計數',coordinates:'位置圖'}[r.params.chart] || r.params.chart),i)))
+        data.routes.forEach((r,i) => choice.add(new Option(r.title+' · '+({map:'分層設色圖',symbol:'比例符號圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',climate:'氣候圖',points:'點位圖',radius:'範圍計數',coordinates:'位置圖'}[r.params.chart] || r.params.chart),i)))
         offerMaps(data)
         el('chartChoice').hidden = false
       }

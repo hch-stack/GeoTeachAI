@@ -19,7 +19,7 @@ import chart
 site='https://hch-stack.github.io/GeoTeachAI/'
 def dump(path,obj):P(path).write_text(json.dumps(obj,ensure_ascii=False,separators=(',',':')))
 def link(url,name):return '<a href="'+esc(url)+'">'+esc(name)+'</a>'
-charts={'coordinates':'經緯網與定位圖','map':'分級設色圖','symbol':'比例符號圖','climate':'氣候圖','radius':'範圍計數','points':'點位分布圖','bar':'長條圖','line':'折線圖','scatter':'散布圖','pyramid':'人口金字塔'}
+charts={'coordinates':'經緯網與定位圖','map':'分層設色圖','symbol':'比例符號圖','climate':'氣候圖','radius':'範圍計數','points':'點位分布圖','bar':'長條圖','line':'折線圖','scatter':'散布圖','pyramid':'人口金字塔'}
 S={};R=[];routes={};tags={}
 for t in idx['topics']:
  for d in json.loads(P(t['file']).read_text()):tags[d['id']]=P(t['file']).stem
