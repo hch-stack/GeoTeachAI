@@ -26,6 +26,12 @@ https://hch-stack.github.io/GeoTeachAI/
 <div class="actions"><button type="button" data-copy="agentPrompt" aria-live="polite">複製完整提問</button><a href="#aiApps">選擇 AI 平臺 ↓</a></div>
 <p>若 AI 打不開連結或讀不到數值，請改用方法一。</p>
 </details></div>
+<section id="geo-skill"><h2>輸入「地理資料」開始查詢</h2>
+<p>支援匯入技能的 AI 可下載安裝包，啟用後開新對話試試「地理資料 臺南市各區高齡人口占比」。</p>
+<p><a href="skills/geoteachai.zip" download>下載地理資料 Skill（ZIP）</a>　<a href="https://github.com/hch-stack/GeoTeachAI/tree/main/skills">安裝與試用說明</a></p>
+<details><summary>找不到匯入技能的選項？複製簡版設定</summary>
+<p>把這段話加到 AI 的自訂指令，保留原有設定。也可貼在對話開頭，換對話後重新貼上。查詢網站需要連網功能。</p>
+<pre id="geoSettings">當我輸入「地理資料」時，使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 查詢。只輸入這四字就問想查的地方和主題，接著沿用此流程。有問題就直接查，不必再問網址。統計地圖先查 https://hch-stack.github.io/GeoTeachAI/maps/ ，其他資料查 https://hch-stack.github.io/GeoTeachAI/digest/ 。用繁體中文列出地區、年份、單位、數值、本站資料頁與原始來源。區分本站整理值和已查證的原站數字。無法連網或查不到時直說，不猜數字。製圖使用 Python，並從資料頁複製符合年份、地區、指標與圖種的完整瀏覽器製圖連結。未執行不宣稱已製圖。</pre><div class="actions"><button type="button" data-copy="geoSettings" aria-live="polite">複製簡版設定</button></div></details></section>
 <p id="firstTip">第一次使用？按「人口老化」試填，或直接寫下你的問題。</p>
 <form class="panel" id="prepare">
 <label for="question">1　你想探討什麼？</label>
