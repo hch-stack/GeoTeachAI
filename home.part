@@ -17,6 +17,7 @@
 <div class="hot"><span>常用主題</span><a href="comparedata/population.html">世界人口</a><a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
 </div>
 <div class="wrap">
+<details class="fastmaps"><summary>找各國折線圖、地形剖面或縣內高齡人數地圖</summary>@@BRIDGES@@</details>
 @@QUICK_MAPS@@
 @@DIGEST@@
 <div class="trio ways"><a class="way" href="curriculum.html"><b><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6q-5-4-10-2v15q5-2 10 2 5-4 10-2V4q-5-2-10 2v15M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1"/></svg></b><div><h3>依課綱找資料</h3><small>從學段與學習內容開始</small></div><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>

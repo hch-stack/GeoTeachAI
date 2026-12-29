@@ -112,7 +112,7 @@ class Digest:
         self.directory[g].append((theme,title,k,label))
     def finish(self):
         menu=header('地理資料、來源與 Python 製圖')+'<p>'+GUIDE+HELP+'</p>'
-        menu+='<p>'+shortcuts()+'</p>'
+        menu+=route_help()+'<p>'+shortcuts()+'</p>'
         for g,items in self.directory.items():
             title=self.groups[g]
             key='group-'+g
@@ -136,6 +136,7 @@ class Digest:
                     offset+=len(part)
             self.save(key,listing)
         self.save('index',menu)
+        add_bridges()
 
 
 def home():
@@ -145,3 +146,42 @@ def home():
     from text_atlas import ALIASES
     text += '<p>跨國及跨年地圖 '+ ' · '.join(link(url(k),title) for k,title in ALIASES.items())+'</p>'
     return text+'<p>'+HELP+'</p></details>'
+
+def city_counts():
+    links=[]
+    for r in read('api/stat-all.json').values():
+        if r['id']=='C08' and r['area'] not in ('county','town') and r['metric']=='age65' and r['kind']=='symbol':
+            links.append(link(r['url'],r['area']))
+    assert len(links)==22
+    return '<p><b>2025 年底各區 65 歲以上人數分級符號圖</b>（人數用圓形，高齡占比才用分層設色）<br>'+' · '.join(links)+'</p>'
+
+
+def route_help():
+    return ('<p>'+link(url('lines'),'單一國家跨年折線圖｜都市人口占比、人口、森林、經濟')+
+            ' · '+link(url('relief'),'158 條地形高程剖面｜依地名、南北或東西方向找圖')+'</p>')
+
+
+def add_bridges():
+    # Short indexes preserve direction and distinguish timeline links from single-year maps.
+    profiles=[c for b in read('core/index.json')['batches'] if b['group']=='profiles'
+              for c in read(b['url'].removeprefix(base))]
+    indicators={f for c in profiles for f in c['charts']}
+    lines=header('各國歷年折線圖｜2010–2024')+'<p>按經濟體讀各年數值與折線圖。全球單年分布圖不能代替歷年趨勢。缺值不補零。</p>'
+    lines+=' · '.join(link(url(c['id']),c['title'].split('｜')[0]) for c in profiles)
+    relief=header('高程剖面｜依沿線地名及方向選圖')+'<p>以沿線取樣高程為準，不代表山峰高度。切勿用其他方向的剖面替代。</p>'
+    for k,_,g,t,name,*_ in read('core/search.json'):
+        if g=='nature':
+            relief+=link(url(k),name.removesuffix('高程剖面'))+' · '
+        if g=='world' and k.removeprefix('WB-') in indicators:
+            for f in ROOT.glob(k+'*.html'):
+                if f.stem!=k and not f.stem.startswith(k+'-p'):continue
+                text=f.read_text()
+                prompt='<p>'+link(url('lines'),'要看單一國家歷年折線圖，請在這裡選國家')+'。下列年份製圖只顯示全球單年分布。</p>'
+                if prompt not in text:
+                    text=text.replace('</h1>','</h1>'+prompt,1)
+                    assert len(text.encode())<=LIMIT
+                    f.write_text(text)
+    for k,body in [('lines',lines),('relief',relief)]:
+        text=body+'</main></html>'
+        assert len(text.encode())<=LIMIT,(k,len(text.encode()))
+        (ROOT/(k+'.html')).write_text(text)

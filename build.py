@@ -211,7 +211,7 @@ extra['independent_observations']=site+'review/independent.json'
 import light
 topic_buttons='<p><a href="spatial/explore.html">自選全球範圍與圖層</a>　<a href="spatial/nature.html">比較地形、河川、氣候與土壤</a>　<a href="spatial/lab.html">用 Python 畫地震與火山地圖</a>　<a href="spatial/index.html">組合地形、氣候、河川與地震</a>　<a href="review/catalog.csv">查核清單</a></p><p><a href="inquiry/index.html">從地理問題找資料與查證方法</a></p>'+short_topics+'<details><summary>原有主題長清單</summary>'+light.publish(D,groups,site,dump)+'</details>'
 extra["light"]=site+"lite/index.json"
-import stat_catalog
+import stat_catalog, digest
 stat_links=stat_catalog.publish(R,site,dump)
 import core_index, plain_tables
 core_index.publish()
@@ -386,6 +386,8 @@ for k,i in D.items():
   if k in verified:schema['license']='https://creativecommons.org/licenses/by/4.0/'
   body+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
   desc=title+' · '+i['period']+' · '+i['unit']+' · CSV 與 Python 製圖'
+ if k=='C08':body=body.replace('</h1>','</h1>'+digest.city_counts(),1)
+ if '剖面' in title:body=body.replace('</h1>','</h1>'+digest.route_help(),1)
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
 page('participate.html','推薦資料與回報錯誤',P('participate.part').read_text())
 levels=''.join('<label><input type="radio" name="stage" value="'+level+'"'+(' checked' if level=='不指定' else '')+'>'+level+'</label>' for level in ['國小','國中','高中','不指定'])
@@ -422,11 +424,11 @@ def age_maps():
   assert maps,card
   parts.append('<li>'+link(f'data/{card}.html',card+' 原表')+' · '+link(packet['source'][0],'戶政司來源')+'<br>'+'<br>'.join(maps)+'</li>')
  return ''.join(parts)+'</ul></details>'
-import match_index, map_finder, quick_maps, digest
+import match_index, map_finder, quick_maps
 extra["digest"]=digest.START
 extra["map_finder"]=map_finder.GUIDE
 extra['matching']=site+'match/index.txt'
-home=P('home.part').read_text().replace('@@DIGEST@@',digest.home()).replace('@@QUICK_MAPS@@',quick_maps.publish()).replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+home=P('home.part').read_text().replace('@@DIGEST@@',digest.home()).replace('@@BRIDGES@@',digest.route_help()+digest.city_counts()).replace('@@QUICK_MAPS@@',quick_maps.publish()).replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']

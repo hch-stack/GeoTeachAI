@@ -70,3 +70,15 @@ class StaticDigest(unittest.TestCase):
             self.assertEqual(len(received),c['rows'],k)
             self.assertEqual(received,rows,k)
             self.assertEqual(found,charts[k],k)
+
+    def test_scope_choices(self):
+        cards=read('core/search.json')
+        for k,g in [('lines','profiles'),('relief','nature')]:
+            destinations=links((ROOT/(k+'.html')).read_text())
+            self.assertEqual({START+r[0]+'.html' for r in cards if r[2]==g},
+                             {u for u in destinations if u.startswith(START) and u.endswith('.html')})
+        counts={r['url'] for r in read('api/stat-all.json').values()
+                if r['id']=='C08' and r['kind']=='symbol' and r['metric']=='age65'
+                and r['area'] not in ('county','town')}
+        for f in ('index.html','data/C08.html'):
+            self.assertTrue(counts.issubset(links(Path(f).read_text())))
