@@ -1,0 +1,25 @@
+全臺鄉鎮市區｜若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+2025 全臺鄉鎮市區 分層設色圖 臺灣 368 鄉鎮市區｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/C08.txt
+2025 全臺鄉鎮市區 分級符號圖 臺灣 368 鄉鎮市區｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/C08.txt
+2025 全臺鄉鎮市區 點子圖 臺灣 368 鄉鎮市區｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/C08.txt
+2025 全臺鄉鎮市區 分級符號圖 臺灣 368 鄉鎮市區｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/C08.txt
+2025 全臺鄉鎮市區 點子圖 臺灣 368 鄉鎮市區｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/C08.txt
+2015 全臺鄉鎮市區 分層設色圖 2015 年底｜臺灣鄉鎮市區人口密度（人／平方公里）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=T36104-2015-density-shade-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/T36104.txt
+2020 全臺鄉鎮市區 分層設色圖 2020 年底｜臺灣鄉鎮市區人口密度（人／平方公里）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=T36109-2020-density-shade-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/T36109.txt
+2025 全臺鄉鎮市區 分層設色圖 2025 年底｜臺灣鄉鎮市區人口密度（人／平方公里）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=T36114-2025-density-shade-town
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/T36114.txt

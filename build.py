@@ -422,9 +422,10 @@ def age_maps():
   assert maps,card
   parts.append('<li>'+link(f'data/{card}.html',card+' 原表')+' · '+link(packet['source'][0],'戶政司來源')+'<br>'+'<br>'.join(maps)+'</li>')
  return ''.join(parts)+'</ul></details>'
-import match_index
+import match_index, map_finder
+extra["map_finder"]=map_finder.GUIDE
 extra['matching']=site+'match/index.txt'
-home=P('home.part').read_text().replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+home=P('home.part').read_text().replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']

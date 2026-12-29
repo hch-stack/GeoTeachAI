@@ -5,6 +5,22 @@
 經濟體包含地區，不能當成主權國家清單。未列者不補零。NY.GNP.PCAP.CD。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C05 重疊，勿重計。
 2019 年，202 個經濟體 · 當年美元 · 202 筆
 The World Bank: World Development Indicators: NY.GNP.PCAP.CD GNI per capita, Atlas method (current US$) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2019 全球 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-world
+2019 亞洲 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-asia
+2019 非洲 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-africa
+2019 歐洲 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-europe
+2019 北美洲 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-north
+2019 南美洲 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-south
+2019 大洋洲 分層設色圖 人均國民所得（Atlas 法）（當年美元） · 2019
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C36-2019-value-shade-oceania
 Python 人均國民所得（Atlas 法）（當年美元） · 2019 https://hch-stack.github.io/GeoTeachAI/?id=C36&year=2019&chart=map&method=quantile
 Python 人均國民所得（Atlas 法）（當年美元） · 2019 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C36&year=2019&chart=bar&top=5
 Python 人均國民所得（Atlas 法）（當年美元） · 2019 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C36&year=2019&chart=bar&top=10

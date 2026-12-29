@@ -1,0 +1,113 @@
+臺灣鄉鎮年齡結構｜幼年、青壯年、高齡人口、扶養比｜若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+2018 年底全臺鄉鎮市區 AGE2018
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2018.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=population
+2019 年底全臺鄉鎮市區 AGE2019
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2019.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=population
+2020 年底全臺鄉鎮市區 AGE2020
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2020.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=population
+2021 年底全臺鄉鎮市區 AGE2021
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2021.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=population
+2022 年底全臺鄉鎮市區 AGE2022
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2022.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=population
+2023 年底全臺鄉鎮市區 AGE2023
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2023.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=population
+2024 年底全臺鄉鎮市區 AGE2024
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2024.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=population
+2025 年底全臺鄉鎮市區 AGE2025
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/AGE2025.txt
+65 歲以上人口占比（%）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct
+扶養比（每百名 15–64 歲人口）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=dependency_ratio
+0–14 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=age0_14
+15–64 歲人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=age15_64
+65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=age65
+年底戶籍人口（人）
+https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=population

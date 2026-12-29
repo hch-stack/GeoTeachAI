@@ -5,6 +5,38 @@
 各年 12 月逐齡加總，與現住人口概念不同，2017 年以前以區域與村里名核重。
 2018–2020 · 人 · 66 筆
 內政部戶政司。GeoTeachAI 篩選欄位與期間、翻譯欄名。 原表「村里戶數、單一年齡人口（新增區域代碼）」。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2018 臺灣縣市 分層設色圖 臺灣 22 縣市｜2018 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2018-rate-shade-county
+2018 臺灣縣市 分級符號圖 臺灣 22 縣市｜2018 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2018-total-symbol-county
+2018 臺灣縣市 點子圖 臺灣 22 縣市｜2018 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2018-total-dot-county
+2018 臺灣縣市 分級符號圖 臺灣 22 縣市｜2018 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2018-age65-symbol-county
+2018 臺灣縣市 點子圖 臺灣 22 縣市｜2018 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2018-age65-dot-county
+2019 臺灣縣市 分層設色圖 臺灣 22 縣市｜2019 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2019-rate-shade-county
+2019 臺灣縣市 分級符號圖 臺灣 22 縣市｜2019 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2019-total-symbol-county
+2019 臺灣縣市 點子圖 臺灣 22 縣市｜2019 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2019-total-dot-county
+2019 臺灣縣市 分級符號圖 臺灣 22 縣市｜2019 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2019-age65-symbol-county
+2019 臺灣縣市 點子圖 臺灣 22 縣市｜2019 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2019-age65-dot-county
+2020 臺灣縣市 分層設色圖 臺灣 22 縣市｜2020 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2020-rate-shade-county
+2020 臺灣縣市 分級符號圖 臺灣 22 縣市｜2020 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2020-total-symbol-county
+2020 臺灣縣市 點子圖 臺灣 22 縣市｜2020 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2020-total-dot-county
+2020 臺灣縣市 分級符號圖 臺灣 22 縣市｜2020 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2020-age65-symbol-county
+2020 臺灣縣市 點子圖 臺灣 22 縣市｜2020 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C42-2020-age65-dot-county
 Python 臺灣 22 縣市｜2018 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=map&method=fixed&scale=county
 Python 臺灣 22 縣市｜2018 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=map&method=quantile&scale=county
 Python 臺灣 22 縣市｜2018 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C42&year=2018&chart=symbol&metric=total&scale=county

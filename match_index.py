@@ -91,7 +91,7 @@ def publish(site, groups):
             full.append(names.get(code,LABELS.get(code,code))+' '+url)
         add('core-'+g,caption,escape(line),'\n'.join(full))
 
-    guide = ['GeoTeachAI 地區、年份、指標及製圖網址。依主題和卡號字典順序讀分頁，同一卡號可能跨頁。每筆只使用列出的設定。',
+    guide = ['指定地區、圖種與年份先查 '+site+'map-finder/index.txt\nGeoTeachAI 地區、年份、指標及製圖網址。依主題和卡號字典順序讀分頁，同一卡號可能跨頁。每筆只使用列出的設定。',
              '先核對範圍、期間與單位，原始來源請見原表。缺資料時不得以相近地區或年份代替。']
     html = []
     files = set()

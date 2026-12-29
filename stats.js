@@ -90,6 +90,7 @@ el('copy').onclick=async()=>{
 try{
  ;[catalog,index]=await Promise.all([load('api/stat-all.json'),load('api/stat-maps.json')])
  const args=new URLSearchParams(location.search),key=args.get('map')
+ for(const tag of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(tag)
  const valid=args.size===1&&Object.hasOwn(catalog,key)
  el('kind').disabled=false
  for(const id of ['kind','dataset','area','metric'])el(id).onchange=()=>configure()

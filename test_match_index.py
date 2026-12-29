@@ -69,7 +69,7 @@ class Matching(unittest.TestCase):
         paths.remove(index)
         self.assertLessEqual(index.stat().st_size,LIMIT)
         files = {SITE+str(p) for p in paths}
-        self.assertEqual(files,{line.split()[-1] for line in index.read_text().splitlines()[2:]})
+        self.assertEqual(files,{line.split()[-1] for line in index.read_text().splitlines() if line.split()[-1].startswith(SITE+"match/")})
         self.assertTrue(files.issubset(self.home.urls))
         urls=Counter()
         for path in paths:

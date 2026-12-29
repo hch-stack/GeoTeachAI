@@ -5,6 +5,22 @@
 經濟體包含地區，不能當成主權國家清單。未列者不補零。分母與分子非整體及部分的關係，可超過 100。
 2022 年，217 個經濟體 · 每百人 · 217 筆
 The World Bank: World Development Indicators: SP.POP.DPND.OL Age dependency ratio, old (% of working-age population) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化。 GeoTeachAI 刪除不適用的三國範圍說明。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2022 全球 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-world
+2022 亞洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-asia
+2022 非洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-africa
+2022 歐洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-europe
+2022 北美洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-north
+2022 南美洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-south
+2022 大洋洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-oceania
 Python 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=map&method=quantile
 Python 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=bar&top=5
 Python 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=bar&top=10

@@ -5,6 +5,22 @@
 經濟體包含地區，不能當成主權國家清單。未列者不補零。SP.DYN.CDRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。
 2024 年，217 個經濟體 · ‰ · 217 筆
 The World Bank: World Development Indicators: SP.DYN.CDRT.IN Death rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2024 全球 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-world
+2024 亞洲 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-asia
+2024 非洲 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-africa
+2024 歐洲 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-europe
+2024 北美洲 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-north
+2024 南美洲 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-south
+2024 大洋洲 分層設色圖 粗死亡率（‰） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-oceania
 Python 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C38&year=2024&chart=map&method=quantile
 Python 粗死亡率（‰） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C38&year=2024&chart=bar&top=5
 Python 粗死亡率（‰） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C38&year=2024&chart=bar&top=10

@@ -5,6 +5,22 @@
 經濟體包含地區，不能當成主權國家清單。未列者不補零。受成本和價格影響，非產油量
 2018 年，197 個經濟體 · % · 197 筆
 The World Bank: World Development Indicators: NY.GDP.PETR.RT.ZS Oil rents (% of GDP) — The Changing Wealth of Nations, World Bank (WB), uri: https://www.worldbank.org/en/publication/changing-wealth-of-nations/data, note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations., publisher: World Bank (WB); Staff estimates, World Bank (WB), note: World Bank staff estimates based on sources and methods described in the World Bank's The Changing Wealth of Nations.。GeoTeachAI 節錄、欄名中文化。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2018 全球 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-world
+2018 亞洲 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-asia
+2018 非洲 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-africa
+2018 歐洲 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-europe
+2018 北美洲 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-north
+2018 南美洲 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-south
+2018 大洋洲 分層設色圖 石油租占GDP（%） · 2018
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-oceania
 Python 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=map&method=quantile
 Python 石油租占GDP（%） · 2018 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=bar&top=5
 Python 石油租占GDP（%） · 2018 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=bar&top=10

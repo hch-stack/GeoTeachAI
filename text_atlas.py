@@ -102,6 +102,10 @@ def publish():
             register(k,g,c['theme'],title,head,cols,rows)
     for topic in read('index.json')['topics']:
         groups['original-'+Path(topic['file']).stem]=topic['topic']
+    import map_finder
+    stat=defaultdict(list)
+    for r,title in map_finder.descriptions():
+        stat[r['id']].append(title+'\n'+r['url'])
     packets={v['card'] for v in read('api/tables.json')['tables']}
     for k,c in read('api/cards.json').items():
         g='original-'+c['topic']
@@ -111,7 +115,9 @@ def publish():
             d=read('api/tables/'+k+'.json')
             cols,rows=d['fields'],d['rows']
             head.extend([str(d['period'])+' · '+str(d['unit'])+' · '+str(len(rows))+' 筆',d['credit']])
-            links=['Python '+v['title']+' '+v['url'] for v in d['routes']]
+            links=stat[k]+['Python '+v['title']+' '+v['url'] for v in d['routes']]
+            if stat[k]:
+                head.append(map_finder.TIP+'\n'+map_finder.GUIDE)
             if sum(len(l.encode()) for l in links)>9000:
                 pages('plots-'+k,c['title'],links)
                 head.append('所有製圖網址 '+dest('plots-'+k))
@@ -134,7 +140,7 @@ def publish():
           '\t'.join(pop['fields'][:6]+['Python 折線圖']))
     b=read('comparedata/brazil.json')
     write('brazil',b['title']+'\n'+RULE+'\n普查與年中估計口徑不同。僅世界銀行折線圖 '+b['chart']+'\n'+b['html']+'\n'+'\n'.join('\t'.join(map(clean,row)) for row in [b['fields'],*b['rows']]))
-    guide=['GeoTeachAI｜依教師提問找原值、來源與 Python 圖表',RULE,
+    guide=['GeoTeachAI｜依教師提問找原值、來源與 Python 圖表',RULE,map_finder.TIP,map_finder.GUIDE,
            '同年比較用同一指標。跨年變化量＝期末減期初，正基期的變化率＝變化量除以期初乘 100%。占比之差用百分點。不能由共同變化推論因果。',
            '查不到時請貼資料卡原值 '+base+'handoff.html', '已知卡號可用 '+URL+'cards.json']
     guide.extend(q+' '+dest(k) for q,k in DIRECT)

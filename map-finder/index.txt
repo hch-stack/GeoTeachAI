@@ -1,0 +1,213 @@
+GeoTeachAI｜Python 地圖，先選地區，再選年份與指標。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+核算請用原值與來源頁，列出實讀數值和原始機關網址。原站未開啟須明說。點子位置只供示意。
+全球 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/world-1.txt
+亞洲 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/asia-1.txt
+非洲 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/africa-1.txt
+歐洲 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/europe-1.txt
+北美洲 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/north-1.txt
+南美洲 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/south-1.txt
+大洋洲 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/oceania-1.txt
+臺灣縣市 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/county-1.txt
+全臺鄉鎮市區 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/town-1.txt
+單一縣市內各鄉鎮市區｜人口 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/local-1.txt
+單一縣市內各鄉鎮市區｜人口 2
+https://hch-stack.github.io/GeoTeachAI/map-finder/local-2.txt
+臺灣縣市農業｜種植面積、產量、點子圖、分級符號圖 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/county-farm-1.txt
+全臺鄉鎮市區農業｜種植面積、產量、點子圖、分級符號圖 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/town-farm-1.txt
+地形等值線｜臺灣周邊、喜馬拉雅山區、安地斯山中段、東非、阿爾卑斯山區、日本周邊 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/terrain-1.txt
+臺灣鄉鎮年齡結構｜幼年、青壯年、高齡人口、扶養比 1
+https://hch-stack.github.io/GeoTeachAI/map-finder/ages-1.txt
+2022  等值線圖 臺灣周邊｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 119, 21, 123, 26
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-taiwan
+2022  等值線圖 喜馬拉雅山區｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 74, 24, 98, 38
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-himalaya
+2022  等值線圖 安地斯山中段｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） -82, -27, -62, -8
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-andes
+2022  等值線圖 東非｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 28, -12, 48, 14
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-eastafrica
+2022  等值線圖 阿爾卑斯山區｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 4, 43, 17, 49
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-alps
+2022  等值線圖 日本周邊｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 128, 30, 146, 46
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-japan
+統計地圖完整網址為 https://hch-stack.github.io/GeoTeachAI/stats.html?map= 加下列同列代碼及其允許的結尾。範圍代碼 全球=world、亞洲=asia、非洲=africa、歐洲=europe、北美洲=north、南美洲=south、大洋洲=oceania、臺灣縣市=county、全臺鄉鎮市區=town
+shade 分層設色圖、symbol 分級符號圖、dot 點子圖。中文縣市名請使用網址編碼。
+2022 年 65 歲以上人口比例（%）· 分位數 C02-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+人均國民所得（Atlas 法）（當年美元） · 2022 C05-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+2025 年底高齡人口比例（%）· 分位數 C08-2025-rate-shade- 結尾 county,town,連江縣,金門縣,宜蘭縣,新竹縣,苗栗縣,彰化縣,南投縣,雲林縣,嘉義縣,屏東縣,臺東縣,花蓮縣,澎湖縣,基隆市,新竹市,嘉義市,臺北市,高雄市,新北市,臺中市,臺南市,桃園市
+2025 年底總人口（人） C08-2025-total-symbol- 結尾 county,town,連江縣,金門縣,宜蘭縣,新竹縣,苗栗縣,彰化縣,南投縣,雲林縣,嘉義縣,屏東縣,臺東縣,花蓮縣,澎湖縣,基隆市,新竹市,嘉義市,臺北市,高雄市,新北市,臺中市,臺南市,桃園市
+2025 年底總人口（人） C08-2025-total-dot- 結尾 county,town,連江縣,金門縣,宜蘭縣,新竹縣,苗栗縣,彰化縣,南投縣,雲林縣,嘉義縣,屏東縣,臺東縣,花蓮縣,澎湖縣,基隆市,新竹市,嘉義市,臺北市,高雄市,新北市,臺中市,臺南市,桃園市
+2025 年底65 歲以上人口（人） C08-2025-age65-symbol- 結尾 county,town,連江縣,金門縣,宜蘭縣,新竹縣,苗栗縣,彰化縣,南投縣,雲林縣,嘉義縣,屏東縣,臺東縣,花蓮縣,澎湖縣,基隆市,新竹市,嘉義市,臺北市,高雄市,新北市,臺中市,臺南市,桃園市
+2025 年底65 歲以上人口（人） C08-2025-age65-dot- 結尾 county,town,連江縣,金門縣,宜蘭縣,新竹縣,苗栗縣,彰化縣,南投縣,雲林縣,嘉義縣,屏東縣,臺東縣,花蓮縣,澎湖縣,基隆市,新竹市,嘉義市,臺北市,高雄市,新北市,臺中市,臺南市,桃園市
+都市人口年成長率（%） · 2024 C100-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+十五至六十四歲人口占比（%） · 2024 C102-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+總扶養比（每百名15至64歲人口） · 2024 C103-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+嬰兒死亡率（每千活產） · 2024 C104-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+使用網際網路人口占比（%） · 2011 C105-2011-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+成人識字率（%） · 2011 C106-2011-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+陸域及海洋保護區占比（%） · 2024 C110-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+製造業附加價值占 GDP（%） · 2022 C16-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+百萬以上城市人口占全體人口（%） · 2022 C18-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+服務業附加價值占 GDP（%） · 2022 C20-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+人均 GDP（當年美元） · 2011 C26-2011-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+出生時平均餘命（歲） · 2024 C29-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+百萬以上城市人口占全體人口（%） · 2024 C30-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+可使用電力人口比例（%） · 2024 C31-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+服務業附加價值占 GDP（%） · 2017 C32-2017-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+人均國民所得（Atlas 法）（當年美元） · 2019 C36-2019-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+粗出生率（‰） · 2024 C37-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+粗死亡率（‰） · 2024 C38-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+實質 GDP 年增率（%） · 2018 C40-2018-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+2017 年底高齡人口比例（%）· 分位數 C41-2017-rate-shade- 結尾 county
+2017 年底總人口（人） C41-2017-total-symbol- 結尾 county
+2017 年底總人口（人） C41-2017-total-dot- 結尾 county
+2017 年底65 歲以上人口（人） C41-2017-age65-symbol- 結尾 county
+2017 年底65 歲以上人口（人） C41-2017-age65-dot- 結尾 county
+2018 年底高齡人口比例（%）· 分位數 C42-2018-rate-shade- 結尾 county
+2018 年底總人口（人） C42-2018-total-symbol- 結尾 county
+2018 年底總人口（人） C42-2018-total-dot- 結尾 county
+2018 年底65 歲以上人口（人） C42-2018-age65-symbol- 結尾 county
+2018 年底65 歲以上人口（人） C42-2018-age65-dot- 結尾 county
+2019 年底高齡人口比例（%）· 分位數 C42-2019-rate-shade- 結尾 county
+2019 年底總人口（人） C42-2019-total-symbol- 結尾 county
+2019 年底總人口（人） C42-2019-total-dot- 結尾 county
+2019 年底65 歲以上人口（人） C42-2019-age65-symbol- 結尾 county
+2019 年底65 歲以上人口（人） C42-2019-age65-dot- 結尾 county
+2020 年底高齡人口比例（%）· 分位數 C42-2020-rate-shade- 結尾 county
+2020 年底總人口（人） C42-2020-total-symbol- 結尾 county
+2020 年底總人口（人） C42-2020-total-dot- 結尾 county
+2020 年底65 歲以上人口（人） C42-2020-age65-symbol- 結尾 county
+2020 年底65 歲以上人口（人） C42-2020-age65-dot- 結尾 county
+2025 年底高齡人口比例 C49-2025-rate-shade- 結尾 臺中市
+每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 C50-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 C51-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+燃料進口占比（%） · 2022 C52-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+商品服務進口占GDP（%） · 2018 C71-2018-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+商品服務貿易占GDP（%） · 2018 C72-2018-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+可耕地占土地面積（%） · 2022 C75-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+糧食生產指數（2014–2016＝100） · 2022 C84-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+肥料施用強度（公斤／公頃可耕地） · 2020 C85-2020-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+礦產租占GDP（%） · 2014 C86-2014-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+石油租占GDP（%） · 2018 C87-2018-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+礦石與金屬占商品出口（%） · 2017 C88-2017-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+製成品占商品出口（%） · 2017 C89-2017-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+工業含營造業增加值占GDP（%） · 2015 C90-2015-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+人均用電量（度／人） · 2014 C92-2014-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+國際移民存量占人口（%） · 2024 C99-2024-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+女性出生時預期壽命（歲） · 2022 D101-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+男性出生時預期壽命（歲） · 2022 D102-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+消費者物價通膨年增率（%） · 2022 D103-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+購買力平價人均GDP（當年國際元） · 2022 D105-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 D106-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+五歲以下死亡率（每千活產） · 2022 D107-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+總失業率（ILO模型）（勞動力百分比） · 2022 D108-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+小學規定修業年數（年） · 2022 D111-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+中等教育規定修業年數（年） · 2022 D112-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+畜產生產指數（2014至2016平均為100） · 2022 D113-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+高科技產品占製造品出口（%） · 2022 D114-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+食品占商品進口（%） · 2022 D115-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+男性上網比例（男性人口百分比） · 2022 D117-2022-value-shade- 結尾 world,asia,africa,europe,north,south
+收到個人匯款占GDP（%） · 2022 D118-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+外人直接投資淨流入占GDP（%） · 2022 D119-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
+研發支出占GDP（%） · 2022 D120-2022-value-shade- 結尾 world,asia,africa,europe,north,south
+2025 硬質玉米｜各縣市種植面積（公頃） FARM001C-2025-area-symbol- 結尾 county
+2025 硬質玉米｜各縣市種植面積（公頃） FARM001C-2025-area-dot- 結尾 county
+2025 硬質玉米｜各縣市收量（公斤） FARM001C-2025-yield-symbol- 結尾 county
+2025 硬質玉米｜各縣市收量（公斤） FARM001C-2025-yield-dot- 結尾 county
+2025 硬質玉米｜各鄉鎮市區種植面積（公頃） FARM001T-2025-area-symbol- 結尾 town
+2025 硬質玉米｜各鄉鎮市區種植面積（公頃） FARM001T-2025-area-dot- 結尾 town
+2025 硬質玉米｜各鄉鎮市區收量（公斤） FARM001T-2025-yield-symbol- 結尾 town
+2025 硬質玉米｜各鄉鎮市區收量（公斤） FARM001T-2025-yield-dot- 結尾 town
+2025 食用玉米｜各縣市種植面積（公頃） FARM002C-2025-area-symbol- 結尾 county
+2025 食用玉米｜各縣市種植面積（公頃） FARM002C-2025-area-dot- 結尾 county
+2025 食用玉米｜各縣市收量（公斤） FARM002C-2025-yield-symbol- 結尾 county
+2025 食用玉米｜各縣市收量（公斤） FARM002C-2025-yield-dot- 結尾 county
+2025 食用玉米｜各鄉鎮市區種植面積（公頃） FARM002T-2025-area-symbol- 結尾 town
+2025 食用玉米｜各鄉鎮市區種植面積（公頃） FARM002T-2025-area-dot- 結尾 town
+2025 食用玉米｜各鄉鎮市區收量（公斤） FARM002T-2025-yield-symbol- 結尾 town
+2025 食用玉米｜各鄉鎮市區收量（公斤） FARM002T-2025-yield-dot- 結尾 town
+2025 甘藷｜各縣市種植面積（公頃） FARM201C-2025-area-symbol- 結尾 county
+2025 甘藷｜各縣市種植面積（公頃） FARM201C-2025-area-dot- 結尾 county
+2025 甘藷｜各縣市收量（公斤） FARM201C-2025-yield-symbol- 結尾 county
+2025 甘藷｜各縣市收量（公斤） FARM201C-2025-yield-dot- 結尾 county
+2025 甘藷｜各鄉鎮市區種植面積（公頃） FARM201T-2025-area-symbol- 結尾 town
+2025 甘藷｜各鄉鎮市區種植面積（公頃） FARM201T-2025-area-dot- 結尾 town
+2025 甘藷｜各鄉鎮市區收量（公斤） FARM201T-2025-yield-symbol- 結尾 town
+2025 甘藷｜各鄉鎮市區收量（公斤） FARM201T-2025-yield-dot- 結尾 town
+2025 茶葉（茶）｜各縣市種植面積（公頃） FARM305C-2025-area-symbol- 結尾 county
+2025 茶葉（茶）｜各縣市種植面積（公頃） FARM305C-2025-area-dot- 結尾 county
+2025 茶葉（茶）｜各縣市收量（公斤） FARM305C-2025-yield-symbol- 結尾 county
+2025 茶葉（茶）｜各縣市收量（公斤） FARM305C-2025-yield-dot- 結尾 county
+2025 茶葉（茶）｜各鄉鎮市區種植面積（公頃） FARM305T-2025-area-symbol- 結尾 town
+2025 茶葉（茶）｜各鄉鎮市區種植面積（公頃） FARM305T-2025-area-dot- 結尾 town
+2025 茶葉（茶）｜各鄉鎮市區收量（公斤） FARM305T-2025-yield-symbol- 結尾 town
+2025 茶葉（茶）｜各鄉鎮市區收量（公斤） FARM305T-2025-yield-dot- 結尾 town
+2025 甘藍｜各縣市種植面積（公頃） FARM419C-2025-area-symbol- 結尾 county
+2025 甘藍｜各縣市種植面積（公頃） FARM419C-2025-area-dot- 結尾 county
+2025 甘藍｜各縣市收量（公斤） FARM419C-2025-yield-symbol- 結尾 county
+2025 甘藍｜各縣市收量（公斤） FARM419C-2025-yield-dot- 結尾 county
+2025 甘藍｜各鄉鎮市區種植面積（公頃） FARM419T-2025-area-symbol- 結尾 town
+2025 甘藍｜各鄉鎮市區種植面積（公頃） FARM419T-2025-area-dot- 結尾 town
+2025 甘藍｜各鄉鎮市區收量（公斤） FARM419T-2025-yield-symbol- 結尾 town
+2025 甘藍｜各鄉鎮市區收量（公斤） FARM419T-2025-yield-dot- 結尾 town
+2025 香蕉｜各縣市種植面積（公頃） FARM601C-2025-area-symbol- 結尾 county
+2025 香蕉｜各縣市種植面積（公頃） FARM601C-2025-area-dot- 結尾 county
+2025 香蕉｜各縣市收量（公斤） FARM601C-2025-yield-symbol- 結尾 county
+2025 香蕉｜各縣市收量（公斤） FARM601C-2025-yield-dot- 結尾 county
+2025 香蕉｜各鄉鎮市區種植面積（公頃） FARM601T-2025-area-symbol- 結尾 town
+2025 香蕉｜各鄉鎮市區種植面積（公頃） FARM601T-2025-area-dot- 結尾 town
+2025 香蕉｜各鄉鎮市區收量（公斤） FARM601T-2025-yield-symbol- 結尾 town
+2025 香蕉｜各鄉鎮市區收量（公斤） FARM601T-2025-yield-dot- 結尾 town
+2025 鳳梨｜各縣市種植面積（公頃） FARM602C-2025-area-symbol- 結尾 county
+2025 鳳梨｜各縣市種植面積（公頃） FARM602C-2025-area-dot- 結尾 county
+2025 鳳梨｜各縣市收量（公斤） FARM602C-2025-yield-symbol- 結尾 county
+2025 鳳梨｜各縣市收量（公斤） FARM602C-2025-yield-dot- 結尾 county
+2025 鳳梨｜各鄉鎮市區種植面積（公頃） FARM602T-2025-area-symbol- 結尾 town
+2025 鳳梨｜各鄉鎮市區種植面積（公頃） FARM602T-2025-area-dot- 結尾 town
+2025 鳳梨｜各鄉鎮市區收量（公斤） FARM602T-2025-yield-symbol- 結尾 town
+2025 鳳梨｜各鄉鎮市區收量（公斤） FARM602T-2025-yield-dot- 結尾 town
+2025 本地種芒果｜各縣市種植面積（公頃） FARM620C-2025-area-symbol- 結尾 county
+2025 本地種芒果｜各縣市種植面積（公頃） FARM620C-2025-area-dot- 結尾 county
+2025 本地種芒果｜各縣市收量（公斤） FARM620C-2025-yield-symbol- 結尾 county
+2025 本地種芒果｜各縣市收量（公斤） FARM620C-2025-yield-dot- 結尾 county
+2025 本地種芒果｜各鄉鎮市區種植面積（公頃） FARM620T-2025-area-symbol- 結尾 town
+2025 本地種芒果｜各鄉鎮市區種植面積（公頃） FARM620T-2025-area-dot- 結尾 town
+2025 本地種芒果｜各鄉鎮市區收量（公斤） FARM620T-2025-yield-symbol- 結尾 town
+2025 本地種芒果｜各鄉鎮市區收量（公斤） FARM620T-2025-yield-dot- 結尾 town
+2025 改良種芒果｜各縣市種植面積（公頃） FARM621C-2025-area-symbol- 結尾 county
+2025 改良種芒果｜各縣市種植面積（公頃） FARM621C-2025-area-dot- 結尾 county
+2025 改良種芒果｜各縣市收量（公斤） FARM621C-2025-yield-symbol- 結尾 county
+2025 改良種芒果｜各縣市收量（公斤） FARM621C-2025-yield-dot- 結尾 county
+2025 改良種芒果｜各鄉鎮市區種植面積（公頃） FARM621T-2025-area-symbol- 結尾 town
+2025 改良種芒果｜各鄉鎮市區種植面積（公頃） FARM621T-2025-area-dot- 結尾 town
+2025 改良種芒果｜各鄉鎮市區收量（公斤） FARM621T-2025-yield-symbol- 結尾 town
+2025 改良種芒果｜各鄉鎮市區收量（公斤） FARM621T-2025-yield-dot- 結尾 town
+2025 稻米（六類稻作）｜各縣市實際種植面積（公頃） FARMRICEC-2025-area-symbol- 結尾 county
+2025 稻米（六類稻作）｜各縣市實際種植面積（公頃） FARMRICEC-2025-area-dot- 結尾 county
+2025 稻米（六類稻作）｜各縣市稻穀總產量（公斤） FARMRICEC-2025-yield-symbol- 結尾 county
+2025 稻米（六類稻作）｜各縣市稻穀總產量（公斤） FARMRICEC-2025-yield-dot- 結尾 county
+2025 稻米（六類稻作）｜各鄉鎮市區實際種植面積（公頃） FARMRICET-2025-area-symbol- 結尾 town
+2025 稻米（六類稻作）｜各鄉鎮市區實際種植面積（公頃） FARMRICET-2025-area-dot- 結尾 town
+2025 稻米（六類稻作）｜各鄉鎮市區稻穀總產量（公斤） FARMRICET-2025-yield-symbol- 結尾 town
+2025 稻米（六類稻作）｜各鄉鎮市區稻穀總產量（公斤） FARMRICET-2025-yield-dot- 結尾 town
+臺灣鄉鎮市區人口密度（人／平方公里） T36104-2015-density-shade- 結尾 town
+臺灣鄉鎮市區人口密度（人／平方公里） T36109-2020-density-shade- 結尾 town
+臺灣鄉鎮市區人口密度（人／平方公里） T36114-2025-density-shade- 結尾 town
+全臺鄉鎮市區年齡結構，各年份資料代碼 AGE2018, AGE2019, AGE2020, AGE2021, AGE2022, AGE2023, AGE2024, AGE2025
+原表 https://hch-stack.github.io/GeoTeachAI/answers/{代碼}.txt
+製圖 https://hch-stack.github.io/GeoTeachAI/core.html?id={代碼}&plot={選項}
+選項 0–14 歲人口（人）=age0_14, 15–64 歲人口（人）=age15_64, 65 歲以上人口（人）=age65, 扶養比（每百名 15–64 歲人口）=dependency_ratio, 年底戶籍人口（人）=population, 65 歲以上人口占比（%）=senior_pct
+其他圖表 https://hch-stack.github.io/GeoTeachAI/match/index.txt

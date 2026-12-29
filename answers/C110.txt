@@ -5,6 +5,22 @@
 經濟體包含地區，不能當成主權國家清單。未列者不補零。不代表實際保育效果，分母為總領域面積，海陸範圍依來源定義
 2024 年，213 個經濟體 · % · 213 筆
 The World Bank: World Development Indicators: ER.PTD.TOTL.ZS Terrestrial and marine protected areas (% of total territorial area) — Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405; International Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516。GeoTeachAI 節錄、欄名中文化。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2024 全球 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-world
+2024 亞洲 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-asia
+2024 非洲 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-africa
+2024 歐洲 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-europe
+2024 北美洲 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-north
+2024 南美洲 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-south
+2024 大洋洲 分層設色圖 陸域及海洋保護區占比（%） · 2024
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-oceania
 Python 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=map&method=quantile
 Python 陸域及海洋保護區占比（%） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=bar&top=5
 Python 陸域及海洋保護區占比（%） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=bar&top=10

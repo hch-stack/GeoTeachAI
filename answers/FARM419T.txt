@@ -6,6 +6,16 @@
 未列地區不是零。全年面積可重複計作，不等於土地面積。勿混加縣市與鄉鎮。依本表原值，其他報表或加總可能有尾差。部分鄉鎮收量與另一張鄉鎮表相差 1–4 公斤，見查核紀錄。
 2025 年全年作 · 公頃、公斤 · 292 筆
 農業部農糧署農情報告資源網，GeoTeachAI 整理及配對行政區。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2025 全臺鄉鎮市區 分級符號圖 2025 甘藍｜各鄉鎮市區種植面積（公頃）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=FARM419T-2025-area-symbol-town
+2025 全臺鄉鎮市區 點子圖 2025 甘藍｜各鄉鎮市區種植面積（公頃）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=FARM419T-2025-area-dot-town
+2025 全臺鄉鎮市區 分級符號圖 2025 甘藍｜各鄉鎮市區收量（公斤）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=FARM419T-2025-yield-symbol-town
+2025 全臺鄉鎮市區 點子圖 2025 甘藍｜各鄉鎮市區收量（公斤）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=FARM419T-2025-yield-dot-town
 Python 2025 甘藍｜各鄉鎮市區種植面積（公頃） https://hch-stack.github.io/GeoTeachAI/?id=FARM419T&year=2025&chart=symbol&metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&scale=town
 Python 2025 甘藍｜各鄉鎮市區收量（公斤） https://hch-stack.github.io/GeoTeachAI/?id=FARM419T&year=2025&chart=symbol&metric=%E6%94%B6%E9%87%8F&scale=town
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

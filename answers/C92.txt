@@ -5,6 +5,22 @@
 經濟體包含地區，不能當成主權國家清單。未列者不補零。非家庭電費
 2014 年，150 個經濟體 · 度／人 · 150 筆
 The World Bank: World Development Indicators: EG.USE.ELEC.KH.PC Electric power consumption (kWh per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2014 全球 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-world
+2014 亞洲 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-asia
+2014 非洲 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-africa
+2014 歐洲 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-europe
+2014 北美洲 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-north
+2014 南美洲 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-south
+2014 大洋洲 分層設色圖 人均用電量（度／人） · 2014
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-oceania
 Python 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=map&method=quantile
 Python 人均用電量（度／人） · 2014 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=bar&top=5
 Python 人均用電量（度／人） · 2014 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=bar&top=10

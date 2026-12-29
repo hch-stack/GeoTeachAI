@@ -1,4 +1,246 @@
+第 1/2 頁，本頁 168 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/plots-C08.txt
+下一頁 https://hch-stack.github.io/GeoTeachAI/answers/plots-C08--2.txt
 12 月戶籍人口與 65 歲以上人數
+2025 臺灣縣市 分層設色圖 臺灣 22 縣市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-county
+2025 臺灣縣市 分級符號圖 臺灣 22 縣市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-county
+2025 臺灣縣市 點子圖 臺灣 22 縣市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-county
+2025 臺灣縣市 分級符號圖 臺灣 22 縣市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-county
+2025 臺灣縣市 點子圖 臺灣 22 縣市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-county
+2025 全臺鄉鎮市區 分層設色圖 臺灣 368 鄉鎮市區｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-town
+2025 全臺鄉鎮市區 分級符號圖 臺灣 368 鄉鎮市區｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-town
+2025 全臺鄉鎮市區 點子圖 臺灣 368 鄉鎮市區｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-town
+2025 全臺鄉鎮市區 分級符號圖 臺灣 368 鄉鎮市區｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-town
+2025 全臺鄉鎮市區 點子圖 臺灣 368 鄉鎮市區｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-town
+2025  分層設色圖 連江縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E9%80%A3%E6%B1%9F%E7%B8%A3
+2025  分級符號圖 連江縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E9%80%A3%E6%B1%9F%E7%B8%A3
+2025  點子圖 連江縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E9%80%A3%E6%B1%9F%E7%B8%A3
+2025  分級符號圖 連江縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E9%80%A3%E6%B1%9F%E7%B8%A3
+2025  點子圖 連江縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E9%80%A3%E6%B1%9F%E7%B8%A3
+2025  分層設色圖 金門縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E9%87%91%E9%96%80%E7%B8%A3
+2025  分級符號圖 金門縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E9%87%91%E9%96%80%E7%B8%A3
+2025  點子圖 金門縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E9%87%91%E9%96%80%E7%B8%A3
+2025  分級符號圖 金門縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E9%87%91%E9%96%80%E7%B8%A3
+2025  點子圖 金門縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E9%87%91%E9%96%80%E7%B8%A3
+2025  分層設色圖 宜蘭縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%AE%9C%E8%98%AD%E7%B8%A3
+2025  分級符號圖 宜蘭縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%AE%9C%E8%98%AD%E7%B8%A3
+2025  點子圖 宜蘭縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%AE%9C%E8%98%AD%E7%B8%A3
+2025  分級符號圖 宜蘭縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%AE%9C%E8%98%AD%E7%B8%A3
+2025  點子圖 宜蘭縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%AE%9C%E8%98%AD%E7%B8%A3
+2025  分層設色圖 新竹縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E6%96%B0%E7%AB%B9%E7%B8%A3
+2025  分級符號圖 新竹縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E6%96%B0%E7%AB%B9%E7%B8%A3
+2025  點子圖 新竹縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E6%96%B0%E7%AB%B9%E7%B8%A3
+2025  分級符號圖 新竹縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E6%96%B0%E7%AB%B9%E7%B8%A3
+2025  點子圖 新竹縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E6%96%B0%E7%AB%B9%E7%B8%A3
+2025  分層設色圖 苗栗縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E8%8B%97%E6%A0%97%E7%B8%A3
+2025  分級符號圖 苗栗縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E8%8B%97%E6%A0%97%E7%B8%A3
+2025  點子圖 苗栗縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E8%8B%97%E6%A0%97%E7%B8%A3
+2025  分級符號圖 苗栗縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%8B%97%E6%A0%97%E7%B8%A3
+2025  點子圖 苗栗縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E8%8B%97%E6%A0%97%E7%B8%A3
+2025  分層設色圖 彰化縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%BD%B0%E5%8C%96%E7%B8%A3
+2025  分級符號圖 彰化縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%BD%B0%E5%8C%96%E7%B8%A3
+2025  點子圖 彰化縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%BD%B0%E5%8C%96%E7%B8%A3
+2025  分級符號圖 彰化縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%BD%B0%E5%8C%96%E7%B8%A3
+2025  點子圖 彰化縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%BD%B0%E5%8C%96%E7%B8%A3
+2025  分層設色圖 南投縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%8D%97%E6%8A%95%E7%B8%A3
+2025  分級符號圖 南投縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%8D%97%E6%8A%95%E7%B8%A3
+2025  點子圖 南投縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%8D%97%E6%8A%95%E7%B8%A3
+2025  分級符號圖 南投縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%8D%97%E6%8A%95%E7%B8%A3
+2025  點子圖 南投縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%8D%97%E6%8A%95%E7%B8%A3
+2025  分層設色圖 雲林縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E9%9B%B2%E6%9E%97%E7%B8%A3
+2025  分級符號圖 雲林縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E9%9B%B2%E6%9E%97%E7%B8%A3
+2025  點子圖 雲林縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E9%9B%B2%E6%9E%97%E7%B8%A3
+2025  分級符號圖 雲林縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E9%9B%B2%E6%9E%97%E7%B8%A3
+2025  點子圖 雲林縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E9%9B%B2%E6%9E%97%E7%B8%A3
+2025  分層設色圖 嘉義縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%98%89%E7%BE%A9%E7%B8%A3
+2025  分級符號圖 嘉義縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%98%89%E7%BE%A9%E7%B8%A3
+2025  點子圖 嘉義縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%98%89%E7%BE%A9%E7%B8%A3
+2025  分級符號圖 嘉義縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%98%89%E7%BE%A9%E7%B8%A3
+2025  點子圖 嘉義縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%98%89%E7%BE%A9%E7%B8%A3
+2025  分層設色圖 屏東縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%B1%8F%E6%9D%B1%E7%B8%A3
+2025  分級符號圖 屏東縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%B1%8F%E6%9D%B1%E7%B8%A3
+2025  點子圖 屏東縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%B1%8F%E6%9D%B1%E7%B8%A3
+2025  分級符號圖 屏東縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%B1%8F%E6%9D%B1%E7%B8%A3
+2025  點子圖 屏東縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%B1%8F%E6%9D%B1%E7%B8%A3
+2025  分層設色圖 臺東縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E8%87%BA%E6%9D%B1%E7%B8%A3
+2025  分級符號圖 臺東縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E8%87%BA%E6%9D%B1%E7%B8%A3
+2025  點子圖 臺東縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E8%87%BA%E6%9D%B1%E7%B8%A3
+2025  分級符號圖 臺東縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%87%BA%E6%9D%B1%E7%B8%A3
+2025  點子圖 臺東縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E8%87%BA%E6%9D%B1%E7%B8%A3
+2025  分層設色圖 花蓮縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E8%8A%B1%E8%93%AE%E7%B8%A3
+2025  分級符號圖 花蓮縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E8%8A%B1%E8%93%AE%E7%B8%A3
+2025  點子圖 花蓮縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E8%8A%B1%E8%93%AE%E7%B8%A3
+2025  分級符號圖 花蓮縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%8A%B1%E8%93%AE%E7%B8%A3
+2025  點子圖 花蓮縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E8%8A%B1%E8%93%AE%E7%B8%A3
+2025  分層設色圖 澎湖縣｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E6%BE%8E%E6%B9%96%E7%B8%A3
+2025  分級符號圖 澎湖縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E6%BE%8E%E6%B9%96%E7%B8%A3
+2025  點子圖 澎湖縣｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E6%BE%8E%E6%B9%96%E7%B8%A3
+2025  分級符號圖 澎湖縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E6%BE%8E%E6%B9%96%E7%B8%A3
+2025  點子圖 澎湖縣｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E6%BE%8E%E6%B9%96%E7%B8%A3
+2025  分層設色圖 基隆市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%9F%BA%E9%9A%86%E5%B8%82
+2025  分級符號圖 基隆市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%9F%BA%E9%9A%86%E5%B8%82
+2025  點子圖 基隆市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%9F%BA%E9%9A%86%E5%B8%82
+2025  分級符號圖 基隆市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%9F%BA%E9%9A%86%E5%B8%82
+2025  點子圖 基隆市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%9F%BA%E9%9A%86%E5%B8%82
+2025  分層設色圖 新竹市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E6%96%B0%E7%AB%B9%E5%B8%82
+2025  分級符號圖 新竹市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E6%96%B0%E7%AB%B9%E5%B8%82
+2025  點子圖 新竹市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E6%96%B0%E7%AB%B9%E5%B8%82
+2025  分級符號圖 新竹市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E6%96%B0%E7%AB%B9%E5%B8%82
+2025  點子圖 新竹市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E6%96%B0%E7%AB%B9%E5%B8%82
+2025  分層設色圖 嘉義市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E5%98%89%E7%BE%A9%E5%B8%82
+2025  分級符號圖 嘉義市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E5%98%89%E7%BE%A9%E5%B8%82
+2025  點子圖 嘉義市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E5%98%89%E7%BE%A9%E5%B8%82
+2025  分級符號圖 嘉義市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E5%98%89%E7%BE%A9%E5%B8%82
+2025  點子圖 嘉義市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E5%98%89%E7%BE%A9%E5%B8%82
+2025  分層設色圖 臺北市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E8%87%BA%E5%8C%97%E5%B8%82
+2025  分級符號圖 臺北市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E8%87%BA%E5%8C%97%E5%B8%82
+2025  點子圖 臺北市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E8%87%BA%E5%8C%97%E5%B8%82
+2025  分級符號圖 臺北市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%87%BA%E5%8C%97%E5%B8%82
+2025  點子圖 臺北市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E8%87%BA%E5%8C%97%E5%B8%82
+2025  分層設色圖 高雄市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E9%AB%98%E9%9B%84%E5%B8%82
+2025  分級符號圖 高雄市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E9%AB%98%E9%9B%84%E5%B8%82
+2025  點子圖 高雄市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E9%AB%98%E9%9B%84%E5%B8%82
+2025  分級符號圖 高雄市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E9%AB%98%E9%9B%84%E5%B8%82
+2025  點子圖 高雄市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E9%AB%98%E9%9B%84%E5%B8%82
+2025  分層設色圖 新北市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E6%96%B0%E5%8C%97%E5%B8%82
+2025  分級符號圖 新北市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E6%96%B0%E5%8C%97%E5%B8%82
+2025  點子圖 新北市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E6%96%B0%E5%8C%97%E5%B8%82
+2025  分級符號圖 新北市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E6%96%B0%E5%8C%97%E5%B8%82
+2025  點子圖 新北市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E6%96%B0%E5%8C%97%E5%B8%82
+2025  分層設色圖 臺中市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82
+2025  分級符號圖 臺中市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E8%87%BA%E4%B8%AD%E5%B8%82
+2025  點子圖 臺中市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E8%87%BA%E4%B8%AD%E5%B8%82
+2025  分級符號圖 臺中市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%87%BA%E4%B8%AD%E5%B8%82
+2025  點子圖 臺中市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E8%87%BA%E4%B8%AD%E5%B8%82
+2025  分層設色圖 臺南市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E8%87%BA%E5%8D%97%E5%B8%82
+2025  分級符號圖 臺南市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E8%87%BA%E5%8D%97%E5%B8%82
+2025  點子圖 臺南市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E8%87%BA%E5%8D%97%E5%B8%82
+2025  分級符號圖 臺南市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%87%BA%E5%8D%97%E5%B8%82
+2025  點子圖 臺南市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E8%87%BA%E5%8D%97%E5%B8%82
+2025  分層設色圖 桃園市｜2025 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-rate-shade-%E6%A1%83%E5%9C%92%E5%B8%82
+2025  分級符號圖 桃園市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-symbol-%E6%A1%83%E5%9C%92%E5%B8%82
+2025  點子圖 桃園市｜2025 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-total-dot-%E6%A1%83%E5%9C%92%E5%B8%82
+2025  分級符號圖 桃園市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E6%A1%83%E5%9C%92%E5%B8%82
+2025  點子圖 桃園市｜2025 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-dot-%E6%A1%83%E5%9C%92%E5%B8%82
 Python 臺灣 22 縣市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=county
 Python 臺灣 22 縣市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=county
 Python 臺灣 22 縣市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=county
@@ -47,51 +289,3 @@ Python 屏東縣｜2025 年底高齡人口比例（%）· 固定級距 https://h
 Python 屏東縣｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E5%B1%8F%E6%9D%B1%E7%B8%A3
 Python 屏東縣｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E5%B1%8F%E6%9D%B1%E7%B8%A3
 Python 屏東縣｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E5%B1%8F%E6%9D%B1%E7%B8%A3
-Python 臺東縣｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E6%9D%B1%E7%B8%A3
-Python 臺東縣｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E8%87%BA%E6%9D%B1%E7%B8%A3
-Python 臺東縣｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E8%87%BA%E6%9D%B1%E7%B8%A3
-Python 臺東縣｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E8%87%BA%E6%9D%B1%E7%B8%A3
-Python 花蓮縣｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%8A%B1%E8%93%AE%E7%B8%A3
-Python 花蓮縣｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E8%8A%B1%E8%93%AE%E7%B8%A3
-Python 花蓮縣｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E8%8A%B1%E8%93%AE%E7%B8%A3
-Python 花蓮縣｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E8%8A%B1%E8%93%AE%E7%B8%A3
-Python 澎湖縣｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%BE%8E%E6%B9%96%E7%B8%A3
-Python 澎湖縣｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E6%BE%8E%E6%B9%96%E7%B8%A3
-Python 澎湖縣｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E6%BE%8E%E6%B9%96%E7%B8%A3
-Python 澎湖縣｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E6%BE%8E%E6%B9%96%E7%B8%A3
-Python 基隆市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%9F%BA%E9%9A%86%E5%B8%82
-Python 基隆市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E5%9F%BA%E9%9A%86%E5%B8%82
-Python 基隆市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E5%9F%BA%E9%9A%86%E5%B8%82
-Python 基隆市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E5%9F%BA%E9%9A%86%E5%B8%82
-Python 新竹市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E7%AB%B9%E5%B8%82
-Python 新竹市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E6%96%B0%E7%AB%B9%E5%B8%82
-Python 新竹市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E6%96%B0%E7%AB%B9%E5%B8%82
-Python 新竹市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E6%96%B0%E7%AB%B9%E5%B8%82
-Python 嘉義市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E5%98%89%E7%BE%A9%E5%B8%82
-Python 嘉義市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E5%98%89%E7%BE%A9%E5%B8%82
-Python 嘉義市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E5%98%89%E7%BE%A9%E5%B8%82
-Python 嘉義市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E5%98%89%E7%BE%A9%E5%B8%82
-Python 臺北市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E5%8C%97%E5%B8%82
-Python 臺北市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E8%87%BA%E5%8C%97%E5%B8%82
-Python 臺北市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E8%87%BA%E5%8C%97%E5%B8%82
-Python 臺北市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E8%87%BA%E5%8C%97%E5%B8%82
-Python 高雄市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E9%AB%98%E9%9B%84%E5%B8%82
-Python 高雄市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E9%AB%98%E9%9B%84%E5%B8%82
-Python 高雄市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E9%AB%98%E9%9B%84%E5%B8%82
-Python 高雄市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E9%AB%98%E9%9B%84%E5%B8%82
-Python 新北市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%96%B0%E5%8C%97%E5%B8%82
-Python 新北市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E6%96%B0%E5%8C%97%E5%B8%82
-Python 新北市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E6%96%B0%E5%8C%97%E5%B8%82
-Python 新北市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E6%96%B0%E5%8C%97%E5%B8%82
-Python 臺中市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E4%B8%AD%E5%B8%82
-Python 臺中市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E8%87%BA%E4%B8%AD%E5%B8%82
-Python 臺中市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E8%87%BA%E4%B8%AD%E5%B8%82
-Python 臺中市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E8%87%BA%E4%B8%AD%E5%B8%82
-Python 臺南市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E8%87%BA%E5%8D%97%E5%B8%82
-Python 臺南市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E8%87%BA%E5%8D%97%E5%B8%82
-Python 臺南市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E8%87%BA%E5%8D%97%E5%B8%82
-Python 臺南市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E8%87%BA%E5%8D%97%E5%B8%82
-Python 桃園市｜2025 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=fixed&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82
-Python 桃園市｜2025 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=map&method=quantile&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82
-Python 桃園市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=total&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82
-Python 桃園市｜2025 年底65 歲以上人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C08&year=2025&chart=symbol&metric=age65&scale=town&county=%E6%A1%83%E5%9C%92%E5%B8%82

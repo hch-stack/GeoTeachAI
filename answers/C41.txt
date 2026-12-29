@@ -5,6 +5,18 @@
 各年 12 月逐齡加總，與現住人口概念不同，2017 年以前以區域與村里名核重。
 2017 年底 · 人 · 22 筆
 內政部戶政司。地理教學AI 篩選、整理欄名及地名。 原表「村里戶數、單一年齡人口」。
+若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt
+2017 臺灣縣市 分層設色圖 臺灣 22 縣市｜2017 年底高齡人口比例（%）· 分位數
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C41-2017-rate-shade-county
+2017 臺灣縣市 分級符號圖 臺灣 22 縣市｜2017 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C41-2017-total-symbol-county
+2017 臺灣縣市 點子圖 臺灣 22 縣市｜2017 年底總人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C41-2017-total-dot-county
+2017 臺灣縣市 分級符號圖 臺灣 22 縣市｜2017 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C41-2017-age65-symbol-county
+2017 臺灣縣市 點子圖 臺灣 22 縣市｜2017 年底65 歲以上人口（人）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=C41-2017-age65-dot-county
 Python 臺灣 22 縣市｜2017 年底高齡人口比例（%）· 固定級距 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=map&method=fixed&scale=county
 Python 臺灣 22 縣市｜2017 年底高齡人口比例（%）· 分位數 https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=map&method=quantile&scale=county
 Python 臺灣 22 縣市｜2017 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/?id=C41&year=2017&chart=symbol&metric=total&scale=county

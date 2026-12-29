@@ -1,0 +1,19 @@
+地形等值線｜臺灣周邊、喜馬拉雅山區、安地斯山中段、東非、阿爾卑斯山區、日本周邊｜若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
+2022  等值線圖 臺灣周邊｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 119, 21, 123, 26
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-taiwan
+原值與來源 https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7:15:892][7:15:21592]
+2022  等值線圖 喜馬拉雅山區｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 74, 24, 98, 38
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-himalaya
+原值與來源 https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7:15:892][7:15:21592]
+2022  等值線圖 安地斯山中段｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） -82, -27, -62, -8
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-andes
+原值與來源 https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7:15:892][7:15:21592]
+2022  等值線圖 東非｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 28, -12, 48, 14
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-eastafrica
+原值與來源 https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7:15:892][7:15:21592]
+2022  等值線圖 阿爾卑斯山區｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 4, 43, 17, 49
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-alps
+原值與來源 https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7:15:892][7:15:21592]
+2022  等值線圖 日本周邊｜地表高程與海深（公尺）｜NOAA NCEI ETOPO 2022 · EGM2008 · 15 角分抽樣。西、南、東、北（度） 128, 30, 146, 46
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-japan
+原值與來源 https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[7:15:892][7:15:21592]
