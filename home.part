@@ -6,31 +6,29 @@
 <div>
 <a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a>
 <a href="/GeoTeachAI/?custom=1">自備資料</a><a href="core.html">核心資料庫</a><a href="stats.html">統計地圖</a><a href="compare.html">跨年比較</a><a href="atlas.html">界線與歷史地圖</a>
-<a href="ai.html">AI 入口</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a></div></details>
+<a href="#ai-tools">AI 資料與網址</a><a href="ai.html">AI 入口</a><a href="https://hch-stack.github.io/GeoTeachAI/answers/index.txt">AI 純文字目錄</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA" rel="noreferrer">回報問題</a></div></details>
 <a class="cta" href="handoff.html">交給我的 AI</a>
 </div></header>
 <main id="home">
 <div class="intro">
 <h1>想找什麼地理資料？</h1>
-<p>查找資料、核對來源，或交給 AI 分析與製圖。<br><a style="font-size:14px;text-decoration:underline" href="https://hch-stack.github.io/GeoTeachAI/answers/index.txt">依問題查原值與製圖網址</a>　<a href="read.html" style="font-size:14px;text-decoration:underline">免費 AI 讀取頁（含各鄉鎮高齡占比及測站降水）</a>　<a href="tables/summary.json" style="font-size:14px;text-decoration:underline">AI 直接讀取數值摘要（測站、人口、地形）</a></p>
-<form action="directory.html" role="search"><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" name="q" aria-label="搜尋資料" placeholder="輸入地名或地理主題"><button>搜尋</button></form>
-<div class="hot"><a href="tables/index.html">直接讀數值</a>　<a href="comparedata/index.html">跨年與跨區比較</a>　<a href="core.html">核心資料庫</a>　熱門搜尋 <a href="comparedata/population.html">世界人口</a><a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
-<button data-copy="entryURL" aria-live="polite"><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg>複製網址，交給我的 AI</button>
-<span hidden id="entryURL">https://hch-stack.github.io/GeoTeachAI/read.html</span>
+<p>查地理資料、核對來源，或用瀏覽器畫地圖。</p>
+<form action="directory.html" role="search"><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" name="q" aria-label="搜尋資料" placeholder="例如 臺中市、高齡、東京"><button>搜尋</button></form>
+<div class="hot"><span>常用主題</span><a href="comparedata/population.html">世界人口</a><a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
 </div>
 <div class="wrap">
 <div class="trio ways"><a class="way" href="curriculum.html"><b><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6q-5-4-10-2v15q5-2 10 2 5-4 10-2V4q-5-2-10 2v15M5 8l4 1m-4 3 4 1m6-4 4-1m-4 5 4-1"/></svg></b><div><h3>依課綱找資料</h3><small>從學段與學習內容開始</small></div><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
 <a class="way" href="#topics"><b><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.7" ry="10"/><path d="M2 12h20M4 6q8 3 16 0M4 18q8-3 16 0"/></svg></b><div><h3>依主題找資料</h3><small>探索 11 個地理主題</small></div><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a>
 <a class="way" href="charts.html"><b><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m2 6 7-3 6 3 7-3v16l-7 3-6-3-7 3zm7-3v16m6-13v16"/><path d="m4 14 2-4m5-1 2 3m4 1 3-5"/></svg></b><div><h3>自己製圖</h3><small>使用站內資料或上傳試算表</small></div><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg></a></div>
-@@OBSERVATIONS@@
-<details id="topics"><summary>瀏覽全部主題與資料來源</summary><section><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部 @@TOTAL@@ 張 →</a></div>
-<p class="muted">原始目錄中 @@SOURCES@@ 張提供來源，393 張附可下載的統計表，1 張連線取得原始數據。<a href="crops.html">臺灣作物地圖</a>　<a href="agriculture.html">臺灣農業與農情查詢 →</a>　<a href="external.html">瀏覽新增的外部來源 →</a></p>
-<div class="grid">@@TOPICS@@</div></section>
-</details>
-<div class="row"><h2>熱門教學主題</h2><a href="charts.html">查看全部 <svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
+<div class="row"><h2>從教學範例開始</h2><a href="charts.html">更多圖表 <svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></a></div>
 <div class="trio"><a class="sample" href="data/C49.html"><img src="preview-C49.svg" alt=""><div><small>人口與聚落</small><h3>臺中市各區高齡人口比例</h3><span>內政部　·　2025 年底</span><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></a>
 <a class="sample" href="data/CL16.html"><img src="preview-CL16.svg" alt=""><div><small>世界氣候</small><h3>倫敦與華沙的月均溫</h3><span>NASA POWER　·　2001–2025 年</span><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></a>
 <a class="sample" href="data/FARMRICEC.html"><img src="preview-FARMRICEC.svg" alt=""><div><small>臺灣農業</small><h3>臺灣各縣市稻穀產量</h3><span>農業部農糧署　·　2025 年</span><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></div></a></div>
+<section id="topics" tabindex="-1"><div class="row"><h2>按主題找資料</h2><a href="directory.html">全部資料 →</a></div>
+<div class="grid">@@TOPICS@@</div>
+</section>
+<section class="shelves"><h2>資料與工具</h2>
+<div class="shortcuts"><a href="tables/index.html">直接讀數值</a><a href="comparedata/index.html">跨年與跨區比較</a><a href="core.html">核心資料庫</a><a href="crops.html">臺灣作物地圖</a><a href="agriculture.html">臺灣農業與農情查詢</a><a href="external.html">外部資料來源</a></div>
 <details><summary>更多製圖範例與工具</summary>
 <div class="extras">
 <a href="@@WORLD@@"><img src="world.svg" alt="深色代表比例較高，灰色未配對">2022 世界高齡人口比例（世界銀行、Natural Earth）</a>
@@ -40,6 +38,15 @@
 <a href="compare.html">世界指標與跨年比較</a><a href="atlas.html">各國界線、衛星影像與歷史地圖</a>
 <a href="topics/land.html">地質與災害</a><a href="/GeoTeachAI/?custom=1">使用自己的 Excel 或 CSV 製圖</a>
 </div></details>
+</section>
+<section class="shelves" id="ai-tools">
+<div class="ai-head"><h2>交給我的 AI</h2><button data-copy="entryURL" aria-live="polite"><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2"/></svg>複製網址，交給我的 AI</button>
+<span hidden id="entryURL">https://hch-stack.github.io/GeoTeachAI/read.html</span>
+</div>
+<p>先把網址貼給 AI，再說明想查的地區和年份。若 AI 打不開網頁，可到<a href="handoff.html">交給我的 AI</a>複製數值和來源。</p>
+<div class="shortcuts"><a href="https://hch-stack.github.io/GeoTeachAI/answers/index.txt">依問題查原值與製圖網址</a>　<a href="read.html">免費 AI 讀取頁（含各鄉鎮高齡占比及測站降水）</a>　<a href="tables/summary.json">AI 直接讀取數值摘要（測站、人口、地形）</a></div>
+@@OBSERVATIONS@@
+</section>
 </div></main>
 <main id="studio" hidden>
 <a class="trail" href="charts.html">← 可製圖資料</a><h1 id="title">準備製圖</h1>
@@ -58,7 +65,7 @@
 
 <footer class="bottom"><div class="wrap">
 <a class="mark" href="./"><img src="logo.svg" alt="">GeoTeachAI</a>
-<div><a href="directory.html">資料來源</a><a href="participate.html?type=suggest">參與協作</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA">回報問題</a><a href="https://github.com/hch-stack/GeoTeachAI">GitHub</a><a href="ai.html">AI 入口</a></div><small>作者 HgeoH</small></div>
+<div><a href="directory.html">資料來源</a><a href="participate.html?type=suggest">參與協作</a><a href="https://forms.gle/mjpzQpvxg2ZSvfqYA">回報問題</a><a href="https://github.com/hch-stack/GeoTeachAI">GitHub</a><a href="ai.html">AI 入口</a><a href="https://hch-stack.github.io/GeoTeachAI/answers/index.txt">AI 純文字目錄</a></div><small>作者 HgeoH</small></div>
 <details class="wrap"><summary>關於本站與 AI 使用說明</summary>
 資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。<a href="participate.html">回報錯誤</a>
 <p>輸入問題，選擇學段，再把完整提問貼到你慣用的 AI。<a href="handoff.html">開始整理提問</a></p>

@@ -172,3 +172,21 @@ main{overflow-wrap:anywhere}.panel li{overflow-wrap:anywhere}
  #direct a:not(.btn){font-size:15px}
  .teacher article button:is([data-copy="liteURL"],[data-copy="readyURL"]){width:100%}
 }
+
+/* Data search */
+.teacher .find-tools{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.teacher .find-tools button{background:#f0f6f0;color:#285b41;font-size:14px;padding:8px 14px;flex:none}
+.teacher .find-tools+small{display:block;margin:5px 0 16px;color:#556d62}
+.teacher .find-more{display:block;margin:22px auto}
+.teacher .find-more:not([hidden]){width:min(320px,100%)}
+.teacher .listing a{overflow-wrap:anywhere}
+.teacher .listing small{overflow-wrap:anywhere;max-width:13rem}
+.teacher .listing .tag{white-space:nowrap}
+@media(max-width:800px){
+ .teacher .listing small{min-width:0}
+ .teacher .page-head p{overflow-wrap:anywhere}
+}
+.find-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px}
+.find-links a{white-space:nowrap;text-underline-offset:4px}
+.find-places a{display:block;padding:12px 16px;margin:8px 0;background:#f0f6ee;border-radius:10px}
+@media(max-width:480px){.find-links{gap:6px 12px;font-size:14px}}

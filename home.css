@@ -85,3 +85,68 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
  #studio .plot.enlarged .result{min-width:850px}
  #studio .chart-zoom:has(+ .plot .result:not([hidden])){display:block;margin:12px 0}
 }
+
+/* Search, teaching examples and topic navigation */
+.intro{padding:48px 0 38px;background:linear-gradient(112deg,#e5f1e8,#eff5e7)}
+.intro p{margin:10px auto 24px}
+.intro form{border-radius:15px;box-shadow:0 5px 18px #2846320e}
+.intro form:focus-within{border-color:#285b41;box-shadow:0 0 0 3px #285b4122}
+.hot{gap:8px;margin:16px auto 0;width:94%}
+.hot span{margin-right:5px}
+.hot a{background:#ffffffb8;border:1px solid #d1e3d6;border-radius:22px;padding:6px 14px}
+.hot a:hover,.shortcuts a:hover{background:#fff;border-color:#749d82}
+.ways{padding:23px 0;border-bottom:1px solid #dfe8de}
+.way{min-height:64px}
+.way b{background:#eff5ec;width:48px;height:48px;flex-shrink:0;border-radius:14px;color:#34684d}
+.way b svg{width:26px;height:26px}
+.sample img{object-fit:contain}
+.sample:hover,.way:hover{background:#f7faf7}
+#home :is(.sample,.way,.topic):hover{text-decoration:none}
+#topics{scroll-margin-top:20px}
+#topics .topic{padding:16px;gap:10px;border-radius:12px}
+#topics .topic b{font-size:17px}
+#topics .topic small{font-size:14px;color:#53685b}
+.shelves{border-top:1px solid #dfe8de;padding-top:24px}
+.shelves h2{font-size:22px}
+.shortcuts,.ai-head{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.shortcuts{margin-bottom:18px}
+#home .shortcuts a{background:#f2f7f1;border:1px solid #d8e6da;border-radius:9px;padding:9px 14px;font-size:15px;text-decoration:none}
+#home .shortcuts a:hover{border-color:#649273}
+.ai-head{justify-content:space-between}
+.ai-head h2{margin:0}
+.ai-head button{display:flex;align-items:center;gap:8px;font-size:15px;min-height:44px;background:#285b41}
+.shelves p{margin:14px 0;color:#455e50}
+#home .shelves p a{text-decoration:underline;text-underline-offset:3px}
+#home .shelves summary{padding:5px 0;font-size:16px}
+.shelves details{overflow-wrap:anywhere}
+@media(max-width:900px){
+ #topics .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:800px){
+ .intro{padding:32px 0 24px}
+ .intro p{margin:8px auto 20px}
+ .hot{gap:6px;width:94%}
+ .hot span{display:none}
+ .hot a{padding:7px 9px}
+ .ways{padding:8px 0}
+ .way{padding:11px 4px}
+ .way b{width:42px;height:42px}
+ .sample{display:flex;align-items:center}
+ .sample img{width:31%;padding:4px;align-self:stretch;height:auto;min-height:104px}
+ .sample>div{flex:1;padding:13px 12px}
+ .sample h3{margin:4px 0;font-size:16px}
+ .sample .i{display:none}
+ .sample small,.sample span{font-size:12px}
+ #topics .grid{gap:9px}
+ #topics .topic{display:block;padding:12px}
+ #topics .topic strong{display:none}
+ #topics .topic b{font-size:15px}
+ #topics .topic small{font-size:12px}
+ #topics .topic{font-size:0}
+ #home .shortcuts a{padding:8px 10px;font-size:14px}
+}
+@media(max-width:370px){
+ .hot a{padding:7px 5px}
+ #topics .grid{grid-template-columns:1fr}
+ .intro h1{font-size:26px}
+}
