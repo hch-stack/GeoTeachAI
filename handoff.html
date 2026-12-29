@@ -20,7 +20,8 @@
 <pre id="agentPrompt">請使用 GeoTeachAI 地理資料庫
 https://hch-stack.github.io/GeoTeachAI/
 我要探討臺灣人口老化的空間分布，教學對象為高中學生。
-請自行尋找適合的資料、確認來源與年份、推薦分析方法，並使用 Python 繪製地圖。如果你無法執行 Python，請提供本站可以直接使用的瀏覽器製圖網址。無法查證的資料請明確告訴我。</pre>
+請自行尋找適合的資料、確認來源與年份、推薦分析方法，並使用 Python 繪製地圖。請核對資料卡的原始來源網址、年份與行政區範圍。求最高或最低時，請先核對同一年度所有地區，列出分子、分母及計算結果。
+如果你無法執行 Python，請從本站複製符合該地區、年份和指標的直接製圖網址。請勿用其他範圍的地圖、資料卡或目錄代替。無法查證的資料請明確告訴我。</pre>
 <div class="actions"><button type="button" data-copy="agentPrompt" aria-live="polite">複製完整提問</button><a href="#aiApps">選擇 AI 平臺 ↓</a></div>
 <p>若 AI 打不開連結或讀不到數值，請改用方法一。</p>
 </details></div>
@@ -54,7 +55,7 @@ https://hch-stack.github.io/GeoTeachAI/
 <a class="btn" href="https://claude.ai/" target="_blank" rel="noreferrer">Claude ↗</a>
 <a class="btn" href="https://gemini.google.com/app" target="_blank" rel="noreferrer">Gemini ↗</a>
 <a href="https://www.meta.ai/" target="_blank" rel="noreferrer">Meta AI ↗</a></div>
-<p><small>使用 Gemini 時，若有 Helium 選項，可選用。各平臺的模型、登入要求與免費額度可能不同。</small></p><p>手機請長按輸入框選「貼上」。文字太長時，改上傳上方的「完整提問檔」。</p><p><strong>先核對</strong>　請看 AI 回覆的年份、筆數和第一筆數值是否符合資料卡。只有來源名稱，還不能當作已取得資料。</p><p><strong>再下載</strong>　AI 沒有出圖時，開啟它提供的製圖連結，若已選圖，也能點「直接用瀏覽器畫圖」。還沒選圖時，先回到上方選擇資料和圖表。保持連網，等待 Python 自動完成，看到地圖後按「下載圖表 SVG」。若載入失敗，請檢查網路再按「用 Python 製圖」。</p></section>
+<p><small>使用 Gemini 時，若有 Helium 選項，可選用。各平臺的模型、登入要求與免費額度可能不同。</small></p><p>建議一次貼一份完整資料，等 AI 回答後再貼下一份。請先核對卡號、年份與地圖範圍。手機請長按輸入框選「貼上」。文字太長時，改上傳上方的「完整提問檔」。</p><p><strong>先核對</strong>　請看 AI 回覆的年份、筆數和第一筆數值是否符合資料卡。只有來源名稱，還不能當作已取得資料。</p><p><strong>再下載</strong>　AI 沒有出圖時，開啟它提供的製圖連結，若已選圖，也能點「直接用瀏覽器畫圖」。還沒選圖時，先回到上方選擇資料和圖表。保持連網，等待 Python 自動完成，看到地圖後按「下載圖表 SVG」。若載入失敗，請檢查網路再按「用 Python 製圖」。</p></section>
 <h2>AI 讀不到資料時</h2><details class="panel" id="fast"><summary>直接複製鄉鎮人口變化與測站降水量</summary>
 <p>適合無法開網址的 AI。可查 2018 和 2025 年底人口與高齡占比，或 1991–2020 年 1 月和 7 月的測站平均降水量。</p>
 <form id="fastFind"><label>輸入地名，多個地名用空格分開<input type="search" id="fastQuery" placeholder="例如 平溪區 伯斯" required></label><button type="submit">查數值</button></form>
@@ -85,7 +86,7 @@ https://hch-stack.github.io/GeoTeachAI/
 <p>啟動包只有使用說明。上方選好表格後再下載「完整提問檔」，就會包含數值。無法連網時，請從<a href="directory.html?kind=csv">有表格的資料卡</a>下載 CSV 一起上傳。若不能上傳，請按卡片的「複製給 AI」，並補上需要的數值。</p>
 <p>試用人口老化範例　<a href="samples/C49.csv" download>下載臺中市 29 區表格</a> · <a href="data/C49.html">查看來源</a></p></details>
 <p><strong>不用 AI</strong>　<a href="curriculum.html">依課綱找</a>　<a href="directory.html">自己找資料</a>　<a href="charts.html">直接畫圖</a></p><small>不會帶入你的問題。找資料時請另輸入關鍵字，或直接看<a href="directory.html?q=高齡">高齡人口</a>、<a href="directory.html?q=剖面">地形剖面</a>。</small></section>
-</div><script defer src="handoff.js?v=40"></script>
+</div><script defer src="handoff.js?v=41"></script>
 
 <script defer src="multi37.js?v=38"></script>
 </main><footer>GeoTeachAI　·　作者 HgeoH　·　<a href="ai.html">程式與 AI 入口</a>　·　<a href="https://github.com/hch-stack/GeoTeachAI">GitHub 共同維護</a>　·　<a href="participate.html?type=suggest">推薦資料</a><p>資料以原發布機關為準。請核對時間、單位與授權，勿將空間相關當成因果。</p></footer><script defer src="browse.js"></script></html>

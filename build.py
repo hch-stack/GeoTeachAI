@@ -407,7 +407,22 @@ for topic,label in groups.items():
 page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@TOPICS@@',topic_buttons).replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
 for extension in ['md','txt']:
  P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
-home=P('home.part').read_text().replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+def age_maps():
+ # Keep links in the static homepage so readers without JavaScript can distinguish scales.
+ parts=['<details><summary>臺灣高齡人口比例｜依年份和行政區選地圖</summary>',
+        '<p>以同年底 65 歲以上戶籍人口除以總戶籍人口。請依題目選擇縣市、鄉鎮市區或單一城市的各區，不能互相代替。</p><ul>']
+ for card in ('C49','C08','C42','C41'):
+  packet=json.loads(P(f'api/tables/{card}.json').read_text())
+  maps=[]
+  for item in packet['routes']:
+   opts=item['params']
+   if opts['chart']!='map' or opts.get('method','fixed')!='fixed' or opts.get('scale') not in (None,'county','town'): continue
+   if opts.get('county'): continue
+   maps.append(link(item['url'],item['title']))
+  assert maps,card
+  parts.append('<li>'+link(f'data/{card}.html',card+' 原表')+' · '+link(packet['source'][0],'戶政司來源')+'<br>'+'<br>'.join(maps)+'</li>')
+ return ''.join(parts)+'</ul></details>'
+home=P('home.part').read_text().replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']

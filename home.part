@@ -45,6 +45,7 @@
 </div>
 <p>先把網址貼給 AI，再說明想查的地區和年份。若 AI 打不開網頁，可到<a href="handoff.html">交給我的 AI</a>複製數值和來源。</p>
 <div class="shortcuts"><a href="https://hch-stack.github.io/GeoTeachAI/answers/index.txt">依問題查原值與製圖網址</a>　<a href="read.html">免費 AI 讀取頁（含各鄉鎮高齡占比及測站降水）</a>　<a href="tables/summary.json">AI 直接讀取數值摘要（測站、人口、地形）</a></div>
+@@AGE_MAPS@@
 @@OBSERVATIONS@@
 </section>
 </div></main>
