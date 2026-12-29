@@ -429,6 +429,7 @@ extra["questions"]=site+"explore/topics.json"
 extra["digest"]=digest.START
 extra["map_finder"]=map_finder.GUIDE
 extra['matching']=site+'match/index.txt'
+import explore
 home=P('home.part').read_text().replace('@@DIGEST@@',digest.home()).replace('@@BRIDGES@@',digest.route_help()+digest.city_counts()).replace('@@QUICK_MAPS@@',quick_maps.publish()).replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
@@ -481,8 +482,9 @@ P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
 urls.extend(site+p.as_posix() for p in sorted(P('quickdata').glob('*.html')))
 urls.extend(plain_tables.publish())
 text_atlas.publish()
-import explore
 explore.publish()
+front=P('index.html')
+front.write_text(front.read_text().replace('@@SHORTCUTS@@',explore.shortcuts()))
 urls.extend(site+p.as_posix() for p in sorted(P('explore').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('digest').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))

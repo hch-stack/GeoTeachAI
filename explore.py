@@ -135,6 +135,16 @@ def publish():
     for prefix,shard in routes.items():
         Path('go/'+prefix+'.json').write_text(json.dumps(shard,ensure_ascii=False,sort_keys=True,separators=(',',':')))
     print('Plot links',sum(map(len,routes.values())))
+    world={}
+    for batch in read('core/index.json')['batches']:
+        if 'world' not in batch['url']:
+            continue
+        for card in read(batch['url'].removeprefix(BASE)):
+            if card['group']=='world' and card['id'].startswith('WB-'):
+                for year,url in card['charts'].items():
+                    assert url==BASE+'core.html?id='+card['id']+'&plot='+year
+                world[card['id']]=sorted(card['charts'])
+    (OUT/'world-years.json').write_text(json.dumps(world,sort_keys=True,separators=(',',':')))
     towns()
     samples()
     farm=[a(read('api/tables/'+p.stem+'.json')['title'],BASE+'maps/'+p.name) for p in sorted(Path('maps').glob('FARM*.html'))]
@@ -148,3 +158,21 @@ def publish():
 
 if __name__=='__main__':
     publish()
+
+def shortcuts():
+    # Keep route choices close to the top of the HTML for truncated readers.
+    annual=[]
+    for year in range(2018,2026):
+        k='TWA'+str(year)
+        annual.append(a(str(year)+' 全年',BASE+'digest/'+k+'.html')+' '+a('淨遷移圖',BASE+'core.html?id='+k+'&plot=net_moves'))
+    stations=[]
+    for p in sorted(Path('answers').glob('WX-*.txt')):
+        k=p.stem
+        h,rows=dataset(k)
+        name=h.split('｜')[0].split(' ')[0]+('機場' if 'AIRPORT' in h.split('｜')[0] else '')
+        assert rows[0][0]=='1' and rows[6][0]=='7'
+        stations.append(a(name,BASE+'digest/'+k+'.html')+' '+rows[0][2]+' / '+rows[6][2]+'天'+a('雨日圖',BASE+'core.html?id='+k+'&plot=wet_days'))
+    return ('<details class="fastmaps"><summary>全年人口遷移與各站雨日</summary>'
+            '<p>臺灣各鄉鎮全年淨遷移請讀 TWA 全年表，不能以 TWMI 單月替代。遷入減遷出，按戶籍登記計。</p>'
+            +'<br>\n'.join(annual)+'<p>NOAA GHCN-Daily · 本站整理 1991–2020 年平均雨日，依序為 1 月 / 7 月。日降水量達 1 毫米才算雨日，不能混用其他門檻。點站名查全年各月雨量和雨日。</p>'
+            +'<br>\n'.join(stations)+'</details>')

@@ -19,6 +19,7 @@
 <div class="wrap">
 <details class="moreplots"><summary>快速選圖　<span>按年份、地區與指標查找</span></summary>
 <p><a href="https://hch-stack.github.io/GeoTeachAI/explore/towns.html">鄉鎮高齡人數、占比、扶養比與淨遷移合併表</a> · <a href="https://hch-stack.github.io/GeoTeachAI/explore/farm.html">作物面積與收量</a> · <a href="https://hch-stack.github.io/GeoTeachAI/explore/rain.html">各站雨日</a> · <a href="https://hch-stack.github.io/GeoTeachAI/explore/relief.html">剖面高差</a></p>
+@@SHORTCUTS@@
 <details class="fastmaps"><summary>找各國折線圖、地形剖面或縣內高齡人數地圖</summary>@@BRIDGES@@</details>
 @@QUICK_MAPS@@
 @@DIGEST@@

@@ -87,11 +87,23 @@ el('copy').onclick=async()=>{
  try{await navigator.clipboard.writeText(url);if(selected.url===url)el('copy').textContent='已複製連結'}
  catch{el('status').textContent=url}
 }
+async function worldChart(key){
+ const match=/^(WB-[A-Z0-9_.-]+)-(\d{4})-value-shade-world$/.exec(key)
+ if(!match)return false
+ const [,id,year]=match
+ const years=await load('explore/world-years.json')
+ if(!Object.hasOwn(years,id)||!years[id].includes(year))return false
+ location.replace('core.html?'+new URLSearchParams({id,plot:year}))
+ return true
+}
 try{
  ;[catalog,index]=await Promise.all([load('api/stat-all.json'),load('api/stat-maps.json')])
  const args=new URLSearchParams(location.search),key=args.get('map')
  for(const tag of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(tag)
  const valid=args.size===1&&Object.hasOwn(catalog,key)
+ if(!valid&&args.size===1&&args.has('map')&&await worldChart(key)){
+  el('status').textContent='已核對世界銀行指標與年份，正在開啟全球地圖。'
+ }else{
  el('kind').disabled=false
  for(const id of ['kind','dataset','area','metric'])el(id).onchange=()=>configure()
  const r=catalog[valid?key:'C08-2025-rate-shade-county']
@@ -101,4 +113,5 @@ try{
   el('status').textContent='連結不在目錄內，未製圖。請重新選擇資料。'
   el('draw').disabled=el('copy').disabled=true
  }else draw()
+ }
 }catch(e){console.warn(e);el('status').textContent='無法讀取製圖目錄，請重新整理。'}

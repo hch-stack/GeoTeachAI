@@ -30,3 +30,15 @@ class Explore(unittest.TestCase):
         self.assertIn('1000 點',''.join(p.read_text() for p in e.OUT.glob('relief-*.html')))
         self.assertIn('23.91',(e.OUT/'2023-臺北市.html').read_text().split('臺北市信義區</td>')[1].split('</tr>')[0])
         self.assertIn('explore/',Path('index.html').read_text()[:4096])
+
+    def test_fast_paths(self):
+        self.assertIn(e.shortcuts(),Path('index.html').read_text())
+        years=e.read('explore/world-years.json')
+        self.assertIn('2021',years['WB-EG.FEC.RNEW.ZS'])
+        registered=set(e.links())
+        for k,dates in years.items():
+            for year in dates:
+                self.assertIn(e.BASE+'core.html?id='+k+'&plot='+year,registered)
+        for url in re.findall('href="([^"]+)"',e.shortcuts()):
+            if 'plot=' in url:
+                self.assertIn(unescape(url),registered)
