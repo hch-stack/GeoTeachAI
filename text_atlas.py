@@ -70,7 +70,10 @@ def publish():
     shortcuts=[]
     countries={r[0][3:]:r[4].split('（')[0] for r in read('core/search.json') if r[2]=='profiles'}
     economies=read('library/data/world/economies.json')
-    def register(k,g,theme,title,head,cols,rows):
+    from digest import Digest
+    digest=Digest(groups)
+    def register(k,g,theme,title,head,cols,rows,charts):
+        digest.card(k,g,theme,title,head,cols,rows,charts,clean)
         assert k not in registry
         header='\n'.join([title+' · '+k,*filter(None,head),RULE])
         names=pages(k,header,('\t'.join(map(clean,row)) for row in rows),'\t'.join(map(clean,cols)))
@@ -99,7 +102,7 @@ def publish():
                 if k=='WB-SP.POP.TOTL':head.append('2010–2024 各國人口折線圖 '+dest('population'))
             for field,url in c['charts'].items():
                 head.append('Python '+c.get('indicators',{}).get(field,LABELS.get(field,field))+' '+url)
-            register(k,g,c['theme'],title,head,cols,rows)
+            register(k,g,c['theme'],title,head,cols,rows,[(line.rsplit(' ',1)[0],line.rsplit(' ',1)[1]) for line in head if line and line.startswith('Python ')])
     for topic in read('index.json')['topics']:
         groups['original-'+Path(topic['file']).stem]=topic['topic']
     import map_finder
@@ -126,7 +129,11 @@ def publish():
             if k.startswith('FARM'):shortcuts.append(c['title']+' '+dest(k))
         else:
             head.insert(0,'來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。')
-        register(k,g,'',c['title'],head,cols,rows)
+        charts=[tuple(line.split('\n',1)) for line in stat[k]]
+        if k in packets:
+            charts.extend((v['title'],v['url']) for v in d['routes'])
+        register(k,g,'',c['title'],head,cols,rows,charts)
+    digest.finish()
     assert set(registry)==set(read('tables/cards.json'))
     save(ROOT/'cards.json',registry)
     for p in sorted(Path('quickdata').glob('*.json')):
@@ -140,7 +147,7 @@ def publish():
           '\t'.join(pop['fields'][:6]+['Python 折線圖']))
     b=read('comparedata/brazil.json')
     write('brazil',b['title']+'\n'+RULE+'\n普查與年中估計口徑不同。僅世界銀行折線圖 '+b['chart']+'\n'+b['html']+'\n'+'\n'.join('\t'.join(map(clean,row)) for row in [b['fields'],*b['rows']]))
-    guide=['GeoTeachAI｜依教師提問找原值、來源與 Python 圖表','地圖先查指標頁，同頁附實際數值、原始來源與完整製圖連結 '+base+'maps/',RULE,map_finder.TIP,map_finder.GUIDE,
+    guide=['GeoTeachAI｜依教師提問找原值、來源與 Python 圖表','地圖先查指標頁，同頁附實際數值、原始來源與完整製圖連結 '+base+'maps/','全庫輕量版 '+base+'digest/',RULE,map_finder.TIP,map_finder.GUIDE,
            '同年比較用同一指標。跨年變化量＝期末減期初，正基期的變化率＝變化量除以期初乘 100%。占比之差用百分點。不能由共同變化推論因果。',
            '查不到時請貼資料卡原值 '+base+'handoff.html', '已知卡號可用 '+URL+'cards.json']
     guide.extend(q+' '+dest(k) for q,k in DIRECT)
