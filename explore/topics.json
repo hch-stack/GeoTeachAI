@@ -1,0 +1,133 @@
+[
+  {
+    "question": "老年人有多少？哪裡老化較明顯？",
+    "aliases": [
+      "高齡化",
+      "老人",
+      "銀髮族",
+      "老年人口",
+      "65歲",
+      "扶養比",
+      "扶老",
+      "年齡結構",
+      "遷入",
+      "遷出",
+      "社會增加",
+      "淨遷移",
+      "出生",
+      "死亡",
+      "自然增減",
+      "鄉鎮"
+    ],
+    "title": "比較人口與遷移",
+    "url": "https://hch-stack.github.io/GeoTeachAI/explore/towns.html"
+  },
+  {
+    "question": "一個縣市內，哪些區住的人多？",
+    "aliases": [
+      "總人口",
+      "戶籍人口",
+      "人口數",
+      "點子圖",
+      "行政區"
+    ],
+    "title": "選縣市與圖種",
+    "url": "https://hch-stack.github.io/GeoTeachAI/maps/"
+  },
+  {
+    "question": "哪些地方種得多？",
+    "aliases": [
+      "作物",
+      "農業",
+      "耕作",
+      "種植面積",
+      "公頃",
+      "收量",
+      "產量",
+      "甘藷",
+      "地瓜",
+      "稻米"
+    ],
+    "title": "查作物、面積與收量",
+    "url": "https://hch-stack.github.io/GeoTeachAI/explore/farm.html"
+  },
+  {
+    "question": "各國的人平均活多久？",
+    "aliases": [
+      "壽命",
+      "餘命",
+      "出生時平均預期壽命",
+      "歲"
+    ],
+    "title": "查出生時平均餘命",
+    "url": "https://hch-stack.github.io/GeoTeachAI/maps/C29.html"
+  },
+  {
+    "question": "一個國家的指標如何變化？",
+    "aliases": [
+      "婦女",
+      "生育",
+      "小孩",
+      "總生育率",
+      "都市化",
+      "城市化",
+      "GDP",
+      "國內生產毛額",
+      "折線圖",
+      "歷年"
+    ],
+    "title": "選國家與歷年指標",
+    "url": "https://hch-stack.github.io/GeoTeachAI/digest/lines.html"
+  },
+  {
+    "question": "能源消費中有多少來自再生能源？",
+    "aliases": [
+      "綠能",
+      "再生能源",
+      "最終能源消費占比",
+      "非發電占比"
+    ],
+    "title": "查最終能源消費占比",
+    "url": "https://hch-stack.github.io/GeoTeachAI/digest/WB-EG.FEC.RNEW.ZS.html"
+  },
+  {
+    "question": "下雨天數多的月份，雨量一定多嗎？",
+    "aliases": [
+      "氣象站",
+      "雨日",
+      "月雨量",
+      "降水",
+      "氣候",
+      "最濕",
+      "雨季"
+    ],
+    "title": "比較測站與月份",
+    "url": "https://hch-stack.github.io/GeoTeachAI/explore/rain.html"
+  },
+  {
+    "question": "沿途地勢起伏有多大？",
+    "aliases": [
+      "高程",
+      "剖面",
+      "地形",
+      "山脈",
+      "海盆",
+      "海底",
+      "最高點",
+      "最低點",
+      "高差"
+    ],
+    "title": "查剖面取樣極值",
+    "url": "https://hch-stack.github.io/GeoTeachAI/explore/relief.html"
+  },
+  {
+    "question": "其他教學主題",
+    "aliases": [
+      "地理資料",
+      "來源",
+      "資料卡"
+    ],
+    "title": "瀏覽全庫輕量版",
+    "url": "https://hch-stack.github.io/GeoTeachAI/digest/"
+  }
+]

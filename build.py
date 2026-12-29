@@ -425,6 +425,7 @@ def age_maps():
   parts.append('<li>'+link(f'data/{card}.html',card+' 原表')+' · '+link(packet['source'][0],'戶政司來源')+'<br>'+'<br>'.join(maps)+'</li>')
  return ''.join(parts)+'</ul></details>'
 import match_index, map_finder, quick_maps
+extra["questions"]=site+"explore/topics.json"
 extra["digest"]=digest.START
 extra["map_finder"]=map_finder.GUIDE
 extra['matching']=site+'match/index.txt'
@@ -471,6 +472,7 @@ msg.insert(1,'完整靜態表 '+site+'tables/index.html 主題數值 '+site+'tab
 msg.insert(1,'跨主題先讀合併表，再循主題連結讀卡號和原值 '+site+'read.html')
 msg.insert(1,'鄉鎮高齡變化、測站降水可直接讀 read.html 內文。分區 '+site+'quickdata/index.json')
 msg.insert(1,'按問題查數值、出處與製圖網址 '+site+'answers/index.txt')
+msg.insert(1,'依提問選資料 '+site+'explore/ 常用說法 '+site+'explore/topics.json')
 msg.insert(1,'全庫輕量版，查資料列與預設圖表 '+digest.START)
 msg.insert(1,'地圖優先查各指標靜態頁，同頁讀原值、來源與完整網址 '+quick_maps.START)
 urls.extend(site+p.as_posix() for p in sorted(P('maps').glob('*.html')))
@@ -479,6 +481,9 @@ P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
 urls.extend(site+p.as_posix() for p in sorted(P('quickdata').glob('*.html')))
 urls.extend(plain_tables.publish())
 text_atlas.publish()
+import explore
+explore.publish()
+urls.extend(site+p.as_posix() for p in sorted(P('explore').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('digest').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')

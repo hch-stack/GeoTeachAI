@@ -42,6 +42,7 @@
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",
     "lessons": "https://hch-stack.github.io/GeoTeachAI/api/lessons.json",
     "curriculum": "https://hch-stack.github.io/GeoTeachAI/api/curriculum.json",
+    "questions": "https://hch-stack.github.io/GeoTeachAI/explore/topics.json",
     "digest": "https://hch-stack.github.io/GeoTeachAI/digest/",
     "map_finder": "https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt",
     "matching": "https://hch-stack.github.io/GeoTeachAI/match/index.txt"

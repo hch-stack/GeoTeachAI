@@ -1,0 +1,34 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>開啟製圖頁｜GeoTeachAI</title><link rel="stylesheet" href="explore/style.css">
+<main><a href="./">GeoTeachAI</a><h1>開啟製圖頁</h1>
+<p id="status" role="status">正在核對圖表代碼…</p><noscript>請開啟 JavaScript 或改用資料頁上的完整網址。</noscript>
+<a href="explore/">依問題找資料</a> · <a href="maps/">選擇統計地圖</a></main>
+<script>
+async function openPlot(){
+ const params=new URLSearchParams(location.search)
+ const code=params.get('c')
+ const status=document.querySelector('#status')
+ if(!/^[0-9a-f]{12}$/.test(code)||params.getAll('c').length!==1||
+    [...params.keys()].some(k=>k!=='c'&&!k.startsWith('utm_'))){
+   status.textContent='代碼格式有誤，請重新複製原連結。'
+   return
+ }
+ try{
+   const res=await fetch('go/'+code.slice(0,2)+'.json')
+   if(!res.ok)throw Error()
+   const path=(await res.json())[code]
+   if(!/^(stats\.html\?map=|core\.html\?id=|\?id=)/.test(path)){
+     status.textContent='找不到此圖表，請回資料頁確認年份和指標。'
+     return
+   }
+   const target=new URL(path,new URL('./',location.href))
+   if(target.origin!==location.origin)throw Error()
+   const link=document.createElement('a')
+   link.href=target.href
+   link.textContent='繼續前往圖表'
+   status.replaceChildren(link)
+   location.replace(target.href)
+ }catch{status.textContent='無法取得製圖目錄，請稍後重試或改用完整網址。'}
+}
+openPlot()
+</script></html>
