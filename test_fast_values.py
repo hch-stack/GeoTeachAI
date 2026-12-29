@@ -33,6 +33,17 @@ class FastValues(unittest.TestCase):
                 self.assertEqual(row[1:5],[months[m][i] for m in [0,6] for i in [1,5]])
                 self.assertTrue(row[-1].endswith(card['id']+'&plot=climate'))
 
+    def test_text_only_charts(self):
+        import re
+        from html import unescape
+        for path in Path('quickdata').glob('*.html'):
+            visible = unescape(re.sub('<[^>]*>', ' ', path.read_text()))
+            data = read(path.with_suffix('.json'))
+            urls = list(data['links'].values())[:2] or [r[-1] for r in data['rows']]
+            for url in urls:
+                self.assertIn('&plot=',url)
+                self.assertIn(url,visible)
+
     def test_portable(self):
         for p in [Path('read.html'),*Path('quickdata').glob('*')]:
             self.assertLess(p.stat().st_size,32000,p)

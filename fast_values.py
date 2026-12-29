@@ -78,5 +78,12 @@ def save(key,title,note,refs,fields,rows):
             '　'.join(link(v,k) for k,v in refs.items())+'<div><table><thead><tr>'+''.join('<th>'+escape(f)+'</th>' for f in fields)+'</tr></thead><tbody>')
     for row in rows:
         body += '<tr>'+''.join('<td>'+(link(str(v),f) if str(v).startswith('https://') else escape(str(v)))+'</td>' for f,v in zip(fields,row,strict=True))+'</tr>'
-    (OUT/(key+'.html')).write_text(body+'</tbody></table></div></html>')
+    # Text-only readers may drop href attributes. Keep actionable URLs visible.
+    charts = [(name,url) for name,url in refs.items() if '&plot=' in url]
+    if '氣候圖' in fields:
+        charts.extend((row[0],row[fields.index('氣候圖')]) for row in rows)
+    body += '</tbody></table></div><h2>可直接開啟的製圖網址</h2>'
+    for label,chart in charts:
+        body += '<p style="overflow-wrap:anywhere">'+escape(label)+'<br>'+link(chart,chart)+'</p>'
+    (OUT/(key+'.html')).write_text(body+'</html>')
     return url+'.html'
