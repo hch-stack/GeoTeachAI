@@ -1,0 +1,19 @@
+第 3/3 頁，本頁 4 筆。本頁代碼 YEM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.KN.txt
+經濟與債務｜GDP per capita (constant LCU) · WB-NY.GDP.PCAP.KN
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · constant LCU · 214 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.GDP.PCAP.KN
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDP.PCAP.KN.html
+Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. The core indicator has been divided by the general population to achieve a per capita estimate.This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment varies by country. This series is expressed in local currency units.
+Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+葉門	YEM	10653.864689899712	11923.24514048876	13081.591698714354	13842.266187247656	14575.703289333447	8426.5531992791	6676.847249928136	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	88913.73531868588	84864.82509762615	91978.70343572594	105776.85756789675	116496.62727930075	119594.53401311788	119692.29338555792	117806.26066523422	108048.43144294475	111219.6963256986	112064.99285089184	111254.47951148306	110376.98511262493	110147.59060062394
+尚比亞	ZMB	5168.041253664029	4517.740007327764	4732.143018643829	5465.034044812877	6961.10136095894	7622.618549115747	7771.86519271715	7653.8144843973205	7227.67037463676	7465.153887241261	7640.089653429192	7828.390382824909	7902.092530709423	8100.119586340598
+辛巴威	ZWE	100398.66328989598	98446.87014367632	101842.72919193277	66097.87441700952	64129.28585106047	84221.43124032182	89383.52912302956	82424.49975532056	74731.02048142038	79672.1691099384	83132.8629736781	86124.620976129	86078.62767054701	91471.99290652739

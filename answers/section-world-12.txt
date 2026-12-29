@@ -1,0 +1,38 @@
+世界指標 金融
+金融｜S&P Global Equity Indices (annual % change) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.INDX.ZG.txt
+金融｜Market capitalization of listed domestic companies (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.LCAP.CD.txt
+金融｜Market capitalization of listed domestic companies (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.LCAP.GD.ZS.txt
+金融｜Listed domestic companies, total 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.LDOM.NO.txt
+金融｜Stocks traded, total value (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.TRAD.CD.txt
+金融｜Stocks traded, total value (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.TRAD.GD.ZS.txt
+金融｜Stocks traded, turnover ratio of domestic shares (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-CM.MKT.TRNR.txt
+金融｜Bank nonperforming loans to total gross loans (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FB.AST.NPER.ZS.txt
+金融｜Automated teller machines (ATMs) (per 100,000 adults) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FB.ATM.TOTL.P5.txt
+金融｜Bank capital to assets ratio (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FB.BNK.CAPA.ZS.txt
+金融｜Commercial bank branches (per 100,000 adults) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FB.CBK.BRCH.P5.txt
+金融｜Borrowers from commercial banks (per 1,000 adults) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FB.CBK.BRWR.P3.txt
+金融｜Depositors with commercial banks (per 1,000 adults) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FB.CBK.DPTR.P3.txt
+金融｜Domestic credit to private sector by banks (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FD.AST.PRVT.GD.ZS.txt
+金融｜Bank liquid reserves to bank assets ratio (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FD.RES.LIQU.AS.ZS.txt
+金融｜Claims on central government (annual growth as % of broad money) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.CGOV.ZG.M3.txt
+金融｜Claims on other sectors of the domestic economy (annual growth as % of broad money) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.DOMO.ZG.M3.txt
+金融｜Net domestic credit (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.DOMS.CN.txt
+金融｜Net foreign assets (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.NFRG.CN.txt
+金融｜Claims on private sector (annual growth as % of broad money) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.PRVT.ZG.M3.txt
+金融｜Broad money (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.CN.txt
+金融｜Broad money (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.GD.ZS.txt
+金融｜Broad money to total reserves ratio 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.IR.ZS.txt
+金融｜Consumer price index (2010 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FP.CPI.TOTL.txt
+金融｜Wholesale price index (2010 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FP.WPI.TOTL.txt
+金融｜Deposit interest rate (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FR.INR.DPST.txt
+金融｜Lending interest rate (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FR.INR.LEND.txt
+金融｜Interest rate spread (lending rate minus deposit rate, %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FR.INR.LNDP.txt
+金融｜Real interest rate (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FR.INR.RINR.txt
+金融｜Risk premium on lending (lending rate minus treasury bill rate, %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FR.INR.RISK.txt
+金融｜Claims on other sectors of the domestic economy (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FS.AST.DOMO.GD.ZS.txt
+金融｜Domestic credit provided by financial sector (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FS.AST.DOMS.GD.ZS.txt
+金融｜Domestic credit to private sector (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FS.AST.PRVT.GD.ZS.txt
+金融｜GDP deflator (base year varies by country) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.DEFL.ZS.txt
+金融｜DEC alternative conversion factor (LCU per US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.ATLS.txt
+金融｜Official exchange rate (LCU per US$, period average) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.FCRF.txt
+金融｜Real effective exchange rate index (2010 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PX.REX.REER.txt

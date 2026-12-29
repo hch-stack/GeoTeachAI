@@ -1,0 +1,26 @@
+BAJRAMALY｜逐月平均氣溫（1961–1990） · TB-TX000038895
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-TX000038895.html
+緯度 37.6 經度 62.1831
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-TX000038895.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-TX000038895&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-TX000038895&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	3.26	5.09	1.83	30	30
+2	5.54	6.95	1.41	30	30
+3	11.43	12.71	1.28	30	30
+4	18.52	19.1	0.58	30	30
+5	24.05	25.17	1.12	30	30
+6	28.64	29.93	1.29	30	30
+7	30.69	31.67	0.98	30	30
+8	28.11	29.54	1.43	30	29
+9	22.7	23.9	1.2	30	30
+10	16.04	17.45	1.41	30	30
+11	10.67	10.69	0.02	30	30
+12	5.7	6.06	0.36	30	30

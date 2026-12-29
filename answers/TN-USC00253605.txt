@@ -1,0 +1,25 @@
+HARRISBURG 12WNW｜逐月平均氣溫 · TN-USC00253605
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-USC00253605.html
+緯度 41.6331 經度 -103.9542
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-USC00253605.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-USC00253605&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-1.86	29
+2	-0.94	30
+3	3.53	30
+4	6.98	30
+5	12.39	30
+6	18.18	30
+7	22.21	30
+8	21.03	30
+9	16.0	30
+10	8.27	29
+11	2.58	30
+12	-2.17	29

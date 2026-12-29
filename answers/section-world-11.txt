@@ -1,0 +1,24 @@
+世界指標 貿易
+貿易｜Import volume index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.QTY.MRCH.XD.WD.txt
+貿易｜Binding coverage, manufactured products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MANF.BC.ZS.txt
+貿易｜Bound rate, simple mean, manufactured products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MANF.BR.ZS.txt
+貿易｜Tariff rate, applied, simple mean, manufactured products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MANF.SM.AR.ZS.txt
+貿易｜Tariff rate, most favored nation, simple mean, manufactured products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MANF.SM.FN.ZS.txt
+貿易｜Tariff rate, applied, weighted mean, manufactured products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MANF.WM.AR.ZS.txt
+貿易｜Tariff rate, most favored nation, weighted mean, manufactured products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MANF.WM.FN.ZS.txt
+貿易｜Binding coverage, all products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MRCH.BC.ZS.txt
+貿易｜Bound rate, simple mean, all products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MRCH.BR.ZS.txt
+貿易｜Tariff rate, applied, simple mean, all products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MRCH.SM.AR.ZS.txt
+貿易｜Tariff rate, most favored nation, simple mean, all products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MRCH.SM.FN.ZS.txt
+貿易｜Tariff rate, applied, weighted mean, all products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MRCH.WM.AR.ZS.txt
+貿易｜Tariff rate, most favored nation, weighted mean, all products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.MRCH.WM.FN.ZS.txt
+貿易｜Binding coverage, primary products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.TCOM.BC.ZS.txt
+貿易｜Bound rate, simple mean, primary products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.TCOM.BR.ZS.txt
+貿易｜Tariff rate, applied, simple mean, primary products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.TCOM.SM.AR.ZS.txt
+貿易｜Tariff rate, most favored nation, simple mean, primary products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.TCOM.SM.FN.ZS.txt
+貿易｜Tariff rate, applied, weighted mean, primary products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.TCOM.WM.AR.ZS.txt
+貿易｜Tariff rate, most favored nation, weighted mean, primary products (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.TAX.TCOM.WM.FN.ZS.txt
+貿易｜Import value index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.XD.WD.txt
+貿易｜Net barter terms of trade index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TT.PRI.MRCH.XD.WD.txt
+貿易｜Export volume index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.QTY.MRCH.XD.WD.txt
+貿易｜Export value index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.XD.WD.txt

@@ -1,0 +1,49 @@
+第 2/2 頁，本頁 14 筆。本頁代碼 TUN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.OTHR.ZS.txt
+公共部門｜Other expense (% of expense) · WB-GC.XPN.OTHR.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · % · 152 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/GC.XPN.OTHR.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-GC.XPN.OTHR.ZS.html
+Other expense is spending on dividends, rent, and other miscellaneous expenses, including provision for consumption of fixed capital. This indicator is expressed as percentage of total expenses which is any decrease in net worth resulting from a transaction.
+Government Finance Statistics Yearbook and data files, International Monetary Fund (IMF)
+For most countries central government finance data have been consolidated into one account, but for others only budgetary central government accounts are available. Countries reporting budgetary data are noted in the country metadata. Because budgetary accounts may not include all central government units (such as social security funds), they usually provide an incomplete picture. In federal states the central government accounts provide an incomplete view of total public finance.
+
+
+
+
+
+
+
+
+
+Data on government revenue and expense are collected by the IMF through questionnaires to member countries and by the Organisation for Economic Co-operation and Development (OECD). Despite IMF efforts to standardize data collection, statistics are often incomplete, untimely, and not comparable across countries.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.XPN.OTHR.ZS&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+突尼西亞	TUN	5.7915057915057915	7.215195105820106	缺值	10.504397380750158	11.729913427991427	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+土耳其	TUR	1.362583186269047	缺值	缺值	缺值	7.440790913058583	7.70242657346884	13.759478778115644	16.51833465635387	8.815773294915981	10.809889149214458	21.014977948635902	22.78370628931206
+坦尚尼亞	TZA	缺值	缺值	缺值	缺值	2.408066503460942	1.8027319303009561	2.424918479138504	0.9204723464455373	0.5304392675648014	1.3677890689869474	1.1912460119663604	0.8045090836979528
+烏干達	UGA	缺值	缺值	缺值	缺值	缺值	3.2448132267202667	16.8363295788861	3.5665762714662366	5.270663671015362	3.6414825501257795	3.914711140805945	2.8805703365192628
+烏克蘭	UKR	缺值	缺值	0.9907814438538948	4.311750698986258	3.516197106179856	0.9151465473888166	2.2987406143370253	2.44066634833222	3.2886112084139967	4.132328816899721	1.1692278131994325	2.0777035342176142
+烏拉圭	URY	1.258917331095258	0.3252228378703927	0.10228993057923377	缺值	9.861957646043734	9.553212350658665	9.335291288671213	9.25853886330043	8.492097069310118	8.255287241810302	8.00054606971202	7.87396567017546
+美國	USA	5.292511609455581	0.7936659718105147	0.801571580940772	11.229572191862957	10.327035179908778	9.59690979469431	8.413123258248493	8.374658009347316	10.169004692923655	13.87298232462228	6.483927362147053	8.970335858624729
+烏茲別克	UZB	缺值	缺值	缺值	缺值	缺值	缺值	28.149127869651778	30.63813434006393	18.326181514047978	25.562970276724524	17.236937225176813	21.736904375901222
+聖文森及格瑞那丁	VCT	缺值	缺值	缺值	缺值	缺值	1.1327744199648997	缺值	缺值	缺值	缺值	缺值	缺值
+萬那杜	VUT	缺值	缺值	缺值	缺值	2.190099874908167	3.7053399240155995	3.7144917030067996	5.995711180691863	5.8876066007044185	4.736739970134621	2.755357870394862	3.3828039152790472
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	4.572003227183665	10.698261775240876	2.9157544461513614	3.838342494394447	7.824824959726764	4.779952340314146	2.0251706455553307
+南非	ZAF	4.51182271361151	缺值	2.2167319233333904	6.131140708988228	6.599526605158894	5.7530716466831455	7.060909060820906	10.463878435763116	10.370211683343864	9.656433116980006	8.023273695500412	缺值
+尚比亞	ZMB	缺值	缺值	缺值	0.6772242659672146	1.1020922709563448	0.6168888504033871	0.5869212896665128	0.27548595498503914	6.138792637871185	7.5570755170226125	缺值	缺值
+辛巴威	ZWE	缺值	缺值	缺值	缺值	缺值	7.831270852800522	缺值	缺值	缺值	缺值	缺值	缺值

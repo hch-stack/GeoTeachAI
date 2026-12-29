@@ -1,0 +1,58 @@
+中亞｜人均淡水與人口成長 · RG91
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+來源 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人均內部可再生淡水資源：不含跨境流入，不代表可供飲用水。人口年成長率：可為負值。排除區域合計和缺值。
+塔吉克、烏茲別克、吉爾吉斯｜2010–2022，共同有值 13 年 · 立方公尺／人、% · 39 筆
+The World Bank: World Development Indicators: ER.H2O.INTR.PC Renewable internal freshwater resources per capita (cubic meters) — AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529 | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 吉爾吉斯｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=KGZ&metric=ER.H2O.INTR.PC
+Python 吉爾吉斯｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=KGZ&metric=SP.POP.GROW
+Python 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=KGZ
+Python 塔吉克｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=TJK&metric=ER.H2O.INTR.PC
+Python 塔吉克｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=TJK&metric=SP.POP.GROW
+Python 塔吉克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=TJK
+Python 烏茲別克｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=UZB&metric=ER.H2O.INTR.PC
+Python 烏茲別克｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=UZB&metric=SP.POP.GROW
+Python 烏茲別克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=UZB
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	人均內部可再生淡水資源（立方公尺／人）	人口年成長率（%）
+塔吉克	TJK	2010	8293.10385158873	2.13859732955825
+塔吉克	TJK	2011	8110.12698751467	2.23107820470165
+塔吉克	TJK	2012	7918.55937621817	2.39042338057157
+塔吉克	TJK	2013	7723.27268142389	2.49710956677516
+塔吉克	TJK	2014	7531.85073215381	2.50974038960922
+塔吉克	TJK	2015	7341.6444543166	2.55779351442662
+塔吉克	TJK	2016	7157.97894137484	2.53351872618566
+塔吉克	TJK	2017	6984.41307047169	2.45467083241302
+塔吉克	TJK	2018	6818.27973706324	2.40737599740749
+塔吉克	TJK	2019	6658.99542558704	2.36385658944468
+塔吉克	TJK	2020	6509.17859828029	2.27553632959872
+塔吉克	TJK	2021	6367.06990773869	2.20738922074721
+塔吉克	TJK	2022	6232.43138874796	2.13728529423458
+烏茲別克	UZB	2010	575.645894774608	1.58433607799586
+烏茲別克	UZB	2011	566.9045167649	1.5301816854096
+烏茲別克	UZB	2012	558.405241108208	1.51059514364954
+烏茲別克	UZB	2013	549.72292652435	1.56705560068108
+烏茲別克	UZB	2014	540.647958306182	1.66460383205049
+烏茲別克	UZB	2015	531.393415651832	1.72657003352444
+烏茲別克	UZB	2016	522.30224179538	1.7256215086876
+烏茲別克	UZB	2017	513.526779353005	1.69442489458676
+烏茲別克	UZB	2018	504.733965970305	1.72706882389247
+烏茲別克	UZB	2019	495.681729374703	1.80974442927918
+烏茲別克	UZB	2020	486.506848670645	1.86830671569358
+烏茲別克	UZB	2021	477.168118768488	1.9382099918182
+烏茲別克	UZB	2022	467.672831084959	2.00999064709715
+吉爾吉斯	KGZ	2010	8949.96743221538	1.4261662918386
+吉爾吉斯	KGZ	2011	8821.6411281388	1.44419717615299
+吉爾吉斯	KGZ	2012	8656.99611965586	1.88401276584283
+吉爾吉斯	KGZ	2013	8469.57409795487	2.18875701963339
+吉爾吉斯	KGZ	2014	8285.00835104459	2.20325649556304
+吉爾吉斯	KGZ	2015	8100.94509370474	2.24669257424341
+吉爾吉斯	KGZ	2016	7923.45293488389	2.21536456642779
+吉爾吉斯	KGZ	2017	7758.42057394236	2.10483082494568
+吉爾吉斯	KGZ	2018	7593.0167833138	2.15497985981547
+吉爾吉斯	KGZ	2019	7424.64846724938	2.24236415055009
+吉爾吉斯	KGZ	2020	7274.11011453639	2.04838545399769
+吉爾吉斯	KGZ	2021	7141.78955468395	1.83581016918265
+吉爾吉斯	KGZ	2022	7014.83250707505	1.7936545985598

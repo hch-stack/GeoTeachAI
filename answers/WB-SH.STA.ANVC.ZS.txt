@@ -1,0 +1,134 @@
+人口與健康｜Pregnant women receiving prenatal care (%) · WB-SH.STA.ANVC.ZS
+2000、2005、2010、2018 · Pregnant women receiving prenatal care (%) · 116 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.STA.ANVC.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.ANVC.ZS.html
+Pregnant women receiving prenatal care are the percentage of women attended at least once during pregnancy by skilled health personnel for reasons related to pregnancy.
+State of the World's Children, UN Children's Fund (UNICEF);
+Childinfo, UN Children's Fund (UNICEF);
+Demographic and Health Surveys, Demographic and Health Surveys (DHS) Program
+For the indicators that are from household surveys, the year refers to the survey year. For more information, consult the original sources.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ANVC.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ANVC.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ANVC.ZS&plot=2010
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ANVC.ZS&plot=2018
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2018
+阿富汗	AFG	36.9	缺值	59.6	65.2
+阿爾巴尼亞	ALB	95.3	97.1	缺值	88.4
+阿根廷	ARG	缺值	99.2	缺值	缺值
+亞美尼亞	ARM	92.4	93	99.1	缺值
+安地卡及巴布達	ATG	99.9	99.9	缺值	缺值
+亞塞拜然	AZE	66	缺值	缺值	缺值
+蒲隆地	BDI	78	92.4	98.9	缺值
+貝南	BEN	缺值	缺值	缺值	83.2
+布吉納法索	BFA	缺值	缺值	94.3	80.2
+孟加拉	BGD	33.3	缺值	52.8	81.9
+波士尼亞與赫塞哥維納	BIH	99.2	缺值	缺值	缺值
+白俄羅斯	BLR	缺值	99.4	缺值	缺值
+貝里斯	BLZ	100	94	缺值	缺值
+玻利維亞	BOL	82.6	缺值	缺值	缺值
+巴西	BRA	缺值	97.4	缺值	缺值
+巴貝多	BRB	缺值	100	缺值	缺值
+不丹	BTN	51	缺值	97.3	缺值
+波札那	BWA	96.8	缺值	缺值	缺值
+中非共和國	CAF	62	缺值	68.2	缺值
+中國	CHN	89.4	89.8	94.1	99.6
+象牙海岸	CIV	87.6	87.3	缺值	缺值
+喀麥隆	CMR	75.3	缺值	缺值	87
+剛果	COD	缺值	缺值	87.3	82.4
+剛果	COG	缺值	85.8	缺值	缺值
+哥倫比亞	COL	90.8	93.5	97	缺值
+葛摩	COM	74.3	缺值	缺值	缺值
+維德角	CPV	缺值	97.6	缺值	98.8
+哥斯大黎加	CRI	缺值	缺值	缺值	97.6
+古巴	CUB	100	100	100	缺值
+多米尼克	DMA	缺值	100	缺值	缺值
+多明尼加共和國	DOM	97.8	缺值	缺值	缺值
+阿爾及利亞	DZA	79	缺值	缺值	缺值
+埃及	EGY	52.9	69.6	缺值	缺值
+厄利垂亞	ERI	缺值	缺值	88.5	缺值
+衣索比亞	ETH	26.7	27.6	缺值	缺值
+加彭	GAB	91.6	缺值	缺值	缺值
+喬治亞	GEO	缺值	96.3	97.6	缺值
+迦納	GHA	缺值	缺值	缺值	97.1
+幾內亞	GIN	缺值	82.2	缺值	80.9
+甘比亞	GMB	90.7	缺值	98.1	99
+幾內亞比索	GNB	62.1	缺值	92.6	缺值
+赤道幾內亞	GNQ	86.1	缺值	缺值	缺值
+格瑞那達	GRD	缺值	100	缺值	缺值
+蓋亞那	GUY	80.9	90.5	缺值	缺值
+海地	HTI	78.8	缺值	缺值	缺值
+印尼	IDN	88.3	88.6	92.7	缺值
+曼島	IMN	缺值	缺值	84.903397092	缺值
+印度	IND	61.8	缺值	缺值	缺值
+伊朗	IRN	缺值	98.3	96.9	缺值
+伊拉克	IRQ	76.7	缺值	缺值	87.6
+牙買加	JAM	66.6	90.5	缺值	缺值
+約旦	JOR	缺值	缺值	缺值	97.6
+肯亞	KEN	76.2	缺值	85.8	缺值
+吉爾吉斯	KGZ	缺值	缺值	缺值	99.8
+柬埔寨	KHM	37.7	69.3	89.1	缺值
+聖克里斯多福及尼維斯	KNA	缺值	100	缺值	缺值
+寮國	LAO	26.5	28.7	71	缺值
+賴比瑞亞	LBR	84.4	缺值	缺值	缺值
+聖露西亞	LCA	47.8	99.2	缺值	缺值
+斯里蘭卡	LKA	94.5	缺值	缺值	缺值
+賴索托	LSO	84.7	90.4	缺值	91.3
+摩洛哥	MAR	缺值	缺值	缺值	88.5
+摩爾多瓦	MDA	缺值	98	缺值	缺值
+馬達加斯加	MDG	71.2	缺值	缺值	85.1
+北馬其頓	MKD	81	缺值	缺值	缺值
+馬利	MLI	缺值	缺值	34.7	79.5
+緬甸	MMR	缺值	缺值	83.1	缺值
+蒙特內哥羅	MNE	缺值	缺值	缺值	97.2
+蒙古	MNG	96.7	98.9	99	99.1
+莫三比克	MOZ	75.8	缺值	缺值	94
+馬拉威	MWI	91.4	92.1	94.7	缺值
+馬來西亞	MYS	缺值	78.8	缺值	缺值
+納米比亞	NAM	90.6	缺值	缺值	缺值
+尼日	NER	41	缺值	缺值	缺值
+奈及利亞	NGA	缺值	缺值	54.1	67
+尼泊爾	NPL	27	缺值	缺值	缺值
+阿曼	OMN	99.6	缺值	缺值	缺值
+巴基斯坦	PAK	缺值	36	缺值	86.2
+秘魯	PER	83.8	缺值	94.7	98.1
+菲律賓	PHL	85.9	缺值	缺值	缺值
+帛琉	PLW	缺值	缺值	90.3	缺值
+巴布亞紐幾內亞	PNG	缺值	缺值	缺值	76.1
+北韓	PRK	97.1	缺值	缺值	缺值
+巴勒斯坦自治區	PSE	95.6	缺值	98	缺值
+羅馬尼亞	ROU	缺值	80.2	79.5	70.2
+盧安達	RWA	91.5	94.4	98	缺值
+蘇丹	SDN	60	缺值	74.3	缺值
+塞內加爾	SEN	79	87.4	缺值	97.7
+獅子山	SLE	67.9	81.1	93	缺值
+索馬利亞	SOM	32.3	缺值	缺值	缺值
+塞爾維亞	SRB	缺值	缺值	99	缺值
+南蘇丹	SSD	缺值	缺值	40.3	缺值
+聖多美普林西比	STP	90.6	缺值	缺值	缺值
+蘇利南	SUR	90.6	缺值	90.9	84.8
+史瓦帝尼	SWZ	86.6	缺值	96.8	缺值
+敘利亞	SYR	71.2	缺值	缺值	缺值
+查德	TCD	41.6	缺值	53.2	缺值
+多哥	TGO	72.9	缺值	71.6	缺值
+泰國	THA	91.8	缺值	缺值	缺值
+塔吉克	TJK	71.3	77.1	缺值	缺值
+土庫曼	TKM	98.1	缺值	缺值	缺值
+東帝汶	TLS	缺值	缺值	84.4	缺值
+東加	TON	缺值	缺值	97.9	缺值
+千里達及托巴哥	TTO	92.4	缺值	缺值	缺值
+突尼西亞	TUN	91.5	缺值	缺值	95.3
+土耳其	TUR	缺值	缺值	缺值	96.4
+坦尚尼亞	TZA	缺值	78.2	87.8	缺值
+烏干達	UGA	缺值	缺值	缺值	95.1
+烏克蘭	UKR	缺值	98.8	缺值	缺值
+烏拉圭	URY	缺值	97.1	缺值	缺值
+烏茲別克	UZB	97.2	缺值	96.6	缺值
+聖文森及格瑞那丁	VCT	99	95	缺值	缺值
+委內瑞拉	VEN	94.1	缺值	缺值	缺值
+英屬維京群島	VGB	缺值	99	缺值	缺值
+越南	VNM	68.3	缺值	缺值	缺值
+尚比亞	ZMB	缺值	缺值	缺值	96.9

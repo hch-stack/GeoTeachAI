@@ -1,0 +1,8 @@
+臺灣368鄉鎮市區年底人口及面積 · T3801
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/T3801.html
+來源 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/F77BA43A-2B6E-4106-839E-10F62F17CF4C/download
+來源 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download
+來源 https://data.gov.tw/api/v2/rest/dataset/8410
+來源 https://data.gov.tw/license
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

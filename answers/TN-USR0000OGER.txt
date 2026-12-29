@@ -1,0 +1,24 @@
+GERBER RESERVOIR OREGON｜逐月平均氣溫 · TN-USR0000OGER
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-USR0000OGER.html
+緯度 42.2056 經度 -121.1389
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-USR0000OGER&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-0.12	30
+2	0.79	30
+3	3.19	30
+4	5.75	30
+5	10.53	29
+6	14.6	30
+7	19.74	30
+8	18.76	30
+9	14.7	30
+10	8.42	30
+11	2.69	30
+12	-0.95	30

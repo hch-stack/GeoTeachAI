@@ -1,0 +1,25 @@
+雅庫次克 JAKUTSK｜月降水量、雨日與日最高最低均溫 · WX-RSM00024959
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00024959.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00024959.html
+緯度 62.0167 經度 129.7167
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00024959&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00024959&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	9.39	2.76	-34.15	-39.95	29
+2	8.33	2.66	-28.08	-37.35	29
+3	5.98	1.82	-11.9	-26.28	28
+4	7.74	2.41	2.67	-10.35	27
+5	20.06	4.75	13.7	1.41	28
+6	30.49	5.54	22.97	9.76	28
+7	41.16	6.61	25.78	13.08	28
+8	37.29	5.82	21.82	9.36	28
+9	30.45	6.0	11.67	1.23	28
+10	18.28	5.61	-3.03	-11.12	28
+11	16.63	4.82	-22.59	-29.94	28
+12	8.46	2.21	-34.23	-39.43	28

@@ -1,0 +1,26 @@
+COOKEVILLE｜逐月平均氣溫（1961–1990） · TB-USC00402009
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-USC00402009.html
+緯度 36.1075 經度 -85.5033
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-USC00402009.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USC00402009&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USC00402009&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	2.05	3.7	1.65	29	28
+2	4.19	5.58	1.39	30	28
+3	9.61	9.87	0.26	30	28
+4	14.63	14.45	-0.18	30	27
+5	19.01	19.31	0.3	30	28
+6	23.09	23.36	0.27	30	28
+7	25.06	25.35	0.29	29	28
+8	24.56	24.54	-0.02	30	27
+9	21.16	21.49	0.33	30	28
+10	14.98	15.31	0.33	30	27
+11	9.71	9.66	-0.05	30	28
+12	4.48	5.66	1.18	30	27

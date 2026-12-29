@@ -1,0 +1,25 @@
+CHARA｜逐月平均氣溫 · TN-RSM00030372
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-RSM00030372.html
+緯度 56.9 經度 118.2667
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-RSM00030372.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-RSM00030372&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-30.97	30
+2	-25.6	30
+3	-16.47	30
+4	-3.62	30
+5	5.9	30
+6	14.11	30
+7	16.87	30
+8	13.98	30
+9	5.93	30
+10	-5.19	30
+11	-20.39	30
+12	-30.49	30

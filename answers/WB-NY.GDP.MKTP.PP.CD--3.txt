@@ -1,0 +1,27 @@
+第 3/3 頁，本頁 7 筆。本頁代碼 VUT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.PP.CD.txt
+經濟與債務｜GDP, PPP (current international $) · WB-NY.GDP.MKTP.PP.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Current international $ · 203 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDP.MKTP.PP.CD.html
+This indicator provides values for gross domestic product (GDP) expressed in current international dollars, converted by purchasing power parities (PPPs). PPPs account for the different price levels across countries and thus PPP-based comparisons of economic output are more appropriate for comparing the output of economies and the average material well-being of their inhabitants than exchange-rate based comparisons.
+
+Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This series has been linked to produce a consistent time series to counteract breaks in series over time due to changes in base years, source data and methodologies. Thus, it may not be comparable with other national accounts series in the database for historical years. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. The PPP conversion factor is a currency conversion factor and a spatial price deflator. PPPs convert different currencies to a common currency and, in the process of conversion, equalize their purchasing power by eliminating the differences in price levels between countries, thereby allowing volume or output comparisons of GDP and its expenditure components.
+International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP’s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;
+The Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat, date accessed: Periodical update;
+The OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-https://data-explorer.oecd.org/, publisher: OECD, date accessed: Periodical update;
+Staff estimates, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+World Economic Outlook database, International Monetary Fund (IMF)
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+萬那杜	VUT	281451334.8386033	373087765.841934	467881727.7719943	548778976.563932	741453159.7011403	899142377.9492626	1046352891.6040518	1098475080.069341	1049509924.3143623	1084632463.89632	1226743052.333124	1346297218.255737	1431672586.6316063	1525663579.1614738
+薩摩亞	WSM	363150143.19673353	432541077.82489955	556292193.0242574	818700829.6207144	1009325356.9453027	1146480554.155773	1311559075.9954698	1392558354.378677	1367412758.7044296	1357695009.1928039	1487229978.1938784	1777202591.727141	1907802601.324807	2043703350.3950703
+科索沃	XKX	缺值	缺值	缺值	缺值	12841784491.559732	15584664246.43543	18004535069.95064	19429240274.558865	18854775198.345932	22080260569.62503	24662615549.04875	26615488248.3255	28523549295.606148	30431120852.020706
+葉門	YEM	24199282832.073368	36847382344.26266	51486685018.407875	70955719741.74385	96396994276.81598	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	269129673787.4674	316948823158.35767	395132748945.51624	534790299697.6178	684637211214.3611	786551214997.5331	809708356513.4114	826863609496.6978	800199054791.069	877721868939.8231	960784865465.6958	1002354198225.8953	1031948355821.3224	1070892365291.9583
+尚比亞	ZMB	11847622937.5309	13190866044.911661	17115278098.239195	25931543608.066063	43260717840.72444	54731517891.61645	61869932575.76904	62232372185.4722	60176229608.24298	68672119764.93628	77389616148.57394	84561143368.7951	89970727065.76378	97472836674.38896
+辛巴威	ZWE	27946183115.11369	33485348617.421494	40779290432.78345	31157657797.632618	35546647126.995125	58256947214.73264	60030923845.302475	63619334445.25712	64879251749.755	76254864070.43845	86692951272.76016	94711248585.85713	98753220237.19884	109932484837.19693

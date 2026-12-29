@@ -1,0 +1,25 @@
+檀香山 HONOLULU INTL AP｜月降水量、雨日與日最高最低均溫 · WX-USW00022521
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00022521.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00022521.html
+緯度 21.3239 經度 -157.9394
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00022521&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00022521&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	47.05	5.14	26.96	19.34	29
+2	49.38	4.9	26.96	19.51	30
+3	59.84	5.27	27.33	20.07	30
+4	19.48	3.57	28.41	21.14	30
+5	20.84	2.83	29.35	21.96	30
+6	12.99	2.03	30.49	23.2	29
+7	13.02	2.6	31.15	23.92	30
+8	21.35	2.4	31.55	24.21	30
+9	21.17	3.5	31.34	23.79	30
+10	37.2	4.07	30.49	23.25	29
+11	57.11	4.7	28.95	22.11	30
+12	54.87	4.93	27.66	20.68	30

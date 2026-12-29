@@ -1,0 +1,43 @@
+第 2/2 頁，本頁 18 筆。本頁代碼 TON 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.txt
+經濟與債務｜Adjusted net national income (constant 2015 US$) · WB-NY.ADJ.NNTY.KD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · constant 2015 US$ · 179 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.ADJ.NNTY.KD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.ADJ.NNTY.KD.html
+Adjusted net national income is GNI minus consumption of fixed capital and natural resources depletion. This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015.  This indicator is expressed in United States dollars.
+Staff estimates, World Bank (WB);
+The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, World Bank (WB)
+Adjusted net national income differs from the adjustments made in the calculation of adjusted net savings, by not accounting for investments in human capital or the damages from pollution. Thus, adjusted net national income remains within the boundaries of the United Nations System of National Accounts (SNA).
+
+
+
+
+
+
+
+
+
+The SNA includes non-produced natural assets (such as land, mineral resources, and forests) within the asset boundary when they are under the effective control of institutional units. The calculation of adjusted net national income, which accounts for net forest, energy, and mineral depletion, as well as consumption of fixed capital, thus remains within the SNA boundaries. This point is critical because it allows for comparisons across GDP, GNI, and adjusted net national income; such comparisons reveal the impact of natural resource depletion, which is otherwise ignored by the popular economic indicators.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
+東加	TON	缺值	359061492.8001727	391535233.08505934	354757756.3578957	378280718.3476067	401993439.998123	469820224.70348984	507690028.6256206	488187217.4572752	436164685.53439516
+千里達及托巴哥	TTO	缺值	缺值	缺值	缺值	缺值	22203894537.252796	缺值	缺值	缺值	缺值
+突尼西亞	TUN	10879786856.411722	11798638352.206818	15616983359.471981	20249696220.52181	32492362657.021942	37747016889.318	41071458319.71251	42180365986.748024	38024778650.556244	39647090742.73457
+土耳其	TUR	缺值	缺值	缺值	缺值	缺值	726983882746.545	缺值	缺值	缺值	缺值
+坦尚尼亞	TZA	缺值	缺值	缺值	缺值	缺值	39194492137.8039	缺值	缺值	缺值	缺值
+烏干達	UGA	5075835277.587882	7520789494.547065	9828865430.852962	12564669619.201298	19454340688.815125	24691892717.6739	29881265809.1572	31540830392.23969	32160698767.476746	33112529137.953518
+烏克蘭	UKR	缺值	46809648358.73575	43617162894.54149	71608135126.32855	79686709875.76738	82933027873.4708	92231243907.02066	95686458260.80971	96893875532.2933	102304840377.16203
+烏拉圭	URY	23269403444.112278	31348829886.73994	34156527771.670536	32892351111.134483	43174776785.33529	47804269388.5369	53754893495.02483	54704786680.111336	50896873073.48166	52526232672.95896
+美國	USA	8098451119130.904	9281752896725.059	11685995272705.918	13093129517488.5	13696761241599.75	15741217552602.7	16811939835959.777	17196365370125.67	16603458590865.521	17475489046264.516
+烏茲別克	UZB	缺值	缺值	缺值	缺值	54924746135.82279	74303403461.0591	75100724163.8445	77648118702.13066	77248769354.41432	74283436763.52132
+聖文森及格瑞那丁	VCT	缺值	缺值	缺值	缺值	缺值	647038947.434155	缺值	缺值	缺值	缺值
+越南	VNM	缺值	53996239358.600815	70437254366.65509	91564821265.56052	138131564455.8157	193012873974.015	248894299318.43347	267515800894.76492	278406490984.03143	280048337079.7104
+萬那杜	VUT	缺值	缺值	缺值	554385796.4339514	663833721.7352697	683379604.75955	1073162579.2778993	1262291612.7283714	1317640546.3079798	1244920311.1445494
+薩摩亞	WSM	缺值	缺值	缺值	缺值	785647427.4193268	732622037.78255	808351948.0984589	847564307.8648547	807306834.4082167	773813597.9853419
+葉門	YEM	8836549889.289028	5863817957.881768	24997495696.902256	30383673258.37346	47114040397.1047	38965340068.7833	33000535477.04223	缺值	缺值	缺值
+南非	ZAF	125738610042.56259	149188349340.86032	171036003858.75238	221722778443.24783	255991686632.49942	286512572884.149	284770481067.4996	289108028350.1148	275836816539.36914	292958800149.36554
+尚比亞	ZMB	缺值	缺值	缺值	缺值	缺值	17062740007.3973	缺值	缺值	缺值	缺值
+辛巴威	ZWE	缺值	缺值	缺值	缺值	9872619766.037794	15403238923.9308	16811465196.596853	10160943861.75484	9399180768.21113	10240802620.551533

@@ -1,0 +1,37 @@
+世界指標 基礎設施
+基礎設施｜ICT service exports (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.CCIS.CD.txt
+基礎設施｜ICT service exports (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.CCIS.ZS.txt
+基礎設施｜Research and development expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GB.XPD.RSDV.GD.ZS.txt
+基礎設施｜Industrial design applications, nonresident, by count 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.IDS.NRCT.txt
+基礎設施｜Industrial design applications, resident, by count 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.IDS.RSCT.txt
+基礎設施｜Scientific and technical journal articles 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.JRN.ARTC.SC.txt
+基礎設施｜Patent applications, nonresidents 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.PAT.NRES.txt
+基礎設施｜Patent applications, residents 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.PAT.RESD.txt
+基礎設施｜Trademark applications, nonresident, by count 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.TMK.NRCT.txt
+基礎設施｜Trademark applications, resident, by count 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IP.TMK.RSCT.txt
+基礎設施｜Air transport, registered carrier departures worldwide 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.AIR.DPRT.txt
+基礎設施｜Air transport, freight (million ton-km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.AIR.GOOD.MT.K1.txt
+基礎設施｜Air transport, passengers carried 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.AIR.PSGR.txt
+基礎設施｜Railways, goods transported (million ton-km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.RRS.GOOD.MT.K6.txt
+基礎設施｜Railways, passengers carried (million passenger-km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.RRS.PASG.KM.txt
+基礎設施｜Rail lines (total route-km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.RRS.TOTL.KM.txt
+基礎設施｜Liner shipping connectivity index (maximum value in 2004 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.SHP.GCNW.XQ.txt
+基礎設施｜Container port traffic (TEU: 20 foot equivalent units) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IS.SHP.GOOD.TU.txt
+基礎設施｜Mobile cellular subscriptions 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.CEL.SETS.txt
+基礎設施｜Mobile cellular subscriptions (per 100 people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.CEL.SETS.P2.txt
+基礎設施｜Fixed telephone subscriptions 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.MLT.MAIN.txt
+基礎設施｜Fixed telephone subscriptions (per 100 people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.MLT.MAIN.P2.txt
+基礎設施｜Fixed broadband subscriptions 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.BBND.txt
+基礎設施｜Fixed broadband subscriptions (per 100 people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.BBND.P2.txt
+基礎設施｜Secure Internet servers 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.SECR.txt
+基礎設施｜Secure Internet servers (per 1 million people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.SECR.P6.txt
+基礎設施｜Individuals using the Internet, female (% of female population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.USER.FE.ZS.txt
+基礎設施｜Individuals using the Internet, male (% of male population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.USER.MA.ZS.txt
+基礎設施｜Individuals using the Internet (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IT.NET.USER.ZS.txt
+基礎設施｜Researchers in R&D (per million people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.SCIE.RD.P6.txt
+基礎設施｜Technicians in R&D (per million people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TECH.RD.P6.txt
+基礎設施｜ICT goods imports (% total goods imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.ICTG.ZS.UN.txt
+基礎設施｜Medium and high-tech exports (% manufactured exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.MNF.TECH.ZS.UN.txt
+基礎設施｜ICT goods exports (% of total goods exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.ICTG.ZS.UN.txt
+基礎設施｜High-technology exports (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.TECH.CD.txt
+基礎設施｜High-technology exports (% of manufactured exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.TECH.MF.ZS.txt

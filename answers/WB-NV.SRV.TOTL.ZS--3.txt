@@ -1,0 +1,30 @@
+第 3/3 頁，本頁 1 筆。本頁代碼 ZWE 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.ZS.txt
+經濟與債務｜Services, value added (% of GDP) · WB-NV.SRV.TOTL.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 205 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NV.SRV.TOTL.ZS.html
+Services industries correspond to ISIC (Rev. 4) divisions 45-99 and includes wholesale and retail trade, repair of motor vehicles, hotels and restaurants, transport, storage and communication, financial intermediation, real estate, renting and business activities, public administration and defence, compulsory social security, education, health and social work, other community, social and personal service activities, private households with employed persons, and extra-territorial organizations and bodies. Value added is the contribution to the economy by a producer or an industry or an institutional sector, which is estimated by the total value of output produced and deducting the total value of intermediate consumption of goods and services used to produce that output. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.
+Country official statistics, National Statistical Offices (NSOs);
+National Accounts data files, Central Banks;
+Staff estimates, World Bank (WB)
+In the services industry the many self-employed workers and one-person businesses are sometimes difficult to locate, and they have little incentive to respond to surveys, let alone to report their full earnings. Compounding these problems are the many forms of economic activity that go unrecorded, including the work that women and children do for little or no pay.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.SRV.TOTL.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+辛巴威	ZWE	45.384758540919556	49.21995783555868	70.1266201023419	48.68232535926714	57.83237533979374	58.65094563979323	55.98465161021694	34.73444864516975	34.97495028696676	37.67803234903956	28.660656816238312	49.56345424726457	50.60529620814733	45.05888773531544

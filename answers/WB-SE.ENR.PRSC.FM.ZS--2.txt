@@ -1,0 +1,19 @@
+第 2/2 頁，本頁 6 筆。本頁代碼 VGB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.ENR.PRSC.FM.ZS.txt
+教育｜School enrollment, primary and secondary (gross), gender parity index (GPI) · WB-SE.ENR.PRSC.FM.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · School enrollment, primary and secondary (gross), gender parity index (GPI) · 197 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.ENR.PRSC.FM.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ENR.PRSC.FM.ZS.html
+Gender parity index for gross enrollment ratio in primary and secondary education is the ratio of girls to boys enrolled at primary and secondary levels in public and private schools.
+Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, publisher: UNESCO Institute for Statistics (UIS)
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
+英屬維京群島	VGB	0.987529993057251	缺值	1.02806997299194	1.01785004138947	0.991569995880127	0.987879991531372	缺值	缺值	缺值	缺值
+萬那杜	VUT	缺值	缺值	1.00726997852325	缺值	0.984220027923584	0.987929999828339	缺值	缺值	1.02558994293213	缺值
+薩摩亞	WSM	缺值	1.07141995429993	1.06876003742218	1.05839002132416	1.05480003356934	1.0480899810791	缺值	缺值	缺值	缺值
+葉門	YEM	缺值	缺值	缺值	0.651859998703003	0.749210000038147	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	1.04732000827789	缺值	1.01216995716095	1.00670003890991	1.00054001808167	0.955309987068176	1.00301003456116	1.00258004665375	1.00926995277405	缺值
+辛巴威	ZWE	0.970749974250793	0.947090029716492	0.945620000362396	缺值	缺值	缺值	缺值	缺值	缺值	缺值

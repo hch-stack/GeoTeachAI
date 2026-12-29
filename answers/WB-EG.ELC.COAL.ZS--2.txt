@@ -1,0 +1,60 @@
+第 2/2 頁，本頁 33 筆。本頁代碼 SXM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.COAL.ZS.txt
+環境與資源｜Electricity production from coal sources (% of total) · WB-EG.ELC.COAL.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % (share) of total electricity production · 209 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/EG.ELC.COAL.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.ELC.COAL.ZS.html
+The share of electricity production from coal sources of total electricity production. Sources of electricity refer to the inputs used to generate electricity. Coal refers to all coal and brown coal, both primary (including hard coal and lignite-brown coal) and derived fuels (including patent fuel, coke oven coke, gas coke, coke oven gas, and blast furnace gas). Peat is also included in this category.
+IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25
+IEA occasionally revises its time series to reflect political changes. For example, the IEA has constructed historical energy statistics for countries of the former Soviet Union. In addition, energy statistics for other countries have undergone continuous changes in coverage or methodology in recent years as more detailed energy accounts have become available. Breaks in series are therefore unavoidable.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.COAL.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+荷屬聖馬丁	SXM	缺值	缺值	缺值	缺值	缺值	0	0	0	0	0	缺值	缺值	缺值	缺值
+塞席爾	SYC	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+敘利亞	SYR	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+土克斯及開科斯群島	TCA	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+查德	TCD	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+多哥	TGO	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+泰國	THA	25.020373053241578	18.4558520534945	18.25437344363754	15.168271594665535	18.598161317429856	18.719661926788874	18.850246589949794	17.944187276815235	19.746876795349834	19.20394710963007	18.398685496241544	14.610240675236241	15.480318071813109	缺值
+塔吉克	TJK	0	0	0	0	0.20079099482811072	0.9439459270481296	6.828082261169081	7.038221119435034	8.238805970149254	8.460833051788214	5.942022241868689	4.597227940167421	6.099790431176707	缺值
+土庫曼	TKM	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+東帝汶	TLS	缺值	缺值	缺值	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+東加	TON	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+千里達及托巴哥	TTO	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+突尼西亞	TUN	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+土耳其	TUR	35.071164172879406	32.51939197885144	30.56867485310834	26.66897181950653	26.06293322222643	29.0950902083023	37.15473374431186	37.14877080063311	34.49982556414512	30.88583694577307	34.37460982584148	35.953712539408365	34.471049440166965	33.35390311632212
+吐瓦魯	TUV	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+坦尚尼亞	TZA	0	3.898128898128898	2.6767878545745107	1.1363636363636365	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+烏干達	UGA	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+烏克蘭	UKR	38.15918483444041	36.19664154872228	30.04695383359095	26.8807610652764	36.94367360772767	34.250559010764775	30.663880425193796	29.45355226708014	27.10024899859262	23.090292041382536	21.069601858640823	21.963070027589193	18.32983594048073	缺值
+烏拉圭	URY	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+美國	USA	52.806714428321946	51.157975430151026	52.545595283303555	50.157694915759436	45.545869181418915	34.073264385212596	28.552748349320538	24.35303841739986	20.08829488340845	22.665907143751905	20.316490218375893	16.663885481968826	15.688618975916723	17.190400156482212
+烏茲別克	UZB	7.383932534398579	3.4539439023876253	4.08219879646622	4.082660232875275	4.08080808080808	3.762279662788267	3.7315568557618923	6.0065165037540735	7.82406015037594	6.943374017347925	7.592669889186605	11.127704229899903	7.605388396223963	缺值
+聖文森及格瑞那丁	VCT	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+委內瑞拉	VEN	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+英屬維京群島	VGB	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+美屬維京群島	VIR	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+越南	VNM	23.05033982260108	13.810759148006554	11.80301946462859	22.69084538541822	20.74750007902806	34.87635258659025	41.765425737472626	50.174420568957366	49.44700135707735	45.40458593898048	36.68535563252263	44.163036667959545	47.542833762381306	缺值
+萬那杜	VUT	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+薩摩亞	WSM	缺值	缺值	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+科索沃	XKX	缺值	缺值	97.59891782211702	96.88200986989682	96.53637770897832	97.46244656234066	94.67997700838518	94.77977983494706	94.36394954151679	93.40439300856373	缺值	缺值	缺值	缺值
+葉門	YEM	0	0	0	0	0	0	0	0	0	0	缺值	缺值	缺值	缺值
+南非	ZAF	93.24267757406145	92.770083844526	91.81136374424456	93.52896024040307	93.22036509874769	89.73303158358534	88.26195314297749	86.9816302054678	87.06459976369504	83.17093797109976	82.70504662205641	81.59906501707303	85.0182408461075	缺值
+尚比亞	ZMB	0.4867090977162112	0.1514386673397274	0.17863978563225724	0.17827298050139276	0	0	12.530712530712531	11.271031826474761	12.426190788610418	7.312119160460393	11.103699522807737	10.92329034578431	17.39034927143589	缺值
+辛巴威	ZWE	53.3326212347789	70.74638330559468	53.395282344531815	47.31171324941327	31.626194038439404	46.75244467318579	44.01959740121419	46.25414617408212	39.23362882470689	35.313996057448605	33.77381345666777	53.019484448747434	77.12574850299401	缺值

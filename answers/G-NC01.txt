@@ -1,0 +1,8 @@
+美國兩岸夏季雨量 · G-NC01
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-NC01.html
+來源 https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00023234.csv
+來源 https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/access/USW00012839.csv
+來源 https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf
+來源 https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C01620
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

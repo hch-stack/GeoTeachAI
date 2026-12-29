@@ -1,0 +1,25 @@
+IRAKO｜逐月平均氣溫 · TN-JA000047653
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-JA000047653.html
+緯度 34.633 經度 137.1
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-JA000047653.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-JA000047653&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	6.02	29
+2	6.38	29
+3	9.41	29
+4	14.37	30
+5	18.81	30
+6	22.27	30
+7	26.09	30
+8	27.45	29
+9	24.37	29
+10	19.08	30
+11	13.56	30
+12	8.47	29

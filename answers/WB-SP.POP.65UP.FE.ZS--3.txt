@@ -1,0 +1,29 @@
+第 3/3 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.FE.ZS.txt
+人口與健康｜Population ages 65 and above, female (% of female population) · WB-SP.POP.65UP.FE.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Percentage · 217 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.FE.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.65UP.FE.ZS.html
+Female population 65 years of age or older as a percentage of the total female population. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.
+World Population Prospects, United Nations (UN), publisher: UN Population Division
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.FE.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+南非	ZAF	4.58122283117679	4.80323064774882	5.50773655090241	6.10838936413994	6.37863252500312	6.56623986652447	7.01725728680635	7.19712645961422	7.368441206475	7.4879957585066	7.61969723221718	7.79753327492436	7.99789762257126	8.21883245578531
+尚比亞	ZMB	3.18305093741127	2.96541304564429	2.67056308553401	2.37178636259692	2.1440430130401	2.05706579297432	2.10317353258736	2.1276570718306	2.15473805049023	2.17827590309679	2.21035179894924	2.25579751535125	2.30541635333588	2.35973881441699
+辛巴威	ZWE	3.37981660945899	3.73019318909027	3.68174592084278	3.43247778028348	3.34035599100394	3.51385462454641	3.82291347014236	3.91985451285018	3.99979745719276	4.0481610105879	4.08700623129452	4.12470350079347	4.13228907867911	4.11211147647191

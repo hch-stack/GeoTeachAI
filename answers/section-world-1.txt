@@ -1,0 +1,80 @@
+世界指標 企業與貿易
+企業與貿易｜New business density (new registrations per 1,000 people ages 15-64) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.BUS.NDNS.ZS.txt
+企業與貿易｜New businesses registered (number) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.BUS.NREG.txt
+企業與貿易｜Time to obtain an electrical connection (days) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.ELC.DURS.txt
+企業與貿易｜Firms experiencing electrical outages (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.ELC.OUTG.ZS.txt
+企業與貿易｜Firms using banks to finance working capital (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.BKWC.ZS.txt
+企業與貿易｜Firms using banks to finance investment (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.BNKS.ZS.txt
+企業與貿易｜Bribery incidence (% of firms experiencing at least one bribe payment request) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.BRIB.ZS.txt
+企業與貿易｜Firms competing against unregistered firms (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.CMPU.ZS.txt
+企業與貿易｜Informal payments to public officials (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.CORR.ZS.txt
+企業與貿易｜Time required to obtain an operating license (days) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.DURS.txt
+企業與貿易｜Firms with female top manager (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.FEMM.ZS.txt
+企業與貿易｜Firms with female participation in ownership (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.FEMO.ZS.txt
+企業與貿易｜Firms formally registered when operations started (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.FREG.ZS.txt
+企業與貿易｜Value lost due to electrical outages (% of sales for affected firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.FRM.OUTG.ZS.txt
+企業與貿易｜Time spent dealing with the requirements of government regulations (% of senior management time) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.GOV.DURS.ZS.txt
+企業與貿易｜Firms expected to give gifts in meetings with tax officials (% of firms) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.TAX.GIFT.ZS.txt
+企業與貿易｜Investment in energy with private participation (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IE.PPI.ENGY.CD.txt
+企業與貿易｜Public private partnerships investment in energy (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IE.PPN.ENGY.CD.txt
+企業與貿易｜Lead time to export, median case (days) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-LP.EXP.DURS.MD.txt
+企業與貿易｜Lead time to import, median case (days) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-LP.IMP.DURS.MD.txt
+企業與貿易｜International tourism, number of arrivals 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.ARVL.txt
+企業與貿易｜International tourism, number of departures 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.DPRT.txt
+企業與貿易｜International tourism, receipts (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.RCPT.CD.txt
+企業與貿易｜International tourism, receipts (% of total exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.RCPT.XP.ZS.txt
+企業與貿易｜International tourism, receipts for passenger transport items (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.TRNR.CD.txt
+企業與貿易｜International tourism, expenditures for passenger transport items (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.TRNX.CD.txt
+企業與貿易｜International tourism, receipts for travel items (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.TVLR.CD.txt
+企業與貿易｜International tourism, expenditures for travel items (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.TVLX.CD.txt
+企業與貿易｜International tourism, expenditures (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.XPND.CD.txt
+企業與貿易｜International tourism, expenditures (% of total imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.XPND.MP.ZS.txt
+企業與貿易｜Merchandise trade (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TG.VAL.TOTL.GD.ZS.txt
+企業與貿易｜Import unit value index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.UVI.MRCH.XD.WD.txt
+企業與貿易｜Agricultural raw materials imports (% of merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.AGRI.ZS.UN.txt
+企業與貿易｜Food imports (% of merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.FOOD.ZS.UN.txt
+企業與貿易｜Fuel imports (% of merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.FUEL.ZS.UN.txt
+企業與貿易｜Insurance and financial services (% of commercial service imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.INSF.ZS.WT.txt
+企業與貿易｜Manufactures imports (% of merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MANF.ZS.UN.txt
+企業與貿易｜Ores and metals imports (% of merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MMTL.ZS.UN.txt
+企業與貿易｜Merchandise imports from economies in the Arab World (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.AL.ZS.txt
+企業與貿易｜Merchandise imports (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.CD.WT.txt
+企業與貿易｜Merchandise imports from high-income economies (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.HI.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.OR.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.R1.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies in Europe & Central Asia (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.R2.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies in Latin America & the Caribbean (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.R3.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies in Middle East & North Africa (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.R4.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.R5.ZS.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.R6.ZS.txt
+企業與貿易｜Merchandise imports by the reporting economy, residual (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.RS.ZS.txt
+企業與貿易｜Merchandise imports by the reporting economy (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.WL.CD.txt
+企業與貿易｜Merchandise imports from low- and middle-income economies within region (% of total merchandise imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.MRCH.WR.ZS.txt
+企業與貿易｜Computer, communications and other services (% of commercial service imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.OTHR.ZS.WT.txt
+企業與貿易｜Commercial service imports (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.SERV.CD.WT.txt
+企業與貿易｜Transport services (% of commercial service imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.TRAN.ZS.WT.txt
+企業與貿易｜Travel services (% of commercial service imports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TM.VAL.TRVL.ZS.WT.txt
+企業與貿易｜Export unit value index (2015 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.UVI.MRCH.XD.WD.txt
+企業與貿易｜Agricultural raw materials exports (% of merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.AGRI.ZS.UN.txt
+企業與貿易｜Food exports (% of merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.FOOD.ZS.UN.txt
+企業與貿易｜Fuel exports (% of merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.FUEL.ZS.UN.txt
+企業與貿易｜Insurance and financial services (% of commercial service exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.INSF.ZS.WT.txt
+企業與貿易｜Manufactures exports (% of merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MANF.ZS.UN.txt
+企業與貿易｜Ores and metals exports (% of merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MMTL.ZS.UN.txt
+企業與貿易｜Merchandise exports to economies in the Arab World (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.AL.ZS.txt
+企業與貿易｜Merchandise exports (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.CD.WT.txt
+企業與貿易｜Merchandise exports to high-income economies (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.HI.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.OR.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R1.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R2.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R3.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R4.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R5.ZS.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R6.ZS.txt
+企業與貿易｜Merchandise exports by the reporting economy, residual (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.RS.ZS.txt
+企業與貿易｜Merchandise exports by the reporting economy (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.WL.CD.txt
+企業與貿易｜Merchandise exports to low- and middle-income economies within region (% of total merchandise exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.WR.ZS.txt
+企業與貿易｜Computer, communications and other services (% of commercial service exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.OTHR.ZS.WT.txt
+企業與貿易｜Commercial service exports (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.SERV.CD.WT.txt
+企業與貿易｜Transport services (% of commercial service exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.TRAN.ZS.WT.txt
+企業與貿易｜Travel services (% of commercial service exports) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.TRVL.ZS.WT.txt

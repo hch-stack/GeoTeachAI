@@ -1,0 +1,75 @@
+經濟與債務｜Net bilateral aid flows from DAC donors, Iceland (current US$) · WB-DC.DAC.ISLL.CD
+2018、2021、2022、2023 · Net bilateral aid flows from DAC donors, Iceland (current US$) · 57 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/DC.DAC.ISLL.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DC.DAC.ISLL.CD.html
+Net bilateral aid flows from DAC donors are the net disbursements of official development assistance (ODA) or official aid from the members of the Development Assistance Committee (DAC). Net disbursements are gross disbursements of grants and loans minus repayments of principal on earlier loans. ODA consists of loans made on concessional terms (with a grant element of at least 25 percent, calculated at a rate of discount of 10 percent) and grants made to promote economic development and welfare in countries and territories in the DAC list of ODA recipients. Official aid refers to aid flows from official donors to countries and territories in part II of the DAC list of recipients: more advanced countries of Central and Eastern Europe, the countries of the former Soviet Union, and certain advanced developing countries and territories. Official aid is provided under terms and conditions similar to those for ODA. Part II of the DAC List was abolished in 2005. The collection of data on official aid and other resource flows to Part II countries ended with 2004 data. DAC members are Australia, Austria, Belgium, Canada, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Japan, Korea, Luxembourg, The Netherlands, New Zealand, Norway, Poland, Portugal, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States, and European Union Institutions. Regional aggregates include data for economies not specified elsewhere. World and income group totals include aid not allocated by country or region. Data are in current U.S. dollars.
+Development Assistance Committee, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
+Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
+
+Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2018	2021	2022	2023
+阿富汗	AFG	551847.994327545	1815129.99534607	2188071.01249695	3233011.00730896
+布吉納法索	BFA	缺值	217480.003833771	222212.001681328	321866.005659103
+孟加拉	BGD	52678.0001819134	1670.00002693385	缺值	缺值
+白俄羅斯	BLR	缺值	216969.99669075	323177.009820938	57470.0012803078
+喀麥隆	CMR	缺值	缺值	缺值	7249.00001659989
+剛果	COD	缺值	237369.99928951298	269813.001155853	缺值
+哥倫比亞	COL	179488.003253937	缺值	缺值	缺值
+葛摩	COM	缺值	缺值	37641.0000026226	缺值
+哥斯大黎加	CRI	缺值	56940.0005042553	缺值	缺值
+吉布地	DJI	57723.0006456375	缺值	26612.0005398989	2899.99996311963
+多米尼克	DMA	缺值	47550.0002503395	40878.0016005039	184460.997581482
+埃及	EGY	缺值	46440.0015771389	缺值	缺值
+衣索比亞	ETH	820940.9713745121	1173660.0399017301	1262253.0460357699	95544.0029501915
+斐濟	FJI	4248.00021573901	缺值	缺值	缺值
+喬治亞	GEO	204871.997237206	缺值	缺值	缺值
+迦納	GHA	缺值	缺值	缺值	7249.00001659989
+幾內亞比索	GNB	缺值	7880.000397562981	缺值	缺值
+印尼	IDN	368176.99670791597	缺值	缺值	42514.9984657764
+印度	IND	缺值	82960.0021243095	128682.002425194	86768.9996957779
+伊拉克	IRQ	184725.001454353	缺值	缺值	缺值
+約旦	JOR	482268.989086151	236310.005187988	221763.99827003502	217466.995120049
+哈薩克	KAZ	88575.9964585304	184320.002794266	13857.9998165369	缺值
+肯亞	KEN	257887.005805969	277869.999408722	546934.008598328	328815.996646881
+吉爾吉斯	KGZ	缺值	缺值	缺值	6994.00017037988
+黎巴嫩	LBN	230794.99602317798	434630.006551743	349070.996046066	289956.00342750497
+賴比瑞亞	LBR	840349.018573761	367830.008268356	92805.9965372086	5220.99994122982
+摩爾多瓦	MDA	缺值	缺值	903189.00346756	507422.98364639306
+馬利	MLI	缺值	170660.00401973698	160163.00022602102	217466.995120049
+莫三比克	MOZ	3638302.0877838098	缺值	缺值	缺值
+茅利塔尼亞	MRT	缺值	缺值	缺值	29566.9995248318
+馬拉威	MWI	9189859.39025879	6600540.16113281	9219812.39318848	9851257.32421875
+納米比亞	NAM	缺值	102250.002324581	缺值	缺值
+尼日	NER	缺值	170660.00401973698	160163.00022602102	217466.995120049
+奈及利亞	NGA	230793.997645378	缺值	缺值	缺值
+巴基斯坦	PAK	缺值	缺值	221763.99827003502	12004.0001347661
+秘魯	PER	缺值	缺值	缺值	41551.0013699532
+菲律賓	PHL	139844.000339508	缺值	缺值	缺值
+巴勒斯坦自治區	PSE	1046846.98581696	884750.008583069	958787.977695465	1017886.0425949099
+盧安達	RWA	53566.999733448	缺值	缺值	缺值
+塞內加爾	SEN	缺值	7880.000397562981	38646.0013687611	42130.9992671013
+獅子山	SLE	1156245.94688416	2779459.95330811	5540870.18966675	6589731.216430659
+薩爾瓦多	SLV	358328.998088837	79369.9994683266	578338.027000427	100813.001394272
+索馬利亞	SOM	158639.997243881	135289.996862411	842499.971389771	缺值
+南蘇丹	SSD	缺值	373439.997434616	缺值	208636.999130249
+聖多美普林西比	STP	缺值	19220.000132918398	缺值	7542.00015217066
+敘利亞	SYR	1428706.04991913	948970.019817352	818368.017673492	1304803.01380157
+多哥	TGO	24800.0007122755	27370.0002580881	缺值	54037.9993617535
+東加	TON	缺值	缺值	缺值	1811.99994403869
+土耳其	TUR	128689.00597095501	337680.011987686	177394.00267601	803861.975669861
+坦尚尼亞	TZA	64744.0031170845	6140.00018686056	12768.0003643036	11567.000299692201
+烏干達	UGA	8147746.086120611	8081870.079040529	7842207.90863037	9249233.24584961
+烏克蘭	UKR	77912.0028018951	76750.0028014183	11419297.2183228	11012227.0584106
+越南	VNM	63786.0000133514	13170.0001657009	20994.0001368523	24784.0005904436
+葉門	YEM	1255033.96987915	1142189.97955322	924015.998840332	906113.028526306
+南非	ZAF	69186.0020160675	缺值	缺值	缺值
+尚比亞	ZMB	缺值	缺值	22471.9997495413	缺值
+辛巴威	ZWE	14778.0003026128	缺值	157216.995954514	缺值

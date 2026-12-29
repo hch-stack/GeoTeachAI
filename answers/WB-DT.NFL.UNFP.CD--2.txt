@@ -1,0 +1,43 @@
+第 2/2 頁，本頁 27 筆。本頁代碼 TCD 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNFP.CD.txt
+經濟與債務｜Net official flows from UN agencies, UNFPA (current US$) · WB-DT.NFL.UNFP.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Net official flows from UN agencies, UNFPA (current US$) · 157 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/DT.NFL.UNFP.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNFP.CD.html
+Net official flows from UN agencies are the net disbursements of total official flows from the UN agencies. Total official flows are the sum of Official Development Assistance (ODA) or official aid and Other Official Flows (OOF) and represent the total disbursements by the official sector at large to the recipient country. Net disbursements are gross disbursements of grants and loans minus repayments of principal on earlier loans. ODA consists of loans made on concessional terms (with a grant element of at least 25 percent, calculated at a rate of discount of 10 percent) and grants made to promote economic development and welfare in countries and territories in the DAC list of ODA recipients. Official aid refers to aid flows from official donors to countries and territories in part II of the DAC list of recipients: more advanced countries of Central and Eastern Europe, the countries of the former Soviet Union, and certain advanced developing countries and territories. Official aid is provided under terms and conditions similar to those for ODA. Part II of the DAC List was abolished in 2005. The collection of data on official aid and other resource flows to Part II countries ended with 2004 data. OOF are transactions by the official sector whose main objective is other than development-motivated, or, if development-motivated, whose grant element is below the 25 per cent threshold which would make them eligible to be recorded as ODA. The main classes of transactions included here are official export credits, official sector equity and portfolio investment, and debt reorganization undertaken by the official sector at nonconcessional terms (irrespective of the nature or the identity of the original creditor). UN agencies are United Nations includes the United Nations Children’s Fund (UNICEF), United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA), World Food Programme (WFP), International Fund for Agricultural Development (IFAD), United Nations Development Programme(UNDP), United Nations Population Fund (UNFPA), United Nations Refugee Agency (UNHCR), Joint United Nations Programme on HIV/AIDS (UNAIDS), United Nations Regular Programme for Technical Assistance (UNTA), United Nations Peacebuilding Fund (UNPBF), International Atomic Energy Agency (IAEA), World Health Organization (WHO), United Nations Economic Commission for Europe (UNECE), Food and Agriculture Organization of the United Nations (FAO), International Labour Organization (ILO), United Nations Environment Programme (UNEP), World Tourism Organization (UNWTO) and United Nations Institute for Disarmament Research (UNIDIR). Data are in current U.S. dollars.
+Development Assistance Committee, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+查德	TCD	490000.009536743	1039999.96185303	1029999.97138977	2089999.9141693101	3910000.08583069	2742085.9336853	2731040.00091553	3295053.95889282	3228460.07347107	3859637.97569275	4213300.2281189	5581789.97039795
+多哥	TGO	889999.985694885	1129999.99523163	490000.009536743	639999.985694885	1450000.04768372	1446889.04285431	1491700.0532150299	2220318.07899475	2540070.05691528	2480428.93409729	2563539.98184204	2726969.95735168
+泰國	THA	1330000.04291534	569999.992847443	569999.992847443	2400000.09536743	1779999.97138977	1514503.0021667501	691169.97718811	1173938.98963928	1170580.02948761	917084.9919319149	1165320.03879547	1352570.0569152802
+塔吉克	TJK	缺值	189999.99761581398	370000.00476837205	750000	1240000.0095367401	719609.022140503	768710.017204285	999863.982200623	1222949.98168945	1073251.00898743	1237769.96135712	1073210.00099182
+土庫曼	TKM	缺值	259999.990463257	430000.00715255697	509999.99046325695	689999.997615814	637687.981128693	523930.01317977905	743700.02746582	858820.021152496	741315.0072097781	984870.01657486	909690.022468567
+東帝汶	TLS	缺值	缺值	330000.013113022	1490000.0095367401	3029999.97138977	1742689.01348114	1159070.01495361	1933714.9858474701	1872030.01976013	1765172.9583740202	1996240.01979828	2363800.0488281297
+東加	TON	159999.99642372102	140000.000596046	50000.0007450581	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+千里達及托巴哥	TTO	19999.9995529652	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+突尼西亞	TUN	959999.978542328	1980000.01907349	360000.01430511504	379999.99523162795	500000	458514.98842239403	435099.98917579703	589461.982250214	708299.994468689	654020.011425018	748359.978199005	809669.971466064
+土耳其	TUR	569999.992847443	740000.009536743	500000	990000.009536743	1139999.98569489	1038668.99013519	1085360.05020142	1606699.94354248	2427279.94918823	2262372.01690674	2271359.92050171	3276269.9127197303
+吐瓦魯	TUV	缺值	79999.9982118607	39999.9991059303	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+坦尚尼亞	TZA	2539999.96185303	4440000.05722046	2390000.10490417	3309999.94277954	4590000.15258789	4528614.044189449	3083129.8828125	4144542.2172546396	4310029.98352051	5039172.17254639	6496319.77081299	6115660.19058228
+烏干達	UGA	3029999.97138977	4619999.88555908	2619999.8855590797	3430000.0667572	6780000.20980835	5697184.08584595	2836220.02601624	4261071.20513916	4210810.18447876	4565705.7762146	6676849.8420715295	5773280.14373779
+烏克蘭	UKR	缺值	缺值	缺值	500000	649999.976158142	879118.025302887	806309.998035431	1351122.97534943	1785850.04806519	1802790.9994125399	1815469.98023987	1257380.00869751
+烏拉圭	URY	90000.0035762787	100000.00149011599	109999.999403954	449999.988079071	810000.002384186	658038.973808289	缺值	缺值	缺值	缺值	缺值	缺值
+烏茲別克	UZB	缺值	109999.999403954	550000.011920929	870000.004768372	1090000.0333786	1049424.05223846	820729.970932007	1381613.96980286	1455520.03383636	1729542.01698303	缺值	缺值
+聖文森及格瑞那丁	VCT	39999.9991059303	50000.0007450581	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+委內瑞拉	VEN	129999.995231628	500000	319999.99284744303	819999.992847443	1250000	569817.006587982	600849.986076355	802784.979343414	1419749.97520447	1747804.04567719	1446230.05390167	1602550.02975464
+英屬維京群島	VGB	19999.9995529652	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	4579999.92370605	6860000.1335144	4199999.80926514	5639999.8664856	3990000.00953674	3843837.0227813697	2187939.88227844	2921725.98838806	3467570.06645203	3749717.95082092	3521490.0970459003	3231060.02807617
+萬那杜	VUT	219999.998807907	270000.010728836	79999.9982118607	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+薩摩亞	WSM	170000.00178813902	129999.995231628	19999.9995529652	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+科索沃	XKX	缺值	缺值	缺值	缺值	缺值	249751.001596451	513719.975948334	739561.975002289	919650.018215179	796455.0256729131	缺值	缺值
+葉門	YEM	2180000.0667572	2089999.9141693101	1820000.05245209	1980000.01907349	2250000	3266064.88227844	2390399.93286133	3989522.93395996	3570630.07354736	5944503.78417969	6570799.82757568	4461420.0592041
+南非	ZAF	缺值	639999.985694885	330000.013113022	540000.021457672	1669999.95708466	1704247.95150757	1039680.0041198699	1969308.9723587001	1819640.04039764	1911002.03990936	1900089.9791717501	1858420.01438141
+尚比亞	ZMB	2430000.0667572	720000.028610229	3420000.07629395	1750000	3680000.0667572	2913996.9348907503	1763200.04463196	2566798.92539978	2637530.08842468	2611324.07188416	3129869.93789673	3262439.96620178
+辛巴威	ZWE	790000.021457672	2599999.90463257	449999.988079071	2289999.96185303	4539999.96185303	2934693.09806824	1771659.9702835102	2867079.97322083	3227859.97390747	3177506.9236755404	3759510.0402832	3157819.9863433796

@@ -1,0 +1,30 @@
+第 2/2 頁，本頁 5 筆。本頁代碼 XKX 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.MTRN.ZS.UN.txt
+經濟與債務｜Machinery and transport equipment (% of value added in manufacturing) · WB-NV.MNF.MTRN.ZS.UN
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · % · 138 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NV.MNF.MTRN.ZS.UN
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NV.MNF.MTRN.ZS.UN.html
+Machinery and transport equipment manufacturing includes industries classified in ISIC (Rev. 3) divisions 29-35. Value added is the contribution to the economy by a producer or an industry or an institutional sector, which is estimated by the total value of output produced and deducting the total value of intermediate consumption of goods and services used to produce that output. This indicator is expressed as a percentage of value added in manufacturing which is the contribution to the economy by the manufacturing sector (ISIC Rev. 3 major division D).
+International Yearbook of Industrial Statistics, UN Industrial Development Organization (UNIDO)
+In establishing classifications systems compilers must define both the types of activities to be described and the units whose activities are to be reported. There are many possibilities, and the choices affect how the statistics can be interpreted and how useful they are in analyzing economic behavior. The ISIC emphasizes commonalities in the production process and is explicitly not intended to measure outputs (for which there is a newly developed Central Product Classification). Nevertheless, the ISIC views an activity as defined by "a process resulting in a homogeneous set of products."
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.MTRN.ZS.UN&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+科索沃	XKX	缺值	缺值	缺值	缺值	2.5663915755562585	2.4178545110931355	2.4905390126225226	2.5788969637273773	2.4255054200137365	2.425505413825237	缺值	缺值
+葉門	YEM	缺值	缺值	0.5262704882757264	0.17195121424343626	0.34887818220511946	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	13.535289505730061	16.52961546980768	13.754009075687716	14.726462245035796	14.397745980689988	14.603211454448203	14.60321145452586	14.60321145452252	缺值	缺值	缺值	缺值
+尚比亞	ZMB	2.4432215670926443	缺值	缺值	缺值	22.040645023453646	41.062781095085306	缺值	缺值	缺值	缺值	缺值	缺值
+辛巴威	ZWE	缺值	缺值	缺值	缺值	9.895945008464526	5.395812842445614	1.2781627952426873	缺值	缺值	缺值	缺值	缺值

@@ -1,0 +1,24 @@
+KING KHALED INTL｜逐月平均氣溫 · TN-SAM00040437
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-SAM00040437.html
+緯度 24.958 經度 46.699
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-SAM00040437&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	14.22	27
+2	16.98	28
+3	21.03	27
+4	26.52	27
+5	32.17	28
+6	35.0	28
+7	36.23	28
+8	35.75	29
+9	32.64	28
+10	27.48	27
+11	20.56	27
+12	15.77	27

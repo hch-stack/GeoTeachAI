@@ -1,0 +1,31 @@
+第 3/3 頁，本頁 4 筆。本頁代碼 YEM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.FE.ZS.txt
+人口與健康｜Population, female (% of total population) · WB-SP.POP.TOTL.FE.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Percentage · 217 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.POP.TOTL.FE.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.FE.ZS.html
+Female population is the percentage of the population that is female. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.
+World Population Prospects, United Nations (UN), publisher: UN Population Division;
+Staff estimates, World Bank (WB), note: World Bank staff estimates based on age/sex distributions of United Nations Population Division's World Population Prospects: 2022 Revision
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+葉門	YEM	49.8424559404792	49.6982357945376	49.5794847784675	49.4666211205443	49.3335653700457	49.2643450949392	49.3038617191482	49.3275348000855	49.3437404204355	49.3557511798998	49.3590042779617	49.3528120615172	49.3434321680784	49.3341353018299
+南非	ZAF	49.1154527329963	50.7314652739776	52.4677617353912	52.2076273418529	51.8864407342107	51.467640320102	51.5446163820313	51.5132454942268	51.4860892190829	51.4599845473207	51.4161342041261	51.3537141709447	51.3289773432627	51.3429667822545
+尚比亞	ZMB	51.5448226207266	51.7483000622712	51.6624139978803	51.2343521988009	50.7592229875793	50.5964264234434	50.5253297216596	50.512675922445	50.5061047320757	50.5048152360525	50.509166455035	50.5102040077755	50.5031092019664	50.4962974597737
+辛巴威	ZWE	51.4458313382226	52.4766235194562	52.4138931412611	52.6077566335729	52.6447891060467	52.7041263175469	52.6057151933439	52.5684797851771	52.5301687929887	52.4885596887045	52.4382950684844	52.3834602690122	52.333108818295	52.2862084049745

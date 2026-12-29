@@ -1,0 +1,25 @@
+俄羅斯 KARAM｜月降水量、雨日與日最高最低均溫 · WX-RSM00030437
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+增補測站的降水與溫度，按月列出有效年數。測站不能代表整個地區。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030437.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00030437.html
+緯度 55.15 經度 107.62
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00030437&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00030437&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	16.65	6.69	-19.66	-31.37	29
+2	11.55	4.14	-12.39	-28.14	28
+3	9.76	3.18	-2.12	-20.55	28
+4	14.7	4.43	6.61	-7.89	28
+5	37.37	7.56	15.86	-0.23	27
+6	61.61	8.78	23.31	6.68	27
+7	83.25	10.14	25.14	10.41	28
+8	69.11	9.39	22.19	7.97	28
+9	44.32	8.43	13.59	0.76	28
+10	24.16	7.04	3.75	-7.55	28
+11	21.1	7.32	-9.42	-20.57	28
+12	22.34	7.96	-18.35	-29.52	28

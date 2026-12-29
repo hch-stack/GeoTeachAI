@@ -1,0 +1,53 @@
+第 3/3 頁，本頁 8 筆。本頁代碼 VIR 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.DNST.txt
+環境與資源｜Population density (people per sq. km of land area) · WB-EN.POP.DNST
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · people per square kilometer of land area · 216 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/EN.POP.DNST
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-EN.POP.DNST.html
+Population density is midyear population divided by land area in square kilometers. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship--except for refugees not permanently settled in the country of asylum, who are generally considered part of the population of their country of origin. Land area is a country's total area, excluding area under inland water bodies, national claims to continental shelf, and exclusive economic zones. In most cases the definition of inland water bodies includes major rivers and lakes.
+FAO population estimates, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO);
+World Bank population estimates, World Bank (WB), publisher: World Bank (WB)
+Current population estimates for developing countries that lack recent census data and pre- and post-census estimates for countries with census data are provided by the United Nations Population Division and other agencies. The cohort component method - a standard method for estimating and projecting population - requires fertility, mortality, and net migration data, often collected from sample surveys, which can be small or limited in coverage. Population estimates are from demographic modeling and so are susceptible to biases and errors from shortcomings in the model and in the data. Because the five-year age group is the cohort unit and five-year period data are used, interpolations to obtain annual data or single age structure may not reflect actual events or age composition.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The quality and reliability of official demographic data are also affected by public trust in the government, government commitment to full and accurate enumeration, confidentiality and protection against misuse of census data, and census agencies' independence from political influence. Moreover, comparability of population indicators is limited by differences in the concepts, definitions, collection procedures, and estimation methods used by national statistical agencies and other organizations that collect the data.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2024
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+美屬維京群島	VIR	297.03714285714284	308.0514285714286	310.4057142857143	309.86571428571426	309.5914285714286	307.74857142857144	305.71714285714285	304.7685714285714	303.6857142857143	302.48571428571427	302.9109195402299	301.485632183908	299.93390804597703
+越南	VNM	201.2490460536422	221.3583827460137	248.035784093101	259.2030770017613	279.14722912025127	296.19747720839996	307.0466325706938	310.03441289733877	312.92315325001834	315.65393757437886	318.03264854241314	320.17519757265603	322.20275086223677
+萬那杜	VUT	12.146267432321576	13.710992616899098	15.281460213289582	17.2895816242822	19.544544708777686	21.829450369155044	23.40106644790812	23.952830188679247	24.516652994257587	25.091714520098442	25.6805578342904	26.2867339404381	26.89121338912134
+薩摩亞	WSM	59.7321554770318	61.68586572438163	64.19964664310955	66.06996466431096	68.2060070671378	71.30106007067138	74.66978417266186	75.46043165467626	76.2388489208633	76.89892086330936	77.43201438848921	77.9363309352518	78.42410071942446
+葉門	YEM	26.304263499820067	31.706456806257933	37.16904558971154	43.165492357520314	50.6740667083357	59.01732863609675	64.55893706081785	66.50265734795538	68.44112923082751	70.3453415913783	72.39592401083395	74.60802507718242	76.86671161888599
+南非	ZAF	33.58882523143377	36.717435639565075	38.875696774353095	40.796670486113975	43.14935495305377	46.75954545829246	48.31710837613038	49.12074536926362	49.924062518032464	50.69912619838594	51.42108994386237	52.10856902620581	52.76375784154514
+尚比亞	ZMB	10.473868359811135	11.8185111448903	13.475606343911002	15.764025612397262	18.786362474609557	22.05987301416484	24.177846083482425	24.90461130765816	25.638487200527315	26.370555159472147	27.109509140558792	27.877648340709452	28.672642892694277
+辛巴威	ZWE	26.204681401059844	28.369132738787645	30.74073930464004	32.26943776657619	34.52642626340959	37.221178751454055	38.86377665761923	39.476200077549436	40.136714488819955	40.8354917926845	41.53820860798759	42.24071862478997	42.99954245831718

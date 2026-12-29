@@ -1,0 +1,25 @@
+卑爾根 BERGEN FLORIDA｜月降水量、雨日與日最高最低均溫 · WX-NO000050540
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/NO000050540.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-NO000050540.html
+緯度 60.3831 經度 5.3331
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-NO000050540&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-NO000050540&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	252.05	18.87	4.72	0.56	30
+2	209.39	17.5	4.87	0.12	30
+3	202.09	17.53	6.91	1.27	30
+4	138.23	13.97	11.08	3.86	30
+5	109.08	12.93	14.96	6.93	30
+6	132.07	13.43	17.7	10.09	30
+7	158.33	15.23	19.64	12.43	30
+8	207.93	16.4	19.36	12.43	30
+9	251.13	16.9	16.13	9.91	30
+10	274.82	18.43	11.7	6.12	30
+11	272.27	18.3	7.65	3.1	30
+12	287.94	19.43	5.26	1.01	30

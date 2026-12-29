@@ -1,0 +1,37 @@
+第 2/2 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
+經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) · WB-NY.ADJ.SVNG.GN.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · % · 160 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.ADJ.SVNG.GN.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.ADJ.SVNG.GN.ZS.html
+Adjusted net savings are equal to net national savings plus education expenditure and minus energy depletion, mineral depletion, net forest depletion, and carbon dioxide and particulate emissions damage. This indicator is expressed as a percentage of Gross National Income (GNI) which is the total income earned by all residents within an economic territory during an accounting period. It is equal to gross domestic product plus earned income receivable from abroad minus earned income payable abroad.
+Staff estimates, World Bank (WB);
+The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, World Bank (WB)
+The exercise treats public education expenditures as an addition to savings. However, because of the wide variability in the effectiveness of public education expenditures, these figures cannot be construed as the value of investments in human capital. A current expenditure of $1 on education does not necessarily yield $1 of human capital. The calculation should also consider private education expenditure, but data are not available for a large number of countries.
+
+
+
+
+
+
+
+
+
+While extensive, the accounting of natural resource depletion and pollution costs still has some gaps. Key estimates missing on the resource side include the value of fossil water extracted from aquifers, net depletion of fish stocks, and depletion and degradation of soils. Important pollutants affecting human health and economic assets are excluded because no internationally comparable data are widely available on damage from ground-level ozone or sulfur oxides.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2021
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
+南非	ZAF	-3.57447358037776	4.26795370062368	0.535252372196965	4.34520641494514	2.10970243636129	0.0396880724616373	-1.80649610692418	-2.13329026073249	-2.53622105825838	缺值
+尚比亞	ZMB	缺值	缺值	缺值	缺值	6.19548353690852	17.9056711971187	22.4898613988108	22.8310678289682	22.4509165549466	缺值
+辛巴威	ZWE	0.0386085841405476	缺值	缺值	缺值	-19.3847954342527	-26.4058339072408	2.26714640577488	5.66445548248983	1.45449220565206	缺值

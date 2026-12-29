@@ -1,0 +1,7 @@
+高樓如何影響典型建築高度 · G-TH5307
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-TH5307.html
+來源 https://data.cityofnewyork.us/resource/5zhs-2jue.json?%24select=doitt_id%2Cheight_roof%2Cground_elevation%2Cconstruction_year%2Cgeom_source&%24where=within_box%28the_geom%2C40.759%2C-73.990%2C40.751%2C-73.980%29+AND+feature_code%3D%272100%27&%24order=doitt_id&%24limit=10000
+來源 https://data.cityofnewyork.us/d/5zhs-2jue
+來源 https://github.com/CityOfNewYork/nyc-geo-metadata/blob/master/Metadata/Metadata_BuildingFootprints.md
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

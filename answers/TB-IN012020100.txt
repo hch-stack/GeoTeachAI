@@ -1,0 +1,26 @@
+AKOLA｜逐月平均氣溫（1961–1990） · TB-IN012020100
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-IN012020100.html
+緯度 20.7 經度 77.033
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-IN012020100.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-IN012020100&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-IN012020100&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	21.7	21.87	0.17	29	28
+2	24.19	24.86	0.67	28	28
+3	28.42	28.77	0.35	29	27
+4	32.65	32.95	0.3	28	28
+5	34.65	35.37	0.72	27	27
+6	31.58	32.09	0.51	28	27
+7	28.07	28.28	0.21	29	28
+8	26.86	27.37	0.51	29	27
+9	27.61	27.93	0.32	29	28
+10	26.95	27.47	0.52	29	28
+11	23.8	24.8	1.0	30	29
+12	21.2	22.13	0.93	30	29

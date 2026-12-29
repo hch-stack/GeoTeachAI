@@ -1,0 +1,8 @@
+嘉義市各鄉鎮市區高齡占比與人口變化
+2018 → 2025 年底戶籍人口。高齡占比為 65 歲以上人數除以總人口，變動以未取整的比率相減後再四捨五入。人口變化率以 2018 年為基準。
+2018 高齡占比地圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=senior_pct
+2025 高齡占比地圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct
+內政部戶政司 https://data.gov.tw/dataset/77132
+地區	2018 人口	2018 高齡人數	2018 %	2025 人口	2025 高齡人數	2025 %	變動百分點	人口增減（人）	人口變化率 %	逐年表
+嘉義市東區	121162	19066	15.74	116567	24708	21.2	5.46	-4595	-3.79	https://hch-stack.github.io/GeoTeachAI/comparedata/10020010.html
+嘉義市西區	147460	20671	14.02	145025	27343	18.85	4.84	-2435	-1.65	https://hch-stack.github.io/GeoTeachAI/comparedata/10020020.html

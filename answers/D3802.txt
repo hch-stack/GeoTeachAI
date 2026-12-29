@@ -1,0 +1,6 @@
+一歐元兌加元 · D3802
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/D3802.html
+來源 https://data-api.ecb.europa.eu/service/data/EXR/D.CAD.EUR.SP00.A?startPeriod=2024-01-01&endPeriod=2024-01-31&format=csvdata
+來源 https://www.bankofcanada.ca/valet/observations/FXEURCAD/json?start_date=2024-01-01&end_date=2024-01-31
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

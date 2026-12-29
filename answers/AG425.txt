@@ -1,0 +1,8 @@
+臺南白河區二期稻米分布 · AG425
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/AG425.html
+來源 https://data.tainan.gov.tw/Resource/cd86380b-8452-4878-b87b-b6504782d255?fileId=bb37552d-2d7b-43c3-a656-535223546a62&importFileType=ShapeFile&handler=DLGisFile
+來源 https://data.gov.tw/dataset/100205
+政府資料開放授權條款-第1版，請保留原機關與資料集出處，使用前核對原站最新條件。
+民國105年二期衛星影像判釋，不直接外推全年稻作。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

@@ -1,0 +1,7 @@
+全球19個冰川分區｜輪廓與面積 · N36E
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/N36E.html
+來源 https://rgidata.org/user_guide/_downloads/2b96e230cfac68c479a609f64e01cbc6/RGI2000-v7.0-G-comparison-rgi6.csv
+來源 https://rgidata.org/user_guide/regions/overview.html
+來源 https://nsidc.org/data/nsidc-0770/versions/7
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

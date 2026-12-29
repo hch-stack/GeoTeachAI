@@ -1,6 +1,6 @@
 # GeoTeachAI 地理教學助手
 
-先讀[免費 AI 入口](https://hch-stack.github.io/GeoTeachAI/read.html)，內含鄉鎮高齡變化及測站降水。另見[主題數值摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)，可直接查測站降水、同站溫差、人口等範例。未列出時查[全部靜態表](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[跨年合併表](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)。勿以不同期間或格網代替測站。
+按問題查[原值、來源與製圖網址](https://hch-stack.github.io/GeoTeachAI/answers/index.txt)。先讀[免費 AI 入口](https://hch-stack.github.io/GeoTeachAI/read.html)，內含鄉鎮高齡變化及測站降水。另見[主題數值摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)，可直接查測站降水、同站溫差、人口等範例。未列出時查[全部靜態表](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[跨年合併表](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)。勿以不同期間或格網代替測站。
 
 全球指標、地形剖面、世界測站、各國長期表或臺灣鄉鎮請查[核心資料庫短目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。依主題開啟原表，使用 charts 所列網址。
 

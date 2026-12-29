@@ -1,0 +1,7 @@
+巴西人口普查各聯邦單位 · R3901
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/R3901.html
+來源 https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D
+來源 https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022
+IBGE 4714 變數 93，26 州及聯邦區各一次，前五州排除聯邦區。第二入口 SIDRA 與主入口同源，跳過欄名列，依 D1C 去重，加總 V，州排名排除 53。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

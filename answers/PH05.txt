@@ -1,0 +1,13 @@
+太平洋島嶼跨越一百八十度經線 · PH05
+本站 https://hch-stack.github.io/GeoTeachAI/data/PH05.html
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_points.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+圖載代表點與實際位置可能有差異。索引從 0 開始，角度採北、東為正，南、西為負。
+圖資 5.0.0，比例尺 1:50,000,000 · 度 · 3 筆
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Python 太平洋島嶼跨越一百八十度經線 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=PH05&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地名	原名	索引	經度	緯度
+富納富提	Funafuti	87	179.1984	-8.4916
+坎頓島	Kanton Island	82	-171.717	-2.7571
+拉羅湯加島	Rarotonga	85	-159.7977	-21.2018

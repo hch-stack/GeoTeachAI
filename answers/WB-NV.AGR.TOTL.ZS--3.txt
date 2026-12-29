@@ -1,0 +1,39 @@
+第 3/3 頁，本頁 10 筆。本頁代碼 VCT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.ZS.txt
+經濟與債務｜Agriculture, forestry, and fishing, value added (% of GDP) · WB-NV.AGR.TOTL.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 205 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NV.AGR.TOTL.ZS.html
+Agriculture, forestry, and fishing corresponds to ISIC (Rev. 4) divisions 01-03 and includes the exploitation of vegetal and animal natural resources, comprising the activities of growing of crops, raising and breeding of animals, harvesting of timber and other plants, animals or animal products from a farm or their natural habitats.Value added is the contribution to the economy by a producer or an industry or an institutional sector, which is estimated by the total value of output produced and deducting the total value of intermediate consumption of goods and services used to produce that output. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period. Note: For VAB countries, gross value added at factor cost is used as the denominator.
+Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)
+Among the difficulties faced by compilers of national accounts is the extent of unreported economic activity in the informal or secondary economy. In developing countries a large share of agricultural output is either not exchanged (because it is consumed within the household) or not exchanged for money. Agricultural production often must be estimated indirectly, using a combination of methods involving estimates of inputs, yields, and area under cultivation. This approach sometimes leads to crude approximations that can differ from the true values over time and across crops for reasons other than climate conditions or farming techniques. Similarly, agricultural inputs that cannot easily be allocated to specific outputs are frequently "netted out" using equally crude and ad hoc approximations.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+聖文森及格瑞那丁	VCT	14.169709856854498	9.198096622207636	8.466401483814634	6.597305088359952	6.265068751213558	6.260300419079908	7.109381871180933	7.009286816466287	8.650927053496389	5.209740638812443	4.735065450824054	4.144954913842812	3.419047900864379	3.4877272769518166
+委內瑞拉	VEN	5.212136740812045	0	0	0	0	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	38.736741747109996	27.18268877898747	24.534581995534886	19.29997888404936	15.37509068723813	14.474726178954747	12.306668431042803	11.784528554038655	12.65540356855563	12.603090465274505	11.88029982484556	11.871326642519065	12.028933901935726	11.644030132697589
+萬那杜	VUT	19.581162426020537	15.425893464028906	22.96413023156433	22.2744970798183	19.542741091759495	23.375703942075624	22.886227019437495	22.827889715421122	24.998296248338843	25.570905932075977	26.96655427780119	25.542318508783087	26.627486729897655	缺值
+薩摩亞	WSM	缺值	17.778126583898928	15.076354982094617	12.486575041753854	10.142094869398814	8.32395364948745	9.147660338434463	9.104548751494086	9.536429892621209	9.67170140141047	9.356737358565756	9.854085170451624	9.795030606027773	9.089537696620202
+科索沃	XKX	缺值	缺值	缺值	缺值	9.456833184899988	7.677168233668868	6.5311643326911515	7.238669919043923	7.362009757809157	6.923305530685013	7.392605461026401	7.220455476139217	7.335206374264882	7.347666953640225
+葉門	YEM	27.39136418645832	22.576916191350925	14.46691539878206	11.093242133943546	9.873709027553556	20.205937399720685	28.745140314681183	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	3.7770561775014024	3.1215852459601265	2.6147479932776783	2.085117989720124	2.107787493141579	2.233978390459119	2.2568254016474834	1.9315642193826432	2.5419844323094565	2.4297358820793353	2.574531506758752	2.554969665254232	2.809153644010153	2.821086264059341
+尚比亞	ZMB	18.202576319040055	14.089372097348965	16.149773456038517	14.58855137172847	9.420946109817734	4.980836564311461	3.3411239920944884	2.8607749368079616	2.972633845488468	3.0009183153374694	3.0940158340762234	2.2301203425934344	2.8337076446501905	4.478809995237057
+辛巴威	ZWE	14.832046757012812	13.464511595221362	15.668770776528593	17.14930751530413	9.609678155672222	8.284830961410886	7.319200562822151	22.70565248054756	20.847051091370812	21.48565301605987	17.06123089314713	11.494869401141738	8.688450848901715	11.10876781576281

@@ -1,0 +1,26 @@
+SAN SEBASTIAN FUENTERRABIA｜逐月平均氣溫（1961–1990） · TB-SPE00120134
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-SPE00120134.html
+緯度 43.3606 經度 -1.7869
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-SPE00120134.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-SPE00120134&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-SPE00120134&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	8.03	9.02	0.99	29	30
+2	8.77	9.31	0.54	29	30
+3	10.09	11.66	1.57	29	30
+4	11.81	13.33	1.52	29	30
+5	14.75	16.33	1.58	29	30
+6	17.48	19.07	1.59	29	30
+7	19.93	21.08	1.15	28	30
+8	20.01	21.61	1.6	28	30
+9	18.56	19.36	0.8	28	30
+10	15.4	16.42	1.02	29	30
+11	11.04	12.06	1.02	29	30
+12	8.57	9.77	1.2	29	30

@@ -1,0 +1,36 @@
+南亞｜恆河平原的東西差異 · CL08
+本站 https://hch-stack.github.io/GeoTeachAI/data/CL08.html
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=77.21&latitude=28.61&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=88.36&latitude=22.57&format=JSON
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度 · 24 筆
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+Python 德里｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL08&year=2001-2025&chart=climate&place=%E5%BE%B7%E9%87%8C
+Python 加爾各答｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL08&year=2001-2025&chart=climate&place=%E5%8A%A0%E7%88%BE%E5%90%84%E7%AD%94
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+樣點	查詢經度	查詢緯度	月	二公尺均溫攝氏	平均每日降水毫米
+德里	77.21	28.61	1	13.61	0.53
+德里	77.21	28.61	2	17.4	0.79
+德里	77.21	28.61	3	23.63	0.58
+德里	77.21	28.61	4	30.44	0.51
+德里	77.21	28.61	5	35.05	1.07
+德里	77.21	28.61	6	35.88	2.68
+德里	77.21	28.61	7	32.27	7.0
+德里	77.21	28.61	8	29.79	6.54
+德里	77.21	28.61	9	28.32	4.04
+德里	77.21	28.61	10	25.18	0.43
+德里	77.21	28.61	11	20.08	0.12
+德里	77.21	28.61	12	15.24	0.25
+加爾各答	88.36	22.57	1	17.31	0.42
+加爾各答	88.36	22.57	2	22.01	0.71
+加爾各答	88.36	22.57	3	27.37	0.99
+加爾各答	88.36	22.57	4	31.19	1.67
+加爾各答	88.36	22.57	5	31.53	4.64
+加爾各答	88.36	22.57	6	29.9	7.69
+加爾各答	88.36	22.57	7	28.67	10.73
+加爾各答	88.36	22.57	8	28.24	9.95
+加爾各答	88.36	22.57	9	27.69	8.62
+加爾各答	88.36	22.57	10	26.02	4.7
+加爾各答	88.36	22.57	11	21.89	0.75
+加爾各答	88.36	22.57	12	17.78	0.28

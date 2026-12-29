@@ -1,0 +1,8 @@
+颱風風圈的四個方向 · G-W0802
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-W0802.html
+來源 https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.last3years.list.v04r01.csv
+來源 https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf
+來源 https://www.ncei.noaa.gov/products/international-best-track-archive
+來源 https://developers.google.com/earth-engine/datasets/catalog/NOAA_IBTrACS_v4
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

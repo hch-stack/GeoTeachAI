@@ -1,0 +1,44 @@
+第 3/3 頁，本頁 8 筆。本頁代碼 VNM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.CD.txt
+經濟與債務｜GDP (current US$) · WB-NY.GDP.MKTP.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · current US$ · 214 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDP.MKTP.CD.html
+Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.
+Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)
+Gross domestic product (GDP), though widely tracked, may not always be the most relevant summary of aggregated economic performance for all economies, especially when production occurs at the expense of consuming capital stock.
+
+
+
+
+
+
+
+
+
+While GDP estimates based on the production approach are generally more reliable than estimates compiled from the income or expenditure side, different countries use different definitions, methods, and reporting standards. World Bank staff review the quality of national accounts data and sometimes make adjustments to improve consistency with international guidelines. Nevertheless, significant discrepancies remain between international standards and actual practice. Many statistical offices, especially those in developing countries, face severe limitations in the resources, time, training, and budgets required to produce reliable and comprehensive series of national accounts statistics.
+
+
+
+
+
+
+
+
+
+Among the difficulties faced by compilers of national accounts is the extent of unreported economic activity in the informal or secondary economy. In developing countries a large share of agricultural output is either not exchanged (because it is consumed within the household) or not exchanged for money.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+越南	VNM	6471740805.56984	20736164458.950462	31172518403.316227	57633255738.19916	147201173196.97876	239258328381.7414	310106478394.6589	334365270496.66705	346615738537.7963	366474752771.00934	413445230668.5782	433805036898.465	476324572783.8072	514697215171.9372
+萬那杜	VUT	168879207.24414828	249333250.0825075	272014627.8352617	394962433.0293678	670712979.6820383	855360239.6098688	1034402941.0429809	1061547512.6925675	1017403362.8011788	1093826088.942692	1151863789.7662375	1188137265.1904712	1297956614.777829	1343602742.5722003
+薩摩亞	WSM	125766269.75535831	224865731.38190347	258856139.79848865	476801793.15942883	680260907.1539834	824150498.6535364	878448433.4043417	912950466.0649056	868884902.9530891	859724936.0576502	889554711.8423406	1044909500.0252702	1175749785.6511252	1287936621.6461875
+科索沃	XKX	缺值	缺值	缺值	缺值	5343950626.1666765	6295845465.358981	7878762812.201563	7899204690.792144	7734497455.7541065	9412099545.05799	9367633202.546728	10466753839.992342	11203038332.335936	12481308383.760515
+葉門	YEM	12643821568.96257	12796345679.012346	9679316770.186335	16731566717.188839	30906749533.221	42444490073.85545	21606160663.03177	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	126048140141.86874	171735933897.33078	151752757215.3085	288867217196.534	417363822801.71265	346709790458.56305	419443715462.8188	404332900321.95197	352423922041.9336	438076925114.6821	427396606627.6091	398980959812.78076	420338283522.9944	449658292723.5437
+尚比亞	ZMB	3288381797.3241487	3806983413.1641593	3600632111.414137	8331870169.149771	20265559483.854828	21251216798.776245	26311507273.67354	23308667781.225754	18137764930.65097	22096416932.008896	29163782140.485832	27577956471.243988	25303185342.251072	31278084482.35116
+辛巴威	ZWE	8788301546	7115000000	6693250000	5758250000	12047750000	19973250000	34141666666.666668	33360632553.355614	31979753644.655804	41287852523.501564	40757585308.501595	35871781303.42901	41539412071.783875	48763723498.03277

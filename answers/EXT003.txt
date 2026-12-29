@@ -1,0 +1,7 @@
+瑞典｜地區人口與婚姻狀態 · EXT003
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT003.html
+來源 https://api.scb.se/OV0104/v1/doris/en/ssd/BE/BE0101/BE0101A/BefolkningNy
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+variables 為維度。按年齡、性別與地區取值，總計不能與細項相加。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

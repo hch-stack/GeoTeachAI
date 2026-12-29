@@ -1,0 +1,16 @@
+第 2/2 頁，本頁 4 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/NAT149.txt
+北冰洋中央海盆與海嶺｜東西向高程剖面 · NAT149
+ETOPO 2022 版 · 公尺 · 1000 筆
+0.25° 格心抽樣，EGM2008 基準，含冰面及海底。負值不必然是海域。非峰頂或最深值，非全區平均或單年觀測。
+地形沿線取樣。用距離與高差看起伏，無法據此確認精確山頂或地質成因。
+CC0-1.0 · NOAA NCEI ETOPO 2022
+來源 https://doi.org/10.25921/fd45-gt74
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/NAT149.html
+沿經緯線球面弧長。profile 為沿線格心，band 為 bbox 內五條平行線之格心，平均未按面積加權。
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT149&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經度（度）	緯度（度）	沿線距離（公里）	高程（公尺）
+169.125	86.125	1871.125	-3786
+169.375	86.125	1873.004	-3768
+169.625	86.125	1874.883	-3748
+169.875	86.125	1876.761	-3731

@@ -1,0 +1,13 @@
+中亞｜人均內部可再生淡水資源 · C108
+本站 https://hch-stack.github.io/GeoTeachAI/data/C108.html
+來源 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+只比較所列三地，不代表整個區域。不含跨境流入，不代表可供飲用水
+2022 年｜哈薩克、烏茲別克、吉爾吉斯 · 立方公尺／人 · 3 筆
+The World Bank: World Development Indicators: ER.H2O.INTR.PC Renewable internal freshwater resources per capita (cubic meters) — AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄、欄名中文化。
+Python 中亞｜人均內部可再生淡水資源 · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C108&year=2022&chart=bar
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	代碼	年份	數值	單位
+哈薩克	KAZ	2022	3211.94189514754	立方公尺／人
+烏茲別克	UZB	2022	467.672831084959	立方公尺／人
+吉爾吉斯	KGZ	2022	7014.83250707505	立方公尺／人

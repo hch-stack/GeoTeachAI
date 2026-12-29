@@ -1,0 +1,25 @@
+芝加哥 CHICAGO OHARE INTL AP｜月降水量、雨日與日最高最低均溫 · WX-USW00094846
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094846.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00094846.html
+緯度 41.9603 經度 -87.9317
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00094846&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00094846&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	50.47	7.5	-0.41	-8.19	30
+2	50.02	6.4	1.92	-6.53	30
+3	62.31	8.07	8.16	-1.38	30
+4	95.31	9.43	14.86	3.84	30
+5	114.14	10.17	21.22	9.59	30
+6	104.88	8.28	26.72	15.2	29
+7	94.35	7.43	29.02	18.29	30
+8	107.84	8.2	27.88	17.63	30
+9	80.96	7.0	24.02	13.16	30
+10	87.21	8.1	16.88	6.63	30
+11	61.42	7.3	8.96	0.37	30
+12	53.49	7.33	2.39	-5.04	30

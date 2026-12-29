@@ -1,0 +1,32 @@
+第 3/3 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KD.ZG.txt
+經濟與債務｜Agriculture, forestry, and fishing, value added (annual % growth) · WB-NV.AGR.TOTL.KD.ZG
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 197 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.KD.ZG
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NV.AGR.TOTL.KD.ZG.html
+Agriculture, forestry, and fishing corresponds to ISIC (Rev. 4) divisions 01-03 and includes the exploitation of vegetal and animal natural resources, comprising the activities of growing of crops, raising and breeding of animals, harvesting of timber and other plants, animals or animal products from a farm or their natural habitats.Value added is the contribution to the economy by a producer or an industry or an institutional sector, which is estimated by the total value of output produced and deducting the total value of intermediate consumption of goods and services used to produce that output. This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.
+Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)
+Among the difficulties faced by compilers of national accounts is the extent of unreported economic activity in the informal or secondary economy. In developing countries a large share of agricultural output is either not exchanged (because it is consumed within the household) or not exchanged for money. Agricultural production often must be estimated indirectly, using a combination of methods involving estimates of inputs, yields, and area under cultivation. This approach sometimes leads to crude approximations that can differ from the true values over time and across crops for reasons other than climate conditions or farming techniques. Similarly, agricultural inputs that cannot easily be allocated to specific outputs are frequently "netted out" using equally crude and ad hoc approximations.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.AGR.TOTL.KD.ZG&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+南非	ZAF	-7.134583208202798	-19.90000000393796	4.699999923513332	2.8097855980317092	-0.30034138834169255	-3.6376293954524925	0.4929364006595449	-7.092125313455682	17.015227580820863	5.414946710178995	3.1400390247645475	-4.61009593962919	-8.872239300860173	16.62563725190826
+尚比亞	ZMB	-8.90459458686496	32.48128957273923	0.16465756290742206	-3.5521170685406105	-5.978009142698383	-7.736633883450338	-21.17749739939235	7.7026591452908235	17.206765970633086	6.934455891232588	-10.617077146953974	-20.45184640395557	-9.230012470961697	51.128348597767086
+辛巴威	ZWE	12.135064398430998	-7.58564323723715	2.0003060123954697	-4.999888446555076	7.223190602905078	-5.205427151774373	18.406218973422938	-10.403077242683622	4.14989091632529	17.47507696005269	6.152918623575189	6.301968188875577	-18.128032574110478	27.869460962265123

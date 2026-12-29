@@ -1,0 +1,24 @@
+BELGAUM SAMBRA｜逐月平均氣溫 · TN-IN009021000
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-IN009021000.html
+緯度 15.85 經度 74.617
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-IN009021000&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	21.78	29
+2	23.73	28
+3	26.48	28
+4	28.05	27
+5	27.87	28
+6	25.03	28
+7	23.4	28
+8	23.12	29
+9	23.72	29
+10	24.17	29
+11	22.94	28
+12	21.65	28

@@ -1,0 +1,6 @@
+65歲以上人口數（人） · G-SI5220
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-SI5220.html
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO
+來源 https://api.worldbank.org/v2/country/all/indicator/SP.POP.65UP.TO?date=2022&format=json&per_page=400
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

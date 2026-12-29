@@ -1,0 +1,26 @@
+SIOUX CITY ANG｜逐月平均氣溫（1961–1990） · TB-USC00137702
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-USC00137702.html
+緯度 42.3964 經度 -96.3778
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-USC00137702.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USC00137702&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USC00137702&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	-8.54	-6.55	1.99	30	29
+2	-5.21	-3.87	1.34	29	30
+3	1.68	2.87	1.19	30	30
+4	9.73	9.73	0.0	30	30
+5	16.1	16.12	0.02	30	30
+6	21.31	21.68	0.37	30	30
+7	23.81	23.51	-0.3	30	30
+8	22.09	22.13	0.04	30	30
+9	17.07	18.02	0.95	30	30
+10	10.55	10.58	0.03	30	30
+11	1.93	2.4	0.47	29	30
+12	-6.2	-4.25	1.95	30	30

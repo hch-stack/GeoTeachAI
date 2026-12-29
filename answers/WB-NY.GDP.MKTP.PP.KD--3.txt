@@ -1,0 +1,23 @@
+第 3/3 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.PP.KD.txt
+經濟與債務｜GDP, PPP (constant 2021 international $) · WB-NY.GDP.MKTP.PP.KD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Constant 2021 international $ · 199 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDP.MKTP.PP.KD.html
+This indicator provides values for gross domestic product (GDP) expressed in constant international dollars, converted by purchasing power parities (PPPs). PPPs account for the different price levels across countries and thus PPP-based comparisons of economic output are more appropriate for comparing the output of economies and the average material well-being of their inhabitants than exchange-rate based comparisons.
+
+Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2021. The PPP conversion factor is a currency conversion factor and a spatial price deflator. PPPs convert different currencies to a common currency and, in the process of conversion, equalize their purchasing power by eliminating the differences in price levels between countries, thereby allowing volume or output comparisons of GDP and its expenditure components.
+International Comparison Program (ICP), World Bank (WB), uri: https://www.worldbank.org/en/programs/icp/data, note: This information is for ICP’s PPPs utilized in WDI, publisher: International Comparison Program (ICP), date accessed: May 30, 2024, date published: May 30, 2024;
+The Eurostat PPP Programme, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/databrowser/explore/all/all_themes, publisher: Eurostat;
+The OECD PPP Programme, Organisation for Economic Co-operation and Development (OECD), uri: https://data-explorer.oecd.org/, publisher: OECD;
+Staff estimates, World Bank (WB);
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+World Economic Outlook database, International Monetary Fund (IMF)
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+南非	ZAF	464877375065.51996	485036925875.43195	556596164467.6376	671722849232.029	782460458664.8276	870475098191.6848	900205917868.708	900757857575.9583	839659343074.6182	877721868939.8231	896986662743.8727	902404792733.7809	906544204426.6781	915120973963.3229
+尚比亞	ZMB	18882326322.70627	18625434758.041603	22244804500.774925	30052625499.509842	45618717444.333954	58658318773.713066	65548881175.797066	66493641150.18421	64641756629.12775	68672119764.93628	72250777479.19333	76129157926.51949	79037328495.57922	83294493567.62933
+辛巴威	ZWE	61663750293.068634	65459260179.25705	73378268035.37474	49992172719.875	51895673362.09528	73474368124.50848	81418972876.65414	76263157323.89964	70301703988.45032	76254864070.43845	80936350936.25131	85267148879.06001	86752557886.72922	93941768430.66454

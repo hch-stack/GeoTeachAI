@@ -1,0 +1,26 @@
+GEISENHEIM｜逐月平均氣溫（1961–1990） · TB-GMM00010628
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-GMM00010628.html
+緯度 49.983 經度 7.95
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-GMM00010628.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-GMM00010628&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-GMM00010628&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	1.1	2.49	1.39	30	30
+2	2.33	3.41	1.08	30	30
+3	5.83	7.05	1.22	30	30
+4	9.51	11.07	1.56	30	30
+5	13.84	14.99	1.15	30	30
+6	16.97	18.23	1.26	30	30
+7	18.64	20.32	1.68	30	30
+8	18.41	19.93	1.52	30	30
+9	15.19	15.8	0.61	30	30
+10	10.44	11.01	0.57	30	30
+11	5.17	6.33	1.16	30	30
+12	2.2	3.25	1.05	30	30

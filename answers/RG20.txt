@@ -1,0 +1,64 @@
+北非｜可耕地與穀物產量效率 · RG20
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG20.html
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+來源 https://data.worldbank.org/indicator/AG.YLD.CREL.KG
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。可耕地占土地面積：不同於永久作物用地。排除區域合計和缺值。穀物單位面積產量：穀物合計，不能代替稻米單產，極值須核對分母與原供稿。
+埃及、突尼西亞、摩洛哥｜2010–2024，共同有值 15 年 · %、公斤／公頃 · 45 筆
+The World Bank: World Development Indicators: AG.LND.ARBL.ZS Arable land (% of land area) — FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.YLD.CREL.KG Cereal yield (kg per hectare) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 埃及｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=EGY&metric=AG.LND.ARBL.ZS
+Python 埃及｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=EGY&metric=AG.YLD.CREL.KG
+Python 埃及｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=scatter&country=EGY
+Python 摩洛哥｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=MAR&metric=AG.LND.ARBL.ZS
+Python 摩洛哥｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=MAR&metric=AG.YLD.CREL.KG
+Python 摩洛哥｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=scatter&country=MAR
+Python 突尼西亞｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=TUN&metric=AG.LND.ARBL.ZS
+Python 突尼西亞｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=line&country=TUN&metric=AG.YLD.CREL.KG
+Python 突尼西亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG20&year=2010-2024&chart=scatter&country=TUN
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	可耕地占土地面積（%）	穀物單位面積產量（公斤／公頃）
+埃及	EGY	2010	2.88613190014566	6504.3
+埃及	EGY	2011	2.82083479833241	7246.3
+埃及	EGY	2012	2.84193078507208	7269.0
+埃及	EGY	2013	2.72034758149581	7285.3
+埃及	EGY	2014	2.65225777286654	7085.0
+埃及	EGY	2015	2.87897644281481	7117.3
+埃及	EGY	2016	2.79950313928374	7251.5
+埃及	EGY	2017	2.92527881862474	7400.6
+埃及	EGY	2018	3.06293636044	6776.0
+埃及	EGY	2019	3.23371339595158	6043.8
+埃及	EGY	2020	3.38038073233211	7164.2
+埃及	EGY	2021	3.09206891355668	7335.7
+埃及	EGY	2022	3.11818775428198	7077.6
+埃及	EGY	2023	3.17745743131247	7356.3
+埃及	EGY	2024	3.28896478979356	7360.4
+突尼西亞	TUN	2010	18.1707003089598	1694.1
+突尼西亞	TUN	2011	18.2736869207003	1710.8
+突尼西亞	TUN	2012	18.3316168898043	1674.3
+突尼西亞	TUN	2013	18.3638002059732	1136.2
+突尼西亞	TUN	2014	16.6580844490216	1805.8
+突尼西亞	TUN	2015	16.5422245108136	1102.7
+突尼西亞	TUN	2016	16.5010298661174	1541.2
+突尼西亞	TUN	2017	16.7797373841401	1304.0
+突尼西亞	TUN	2018	16.5396498455201	1223.4
+突尼西亞	TUN	2019	16.5396498455201	1946.8
+突尼西亞	TUN	2020	18.2241246138002	1324.4
+突尼西亞	TUN	2021	18.2241246138002	1451.5
+突尼西亞	TUN	2022	17.8437178166838	1640.1
+突尼西亞	TUN	2023	17.8437178166838	1300.5
+突尼西亞	TUN	2024	17.8437178166838	1891.1
+摩洛哥	MAR	2010	17.3186197624916	1547.5
+摩洛哥	MAR	2011	17.4855478377773	1614.4
+摩洛哥	MAR	2012	18.0304727761595	1016.6
+摩洛哥	MAR	2013	17.5309209052207	1828.3
+摩洛哥	MAR	2014	17.0313690342819	1454.3
+摩洛哥	MAR	2015	16.7987900515348	2140.7
+摩洛哥	MAR	2016	18.4203450593771	936.0
+摩洛哥	MAR	2017	18.8634532825454	1757.4
+摩洛哥	MAR	2018	17.5939305399955	2263.2
+摩洛哥	MAR	2019	15.4581313018149	1453.6
+摩洛哥	MAR	2020	15.68695944432	747.4
+摩洛哥	MAR	2021	15.7640600492942	2328.7
+摩洛哥	MAR	2022	15.9299563074165	943.3
+摩洛哥	MAR	2023	16.0508709388304	1482.1
+摩洛哥	MAR	2024	15.836029576518	1240.1

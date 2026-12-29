@@ -1,0 +1,39 @@
+屏東縣各鄉鎮市區高齡占比與人口變化
+2018 → 2025 年底戶籍人口。高齡占比為 65 歲以上人數除以總人口，變動以未取整的比率相減後再四捨五入。人口變化率以 2018 年為基準。
+2018 高齡占比地圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=senior_pct
+2025 高齡占比地圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct
+內政部戶政司 https://data.gov.tw/dataset/77132
+地區	2018 人口	2018 高齡人數	2018 %	2025 人口	2025 高齡人數	2025 %	變動百分點	人口增減（人）	人口變化率 %	逐年表
+屏東縣屏東市	199606	30792	15.43	191466	40150	20.97	5.54	-8140	-4.08	https://hch-stack.github.io/GeoTeachAI/comparedata/10013010.html
+屏東縣潮州鎮	53893	8445	15.67	53723	11010	20.49	4.82	-170	-0.32	https://hch-stack.github.io/GeoTeachAI/comparedata/10013020.html
+屏東縣東港鎮	47613	6694	14.06	45879	8473	18.47	4.41	-1734	-3.64	https://hch-stack.github.io/GeoTeachAI/comparedata/10013030.html
+屏東縣恆春鎮	30818	4447	14.43	28770	5436	18.89	4.46	-2048	-6.65	https://hch-stack.github.io/GeoTeachAI/comparedata/10013040.html
+屏東縣萬丹鄉	50514	7879	15.6	48586	10108	20.8	5.21	-1928	-3.82	https://hch-stack.github.io/GeoTeachAI/comparedata/10013050.html
+屏東縣長治鄉	29677	4941	16.65	29192	6568	22.5	5.85	-485	-1.63	https://hch-stack.github.io/GeoTeachAI/comparedata/10013060.html
+屏東縣麟洛鄉	11036	2174	19.7	10406	2849	27.38	7.68	-630	-5.71	https://hch-stack.github.io/GeoTeachAI/comparedata/10013070.html
+屏東縣九如鄉	22061	3454	15.66	21420	4563	21.3	5.65	-641	-2.91	https://hch-stack.github.io/GeoTeachAI/comparedata/10013080.html
+屏東縣里港鄉	26044	4390	16.86	24948	5243	21.02	4.16	-1096	-4.21	https://hch-stack.github.io/GeoTeachAI/comparedata/10013090.html
+屏東縣鹽埔鄉	25719	4264	16.58	23106	5176	22.4	5.82	-2613	-10.16	https://hch-stack.github.io/GeoTeachAI/comparedata/10013100.html
+屏東縣高樹鄉	24384	5673	23.27	21935	6279	28.63	5.36	-2449	-10.04	https://hch-stack.github.io/GeoTeachAI/comparedata/10013110.html
+屏東縣萬巒鄉	20593	3913	19.0	18654	4747	25.45	6.45	-1939	-9.42	https://hch-stack.github.io/GeoTeachAI/comparedata/10013120.html
+屏東縣內埔鄉	54115	9701	17.93	52760	12044	22.83	4.9	-1355	-2.5	https://hch-stack.github.io/GeoTeachAI/comparedata/10013130.html
+屏東縣竹田鄉	17119	3460	20.21	15363	4146	26.99	6.78	-1756	-10.26	https://hch-stack.github.io/GeoTeachAI/comparedata/10013140.html
+屏東縣新埤鄉	9981	2083	20.87	8983	2433	27.08	6.21	-998	-10.0	https://hch-stack.github.io/GeoTeachAI/comparedata/10013150.html
+屏東縣枋寮鄉	24323	4683	19.25	22321	5599	25.08	5.83	-2002	-8.23	https://hch-stack.github.io/GeoTeachAI/comparedata/10013160.html
+屏東縣新園鄉	34880	5769	16.54	31703	7022	22.15	5.61	-3177	-9.11	https://hch-stack.github.io/GeoTeachAI/comparedata/10013170.html
+屏東縣崁頂鄉	15519	2292	14.77	14459	3027	20.94	6.17	-1060	-6.83	https://hch-stack.github.io/GeoTeachAI/comparedata/10013180.html
+屏東縣林邊鄉	17795	3626	20.38	15821	4204	26.57	6.2	-1974	-11.09	https://hch-stack.github.io/GeoTeachAI/comparedata/10013190.html
+屏東縣南州鄉	10639	2265	21.29	9600	2622	27.31	6.02	-1039	-9.77	https://hch-stack.github.io/GeoTeachAI/comparedata/10013200.html
+屏東縣佳冬鄉	19121	4019	21.02	17323	4528	26.14	5.12	-1798	-9.4	https://hch-stack.github.io/GeoTeachAI/comparedata/10013210.html
+屏東縣琉球鄉	12364	1905	15.41	12076	2668	22.09	6.69	-288	-2.33	https://hch-stack.github.io/GeoTeachAI/comparedata/10013220.html
+屏東縣車城鄉	8577	1801	21.0	7694	2039	26.5	5.5	-883	-10.29	https://hch-stack.github.io/GeoTeachAI/comparedata/10013230.html
+屏東縣滿州鄉	7968	1414	17.75	6927	1653	23.86	6.12	-1041	-13.06	https://hch-stack.github.io/GeoTeachAI/comparedata/10013240.html
+屏東縣枋山鄉	5498	1010	18.37	4905	1123	22.9	4.52	-593	-10.79	https://hch-stack.github.io/GeoTeachAI/comparedata/10013250.html
+屏東縣三地門鄉	7697	844	10.97	7598	1204	15.85	4.88	-99	-1.29	https://hch-stack.github.io/GeoTeachAI/comparedata/10013260.html
+屏東縣霧臺鄉	3354	472	14.07	3166	589	18.6	4.53	-188	-5.61	https://hch-stack.github.io/GeoTeachAI/comparedata/10013270.html
+屏東縣瑪家鄉	6829	760	11.13	6647	1038	15.62	4.49	-182	-2.67	https://hch-stack.github.io/GeoTeachAI/comparedata/10013280.html
+屏東縣泰武鄉	5392	538	9.98	5190	739	14.24	4.26	-202	-3.75	https://hch-stack.github.io/GeoTeachAI/comparedata/10013290.html
+屏東縣來義鄉	7433	803	10.8	7282	1142	15.68	4.88	-151	-2.03	https://hch-stack.github.io/GeoTeachAI/comparedata/10013300.html
+屏東縣春日鄉	4909	549	11.18	4857	760	15.65	4.46	-52	-1.06	https://hch-stack.github.io/GeoTeachAI/comparedata/10013310.html
+屏東縣獅子鄉	4954	560	11.3	4825	831	17.22	5.92	-129	-2.6	https://hch-stack.github.io/GeoTeachAI/comparedata/10013320.html
+屏東縣牡丹鄉	4981	650	13.05	4671	866	18.54	5.49	-310	-6.22	https://hch-stack.github.io/GeoTeachAI/comparedata/10013330.html

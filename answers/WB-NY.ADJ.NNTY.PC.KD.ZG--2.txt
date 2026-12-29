@@ -1,0 +1,49 @@
+第 2/2 頁，本頁 15 筆。本頁代碼 TON 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.ZG.txt
+經濟與債務｜Adjusted net national income per capita (annual % growth) · WB-NY.ADJ.NNTY.PC.KD.ZG
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · % · 160 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.ADJ.NNTY.PC.KD.ZG
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.ADJ.NNTY.PC.KD.ZG.html
+Adjusted net national income is GNI minus consumption of fixed capital and natural resources depletion. The core indicator has been divided by the general population to achieve a per capita estimate. This indicator denotes the percentage change over each previous year of the constant price (base year 2015) series in United States dollars.
+Staff estimates, World Bank (WB);
+The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, World Bank (WB)
+Adjusted net national income differs from the adjustments made in the calculation of adjusted net savings, by not accounting for investments in human capital or the damages from pollution. Thus, adjusted net national income remains within the boundaries of the United Nations System of National Accounts (SNA).
+
+
+
+
+
+
+
+
+
+The SNA includes non-produced natural assets (such as land, mineral resources, and forests) within the asset boundary when they are under the effective control of institutional units. The calculation of adjusted net national income, which accounts for net forest, energy, and mineral depletion, as well as consumption of fixed capital, thus remains within the SNA boundaries. This point is critical because it allows for comparisons across GDP, GNI, and adjusted net national income; such comparisons reveal the impact of natural resource depletion, which is otherwise ignored by the popular economic indicators.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.NNTY.PC.KD.ZG&plot=2021
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
+東加	TON	缺值	-1.6392180122056743	-3.6340317751105147	-9.353025336737446	2.0268506673193087	3.491756166040247	0.19459467072671544	7.956179779788485	-3.8733194151860744	-10.47502148091425
+突尼西亞	TUN	7.389587771438471	2.617379049160377	1.1035911756836612	2.3936870312186755	37.4458191316767	4.790317381545734	3.177043156453081	1.7523725484025192	-10.597099179637098	3.621189131619147
+坦尚尼亞	TZA	缺值	6.897649370982364	2.426310040354096	7.280480515639965	1.0158940370489091	9.693834167467145	2.648870089923875	2.2908554797990632	-1.1962485982740532	0.9343380458044948
+烏干達	UGA	-7.755680732411392	14.990702788791467	-5.254408055241626	4.600042795794465	3.0317607421423816	1.5722263755791488	4.835501116513896	2.0342109695535413	-1.3776140978894347	-0.30062756055167483
+烏克蘭	UKR	缺值	缺值	1.7708640118958954	10.459107020377516	10.192331399469296	-4.645404521388883	3.9880386337693494	4.423166311912709	1.9648880981530255	6.569267650891916
+烏拉圭	URY	-4.387258489208051	-2.0739680775346017	-4.0597178888481835	6.952244503568579	8.157284418124291	0.4055489897172322	-1.0760300520594228	1.6870395264053144	-7.009072521439748	3.270356306340716
+美國	USA	0.19915936064003859	2.1264464971721537	2.6652700294871323	1.800377938077304	3.405635970138391	2.7094977564021008	2.295928438120228	1.7610896666796663	-3.841513724936135	5.086644771214026
+烏茲別克	UZB	缺值	缺值	缺值	缺值	缺值	9.407925924214709	-6.8817610840521155	1.5376699044966387	-2.3557489657726762	-5.684541589692046
+委內瑞拉	VEN	9.628218300206996	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	缺值	缺值	0.2521134529173139	7.285644168895345	16.621540124110084	3.0378447420145562	8.568427848178928	6.445897007259688	3.110316924266016	-0.28049172633176056
+萬那杜	VUT	缺值	缺值	缺值	0.43665051206511407	-1.3516012074472314	-6.755574352774474	-5.795358219826014	14.914012711568873	1.9842037218738682	-7.684326052249517
+薩摩亞	WSM	缺值	缺值	缺值	缺值	23.405618804702286	8.105898262674032	-1.2247303544661747	3.752311526246217	-5.722311916948215	-4.971513297492706
+葉門	YEM	缺值	125.23255151693547	-9.047349240305536	-2.798537609260478	0.9226594897208713	-25.05320455783304	-8.530450534175444	缺值	缺值	缺值
+南非	ZAF	-2.3336426217239534	4.106632590595112	3.6144584954964643	5.510575572145626	2.196180670164736	1.9645110681826452	-4.423503943700794	-0.13779068092547675	-6.125613901202016	4.5836417177847295
+辛巴威	ZWE	缺值	缺值	缺值	缺值	11.505368144336671	11.356913209825109	190.1797556823696	-40.49709810991246	-9.019258391303978	7.089779013361124

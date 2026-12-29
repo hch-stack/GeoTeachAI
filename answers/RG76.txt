@@ -1,0 +1,64 @@
+巴拉圭河周邊｜農業與服務 · RG76
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG76.html
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+來源 https://data.worldbank.org/indicator/NV.SRV.TOTL.ZS
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農林漁業附加價值占 GDP：NV.AGR.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C15 重疊，勿重計。服務業附加價值占 GDP：NV.SRV.TOTL.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C20 重疊，勿重計。
+巴拉圭、玻利維亞、巴西｜2010–2024，共同有值 15 年 · %、% · 45 筆
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | NV.SRV.TOTL.ZS Services, value added (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 玻利維亞｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BOL&metric=NV.AGR.TOTL.ZS
+Python 玻利維亞｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BOL&metric=NV.SRV.TOTL.ZS
+Python 玻利維亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=scatter&country=BOL
+Python 巴西｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BRA&metric=NV.AGR.TOTL.ZS
+Python 巴西｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=BRA&metric=NV.SRV.TOTL.ZS
+Python 巴西｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=scatter&country=BRA
+Python 巴拉圭｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=PRY&metric=NV.AGR.TOTL.ZS
+Python 巴拉圭｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=line&country=PRY&metric=NV.SRV.TOTL.ZS
+Python 巴拉圭｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG76&year=2010-2024&chart=scatter&country=PRY
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	農林漁業附加價值占 GDP（%）	服務業附加價值占 GDP（%）
+巴拉圭	PRY	2010	13.0144797820733	45.3490217665405
+巴拉圭	PRY	2011	13.7962263457725	44.86447511271
+巴拉圭	PRY	2012	10.0422288967986	48.1424560989514
+巴拉圭	PRY	2013	12.8648395783659	46.9815144205012
+巴拉圭	PRY	2014	11.7708565050207	47.1154467111251
+巴拉圭	PRY	2015	9.44042072521197	48.6423009672103
+巴拉圭	PRY	2016	10.6965134075242	47.6296883780502
+巴拉圭	PRY	2017	10.1848244821521	47.9606996049679
+巴拉圭	PRY	2018	9.95020338548856	48.8792744653965
+巴拉圭	PRY	2019	9.66747366416727	49.5586095739955
+巴拉圭	PRY	2020	10.7279902822144	48.1546300468675
+巴拉圭	PRY	2021	11.2827254343588	47.0081812740638
+巴拉圭	PRY	2022	10.9265749589994	47.6634343462888
+巴拉圭	PRY	2023	11.7050639471758	48.0509395072458
+巴拉圭	PRY	2024	11.2466028027323	48.4177432720608
+玻利維亞	BOL	2010	10.3899057010594	43.5524305510023
+玻利維亞	BOL	2011	9.7695858816954	41.013191725216
+玻利維亞	BOL	2012	9.8121619148328	40.4434919386356
+玻利維亞	BOL	2013	9.9669794768463	40.2117817540524
+玻利維亞	BOL	2014	9.74021753770169	41.4653506578459
+玻利維亞	BOL	2015	10.2394941144455	45.97640028474
+玻利維亞	BOL	2016	11.1718754150532	49.8023324477813
+玻利維亞	BOL	2017	7.67713722474752	51.5106326361384
+玻利維亞	BOL	2018	7.45035399971013	52.3312287295658
+玻利維亞	BOL	2019	7.63288264501605	53.345193618041
+玻利維亞	BOL	2020	9.12405586834666	55.7778796225764
+玻利維亞	BOL	2021	8.81001912255763	52.5597373914027
+玻利維亞	BOL	2022	8.66028481306177	52.8583667608579
+玻利維亞	BOL	2023	9.31098009756551	53.7978016916653
+玻利維亞	BOL	2024	8.82625884280481	53.36246116287
+巴西	BRA	2010	4.11575648779356	57.6129219708142
+巴西	BRA	2011	4.34203412783304	57.5681693201729
+巴西	BRA	2012	4.16832822439069	58.733602508431
+巴西	BRA	2013	4.50688618256533	59.6787579933734
+巴西	BRA	2014	4.32561053879483	61.2509740086137
+巴西	BRA	2015	4.31914942964047	62.3078671738493
+巴西	BRA	2016	4.89135358790863	63.2036958324333
+巴西	BRA	2017	4.60059169568986	63.33867286247
+巴西	BRA	2018	4.4203993038464	62.6533503532075
+巴西	BRA	2019	4.20501409463474	63.067849250681
+巴西	BRA	2020	5.71148511499007	61.4484446407781
+巴西	BRA	2021	6.5587626121061	56.9133841887799
+巴西	BRA	2022	5.76747490819457	58.0872310744068
+巴西	BRA	2023	6.02306023526246	59.1789358567535
+巴西	BRA	2024	5.75227640931944	59.1707527173878

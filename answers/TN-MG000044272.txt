@@ -1,0 +1,25 @@
+ULIASTAI｜逐月平均氣溫 · TN-MG000044272
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-MG000044272.html
+緯度 47.75 經度 96.85
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-MG000044272.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-MG000044272&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-22.48	30
+2	-18.04	30
+3	-8.88	30
+4	2.62	30
+5	9.08	30
+6	15.14	29
+7	17.26	30
+8	14.7	29
+9	8.16	30
+10	-0.2	30
+11	-11.55	30
+12	-19.91	30

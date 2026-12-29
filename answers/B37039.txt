@@ -1,0 +1,7 @@
+生物紀錄分布｜New Zealand Department of Conservation non-native Mammal Faecal Pellet Data 2011–2026 · B37039
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/B37039.html
+來源 https://api.gbif.org/v1/occurrence/search?datasetKey=636d8698-6e9c-4f19-8dd0-c6964ad67b49&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+來源 https://doi.org/10.15468/g4kafk
+來源 https://www.gbif.org/dataset/636d8698-6e9c-4f19-8dd0-c6964ad67b49
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

@@ -1,0 +1,13 @@
+東南亞｜商品服務出口占GDP · C70
+本站 https://hch-stack.github.io/GeoTeachAI/data/C70.html
+來源 https://data.worldbank.org/indicator/NE.EXP.GNFS.ZS
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+只比較所列三地，不代表整個區域。含服務，可能超過100%。排除區域合計和缺值。
+2024 年｜新加坡、泰國、馬來西亞 · % · 3 筆
+The World Bank: World Development Indicators: NE.EXP.GNFS.ZS Exports of goods and services (% of GDP) — Country official statistics, National Statistical Offices (NSOs); National Accounts data files, Central Banks; Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化。
+Python 東南亞｜商品服務出口占GDP · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C70&year=2024&chart=bar
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	代碼	年份	數值	單位
+新加坡	SGP	2024	174.655854525978	%
+泰國	THA	2024	69.6726291658353	%
+馬來西亞	MYS	2024	71.4591755469791	%

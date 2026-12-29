@@ -1,0 +1,26 @@
+第 2/2 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNX.GN.ZS.txt
+經濟與債務｜Adjusted net savings, excluding particulate emission damage (% of GNI) · WB-NY.ADJ.SVNX.GN.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · % · 165 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.ADJ.SVNX.GN.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.ADJ.SVNX.GN.ZS.html
+Adjusted net savings are equal to net national savings plus education expenditure and minus energy depletion, mineral depletion, net forest depletion, and carbon dioxide. This series excludes particulate emissions damage. This indicator is expressed as a percentage of Gross National Income (GNI) which is the total income earned by all residents within an economic territory during an accounting period. It is equal to gross domestic product plus earned income receivable from abroad minus earned income payable abroad.
+Staff estimates, World Bank (WB);
+The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, World Bank (WB)
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNX.GN.ZS&plot=2021
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
+南非	ZAF	-2.18165959845874	5.28118496936451	1.43406700218413	4.9864163311799	2.59311339712983	0.468231007451687	-1.41655202240419	-1.74508376236857	-2.13590893180914	0.97468618331827
+尚比亞	ZMB	缺值	缺值	缺值	缺值	8.29648957687552	19.3544845611611	23.561171285944	23.8513401401023	23.4744704163361	7.93497264276905
+辛巴威	ZWE	2.76586070388886	缺值	缺值	缺值	-17.5384477657963	-24.489015988016	3.8248961208183	7.28028402133052	3.13768914208922	缺值

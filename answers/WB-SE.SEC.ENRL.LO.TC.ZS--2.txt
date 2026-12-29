@@ -1,0 +1,21 @@
+第 2/2 頁，本頁 7 筆。本頁代碼 VGB 至 ZMB。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRL.LO.TC.ZS.txt
+教育｜Pupil-teacher ratio, lower secondary · WB-SE.SEC.ENRL.LO.TC.ZS
+1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · ratio · 174 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.SEC.ENRL.LO.TC.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.SEC.ENRL.LO.TC.ZS.html
+Lower secondary school pupil-teacher ratio is the average number of pupils per teacher at this level, based on headcounts of both pupils and teachers.
+Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11
+The comparability of pupil-teacher ratios across countries is affected by differences in the definition of teachers, class sizes across grades, teaching hours, and practices such as the employment of part-time teachers, multiple school shifts, and multigrade classes. The pupil-teacher ratio should not be interpreted as the average class size. In addition, underlying enrollment data may be subject to reporting errors.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+英屬維京群島	VGB	缺值	缺值	10.2727298736572	9.81429004669189	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	缺值	27.6208801269531	22.6082992553711	16.6099491119385	16.31169882	17.55460129	18.5512773	19.70837513	20.61765876	20.78066724	21.41575375	22.97045909	23.41104119
+萬那杜	VUT	缺值	30.8237495422363	缺值	缺值	18.3739395141602	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+薩摩亞	WSM	25.4881706237793	24.1695899963379	缺值	23.6140804290771	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+葉門	YEM	缺值	缺值	缺值	11.6924495697022	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	缺值	缺值	缺值	11.1647100448608	缺值	缺值	27.2962207794189	27.3044700622559	缺值	27.5327796936035	28.0730094909668	28.3326396942139	缺值
+尚比亞	ZMB	缺值	49.8740692138672	56.4826583862305	52.9836883544922	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

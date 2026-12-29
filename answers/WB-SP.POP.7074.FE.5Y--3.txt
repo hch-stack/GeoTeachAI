@@ -1,0 +1,30 @@
+第 3/3 頁，本頁 4 筆。本頁代碼 YEM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.7074.FE.5Y.txt
+人口與健康｜Population ages 70-74, female (% of female population) · WB-SP.POP.7074.FE.5Y
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Percentage · 217 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.POP.7074.FE.5Y
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.7074.FE.5Y.html
+Female population between the ages 70 to 74 as a percentage of the total female population.
+World Population Prospects, United Nations (UN), publisher: UN Population Division
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+葉門	YEM	0.945875723828097	0.918707566253724	0.914862690171357	0.91731616265955	0.912299993643406	0.887833097422983	0.880599565202942	0.864751894848331	0.838334489558458	0.806776994398511	0.77988518337146	0.764161169585072	0.760951497609766	0.768769390096386
+南非	ZAF	1.3444653569842	1.26834442180926	1.5257571751038	1.78050011819996	1.73941015149948	1.62822044623798	1.64364829537976	1.70698760331003	1.78885505742939	1.8725194894157	1.96556140953732	2.06381744609151	2.15485011764389	2.23428133186356
+尚比亞	ZMB	0.892368040646176	0.845653662402345	0.743099428724682	0.660877695946127	0.597440168874202	0.577443226619575	0.580413061922949	0.582046135111865	0.592650744323398	0.607306545776357	0.624216469050595	0.646105545268371	0.668308450339837	0.686084335416799
+辛巴威	ZWE	0.921813488203445	0.929503115808837	1.13195880886668	0.946369813984629	0.821848628590721	0.916170172281158	0.973918131804843	1.01020494024266	1.07239795787318	1.12958963439225	1.18610229187314	1.2465233189967	1.27999844692028	1.28080126111815

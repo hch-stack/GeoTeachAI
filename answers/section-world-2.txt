@@ -1,0 +1,81 @@
+世界指標 公共部門
+公共部門｜Net acquisition of financial assets (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.AST.TOTL.CN.txt
+公共部門｜Net acquisition of financial assets (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.AST.TOTL.GD.ZS.txt
+公共部門｜Central government debt, total (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.DOD.TOTL.CN.txt
+公共部門｜Central government debt, total (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.DOD.TOTL.GD.ZS.txt
+公共部門｜Net incurrence of liabilities, total (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.LBL.TOTL.CN.txt
+公共部門｜Net incurrence of liabilities, total (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.LBL.TOTL.GD.ZS.txt
+公共部門｜Net investment in nonfinancial assets (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.NFN.TOTL.CN.txt
+公共部門｜Net investment in nonfinancial assets (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.NFN.TOTL.GD.ZS.txt
+公共部門｜Net lending (+) / net borrowing (-) (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.NLD.TOTL.CN.txt
+公共部門｜Net lending (+) / net borrowing (-) (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.NLD.TOTL.GD.ZS.txt
+公共部門｜Grants and other revenue (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.GOTR.CN.txt
+公共部門｜Grants and other revenue (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.GOTR.ZS.txt
+公共部門｜Social contributions (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.SOCL.CN.txt
+公共部門｜Social contributions (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.SOCL.ZS.txt
+公共部門｜Revenue, excluding grants (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.XGRT.CN.txt
+公共部門｜Revenue, excluding grants (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.XGRT.GD.ZS.txt
+公共部門｜Taxes on exports (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.EXPT.CN.txt
+公共部門｜Taxes on exports (% of tax revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.EXPT.ZS.txt
+公共部門｜Taxes on goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.GSRV.CN.txt
+公共部門｜Taxes on goods and services (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.GSRV.RV.ZS.txt
+公共部門｜Customs and other import duties (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.IMPT.CN.txt
+公共部門｜Customs and other import duties (% of tax revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.IMPT.ZS.txt
+公共部門｜Taxes on international trade (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.INTT.CN.txt
+公共部門｜Taxes on international trade (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.INTT.RV.ZS.txt
+公共部門｜Other taxes (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.OTHR.CN.txt
+公共部門｜Other taxes (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.OTHR.RV.ZS.txt
+公共部門｜Tax revenue (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.TOTL.CN.txt
+公共部門｜Tax revenue (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.TOTL.GD.ZS.txt
+公共部門｜Taxes on income, profits and capital gains (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.YPKG.CN.txt
+公共部門｜Taxes on income, profits and capital gains (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.YPKG.RV.ZS.txt
+公共部門｜Taxes on income, profits and capital gains (% of total taxes) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.YPKG.ZS.txt
+公共部門｜Compensation of employees (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.COMP.CN.txt
+公共部門｜Compensation of employees (% of expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.COMP.ZS.txt
+公共部門｜Goods and services expense (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.GSRV.CN.txt
+公共部門｜Goods and services expense (% of expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.GSRV.ZS.txt
+公共部門｜Interest payments (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.INTP.CN.txt
+公共部門｜Interest payments (% of revenue) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.INTP.RV.ZS.txt
+公共部門｜Interest payments (% of expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.INTP.ZS.txt
+公共部門｜Other expense (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.OTHR.CN.txt
+公共部門｜Other expense (% of expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.OTHR.ZS.txt
+公共部門｜Expense (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.TOTL.CN.txt
+公共部門｜Expense (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.TOTL.GD.ZS.txt
+公共部門｜Subsidies and other transfers (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.TRFT.CN.txt
+公共部門｜Subsidies and other transfers (% of expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.XPN.TRFT.ZS.txt
+公共部門｜Primary government expenditures as a proportion of original approved budget (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GF.XPD.BUDG.ZS.txt
+公共部門｜CPIA business regulatory environment rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.BREG.XQ.txt
+公共部門｜CPIA debt policy rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.DEBT.XQ.txt
+公共部門｜CPIA economic management cluster average (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.ECON.XQ.txt
+公共部門｜CPIA policy and institutions for environmental sustainability rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.ENVR.XQ.txt
+公共部門｜CPIA quality of budgetary and financial management rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.FINQ.XQ.txt
+公共部門｜CPIA financial sector rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.FINS.XQ.txt
+公共部門｜CPIA fiscal policy rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.FISP.XQ.txt
+公共部門｜CPIA gender equality rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.GNDR.XQ.txt
+公共部門｜CPIA building human resources rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.HRES.XQ.txt
+公共部門｜IDA resource allocation index (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.IRAI.XQ.txt
+公共部門｜CPIA macroeconomic management rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.MACR.XQ.txt
+公共部門｜CPIA quality of public administration rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.PADM.XQ.txt
+公共部門｜CPIA equity of public resource use rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.PRES.XQ.txt
+公共部門｜CPIA property rights and rule-based governance rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.PROP.XQ.txt
+公共部門｜CPIA social protection rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.PROT.XQ.txt
+公共部門｜CPIA public sector management and institutions cluster average (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.PUBS.XQ.txt
+公共部門｜CPIA efficiency of revenue mobilization rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.REVN.XQ.txt
+公共部門｜CPIA policies for social inclusion/equity cluster average (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.SOCI.XQ.txt
+公共部門｜CPIA structural policies cluster average (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.STRC.XQ.txt
+公共部門｜CPIA trade rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.TRAD.XQ.txt
+公共部門｜CPIA transparency, accountability, and corruption in the public sector rating (1=low to 6=high) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.CPA.TRAN.XQ.txt
+公共部門｜Statistical performance indicators (SPI): Overall score (scale 0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.SPI.OVRL.txt
+公共部門｜Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.SPI.PIL1.txt
+公共部門｜Statistical performance indicators (SPI): Pillar 2 data services score (scale 0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.SPI.PIL2.txt
+公共部門｜Statistical performance indicators (SPI): Pillar 3 data products score  (scale 0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.SPI.PIL3.txt
+公共部門｜Statistical performance indicators (SPI): Pillar 4 data sources score (scale 0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.SPI.PIL4.txt
+公共部門｜Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-IQ.SPI.PIL5.txt
+公共部門｜Armed forces personnel, total 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-MS.MIL.TOTL.P1.txt
+公共部門｜Armed forces personnel (% of total labor force) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-MS.MIL.TOTL.TF.ZS.txt
+公共部門｜Battle-related deaths (number of people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-VC.BTL.DETH.txt
+公共部門｜Internally displaced persons, new displacement associated with conflict and violence (number of cases) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-VC.IDP.NWCV.txt
+公共部門｜Internally displaced persons, new displacement associated with disasters (number of cases) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-VC.IDP.NWDS.txt
+公共部門｜Intentional homicides, female (per 100,000 female) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-VC.IHR.PSRC.FE.P5.txt
+公共部門｜Intentional homicides, male (per 100,000 male) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-VC.IHR.PSRC.MA.P5.txt
+公共部門｜Intentional homicides (per 100,000 people) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-VC.IHR.PSRC.P5.txt

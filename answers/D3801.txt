@@ -1,0 +1,6 @@
+加拿大年中人口（人） · D3801
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/D3801.html
+來源 https://www150.statcan.gc.ca/n1/tbl/csv/17100009-eng.zip
+來源 https://api.worldbank.org/v2/country/CAN;USA;GBR;JPN;AUS;NZL;FRA;DEU;ITA;ESP/indicator/SP.POP.TOTL?date=2020:2024&format=json&per_page=100
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

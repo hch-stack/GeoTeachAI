@@ -1,0 +1,29 @@
+第 2/2 頁，本頁 8 筆。本頁代碼 VEN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.INJR.ZS.txt
+人口與健康｜Cause of death, by injury (% of total) · WB-SH.DTH.INJR.ZS
+2000、2010、2015、2019、2020、2021、2022、2023 · Percentage · 185 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.DTH.INJR.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.INJR.ZS.html
+Cause of death refers to the share of all deaths for all ages by underlying causes. Injuries include unintentional and intentional injuries.
+Global Health Estimates, World Health Organization (WHO), uri: https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-leading-causes-of-death, note: Derived based on the data from Global Health Estimates  Deaths by Cause, Age, Sex, by Country and by Region, 2000-2023
+Limited data availability on health status remains a major constraint in assessing health conditions in low-and middle-income countries. Surveillance systems are often weak or absent for major public health issues, and available estimates of disease prevalence and incidence may be incomplete or unreliable. National capacities and commitments to data collection and reporting vary significantly. To address these gaps and enhance reliability and comparability, the World Health Organization (WHO) produces estimates using epidemiological models. The COVID-19 pandemic introduced exceptional challenges. Even in countries with relatively complete vital registration systems, excess mortality may have been misclassified between COVID-19 and other causes of death. In countries lacking comprehensive registration systems, greater reliance on modelled estimates may have resulted in underestimation or redistribution of deaths from specific causes, particularly cardiovascular diseases and other non-communicable diseases.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2000
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2015
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2010	2015	2019	2020	2021	2022	2023
+委內瑞拉	VEN	20.1742388985346	22.5978534017658	20.6078968597781	14.1713575699178	10.8801733071113	8.95079356938849	9.20862412359771	7.91316435193894
+越南	VNM	14.7242868042932	13.3238987099806	12.2588543748575	11.5114695742643	10.28766975147	8.98912370560138	8.93255440453397	9.37540984307106
+萬那杜	VUT	7.27698564210038	8.35731659687524	8.82506311406767	8.29756645531075	7.45312359180812	7.0515694574617	7.40730649994665	7.5523322398701
+薩摩亞	WSM	9.36028189419931	7.72556537665458	7.4498390488208	7.24604567043511	5.90555330536654	7.03837233970983	7.2182604266513	7.4713291360648
+葉門	YEM	8.42418605909688	11.3811272539918	17.3417200744117	25.6338220548334	19.2882389701607	18.8443091661798	14.8553335565646	14.0103418856354
+南非	ZAF	11.9689272532557	9.89930044296953	11.7810659523021	12.1879874563808	10.1317452535977	8.76590343515386	11.9209117490558	12.8341418758002
+尚比亞	ZMB	4.57072815760551	7.73131135268086	8.31190678164907	8.84243816610291	8.2592497380444	8.27079527216704	9.35927239333773	9.934833342465
+辛巴威	ZWE	3.58548078397135	4.54465462991498	5.93968672652114	7.74632697384226	6.16580553142204	5.68453269385581	7.11729282727711	7.45061543702393

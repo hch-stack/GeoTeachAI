@@ -1,0 +1,64 @@
+薩赫爾｜農業用地與森林 · RG21
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG21.html
+來源 https://data.worldbank.org/indicator/AG.LND.AGRI.ZS
+來源 https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。農業用地占土地面積：包括永久牧草地，不能當作可耕地占比。森林占土地面積：不等同原始森林比例。
+尼日、塞內加爾、馬利｜2010–2024，共同有值 15 年 · %、% · 45 筆
+The World Bank: World Development Indicators: AG.LND.AGRI.ZS Agricultural land (% of land area) — FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO) | AG.LND.FRST.ZS Forest area (% of land area) — FAOSTAT, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/RL, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 馬利｜農業用地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=MLI&metric=AG.LND.AGRI.ZS
+Python 馬利｜森林占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=MLI&metric=AG.LND.FRST.ZS
+Python 馬利｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=scatter&country=MLI
+Python 尼日｜農業用地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=NER&metric=AG.LND.AGRI.ZS
+Python 尼日｜森林占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=NER&metric=AG.LND.FRST.ZS
+Python 尼日｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=scatter&country=NER
+Python 塞內加爾｜農業用地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=SEN&metric=AG.LND.AGRI.ZS
+Python 塞內加爾｜森林占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=line&country=SEN&metric=AG.LND.FRST.ZS
+Python 塞內加爾｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG21&year=2010-2024&chart=scatter&country=SEN
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	農業用地占土地面積（%）	森林占土地面積（%）
+尼日	NER	2010	34.8998105313018	0.950422357306387
+尼日	NER	2011	35.2358016894292	0.940617352174943
+尼日	NER	2012	35.5390147627694	0.930812347043499
+尼日	NER	2013	36.1909133970159	0.921007341912055
+尼日	NER	2014	36.2773979632115	0.911202336780611
+尼日	NER	2015	36.3704665666693	0.901397331649167
+尼日	NER	2016	36.4569511328649	0.891592326517723
+尼日	NER	2017	36.5434278045315	0.881787321386279
+尼日	NER	2018	36.6299123707271	0.871982316254835
+尼日	NER	2019	36.7163969369227	0.862177311123392
+尼日	NER	2020	36.8033867529802	0.852372305991948
+尼日	NER	2021	36.8033867529802	0.848488197679008
+尼日	NER	2022	36.8033867529802	0.844604089366069
+尼日	NER	2023	36.8033867529802	0.84071998105313
+尼日	NER	2024	36.8033867529802	0.836835872740191
+塞內加爾	SEN	2010	48.1898924842882	46.1354594089233
+塞內加爾	SEN	2011	46.5641718173791	46.0547447151093
+塞內加爾	SEN	2012	46.5641718173791	45.973978081338
+塞內加爾	SEN	2013	46.5797538046019	45.893263387524
+塞內加爾	SEN	2014	46.6005297875656	45.8124967537527
+塞內加爾	SEN	2015	48.4495922713343	45.7317820599387
+塞內加爾	SEN	2016	48.2418324416974	45.6510673661248
+塞內加爾	SEN	2017	48.4236222926297	45.5703007323534
+塞內加爾	SEN	2018	48.605412143562	45.4895860385395
+塞內加爾	SEN	2019	48.810886615073	45.4088194047681
+塞內加爾	SEN	2020	48.9926764660053	45.3281047109541
+塞內加爾	SEN	2021	49.4081961252792	45.2473900171402
+塞內加爾	SEN	2022	49.4081961252792	45.1666753233262
+塞內加爾	SEN	2023	49.4081961252792	45.0859606295123
+塞內加爾	SEN	2024	49.4081961252792	45.0052459356983
+馬利	MLI	2010	33.3494209918127	9.82424048713725
+馬利	MLI	2011	33.3521664658783	9.74183528794696
+馬利	MLI	2012	33.3677705931044	9.65943828420164
+馬利	MLI	2013	33.3765806964489	9.57703308501135
+馬利	MLI	2014	33.3697293044526	9.49463608126603
+馬利	MLI	2015	33.3830469025316	9.41223088207574
+馬利	MLI	2016	33.3963563051656	9.32982568288545
+馬利	MLI	2017	33.4333587392127	9.24742867914013
+馬利	MLI	2018	33.7163146723051	9.16502347994984
+馬利	MLI	2019	33.8381563526992	9.08262647620453
+馬利	MLI	2020	34.1997885575197	9.00022127701424
+馬利	MLI	2021	34.7051852580336	8.91781607782394
+馬利	MLI	2022	34.1566477351888	8.83541907407863
+馬利	MLI	2023	34.1566477351888	8.75301387488834
+馬利	MLI	2024	34.1546316557258	8.67061687114302

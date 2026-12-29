@@ -1,0 +1,7 @@
+生物紀錄分布｜International Barcode of Life project (iBOL) · B37005
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/B37005.html
+來源 https://api.gbif.org/v1/occurrence/search?datasetKey=040c5662-da76-4782-a48e-cdea1892d14c&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+來源 https://doi.org/10.15468/inygc6
+來源 https://www.gbif.org/dataset/040c5662-da76-4782-a48e-cdea1892d14c
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

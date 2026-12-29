@@ -1,0 +1,25 @@
+KEENE｜逐月平均氣溫 · TN-USC00274399
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-USC00274399.html
+緯度 42.9389 經度 -72.3247
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-USC00274399.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-USC00274399&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-5.99	28
+2	-4.41	28
+3	0.39	27
+4	6.86	28
+5	12.97	27
+6	17.89	27
+7	20.84	27
+8	19.96	27
+9	15.9	27
+10	9.26	27
+11	2.97	27
+12	-2.57	28

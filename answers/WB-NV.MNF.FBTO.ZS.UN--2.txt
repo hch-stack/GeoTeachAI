@@ -1,0 +1,43 @@
+第 2/2 頁，本頁 18 筆。本頁代碼 TGO 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.FBTO.ZS.UN.txt
+經濟與債務｜Food, beverages and tobacco (% of value added in manufacturing) · WB-NV.MNF.FBTO.ZS.UN
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · % · 151 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NV.MNF.FBTO.ZS.UN
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NV.MNF.FBTO.ZS.UN.html
+Manufacturing of food, beverages, and tobacco includes industries classified in ISIC (Rev. 3) divisions 15 and 16. Value added is the contribution to the economy by a producer or an industry or an institutional sector, which is estimated by the total value of output produced and deducting the total value of intermediate consumption of goods and services used to produce that output. This indicator is expressed as a percentage of value added in manufacturing which is the contribution to the economy by the manufacturing sector (ISIC Rev. 3 major division D).
+International Yearbook of Industrial Statistics, UN Industrial Development Organization (UNIDO)
+In establishing classifications systems compilers must define both the types of activities to be described and the units whose activities are to be reported. There are many possibilities, and the choices affect how the statistics can be interpreted and how useful they are in analyzing economic behavior. The ISIC emphasizes commonalities in the production process and is explicitly not intended to measure outputs (for which there is a newly developed Central Product Classification). Nevertheless, the ISIC views an activity as defined by "a process resulting in a homogeneous set of products."
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+多哥	TGO	缺值	缺值	缺值	缺值	缺值	缺值	缺值	44.98776183585985	42.06662740809288	48.00261841053033	缺值	缺值
+泰國	THA	23.726955521984998	16.100686393642256	17.6993340689786	15.695527678789773	19.024593720627536	19.989620385488184	缺值	缺值	缺值	17.473870641416553	缺值	缺值
+千里達及托巴哥	TTO	30.484242482287044	24.354898480622573	20.601447320580334	10.437501167783951	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+突尼西亞	TUN	18.579677498425344	16.370547158136656	18.832509541387722	17.899675303836503	10.49341506342174	25.67005711007798	22.104010591641707	22.62983688462096	25.06249508955653	22.247024156158737	21.078540018179677	20.842864389106055
+土耳其	TUR	15.958619407444788	15.480575233142039	17.778115404563483	13.44585894074661	13.188295823973679	12.548089714219197	10.830224568843139	12.0315642463069	10.83632506029399	9.57836584344112	10.683650715009382	11.582120585414783
+坦尚尼亞	TZA	51.24547760635423	45.096427225704794	缺值	64.82595061089658	54.82678684597752	49.853072755658765	57.56694407637044	57.56693429591445	57.566907934527855	57.56687482360638	57.793663757526495	缺值
+烏干達	UGA	缺值	48.57457220744244	63.907021421636465	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+烏克蘭	UKR	缺值	缺值	缺值	缺值	缺值	31.146397427214705	25.516955693706844	28.334094580621567	28.968490572114913	25.618029112723516	35.496544526764936	33.16792096618233
+烏拉圭	URY	31.271336570127513	40.243251163733426	38.74936699364181	41.98648284073049	42.90920574872842	缺值	41.10064830399138	40.96350107058593	45.474787031992086	43.732214440113985	40.08990602103011	46.66382932568202
+美國	USA	12.36886492046804	12.078864555151243	13.015854015214328	14.354599053126114	15.825214461954385	15.566489652600545	15.297823538240806	16.090643269336883	17.876427026893072	16.603916245483987	11.239787122404616	12.313154624533997
+烏茲別克	UZB	缺值	缺值	缺值	缺值	缺值	29.490314295835855	15.434294225220905	17.617960099741065	16.382195622394885	14.85575622604285	14.7956914854285	14.370613476686387
+委內瑞拉	VEN	16.971672142171663	20.38103403079186	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	缺值	缺值	30.192898869687003	21.563855796101077	22.787613947669364	16.97085538592991	12.86632810779319	12.357585068212257	11.867823221956787	11.46425292816867	11.526878880279785	12.462022037043592
+科索沃	XKX	缺值	缺值	缺值	缺值	52.01415987359689	54.27652837716269	56.104865209178946	55.27487774625149	55.274877813280774	55.274877764910926	缺值	缺值
+葉門	YEM	缺值	缺值	42.701685787008	51.96253364497691	53.3938869564914	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	14.481124993744473	15.958086400263197	15.469585132967625	17.137453927944268	21.86723614160676	22.17929624027814	22.17929623975069	22.17929624012294	缺值	缺值	缺值	缺值
+尚比亞	ZMB	44.08768921976998	缺值	缺值	缺值	37.42312310429142	32.04521487460896	33.861989625176214	31.355308905796832	38.5782871187664	34.64680222273867	40.65077082207992	38.57895485183913
+辛巴威	ZWE	缺值	缺值	缺值	缺值	23.7072000550534	55.98374656962858	65.4257163356795	缺值	缺值	缺值	缺值	缺值

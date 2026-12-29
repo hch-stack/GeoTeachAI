@@ -1,0 +1,53 @@
+第 2/2 頁，本頁 17 筆。本頁代碼 TLS 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.TAX.IMPT.ZS.txt
+公共部門｜Customs and other import duties (% of tax revenue) · WB-GC.TAX.IMPT.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · % · 149 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/GC.TAX.IMPT.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-GC.TAX.IMPT.ZS.html
+Taxes and duties on imports are taxes on goods and services that become payable at the moment when goods enter the economic territory or when services are delivered by non-resident producers to residents. This indicator is expressed as a percentage of tax revenue which includes compulsory, unrequited payments, in cash or in kind, made by institutional units to government units.
+Government Finance Statistics Yearbook and data files, International Monetary Fund (IMF)
+For most countries central government finance data have been consolidated into one account, but for others only budgetary central government accounts are available. Countries reporting budgetary data are noted in the country metadata. Because budgetary accounts may not include all central government units (such as social security funds), they usually provide an incomplete picture. In federal states the central government accounts provide an incomplete view of total public finance.
+
+
+
+
+
+
+
+
+
+Data on government revenue and expense are collected by the IMF through questionnaires to member countries and by the Organisation for Economic Co-operation and Development (OECD). Despite IMF efforts to standardize data collection, statistics are often incomplete, untimely, and not comparable across countries.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.TAX.IMPT.ZS&plot=2024
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+東帝汶	TLS	缺值	缺值	缺值	缺值	缺值	2.16479489332743	5.09987986572429	3.0114025302380423	4.883389629117138	2.6791728946797484	3.4922101045423184	缺值	缺值
+東加	TON	缺值	缺值	缺值	缺值	缺值	11.06750847527044	9.529582144818589	10.14979726875181	7.578426457286855	7.586683331020741	7.912340283927706	9.042004731126896	缺值
+千里達及托巴哥	TTO	缺值	缺值	缺值	5.548108710549502	5.137507282653259	7.124906319669205	8.499643787118472	8.658231849588296	缺值	缺值	缺值	缺值	缺值
+突尼西亞	TUN	42.21769148788286	39.61983281804649	14.482952944491407	9.2064978112902	8.860819302915282	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+土耳其	TUR	7.342531123985278	4.772886267548189	缺值	缺值	1.5169945568784444	2.0401052469457186	2.5511370748364857	2.5148341589021985	2.9826494148888627	2.836681433884673	3.1092164150158434	3.009741135682438	2.9916761418374396
+坦尚尼亞	TZA	缺值	缺值	缺值	缺值	8.288273967567191	7.915710556180623	19.335007289842277	19.788205430526347	16.32787247917984	18.21851091432685	18.8081178246749	19.061145763167474	19.523893853432128
+烏干達	UGA	缺值	缺值	缺值	缺值	缺值	10.59861071057622	12.083245096410375	11.557137360589314	10.453424483284826	10.549629989924366	10.26554382317614	10.795330338311928	9.95270915379121
+烏克蘭	UKR	缺值	缺值	6.484852275807426	8.200930808491048	5.22021923148784	9.806375656405802	3.7036783972684666	3.9104953249544674	3.735351891613057	3.5432341109722207	2.665711135132811	3.424532643933121	2.9552046110540813
+烏拉圭	URY	11.350737797956867	5.261121856866538	4.527985810011826	6.829913855504527	5.554776648941091	5.729879292640847	5.67469688271927	5.6453675017195355	5.533122811554024	6.348336487545835	6.161507976836158	5.54761745206679	5.946270550232074
+美國	USA	2.6936512514822293	2.317265055070805	1.5041778539894557	1.818974589682658	2.219563508864286	1.8633848518048655	2.5978296099920786	3.6517171219612568	3.1649920564702687	3.2962772481496927	3.116111509695029	2.755895835789355	2.651466248134085
+烏茲別克	UZB	缺值	缺值	缺值	缺值	缺值	5.5016602242618085	3.6526634223284367	4.022228115229238	4.425752017265047	4.845934293636379	5.618805187060361	8.012264846029144	缺值
+聖文森及格瑞那丁	VCT	49.19831223628692	51.58536585365854	35.624785821610274	36.66765957171257	11.425493500338971	17.210423506919913	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+萬那杜	VUT	66.02095028067362	55.73541167066347	缺值	缺值	缺值	21.848723771525812	20.518527337166102	19.225399421213268	21.287239602777568	18.10906887983745	21.03272492315181	20.98090922411476	缺值
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	11.121027767224987	10.916613549114444	10.880823770579521	9.672326459785781	11.025902126426784	12.01873565458824	12.269327583046158	缺值
+南非	ZAF	4.016035196387739	4.473149239445978	3.103569874911105	4.3199256868515965	3.8140456320749037	4.075938285701838	4.120937123572239	3.8886506263588263	3.5525743684576088	3.5435749899653874	4.214218837741546	3.8555080675138873	3.9352832381747285
+尚比亞	ZMB	17.928710844628405	42.02385653067005	缺值	缺值	10.011878255421948	7.261099731983825	6.887986837058295	7.062722421365438	6.405400186345039	7.102384241843743	6.790634708672721	6.73801123148939	6.813027806739126
+辛巴威	ZWE	缺值	缺值	缺值	缺值	34.390221519803596	9.775568011745412	8.616699554411083	缺值	缺值	缺值	缺值	缺值	缺值

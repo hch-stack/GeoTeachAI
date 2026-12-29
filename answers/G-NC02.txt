@@ -1,0 +1,8 @@
+三十年來的高溫日數 · G-NC02
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-NC02.html
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/USW00094728.dly
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/readme.txt
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/ghcnd-stations.txt
+來源 https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00861
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

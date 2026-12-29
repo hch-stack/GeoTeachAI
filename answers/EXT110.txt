@@ -1,0 +1,7 @@
+波蘭｜官方外幣平均匯率 · EXT110
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT110.html
+來源 https://api.nbp.pl/api/exchangerates/tables/a/?format=json
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+表 A 的 effectiveDate、rates.code、mid，核對報價方向。非現鈔成交價。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

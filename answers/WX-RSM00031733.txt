@@ -1,0 +1,25 @@
+俄羅斯 ELABUGA｜月降水量、雨日與日最高最低均溫 · WX-RSM00031733
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+增補測站的降水與溫度，按月列出有效年數。測站不能代表整個地區。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00031733.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00031733.html
+緯度 48.82 經度 135.88
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00031733&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00031733&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	15.77	4.55	-15.76	-24.13	29
+2	13.64	4.03	-10.54	-20.71	29
+3	23.14	4.72	-1.41	-11.84	29
+4	33.38	6.21	9.82	-0.64	29
+5	60.93	9.55	18.95	7.21	29
+6	71.44	9.24	23.73	12.97	29
+7	123.54	10.11	26.67	16.92	28
+8	123.71	10.11	24.88	15.82	28
+9	83.66	9.43	19.3	9.25	28
+10	43.46	7.15	10.21	0.68	27
+11	26.92	6.14	-2.91	-10.96	28
+12	21.77	5.79	-14.11	-21.78	28

@@ -1,0 +1,70 @@
+北歐｜再生能源的兩種比例 · RG27
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG27.html
+來源 https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS
+來源 https://data.worldbank.org/indicator/EG.ELC.RNEW.ZS
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。再生能源占最終能源消費：分母為最終能源消費。排除區域合計和缺值。再生能源發電占總發電：分母為發電量。排除區域合計和缺值。
+丹麥、瑞典、挪威、芬蘭｜2010–2021，共同有值 12 年 · %、% · 48 筆
+The World Bank: World Development Indicators: EG.FEC.RNEW.ZS Renewable energy consumption (% of total final energy consumption) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25 | EG.ELC.RNEW.ZS Renewable electricity output (% of total electricity output) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 丹麥｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=DNK&metric=EG.FEC.RNEW.ZS
+Python 丹麥｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=DNK&metric=EG.ELC.RNEW.ZS
+Python 丹麥｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=DNK
+Python 芬蘭｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=FIN&metric=EG.FEC.RNEW.ZS
+Python 芬蘭｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=FIN&metric=EG.ELC.RNEW.ZS
+Python 芬蘭｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=FIN
+Python 挪威｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=NOR&metric=EG.FEC.RNEW.ZS
+Python 挪威｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=NOR&metric=EG.ELC.RNEW.ZS
+Python 挪威｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=NOR
+Python 瑞典｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=SWE&metric=EG.FEC.RNEW.ZS
+Python 瑞典｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=line&country=SWE&metric=EG.ELC.RNEW.ZS
+Python 瑞典｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG27&year=2010-2021&chart=scatter&country=SWE
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	再生能源占最終能源消費（%）	再生能源發電占總發電（%）
+丹麥	DNK	2010	21.2	31.9833770778653
+丹麥	DNK	2011	23.8	40.2539385165631
+丹麥	DNK	2012	26.9	48.3304234527687
+丹麥	DNK	2013	27.0	45.9608542973922
+丹麥	DNK	2014	30.2	55.8777032065623
+丹麥	DNK	2015	32.5	65.4356254319281
+丹麥	DNK	2016	32.0	60.2201191957561
+丹麥	DNK	2017	35.0	70.2659725356199
+丹麥	DNK	2018	34.6	68.3574368599559
+丹麥	DNK	2019	37.2	78.1718390025749
+丹麥	DNK	2020	39.5	81.6167850181008
+丹麥	DNK	2021	39.5	78.958880484115
+瑞典	SWE	2010	44.7	55.3279007458869
+瑞典	SWE	2011	45.4	55.9888966457232
+瑞典	SWE	2012	48.3	59.0985284670481
+瑞典	SWE	2013	47.3	54.0739916169385
+瑞典	SWE	2014	48.6	55.8687061947248
+瑞典	SWE	2015	51.9	63.3042896269246
+瑞典	SWE	2016	50.9	57.205089417345
+瑞典	SWE	2017	51.8	57.8892541856925
+瑞典	SWE	2018	51.6	55.8097307221542
+瑞典	SWE	2019	52.9	58.7482708873836
+瑞典	SWE	2020	57.8	68.4807090146674
+瑞典	SWE	2021	57.9	67.3919370423404
+挪威	NOR	2010	56.0	95.7593160291513
+挪威	NOR	2011	56.0	96.5850132116451
+挪威	NOR	2012	56.9	97.9886633753886
+挪威	NOR	2013	56.6	97.6981696401933
+挪威	NOR	2014	55.8	97.673290131718
+挪威	NOR	2015	56.5	97.7069237474576
+挪威	NOR	2016	57.7	97.8179707733391
+挪威	NOR	2017	58.9	97.8492507358844
+挪威	NOR	2018	58.9	97.7968415399362
+挪威	NOR	2019	59.8	97.7822483803537
+挪威	NOR	2020	60.9	98.4304584554915
+挪威	NOR	2021	61.4	99.1038297387318
+芬蘭	FIN	2010	33.4	29.9911371693482
+芬蘭	FIN	2011	35.1	32.8917021537122
+芬蘭	FIN	2012	38.7	40.5621280765789
+芬蘭	FIN	2013	38.5	35.9680312109687
+芬蘭	FIN	2014	41.2	38.5804329309484
+芬蘭	FIN	2015	43.2	44.5011880639659
+芬蘭	FIN	2016	42.4	44.2314818854807
+芬蘭	FIN	2017	44.4	46.6140130029768
+芬蘭	FIN	2018	44.2	45.7410016651723
+芬蘭	FIN	2019	45.4	46.4434231609614
+芬蘭	FIN	2020	47.3	51.8681190177141
+芬蘭	FIN	2021	50.2	52.9302986606029

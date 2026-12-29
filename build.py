@@ -245,7 +245,7 @@ preview=chart.cartography(world,values,'fixed',world=True)[0].split('<rect')[0]
 P('world.svg').write_text('<svg xmlns="http://www.w3.org/2000/svg" viewBox="15 75 970 515">'+preview+'</svg>')
 logo=P('logo.svg').read_text().strip()
 urls=[]
-import reading, comparison_pack, fast_values
+import reading, comparison_pack, fast_values, text_atlas
 comparison_pack.publish()
 inline_values=fast_values.publish()
 reading.publish(D,groups,S,urls,inline_values)
@@ -400,7 +400,7 @@ for topic,label in groups.items():
 page('handoff.html','交給我的 AI',P('handoff.part').read_text().replace('@@TOPICS@@',topic_buttons).replace('@@LEVELS@@',levels).replace('@@MAPS@@',options))
 for extension in ['md','txt']:
  P('GeoTeachAI.'+extension).write_bytes(P('START.md').read_bytes())
-home=P('home.part').read_text().replace('@@OBSERVATIONS@@',inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+home=P('home.part').read_text().replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
@@ -442,10 +442,12 @@ msg.insert(1,'世界指標、各國、鄉鎮、測站、地形剖面 '+site+'cor
 msg.insert(1,'完整靜態表 '+site+'tables/index.html 主題數值 '+site+'tables/summary.json 跨年與跨區 '+site+'comparedata/index.html')
 msg.insert(1,'跨主題先讀合併表，再循主題連結讀卡號和原值 '+site+'read.html')
 msg.insert(1,'鄉鎮高齡變化、測站降水可直接讀 read.html 內文。分區 '+site+'quickdata/index.json')
+msg.insert(1,'按問題查數值、出處與製圖網址 '+site+'answers/index.txt')
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
 urls.extend(site+p.as_posix() for p in sorted(P('quickdata').glob('*.html')))
 urls.extend(plain_tables.publish())
+text_atlas.publish()
 urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
 print(len(urls),'pages',len(R),'routes')

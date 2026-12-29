@@ -1,0 +1,25 @@
+SARATOW｜逐月平均氣溫 · TN-RSM00034172
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-RSM00034172.html
+緯度 51.5667 經度 46.0331
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-RSM00034172.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-RSM00034172&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-7.66	29
+2	-7.49	29
+3	-1.54	29
+4	9.14	29
+5	16.73	29
+6	21.04	29
+7	23.18	28
+8	21.85	28
+9	15.35	28
+10	7.78	28
+11	-0.03	28
+12	-5.69	28

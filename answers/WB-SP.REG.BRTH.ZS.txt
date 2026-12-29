@@ -1,0 +1,110 @@
+人口與健康｜Completeness of birth registration (%) · WB-SP.REG.BRTH.ZS
+2010、2018、2022 · Completeness of birth registration (%) · 92 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.REG.BRTH.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.REG.BRTH.ZS.html
+Completeness of birth registration is the percentage of children under age 5 whose births were registered at the time of the survey. The numerator of completeness of birth registration includes children whose birth certificate was seen by the interviewer or whose mother or caretaker says the birth has been registered.
+Household surveys, UN Children's Fund (UNICEF), note: Household surveys such as Demographic and Health Surveys and Multiple Indicator Cluster Surveys. Largely compiled by UNICEF.
+Data on the prevalence of birth registration is collected mainly through censuses, civil registration systems (CRVS) and household surveys. Civil registration systems that are functioning effectively compile vital statistics that are used to compare the estimated total number of births in a country with the absolute number of registered births during a given period. However, the systematic recording of births in many countries remains a serious challenge. In the absence of reliable administrative data, household surveys have become a key source of data to monitor levels and trends in birth registration. In most low- and middle-income countries, such surveys represent the sole source of this information.
+
+
+
+Substantial differences can exist between CRVS coverage and birth registration levels as captured by household surveys. The differences are primarily because data from CRVS typically refer to the percentage of all births that have been registered (often within a specific timeframe) whereas household surveys often represent the percentage of children under age five whose births are registered. The latter (the level of registration among children under 5) is specified in the SDG indicator (16.9).
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.REG.BRTH.ZS&plot=2010
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.REG.BRTH.ZS&plot=2018
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2010	2018	2022
+阿爾巴尼亞	ALB	缺值	98.4	缺值
+安道爾	AND	缺值	缺值	100
+阿拉伯聯合大公國	ARE	缺值	100	缺值
+亞美尼亞	ARM	99.6	缺值	缺值
+澳洲	AUS	缺值	缺值	100
+奧地利	AUT	缺值	缺值	100
+蒲隆地	BDI	75.2	缺值	缺值
+比利時	BEL	100	缺值	100
+貝南	BEN	缺值	85.6	缺值
+布吉納法索	BFA	76.9	缺值	缺值
+孟加拉	BGD	缺值	25.2	缺值
+保加利亞	BGR	缺值	缺值	100
+巴林	BHR	缺值	100	缺值
+不丹	BTN	99.9	缺值	缺值
+中非共和國	CAF	61	缺值	缺值
+加拿大	CAN	缺值	缺值	100
+瑞士	CHE	缺值	缺值	100
+智利	CHL	99.8	缺值	缺值
+喀麥隆	CMR	缺值	61.9	缺值
+剛果	COD	27.8	40.1	缺值
+哥倫比亞	COL	96.5	缺值	缺值
+維德角	CPV	91.4	缺值	缺值
+賽普勒斯	CYP	100	缺值	100
+捷克	CZE	缺值	缺值	100
+厄瓜多	ECU	90	缺值	缺值
+西班牙	ESP	缺值	缺值	100
+愛沙尼亞	EST	缺值	缺值	100
+芬蘭	FIN	缺值	缺值	100
+法國	FRA	缺值	缺值	100
+英國	GBR	100	缺值	100
+迦納	GHA	缺值	70.6	缺值
+幾內亞	GIN	缺值	62	缺值
+甘比亞	GMB	52.5	57.9	缺值
+幾內亞比索	GNB	24.1	缺值	缺值
+希臘	GRC	100	缺值	100
+匈牙利	HUN	缺值	缺值	100
+印尼	IDN	缺值	71.9	缺值
+愛爾蘭	IRL	100	缺值	100
+伊朗	IRN	98.6	缺值	缺值
+伊拉克	IRQ	缺值	98.8	缺值
+冰島	ISL	100	缺值	100
+以色列	ISR	缺值	缺值	100
+義大利	ITA	缺值	缺值	100
+牙買加	JAM	98.1	缺值	缺值
+約旦	JOR	缺值	98	缺值
+日本	JPN	缺值	缺值	100
+吉爾吉斯	KGZ	缺值	98.9	缺值
+柬埔寨	KHM	62.1	缺值	缺值
+列支敦斯登	LIE	缺值	缺值	100
+賴索托	LSO	缺值	44.5	缺值
+盧森堡	LUX	100	缺值	100
+拉脫維亞	LVA	缺值	缺值	100
+摩洛哥	MAR	缺值	96.9	缺值
+摩納哥	MCO	缺值	缺值	100
+馬達加斯加	MDG	缺值	78.6	缺值
+馬利	MLI	80.8	86.7	缺值
+馬爾他	MLT	缺值	缺值	100
+緬甸	MMR	72.4	缺值	缺值
+蒙古	MNG	99	99.6	缺值
+奈及利亞	NGA	缺值	42.6	缺值
+荷蘭	NLD	缺值	缺值	100
+挪威	NOR	缺值	缺值	100
+紐西蘭	NZL	缺值	缺值	100
+阿曼	OMN	缺值	100	缺值
+巴基斯坦	PAK	缺值	42.2	缺值
+菲律賓	PHL	90.2	缺值	缺值
+巴布亞紐幾內亞	PNG	缺值	13.4	缺值
+巴拉圭	PRY	缺值	71	缺值
+巴勒斯坦自治區	PSE	99.3	缺值	缺值
+俄羅斯	RUS	100	缺值	100
+盧安達	RWA	63.2	缺值	缺值
+沙烏地阿拉伯	SAU	缺值	99.2	缺值
+蘇丹	SDN	59.3	缺值	缺值
+塞內加爾	SEN	缺值	76.8	缺值
+獅子山	SLE	78	缺值	缺值
+薩爾瓦多	SLV	缺值	91.2	缺值
+聖馬利諾	SMR	缺值	缺值	100
+塞爾維亞	SRB	98.9	缺值	缺值
+南蘇丹	SSD	35.4	缺值	缺值
+蘇利南	SUR	99	98.3	缺值
+斯洛伐克	SVK	100	100	缺值
+斯洛維尼亞	SVN	缺值	缺值	100
+瑞典	SWE	缺值	缺值	100
+史瓦帝尼	SWZ	49.5	缺值	缺值
+查德	TCD	15.7	缺值	缺值
+多哥	TGO	77.9	缺值	缺值
+東帝汶	TLS	55.2	缺值	缺值
+突尼西亞	TUN	缺值	99.9	缺值
+土耳其	TUR	缺值	98.4	缺值
+坦尚尼亞	TZA	16.3	缺值	缺值
+美國	USA	缺值	缺值	100
+尚比亞	ZMB	缺值	14	缺值

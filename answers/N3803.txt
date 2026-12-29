@@ -1,0 +1,9 @@
+肯亞、臺灣、法國、美國土壤樣點 · N3803
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/N3803.html
+來源 https://rest.isric.org/soilgrids/v2.0/properties/query?lon=36.3&lat=-0.6&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean
+來源 https://rest.isric.org/soilgrids/v2.0/properties/query?lon=120.5&lat=23.5&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean
+來源 https://rest.isric.org/soilgrids/v2.0/properties/query?lon=2.5&lat=48.5&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean
+來源 https://rest.isric.org/soilgrids/v2.0/properties/query?lon=-93&lat=42&property=clay&property=sand&property=phh2o&property=soc&depth=0-5cm&depth=5-15cm&depth=15-30cm&value=mean
+來源 https://isric.org/explore/soilgrids
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

@@ -1,0 +1,26 @@
+DECIMOMANNU｜逐月平均氣溫（1961–1990） · TB-ITM00016546
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-ITM00016546.html
+緯度 39.354 經度 8.972
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-ITM00016546.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-ITM00016546&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-ITM00016546&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	8.92	9.27	0.35	28	28
+2	9.48	9.42	-0.06	28	28
+3	10.72	11.59	0.87	27	29
+4	13.11	14.24	1.13	27	29
+5	17.0	18.24	1.24	27	28
+6	21.28	22.85	1.57	27	28
+7	24.61	25.84	1.23	27	29
+8	24.64	26.23	1.59	27	29
+9	21.88	22.34	0.46	27	29
+10	17.74	18.66	0.92	28	28
+11	13.13	13.71	0.58	28	30
+12	9.97	10.41	0.44	29	28

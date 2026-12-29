@@ -1,0 +1,36 @@
+第 2/2 頁，本頁 11 筆。本頁代碼 USA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.UNER.LO.FE.ZS.txt
+教育｜Adolescents out of school, female (% of female lower secondary school age) · WB-SE.SEC.UNER.LO.FE.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female adolescents in lower secondary school age · 180 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.SEC.UNER.LO.FE.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.SEC.UNER.LO.FE.ZS.html
+Adolescents out of school are the percentage of lower secondary school age adolescents who are not enrolled in school.
+Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11
+The administrative data used in the calculation of the rate of out-of-school children are based on enrolment at a specific date which can bias the results by either counting enrolled children who never attend school or by omitting those who enroll after the reference date for reporting enrolment data. Furthermore, children who drop out of school after the reference date are not counted as out of school. Discrepancies between enrolment and population data from different sources can also result in over- or underestimates of the rate. Lastly, the international comparability of this indicator can be affected by the use of different concepts of enrolment and out-of-school children across countries.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.UNER.LO.FE.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+美國	USA	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	0.375470012426376	缺值	0.825909972190857	缺值
+烏茲別克	UZB	缺值	缺值	4.71403980255127	6.134255369	4.224386736	2.237342384	3.950520427	3.254629909	3.176324283	3.056569074	3.059311162	2.557577168
+委內瑞拉	VEN	23.1523399353027	11.9124898910522	8.47299003601074	8.83119010925293	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+英屬維京群島	VGB	9.42623043060303	缺值	缺值	缺值	缺值	缺值	缺值	31.8932704925537	22.9899501800537	24.6031703948975	16.9811305999756	缺值
+越南	VNM	缺值	缺值	缺值	9.613825797	5.511480717	6.172148415	6.430004461	7.792158795	5.758592485	4.898485106	缺值	缺值
+萬那杜	VUT	18.8093395233154	缺值	缺值	缺值	缺值	缺值	11.8942699432373	4.96229982376099	缺值	7.72878844	6.053699879	4.183006536
+薩摩亞	WSM	4.22269010543823	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	4.613149292
+葉門	YEM	缺值	缺值	56.4497184753418	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	22.9873504638672	13.6939697265625	缺值	缺值	9.49755001068115	6.90257978439331	8.02853012084961	11.7544002532959	4.32508993148804	8.73567008972168	10.2608404159546	缺值
+尚比亞	ZMB	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	11.0988798141479	缺值
+辛巴威	ZWE	23.6361293792725	缺值	缺值	20.04372328	25.12529071	23.9989268	24.08977421	11.67750387	16.66683683	12.86671837	11.66747646	13.74740475

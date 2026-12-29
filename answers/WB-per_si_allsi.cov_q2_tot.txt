@@ -1,0 +1,88 @@
+勞動與社會保障｜Coverage of social insurance programs in 2nd quintile (% of population) · WB-per_si_allsi.cov_q2_tot
+2010、2015、2018、2019 · % of Total · 72 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/per_si_allsi.cov_q2_tot
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-per_si_allsi.cov_q2_tot.html
+Coverage of social insurance programs shows the percentage of population participating in programs that provide old age contributory pensions (including survivors and disability) and social security and health insurance benefits (including occupational injury benefits, paid sick leave, maternity and other social insurance). Estimates include both direct and indirect beneficiaries.
+ASPIRE: The Atlas of Social Protection - Indicators of Resilience and Equity, World Bank (WB), uri: datatopics.worldbank.org/aspire/, note: Data are based on national representative household surveys.
+When interpreting ASPIRE performance indicators based on household surveys, it is important to note that the extent to which information on specific transfers and programs is captured in the household surveys can vary a lot across countries. Moreover, household surveys do not capture the universe of social protection programs in the country, in best practice cases just the largest programs.  As a consequence, ASPIRE indicators are not fully comparable across program categories and countries; however, they provide approximate measures of social protection systems performance.  In addition, there may be cases where ASPIRE performance indicators differ from official WB country reports as ASPIRE indicators are based on a first level analysis of original survey data  and unified methodology that does not necessarily reflect country-specific knowledge and in depth country analysis relying on administrative program level data and/or imputations.
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-per_si_allsi.cov_q2_tot&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-per_si_allsi.cov_q2_tot&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-per_si_allsi.cov_q2_tot&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-per_si_allsi.cov_q2_tot&plot=2019
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2010	2015	2018	2019
+安哥拉	AGO	缺值	缺值	2.12269821618788	缺值
+阿爾巴尼亞	ALB	缺值	3.63414679518068	48.7114602821375	缺值
+阿根廷	ARG	26.6161907727735	缺值	28.7512045843166	32.1345746868627
+亞美尼亞	ARM	53.5892408620297	54.9522584123536	53.4879720506309	50.7807275745975
+亞塞拜然	AZE	缺值	53.5741430417393	缺值	缺值
+蒲隆地	BDI	缺值	缺值	缺值	0.559325046516036
+貝南	BEN	缺值	缺值	0.844243951512921	缺值
+布吉納法索	BFA	缺值	缺值	0.487168231867144	缺值
+孟加拉	BGD	0.569457176435516	缺值	缺值	缺值
+波士尼亞與赫塞哥維納	BIH	缺值	42.8573727726652	缺值	缺值
+白俄羅斯	BLR	43.6988124601116	52.6411944748769	50.2807985065953	45.5227356264031
+玻利維亞	BOL	缺值	2.48847301643741	2.44417165348839	2.62261602675854
+巴西	BRA	缺值	26.3346502196779	26.2155258685942	25.4290305033218
+波札那	BWA	缺值	1.14152934797888	缺值	缺值
+智利	CHL	缺值	45.6719875240592	缺值	缺值
+象牙海岸	CIV	缺值	6.43579099025588	0.67611156744513	缺值
+哥倫比亞	COL	2.06947108134739	2.83262185154764	2.79713577122596	2.79718380788277
+哥斯大黎加	CRI	10.9519241701557	12.3595855664814	14.3627839739793	13.4826641413891
+多明尼加共和國	DOM	4.10868019742406	4.85108382189035	3.29788182212683	4.09256086673262
+厄瓜多	ECU	3.84325630351066	7.36430166703485	6.99934705024035	8.12120000599127
+衣索比亞	ETH	缺值	0.869569727834499	0.319882017643784	缺值
+幾內亞	GIN	缺值	缺值	1.88632138049616	缺值
+甘比亞	GMB	1.46607377964868	1.524990690085	缺值	缺值
+幾內亞比索	GNB	缺值	缺值	3.47229435559262	缺值
+宏都拉斯	HND	1.03678466602467	0.500495348867131	1.25609673062184	0.910722103713916
+克羅埃西亞	HRV	62.2717422322502	缺值	缺值	缺值
+印尼	IDN	缺值	3.13064598599572	4.84355059365772	5.40965213978951
+牙買加	JAM	3.38691159586682	缺值	缺值	缺值
+約旦	JOR	25.9473115027536	缺值	缺值	缺值
+哈薩克	KAZ	28.5803694084482	26.6533594906044	28.8629498371217	29.8852079052203
+肯亞	KEN	缺值	0.746601365106552	缺值	缺值
+吉爾吉斯	KGZ	缺值	41.4959614665028	47.8258842868254	48.4844641219146
+吉里巴斯	KIR	缺值	缺值	缺值	37.6713212202405
+寮國	LAO	缺值	缺值	0.741257887793925	缺值
+斯里蘭卡	LKA	缺值	缺值	缺值	4.52444230211031
+摩爾多瓦	MDA	45.5387790960674	缺值	53.5419616147647	缺值
+馬爾地夫	MDV	缺值	缺值	缺值	5.61622181131591
+墨西哥	MEX	6.60501072275625	缺值	9.49485305503878	缺值
+馬紹爾群島	MHL	缺值	缺值	缺值	57.3019554571002
+馬利	MLI	缺值	缺值	1.21410119719632	缺值
+蒙古	MNG	43.9520064916705	缺值	35.0517505431977	缺值
+莫三比克	MOZ	缺值	缺值	缺值	2.1628268853252
+馬拉威	MWI	0	缺值	缺值	0.495727322969131
+納米比亞	NAM	缺值	3.70029799069809	缺值	缺值
+尼日	NER	缺值	缺值	0.0995617918988291	缺值
+奈及利亞	NGA	缺值	2.27680128633467	2.0738901537123	缺值
+尼泊爾	NPL	2.73073745560879	缺值	缺值	缺值
+巴基斯坦	PAK	缺值	2.63080232458009	3.92481268826122	缺值
+巴拿馬	PAN	12.5485517636962	12.3097893627935	14.0045121736432	15.6490925876378
+秘魯	PER	5.31104767470319	3.95028249014341	4.11479944143244	4.38828033108405
+菲律賓	PHL	缺值	4.86004801777846	9.3445006221735	缺值
+波蘭	POL	45.7458776638488	43.0479229136467	缺值	44.4576329658819
+巴拉圭	PRY	1.29763740553969	0.792243441788149	2.97261014727863	0.911163520328564
+羅馬尼亞	ROU	缺值	缺值	缺值	43.759573333738
+俄羅斯	RUS	缺值	58.6068742373354	缺值	缺值
+盧安達	RWA	0.239803249357154	缺值	缺值	缺值
+塞內加爾	SEN	缺值	缺值	3.34759767767584	缺值
+獅子山	SLE	缺值	缺值	0.165531045931419	缺值
+薩爾瓦多	SLV	2.57446993459433	1.80704642739546	2.22789609928063	2.82805092356393
+塞爾維亞	SRB	62.8437214284503	57.5910190007766	59.9509408070551	58.3986987143806
+查德	TCD	缺值	缺值	0.703026295547364	缺值
+多哥	TGO	缺值	缺值	0.394263050060692	缺值
+泰國	THA	缺值	缺值	缺值	1.23773866079803
+土耳其	TUR	28.4855813350725	35.1477443503748	34.0038227476158	32.3550381217289
+烏克蘭	UKR	缺值	50.7753249341616	52.381022577201	57.6618705990001
+烏拉圭	URY	34.2851500555321	33.7295502313108	32.8492335601942	33.3039021234547
+烏茲別克	UZB	缺值	缺值	17.7385520391385	缺值
+越南	VNM	5.59155317933305	缺值	1.74146350271759	缺值
+萬那杜	VUT	缺值	缺值	缺值	13.2448949161458
+南非	ZAF	1.47199514450735	缺值	3.14517209168239	1.20491954851226
+尚比亞	ZMB	0.289908296768674	0.354823113156546	缺值	缺值
+辛巴威	ZWE	缺值	缺值	缺值	5.74792289733887

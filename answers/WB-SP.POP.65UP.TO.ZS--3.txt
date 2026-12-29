@@ -1,0 +1,32 @@
+第 3/3 頁，本頁 5 筆。本頁代碼 XKX 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.TO.ZS.txt
+高齡人口比例 人口與健康｜Population ages 65 and above (% of total population) · WB-SP.POP.65UP.TO.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Percentage · 217 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.65UP.TO.ZS.html
+Population ages 65 and above as a percentage of the total population. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.
+World Population Prospects, United Nations (UN), publisher: UN Population Division
+Because the five-year age group is the cohort unit and five-year period data are used in the United Nations Population Division's World Population Prospects, interpolations to obtain annual data or single age structure may not reflect actual events or age composition. For more information, see the original source.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+科索沃	XKX	4.14415920639987	4.55983085019112	5.9275697402347	6.66426706123586	6.79122344328488	7.53752065744061	8.23044778618587	8.53982411816925	8.72145240111293	8.89014327465316	9.23920193067768	9.64385638963536	10.0741041910268	10.5099678936758
+葉門	YEM	2.83822314904278	2.75982317385041	2.75108354427038	2.76473080289082	2.7517393689491	2.69658134072569	2.59535360556385	2.57211420533341	2.54660433406646	2.5188817823842	2.50407638745023	2.50752339397838	2.52303760097367	2.54534547337627
+南非	ZAF	3.95299152247503	4.18975498486475	4.74652112268227	5.09560889862014	5.24736994467623	5.36961143105032	5.77660923535215	5.94522019077183	6.10948899119405	6.23462554910074	6.3616265627803	6.51509367622564	6.69054794339382	6.88503097027824
+尚比亞	ZMB	2.88028682655103	2.66007615615877	2.36227994611301	2.06377024852078	1.83336276280121	1.73777036449312	1.76725056665151	1.78700911823288	1.80827618085464	1.82696220580829	1.85608917171283	1.89885236729554	1.9467528327704	2.00005028777659
+辛巴威	ZWE	3.07197250071432	3.46773506110497	3.43720240109888	3.22261951771834	3.10210029949731	3.22149163973947	3.46510135520736	3.53424144890757	3.58167381700461	3.59797394603224	3.6082270050035	3.61832175940481	3.60165374437779	3.56147602516578

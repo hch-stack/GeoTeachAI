@@ -1,0 +1,64 @@
+南亞｜人均 GDP 與人口成長 · RG10
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG10.html
+來源 https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人均 GDP：NY.GDP.PCAP.CD。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C14 重疊，勿重計。人口年成長率：可為負值。排除區域合計和缺值。
+印度、巴基斯坦、孟加拉｜2010–2024，共同有值 15 年 · 當年美元、% · 45 筆
+The World Bank: World Development Indicators: NY.GDP.PCAP.CD GDP per capita (current US$) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 孟加拉｜人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=BGD&metric=NY.GDP.PCAP.CD
+Python 孟加拉｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=BGD&metric=SP.POP.GROW
+Python 孟加拉｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=scatter&country=BGD
+Python 印度｜人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=IND&metric=NY.GDP.PCAP.CD
+Python 印度｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=IND&metric=SP.POP.GROW
+Python 印度｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=scatter&country=IND
+Python 巴基斯坦｜人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=PAK&metric=NY.GDP.PCAP.CD
+Python 巴基斯坦｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=line&country=PAK&metric=SP.POP.GROW
+Python 巴基斯坦｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG10&year=2010-2024&chart=scatter&country=PAK
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	人均 GDP（當年美元）	人口年成長率（%）
+印度	IND	2010	1347.51939071367	1.45460361883041
+印度	IND	2011	1445.46127486037	1.41682761544376
+印度	IND	2012	1429.32199520032	1.37405616603306
+印度	IND	2013	1432.84397512195	1.33270430507476
+印度	IND	2014	1553.88396075118	1.26129027125347
+印度	IND	2015	1583.99815907985	1.19285563384335
+印度	IND	2016	1707.50892912243	1.19162966402099
+印度	IND	2017	1950.10468280866	1.1623961434697
+印度	IND	2018	1966.25455171679	1.09729906702925
+印度	IND	2019	2041.42863698585	1.04001395098104
+印度	IND	2020	1907.04251637669	0.973438646910149
+印度	IND	2021	2239.61384367482	0.822648220128724
+印度	IND	2022	2285.16465192042	0.790200540609834
+印度	IND	2023	2441.95535031146	0.883289539766135
+印度	IND	2024	2591.27580724352	0.890706546985984
+巴基斯坦	PAK	2010	987.304571124485	2.47081701538021
+巴基斯坦	PAK	2011	1131.73513834324	2.23690940334662
+巴基斯坦	PAK	2012	1204.36475491585	1.90619981284679
+巴基斯坦	PAK	2013	1225.4340119198	1.62722414834854
+巴基斯坦	PAK	2014	1266.61340849959	1.50032405388564
+巴基斯坦	PAK	2015	1380.47020838317	1.40250113589189
+巴基斯坦	PAK	2016	1424.69161195897	1.30216393815952
+巴基斯坦	PAK	2017	1519.23459514248	1.41409990353131
+巴基斯坦	PAK	2018	1569.33814626355	1.62371483290292
+巴基斯坦	PAK	2019	1390.41690981745	1.69187124669657
+巴基斯坦	PAK	2020	1278.39735206896	1.80375141301202
+巴基斯坦	PAK	2021	1456.7316356035	1.8867779716011
+巴基斯坦	PAK	2022	1540.89066683913	1.74799739792983
+巴基斯坦	PAK	2023	1361.53533381657	1.54880458608849
+巴基斯坦	PAK	2024	1483.37079105098	1.50959876314033
+孟加拉	BGD	2010	757.385280361508	0.876530534249878
+孟加拉	BGD	2011	837.336944695647	0.908525895582217
+孟加拉	BGD	2012	859.680536375497	0.958355912717609
+孟加拉	BGD	2013	958.262989798283	0.938408350120779
+孟加拉	BGD	2014	1094.46199702838	0.911167733810249
+孟加拉	BGD	2015	1224.38647668165	0.89381937776758
+孟加拉	BGD	2016	1649.28380858601	0.892432416039535
+孟加拉	BGD	2017	1811.08221668646	0.850917315689336
+孟加拉	BGD	2018	1965.24372731467	0.820955197842845
+孟加拉	BGD	2019	2129.79896954606	0.84641125179804
+孟加拉	BGD	2020	2248.85078828233	0.836310836229073
+孟加拉	BGD	2021	2482.84917843357	0.814977993693211
+孟加拉	BGD	2022	2716.48592780431	1.02423384746683
+孟加拉	BGD	2023	2551.01773827307	1.22171475464107
+孟加拉	BGD	2024	2593.41611680774	1.21462115417186

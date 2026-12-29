@@ -1,0 +1,34 @@
+第 2/2 頁，本頁 8 筆。本頁代碼 VNM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FI.RES.TOTL.DT.ZS.txt
+經濟與債務｜Total reserves (% of total external debt) · WB-FI.RES.TOTL.DT.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 112 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/FI.RES.TOTL.DT.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-FI.RES.TOTL.DT.ZS.html
+Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This indicator is expressed as a percentage of total external debt which are all liabilities that require payment(s) of interest and/or principal by the debtor at some point(s) in the future and that are owed to non-residents by residents of an economy.
+International Debt Statistics, World Bank (WB)
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FI.RES.TOTL.DT.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+越南	VNM	缺值	5.194307138939888	26.60590090196469	48.6758314018645	27.690252299656542	34.525265458471154	49.23783074645075	63.948906871124564	73.2423459967853	78.20478850929149	59.02228541503277	65.02695721415944	62.51111089529535	64.94330623101658
+萬那杜	VUT	98.62392640205323	98.66020316133152	34.6708644400319	66.96487275694597	90.83957772279831	104.81866456972433	107.39349119410085	120.44246850135134	139.4802606095773	139.43547076891304	137.7839503087383	136.77884074042635	118.1717594668055	128.14298638480628
+薩摩亞	WSM	75.20731342864183	34.56011141254773	45.74039213368516	45.68764094615546	53.22692081450364	24.071162047211192	36.405451558167165	40.7593206054742	58.05282626016716	58.28381987469293	68.20852450362155	103.3650318977045	128.28158510788836	150.4147666493113
+科索沃	XKX	缺值	缺值	79.58000006626	415.19396616158934	47.81490468643155	36.641888793537206	37.89261565997957	39.95244295096608	35.467496060642404	37.209238473671554	34.08788134685955	29.367341969417502	29.999954525407784	26.971408229313244
+葉門	YEM	6.9474942375305435	10.212903101639688	56.55556808820737	112.11285306704906	91.30436742828847	19.775784790939806	42.299857626225524	23.45744247952089	13.552686673215844	22.164337653724598	16.983792144511476	缺值	缺值	缺值
+南非	ZAF	缺值	17.602164005266367	28.881017659874058	45.735554803769695	37.99480381674672	35.908677609609505	28.6523266834528	28.856768396866595	31.349259822546188	33.98249948964025	35.251624315356906	37.66281832057442	37.27653481436934	36.84329349759977
+尚比亞	ZMB	2.914103785683706	3.2007530126625374	4.212042416029985	10.424330512905192	48.45862865396299	24.10593031547841	6.371650900758954	4.924911988828021	4.071534984267353	10.198086485528666	10.422193171519014	10.910895482870819	14.587518726473094	缺值
+辛巴威	ZWE	8.89520826194622	17.446906596415275	8.100451491983918	2.066003677497723	10.3452434458214	4.349941819869742	0.6697014907826305	1.2070710390462247	0.2566158461756563	5.9378321606572015	4.241262667591824	0.7939469402141984	3.177457841769139	缺值

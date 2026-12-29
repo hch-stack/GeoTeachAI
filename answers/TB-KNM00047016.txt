@@ -1,0 +1,26 @@
+HYESAN｜逐月平均氣溫（1961–1990） · TB-KNM00047016
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-KNM00047016.html
+緯度 41.4 經度 128.167
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-KNM00047016.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-KNM00047016&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-KNM00047016&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	-16.59	-15.6	0.99	30	30
+2	-12.22	-11.15	1.07	30	28
+3	-3.2	-2.46	0.74	30	30
+4	6.31	6.34	0.03	30	30
+5	12.96	13.17	0.21	30	30
+6	17.51	18.08	0.57	30	30
+7	21.09	21.4	0.31	30	30
+8	20.46	20.84	0.38	30	30
+9	13.46	14.23	0.77	29	30
+10	5.93	6.46	0.53	29	30
+11	-3.63	-3.79	-0.16	30	30
+12	-13.73	-13.2	0.53	30	30

@@ -1,0 +1,106 @@
+公共部門｜CPIA transparency, accountability, and corruption in the public sector rating (1=low to 6=high) · WB-IQ.CPA.TRAN.XQ
+2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Score [SCORE] · 91 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/IQ.CPA.TRAN.XQ
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-IQ.CPA.TRAN.XQ.html
+The Country Policy and Institutional Assessment (CPIA) measures the extent to which a country’s policy and institutional framework supports sustainable growth and poverty reduction, and consequently the effective use of development assistance. The outcome of the exercise yields both an overall score and scores for sixteen criteria that compose the CPIA. These criteria include: A. Economic Management (1. Monetary and Exchange Rate Policies; 2. Fiscal Policy; 3. Debt Policy and Management), B. Structural Policies (4. Trade; 5. Financial Sector; 6. Business Regulatory Environment), C. Policies for Social Inclusion/Equity (7. Gender equality; 8. Equity of public resource use; 9. Building human resources; 10. Social protection and labor; 11. Policies and institutions for environmental sustainability), D. Public Sector Management and Institutions (12. Property rights and rule-based governance; 13. Quality of budgetary and financial management; 14. Efficiency of revenue mobilization; 15. Quality of public administration; 16. Transparency, accountability, and corruption in the public sector).
+
+The Transparency, Accountability, and Corruption in the Public Sector criterion assesses the extent to which the executive, legislators, and other high-level officials can be held accountable for their use of funds, administrative decisions, and results obtained. Accountability is generally enhanced by transparency in decision-making, access to relevant and timely information, public and media scrutiny, and by institutional checks (e.g., inspector general, ombudsman, or independent audit) on the authority of the chief executive. The criterion covers four dimensions: (a) the accountability of the executive and other top officials to effective oversight institutions; (b) access of civil society to timely and reliable information on public affairs and public policies, including fiscal information (on public expenditures, revenues, and large contract awards); (c) state capture by narrow vested interests; and (d) integrity in the management of public resources, including aid and natural resource revenues.
+CPIA database, World Bank Group (WBG), uri: https://datacatalog.worldbank.org/int/search/dataset/0038988
+The scores depend on the level of performance each year assessed against the criteria, rather than on changes in performance compared to the previous year. The ratings depend on actual policies and performance, rather than on promises or intentions. In some cases, measures such as the passage of specific legislation can represent an important action that deserves consideration. However, the way such actions should be factored into the ratings is carefully assessed, because in the end, it is the implementation of legislation that determines the extent of its impact.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+阿富汗	AFG	缺值	2	2	2	2	2	缺值	1	1	1.5	1.5
+安哥拉	AGO	2.5	2.5	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+阿爾巴尼亞	ALB	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+亞美尼亞	ARM	2.5	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+亞塞拜然	AZE	2.5	2.5	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+蒲隆地	BDI	3	2	2	1.5	1.5	1.5	1.5	2	1.5	1.5	1.5
+貝南	BEN	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+布吉納法索	BFA	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3	3	3
+孟加拉	BGD	2.5	3	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+波士尼亞與赫塞哥維納	BIH	3	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+貝里斯	BLZ	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	3	3
+玻利維亞	BOL	3	3.5	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+不丹	BTN	4	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5
+中非共和國	CAF	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+象牙海岸	CIV	2	2	3	3	3.5	3.5	3.5	3.5	4	4	4
+喀麥隆	CMR	2.5	2.5	2.5	2.5	2.5	3	3	3	3	3	3
+剛果	COD	2	2	2	2	2	2	2	2	2.5	2.5	2.5
+剛果	COG	2.5	2.5	2	2	2	2	2	2.5	2.5	2.5	2.5
+葛摩	COM	2.5	2.5	2.5	2.5	2.5	2.5	2	2	2	2	2
+維德角	CPV	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5
+吉布地	DJI	2.5	2.5	2.5	2.5	2.5	3	3	3	3	3	3
+多米尼克	DMA	4	4	4	4	4	4	4	4	4	4	4
+厄利垂亞	ERI	2.5	2	2	2.5	2.5	2.5	2.5	2.5	1	1	1
+衣索比亞	ETH	2.5	2.5	3	3	3	3	3	3	3	3	3
+斐濟	FJI	缺值	缺值	缺值	缺值	缺值	3.5	3.5	3.5	3.5	3.5	3.5
+密克羅尼西亞	FSM	缺值	缺值	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+喬治亞	GEO	3.5	3.5	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+迦納	GHA	3.5	4	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	4
+幾內亞	GIN	2.5	2	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+甘比亞	GMB	2	2	2	2.5	2.5	2.5	2.5	3	3	3	3
+幾內亞比索	GNB	2.5	2.5	2	1.5	1.5	1.5	1.5	1.5	1.5	1.5	1.5
+格瑞那達	GRD	4	4	4	4	4	4	4	4	4	4	4
+蓋亞那	GUY	3	2.5	3	3	3	3	3	3	3	3	3
+宏都拉斯	HND	3	3	3	3	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+海地	HTI	2	2.5	2.5	2.5	2.5	2	1.5	1.5	1.5	1.5	1.5
+印尼	IDN	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+印度	IND	3.5	3.5	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+肯亞	KEN	3	3	3	3	3	3	3.5	3.5	3.5	3.5	3.5
+吉爾吉斯	KGZ	2.5	2.5	3	3	3	3	3	2.5	2.5	2.5	2.5
+柬埔寨	KHM	2.5	2	2	1.5	1.5	1.5	2	2	2	2	2
+吉里巴斯	KIR	3.5	3	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+寮國	LAO	2	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+賴比瑞亞	LBR	缺值	3	3	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+聖露西亞	LCA	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5	4.5
+斯里蘭卡	LKA	3.5	3	3	缺值	3	缺值	缺值	3	3	3	3
+賴索托	LSO	3.5	3.5	3	3	3	3	3	3	3	3	3
+摩爾多瓦	MDA	3	3	2.5	2.5	2.5	缺值	缺值	缺值	缺值	缺值	缺值
+馬達加斯加	MDG	3.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+馬爾地夫	MDV	3	3	3	2.5	3	3	3	3	3	3	3
+馬紹爾群島	MHL	缺值	缺值	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+馬利	MLI	3.5	3.5	3	3	3	2.5	2.5	2.5	2	2	2
+緬甸	MMR	缺值	缺值	3	2.5	2.5	2.5	1.5	1.5	1.5	1.5	1.5
+蒙古	MNG	2.5	3	3.5	3	3	缺值	缺值	缺值	缺值	缺值	缺值
+莫三比克	MOZ	3	3	2.5	2.5	2.5	2	2	2	2	2	2
+茅利塔尼亞	MRT	2.5	2.5	3	3	3	3	3	3	3	3	3
+馬拉威	MWI	3	3	2.5	2.5	2.5	3	3	3	3	3	3
+尼日	NER	3	3	3	3	3	3	3	3	3	2.5	2.5
+奈及利亞	NGA	3	3	3	3	3	3	3	3	3	3	3
+尼加拉瓜	NIC	3.5	2.5	3	2.5	2.5	2.5	2.5	2	1.5	1.5	1.5
+尼泊爾	NPL	2.5	2.5	3	3	3	3	3	3	3	3	2.5
+巴基斯坦	PAK	2.5	2.5	3	3	3	3	3	3	3	3	3
+巴布亞紐幾內亞	PNG	3	3	3	3	2.5	2.5	2.5	2.5	2.5	2	2
+盧安達	RWA	3	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+蘇丹	SDN	2	1.5	1.5	1.5	1.5	1.5	1.5	1.5	1.5	1	1
+塞內加爾	SEN	3	3	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+索羅門群島	SLB	3	3	3	3	3	3	3	3	3	3	3
+獅子山	SLE	2.5	3	3	3	3	3	3	3	3	3	3
+索馬利亞	SOM	缺值	缺值	缺值	缺值	2	2	1.5	1.5	1.5	1.5	1.5
+塞爾維亞	SRB	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南蘇丹	SSD	缺值	缺值	1.5	1.5	1.5	1.5	1.5	1.5	1	1	1
+聖多美普林西比	STP	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3
+蘇利南	SUR	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	2.5	2.5
+史瓦帝尼	SWZ	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	1.5	1.5
+敘利亞	SYR	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	2
+查德	TCD	2	2	2.5	2.5	2.5	2.5	2	2	2	2	2
+多哥	TGO	2	2.5	2.5	3	3	3	3	3	3	3	2.5
+塔吉克	TJK	2	2	2.5	2	2	2	2	2	2.5	2.5	2.5
+東帝汶	TLS	缺值	3	2.5	2.5	3	3	3	3	3	3	3
+東加	TON	2	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5	3.5
+吐瓦魯	TUV	缺值	缺值	3.5	3.5	3.5	3.5	4	4	4	4	4
+坦尚尼亞	TZA	3.5	2.5	3	2.5	3	3	3	3	3	3	3
+烏干達	UGA	3	2.5	2	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+烏茲別克	UZB	1.5	1.5	2	2.5	2.5	2.5	3	3	3	3	3
+聖文森及格瑞那丁	VCT	4	4	4	4	4	4	4	4	4	4	4
+越南	VNM	3	3	3	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+萬那杜	VUT	3	3	3	3	3	3	3.5	3.5	3.5	3	3
+薩摩亞	WSM	4	4	4	4	4	4	4	4	4	4	4
+科索沃	XKX	缺值	3	3	3	3	3	3.5	3.5	3.5	3.5	3.5
+葉門	YEM	3	2.5	1.5	1.5	1.5	1.5	1.5	1.5	1.5	1.5	1
+尚比亞	ZMB	3	2.5	3	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5
+辛巴威	ZWE	1.5	1.5	2	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.5

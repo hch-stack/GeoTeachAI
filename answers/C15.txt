@@ -1,0 +1,13 @@
+大洋洲｜農林漁業附加價值占 GDP · C15
+本站 https://hch-stack.github.io/GeoTeachAI/data/C15.html
+來源 https://data.worldbank.org/indicator/NV.AGR.TOTL.ZS
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+只比較所列三地，不代表整個區域。NV.AGR.TOTL.ZS。排除無代碼、彙總及缺值，各表比較須取交集。
+2022 年｜澳洲、紐西蘭、斐濟 · % · 3 筆
+The World Bank: World Development Indicators: NV.AGR.TOTL.ZS Agriculture, forestry, and fishing, value added (% of GDP) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB)。GeoTeachAI 節錄、欄名中文化。
+Python 大洋洲｜農林漁業附加價值占 GDP · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C15&year=2022&chart=bar
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	代碼	年份	數值	單位
+澳洲	AUS	2022	2.65480799539006	%
+紐西蘭	NZL	2022	4.57625698536786	%
+斐濟	FJI	2022	14.1933493908723	%

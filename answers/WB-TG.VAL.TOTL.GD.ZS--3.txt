@@ -1,0 +1,31 @@
+第 3/3 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-TG.VAL.TOTL.GD.ZS.txt
+企業與貿易｜Merchandise trade (% of GDP) · WB-TG.VAL.TOTL.GD.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 205 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/TG.VAL.TOTL.GD.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-TG.VAL.TOTL.GD.ZS.html
+General merchandise trade includes goods whose economic ownership is changed between a resident and a non-resident and that are not included in the following specific categories: goods under merchanting, non-monetary gold, and parts of travel, construction, and government goods and services n.i.e. It is the total of merchandise exports plus merchandise imports. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.
+World Trade Organization (WTO);
+World Bank GDP estimates, World Bank (WB);
+World Development Indicators, World Bank (WB)
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TG.VAL.TOTL.GD.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+南非	ZAF	33.27934863044152	34.00511394133321	39.3258093593174	39.44026639841463	45.088239497318455	53.54708898022547	49.57542390891604	48.85949173136688	48.207851219527804	54.22814724555739	60.27165307478592	60.3833326064104	55.73748791958025	54.42821892989534
+尚比亞	ZMB	76.907128060918	45.70547888344504	49.43576419144111	52.425204801837836	61.78462533923741	68.42902285405795	70.31144133088306	60.97302571469668	72.83146545623408	81.43401735841557	70.7967159421938	74.53779260778113	89.09550198945188	84.66631009626764
+辛巴威	ZWE	40.65632001016456	67.1539002108222	56.594330108691594	72.86936135110493	70.85140378908925	46.56728374200493	30.601903832072246	27.23569460341685	31.388609529446672	32.97095675356646	37.3893592681049	45.82710811305204	40.7588821207717	40.64291768203373

@@ -1,0 +1,50 @@
+第 2/2 頁，本頁 30 筆。本頁代碼 SYC 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_VA_EST.txt
+制度｜Voice and Accountability - Governance estimate (approx. -2.5 to +2.5) · WB-GOV_WGI_VA_EST
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Number · 207 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/GOV_WGI_VA_EST
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-GOV_WGI_VA_EST.html
+Voice and Accountability (VA) captures perceptions of the extent to which citizens can participate in selecting their government including electoral integrity, and of accountability mechanisms for citizens—reflected in the ability to access information, governmental oversight bodies, and a robust traditional/digital media landscape.
+
+Governance estimate from the aggregation model, in units of a standard normal distribution, i.e. ranging from approximately -2.5 to 2.5. Larger values correspond to better governance.
+
+The (country-series-time) metadata include the (a) number of sources, and (b) standard error. The number of sources indicates the number of underlying data sources on which the governance estimate is based. The standard error indicates the precision of the governance estimate. Larger values indicate less precise estimates. A 90% confidence interval for the governance estimate is given by the estimate +/- 1.64 times the standard error.
+The Worldwide Governance Indicators: Revised Methodology for Measuring Governance Using Perception Data., World Bank Group (WBG), uri: https://www.worldbank.org/en/publication/worldwide-governance-indicators, note: Detailed documentation of the WGI, interactive tools for exploring the data, and full access to the underlying source data available at www.govindicators.org. Worldwide Governance Indicators, 2025 Revision, World Bank (www.govindicators.org), Accessed on 12/15/2025. And: World Bank (2025). “The Worldwide Governance Indicators: Revised Methodology for Measuring Governance Using Perception Data.” Washington, DC: World Bank Group. The 2025 revision builds upon the original WGI methodology which was introduced in 1999 and summarized by the following paper: Kaufmann, Daniel & Aart C. Kraay. (2024). “The Worldwide Governance Indicators: Methodology and 2024 Update.” Policy Research Working Paper. Washington, DC: World Bank Group., date accessed: 2026-06-03, date published: 2025
+The WGI are perception-based measures which draw on 35 distinct underlying data sources, namely expert assessments and household/firm surveys. Data sources based on expert assessments have both strengths and limitations relative to surveys. A key strength is that they are well suited to cross-country comparison, since their methodologies are explicitly designed for this purpose. Expert assessments can also provide more detailed technical judgments on specific public institutions or governance functions that typical household or firm survey respondents may not be well placed to assess. In addition, they may be less affected by respondent reticence, which can arise in household and firm surveys when questions concern sensitive topics such as corruption or other dimensions of governance. At the same time, expert assessments reflect the views of a narrower group of respondents than household or firm surveys. There is also a risk that ratings from one expert assessment may partly reflect information or judgments from other expert assessments, reducing the independence of the underlying signals. To help address this concern, the WGI exclude expert assessments that are explicitly based on other existing data sources.
+
+Regarding the usage of the published WGI data, the six composite WGI measures are useful for broad cross-country comparisons and for assessing general trends over time. However, they are not designed to guide the formulation of specific governance reforms in particular country contexts. Such reforms, and evaluation of their progress, need to be informed by much more detailed and country-specific diagnostic data that can identify the relevant constraints on governance in particular country circumstances. The WGI are complementary to a large number of other efforts to construct more detailed measures of governance, often just for a single country. Users are also encouraged to consult the disaggregated individual indicators underlying the composite WGI scores to gain more insights into the particular areas of strengths and weaknesses identified by the data.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+塞席爾	SYC	-0.0526957	0.2870156	0.2854744	0.2462621	0.3955053	0.406315	0.6090445	0.6778072	0.6606884	0.6434089	0.6647507	0.6779701
+敘利亞	SYR	-1.8546662	-1.6076885	-1.732603	-1.9755829	-2.0071002	-1.9723093	-1.9426607	-1.9367883	-1.9391857	-1.9559905	-1.8606313	-1.6187379
+查德	TCD	-1.2121628	-1.19379	-1.2622053	-1.1560413	-1.3042767	-1.2923907	-1.3272278	-1.4655825	-1.4899122	-1.4490548	-1.4489241	-1.454747
+多哥	TGO	-1.3367243	-1.2669456	-0.8586124	-0.7523011	-0.7193569	-0.7178395	-0.7400345	-0.8687028	-0.8440063	-0.8577743	-0.9553454	-1.0354505
+泰國	THA	0.3147712	-0.0513834	-0.499975	-0.8535495	-0.9430419	-0.7792088	-0.8430154	-0.8104518	-0.7471088	-0.6122681	-0.5507385	-0.5173712
+塔吉克	TJK	-1.5070621	-1.0755427	-1.101888	-1.2294836	-1.3924789	-1.6627964	-1.571581	-1.5916536	-1.6537382	-1.6215837	-1.7174209	-1.7501322
+土庫曼	TKM	-2.1319417	-1.8503646	-1.7409672	-1.8216443	-1.810272	-2.1093823	-1.998071	-1.9881301	-2.1139567	-2.1414818	-2.1192235	-2.0104743
+東帝汶	TLS	-0.0662537	0.0288102	0.1890361	0.1690786	0.2798365	0.3728633	0.3630879	0.4038496	0.4508125	0.4083364	0.4071274	0.4327165
+東加	TON	0.0920617	-0.0249786	0.3826756	0.3833868	0.6841299	0.7104416	0.9659211	0.9228179	0.8701225	0.8592348	0.8330574	0.8057547
+千里達及托巴哥	TTO	0.5303114	0.7504109	0.7126445	0.557589	0.5426563	0.5394467	0.5615078	0.568496	0.5467467	0.5597271	0.5201986	0.5461367
+突尼西亞	TUN	-0.9970581	-1.1451999	-1.3930906	0.2167354	0.1434717	0.1907891	0.2069811	0.0142627	-0.3870916	-0.457715	-0.5935229	-0.6502172
+土耳其	TUR	-0.3599439	0.0772419	-0.0129692	-0.4967626	-0.968913	-0.938388	-0.9757723	-1.0254295	-1.1081963	-1.088349	-1.0989088	-1.1138391
+吐瓦魯	TUV	1.3226627	0.7950129	0.6520478	0.624761	0.9831992	1.1993712	1.0081638	1.0464423	1.0489794	1.0474125	1.2599201	1.2582426
+坦尚尼亞	TZA	-0.7496853	-0.2938508	-0.1019675	-0.2065655	-0.5042087	-0.5704511	-0.6863458	-0.7662779	-0.7167618	-0.6563494	-0.6952947	-0.7856796
+烏干達	UGA	-1.1741207	-0.5669703	-0.5175307	-0.5997987	-0.7751959	-0.796536	-0.7873219	-0.9169625	-0.9545041	-0.9203571	-0.9826122	-1.0094596
+烏克蘭	UKR	-0.8517845	-0.1758513	-0.0459862	-0.1152019	4.49E-05	0.1417723	0.1991355	0.1699528	0.0149968	-0.0495545	-0.0569511	-0.0835022
+烏拉圭	URY	0.8923536	1.0139988	1.2365785	1.2097445	1.2327553	1.2384741	1.2509568	1.2091394	1.1846192	1.1983967	1.2022535	1.2144003
+美國	USA	1.0930063	1.224789	1.2380506	1.229956	1.0418532	1.0154058	0.9441279	0.9125569	0.933183	0.8975826	0.9093275	0.6447555
+烏茲別克	UZB	-1.9859025	-1.7699166	-1.724142	-1.6562375	-1.3741976	-1.5425311	-1.3561995	-1.1778927	-1.1727606	-1.0983365	-1.153399	-1.2488398
+聖文森及格瑞那丁	VCT	1.0270771	1.0631716	1.0772341	0.6905458	0.6422127	0.7327828	0.7322148	0.7235214	0.6896743	0.679071	0.6277343	0.6133967
+委內瑞拉	VEN	-0.2828901	-0.5428843	-0.7866722	-1.1605556	-1.5605333	-1.5932556	-1.662782	-1.7458744	-1.6929793	-1.6754685	-1.7453565	-1.7472145
+美屬維京群島	VIR	缺值	1.0243056	0.8121734	0.8144685	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	-1.4036108	-1.3513279	-1.3537166	-1.1630126	-1.2375488	-1.2031769	-1.2582138	-1.2374539	-1.2559298	-1.2809538	-1.2954878	-1.2665951
+萬那杜	VUT	0.4840496	0.3269836	0.4272333	0.4459575	0.6618599	0.6597994	0.768372	0.7762963	0.5657909	0.6076812	0.6405528	0.547109
+薩摩亞	WSM	0.741693	0.7746969	0.4963437	0.4675293	0.8585084	0.9296444	0.9659597	0.8147814	1.1444556	1.124462	0.9555744	0.9157758
+科索沃	XKX	-0.6041774	-0.032252	0.0513218	0.0774455	0.0955363	0.0676654	0.12015	0.1043205	0.1232898	0.135809	0.1248391	0.0778094
+葉門	YEM	-1.1265257	-0.9887965	-1.3140742	-1.3704141	-1.7379899	-1.7089287	-1.6799297	-1.7148363	-1.7036594	-1.6604107	-1.7029106	-1.7464224
+南非	ZAF	0.6380132	0.7021402	0.6739295	0.6523122	0.5992038	0.5701338	0.592295	0.6711503	0.6083049	0.606394	0.6675332	0.6809024
+尚比亞	ZMB	-0.6330166	-0.2200454	-0.0953601	-0.1279664	-0.4439435	-0.4535266	-0.4483454	-0.5155631	-0.2945379	-0.2794962	-0.2751124	-0.3061804
+辛巴威	ZWE	-1.4088896	-1.696789	-1.4890118	-1.2674729	-1.1739686	-1.2152784	-1.1517389	-1.1926704	-1.2005458	-1.2026037	-1.2484669	-1.2978338

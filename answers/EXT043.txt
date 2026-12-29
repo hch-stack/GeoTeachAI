@@ -1,0 +1,7 @@
+北大西洋｜大西洋黑鮪出現紀錄 · EXT043
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT043.html
+來源 https://api.obis.org/v3/occurrence?scientificname=Thunnus%20thynnus&size=5
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+results 為五筆樣本，核對採樣日期、座標及資料提供者，非族群密度。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

@@ -1,0 +1,27 @@
+第 2/2 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.REV.XGRT.CN.txt
+公共部門｜Revenue, excluding grants (current LCU) · WB-GC.REV.XGRT.CN
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · current LCU · 158 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/GC.REV.XGRT.CN
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-GC.REV.XGRT.CN.html
+Revenue is an increase in net worth resulting from a transaction. Grants are excluded from this figure. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This series is expressed in local currency units.
+Government Finance Statistics Yearbook and data files, International Monetary Fund (IMF)
+For most countries central government finance data have been consolidated into one account, but for others only budgetary central government accounts are available. Countries reporting budgetary data are noted in the country metadata. Because budgetary accounts may not include all central government units (such as social security funds), they usually provide an incomplete picture. In federal states the central government accounts provide an incomplete view of total public finance.
+
+
+
+
+
+
+
+
+
+Data on government revenue and expense are collected by the IMF through questionnaires to member countries and by the Organisation for Economic Co-operation and Development (OECD). Despite IMF efforts to standardize data collection, statistics are often incomplete, untimely, and not comparable across countries.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+南非	ZAF	76173000000	137185000000	242957000000	472663000000	779768860472.7109	1310643773933.2898	1521233398699.45	1625550573814.9802	1547219229345.88	1863865269797.2712	1999384989621.72	2105826748997.77	2161496449927.0415
+尚比亞	ZMB	23130400	600678000	缺值	5651954391.335	13962721028.01	33550969000	53414019896	58876246826	65151363793	97169891969.15	101299973118.93001	115433808169.59999	154971319929.79
+辛巴威	ZWE	缺值	缺值	缺值	缺值	935261.4690768993	1518243.6368447547	2261352.1132104136	缺值	缺值	缺值	缺值	缺值	缺值

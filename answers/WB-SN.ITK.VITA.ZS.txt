@@ -1,0 +1,85 @@
+人口與健康｜Vitamin A supplementation coverage rate (% of children ages 6-59 months) · WB-SN.ITK.VITA.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Percentage · 64 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SN.ITK.VITA.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SN.ITK.VITA.ZS.html
+Vitamin A supplementation coverage rate refers to the percentage of children ages 6-59 months old receiving two high-dose vitamin A supplements in a calendar year.
+UNICEF Global Databases, UN Children's Fund (UNICEF), uri: https://data.unicef.org/topic/nutrition/vitamin-a-deficiency/, note: based on administrative reports from countries
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SN.ITK.VITA.ZS&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+阿富汗	AFG	58	91	96	98	93	51	0	58	0	99
+安哥拉	AGO	缺值	65	28	14	4	5	7	缺值	缺值	缺值
+蒲隆地	BDI	0	7	73	71	89	85	92	81	9	77
+貝南	BEN	0	92	99	95	0	56	7	80	4	7
+布吉納法索	BFA	10	99	99	99	99	98	97	99	95	99
+孟加拉	BGD	85	82	0	99	0	99	97	96	0	99
+玻利維亞	BOL	27	39	24	缺值	54	37	31	32	0	28
+波札那	BWA	缺值	缺值	81	57	86	69	缺值	64	0	缺值
+中非共和國	CAF	1	76	0	3	35	缺值	缺值	46	缺值	76
+象牙海岸	CIV	缺值	88	99	72	84	80	89	85	72	85
+喀麥隆	CMR	0	96	89	99	47	87	14	85	87	94
+剛果	COD	0	87	83	94	78	74	60	56	91	91
+剛果	COG	0	8	84	99	8	79	缺值	8	6	6
+葛摩	COM	缺值	缺值	18	12	11	78	23	10	16	缺值
+吉布地	DJI	缺值	0	95	72	缺值	0	缺值	缺值	缺值	缺值
+厄利垂亞	ERI	缺值	46	39	51	36	缺值	缺值	78	缺值	缺值
+衣索比亞	ETH	0	58	84	74	48	58	66	73	68	77
+加彭	GAB	0	缺值	1	缺值	0	0	缺值	0	0	0
+迦納	GHA	89	96	93	28	45	29	31	35	41	44
+幾內亞	GIN	0	99	97	69	82	97	97	96	97	85
+甘比亞	GMB	0	17	99	27	30	33	33	26	24	28
+幾內亞比索	GNB	0	0	99	87	0	0	0	0	77	73
+赤道幾內亞	GNQ	缺值	缺值	缺值	缺值	7	8	5	5	7	8
+海地	HTI	缺值	42	21	21	21	22	18	20	缺值	缺值
+印度	IND	10	49	35	53	56	缺值	54	缺值	缺值	缺值
+肯亞	KEN	41	69	62	37	59	67	82	86	84	84
+柬埔寨	KHM	30	65	95	63	缺值	72	71	61	61	缺值
+吉里巴斯	KIR	54	60	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+寮國	LAO	缺值	70	80	88	缺值	47	54	34	36	缺值
+賴比瑞亞	LBR	83	79	97	61	62	50	3	18	7	14
+賴索托	LSO	缺值	2	17	缺值	缺值	缺值	缺值	缺值	19	缺值
+馬達加斯加	MDG	38	97	95	97	96	3	26	24	34	19
+馬利	MLI	10	59	99	88	93	16	59	85	76	97
+緬甸	MMR	66	96	94	88	83	93	缺值	缺值	缺值	缺值
+莫三比克	MOZ	0	16	99	99	64	57	59	83	72	90
+茅利塔尼亞	MRT	0	60	97	83	85	89	0	缺值	0	0
+馬拉威	MWI	21	86	96	16	75	64	19	77	11	11
+納米比亞	NAM	0	10	13	缺值	44	48	缺值	59	60	58
+尼日	NER	92	94	98	99	64	99	缺值	93	87	99
+奈及利亞	NGA	0	40	91	76	80	62	0	57	67	89
+尼泊爾	NPL	73	96	91	79	76	77	85	90	94	82
+巴基斯坦	PAK	95	99	87	98	92	90	0	92	86	90
+菲律賓	PHL	69	85	91	72	缺值	缺值	29	缺值	26	10
+巴布亞紐幾內亞	PNG	缺值	1	14	缺值	0	17	34	缺值	13	缺值
+北韓	PRK	96	98	99	99	99	99	93	0	0	77
+盧安達	RWA	0	87	94	96	92	缺值	缺值	93	缺值	缺值
+蘇丹	SDN	缺值	缺值	95	72	34	39	0	0	1	9
+塞內加爾	SEN	93	86	缺值	29	57	64	37	57	57	缺值
+獅子山	SLE	0	99	99	97	69	26	32	66	69	77
+索馬利亞	SOM	缺值	缺值	缺值	33	32	20	28	84	79	14
+南蘇丹	SSD	缺值	7	0	缺值	76	0	0	89	89	79
+聖多美普林西比	STP	缺值	28	35	42	32	35	33	66	8	35
+史瓦帝尼	SWZ	缺值	40	36	缺值	30	31	47	33	51	缺值
+查德	TCD	87	93	缺值	85	70	91	0	0	93	95
+多哥	TGO	0	92	99	6	89	86	91	96	90	24
+塔吉克	TJK	0	90	87	97	76	99	99	95	93	缺值
+土庫曼	TKM	缺值	缺值	缺值	缺值	缺值	0	缺值	0	0	缺值
+東帝汶	TLS	缺值	35	48	61	73	78	65	缺值	缺值	缺值
+坦尚尼亞	TZA	11	95	99	87	99	95	1	96	90	96
+烏干達	UGA	0	78	46	缺值	33	24	31	38	55	38
+葉門	YEM	0	4	12	8	13	9	6	6	11	缺值
+南非	ZAF	缺值	29	缺值	缺值	50	50	39	42	44	41
+尚比亞	ZMB	54	66	92	缺值	99	99	98	95	97	99
+辛巴威	ZWE	0	81	49	45	40	44	29	16	68	37

@@ -1,0 +1,19 @@
+桃園市各鄉鎮市區高齡占比與人口變化
+2018 → 2025 年底戶籍人口。高齡占比為 65 歲以上人數除以總人口，變動以未取整的比率相減後再四捨五入。人口變化率以 2018 年為基準。
+2018 高齡占比地圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=senior_pct
+2025 高齡占比地圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct
+內政部戶政司 https://data.gov.tw/dataset/77132
+地區	2018 人口	2018 高齡人數	2018 %	2025 人口	2025 高齡人數	2025 %	變動百分點	人口增減（人）	人口變化率 %	逐年表
+桃園市桃園區	447302	49408	11.05	478487	79176	16.55	5.5	31185	6.97	https://hch-stack.github.io/GeoTeachAI/comparedata/68000010.html
+桃園市中壢區	412063	47829	11.61	439213	72743	16.56	4.95	27150	6.59	https://hch-stack.github.io/GeoTeachAI/comparedata/68000020.html
+桃園市大溪區	94885	12875	13.57	93799	18501	19.72	6.16	-1086	-1.14	https://hch-stack.github.io/GeoTeachAI/comparedata/68000030.html
+桃園市楊梅區	170380	18673	10.96	182837	29474	16.12	5.16	12457	7.31	https://hch-stack.github.io/GeoTeachAI/comparedata/68000040.html
+桃園市蘆竹區	164384	15420	9.38	170556	24875	14.58	5.2	6172	3.75	https://hch-stack.github.io/GeoTeachAI/comparedata/68000050.html
+桃園市大園區	90888	10284	11.32	89713	14134	15.75	4.44	-1175	-1.29	https://hch-stack.github.io/GeoTeachAI/comparedata/68000060.html
+桃園市龜山區	160591	18198	11.33	188328	31184	16.56	5.23	27737	17.27	https://hch-stack.github.io/GeoTeachAI/comparedata/68000070.html
+桃園市八德區	202198	22836	11.29	216058	36314	16.81	5.51	13860	6.85	https://hch-stack.github.io/GeoTeachAI/comparedata/68000080.html
+桃園市龍潭區	123175	15371	12.48	127360	23947	18.8	6.32	4185	3.4	https://hch-stack.github.io/GeoTeachAI/comparedata/68000090.html
+桃園市平鎮區	226412	24554	10.84	228210	38670	16.94	6.1	1798	0.79	https://hch-stack.github.io/GeoTeachAI/comparedata/68000100.html
+桃園市新屋區	49210	8145	16.55	49723	10676	21.47	4.92	513	1.04	https://hch-stack.github.io/GeoTeachAI/comparedata/68000110.html
+桃園市觀音區	67358	8201	12.18	77526	11976	15.45	3.27	10168	15.1	https://hch-stack.github.io/GeoTeachAI/comparedata/68000120.html
+桃園市復興區	12026	1419	11.8	13296	2098	15.78	3.98	1270	10.56	https://hch-stack.github.io/GeoTeachAI/comparedata/68000130.html

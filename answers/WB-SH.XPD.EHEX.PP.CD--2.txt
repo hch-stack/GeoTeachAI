@@ -1,0 +1,16 @@
+第 2/2 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.XPD.EHEX.PP.CD.txt
+人口與健康｜External health expenditure per capita, PPP (current international $) · WB-SH.XPD.EHEX.PP.CD
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Current international $ · 181 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.XPD.EHEX.PP.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.XPD.EHEX.PP.CD.html
+Current external expenditures on health per capita expressed in international dollars at purchasing power parity. External sources are composed of direct foreign transfers and foreign transfers distributed by government encompassing all financial inflows into the national health system from outside the country.
+Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: http://apps.who.int/nha/database
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+南非	ZAF	3.83054432018739	84.4398749430872	75.2690697825947	18.0553138526211	12.2413516894317	12.3458842916179	19.8413095779314	16.0608360734803	24.534066653712	27.8465009879209
+尚比亞	ZMB	4.43190782160376	64.0831953592818	57.9334746336044	53.8204857792722	72.4245300775358	131.636023778269	65.7174039372612	115.040790868222	83.597311168848	116.77106307531
+辛巴威	ZWE	缺值	缺值	49.9266219039545	47.8404009700771	34.0694358833056	55.7199077705618	57.7786099537039	39.9421499780248	60.9400213548909	46.3825700270833

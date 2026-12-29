@@ -1,0 +1,58 @@
+第 2/2 頁，本頁 31 筆。本頁代碼 SWE 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.TER.TCHR.FE.ZS.txt
+教育｜Tertiary education, academic staff (% female) · WB-SE.TER.TCHR.FE.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of academic staff in tertiary education · 182 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.TER.TCHR.FE.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.TER.TCHR.FE.ZS.html
+Tertiary education, academic staff (% female) is the share of female academic staff in tertiary education.
+Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11
+The indicator measures the level of gender representation in the teaching profession, rather than the effectiveness and quality of teaching.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.TER.TCHR.FE.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+瑞典	SWE	缺值	36.3735809326172	37.7642288208008	42.5167198181152	42.6695899963379	44.3400115966797	45.1221313476562	45.9933395385742	46.2548713684082	46.8039588928223	47.2967300415039	47.2978706359863	47.7350692749023	缺值
+史瓦帝尼	SWZ	37.5838890075684	缺值	35.3276405334473	36.1111106872559	缺值	41.9943809509277	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+荷屬聖馬丁	SXM	缺值	缺值	缺值	缺值	缺值	50	缺值	缺值	缺值	缺值	65.8536605834961	61.9047584533691	缺值	缺值
+塞席爾	SYC	缺值	缺值	缺值	缺值	缺值	48.6111106872559	50	48.6111106872559	55.5555610656738	54.2372894287109	62.9629592895508	53.4482803344727	53.4482803344727	63.636360168457
+敘利亞	SYR	缺值	缺值	缺值	缺值	缺值	36.7083282470703	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+土克斯及開科斯群島	TCA	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	39.39393939
+查德	TCD	缺值	缺值	4.64548015594482	1.22511005401611	缺值	6.11987018585205	缺值	缺值	7.88312005996704	缺值	缺值	缺值	缺值	缺值
+多哥	TGO	缺值	8.17308044433594	9.5360803604126	8.25687980651855	缺值	6.00707006454468	6.49424982070923	6.5217399597168	6.54728984832764	6.09605979919434	缺值	缺值	缺值	缺值
+泰國	THA	缺值	缺值	53.7273597717285	缺值	缺值	61.8802185058594	缺值	缺值	缺值	缺值	缺值	55.7597392	55.24207759	56.32437946
+塔吉克	TJK	缺值	缺值	31.8962306976318	32.8664283752441	33.5607604980469	37.9725112915039	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+土庫曼	TKM	缺值	缺值	缺值	缺值	缺值	缺值	缺值	46.4862518310547	47.8236618041992	47.389820098877	缺值	50.0983009338379	50.1454887390137	51.8594512939453
+東帝汶	TLS	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	26.8435306549072	缺值	缺值
+東加	TON	缺值	缺值	23.3009700775146	缺值	缺值	缺值	缺值	缺值	52.7896995544434	缺值	缺值	54.9668884277344	缺值	72.53975075
+千里達及托巴哥	TTO	缺值	缺值	31.8518505096436	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	54.45414847
+突尼西亞	TUN	缺值	25.5551795959473	31.8356494903564	40.219539642334	45.6388511657715	缺值	缺值	缺值	缺值	缺值	缺值	缺值	55.8080215454102	56.4872283935547
+土耳其	TUR	31.4714794158936	32.7904586791992	缺值	38.2893218994141	40.9107704162598	43.0636100769043	44.4249801635742	44.7532005310059	45.0943908691406	45.3387908935547	45.7791481018066	46.1731796264648	46.5501594543457	缺值
+坦尚尼亞	TZA	缺值	11.0909099578857	缺值	17.4040203094482	18.52101975	19.95113141	缺值	30.03191702	缺值	29.18580376	29.83680227	29.71670389	30.34202899	缺值
+烏干達	UGA	缺值	18.5658702850342	20.196310043335	缺值	18.4644203186035	缺值	缺值	缺值	缺值	缺值	缺值	缺值	31.6649494171143	缺值
+烏克蘭	UKR	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	57.9737281799316	61.718391418457	缺值	61.8906097412109	61.3739013671875	60.1118011474609
+烏拉圭	URY	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	50.4558410644531	50.3733901977539	53.5342292785645	52.1338691711426	缺值
+美國	USA	35.1941719055176	38.6400985717773	缺值	缺值	缺值	49.1062889099121	49.8575592041016	50.2202987670898	50.6019592285156	50.8727798461914	51.3443298339844	51.7004585266113	51.9643783569336	缺值
+烏茲別克	UZB	缺值	缺值	38.9398803710938	42.2758598327637	35.04614185	41.16522183	41.98430717	43.56060606	43.15259007	45.85505953	46.38411662	48.22718035	47.84098698	48.70874287
+聖文森及格瑞那丁	VCT	53.125	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+委內瑞拉	VEN	缺值	缺值	38.3336410522461	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+英屬維京群島	VGB	缺值	缺值	缺值	缺值	缺值	55.1724090576172	54.6875	62.5	71.4285736083984	71.4285736083984	67.532470703125	66.6666717529297	63.1578903198242	缺值
+越南	VNM	缺值	30.9106006622314	37.9194297790527	40.4546012878418	47.1249313354492	49.1089286804199	缺值	缺值	48.3434982299805	47.6576995849609	48.7545700073242	缺值	缺值	51.20130066
+薩摩亞	WSM	缺值	缺值	44.3708610534668	缺值	缺值	缺值	45.5172386169434	29.6912097930908	36.7541809082031	42.6190490722656	37.8076095581055	44.9871482849121	40.5895690917969	42.94670846
+葉門	YEM	缺值	缺值	缺值	15.9240303039551	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	34.473258972168	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+尚比亞	ZMB	缺值	缺值	缺值	缺值	缺值	缺值	缺值	24.1305408477783	26.8213806152344	28.5071105957031	29.8499507904053	30.6153793334961	31.3680400848389	缺值
+辛巴威	ZWE	缺值	缺值	缺值	缺值	32.2470016479492	29.7050704956055	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

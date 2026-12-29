@@ -1,0 +1,28 @@
+中國｜人口自然增減轉折 · RG02
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG02.html
+來源 https://data.worldbank.org/indicator/SP.DYN.CBRT.IN
+來源 https://data.worldbank.org/indicator/SP.DYN.CDRT.IN
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。粗出生率：SP.DYN.CBRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。粗死亡率：SP.DYN.CDRT.IN。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。
+中國｜2010–2024，共同有值 15 年 · ‰、‰ · 15 筆
+The World Bank: World Development Indicators: SP.DYN.CBRT.IN Birth rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division | SP.DYN.CDRT.IN Death rate, crude (per 1,000 people) — World Population Prospects, United Nations (UN), publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs); Demographic Statistics, Eurostat (ESTAT); Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 中國｜粗出生率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG02&year=2010-2024&chart=line&country=CHN&metric=SP.DYN.CBRT.IN
+Python 中國｜粗死亡率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG02&year=2010-2024&chart=line&country=CHN&metric=SP.DYN.CDRT.IN
+Python 中國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG02&year=2010-2024&chart=scatter&country=CHN
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	粗出生率（‰）	粗死亡率（‰）
+中國	CHN	2010	11.9	7.11
+中國	CHN	2011	13.27	7.14
+中國	CHN	2012	14.57	7.13
+中國	CHN	2013	13.03	7.13
+中國	CHN	2014	13.83	7.12
+中國	CHN	2015	11.99	7.07
+中國	CHN	2016	13.57	7.04
+中國	CHN	2017	12.64	7.06
+中國	CHN	2018	10.86	7.08
+中國	CHN	2019	10.41	7.09
+中國	CHN	2020	8.52	7.07
+中國	CHN	2021	7.52	7.18
+中國	CHN	2022	6.77	7.37
+中國	CHN	2023	6.39	7.87
+中國	CHN	2024	6.77	7.76

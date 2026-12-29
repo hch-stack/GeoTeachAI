@@ -1,0 +1,6 @@
+塔里木盆地｜每日氣溫雙產品比對 · ZM08
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/ZM08.html
+來源 https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M&community=AG&longitude=83.0&latitude=39.0&start=20230101&end=20231231&time-standard=UTC&format=JSON
+來源 https://archive-api.open-meteo.com/v1/archive?latitude=39.0&longitude=83.0&start_date=2023-01-01&end_date=2023-12-31&daily=temperature_2m_mean&models=era5&timezone=GMT&elevation=nan
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

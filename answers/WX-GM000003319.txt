@@ -1,0 +1,25 @@
+柏林 BERLIN-DAHLEM｜月降水量、雨日與日最高最低均溫 · WX-GM000003319
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/GM000003319.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-GM000003319.html
+緯度 52.4639 經度 13.3017
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-GM000003319&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-GM000003319&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	46.95	10.53	3.42	-1.56	30
+2	35.67	8.17	5.07	-1.11	30
+3	40.8	9.3	9.1	1.04	30
+4	28.89	6.6	15.38	4.65	30
+5	53.8	8.73	19.7	8.59	30
+6	58.78	8.7	22.83	11.84	30
+7	77.0	9.7	24.8	14.11	30
+8	62.23	8.67	24.55	13.62	30
+9	45.82	7.5	19.68	9.91	30
+10	44.56	8.57	13.91	5.84	30
+11	42.2	9.27	7.8	2.34	30
+12	45.61	10.23	4.22	-0.37	30

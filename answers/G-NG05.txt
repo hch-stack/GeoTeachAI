@@ -1,0 +1,6 @@
+臺北的冷暖季降水 · G-NG05
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-NG05.html
+來源 https://archive-api.open-meteo.com/v1/archive?latitude=25.03&longitude=121.56&start_date=1991-01-01&end_date=2020-12-31&daily=temperature_2m_mean,precipitation_sum&models=era5&timezone=GMT
+來源 https://open-meteo.com/en/terms
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

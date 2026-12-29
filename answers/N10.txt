@@ -1,0 +1,63 @@
+十度經緯網 · N10
+本站 https://hch-stack.github.io/GeoTeachAI/data/N10.html
+來源 https://naturalearth.s3.amazonaws.com/110m_physical/ne_110m_graticules_10.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+東經與北緯為正，西經與南緯為負。180 度經線只列一次。兩條 0 度線的方向不同。來源 dd 欄與標示有不一致（如西經100度），本表依 degrees 和 direction 重建正負號。
+全球十度經緯網，版本 4.1.0 · 度 · 53 筆
+Natural Earth 4.1.0，1:110,000,000，十度經緯網。地理教學AI 篩選、整理欄名及地名。
+Python 十度經緯網 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=N10&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+線別	圖上標記	帶正負號度數
+緯線	80 N	80
+緯線	70 N	70
+緯線	60 N	60
+緯線	50 N	50
+緯線	40 N	40
+緯線	30 N	30
+緯線	20 N	20
+緯線	10 N	10
+緯線	0	0
+緯線	10 S	-10
+緯線	20 S	-20
+緯線	30 S	-30
+緯線	40 S	-40
+緯線	50 S	-50
+緯線	60 S	-60
+緯線	70 S	-70
+緯線	80 S	-80
+經線	180 E	180
+經線	170 E	170
+經線	160 E	160
+經線	150 E	150
+經線	140 E	140
+經線	130 E	130
+經線	120 E	120
+經線	110 E	110
+經線	100 E	100
+經線	90 E	90
+經線	80 E	80
+經線	70 E	70
+經線	60 E	60
+經線	50 E	50
+經線	40 E	40
+經線	30 E	30
+經線	20 E	20
+經線	10 E	10
+經線	0	0
+經線	10 W	-10
+經線	20 W	-20
+經線	30 W	-30
+經線	40 W	-40
+經線	50 W	-50
+經線	60 W	-60
+經線	70 W	-70
+經線	80 W	-80
+經線	90 W	-90
+經線	100 W	-100
+經線	110 W	-110
+經線	120 W	-120
+經線	130 W	-130
+經線	140 W	-140
+經線	150 W	-150
+經線	160 W	-160
+經線	170 W	-170

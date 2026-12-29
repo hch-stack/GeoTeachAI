@@ -1,0 +1,19 @@
+地圖與空間資料
+誰在維護地圖 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/CU23.txt
+圖層中的八千公尺山峰分布 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-GE5108.txt
+澳洲殖民行政區劃提案 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-HM5320.txt
+早期地圖中的假想南方大陸 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-HM5332.txt
+群眾地圖授權 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G3802.txt
+地圖投影與面積變形 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-03.txt
+主題地圖如何呈現國界 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-11.txt
+衛星如何觀察地表 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-12.txt
+校園田野調查與地圖標記 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-13.txt
+選擇地圖的分析方式 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-15.txt
+行政界線及國土利用現況 WMTS 目錄 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/T3805.txt
+全球小比例尺行政及自然向量 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/V3901.txt
+日本｜地形與歷史航照圖磚 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/EXT039.txt
+肯亞｜次國家行政區界線 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/EXT061.txt
+阿根廷｜省級行政區中心點 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/EXT114.txt
+美國｜USGS地形底圖服務 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/EXT144.txt
+全球｜衛星底圖WMTS服務 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/EXT145.txt
+全球｜地球觀測WMTS圖磚 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/EXT147.txt

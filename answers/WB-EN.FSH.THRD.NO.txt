@@ -1,0 +1,278 @@
+環境與資源｜Fish species, threatened · WB-EN.FSH.THRD.NO
+2018、2022 · species · 215 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/EN.FSH.THRD.NO
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-EN.FSH.THRD.NO.html
+A threatened species is likely to become endangered within the foreseeable future, throughout all or a significant portion of its range. Threatened species are species classified by the IUCN as Critically Endangered (CR), Endangered (EN) and Vulnerable (VU).
+
+Fish species are based on Froese, R. and Pauly, D. (eds). 2008.
+FishBase database, FishBase, uri: https://www.fishbase.org/, date published: 2008
+Reporting the proportion of threatened species on the Red List is complicated by the fact that not all species groups have been fully evaluated, and also by the fact that some species have so little information available that they can only be assessed as Data Deficient (DD). For many of the incompletely evaluated groups, assessment efforts have focused on species that are likely to be threatened; therefore any percentage of threatened species reported for these groups would be heavily biased (i.e., the percentage of threatened species would likely be an overestimate).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Since IUCN has evaluated extinction risk for less than 5 percent of the world's described species, IUCN cannot provide an overall estimate for how many of the planet's species are threatened. For those groups that have been comprehensively evaluated, the proportion of threatened species can be calculated, but the number of threatened species is often uncertain because it is not known whether Data Deficient species are actually threatened or not.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Due to variations in consistency and methods of collection, data quality is highly variable across countries. Some countries update their information more frequently than others, some have more accurate data on extent of coverage, and many underreport the number or extent of protected areas. Also, because of differences in definitions, reporting practices, and reporting periods, cross-country comparability of threatened species is limited.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In order to ensure global uniformity when describing the habitat in which a taxon (a taxonomic group of any rank) occurs, the threats to a taxon, what conservation actions are in place or are needed, and whether or not the taxon is utilized, a set of standard terms, called Classification Schemes, are being developed, for documenting taxonomy on the IUCN Red List.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2018	2022
+荷屬阿魯巴	ABW	24	51
+阿富汗	AFG	4	11
+安哥拉	AGO	53	82
+阿爾巴尼亞	ALB	44	60
+安道爾	AND	0	0
+阿拉伯聯合大公國	ARE	20	53
+阿根廷	ARG	42	83
+亞美尼亞	ARM	3	4
+美屬薩摩亞	ASM	12	24
+安地卡及巴布達	ATG	31	49
+澳洲	AUS	125	214
+奧地利	AUT	11	13
+亞塞拜然	AZE	14	14
+蒲隆地	BDI	17	17
+比利時	BEL	13	19
+貝南	BEN	40	73
+布吉納法索	BFA	4	3
+孟加拉	BGD	29	75
+保加利亞	BGR	22	21
+巴林	BHR	14	36
+巴哈馬	BHS	43	60
+波士尼亞與赫塞哥維納	BIH	36	51
+白俄羅斯	BLR	2	3
+貝里斯	BLZ	45	69
+百慕達	BMU	27	35
+玻利維亞	BOL	8	9
+巴西	BRA	93	360
+巴貝多	BRB	29	48
+汶萊	BRN	14	61
+不丹	BTN	3	5
+波札那	BWA	2	2
+中非共和國	CAF	3	3
+加拿大	CAN	44	51
+瑞士	CHE	9	9
+智利	CHL	27	41
+中國	CHN	136	207
+象牙海岸	CIV	59	89
+喀麥隆	CMR	122	148
+剛果	COD	94	128
+剛果	COG	57	83
+哥倫比亞	COL	99	183
+葛摩	COM	11	24
+維德角	CPV	35	47
+哥斯大黎加	CRI	64	144
+古巴	CUB	44	66
+庫拉索	CUW	28	47
+開曼群島	CYM	31	44
+賽普勒斯	CYP	24	39
+捷克	CZE	2	2
+德國	DEU	24	34
+吉布地	DJI	23	40
+多米尼克	DMA	31	50
+丹麥	DNK	18	26
+多明尼加共和國	DOM	29	47
+阿爾及利亞	DZA	41	65
+厄瓜多	ECU	61	99
+埃及	EGY	58	89
+厄利垂亞	ERI	29	50
+西班牙	ESP	83	98
+愛沙尼亞	EST	5	4
+衣索比亞	ETH	14	16
+芬蘭	FIN	6	5
+斐濟	FJI	20	33
+法國	FRA	53	75
+法羅群島	FRO	13	20
+密克羅尼西亞	FSM	25	32
+加彭	GAB	72	97
+英國	GBR	48	60
+喬治亞	GEO	11	13
+迦納	GHA	58	87
+直布羅陀	GIB	18	34
+幾內亞	GIN	76	119
+甘比亞	GMB	35	80
+幾內亞比索	GNB	41	70
+赤道幾內亞	GNQ	44	82
+希臘	GRC	80	98
+格瑞那達	GRD	29	49
+格陵蘭	GRL	9	12
+瓜地馬拉	GTM	41	96
+關島	GUM	14	25
+蓋亞那	GUY	33	68
+香港	HKG	15	33
+宏都拉斯	HND	45	91
+克羅埃西亞	HRV	64	80
+海地	HTI	30	61
+匈牙利	HUN	9	11
+印尼	IDN	166	366
+曼島	IMN	2	7
+印度	IND	227	290
+愛爾蘭	IRL	28	41
+伊朗	IRN	47	84
+伊拉克	IRQ	19	44
+冰島	ISL	16	20
+以色列	ISR	50	84
+義大利	ITA	52	72
+牙買加	JAM	30	48
+約旦	JOR	20	28
+日本	JPN	77	166
+哈薩克	KAZ	14	24
+肯亞	KEN	74	99
+吉爾吉斯	KGZ	3	12
+柬埔寨	KHM	48	94
+吉里巴斯	KIR	14	24
+聖克里斯多福及尼維斯	KNA	30	47
+韓國	KOR	28	69
+科威特	KWT	18	37
+寮國	LAO	55	56
+黎巴嫩	LBN	28	43
+賴比瑞亞	LBR	64	93
+利比亞	LBY	32	51
+聖露西亞	LCA	30	47
+列支敦斯登	LIE	0	0
+斯里蘭卡	LKA	57	135
+賴索托	LSO	1	1
+立陶宛	LTU	6	6
+盧森堡	LUX	1	1
+拉脫維亞	LVA	6	6
+澳門	MAC	9	21
+法屬聖馬丁	MAF	31	45
+摩洛哥	MAR	54	85
+摩納哥	MCO	15	37
+摩爾多瓦	MDA	8	8
+馬達加斯加	MDG	111	127
+馬爾地夫	MDV	24	41
+墨西哥	MEX	181	308
+馬紹爾群島	MHL	18	27
+北馬其頓	MKD	13	13
+馬利	MLI	2	1
+馬爾他	MLT	22	43
+緬甸	MMR	53	98
+蒙特內哥羅	MNE	32	52
+蒙古	MNG	2	1
+北馬利安納群島	MNP	14	24
+莫三比克	MOZ	72	105
+茅利塔尼亞	MRT	45	78
+模里西斯	MUS	21	30
+馬拉威	MWI	36	37
+馬來西亞	MYS	87	183
+納米比亞	NAM	33	47
+新喀里多尼亞	NCL	37	51
+尼日	NER	4	3
+奈及利亞	NGA	74	102
+尼加拉瓜	NIC	40	97
+荷蘭	NLD	15	22
+挪威	NOR	23	32
+尼泊爾	NPL	7	11
+諾魯	NRU	11	20
+紐西蘭	NZL	38	48
+阿曼	OMN	36	73
+巴基斯坦	PAK	46	117
+巴拿馬	PAN	57	128
+秘魯	PER	52	90
+菲律賓	PHL	91	143
+帛琉	PLW	21	29
+巴布亞紐幾內亞	PNG	61	132
+波蘭	POL	8	8
+波多黎各	PRI	32	50
+北韓	PRK	20	51
+葡萄牙	PRT	67	88
+巴拉圭	PRY	0	0
+巴勒斯坦自治區	PSE	2	16
+法屬玻里尼西亞	PYF	28	38
+卡達	QAT	17	42
+羅馬尼亞	ROU	22	21
+俄羅斯	RUS	39	64
+盧安達	RWA	7	7
+沙烏地阿拉伯	SAU	41	72
+蘇丹	SDN	32	52
+塞內加爾	SEN	58	89
+新加坡	SGP	29	68
+索羅門群島	SLB	24	43
+獅子山	SLE	57	87
+薩爾瓦多	SLV	17	51
+聖馬利諾	SMR	0	2
+索馬利亞	SOM	31	59
+塞爾維亞	SRB	15	14
+南蘇丹	SSD	0	0
+聖多美普林西比	STP	25	38
+蘇利南	SUR	32	63
+斯洛伐克	SVK	5	7
+斯洛維尼亞	SVN	33	52
+瑞典	SWE	15	24
+史瓦帝尼	SWZ	5	5
+荷屬聖馬丁	SXM	31	45
+塞席爾	SYC	24	41
+敘利亞	SYR	51	64
+土克斯及開科斯群島	TCA	30	46
+查德	TCD	1	1
+多哥	TGO	38	67
+泰國	THA	106	153
+塔吉克	TJK	5	7
+土庫曼	TKM	13	14
+東帝汶	TLS	13	34
+東加	TON	16	29
+千里達及托巴哥	TTO	37	62
+突尼西亞	TUN	39	58
+土耳其	TUR	131	148
+吐瓦魯	TUV	13	21
+坦尚尼亞	TZA	179	219
+烏干達	UGA	60	62
+烏克蘭	UKR	24	25
+烏拉圭	URY	45	71
+美國	USA	251	283
+烏茲別克	UZB	7	9
+聖文森及格瑞那丁	VCT	29	48
+委內瑞拉	VEN	45	105
+英屬維京群島	VGB	31	48
+美屬維京群島	VIR	29	48
+越南	VNM	83	141
+萬那杜	VUT	18	30
+薩摩亞	WSM	16	26
+葉門	YEM	40	67
+南非	ZAF	121	153
+尚比亞	ZMB	20	26
+辛巴威	ZWE	3	5

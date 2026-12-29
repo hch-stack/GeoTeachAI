@@ -1,0 +1,13 @@
+俄羅斯與北美｜人均能源使用 · C91
+本站 https://hch-stack.github.io/GeoTeachAI/data/C91.html
+來源 https://data.worldbank.org/indicator/EG.USE.PCAP.KG.OE
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+只比較所列三地，不代表整個區域。以初級能源為基礎，非家庭用量
+2024 年｜俄羅斯、加拿大、美國 · 公斤油當量／人 · 3 筆
+The World Bank: World Development Indicators: EG.USE.PCAP.KG.OE Energy use (kg of oil equivalent per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化。
+Python 俄羅斯與北美｜人均能源使用 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C91&year=2024&chart=bar
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	代碼	年份	數值	單位
+俄羅斯	RUS	2024	5727.09458928298	公斤油當量／人
+加拿大	CAN	2024	7119.37723152695	公斤油當量／人
+美國	USA	2024	6453.63383292778	公斤油當量／人

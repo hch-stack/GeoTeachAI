@@ -1,0 +1,24 @@
+USHUAIA MALVINAS ARGENTINAS｜逐月平均氣溫 · TN-ARM00087938
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-ARM00087938.html
+緯度 -54.843 經度 -68.296
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-ARM00087938&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	9.86	29
+2	9.53	29
+3	8.5	28
+4	6.24	29
+5	4.24	29
+6	2.06	30
+7	2.14	28
+8	2.91	29
+9	4.38	30
+10	6.3	29
+11	7.66	30
+12	8.84	29

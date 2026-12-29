@@ -1,0 +1,35 @@
+第 2/2 頁，本頁 10 筆。本頁代碼 USA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.CUAT.MA.ZS.txt
+教育｜Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative) · WB-SE.PRM.CUAT.MA.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of male population ages 25+ · 187 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.PRM.CUAT.MA.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.PRM.CUAT.MA.ZS.html
+The percentage of population ages 25 and over that attained or completed primary education.
+Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11
+Caution is required when using this indicator for cross-country comparison, since the countries do not always classify degrees and qualifications at the same International Standard Classification of Education (ISCED) levels, even if they are received at roughly the same age or after a similar number of years of schooling. Also, certain educational programmes and study courses cannot be easily classified according to ISCED. This indicator only measures educational attainment in terms of level of education attained, i.e. years of schooling, and do not necessarily reveal the quality of the education (learning achievement and other impacts).
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.MA.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+美國	USA	99.5449676513672	98.3439407348633	98.6701889038086	98.7804336547852	99.0813293457031	99.6698379516602	99.0209426879883	97.2186889648438	98.9535827636719	99.1170501708984	99.1047897338867	缺值
+烏茲別克	UZB	缺值	缺值	缺值	缺值	100	100	缺值	100	100	缺值	缺值	99.1570434570312
+委內瑞拉	VEN	76.1999969482422	79.0999984741211	82.5999984741211	86.729118347168	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	缺值	缺值	84.1985855102539	84.6421432495117	缺值	91.1514587402344	87.5361328125	89.0139694213867	90.180290222168	90.3489303588867	90.9663696289062	缺值
+萬那杜	VUT	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	70.3059616088867	缺值	缺值
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	91.839973449707	缺值	缺值	缺值	缺值	缺值	缺值
+葉門	YEM	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	62.3780708312988	缺值	缺值
+南非	ZAF	缺值	74.7911376953125	80.6322708129883	84.0395126342773	85.93505859375	86.2030029296875	89.3410720825195	89.044548034668	88.3023986816406	88.9087219238281	89.9776077270508	89.3793106079102
+尚比亞	ZMB	缺值	缺值	缺值	缺值	71.4667816162109	缺值	缺值	缺值	缺值	缺值	74.7327728271484	缺值
+辛巴威	ZWE	缺值	缺值	缺值	80.1062698364258	缺值	80.5829696655273	缺值	83.1802978515625	缺值	缺值	缺值	缺值

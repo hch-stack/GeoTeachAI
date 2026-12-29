@@ -1,0 +1,7 @@
+全球｜地磁活動與極光帶 · EXT029
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT029.html
+來源 https://services.swpc.noaa.gov/products/noaa-planetary-k-index.json
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+time_tag 和 Kp 為行星尺度地磁活動，不能單獨預測某地可見極光。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

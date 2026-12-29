@@ -1,0 +1,55 @@
+西亞｜乾燥區內部淡水與城市 · RG18
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+來源 https://data.worldbank.org/indicator/ER.H2O.INTR.PC
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。人均內部可再生淡水資源：不含跨境流入，不代表可供飲用水。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。
+約旦、以色列、沙烏地阿拉伯｜2010–2021，共同有值 12 年 · 立方公尺／人、% · 36 筆
+The World Bank: World Development Indicators: ER.H2O.INTR.PC Renewable internal freshwater resources per capita (cubic meters) — AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529 | SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 以色列｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=ER.H2O.INTR.PC
+Python 以色列｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=SP.URB.TOTL.IN.ZS
+Python 以色列｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=ISR
+Python 約旦｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=JOR&metric=ER.H2O.INTR.PC
+Python 約旦｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=JOR&metric=SP.URB.TOTL.IN.ZS
+Python 約旦｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=JOR
+Python 沙烏地阿拉伯｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=SAU&metric=ER.H2O.INTR.PC
+Python 沙烏地阿拉伯｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=SAU&metric=SP.URB.TOTL.IN.ZS
+Python 沙烏地阿拉伯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=SAU
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	人均內部可再生淡水資源（立方公尺／人）	都市人口占比（%）
+約旦	JOR	2010	93.462516254872	82.2601083887084
+約旦	JOR	2011	91.171302589265	83.5505043825064
+約旦	JOR	2012	89.8890976782121	84.9592629639423
+約旦	JOR	2013	85.3373748046281	86.4627110188335
+約旦	JOR	2014	77.5730773649267	88.0371754329978
+約旦	JOR	2015	71.4530501599365	89.8881391939133
+約旦	JOR	2016	68.156604689794	90.56272794707
+約旦	JOR	2017	66.6391381233911	90.8764609714428
+約旦	JOR	2018	65.1863938982477	91.2008859099729
+約旦	JOR	2019	63.9061999415099	91.515966492507
+約旦	JOR	2020	62.7690463559532	91.8216722992319
+約旦	JOR	2021	61.6282360697596	92.117972910453
+以色列	ISR	2010	98.3787187155674	91.7316426703946
+以色列	ISR	2011	96.5773004712972	91.7304024673781
+以色列	ISR	2012	94.8106946463561	91.7276502819515
+以色列	ISR	2013	93.0578820026056	91.7227831465406
+以色列	ISR	2014	91.2886303053909	91.7151980935716
+以色列	ISR	2015	89.4977386904691	91.7042921554705
+以色列	ISR	2016	87.7603557219752	91.6894623646632
+以色列	ISR	2017	86.0753101580343	91.6701057535759
+以色列	ISR	2018	84.4328364929977	91.6456193546346
+以色列	ISR	2019	82.8363154406892	91.6154002002652
+以色列	ISR	2020	81.3881563954813	91.5788453228939
+以色列	ISR	2021	80.0307318010116	91.5353517549466
+沙烏地阿拉伯	SAU	2010	100.089717920901	82.0791668544465
+沙烏地阿拉伯	SAU	2011	95.6485222881183	82.2543876159947
+沙烏地阿拉伯	SAU	2012	91.7120542617426	82.4311918025358
+沙烏地阿拉伯	SAU	2013	86.8809604863944	82.6071884619102
+沙烏地阿拉伯	SAU	2014	84.7778747267724	82.7822571294871
+沙烏地阿拉伯	SAU	2015	80.492663395579	82.9562773406163
+沙烏地阿拉伯	SAU	2016	77.5339099400992	83.129128630626
+沙烏地阿拉伯	SAU	2017	77.4759497704049	83.300690534822
+沙烏地阿拉伯	SAU	2018	79.4799862936764	83.4708425884849
+沙烏地阿拉伯	SAU	2019	79.8302303710852	83.6394643268678
+沙烏地阿拉伯	SAU	2020	76.0636792445355	83.8064352851942
+沙烏地阿拉伯	SAU	2021	77.9616080010439	83.9716349986538

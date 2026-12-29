@@ -1,0 +1,64 @@
+南部非洲｜經濟波動 · RG65
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG65.html
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+來源 https://data.worldbank.org/indicator/SP.POP.GROW
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。實質 GDP 年增率：NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。人口年成長率：可為負值。排除區域合計和缺值。
+南非、尚比亞、辛巴威｜2010–2024，共同有值 15 年 · %、% · 45 筆
+The World Bank: World Development Indicators: NY.GDP.MKTP.KD.ZG GDP (annual % growth) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | SP.POP.GROW Population growth (annual %) — World Population Prospects, United Nations (UN), note: Derived from total population, publisher: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from total population; Demographic Statistics, Eurostat (ESTAT), note: Derived from total population; Population and Vital Statistics Report (various years), United Nations (UN), note: Derived from total population, publisher: UN Statistical Division。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 南非｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZAF&metric=NY.GDP.MKTP.KD.ZG
+Python 南非｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZAF&metric=SP.POP.GROW
+Python 南非｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=scatter&country=ZAF
+Python 尚比亞｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZMB&metric=NY.GDP.MKTP.KD.ZG
+Python 尚比亞｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZMB&metric=SP.POP.GROW
+Python 尚比亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=scatter&country=ZMB
+Python 辛巴威｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZWE&metric=NY.GDP.MKTP.KD.ZG
+Python 辛巴威｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=line&country=ZWE&metric=SP.POP.GROW
+Python 辛巴威｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG65&year=2010-2024&chart=scatter&country=ZWE
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	實質 GDP 年增率（%）	人口年成長率（%）
+南非	ZAF	2010	3.03973288127955	1.1829095702162
+南非	ZAF	2011	3.1685562785881	1.23631458705301
+南非	ZAF	2012	2.39623238465747	1.47479434391075
+南非	ZAF	2013	2.48546800826593	1.65265199501405
+南非	ZAF	2014	1.41382645223793	1.66144540694123
+南非	ZAF	2015	1.32186223678232	2.00988840160514
+南非	ZAF	2016	0.664552307858088	0.940521897823675
+南非	ZAF	2017	1.15794695181739	0.653837462693277
+南非	ZAF	2018	1.55678384721669	1.68236992028419
+南非	ZAF	2019	0.0613126059598699	1.64957495527878
+南非	ZAF	2020	-6.78301210335962	1.62216431400652
+南非	ZAF	2021	4.53309144704205	1.54055743832642
+南非	ZAF	2022	2.19486314352848	1.41397227960081
+南非	ZAF	2023	0.604036850819398	1.32810094082844
+南非	ZAF	2024	0.458708965890708	1.24951426055192
+尚比亞	ZMB	2010	10.2982233241213	3.46192274224024
+尚比亞	ZMB	2011	5.56925219263019	3.32527568350911
+尚比亞	ZMB	2012	7.59738104901994	3.24260026203654
+尚比亞	ZMB	2013	5.05753695047252	3.20268845716982
+尚比亞	ZMB	2014	4.69328316376705	3.17220342906789
+尚比亞	ZMB	2015	2.92037511217961	3.12013727876838
+尚比亞	ZMB	2016	3.75510031678988	3.09409054089327
+尚比亞	ZMB	2017	3.52586277149926	3.06754137743233
+尚比亞	ZMB	2018	4.03449389667165	3.0060186177754
+尚比亞	ZMB	2019	1.44130602603785	2.96162166175699
+尚比亞	ZMB	2020	-2.78505506545167	2.9041649369132
+尚比亞	ZMB	2021	6.23492204726448	2.81534240626742
+尚比亞	ZMB	2022	5.21122360356247	2.76365042984169
+尚比亞	ZMB	2023	5.36794285493059	2.79406758723844
+尚比亞	ZMB	2024	3.82004825518591	2.81182258530958
+辛巴威	ZWE	2010	19.6754077019323	1.61334322032425
+辛巴威	ZWE	2011	14.1939156801139	1.7726514046574
+辛巴威	ZWE	2012	16.6654290410338	1.62306467591426
+辛巴威	ZWE	2013	1.98948554025236	1.40792169753746
+辛巴威	ZWE	2014	2.3769856166342	1.37169405347957
+辛巴威	ZWE	2015	1.77985356392159	1.3399592762046
+辛巴威	ZWE	2016	0.755794058552326	1.38820029316449
+辛巴威	ZWE	2017	4.73441117758451	1.44285382068925
+辛巴威	ZWE	2018	5.00992154297609	1.48741637841697
+辛巴威	ZWE	2019	-6.33244976028537	1.56353351552455
+辛巴威	ZWE	2020	-7.81695060188795	1.65935280874134
+辛巴威	ZWE	2021	8.46801676808026	1.72601114303872
+辛巴威	ZWE	2022	6.13926327570195	1.7062092862652
+辛巴威	ZWE	2023	5.35086879098343	1.67709591394986
+辛巴威	ZWE	2024	1.74206482472641	1.7804822981922

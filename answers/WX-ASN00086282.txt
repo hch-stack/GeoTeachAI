@@ -1,0 +1,25 @@
+墨爾本 MELBOURNE AIRPORT｜月降水量、雨日與日最高最低均溫 · WX-ASN00086282
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00086282.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00086282.html
+緯度 -37.6655 經度 144.8321
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00086282&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00086282&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	39.29	4.97	26.96	14.22	30
+2	41.41	4.4	26.72	14.36	30
+3	37.54	5.2	24.37	12.8	30
+4	42.53	6.38	20.5	10.1	29
+5	34.04	7.31	16.66	8.23	29
+6	42.02	8.14	14.01	6.44	29
+7	32.94	8.29	13.41	5.74	28
+8	39.16	8.83	14.72	6.0	29
+9	46.48	8.9	17.05	7.19	29
+10	49.27	8.52	19.96	8.68	29
+11	60.13	7.43	22.55	10.63	30
+12	52.47	5.9	24.79	12.28	30

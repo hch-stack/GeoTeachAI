@@ -1,0 +1,7 @@
+全球｜自然事件位置與時間 · EXT019
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT019.html
+來源 https://eonet.gsfc.nasa.gov/api/v3/events?limit=5
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+events 僅五例，geometry 可能含多個日期，位置數不是事件數。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

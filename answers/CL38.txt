@@ -1,0 +1,36 @@
+西非｜大西洋沿岸乾濕差異 · CL38
+本站 https://hch-stack.github.io/GeoTeachAI/data/CL38.html
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-17.45&latitude=14.69&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-10.8&latitude=6.31&format=JSON
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度 · 24 筆
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+Python 達卡市｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL38&year=2001-2025&chart=climate&place=%E9%81%94%E5%8D%A1%E5%B8%82
+Python 蒙羅維亞｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL38&year=2001-2025&chart=climate&place=%E8%92%99%E7%BE%85%E7%B6%AD%E4%BA%9E
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+樣點	查詢經度	查詢緯度	月	二公尺均溫攝氏	平均每日降水毫米
+達卡市	-17.45	14.69	1	21.88	0.34
+達卡市	-17.45	14.69	2	20.53	0.3
+達卡市	-17.45	14.69	3	20.46	0.1
+達卡市	-17.45	14.69	4	20.62	0.2
+達卡市	-17.45	14.69	5	22.24	0.08
+達卡市	-17.45	14.69	6	24.87	0.45
+達卡市	-17.45	14.69	7	26.64	2.55
+達卡市	-17.45	14.69	8	27.33	6.17
+達卡市	-17.45	14.69	9	27.79	5.68
+達卡市	-17.45	14.69	10	28.24	1.59
+達卡市	-17.45	14.69	11	26.89	0.31
+達卡市	-17.45	14.69	12	24.31	0.41
+蒙羅維亞	-10.8	6.31	1	26.82	0.35
+蒙羅維亞	-10.8	6.31	2	27.33	0.82
+蒙羅維亞	-10.8	6.31	3	27.56	1.43
+蒙羅維亞	-10.8	6.31	4	27.68	1.98
+蒙羅維亞	-10.8	6.31	5	27.28	3.53
+蒙羅維亞	-10.8	6.31	6	26.24	7.52
+蒙羅維亞	-10.8	6.31	7	25.21	8.3
+蒙羅維亞	-10.8	6.31	8	24.92	12.86
+蒙羅維亞	-10.8	6.31	9	25.33	8.84
+蒙羅維亞	-10.8	6.31	10	25.97	6.77
+蒙羅維亞	-10.8	6.31	11	26.47	2.62
+蒙羅維亞	-10.8	6.31	12	26.64	1.18

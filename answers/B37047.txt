@@ -1,0 +1,7 @@
+生物紀錄分布｜PLADIAS.SK dataset: Complex information and monitoring system of the SNC SR [Komplexný informačný a monitorovací systém ŠOPSR] · B37047
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/B37047.html
+來源 https://api.gbif.org/v1/occurrence/search?datasetKey=a7bdcc19-4550-4596-aa85-a9a46a77ae45&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+來源 https://doi.org/10.15468/hvm7k8
+來源 https://www.gbif.org/dataset/a7bdcc19-4550-4596-aa85-a9a46a77ae45
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

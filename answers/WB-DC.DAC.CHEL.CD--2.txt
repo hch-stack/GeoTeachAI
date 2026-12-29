@@ -1,0 +1,35 @@
+第 2/2 頁，本頁 16 筆。本頁代碼 TUR 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CHEL.CD.txt
+經濟與債務｜Net bilateral aid flows from DAC donors, Switzerland (current US$) · WB-DC.DAC.CHEL.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Net bilateral aid flows from DAC donors, Switzerland (current US$) · 151 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/DC.DAC.CHEL.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DC.DAC.CHEL.CD.html
+Net bilateral aid flows from DAC donors are the net disbursements of official development assistance (ODA) or official aid from the members of the Development Assistance Committee (DAC). Net disbursements are gross disbursements of grants and loans minus repayments of principal on earlier loans. ODA consists of loans made on concessional terms (with a grant element of at least 25 percent, calculated at a rate of discount of 10 percent) and grants made to promote economic development and welfare in countries and territories in the DAC list of ODA recipients. Official aid refers to aid flows from official donors to countries and territories in part II of the DAC list of recipients: more advanced countries of Central and Eastern Europe, the countries of the former Soviet Union, and certain advanced developing countries and territories. Official aid is provided under terms and conditions similar to those for ODA. Part II of the DAC List was abolished in 2005. The collection of data on official aid and other resource flows to Part II countries ended with 2004 data. DAC members are Australia, Austria, Belgium, Canada, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Japan, Korea, Luxembourg, The Netherlands, New Zealand, Norway, Poland, Portugal, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States, and European Union Institutions. Regional aggregates include data for economies not specified elsewhere. World and income group totals include aid not allocated by country or region. Data are in current U.S. dollars.
+Development Assistance Committee, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
+Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
+
+Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+土耳其	TUR	1049999.95231628	5900000.09536743	5829999.92370605	479999.989271164	250000	2867788.07640076	2531688.92860413	3889673.9482879597	3584774.9710083	2794100.04615784	2752527.9521942097	7501901.1497497605
+坦尚尼亞	TZA	18959999.084472697	19040000.915527303	12659999.8474121	23600000.3814697	19120000.8392334	32312301.635742202	31836095.809936497	28006345.7489014	30882289.8864746	33042572.021484405	32520778.6560059	34664356.231689505
+烏干達	UGA	12520000.4577637	8909999.84741211	1210000.03814697	3349999.90463257	1789999.96185303	2402657.03201294	3484672.06954956	3601146.93641663	2903186.08283997	3389897.1080779997	2865845.9186554	3154453.9928436303
+烏克蘭	UKR	缺值	缺值	缺值	13449999.8092651	15460000.038146999	31400289.5355225	30416875.8392334	31287279.129028298	34285354.6142578	45814983.3679199	235875350.95214802	160534118.65234402
+烏拉圭	URY	90000.0035762787	50000.0007450581	140000.000596046	400000.00596046395	39999.9991059303	52120.000123977705	缺值	缺值	缺值	缺值	缺值	缺值
+烏茲別克	UZB	缺值	460000.00834465	839999.973773956	6599999.90463257	1000000	4847270.01190186	3143436.9087219196	3552270.8892822303	7953238.96408081	6645545.95947266	6104641.91436768	11633997.9171753
+聖文森及格瑞那丁	VCT	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	54584.9986374378	缺值	缺值
+委內瑞拉	VEN	59999.9986588955	缺值	660000.026226044	100000.00149011599	29999.999329447703	36890.9984827042	2365175.96244812	6673336.02905273	10844736.0992432	12528100.9674072	10336677.5512695	10306882.858276399
+越南	VNM	759999.990463257	4840000.15258789	10670000.076293899	18239999.7711182	25799999.237060502	24794376.373291	19093435.2874756	12233775.138855	22394304.2755127	21808496.4752197	12516945.8389282	8289623.260498051
+萬那杜	VUT	3160000.08583069	缺值	19999.9995529652	缺值	缺值	434529.989957809	254739.999771118	92675.0004291534	189334.005117416	57112.0008826256	92385.0014805794	89868.001639843
+薩摩亞	WSM	缺值	缺值	缺值	缺值	50000.0007450581	缺值	缺值	缺值	缺值	缺值	88858.999311924	67509.0029835701
+科索沃	XKX	缺值	缺值	缺值	缺值	52709999.0844727	27473442.0776367	17952886.5814209	19667625.4272461	20001436.2335205	21426387.786865197	21186656.9519043	22290618.8964844
+葉門	YEM	2190000.05722046	3019999.98092651	9999.99977648258	缺值	4079999.92370605	11485222.8164673	15770393.371582	16334888.458252	14828449.249267599	16917676.925659202	16633897.781372098	19764587.4023438
+南非	ZAF	缺值	8590000.15258789	5349999.90463257	7929999.82833862	7449999.80926514	15219998.3596802	15748869.8959351	10775402.0690918	17586931.2286377	13420413.9709473	19395801.544189498	20953443.527221702
+尚比亞	ZMB	419999.986886978	910000.026226044	439999.997615814	1320000.05245209	610000.014305115	465521.00777625997	254364.013671875	604601.979255676	787531.018257141	736340.999603271	2939517.0211792	2615194.08226013
+辛巴威	ZWE	4940000.05722046	13550000.1907349	370000.00476837205	1610000.01430511	6949999.80926514	11273759.841918899	12309078.2165527	9809221.2677002	9621595.38269043	11640667.9153442	12225758.5525513	9719615.9362793

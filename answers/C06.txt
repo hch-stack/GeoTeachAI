@@ -1,0 +1,25 @@
+各觀光據點逐月人次 · C06
+本站 https://hch-stack.github.io/GeoTeachAI/data/C06.html
+來源 https://data.gov.tw/dataset/8116
+政府資料開放授權條款第1版 https://data.gov.tw/license
+節錄四據點，各月相加已核對原表全年合計。入場人次不等於不重複人數，各據點計數方式可能不同。
+2024 · 人次 · 12 筆
+交通部觀光署 · 8116 · 各觀光據點逐月人次 · GeoTeachAI 教學節錄及整理
+Python 2024｜鵝鑾鼻公園逐月人次 https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E9%B5%9D%E9%91%BE%E9%BC%BB%E5%85%AC%E5%9C%92
+Python 2024｜貓鼻頭公園逐月人次 https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E8%B2%93%E9%BC%BB%E9%A0%AD%E5%85%AC%E5%9C%92
+Python 2024｜國立故宮博物院逐月人次 https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2
+Python 2024｜國立故宮博物院南部院區逐月人次 https://hch-stack.github.io/GeoTeachAI/?id=C06&year=2024&chart=line&metric=%E5%9C%8B%E7%AB%8B%E6%95%85%E5%AE%AE%E5%8D%9A%E7%89%A9%E9%99%A2%E5%8D%97%E9%83%A8%E9%99%A2%E5%8D%80
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	鵝鑾鼻公園	貓鼻頭公園	國立故宮博物院	國立故宮博物院南部院區
+1	15371	7313	159124	52481
+2	32321	14800	160560	85569
+3	23565	15980	171660	54347
+4	28497	18525	134904	93150
+5	22485	16102	138863	65049
+6	25610	17494	132141	78041
+7	28517	13370	135498	123997
+8	25575	8799	161104	140155
+9	16830	11733	133433	61506
+10	22978	17280	160396	85257
+11	24950	17280	180629	59415
+12	31741	20372	206682	97746

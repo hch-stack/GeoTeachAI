@@ -1,0 +1,7 @@
+阿根廷｜省級行政區中心點 · EXT114
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT114.html
+來源 https://apis.datos.gob.ar/georef/api/provincias
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+provincias 含 id、nombre、centroide，中心點不是邊界或省會位置。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

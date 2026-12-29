@@ -1,0 +1,30 @@
+第 2/2 頁，本頁 9 筆。本頁代碼 VCT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.NCOM.ZS.txt
+人口與健康｜Cause of death, by non-communicable diseases (% of total) · WB-SH.DTH.NCOM.ZS
+2000、2010、2015、2019、2020、2021、2022、2023 · Percentage · 185 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.DTH.NCOM.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.NCOM.ZS.html
+Cause of death refers to the share of all deaths for all ages by underlying causes. Non-communicable diseases include cancer, diabetes mellitus, cardiovascular diseases, digestive diseases, skin diseases, musculoskeletal diseases, and congenital anomalies.
+Global Health Estimates, World Health Organization (WHO), uri: https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-leading-causes-of-death, note: Derived based on the data from Global Health Estimates  Deaths by Cause, Age, Sex, by Country and by Region, 2000-2023
+Limited data availability on health status remains a major constraint in assessing health conditions in low-and middle-income countries. Surveillance systems are often weak or absent for major public health issues, and available estimates of disease prevalence and incidence may be incomplete or unreliable. National capacities and commitments to data collection and reporting vary significantly. To address these gaps and enhance reliability and comparability, the World Health Organization (WHO) produces estimates using epidemiological models. The COVID-19 pandemic introduced exceptional challenges. Even in countries with relatively complete vital registration systems, excess mortality may have been misclassified between COVID-19 and other causes of death. In countries lacking comprehensive registration systems, greater reliance on modelled estimates may have resulted in underestimation or redistribution of deaths from specific causes, particularly cardiovascular diseases and other non-communicable diseases.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2000
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2015
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2010	2015	2019	2020	2021	2022	2023
+聖文森及格瑞那丁	VCT	74.9475599761902	77.545155792145	76.9899401684486	82.8800282465092	74.3444125903005	72.5047319335277	69.6630612677499	81.1153245783378
+委內瑞拉	VEN	64.8001902622878	66.399899794494	67.4414029850715	73.7487391124563	76.1093194279794	73.5729074679377	79.8184232344641	82.0215663712966
+越南	VNM	65.1892709280787	73.0672675576511	76.1331374515773	78.3950079360926	79.5315833348932	70.7318880960389	77.1428089069904	80.9923128403237
+萬那杜	VUT	52.0264910476753	69.0336688978463	73.7583018430157	76.0368892084419	74.7378149532461	70.3772883360426	75.3999630026056	77.215599154067
+薩摩亞	WSM	75.1938262449789	78.3444338496054	79.8151815976079	80.3147850600915	78.2119415302204	69.4487756801909	76.9513709404929	79.1974901797525
+葉門	YEM	40.0697506817939	50.9495230695918	49.4226392437221	45.4014668273915	43.7762929468547	44.8552305261791	55.5938412362866	55.7049272569618
+南非	ZAF	32.9413130876897	42.6704688242703	52.8766764727458	55.9922168224462	42.6441486397861	35.596061393374	50.705392696274	56.8989247393084
+尚比亞	ZMB	16.7323930916042	28.4993336208392	30.5376547131286	31.6813341210691	29.3917509596596	27.111706504139	36.2457156846811	36.5584201208507
+辛巴威	ZWE	17.2716018064542	25.709295878117	39.0895151091785	43.698487144058	38.0258620787546	30.7746327829025	41.4172763083953	44.7818620837971

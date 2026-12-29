@@ -1,0 +1,8 @@
+溫度排名與估計不確定度 · G-TH5306
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-TH5306.html
+來源 https://planetarycomputer.microsoft.com/api/stac/v1/collections/landsat-c2-l2/items/LC09_L2SP_117043_20240812_02_T1
+來源 https://planetarycomputer.microsoft.com/api/data/v1/item/bbox/121.40,24.97,121.66,25.15.tif?collection=landsat-c2-l2&item=LC09_L2SP_117043_20240812_02_T1&assets=lwir11&assets=qa_pixel&assets=cdist&assets=qa&assets=red&assets=nir08
+來源 https://doi.org/10.5066/P9OGBGM6
+來源 https://www.usgs.gov/landsat-missions/landsat-data-access
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

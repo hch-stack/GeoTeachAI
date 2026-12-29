@@ -1,0 +1,37 @@
+第 2/2 頁，本頁 12 筆。本頁代碼 TUV 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.STA.SMSS.ZS.txt
+人口與健康｜People using safely managed sanitation services (% of population) · WB-SH.STA.SMSS.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · % of population · 146 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.STA.SMSS.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SMSS.ZS.html
+The percentage of people using improved sanitation facilities that are not shared with other households and where excreta are safely disposed of in situ or transported and treated offsite. Improved sanitation facilities include flush/pour flush to piped sewer systems, septic tanks or pit latrines: ventilated improved pit latrines, composting toilets or pit latrines with slabs.
+WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene, World Health Organization (WHO), uri: washdata.org, note: Aggregate data by groups are computed based on the groupings for the World Bank fiscal year in which the data was released by the WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene., publisher: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene (washdata.org), date accessed: 2025-09-30, date published: 2025-08-25;
+UN Children's Fund (UNICEF), uri: washdata.org, note: WHO/UNICEF Joint Monitoring Programme (JMP) for Water Supply, Sanitation and Hygiene
+There are three main ways to meet the criteria for having a safely managed sanitation service (People should use improved sanitation facilities that are not shared with other households, and the excreta produced should either be: treated and disposed of in situ; stored temporarily and then emptied, transported and treated off-site, or transported through a sewer with wastewater and then treated off-site).  Many countries lack information on either wastewater treatment or the management of on-site sanitation. A national estimate is produced if information is available for the dominant type of sanitation system.  If no information is available, it is assumed that 50 percent is safely managed.  Regional and income group estimates are made when data are available for at least 30 percent of the population.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2024
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+吐瓦魯	TUV	41.3513297872914	42.8532731373796	44.1825193194477	42.048962093054	40.9527895856244	40.6156850054133	40.291787763271	39.9804434662451	39.6811638088254	39.6596468583589	39.7052193077986
+坦尚尼亞	TZA	2.92357882617789	9.14222841634085	15.2134975605316	19.9519712553614	22.6853471398848	23.6164485665611	24.5591981774851	25.5140643400153	26.4821347699278	27.4640099762315	28.4607925768988
+烏干達	UGA	12.6746121715949	14.3336462111401	15.9757129262487	17.5923436305361	18.5408820906244	18.8535292520553	19.1642487609885	19.4730265565705	19.7718123749113	20.0682333586538	20.3622611691786
+烏克蘭	UKR	87.6134549498683	88.8490202627838	90.3691984341919	91.5434862097756	91.8824781598657	91.9949462568099	92.0809476826113	92.1603539567698	92.239044593903	92.3169278173799	92.3938896027806
+美國	USA	96.6668983878009	96.8047868614219	96.936481049884	96.936314954317	96.9453371131465	96.9499539004944	96.9553810977775	96.9616503364943	96.9687421072789	96.976678277341	97.0094700141013
+烏茲別克	UZB	74.1672620050643	74.0708787598121	73.8886431329817	74.1561093900966	74.3513561498096	74.4078136280179	74.4584404813266	74.5029677736936	74.541112594431	74.5728186267873	74.5975903651394
+委內瑞拉	VEN	25.0783478195859	24.461278507342	24.1572759855189	24.9133426823954	25.3862024948199	25.5438224322947	25.5015586493615	25.3276445368923	26.0166822447189	26.0166822447189	26.0166822447189
+越南	VNM	31.1190401061869	34.7245467296837	37.6020986843231	40.3059817642889	41.8314007846488	42.3227286234326	42.8052647583983	43.2790106976745	43.8338633932341	44.3925902294419	45.3744041929296
+薩摩亞	WSM	41.7532636107297	42.0301847412413	42.3583035259714	41.8585513263883	42.9504172650166	43.2514307957465	43.5053272953739	43.6921183628493	43.8786051431171	43.9976098473399	44.1167316650394
+葉門	YEM	34.9089857846865	35.6402973703135	36.223993062181	36.9005106057875	39.0332835614846	39.7321564737999	40.4244732480623	41.1096886567826	41.788080869843	42.45834661518	43.1211742417875
+南非	ZAF	47.3853740387978	50.4146386269792	53.2837080589849	57.3282521062523	63.2302423520592	65.2819973489449	67.3770392793516	69.5158219561238	71.6989181538002	73.1701747518366	73.7806370822536
+辛巴威	ZWE	30.9160491597167	30.6667829595932	29.094663603634	26.0937935723538	24.5870922531822	24.121977841536	23.8796842065679	23.6312840598875	23.6132146077653	23.5892518501087	23.5592013201954

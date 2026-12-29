@@ -1,0 +1,28 @@
+第 3/3 頁，本頁 2 筆。本頁代碼 ZMB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.2024.MA.5Y.txt
+人口與健康｜Population ages 20-24, male (% of male population) · WB-SP.POP.2024.MA.5Y
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Percentage · 217 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.POP.2024.MA.5Y
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.2024.MA.5Y.html
+Male population between the ages 20 to 24 as a percentage of the total male population.
+World Population Prospects, United Nations (UN), publisher: UN Population Division
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.2024.MA.5Y&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+尚比亞	ZMB	9.27107899234057	9.6362814397396	9.89306485930907	9.88047962835872	9.74343757757097	9.35819804545594	9.3520912999063	9.36614464292663	9.37799025816855	9.38854870503656	9.39575833100475	9.40749970164528	9.43383233775571	9.47742473644655
+辛巴威	ZWE	8.83763902299285	7.77079858115233	10.0530467933541	11.8480705070004	9.95036933866549	8.11155983747175	7.89293086730688	8.16575876496285	8.5556810392875	8.98090888766371	9.37590057147874	9.70698438689908	9.95555163749276	10.116685284061

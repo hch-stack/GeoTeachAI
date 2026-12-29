@@ -1,0 +1,14 @@
+亞洲高原的南北排列 · PH26
+本站 https://hch-stack.github.io/GeoTeachAI/data/PH26.html
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+圖資 5.0.0，比例尺 1:50,000,000 · 度 · 4 筆
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Python 亞洲高原的南北排列 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=PH26&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地名	原名	索引	最西經度	最東經度	最南緯度	最北緯度
+德干高原	DECCAN PLATEAU	104	74.197	81.264	12.463	20.113
+青藏高原	PLATEAU OF TIBET	38	73.037	104.112	26.86	40.141
+蒙古高原	MONGOLIAN PLATEAU	103	97.322	115.184	41.849	50.661
+中西伯利亞高原	CENTRAL SIBERIAN PLATEAU	102	88.367	130.059	58.12	71.412

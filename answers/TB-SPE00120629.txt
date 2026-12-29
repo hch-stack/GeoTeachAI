@@ -1,0 +1,26 @@
+DAROCA｜逐月平均氣溫（1961–1990） · TB-SPE00120629
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-SPE00120629.html
+緯度 41.1144 經度 -1.4106
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-SPE00120629.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-SPE00120629&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-SPE00120629&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	4.14	4.54	0.4	30	30
+2	5.53	5.69	0.16	30	30
+3	7.42	8.64	1.22	30	30
+4	9.83	10.97	1.14	30	30
+5	13.8	15.23	1.43	30	30
+6	18.08	19.9	1.82	30	30
+7	21.81	22.93	1.12	30	30
+8	21.47	22.97	1.5	30	30
+9	18.22	18.36	0.14	30	30
+10	13.0	13.78	0.78	30	30
+11	7.44	8.13	0.69	30	30
+12	4.52	5.11	0.59	30	30

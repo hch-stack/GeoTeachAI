@@ -1,0 +1,45 @@
+第 2/2 頁，本頁 18 筆。本頁代碼 TUV 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRR.txt
+教育｜School enrollment, secondary (% gross) · WB-SE.SEC.ENRR
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of population in the 5-year age group immediately following primary education · 207 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.SEC.ENRR
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.SEC.ENRR.html
+Gross enrollment ratio is the ratio of total enrollment, regardless of age, to the population of the age group that officially corresponds to the level of education shown. Secondary education completes the provision of basic education that began at the primary level, and aims at laying the foundations for lifelong learning and human development, by offering more subject- or skill-oriented instruction using more specialized teachers.
+Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11
+Enrollment indicators are based on annual school surveys, but do not necessarily reflect actual attendance or dropout rates during the year. Also, the length of education differs across countries and can influence enrollment rates, although the International Standard Classification of Education (ISCED) tries to minimize the difference. For example, a shorter duration for primary education tends to increase the rate; a longer one to decrease it (in part because older children are more at risk of dropping out). Moreover, age at enrollment may be inaccurately estimated or misstated, especially in communities where registration of births is not strictly enforced.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+吐瓦魯	TUV	83.78016	缺值	缺值	缺值	缺值	87.62746	78.74187	80.21978	77.07715134	88.88048411	92.08688906	93.27531646	90.65716548	98.35809226
+坦尚尼亞	TZA	缺值	5.09505	缺值	缺值	31.89205	26.09067	28.59338974	30.18242633	30.92059386	28.23133	缺值	缺值	缺值	缺值
+烏干達	UGA	11.01821	10.64594	缺值	缺值	26.61519564	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+烏克蘭	UKR	96.54132	缺值	95.45776	91.32015	96.73458	85.37572	80.92408	79.53301	79.36994	79.44346	缺值	87.08238	86.1695	82.81278
+烏拉圭	URY	82.03962	84.93714	96.85113	102.75095	98.6643	108.0433	117.76906	119.84853	116.99183	120.23649	121.13793	122.47146	121.76856	缺值
+美國	USA	97.01758	94.17387	缺值	95.05248	缺值	97.65255	99.27558	100.06343	100.50982	101.19249	97.47349	缺值	97.17587	缺值
+烏茲別克	UZB	101.25714	93.11754	缺值	87.86533	89.98356	92.24281249	94.94650965	96.20747	90.06429702	86.05623952	86.92143927	86.53407474	96.83992223	98.11984149
+聖文森及格瑞那丁	VCT	缺值	缺值	78.97356	89.92277	110.65272	114.02284	缺值	127.1875	127.8444	130.4891	128.1823	125.381	124.8718	122.8917197
+委內瑞拉	VEN	53.38533	缺值	59.07729	73.34353	80.7241	88.83022	缺值	缺值	缺值	缺值	96.79067	97.22961	97.79082	缺值
+英屬維京群島	VGB	88.583	缺值	96.06349	106.81044	105.8977	99.21684	缺值	缺值	缺值	75.20161	72.28403	70.4464	75.58331	缺值
+美屬維京群島	VIR	106.12916	121.84592	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	35.11791	缺值	缺值	缺值	缺值	89.45483413	92.83777108	94.65462168	93.19213895	92.76902092	93.41234341	缺值	缺值	缺值
+萬那杜	VUT	缺值	缺值	34.47639	缺值	55.24012108	57.25102	缺值	缺值	59.1688	62.94331	81.95512821	127.35772	缺值	缺值
+薩摩亞	WSM	缺值	78.03206	77.38792	81.77514	84.0353	87.56021	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+葉門	YEM	缺值	缺值	缺值	40.53071	39.06623	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	67.80695	缺值	74.31938	80.42034	86.5922	104.62281	101.39961	103.78912	103.50117	106.4433	104.53507	104.13348	103.51932	缺值
+尚比亞	ZMB	20.56504	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	56.78893	缺值
+辛巴威	ZWE	45.16928	40.17832	40.01793	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

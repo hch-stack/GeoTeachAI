@@ -1,0 +1,8 @@
+紐約海平面在兩個十年間如何變化？ · G-OC48A
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-OC48A.html
+來源 https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?begin_date=20050101&end_date=20241231&station=8518750&product=monthly_mean&datum=MSL&time_zone=gmt&units=metric&format=csv
+來源 https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8518750.json
+來源 https://api.tidesandcurrents.noaa.gov/api/prod/
+來源 https://oceanservice.noaa.gov/disclaimer.html
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

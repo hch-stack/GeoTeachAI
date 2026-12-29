@@ -1,0 +1,41 @@
+第 2/2 頁，本頁 5 筆。本頁代碼 VUT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.AST.TOTL.GD.ZS.txt
+公共部門｜Net acquisition of financial assets (% of GDP) · WB-GC.AST.TOTL.GD.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · % · 138 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/GC.AST.TOTL.GD.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-GC.AST.TOTL.GD.ZS.html
+Net acquisition of government financial assets includes domestic and foreign financial claims, SDRs, and gold bullion held by monetary authorities as a reserve asset. The net acquisition of financial assets should be offset by the net incurrence of liabilities. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.
+Government Finance Statistics Yearbook and data files, International Monetary Fund (IMF)
+For most countries central government finance data have been consolidated into one account, but for others only budgetary central government accounts are available. Countries reporting budgetary data are noted in the country metadata. Because budgetary accounts may not include all central government units (such as social security funds), they usually provide an incomplete picture. In federal states the central government accounts provide an incomplete view of total public finance.
+
+
+
+
+
+
+
+
+
+Data on government revenue and expense are collected by the IMF through questionnaires to member countries and by the Organisation for Economic Co-operation and Development (OECD). Despite IMF efforts to standardize data collection, statistics are often incomplete, untimely, and not comparable across countries.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.AST.TOTL.GD.ZS&plot=2024
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+萬那杜	VUT	-3.5328038848702517	缺值	缺值	缺值	-0.9797526001600098	6.696903223384286	2.9416391044710632	8.199427644065898	3.054400790540771	0.5137136950602228	-2.537028117285809	0.840858665083874	缺值
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	-1.5332376169277886	1.5153319986490512	1.89745812122127	5.673559149628031	-0.2039368953940091	4.090352943783055	1.9434243720559328	缺值
+南非	ZAF	0.11621239578446434	0.027933820549872704	-0.09854358753452583	2.0448542040199116	2.3259109922800874	0.31548726967983015	-0.28699732315229537	1.659127825019392	2.532467958661029	-0.30544180219065936	0.02520296379653407	-0.13203550868210542	0.805853331658194
+尚比亞	ZMB	1.56140815246162	缺值	缺值	缺值	1.0907473766707236	4.270403407021447	0.23853790508388695	0.35155766151540274	1.4064174264119231	2.1308055591747848	5.334179024631556	-2.1830541625206488	-0.2675554451724361
+辛巴威	ZWE	缺值	缺值	缺值	缺值	缺值	1.3104122164760592	-0.23811997393149362	缺值	缺值	缺值	缺值	缺值	缺值

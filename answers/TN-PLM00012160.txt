@@ -1,0 +1,25 @@
+ELBLAG MILEJEWO｜逐月平均氣溫 · TN-PLM00012160
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-PLM00012160.html
+緯度 54.167 經度 19.433
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-PLM00012160.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-PLM00012160&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-2.01	30
+2	-1.12	29
+3	2.11	30
+4	7.6	30
+5	12.02	28
+6	15.37	30
+7	17.65	30
+8	17.54	30
+9	13.18	30
+10	8.02	29
+11	3.25	30
+12	-0.44	30

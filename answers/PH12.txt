@@ -1,0 +1,12 @@
+山口高度與交通條件 · PH12
+本站 https://hch-stack.github.io/GeoTeachAI/data/PH12.html
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。
+圖資 5.0.0，比例尺 1:10,000,000 · 度、公尺 · 2 筆
+Natural Earth，圖資 5.0.0，比例尺 1:10,000,000，GeoTeachAI 篩選、譯註及整理。
+Python 山口高度與交通條件 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=PH12&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地名	原名	索引	經度	緯度	圖載高程公尺
+開伯爾山口	Khyber Pass	242	71.0978	34.0984	1070.0
+奇爾庫特山口	Chilkoot Pass	436	-135.2951	59.7037	1067.0

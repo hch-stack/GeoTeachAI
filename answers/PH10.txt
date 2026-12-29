@@ -1,0 +1,12 @@
+南極冰穹與文森山 · PH10
+本站 https://hch-stack.github.io/GeoTeachAI/data/PH10.html
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。
+圖資 5.0.0，比例尺 1:10,000,000 · 度、公尺 · 2 筆
+Natural Earth，圖資 5.0.0，比例尺 1:10,000,000，GeoTeachAI 篩選、譯註及整理。
+Python 南極冰穹與文森山 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=PH10&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地名	原名	索引	經度	緯度	圖載高程公尺
+冰穹A	Dome A (Argus)	102	77.3477	-80.356	4093.0
+文森山	Vinson Massif	103	-85.6337	-78.5294	4892.0

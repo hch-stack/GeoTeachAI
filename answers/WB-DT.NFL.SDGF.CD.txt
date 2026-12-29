@@ -1,0 +1,124 @@
+經濟與債務｜Net official flows from UN agencies, SDGFUND (current US$) · WB-DT.NFL.SDGF.CD
+2021、2022 · Net official flows from UN agencies, SDGFUND (current US$) · 109 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/DT.NFL.SDGF.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.SDGF.CD.html
+Net official flows from UN agencies are the net disbursements of total official flows from the UN agencies. Total official flows are the sum of Official Development Assistance (ODA) or official aid and Other Official Flows (OOF) and represent the total disbursements by the official sector at large to the recipient country. Net disbursements are gross disbursements of grants and loans minus repayments of principal on earlier loans. ODA consists of loans made on concessional terms (with a grant element of at least 25 percent, calculated at a rate of discount of 10 percent) and grants made to promote economic development and welfare in countries and territories in the DAC list of ODA recipients. Official aid refers to aid flows from official donors to countries and territories in part II of the DAC list of recipients: more advanced countries of Central and Eastern Europe, the countries of the former Soviet Union, and certain advanced developing countries and territories. Official aid is provided under terms and conditions similar to those for ODA. Part II of the DAC List was abolished in 2005. The collection of data on official aid and other resource flows to Part II countries ended with 2004 data. OOF are transactions by the official sector whose main objective is other than development-motivated, or, if development-motivated, whose grant element is below the 25 per cent threshold which would make them eligible to be recorded as ODA. The main classes of transactions included here are official export credits, official sector equity and portfolio investment, and debt reorganization undertaken by the official sector at nonconcessional terms (irrespective of the nature or the identity of the original creditor). UN agencies are United Nations includes the United Nations Children's Fund (UNICEF), United Nations Relief and Works Agency for Palestine Refugees in the Near East (UNRWA), World Food Programme (WFP), International Fund for Agricultural Development (IFAD), United Nations Development Programme(UNDP), United Nations Population Fund (UNFPA), United Nations Refugee Agency (UNHCR), Joint United Nations Programme on HIV/AIDS (UNAIDS), United Nations Regular Programme for Technical Assistance (UNTA), United Nations Peacebuilding Fund (UNPBF), International Atomic Energy Agency (IAEA), World Health Organization (WHO), United Nations Economic Commission for Europe (UNECE), Food and Agriculture Organization of the United Nations (FAO), International Labour Organization (ILO), United Nations Environment Programme (UNEP), World Tourism Organization (UNWTO), United Nations Institute for Disarmament Research (UNIDIR), United Nations Capital Development Fund (UNCDF), WHO-Strategic Preparedness and Response Plan (SPRP), United Nations Women (UNWOMEN), Covid-19 Response and Recovery Multi-Partner Trust Fund (UNCOVID), Joint Sustainable Development Goals Fund (SDGFUND), Central Emergency Response Fund (CERF), WTO-International Trade Centre (WTO-ITC), United Nations Conference on Trade and Development (UNCTAD), and United Nations Industrial Development Organization (UNIDO). Data are in current U.S. dollars.
+Development Assistance Committee, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2021	2022
+阿富汗	AFG	缺值	248775.005340576
+安哥拉	AGO	100000.00149011599	缺值
+阿爾巴尼亞	ALB	629999.995231628	427500.009536743
+阿根廷	ARG	1115000.0095367401	-6581.00005239248
+亞美尼亞	ARM	499170.00532150303	250000
+亞塞拜然	AZE	缺值	499994.993209839
+蒲隆地	BDI	490090.012550354	250000
+貝南	BEN	418000.01263618504	249246.00124359102
+布吉納法索	BFA	缺值	250000
+孟加拉	BGD	1448549.98588562	228496.99854850798
+波士尼亞與赫塞哥維納	BIH	缺值	749930.97782135
+白俄羅斯	BLR	缺值	689867.9733276371
+貝里斯	BLZ	缺值	609147.012233734
+玻利維亞	BOL	缺值	433822.005987167
+巴西	BRA	977419.972419739	-11194.0000206232
+不丹	BTN	379999.99523162795	492049.992084503
+波札那	BWA	缺值	750000
+象牙海岸	CIV	缺值	250000
+喀麥隆	CMR	500000	缺值
+剛果	COD	500000	250000
+剛果	COG	860000.014305115	250000
+哥倫比亞	COL	642799.973487854	缺值
+葛摩	COM	593200.027942657	725199.997425079
+維德角	CPV	缺值	1102774.97768402
+哥斯大黎加	CRI	1444779.99210358	-4772.00001478195
+古巴	CUB	500000	610199.987888336
+吉布地	DJI	缺值	722500.026226044
+多明尼加共和國	DOM	缺值	612645.983695984
+厄瓜多	ECU	1305809.97467041	202086.001634598
+埃及	EGY	524160.02750396694	190290.00401496902
+厄利垂亞	ERI	缺值	250000
+斐濟	FJI	2086519.95658875	5023344.03991699
+加彭	GAB	1492750.04863739	168068.006634712
+喬治亞	GEO	985249.996185303	249993.994832039
+迦納	GHA	599919.974803925	248908.996582031
+幾內亞	GIN	500000	249797.999858856
+甘比亞	GMB	缺值	250000
+幾內亞比索	GNB	缺值	729200.005531311
+瓜地馬拉	GTM	495599.985122681	缺值
+蓋亞那	GUY	缺值	250000
+宏都拉斯	HND	缺值	250000
+海地	HTI	缺值	1178200.00648499
+印尼	IDN	2465889.9307251	1544481.03904724
+伊拉克	IRQ	-108769.997954369	缺值
+牙買加	JAM	100000.00149011599	1104346.99058533
+約旦	JOR	649999.976158142	250000
+哈薩克	KAZ	497180.014848709	缺值
+肯亞	KEN	1200000.04768372	615190.029144287
+吉爾吉斯	KGZ	缺值	737731.993198395
+柬埔寨	KHM	1474099.99370575	249991.998076439
+寮國	LAO	1504480.00431061	242611.00590229002
+黎巴嫩	LBN	975000.023841858	250000
+賴比瑞亞	LBR	缺值	250000
+斯里蘭卡	LKA	-149399.995803833	249999.0016222
+賴索托	LSO	缺值	748929.977416992
+摩洛哥	MAR	缺值	750000
+摩爾多瓦	MDA	-40619.9991703033	250000
+馬達加斯加	MDG	1041910.0522995	676732.003688812
+馬爾地夫	MDV	465820.014476776	356694.996356964
+墨西哥	MEX	1050519.9432373	509558.02202224697
+北馬其頓	MKD	100000.00149011599	450580.00087737996
+馬利	MLI	缺值	822710.9909057621
+蒙特內哥羅	MNE	1178249.95517731	缺值
+蒙古	MNG	1482390.04611969	249844.998121262
+莫三比克	MOZ	缺值	237358.003854752
+茅利塔尼亞	MRT	1462659.95502472	250000
+模里西斯	MUS	缺值	1118899.9414444
+馬拉威	MWI	4781740.18859863	250000
+馬來西亞	MYS	缺值	500072.002410889
+納米比亞	NAM	500000	250000
+尼日	NER	缺值	250000
+奈及利亞	NGA	699999.988079071	-64088.00184726721
+尼加拉瓜	NIC	缺值	250000
+尼泊爾	NPL	缺值	749993.979930878
+巴基斯坦	PAK	缺值	250000
+菲律賓	PHL	1406389.95170593	810000.002384186
+巴布亞紐幾內亞	PNG	缺值	607280.015945435
+巴勒斯坦自治區	PSE	1248209.95330811	250000
+盧安達	RWA	1466809.98802185	缺值
+蘇丹	SDN	缺值	243553.99608612098
+塞內加爾	SEN	缺值	250000
+獅子山	SLE	缺值	714845.0016975399
+薩爾瓦多	SLV	缺值	250000
+索馬利亞	SOM	828689.992427826	240319.99707222
+塞爾維亞	SRB	缺值	250000
+南蘇丹	SSD	500000	250000
+聖多美普林西比	STP	693870.007991791	665305.972099304
+蘇利南	SUR	243059.992790222	1392582.05890656
+史瓦帝尼	SWZ	缺值	250000
+敘利亞	SYR	缺值	250000
+查德	TCD	缺值	249895.006418228
+多哥	TGO	500010.01358032203	250000
+泰國	THA	998939.990997314	-39746.0013628006
+塔吉克	TJK	缺值	679800.987243652
+土庫曼	TKM	1037320.01781464	250000
+東帝汶	TLS	500000	725700.0207901
+突尼西亞	TUN	缺值	676774.978637695
+土耳其	TUR	缺值	359919.011592865
+坦尚尼亞	TZA	-100000.00149011599	-546.000024769455
+烏干達	UGA	缺值	596903.0261039729
+烏克蘭	UKR	499850.004911423	250000
+烏茲別克	UZB	1585090.04116058	219322.994351387
+委內瑞拉	VEN	缺值	250000
+越南	VNM	1500339.9848938	214000.001549721
+薩摩亞	WSM	1184649.94430542	845216.989517212
+葉門	YEM	缺值	250000
+南非	ZAF	839690.029621124	缺值
+尚比亞	ZMB	缺值	500000
+辛巴威	ZWE	61000.0006854534	649999.976158142

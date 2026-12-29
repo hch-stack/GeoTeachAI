@@ -1,0 +1,42 @@
+第 2/2 頁，本頁 23 筆。本頁代碼 TGO 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ITAL.CD.txt
+經濟與債務｜Net bilateral aid flows from DAC donors, Italy (current US$) · WB-DC.DAC.ITAL.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Net bilateral aid flows from DAC donors, Italy (current US$) · 158 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/DC.DAC.ITAL.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DC.DAC.ITAL.CD.html
+Net bilateral aid flows from DAC donors are the net disbursements of official development assistance (ODA) or official aid from the members of the Development Assistance Committee (DAC). Net disbursements are gross disbursements of grants and loans minus repayments of principal on earlier loans. ODA consists of loans made on concessional terms (with a grant element of at least 25 percent, calculated at a rate of discount of 10 percent) and grants made to promote economic development and welfare in countries and territories in the DAC list of ODA recipients. Official aid refers to aid flows from official donors to countries and territories in part II of the DAC list of recipients: more advanced countries of Central and Eastern Europe, the countries of the former Soviet Union, and certain advanced developing countries and territories. Official aid is provided under terms and conditions similar to those for ODA. Part II of the DAC List was abolished in 2005. The collection of data on official aid and other resource flows to Part II countries ended with 2004 data. DAC members are Australia, Austria, Belgium, Canada, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Japan, Korea, Luxembourg, The Netherlands, New Zealand, Norway, Poland, Portugal, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States, and European Union Institutions. Regional aggregates include data for economies not specified elsewhere. World and income group totals include aid not allocated by country or region. Data are in current U.S. dollars.
+Development Assistance Committee, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
+Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
+
+Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+多哥	TGO	1019999.98092651	569999.992847443	9999.99977648258	9999.99977648258	11529999.7329712	2100377.0828247103	1166517.97294617	2123457.90863037	2505693.9125061	1968569.0402984598	979526.9966125491	1399569.03457642
+泰國	THA	1120000.00476837	930000.007152557	缺值	1490000.0095367401	1129999.99523163	455798.000097275	417605.996131897	302347.004413605	325846.999883652	302091.00246429397	185147.00233936298	443060.010671616
+塔吉克	TJK	缺值	缺值	缺值	缺值	9999.99977648258	167225.003242493	缺值	33247.9998469353	缺值	2595.99997662008	25991.0002350807	72820.0003504753
+土庫曼	TKM	缺值	缺值	19999.9995529652	缺值	缺值	3105.99990189075	68571.001291275	13127.0000711083	9379.000402987	6504.00016456842	10515.9999802709	38169.9986755848
+東帝汶	TLS	缺值	缺值	缺值	缺值	759999.990463257	74942.0002102852	410659.998655319	369904.9949646	545454.025268555	396142.00592041	1583.99995416403	182539.99948501601
+東加	TON	缺值	缺值	缺值	缺值	缺值	261429.011821747	缺值	49431.998282671004	缺值	缺值	缺值	52448.999136686296
+突尼西亞	TUN	65150001.525878906	-6639999.8664856	-12899999.6185303	-9239999.77111816	8649999.61853027	26819662.0941162	27605794.9066162	44765869.140625	90433372.4975586	53409942.626953095	42571743.0114746	31479101.1810303
+土耳其	TUR	21909999.8474121	-6000000	-1779999.97138977	-5010000.228881841	-4869999.88555908	-1434270.02429962	59372772.216796905	39958263.3972168	39153797.1496582	24489910.1257324	29979434.967041	33409809.1125488
+吐瓦魯	TUV	缺值	缺值	缺值	缺值	缺值	缺值	19473.9997386932	125622.00427055401	缺值	缺值	缺值	缺值
+坦尚尼亞	TZA	105699996.94824201	6280000.20980835	689999.997615814	4719999.79019165	5210000.03814697	4814487.93411255	12050149.9176025	9794273.37646484	8756477.35595703	7878663.06304932	10558533.6685181	7072222.2328186
+烏干達	UGA	44639999.3896484	24139999.3896484	82089996.3378906	3920000.07629395	11399999.6185303	3462248.08692932	6899148.94104004	6545147.89581299	5855112.075805659	6484362.12539673	7249609.94720459	6759798.04992676
+烏克蘭	UKR	缺值	缺值	缺值	19999.9995529652	280000.001192093	8520351.40991211	13331258.7738037	767018.020153046	1249891.99638367	1596169.94857788	360474456.78710896	27212980.2703857
+烏拉圭	URY	8569999.69482422	1049999.95231628	-1980000.01907349	-2750000	8609999.65667725	16679.0001094341	缺值	缺值	缺值	缺值	缺值	缺值
+烏茲別克	UZB	缺值	9999.99977648258	9999.99977648258	缺值	缺值	315324.008464813	102856.002748013	56016.0018503666	424104.98857498204	70537.0008945465	603251.993656158	887887.001037598
+聖文森及格瑞那丁	VCT	缺值	缺值	缺值	缺值	缺值	缺值	缺值	152465.999126434	缺值	缺值	缺值	缺值
+委內瑞拉	VEN	4039999.96185303	460000.00834465	6170000.07629395	230000.004172325	370000.00476837205	331514.000892639	902190.983295441	391149.997711182	2189579.0100097703	343822.002410889	4204383.85009766	719947.993755341
+越南	VNM	810000.002384186	3490000.00953674	400000.00596046395	-3190000.05722046	5690000.05722046	3200520.99227905	2471626.0433197	4213669.7769165	5026734.82894897	5965730.1902771	5153111.93466187	7458803.17687988
+萬那杜	VUT	缺值	缺值	缺值	缺值	缺值	554630.994796753	缺值	308028.995990753	缺值	缺值	158674.001693726	2265.00001735985
+科索沃	XKX	缺值	缺值	缺值	缺值	1990000.0095367401	505876.004695892	405618.995428085	1487545.01342773	783794.99912262	577207.982540131	2405435.08529663	1200557.94715881
+葉門	YEM	-159999.99642372102	-1850000.02384186	1309999.9427795399	2910000.08583069	4280000.20980835	1127328.03821564	6326652.05001831	6162899.9710083	3515780.92575073	528133.988380432	49561.0013604164	3371226.0723114
+南非	ZAF	缺值	250000	870000.004768372	3230000.01907349	280000.001192093	933089.017868042	915908.9922904971	2756712.91351318	1506206.98928833	1275239.9444580101	1018288.96999359	1001924.0379333501
+尚比亞	ZMB	12260000.2288818	5960000.03814697	24020000.4577637	230000.004172325	1389999.98569489	512791.99123382603	1136311.05422974	373667.985200882	872757.017612457	692538.976669312	4019244.19403076	1022655.96389771
+辛巴威	ZWE	5719999.79019165	7610000.1335144	709999.978542328	1070000.05245209	1419999.95708466	571165.025234222	262504.994869232	626999.020576477	227237.99943924	216835.007071495	2669182.06214905	575258.97026062

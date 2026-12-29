@@ -1,0 +1,26 @@
+MONROE RGNL AP｜逐月平均氣溫（1961–1990） · TB-USW00013942
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-USW00013942.html
+緯度 32.5156 經度 -92.0406
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-USW00013942.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USW00013942&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USW00013942&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	6.63	8.22	1.59	29	30
+2	9.23	10.32	1.09	29	30
+3	13.77	14.49	0.72	29	30
+4	18.47	18.61	0.14	28	30
+5	22.81	23.19	0.38	28	30
+6	26.39	26.75	0.36	28	29
+7	27.66	28.24	0.58	28	30
+8	27.0	28.07	1.07	28	30
+9	23.97	25.06	1.09	28	30
+10	18.23	19.03	0.8	28	30
+11	12.98	13.09	0.11	28	30
+12	8.42	9.33	0.91	28	30

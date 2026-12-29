@@ -1,0 +1,16 @@
+美國 USGS-05428500 上游主流河段長與端點距離 · CASE-RIVER
+NLDI 服務快照，非觀測年 · 公里 · 5 筆
+查詢距離 10 公里僅為搜尋參數，回傳完整河段可能超出範圍。各段球面距離近似，無河水流速或高程資訊。
+按範例說明核對地區、抽樣與適用範圍，避免將少量樣本推論為整體。
+GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。
+來源 https://api.water.usgs.gov/nldi/linked-data/nwissite/USGS-05428500/navigation/UM/flowlines?distance=10
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/CASE-RIVER.html
+GeoTeachAI 依 USGS NLDI / NHDPlus 河網計算，僅提供衍生數值。USGS 美國政府公開資料，保留原機構署名。
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+NHDPlus編號	頂點數	沿線長度km	端點間最短球面距離km
+13293750	11	1.7215	1.7157
+13294312	9	1.2682	1.2283
+13294310	9	2.416	2.2521
+13294304	7	3.2117	2.982
+13294298	6	1.453	1.436

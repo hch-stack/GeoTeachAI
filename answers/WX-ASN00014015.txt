@@ -1,0 +1,25 @@
+達爾文 DARWIN AIRPORT｜月降水量、雨日與日最高最低均溫 · WX-ASN00014015
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+1991–2020 完整觀測月。降水量含雪水當量，雨日門檻為每日 1 mm。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/ASN00014015.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00014015.html
+緯度 -12.4239 經度 130.8925
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	470.73	19.57	31.95	25.05	30
+2	412.35	18.23	31.71	25.05	30
+3	313.67	16.83	32.26	24.85	30
+4	98.26	7.36	33.05	24.18	28
+5	20.76	1.73	32.29	22.28	30
+6	2.37	0.22	31.16	20.04	27
+7	0.97	0.07	31.14	19.26	29
+8	0.81	0.23	31.85	19.84	30
+9	14.73	1.59	33.05	22.87	29
+10	70.19	5.57	33.79	24.77	28
+11	141.54	10.07	33.76	25.38	29
+12	271.39	14.9	32.98	25.49	29

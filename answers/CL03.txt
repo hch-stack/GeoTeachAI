@@ -1,0 +1,36 @@
+中國西南｜高原與盆地 · CL03
+本站 https://hch-stack.github.io/GeoTeachAI/data/CL03.html
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=102.71&latitude=25.04&format=JSON
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=104.07&latitude=30.67&format=JSON
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/
+25 年格網平均，並非測站實測或 30 年標準常年值。降水為該月平均每日量，不能直接相加當月量或年量。兩點不能代表全區，成因須另查地形、風向等證據。
+2001–2025 年格網氣候統計 · 攝氏度、毫米／日、度 · 24 筆
+NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。
+Python 昆明｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL03&year=2001-2025&chart=climate&place=%E6%98%86%E6%98%8E
+Python 成都｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL03&year=2001-2025&chart=climate&place=%E6%88%90%E9%83%BD
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+樣點	查詢經度	查詢緯度	月	二公尺均溫攝氏	平均每日降水毫米
+昆明	102.71	25.04	1	7.7	0.66
+昆明	102.71	25.04	2	10.12	0.28
+昆明	102.71	25.04	3	13.44	0.49
+昆明	102.71	25.04	4	16.84	0.94
+昆明	102.71	25.04	5	19.4	2.48
+昆明	102.71	25.04	6	20.88	4.81
+昆明	102.71	25.04	7	20.63	5.7
+昆明	102.71	25.04	8	20.3	5.0
+昆明	102.71	25.04	9	18.78	3.43
+昆明	102.71	25.04	10	15.8	2.18
+昆明	102.71	25.04	11	11.73	0.7
+昆明	102.71	25.04	12	8.16	0.4
+成都	104.07	30.67	1	5.28	0.4
+成都	104.07	30.67	2	8.33	0.49
+成都	104.07	30.67	3	13.72	1.06
+成都	104.07	30.67	4	19.2	2.0
+成都	104.07	30.67	5	23.14	3.1
+成都	104.07	30.67	6	26.12	4.29
+成都	104.07	30.67	7	27.66	7.23
+成都	104.07	30.67	8	26.56	6.49
+成都	104.07	30.67	9	22.55	4.25
+成都	104.07	30.67	10	17.66	1.91
+成都	104.07	30.67	11	12.23	0.77
+成都	104.07	30.67	12	6.5	0.37

@@ -1,0 +1,110 @@
+GeoTeachAI｜依教師提問找原值、來源與 Python 圖表
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+同年比較用同一指標。跨年變化量＝期末減期初，正基期的變化率＝變化量除以期初乘 100%。占比之差用百分點。不能由共同變化推論因果。
+查不到時請貼資料卡原值 https://hch-stack.github.io/GeoTeachAI/handoff.html
+已知卡號可用 https://hch-stack.github.io/GeoTeachAI/answers/cards.json
+各國年中人口 2010、2020、2024 與折線圖 https://hch-stack.github.io/GeoTeachAI/answers/population.txt
+各國用電人口比例 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.ZS.txt
+臺灣縣市稻穀產量與面積 https://hch-stack.github.io/GeoTeachAI/answers/FARMRICEC.txt
+臺灣鄉鎮稻作 https://hch-stack.github.io/GeoTeachAI/answers/FARMRICET.txt
+鄉鎮出生死亡、遷入遷出與淨遷移 https://hch-stack.github.io/GeoTeachAI/answers/TWA2025.txt
+鄉鎮扶養比與高齡占比 https://hch-stack.github.io/GeoTeachAI/answers/AGE2025.txt
+鄉鎮高齡占比期初 https://hch-stack.github.io/GeoTeachAI/answers/AGE2018.txt
+各站 1、7 月降水與有效年數 https://hch-stack.github.io/GeoTeachAI/answers/rain.txt
+巴西普查與年中估計 https://hch-stack.github.io/GeoTeachAI/answers/brazil.txt
+同站兩期月均溫（東京範例） https://hch-stack.github.io/GeoTeachAI/answers/TB-JA000047662.txt
+看地形起伏、平原與山脈高差？沿剖面比較距離和高程，樣點不代表山峰高度。 https://hch-stack.github.io/GeoTeachAI/answers/topic-nature.txt
+某城市哪月最熱？用測站月均溫，依英文國名與站名查。 https://hch-stack.github.io/GeoTeachAI/answers/topic-climate.txt
+以前比現在冷嗎？同站同月比較兩期均溫與有效年數。 https://hch-stack.github.io/GeoTeachAI/answers/topic-baseline.txt
+降水與雨日怎麼比較？同期間分開看月總量與達標天數。 https://hch-stack.github.io/GeoTeachAI/answers/rain.txt
+某國人口、土地利用、電力與經濟有何變化？按地區查國家歷年表。 https://hch-stack.github.io/GeoTeachAI/answers/topic-profiles.txt
+比較各地區農業規模時，種植面積、收量與單位面積產量要分開。請勿把縣市與鄉鎮相加。
+總人口（人） https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.txt
+用電人口比例 電力可及率 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.ZS.txt
+都市化 都市人口比例 城市人口比例 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.URB.TOTL.IN.ZS.txt
+人均 GDP 現價美元 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.CD.txt
+農地面積比例 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.AGRI.ZS.txt
+森林面積比例 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.FRST.ZS.txt
+再生能源消費比例 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.FEC.RNEW.ZS.txt
+高齡人口比例 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.TO.ZS.txt
+2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量 https://hch-stack.github.io/GeoTeachAI/answers/FARMRICEC.txt
+2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量 https://hch-stack.github.io/GeoTeachAI/answers/FARMRICET.txt
+2025 香蕉｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM601C.txt
+2025 香蕉｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM601T.txt
+2025 鳳梨｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM602C.txt
+2025 鳳梨｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM602T.txt
+2025 本地種芒果｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM620C.txt
+2025 本地種芒果｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM620T.txt
+2025 改良種芒果｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM621C.txt
+2025 改良種芒果｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM621T.txt
+2025 茶葉（茶）｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM305C.txt
+2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM305T.txt
+2025 甘藍｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM419C.txt
+2025 甘藍｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM419T.txt
+2025 硬質玉米｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM001C.txt
+2025 硬質玉米｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM001T.txt
+2025 食用玉米｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM002C.txt
+2025 食用玉米｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM002T.txt
+2025 甘藷｜各縣市的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM201C.txt
+2025 甘藷｜各鄉鎮市區的種植面積與收量 https://hch-stack.github.io/GeoTeachAI/answers/FARM201T.txt
+全年出生死亡、淨遷移 2018 https://hch-stack.github.io/GeoTeachAI/answers/TWA2018.txt
+全年出生死亡、淨遷移 2019 https://hch-stack.github.io/GeoTeachAI/answers/TWA2019.txt
+全年出生死亡、淨遷移 2020 https://hch-stack.github.io/GeoTeachAI/answers/TWA2020.txt
+全年出生死亡、淨遷移 2021 https://hch-stack.github.io/GeoTeachAI/answers/TWA2021.txt
+全年出生死亡、淨遷移 2022 https://hch-stack.github.io/GeoTeachAI/answers/TWA2022.txt
+全年出生死亡、淨遷移 2023 https://hch-stack.github.io/GeoTeachAI/answers/TWA2023.txt
+全年出生死亡、淨遷移 2024 https://hch-stack.github.io/GeoTeachAI/answers/TWA2024.txt
+全年出生死亡、淨遷移 2025 https://hch-stack.github.io/GeoTeachAI/answers/TWA2025.txt
+年底高齡占比、扶養比 2018 https://hch-stack.github.io/GeoTeachAI/answers/AGE2018.txt
+年底高齡占比、扶養比 2019 https://hch-stack.github.io/GeoTeachAI/answers/AGE2019.txt
+年底高齡占比、扶養比 2020 https://hch-stack.github.io/GeoTeachAI/answers/AGE2020.txt
+年底高齡占比、扶養比 2021 https://hch-stack.github.io/GeoTeachAI/answers/AGE2021.txt
+年底高齡占比、扶養比 2022 https://hch-stack.github.io/GeoTeachAI/answers/AGE2022.txt
+年底高齡占比、扶養比 2023 https://hch-stack.github.io/GeoTeachAI/answers/AGE2023.txt
+年底高齡占比、扶養比 2024 https://hch-stack.github.io/GeoTeachAI/answers/AGE2024.txt
+年底高齡占比、扶養比 2025 https://hch-stack.github.io/GeoTeachAI/answers/AGE2025.txt
+連江縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-09007.txt
+金門縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-09020.txt
+宜蘭縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10002.txt
+新竹縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10004.txt
+苗栗縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10005.txt
+彰化縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10007.txt
+南投縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10008.txt
+雲林縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10009.txt
+嘉義縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10010.txt
+屏東縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10013.txt
+臺東縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10014.txt
+花蓮縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10015.txt
+澎湖縣 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10016.txt
+基隆市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10017.txt
+新竹市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10018.txt
+嘉義市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-10020.txt
+臺北市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-63000.txt
+高雄市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-64000.txt
+新北市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-65000.txt
+臺中市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-66000.txt
+臺南市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-67000.txt
+桃園市 人口變化 https://hch-stack.github.io/GeoTeachAI/answers/tw-68000.txt
+自然地理剖面 https://hch-stack.github.io/GeoTeachAI/answers/topic-nature.txt
+世界測站氣溫 https://hch-stack.github.io/GeoTeachAI/answers/topic-climate.txt
+臺灣鄉鎮 https://hch-stack.github.io/GeoTeachAI/answers/topic-taiwan.txt
+各國與地區 https://hch-stack.github.io/GeoTeachAI/answers/topic-profiles.txt
+世界指標 https://hch-stack.github.io/GeoTeachAI/answers/topic-world.txt
+歷史測站氣溫 1961–1990 https://hch-stack.github.io/GeoTeachAI/answers/topic-baseline.txt
+世界區域統計 https://hch-stack.github.io/GeoTeachAI/answers/topic-regions.txt
+臺灣鄉鎮全年統計 https://hch-stack.github.io/GeoTeachAI/answers/topic-annual.txt
+臺灣鄉鎮年齡結構 https://hch-stack.github.io/GeoTeachAI/answers/topic-ages.txt
+世界降水與氣溫 https://hch-stack.github.io/GeoTeachAI/answers/topic-weather.txt
+亞洲降水與氣溫增補 https://hch-stack.github.io/GeoTeachAI/answers/topic-weatherplus.txt
+河川、地質、農業與文化算例 https://hch-stack.github.io/GeoTeachAI/answers/topic-cases.txt
+臺灣地方 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-taiwan.txt
+氣候與大氣 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-climate.txt
+地形、地質與災害 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-land.txt
+海洋與水文 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-water.txt
+生物與環境 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-ecology.txt
+人口與聚落 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-people.txt
+農業與能源 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-livelihood.txt
+產業與經貿 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-economy.txt
+文化、歷史與社會 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-culture.txt
+地圖與空間資料 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-maps.txt
+其他地理主題 https://hch-stack.github.io/GeoTeachAI/answers/topic-original-other.txt

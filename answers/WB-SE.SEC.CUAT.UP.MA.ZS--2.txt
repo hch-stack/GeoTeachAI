@@ -1,0 +1,39 @@
+第 2/2 頁，本頁 14 筆。本頁代碼 TUV 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.UP.MA.ZS.txt
+教育｜Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative) · WB-SE.SEC.CUAT.UP.MA.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of male population ages 25+ · 187 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.SEC.CUAT.UP.MA.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.SEC.CUAT.UP.MA.ZS.html
+The percentage of population ages 25 and over that attained or completed upper secondary education.
+Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11
+Caution is required when using this indicator for cross-country comparison, since the countries do not always classify degrees and qualifications at the same International Standard Classification of Education (ISCED) levels, even if they are received at roughly the same age or after a similar number of years of schooling. Also, certain educational programmes and study courses cannot be easily classified according to ISCED. This indicator only measures educational attainment in terms of level of education attained, i.e. years of schooling, and do not necessarily reveal the quality of the education (learning achievement and other impacts).
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.MA.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+吐瓦魯	TUV	缺值	缺值	缺值	缺值	缺值	34.8271789550781	缺值	缺值	缺值	缺值	缺值	缺值
+坦尚尼亞	TZA	缺值	缺值	3.18098282814026	7.19675016403198	5.33261013031006	缺值	6.2504768371582	缺值	8.37936019897461	缺值	7.81116008758545	缺值
+烏干達	UGA	缺值	缺值	12.838339805603	缺值	缺值	18.4928226470947	缺值	缺值	缺值	缺值	29.1747894287109	缺值
+烏拉圭	URY	27.3622226715088	缺值	24.2471294403076	24.9022407531738	26.673059463501	27.4901599884033	缺值	29.8999996185303	31	30.7000007629394	31.3978996276856	32.9000015258789
+美國	USA	90.7573776245117	84.9267272949219	86.6000900268555	88.0365524291992	89.4244232177734	94.5840148925781	90.5533065795898	90.7257537841797	90.5948791503906	90.9986419677734	91.071159362793	缺值
+烏茲別克	UZB	缺值	缺值	缺值	93.9281387329102	97.0503234863281	97.5694808959961	缺值	97.0958786010742	97.6662673950195	缺值	缺值	97.3987121582031
+委內瑞拉	VEN	28.7000007629394	33.5999984741211	41.2000007629395	51.7468605041504	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	缺值	缺值	30.4700183868408	31.2933311462402	33.8992462158203	34.4900817871094	缺值	缺值	46.4051513671875	44.1747207641602	45.0445938110352	缺值
+萬那杜	VUT	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	14.3077697753906	缺值	缺值
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	36.3002700805664	缺值	缺值	缺值	缺值	缺值	缺值
+葉門	YEM	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	36.1586303710938	缺值	缺值
+南非	ZAF	缺值	缺值	39.9010620117188	41.9140586853027	缺值	缺值	50.6020812988281	50.9578018188477	46.0631294250488	47.6974906921387	47.848690032959	48.2222099304199
+尚比亞	ZMB	缺值	缺值	缺值	缺值	26.8122997283936	缺值	缺值	缺值	缺值	缺值	29.9982299804688	缺值
+辛巴威	ZWE	缺值	缺值	缺值	15.4346303939819	缺值	16.6573791503906	缺值	15.95285987854	14.4872102737427	缺值	缺值	缺值

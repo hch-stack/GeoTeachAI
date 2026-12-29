@@ -1,0 +1,289 @@
+環境與資源｜Terrestrial and marine protected areas (% of total territorial area) · WB-ER.PTD.TOTL.ZS
+2015、2018、2019、2020、2021、2022、2023、2024、2025 · % (share) of total territorial area · 213 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/ER.PTD.TOTL.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-ER.PTD.TOTL.ZS.html
+Terrestrial protected areas are totally or partially protected areas of at least 1,000 hectares that are designated by national authorities as scientific reserves with limited public access, national parks, natural monuments, nature reserves or wildlife sanctuaries, protected landscapes, and areas managed mainly for sustainable use. Marine protected areas are areas of intertidal or subtidal terrain--and overlying water and associated flora and fauna and historical and cultural features--that have been reserved by law or other effective means to protect part or all of the enclosed environment. Sites protected under local or provincial law are excluded.
+Protected Planet: The World Database on Protected Areas (WDPA) and World Database on Other Effective Area-based Conservation Measures (WD-OECM), UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516, date published: 202405;
+International Union for Conservation of Nature (IUCN), uri: https://www.protectedplanet.net/en, publisher: Protected Planet, date accessed: 20240516
+The data source for this indicator is the World Database on Protected Areas (WDPA), the most comprehensive global dataset on marine and terrestrial protected areas available.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The extent to which the land areas, including inland waters, and territorial waters of a country/territory are protected is useful for planning purpose to protect biodiversity. However, it is neither an indication of how well managed the terrestrial and marine protected areas are, nor confirmation that protection measures are effectively enforced. Further, the indicator does not provide information on non-designated or internationally designated protected areas that may also be important for conserving biodiversity. There are known data and knowledge gaps for some countries/regions due to difficulties in reporting national protected area data to the WDPA and/or determining whether a site conforms to the IUCN definition of a protected area.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Gaps and/or time lags in reporting national protected area data to the WDPA can however result in discrepancies, which are resolved in communication with data providers. The World Conservation Monitoring Centre (WCMC) compiles data on protected areas, numbers of certain species, and numbers of those species under threat from various sources. Because of differences in definitions, reporting practices, and reporting periods, cross-country comparability is limited.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Due to variations in consistency and methods of collection, data quality is highly variable across countries. Some countries update their information more frequently than others, some have more accurate data on extent of coverage, and many underreport the number or extent of protected areas.
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ER.PTD.TOTL.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2015	2018	2019	2020	2021	2022	2023	2024	2025
+荷屬阿魯巴	ABW	0	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.6
+阿富汗	AFG	0.4	0.1	0.1	3.6	3.6	3.6	3.6	3.6	3.6
+安哥拉	AGO	5	5	5	5	5	5	7.7	7.7	7.7
+阿爾巴尼亞	ALB	2.2	13.5	14.2	14.2	14.2	14.2	14.2	18	18
+安道爾	AND	21.1	26.7	26.7	26.7	26.9	26.9	26.9	27.3	27.3
+阿拉伯聯合大公國	ARE	15.9	15	15	15.9	15.9	15.9	15.9	16.1	16.1
+阿根廷	ARG	7.4	7.2	9.4	9.4	9.4	9.6	9.6	9.7	9.7
+亞美尼亞	ARM	23.1	23.1	24.3	24.3	24.3	24.7	24.7	38.9	38.9
+美屬薩摩亞	ASM	8.7	8.7	8.7	0	8.7	8.7	8.7	8.7	8.7
+安地卡及巴布達	ATG	0.2	0.3	0.3	0.4	0.4	0.4	0.4	0.8	0.8
+澳洲	AUS	28.7	29.7	29.9	30.4	32.1	32.1	32.1	33.5	33.5
+奧地利	AUT	28.4	28.4	28.4	29.1	29.3	29.5	29.5	29.6	29.6
+亞塞拜然	AZE	5.5	5.5	5.5	5.5	5.5	5.5	5.5	12	12
+蒲隆地	BDI	7	7.6	7.6	7.6	7.6	7.6	7.6	7.6	7.6
+比利時	BEL	24.2	24.6	26.1	17.6	17.8	17.8	17.8	18.5	18.6
+貝南	BEN	22.9	23.5	23.5	23.5	23.5	23.5	23.5	23.5	28.8
+布吉納法索	BFA	15.8	14.9	14.9	16.4	16.4	16.4	16.4	16.5	16.8
+孟加拉	BGD	4.9	4.9	4.9	4.9	4.9	4.9	5.9	5.6	5.9
+保加利亞	BGR	32.8	28.3	32.8	33.1	33.1	33.1	33.1	35.6	35.6
+巴林	BHR	1.7	1.7	1.7	1.7	1.7	20.5	20.5	20.6	20.6
+巴哈馬	BHS	1.2	8.6	8.6	8.6	8.6	8.6	8.6	8.3	8.3
+波士尼亞與赫塞哥維納	BIH	1.5	1.4	1.4	3.6	4	4.1	4.1	9.5	9.5
+白俄羅斯	BLR	8.8	9.4	9.4	9.4	13.8	13.8	13.8	9.4	9.2
+貝里斯	BLZ	20.5	20.6	20.6	21.1	21.1	21.1	21.1	26.8	26.8
+百慕達	BMU	0	0	0	0	0	0	0	0	0
+玻利維亞	BOL	30.9	30.9	30.9	30.9	30.9	30.9	30.9	30.9	30.9
+巴西	BRA	20.4	28.6	29.2	29.2	29.3	29.3	29.5	29.4	29.4
+巴貝多	BRB	0	0	0	0	0	0	0	0.1	0.1
+汶萊	BRN	9	9	9	9	9	9	9	7.5	7.5
+不丹	BTN	48	48	48	49.7	49.7	49.7	49.7	51.6	51.6
+波札那	BWA	29.1	29.1	29.1	29.1	29.1	29.1	29.1	29.1	27.6
+中非共和國	CAF	18.1	18.1	18.1	18.1	18.1	18.1	18.1	14.8	14.8
+加拿大	CAN	6.2	7.2	8.1	9.5	10.8	11.4	11.5	11.6	11.6
+瑞士	CHE	9.7	9.7	10	12	12.1	12.1	12.1	12.5	12.5
+智利	CHL	6.8	27	37.6	37.8	37.8	37.9	37.9	37.9	37.9
+中國	CHN	15.9	14.7	14.7	14.7	14.7	14.7	14.7	14.7	14.7
+象牙海岸	CIV	14.9	14.9	14.9	14.9	14.9	14.9	14.9	14.9	14.9
+喀麥隆	CMR	10.6	10.4	10.9	10.9	11	11	11	11	11
+剛果	COD	12.6	13.8	13.8	13.8	13.8	13.8	13.8	14.9	14.9
+剛果	COG	33.6	36.8	36.8	33.3	33.3	33.3	33.3	33.3	34.2
+哥倫比亞	COL	9.3	15.7	15.7	17	17	16.7	16.7	26.4	26.5
+葛摩	COM	0.1	0.1	0.1	0.7	0.7	0.7	0.7	0.7	0.7
+維德角	CPV	0	0	0	0	0	0	0	0.2	0.2
+哥斯大黎加	CRI	3	3	4.7	4.8	4.8	28.8	28.8	28.2	28.2
+古巴	CUB	4.9	7.2	6.7	6.7	6.7	6.7	6.7	6.9	6.9
+庫拉索	CUW	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3
+開曼群島	CYM	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1
+賽普勒斯	CYP	1.7	3.3	3.4	11.2	11.2	11.2	11.2	11.1	11.1
+捷克	CZE	21.7	22.2	22.2	22.2	22.2	22.2	22.2	21.9	21.9
+德國	DEU	38.5	38.8	38.5	38.8	38.5	38.7	38.7	40.1	40
+吉布地	DJI	1.2	1.2	1.2	1.2	1.2	1.2	1.2	1.2	1.2
+多米尼克	DMA	0.6	0.7	0.6	0.6	0.6	0.6	0.6	0.6	0.6
+丹麥	DNK	20.5	17.9	17.7	17.9	17.9	17.9	17.9	17.7	23.8
+多明尼加共和國	DOM	11.2	19.2	19.2	19.2	19.2	18.7	18.7	15.3	15.3
+阿爾及利亞	DZA	7.1	7.1	7.1	4.4	4.4	4.4	4.4	4.4	4.4
+厄瓜多	ECU	14.4	15	15	15.1	15.3	20	20	20.1	20.2
+埃及	EGY	11.6	11.6	11.6	11.6	11.6	11.6	11.6	11.5	11.6
+厄利垂亞	ERI	3	3	3	3	0	0	0	0	0
+西班牙	ESP	14.1	15	17.9	17.9	17.9	17.9	17.9	17.9	22.1
+愛沙尼亞	EST	19.4	19.5	19.7	20.1	20.2	20.2	20.2	20.8	20.5
+衣索比亞	ETH	18.5	17.6	17.6	16.1	17	17	17	17	17
+芬蘭	FIN	14.2	14.2	13.1	13	13.1	13.1	13.1	13.3	13.5
+斐濟	FJI	1	1	1	1	1	1	1	1	1
+法國	FRA	23.2	33.2	35	36.2	36.4	36.6	36.6	36.8	36.7
+法羅群島	FRO	0	0	0	0	0	0	0	0	0
+密克羅尼西亞	FSM	0	0	0	0	0	0	0	0	0
+加彭	GAB	12.1	25.1	25.1	25.1	25.1	25.1	25.1	24.5	24.4
+英國	GBR	16.6	28.8	29	40.3	39.9	39.9	39.9	42.1	42.1
+喬治亞	GEO	6.4	6.4	7.2	7.2	7.2	8.5	8.5	17.4	17.4
+迦納	GHA	7.8	7.8	7.8	7.7	7.7	7.7	7.7	7.7	7.9
+直布羅陀	GIB	13.2	13.2	13.2	0.1	0.1	0	0	0.5	14.4
+幾內亞	GIN	21.4	24.8	24.8	24.9	26.1	26.1	26.1	26.2	29.6
+甘比亞	GMB	1.4	1.4	1.4	2.9	2.9	2.9	2.9	2.9	2.9
+幾內亞比索	GNB	11.5	11.6	11.6	13.2	13.2	13.4	13.4	13.2	13.2
+赤道幾內亞	GNQ	2.1	1.8	1.8	1.8	1.8	1.8	1.8	1.8	1.8
+希臘	GRC	8.6	11	11	11	11	11	11	11.2	11.2
+格瑞那達	GRD	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2
+格陵蘭	GRL	22.4	22.4	22.4	22.4	22.6	22.4	22.4	22.6	22.6
+瓜地馬拉	GTM	15.7	10.1	10.1	10.1	10.1	10.1	10.1	10.2	10.2
+關島	GUM	0.1	0.1	0.1	0	0	0	0	0	0
+蓋亞那	GUY	5.3	5.3	5.2	5.2	5.2	5.2	5.2	5.1	5.1
+香港	HKG	41.9	41.9	41.9	41.9	41.9	41.9	41.9	42	42
+宏都拉斯	HND	12.2	10.9	10.9	11	11	11	11	11.2	11.1
+克羅埃西亞	HRV	23.7	23.6	23.6	23.9	23.9	23.9	23.9	24.1	24.1
+海地	HTI	0	0.4	2.5	2.5	2.8	2.8	2.8	3	3
+匈牙利	HUN	22.6	22.6	22.6	22.6	22.6	22.6	22.6	22.6	22.3
+印尼	IDN	5.1	5.3	5.3	5.3	5.3	5.3	5.3	5.2	5.2
+曼島	IMN	0.3	5.5	5.5	5.5	5.5	5.5	5.8	4.6	4.6
+印度	IND	3.5	3.5	3.5	3.5	4.4	4.4	4.4	4.5	4.5
+愛爾蘭	IRL	4	4	4	4	4	4	4	4.1	4
+伊朗	IRN	6.5	7.7	7.7	7.7	7.7	7.7	7.7	7.7	7
+伊拉克	IRQ	0.9	1.5	1.5	1.5	1.5	1.5	1.5	1.5	1.5
+冰島	ISL	2.3	2.5	2.7	2.8	2.8	2.9	2.9	2.9	2.9
+以色列	ISR	8.6	8.6	10.5	10.5	10.5	10.5	10.5	12.2	12.2
+義大利	ITA	11.3	13.4	13.3	14	14.5	14.5	14.5	14.6	14.8
+牙買加	JAM	1.4	1.4	1.4	1.4	1.4	1.6	1.6	1.6	1.6
+約旦	JOR	1.7	1.8	3.1	4.5	4.5	4.5	4.5	5.4	5.4
+日本	JPN	2.1	10	10	10	15.2	15.2	15.2	15.1	15.1
+哈薩克	KAZ	3.2	3.2	3.2	11.7	11.7	11.7	11.7	11.9	11.8
+肯亞	KEN	10.3	10.5	10.5	10.5	10.5	10.3	10.3	11.8	11.8
+吉爾吉斯	KGZ	6.5	6.7	6.7	6.7	6.7	6.7	6.7	6.8	6.8
+柬埔寨	KHM	20.6	20.6	20.6	31.8	31.8	31.8	31.8	31.8	31.8
+吉里巴斯	KIR	11.8	11.8	11.8	11.8	11.8	11.8	11.8	11.9	11.9
+聖克里斯多福及尼維斯	KNA	0.3	0.3	4.5	4.5	4.5	4.5	4.5	4.8	4.8
+韓國	KOR	2.6	4	5.5	5.8	5.9	5.9	5.9	5.8	5.9
+科威特	KWT	11.2	11	10.7	10.7	10.7	10.7	11.4	11.5	11.5
+寮國	LAO	16.7	16.7	16.7	18.7	18.7	18.7	19	18.8	18.8
+黎巴嫩	LBN	0.9	1	1	1	0.8	0.8	0.8	2.9	4.7
+賴比瑞亞	LBR	0.8	1.2	1.2	1.2	1.2	1.2	1.2	1.2	1.2
+利比亞	LBY	0.3	0.3	0.3	0.2	0.2	0.2	0.2	0.2	0.2
+聖露西亞	LCA	0.9	0.9	0.9	0.9	0.9	0.9	0.9	1	1
+列支敦斯登	LIE	42.2	11.9	42.2	42.6	42.6	42.6	42.6	44.8	44.8
+斯里蘭卡	LKA	3.4	3.4	3.4	3.4	3.4	3.4	3.4	3.4	3.7
+賴索托	LSO	0.3	0.3	0.3	0.5	0.5	0.5	21.3	23.4	23.4
+立陶宛	LTU	16.9	17.8	17.8	17.8	17.8	17.8	17.8	18.3	18.4
+盧森堡	LUX	32.5	40.9	51.2	51.2	51.3	55.8	55.8	38.7	39.1
+拉脫維亞	LVA	17.8	17.5	17.5	17.5	17.5	17.5	17.5	17.9	18.1
+法屬聖馬丁	MAF	3.2	92	92	92	92	92	92	92.3	92.3
+摩洛哥	MAR	18.5	18.4	18.4	2.8	1.6	1.6	1.6	1.4	1.4
+摩納哥	MCO	0.3	99.5	99.4	99.4	99.2	99.2	99.2	99.5	99.5
+摩爾多瓦	MDA	4.2	4.2	4.2	4.2	11.4	11.4	11.4	11.5	11.5
+馬達加斯加	MDG	1.9	2.3	2.3	3.1	3.1	3.1	3.1	5.1	5.1
+馬爾地夫	MDV	0	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1
+墨西哥	MEX	6.3	18.9	18.9	18.9	18.9	19	19	19.9	19.9
+馬紹爾群島	MHL	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3	0.3
+北馬其頓	MKD	9.7	9.7	10.6	9	12.5	15.4	15.4	28.2	29
+馬利	MLI	8.3	8.2	8.2	7.5	7.5	7.5	7.5	7.5	7.5
+馬爾他	MLT	0.5	6.4	7.6	7.6	7.6	7.6	7.6	8	8
+緬甸	MMR	4.1	4.6	3.8	3.9	3.9	3.9	3.9	4	4.1
+蒙特內哥羅	MNE	2.6	4.2	6.9	9	9	9.2	9.2	16.1	16.3
+蒙古	MNG	17.4	17.7	17.7	19.8	19.8	19.8	19.8	19.8	19.8
+北馬利安納群島	MNP	33.2	33.2	33.2	32	33.1	33.1	32.2	32.4	32.4
+莫三比克	MOZ	12.1	13.4	13.4	18	18	18	18	18	18
+茅利塔尼亞	MRT	1.1	1.1	1.1	1.1	1.1	1.1	1.1	1	1
+模里西斯	MUS	0	0	0	0	0	0	0	0	0
+馬拉威	MWI	16.9	22.9	22.9	22.9	22.9	22.9	22.9	23.1	23.1
+馬來西亞	MYS	8.9	9	9	7.5	8.8	8.8	8.8	8.4	8.4
+納米比亞	NAM	23.2	23.2	23.2	23.2	23.2	23.2	24.5	24.4	24.4
+新喀里多尼亞	NCL	95.6	96	95.8	95.8	95.8	95.8	95.8	99.4	96
+尼日	NER	17.3	17.3	17.3	18.2	18.2	18.2	18.2	18.2	21
+奈及利亞	NGA	11.6	11.6	11.6	11.6	11.6	11.6	11.6	11.6	11.6
+尼加拉瓜	NIC	15.5	15.5	15.5	10	10	10	10	10.1	10.1
+荷蘭	NLD	17.9	21.2	25.3	25.3	25.3	25.3	25.3	29.8	29.8
+挪威	NOR	4.8	5.1	5	5.7	15.1	15.2	5.6	5.4	5.4
+尼泊爾	NPL	23.4	23.6	23.6	23.6	23.6	23.6	23.6	23.6	23.6
+諾魯	NRU	缺值	缺值	缺值	缺值	0	0	0	0	0
+紐西蘭	NZL	30.5	30.6	30.6	30.6	30.6	30.6	30.6	30.6	30.6
+阿曼	OMN	1	1	1	1	1.5	1.5	1.7	18.3	20.8
+巴基斯坦	PAK	9.8	9.8	9.8	9.8	9.8	9.8	9.8	15.3	15.2
+巴拿馬	PAN	5.2	5.2	5.2	15.3	27.7	27.7	27.7	27.2	27.2
+秘魯	PER	19.4	13.1	13.3	13.3	13.7	16.8	16.8	16.8	16.5
+菲律賓	PHL	3.1	3.1	3.1	3.1	3.7	3.7	3.7	3.6	3.6
+帛琉	PLW	0.3	82.9	100	100	100	100	100	98	98
+巴布亞紐幾內亞	PNG	0.7	0.7	0.7	0.7	0.7	0.7	0.7	0.7	0.7
+波蘭	POL	29.3	38.1	38.1	38	38	38	38	38.2	38.1
+波多黎各	PRI	2	2	2	2.1	2.1	2.1	2.1	2.1	2.3
+北韓	PRK	1.3	1.3	1.3	1.3	1.3	1.3	1.3	1.3	1.3
+葡萄牙	PRT	7.5	16.9	16.9	17.1	17.1	17.2	17.2	17.1	17.2
+巴拉圭	PRY	6.5	14.3	14.3	14.3	14.3	14.3	14.3	14.9	14.9
+巴勒斯坦自治區	PSE	缺值	8.4	8.4	8.4	8.4	8.4	10	10	10
+法屬玻里尼西亞	PYF	0	0	0	0	0	0	0	0	87.3
+卡達	QAT	0.8	4.7	4.7	5.8	5.8	5.8	5.8	5.8	5.8
+羅馬尼亞	ROU	22.6	24.3	24.4	24.4	24.4	24.4	24.4	24.3	24.3
+俄羅斯	RUS	7.6	7.6	7.6	8.6	8.6	8.6	8.6	8.6	8.6
+盧安達	RWA	8.8	9.1	9.1	9.1	9.1	9.1	9.1	9.1	9.1
+沙烏地阿拉伯	SAU	28.3	4.5	4.5	4.5	4.5	4.5	14.2	17	17
+蘇丹	SDN	1.9	2.8	2.8	2.8	2.8	2.8	2.8	2.8	3.3
+塞內加爾	SEN	14.5	14.6	14.6	14.6	15.5	15.5	15.5	15.6	16.6
+新加坡	SGP	2.5	2.5	2.5	2.5	2.5	2.5	2.5	2.1	2.1
+索羅門群島	SLB	0.2	0.2	0.1	0.1	0.1	0.2	0.2	0.2	0.2
+獅子山	SLE	3.3	3.3	3.3	3.3	5.1	5.1	5.1	5.1	5.1
+薩爾瓦多	SLV	2.2	2.2	2.2	2.1	2.1	2.1	2.1	2.1	2.1
+索馬利亞	SOM	缺值	缺值	0	0	0	0	0	0	0
+塞爾維亞	SRB	6.7	6.6	7.6	7.6	7.6	8.1	8.1	13.4	14
+南蘇丹	SSD	15.5	15.5	15.5	15.5	15.5	15.5	15.5	15.4	15.4
+聖多美普林西比	STP	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2	0.2
+蘇利南	SUR	8.5	8.5	8.5	8.5	8.5	8.5	8.5	8.6	8.6
+斯洛伐克	SVK	36.8	37.6	37.6	37.6	37.6	37.6	37.6	37.5	37.5
+斯洛維尼亞	SVN	54.1	54	54	40	40.1	40.1	40.1	40.2	40.1
+瑞典	SWE	13.1	15	14.6	14.7	14.8	15.5	15.5	15.6	15.9
+史瓦帝尼	SWZ	4	4.2	4.3	4.3	4.3	4.3	4.3	4.2	4.2
+荷屬聖馬丁	SXM	缺值	8.1	8.1	8.1	8.2	8.2	8.2	4.8	4.7
+塞席爾	SYC	0.1	0.1	15.7	32.8	32.8	32.8	32.8	32.6	32.6
+敘利亞	SYR	0.7	0.7	0.7	0.7	0.7	0.7	0.7	0.7	0.7
+土克斯及開科斯群島	TCA	0.4	0.4	0.4	0.4	0.4	0.4	0.4	0.5	0.5
+查德	TCD	18.6	20.4	20.4	21	21	21	21	21	21
+多哥	TGO	21.8	21.8	21.8	22.1	22.1	22.1	22.1	22.3	22.1
+泰國	THA	12.5	12.5	12.5	13.3	13.3	13.3	13.4	13.4	13.4
+塔吉克	TJK	22.3	22.3	22.3	22.3	22.3	22.3	22.3	22.6	22.6
+土庫曼	TKM	3.2	3.2	3.2	3.2	3.2	3.2	3.2	4.3	4.3
+東帝汶	TLS	3.3	4.4	5.2	5.2	5.2	5.2	5.2	4.7	4.7
+東加	TON	1.5	1.5	0.1	0.1	0.1	0.1	0.1	0.1	0.1
+千里達及托巴哥	TTO	2	2	2	2	2	2	2	2	2
+突尼西亞	TUN	3.7	5.2	5.2	5.2	5.2	5.2	5.2	5.2	5.2
+土耳其	TUR	0.2	0.2	0.2	0.2	5.7	5.7	5.7	5.7	5.7
+吐瓦魯	TUV	0	0	0	0	0	0	0	0	0
+坦尚尼亞	TZA	26	31	31	31	31	31.2	32.4	32.3	32.3
+烏干達	UGA	16.1	16.1	16.1	16.1	16.1	16.1	16.1	16.1	16.1
+烏克蘭	UKR	3.9	3.9	3.9	4.2	12.3	12.3	12.3	17.7	17.9
+烏拉圭	URY	1.7	2.3	2.4	2.4	2.4	2.4	2.4	2.4	2.4
+美國	USA	20.1	26.3	26.3	23.9	15.9	15.9	15.9	15.8	15.8
+烏茲別克	UZB	3.4	3.4	3.4	5.8	5.8	5.8	9.5	9.5	14.1
+聖文森及格瑞那丁	VCT	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5	0.5
+委內瑞拉	VEN	36.9	36.9	36.9	39	39	39	39	39	39
+英屬維京群島	VGB	0.1	0	0	0	0	0	0	0	0
+美屬維京群島	VIR	1	1	1	0.6	1	1	1	0.9	0.9
+越南	VNM	2.9	2.9	2.9	2.9	2.9	2.9	2.9	2.9	2.9
+萬那杜	VUT	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1	0.1
+薩摩亞	WSM	0.2	0.2	0.2	0.3	0.3	0.3	0.3	0.3	0.3
+葉門	YEM	0.6	0.6	0.6	0.6	0.6	0.6	0.6	0.7	0.7
+南非	ZAF	11.7	10.3	11.8	12.4	12.5	12.7	12.7	12.8	12.9
+尚比亞	ZMB	38	37.9	41.3	41.3	41.3	41.3	41.3	41.3	41.3
+辛巴威	ZWE	26.7	27.2	27.2	27.2	27.2	27.2	28.3	28.3	28.3

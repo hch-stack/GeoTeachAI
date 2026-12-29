@@ -1,0 +1,5 @@
+蒙古草原｜地表氣候、輻射與風 · ZA09
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/ZA09.html
+來源 https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,PS,ALLSKY_SFC_SW_DWN&community=AG&longitude=110.0&latitude=47.0&format=JSON
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

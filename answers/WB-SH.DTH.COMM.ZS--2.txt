@@ -1,0 +1,30 @@
+第 2/2 頁，本頁 9 筆。本頁代碼 VCT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.COMM.ZS.txt
+人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) · WB-SH.DTH.COMM.ZS
+2000、2010、2015、2019、2020、2021、2022、2023 · Percentage · 185 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.DTH.COMM.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.COMM.ZS.html
+Cause of death refers to the share of all deaths for all ages by underlying causes. Communicable diseases and maternal, prenatal and nutrition conditions include infectious and parasitic diseases, respiratory infections, and nutritional deficiencies such as underweight and stunting.
+Global Health Estimates, World Health Organization (WHO), uri: https://www.who.int/data/gho/data/themes/mortality-and-global-health-estimates/ghe-leading-causes-of-death, note: Derived based on the data from Global Health Estimates  Deaths by Cause, Age, Sex, by Country and by Region, 2000-2023
+Limited data availability on health status remains a major constraint in assessing health conditions in low-and middle-income countries. Surveillance systems are often weak or absent for major public health issues, and available estimates of disease prevalence and incidence may be incomplete or unreliable. National capacities and commitments to data collection and reporting vary significantly. To address these gaps and enhance reliability and comparability, the World Health Organization (WHO) produces estimates using epidemiological models. The COVID-19 pandemic introduced exceptional challenges. Even in countries with relatively complete vital registration systems, excess mortality may have been misclassified between COVID-19 and other causes of death. In countries lacking comprehensive registration systems, greater reliance on modelled estimates may have resulted in underestimation or redistribution of deaths from specific causes, particularly cardiovascular diseases and other non-communicable diseases.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2000
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2015
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2023
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2010	2015	2019	2020	2021	2022	2023
+聖文森及格瑞那丁	VCT	18.2586025951199	16.084610026153	14.0955631184803	11.1131474828704	18.9345807865728	20.8409322505332	23.5600173651555	11.9184564929682
+委內瑞拉	VEN	15.0255708391779	11.0022468037399	11.9507001551504	12.0799033176262	13.0105072649093	17.4762989626738	10.9729526419382	10.0652692767643
+越南	VNM	20.0864422676282	13.6088337323681	11.6080081735652	10.0935224896431	10.1807469136367	20.2789881983597	13.9246366884756	9.63227731660526
+萬那杜	VUT	40.6965233102243	22.6090145052784	17.4166350429169	15.6655443362471	17.8090614549457	22.5711422064956	17.1927304974478	15.2320686060627
+薩摩亞	WSM	15.4458918608213	13.9300007737396	12.7349793535709	12.4391692694731	15.8825051644133	23.5128519800989	15.8303686328559	13.3311806841823
+葉門	YEM	51.5060632591093	37.6693496764167	33.2356406818661	28.964711117775	36.9354680829848	36.3004603076411	29.5508252071484	30.2847308574029
+南非	ZAF	55.0897596590545	47.4302307327602	35.3422575749521	31.8197957211729	47.2241061066162	55.6380351714721	37.3736955546702	30.2669333848914
+尚比亞	ZMB	78.6968787507903	63.76935502648	61.1504385052224	59.4762277128282	62.3489993022959	64.6174982236942	54.3950119219811	53.5067465366841
+辛巴威	ZWE	79.1429174095748	69.7460494919677	54.9707981642999	48.5551858820995	55.8083323898235	63.5408345232416	51.4654308643274	47.7675224791786

@@ -1,0 +1,45 @@
+第 3/3 頁，本頁 11 筆。本頁代碼 UZB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.KLT.DINV.WD.GD.ZS.txt
+經濟與債務｜Foreign direct investment, net inflows (% of GDP) · WB-BX.KLT.DINV.WD.GD.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Foreign direct investment, net inflows (% of GDP) · 202 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/BX.KLT.DINV.WD.GD.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-BX.KLT.DINV.WD.GD.ZS.html
+Foreign direct investment is the net inflows of investment to acquire a lasting management interest (10 percent or more of voting stock) in an enterprise operating in an economy other than that of the investor. It is the sum of equity capital, reinvestment of earnings, other long-term capital, and short-term capital as shown in the balance of payments. This series shows net inflows (new investment inflows less disinvestment) in the reporting economy from foreign investors, and is divided by GDP.
+International Financial Statistics and Balance of Payments databases, International Monetary Fund (IMF);
+International Debt Statistics, World Bank (WB);
+World Bank GDP estimates, World Bank (WB);
+OECD GDP estimates, Organisation for Economic Co-operation and Development (OECD)
+FDI data do not give a complete picture of international investment in an economy. Balance of payments data on FDI do not include capital raised locally, an important source of investment financing in some developing countries. In addition, FDI data omit nonequity cross-border transactions such as intra-unit flows of goods and services.
+
+The volume of global private financial flows reported by the World Bank generally differs from that reported by other sources because of differences in sources, classification of economies, and method used to adjust and disaggregate reported information. In addition, particularly for debt financing, differences may also reflect how some installments of the transactions and certain offshore issuances are treated.
+
+Data on equity flows are shown for all countries for which data are available.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BX.KLT.DINV.WD.GD.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+烏茲別克	UZB	缺值	-0.17976906957458255	0.5428576299299669	1.4921605646634695	2.9935558179184096	1.0671898199816925	0.8904383224057021	2.888376051921479	2.1532541912220617	2.4608567478880317	2.4793784697089505	1.764633726236969	2.053118173779631	2.561850726116022
+聖文森及格瑞那丁	VCT	3.1895714880044355	9.696209652844507	12.691390043247901	6.881741694204033	13.308902873884106	15.749581461835374	4.524123832768446	7.567213018642847	7.5536231840557	18.901288591443517	6.726231117017209	7.052333301495317	12.333548655428682	9.317434299186122
+委內瑞拉	VEN	0.9278508107086765	1.286996501332268	4.0146324174159576	1.683692698086894	0.562320191284415	2.3009603773584906	1.3109504197687312	2.162594300271354	-0.462206820068125	1.3618292720082976	2.769250613505763	-1.0129178657298237	-2.1141927439820964	-0.5237743161071184
+越南	VNM	2.781322760100107	8.585965854603918	4.163924079556931	3.3904036393087096	5.434739293344299	4.931907733290215	4.9982831962232765	4.821074861051002	4.5583619678242355	4.273145661901873	4.329473089108825	4.264588565468881	4.234507550622357	4.272414800739524
+萬那杜	VUT	7.763653729151732	12.451173140833625	7.4466913055129345	3.3551652765825355	9.409300361515513	3.6266878371447735	3.6333489520129714	4.978574352132579	4.045490446558961	3.9362307938947483	0.9284937429272406	1.3234691361590425	3.9348035534101418	2.4500177736300714
+薩摩亞	WSM	5.247829972884128	1.5298017972145492	-0.4662072149184719	0.7893561696668303	0.04945676949844037	3.2600274304036803	1.902610355832333	-0.23865649157374424	0.5093979651949544	1.0409055593562924	0.5396470167452729	0.22929401789783202	0.31818134649141533	0.17252947016909043
+科索沃	XKX	缺值	缺值	缺值	缺值	9.170158753702463	5.453606072311602	4.043058525119206	3.608990556217801	5.10214468008702	5.322170052836673	8.157474730820718	8.68137839547735	7.6748049632556725	9.591467886359695
+葉門	YEM	-1.0352882574784736	-1.7012669512129233	0.06611530701951399	-1.8053105358459653	0.6103579270764173	-0.03638825281603358	-0.036100814585470674	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	-0.06007420024958733	0.7269445039269697	0.6384275144236762	2.2578187450544513	0.8849046116860118	0.4387357920563563	1.3278211461594207	1.2653183649941504	0.8948179655687535	9.281198532493882	2.1616902626698575	0.9682152179548005	0.554367310964393	-0.48054202598574086
+尚比亞	ZMB	6.164126080643763	2.810624276165873	3.3799620798305527	4.284032189095237	8.533196437915763	7.447416689842429	1.552318867383955	2.3509190433173033	1.3519057741292795	1.7840784611825693	-0.2232867551561613	2.324653356148258	9.324377896596365	4.1328486720677855
+辛巴威	ZWE	-0.13888744890528704	1.6542515811665497	0.34661786127815336	1.7852646203273563	1.0175067267055427	1.998673225439025	1.2121768497110568	0.7484071814441251	0.4704907040470118	0.575182174042167	0.8262535610267256	1.6843211517412002	1.1204612121030735	2.007524859826368

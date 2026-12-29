@@ -1,0 +1,26 @@
+WAKKANAI｜逐月平均氣溫（1961–1990） · TB-JA000047401
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-JA000047401.html
+緯度 45.417 經度 141.683
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-JA000047401.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047401&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047401&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	-5.88	-4.38	1.5	28	30
+2	-5.97	-4.29	1.68	28	30
+3	-1.81	-0.68	1.13	28	30
+4	4.27	4.59	0.32	29	30
+5	8.73	9.37	0.64	29	30
+6	12.55	13.11	0.56	28	30
+7	16.96	17.35	0.39	28	30
+8	19.14	19.68	0.54	28	30
+9	16.24	17.29	1.05	28	30
+10	10.27	11.28	1.01	28	30
+11	3.08	3.79	0.71	28	30
+12	-2.2	-2.08	0.12	28	30

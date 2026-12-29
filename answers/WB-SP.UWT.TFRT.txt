@@ -1,0 +1,73 @@
+人口與健康｜Unmet need for contraception (% of married women ages 15-49) · WB-SP.UWT.TFRT
+2010、2018 · Unmet need for contraception (% of married women ages 15-49) · 60 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SP.UWT.TFRT
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.UWT.TFRT.html
+Unmet need for contraception is the percentage of fertile, married women of reproductive age who do not want to become pregnant and are not using contraception.
+Household surveys, United Nations (UN), note: Household surveys, including Demographic and Health Surveys and Multiple Indicator Cluster Surveys. Largely compiled by United Nations Population Division., publisher: UN Population Division
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.UWT.TFRT&plot=2010
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.UWT.TFRT&plot=2018
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2010	2018
+阿爾巴尼亞	ALB	缺值	15.2
+亞美尼亞	ARM	13.5	缺值
+蒲隆地	BDI	32.4	缺值
+貝南	BEN	缺值	32.3
+布吉納法索	BFA	24.5	缺值
+孟加拉	BGD	缺值	12
+不丹	BTN	11.7	缺值
+中非共和國	CAF	27	缺值
+象牙海岸	CIV	缺值	25.4552216430589
+喀麥隆	CMR	缺值	23
+剛果	COD	24.2	28.7459262528731
+哥倫比亞	COL	8	缺值
+哥斯大黎加	CRI	11.7	13.7
+厄瓜多	ECU	缺值	7.13849180475182
+厄利垂亞	ERI	27.4	缺值
+愛沙尼亞	EST	11.1	缺值
+衣索比亞	ETH	缺值	20.5517558571498
+喬治亞	GEO	12.3	23.7
+迦納	GHA	缺值	33.5962703591349
+幾內亞	GIN	缺值	22.1
+甘比亞	GMB	21.5	26.5
+幾內亞比索	GNB	6	缺值
+伊朗	IRN	5.7	缺值
+伊拉克	IRQ	缺值	14.33667786
+約旦	JOR	缺值	14.2
+哈薩克	KAZ	缺值	15.47
+肯亞	KEN	缺值	14.2966589819957
+吉爾吉斯	KGZ	缺值	19.73471917
+柬埔寨	KHM	16.9	缺值
+賴索托	LSO	缺值	16.00816868
+摩洛哥	MAR	缺值	11.3
+馬達加斯加	MDG	缺值	15.28783793
+墨西哥	MEX	缺值	10.8
+馬利	MLI	缺值	23.9
+蒙特內哥羅	MNE	缺值	21
+蒙古	MNG	缺值	22.57003646
+馬拉威	MWI	26.2	缺值
+奈及利亞	NGA	缺值	18.9
+巴基斯坦	PAK	缺值	17.3
+秘魯	PER	10.3	6.3
+巴布亞紐幾內亞	PNG	缺值	25.9
+北韓	PRK	14.5	缺值
+巴勒斯坦自治區	PSE	15.6	缺值
+盧安達	RWA	20.8	缺值
+蘇丹	SDN	28.9	缺值
+塞內加爾	SEN	缺值	20.6
+獅子山	SLE	27.4	缺值
+塞爾維亞	SRB	6.6	缺值
+南蘇丹	SSD	26.3	缺值
+蘇利南	SUR	16.9	28.43233445
+史瓦帝尼	SWZ	13	缺值
+查德	TCD	28.3	缺值
+多哥	TGO	37.2	缺值
+東帝汶	TLS	31.5	缺值
+突尼西亞	TUN	缺值	19.9
+土耳其	TUR	缺值	11.6
+坦尚尼亞	TZA	22.3	缺值
+烏干達	UGA	缺值	27.1536949519022
+美國	USA	8	缺值
+尚比亞	ZMB	缺值	19.7

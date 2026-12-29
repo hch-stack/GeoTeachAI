@@ -1,0 +1,16 @@
+全球岩性與地層年代｜跨洲樣點 · N36A
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/N36A.html
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=25.17&lng=121.55
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=23.47&lng=120.96
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=27.99&lng=86.92
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=-3.07&lng=37.35
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=63.63&lng=-19.1
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=19.42&lng=-155.28
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=37.75&lng=15
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=-25.34&lng=131.03
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=-32.5&lng=-70
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=-33.96&lng=18.4
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=43.65&lng=-79.38
+來源 https://macrostrat.org/api/v2/geologic_units/map?lat=-77.53&lng=166.6
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

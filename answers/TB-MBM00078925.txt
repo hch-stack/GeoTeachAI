@@ -1,0 +1,26 @@
+LE LAMENTIN｜逐月平均氣溫（1961–1990） · TB-MBM00078925
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-MBM00078925.html
+緯度 14.591 經度 -61.003
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-MBM00078925.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-MBM00078925&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-MBM00078925&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	25.07	25.7	0.63	28	28
+2	25.06	25.67	0.61	29	30
+3	25.45	26.07	0.62	29	29
+4	26.11	26.85	0.74	29	28
+5	27.04	27.65	0.61	28	29
+6	27.32	28.04	0.72	27	29
+7	27.29	28.1	0.81	28	28
+8	27.37	28.16	0.79	27	28
+9	27.23	27.98	0.75	27	29
+10	26.99	27.56	0.57	27	29
+11	26.46	27.16	0.7	27	28
+12	25.62	26.33	0.71	27	28

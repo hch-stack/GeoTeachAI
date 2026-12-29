@@ -1,0 +1,64 @@
+南美洲｜都市化與人口增長 · RG39
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG39.html
+來源 https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+來源 https://data.worldbank.org/indicator/SP.URB.GROW
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。都市人口占比：SP.URB.TOTL.IN.ZS。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。2022 與 C13 重疊，勿重計。都市人口年成長率：非都市人口占比，都市定義依各地。
+阿根廷、巴西、智利｜2010–2024，共同有值 15 年 · %、% · 45 筆
+The World Bank: World Development Indicators: SP.URB.TOTL.IN.ZS Urban population (% of total population) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division | SP.URB.GROW Urban population growth (annual %) — World Urbanization Prospects, United Nations (UN), uri: https://population.un.org/wup/, note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions, publisher: UN Population Division; Staff estimates, World Bank (WB), note: World Bank staff estimates based on the United Nations Population Division's World Urbanization Prospects, National definitions。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 阿根廷｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=ARG&metric=SP.URB.TOTL.IN.ZS
+Python 阿根廷｜都市人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=ARG&metric=SP.URB.GROW
+Python 阿根廷｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=scatter&country=ARG
+Python 巴西｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=BRA&metric=SP.URB.TOTL.IN.ZS
+Python 巴西｜都市人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=BRA&metric=SP.URB.GROW
+Python 巴西｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=scatter&country=BRA
+Python 智利｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=CHL&metric=SP.URB.TOTL.IN.ZS
+Python 智利｜都市人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=line&country=CHL&metric=SP.URB.GROW
+Python 智利｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG39&year=2010-2024&chart=scatter&country=CHL
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	都市人口占比（%）	都市人口年成長率（%）
+阿根廷	ARG	2010	90.9930051940977	1.24568014237339
+阿根廷	ARG	2011	91.1072286738406	1.19019303632813
+阿根廷	ARG	2012	91.2041217246797	1.13395408758061
+阿根廷	ARG	2013	91.3014507719473	1.0996181152745
+阿根廷	ARG	2014	91.3975345472954	1.13692628317335
+阿根廷	ARG	2015	91.4923019108628	1.15089236473826
+阿根廷	ARG	2016	91.5856817228217	1.07092245651493
+阿根廷	ARG	2017	91.6776028433824	0.981564518342997
+阿根廷	ARG	2018	91.7679941327998	0.921517466894255
+阿根廷	ARG	2019	91.8567844513802	0.807610964891665
+阿根廷	ARG	2020	91.9439026594897	0.579460817835625
+阿根廷	ARG	2021	92.0292776175651	0.358692838886458
+阿根廷	ARG	2022	92.112838186126	0.301564724860101
+阿根廷	ARG	2023	92.1945132257907	0.375605306735824
+阿根廷	ARG	2024	92.2742315972952	0.432261342079918
+巴西	BRA	2010	84.343846036308	1.16628221038283
+巴西	BRA	2011	84.6225758599683	1.14373726656016
+巴西	BRA	2012	84.8973874181312	1.13582229672967
+巴西	BRA	2013	85.1676585442726	1.12835615908882
+巴西	BRA	2014	85.4331367898168	1.11754171317172
+巴西	BRA	2015	85.6935697061881	1.09609675577337
+巴西	BRA	2016	85.9487048448108	1.05925972214881
+巴西	BRA	2017	86.1982897571091	1.01821425229253
+巴西	BRA	2018	86.4420719945072	0.965855875269478
+巴西	BRA	2019	86.6797991084296	0.926629993198714
+巴西	BRA	2020	86.9112186503004	0.845977299612384
+巴西	BRA	2021	87.1360781715439	0.683749836538948
+巴西	BRA	2022	87.349556243881	0.604875020599164
+巴西	BRA	2023	87.6159710235763	0.700463125537351
+巴西	BRA	2024	87.8958549533146	0.724401697459186
+智利	CHL	2010	86.9560135592209	1.05461577052545
+智利	CHL	2011	87.0109164653326	1.04972318808154
+智利	CHL	2012	87.0824943735696	1.04179427750506
+智利	CHL	2013	87.1827777654221	1.06883542948556
+智利	CHL	2014	87.3133701497978	1.14650064237485
+智利	CHL	2015	87.4653320342387	1.19545463195369
+智利	CHL	2016	87.6306290578181	1.39822570998977
+智利	CHL	2017	87.8000295757281	1.77707410607162
+智利	CHL	2018	87.9620493753008	1.9697460611581
+智利	CHL	2019	88.1273685623538	1.78688760175712
+智利	CHL	2020	88.2953490438375	1.08691881982985
+智利	CHL	2021	88.4660511664452	0.634640418623304
+智利	CHL	2022	88.6395352768685	0.691700903727084
+智利	CHL	2023	88.8158617217972	0.738359460708063
+智利	CHL	2024	88.9950908479196	0.739019575786262

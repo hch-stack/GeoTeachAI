@@ -1,0 +1,26 @@
+CORAL HARBOUR A｜逐月平均氣溫（1961–1990） · TB-CAN02301000
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-CAN02301000.html
+緯度 64.2 經度 -83.3667
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-CAN02301000.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-CAN02301000&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-CAN02301000&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	-29.59	-29.18	0.41	30	30
+2	-29.61	-29.74	-0.13	30	30
+3	-26.05	-25.01	1.04	30	30
+4	-17.06	-16.08	0.98	30	30
+5	-7.16	-6.0	1.16	30	30
+6	2.13	3.47	1.34	30	30
+7	8.86	10.29	1.43	30	30
+8	7.11	8.17	1.06	30	30
+9	0.88	1.97	1.09	30	30
+10	-7.49	-5.5	1.99	29	30
+11	-17.31	-15.43	1.88	30	30
+12	-25.56	-23.47	2.09	30	30

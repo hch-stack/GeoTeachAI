@@ -1,0 +1,25 @@
+ARHANGELSK｜逐月平均氣溫 · TN-RSM00022550
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-RSM00022550.html
+緯度 64.5 經度 40.7331
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-RSM00022550.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-RSM00022550&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-11.79	30
+2	-10.72	30
+3	-5.38	30
+4	1.11	30
+5	7.83	30
+6	13.23	30
+7	16.79	30
+8	13.96	30
+9	9.21	30
+10	2.66	30
+11	-4.28	30
+12	-8.29	30

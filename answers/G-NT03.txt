@@ -1,0 +1,6 @@
+臺北市森林統計的年際斷點 · G-NT03
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-NT03.html
+來源 https://data.gov.tw/dataset/136727
+來源 https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=5700&kind=21&type=0&funid=a05014601&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

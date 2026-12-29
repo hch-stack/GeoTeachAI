@@ -1,0 +1,26 @@
+SHADRINSK｜逐月平均氣溫（1961–1990） · TB-RSM00028552
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-RSM00028552.html
+緯度 56.08 經度 63.63
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-RSM00028552.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-RSM00028552&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-RSM00028552&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	-15.98	-14.11	1.87	30	30
+2	-14.07	-12.37	1.7	30	30
+3	-6.07	-4.74	1.33	29	30
+4	4.96	5.49	0.53	30	30
+5	12.27	13.21	0.94	30	30
+6	17.39	17.94	0.55	30	30
+7	19.56	19.47	-0.09	29	30
+8	16.44	17.36	0.92	30	30
+9	11.08	11.42	0.34	30	30
+10	2.63	4.55	1.92	29	30
+11	-5.86	-5.52	0.34	29	30
+12	-12.25	-11.92	0.33	29	30

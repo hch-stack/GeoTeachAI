@@ -1,0 +1,64 @@
+東北亞｜經濟成長與用電 · RG06
+本站 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+來源 https://data.worldbank.org/indicator/NY.GDP.MKTP.KD.ZG
+來源 https://data.worldbank.org/indicator/EG.USE.ELEC.KH.PC
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+全國或經濟體統計，不能當成流域、山地或次區域的量測。可能有缺年，不內插、不推定因果。不同單位分圖呈現，非同一母體勿直接相減。實質 GDP 年增率：NY.GDP.MKTP.KD.ZG。剔除彙總、無代碼及空值，非每個經濟體均有完整年份。人均用電量：非家庭電費。
+中國、日本、韓國｜2010–2024，共同有值 15 年 · %、度／人 · 45 筆
+The World Bank: World Development Indicators: NY.GDP.MKTP.KD.ZG GDP (annual % growth) — Country official statistics, National Statistical Organizations and/or Central Banks; National Accounts data files, Organisation for Economic Co-operation and Development (OECD); Staff estimates, World Bank (WB) | EG.USE.ELEC.KH.PC Electric power consumption (kWh per capita) — IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25。GeoTeachAI 節錄、欄名中文化、依經濟體與共同年份配對。
+Python 中國｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=NY.GDP.MKTP.KD.ZG
+Python 中國｜人均用電量（度／人） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=EG.USE.ELEC.KH.PC
+Python 中國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=CHN
+Python 日本｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=NY.GDP.MKTP.KD.ZG
+Python 日本｜人均用電量（度／人） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=EG.USE.ELEC.KH.PC
+Python 日本｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=JPN
+Python 韓國｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=KOR&metric=NY.GDP.MKTP.KD.ZG
+Python 韓國｜人均用電量（度／人） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=KOR&metric=EG.USE.ELEC.KH.PC
+Python 韓國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=KOR
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+經濟體	代碼	年份	實質 GDP 年增率（%）	人均用電量（度／人）
+中國	CHN	2010	10.5916903885952	2943.58995443689
+中國	CHN	2011	9.46205248312279	3295.78486805176
+中國	CHN	2012	7.85782014795997	3466.02027780444
+中國	CHN	2013	7.77842954759387	3757.18508846571
+中國	CHN	2014	7.46100735777804	4006.16826789906
+中國	CHN	2015	6.98162255571715	4017.07781948893
+中國	CHN	2016	6.77368868675883	4237.54530584599
+中國	CHN	2017	6.89123916631016	4571.04242541442
+中國	CHN	2018	6.75780614239527	4842.2067923237
+中國	CHN	2019	6.06737806330284	5082.38565933461
+中國	CHN	2020	2.33950385202921	5261.93891290483
+中國	CHN	2021	8.57038414986226	5847.80226004701
+中國	CHN	2022	3.13385438389491	6112.13553560996
+中國	CHN	2023	5.41600334493752	6585.67033621368
+中國	CHN	2024	4.95830378787745	7037.7366525311
+日本	JPN	2010	4.13645589222239	8774.2796907941
+日本	JPN	2011	-0.20035785332982	8322.45977173343
+日本	JPN	2012	1.64893452981225	8271.26280077412
+日本	JPN	2013	1.99727653399265	8290.74502726666
+日本	JPN	2014	0.905915486065865	8113.24994500141
+日本	JPN	2015	1.79997735783475	8007.09448564979
+日本	JPN	2016	0.704986495111257	8066.02348201077
+日本	JPN	2017	1.62345062245441	8190.65620766783
+日本	JPN	2018	0.834143845965585	8057.89718557538
+日本	JPN	2019	-0.308496921143259	7852.87405336682
+日本	JPN	2020	-4.28327942675573	7687.09260975281
+日本	JPN	2021	3.56419531474475	7960.91914589275
+日本	JPN	2022	1.33164750653741	7800.00068571435
+日本	JPN	2023	0.720785304749811	7671.61660709632
+日本	JPN	2024	-0.240084236041696	7781.15033832002
+韓國	KOR	2010	6.98166138853071	9667.73453633878
+韓國	KOR	2011	3.6880320602952	10005.3992421356
+韓國	KOR	2012	2.54766550568242	10316.3449502531
+韓國	KOR	2013	3.2913959543442	10415.9335799816
+韓國	KOR	2014	3.21468019683108	10489.1634343849
+韓國	KOR	2015	2.92029267301234	10508.0771719708
+韓國	KOR	2016	3.17152748983935	10635.2863280762
+韓國	KOR	2017	3.433191763972	11025.8553269173
+韓國	KOR	2018	3.17611568177327	11317.9479220514
+韓國	KOR	2019	2.31380210595475	11173.0703913171
+韓國	KOR	2020	-0.700242317542106	10999.5634521247
+韓國	KOR	2021	4.6965253017234	11647.2738920855
+韓國	KOR	2022	2.90863775204883	11874.6757104335
+韓國	KOR	2023	1.48249535288623	11873.755610792
+韓國	KOR	2024	2.19314603044359	12234.588795419

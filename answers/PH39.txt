@@ -1,0 +1,13 @@
+赤道穿越東南亞群島 · PH39
+本站 https://hch-stack.github.io/GeoTeachAI/data/PH39.html
+來源 https://naturalearth.s3.amazonaws.com/50m_physical/ne_50m_geography_regions_polys.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+地名標示的外框僅供定位，不能作為法定界線或用以量算範圍面積。索引從 0 開始，角度採北、東為正，南、西為負。
+圖資 5.0.0，比例尺 1:50,000,000 · 度 · 3 筆
+Natural Earth，圖資 5.0.0，比例尺 1:50,000,000，GeoTeachAI 篩選、譯註及整理。
+Python 赤道穿越東南亞群島 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=PH39&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地名	原名	索引	最西經度	最東經度	最南緯度	最北緯度
+蘇門答臘島	SUMATRA	64	95.208	106.058	-5.908	5.629
+婆羅洲	BORNEO	63	108.906	119.266	-4.17	6.99
+斯里蘭卡	SRI LANKA	60	79.708	81.877	5.949	9.813

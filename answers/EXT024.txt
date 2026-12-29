@@ -1,0 +1,7 @@
+全球｜IBTrACS熱帶氣旋歷史路徑 · EXT024
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT024.html
+來源 https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+選海盆與版本再取 CSV。同一風暴多個時間點，須按風暴代碼計數。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

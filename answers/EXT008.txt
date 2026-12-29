@@ -1,0 +1,7 @@
+歐洲｜2023年元旦人口 · EXT008
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/EXT008.html
+來源 https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/demo_pjan?lang=en&age=TOTAL&sex=T&time=2023
+僅收錄公開網址，下載、轉製與再散布前須核對原站條款。
+依 id、size 與 dimension.geo 解讀 value，排除跨國合計並核對 status。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

@@ -1,0 +1,25 @@
+俄羅斯 KREST-HALDZHAY｜月降水量、雨日與日最高最低均溫 · WX-RSM00024763
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+增補測站的降水與溫度，按月列出有效年數。測站不能代表整個地區。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00024763.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00024763.html
+緯度 62.8 經度 134.4
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00024763&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00024763&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	7.86	3.14	-38.0	-44.62	28
+2	5.66	2.14	-30.51	-42.23	28
+3	5.14	1.86	-12.22	-29.56	28
+4	9.16	2.76	2.62	-12.12	29
+5	23.08	5.29	13.95	1.7	28
+6	42.32	7.25	23.11	9.82	28
+7	59.88	8.07	25.93	13.28	28
+8	49.39	8.07	21.68	9.27	28
+9	34.31	7.11	11.54	1.66	28
+10	27.27	8.04	-4.51	-11.95	28
+11	15.84	5.14	-25.35	-33.03	28
+12	6.45	2.71	-38.54	-44.13	28

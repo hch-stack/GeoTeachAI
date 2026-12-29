@@ -1,0 +1,29 @@
+第 2/2 頁，本頁 27 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-0.txt
+世界指標 人口與健康
+人口與健康｜Population ages 65-69, male (% of male population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.6569.MA.5Y.txt
+人口與健康｜Population ages 65 and above, female 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.FE.IN.txt
+人口與健康｜Population ages 65 and above, female (% of female population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.FE.ZS.txt
+人口與健康｜Population ages 65 and above, male 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.MA.IN.txt
+人口與健康｜Population ages 65 and above, male (% of male population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.MA.ZS.txt
+人口與健康｜Population ages 65 and above, total 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.TO.txt
+高齡人口比例 人口與健康｜Population ages 65 and above (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.65UP.TO.ZS.txt
+人口與健康｜Population ages 70-74, female (% of female population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.7074.FE.5Y.txt
+人口與健康｜Population ages 70-74, male (% of male population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.7074.MA.5Y.txt
+人口與健康｜Population ages 75-79, female (% of female population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.7579.FE.5Y.txt
+人口與健康｜Population ages 75-79, male (% of male population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.7579.MA.5Y.txt
+人口與健康｜Population ages 80 and above, female (% of female population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.80UP.FE.5Y.txt
+人口與健康｜Population ages 80 and above, male (% of male population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.80UP.MA.5Y.txt
+人口與健康｜Sex ratio at birth (male births per female births) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.BRTH.MF.txt
+人口與健康｜Age dependency ratio (% of working-age population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.DPND.txt
+人口與健康｜Age dependency ratio, old (% of working-age population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.DPND.OL.txt
+人口與健康｜Age dependency ratio, young (% of working-age population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.DPND.YG.txt
+人口與健康｜Population growth (annual %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.GROW.txt
+總人口（人） 人口與健康｜Population, total 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.txt
+人口與健康｜Population, female 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.FE.IN.txt
+人口與健康｜Population, female (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.FE.ZS.txt
+人口與健康｜Population, male 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.MA.IN.txt
+人口與健康｜Population, male (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.TOTL.MA.ZS.txt
+人口與健康｜Completeness of birth registration, female (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.REG.BRTH.FE.ZS.txt
+人口與健康｜Completeness of birth registration, male (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.REG.BRTH.MA.ZS.txt
+人口與健康｜Completeness of birth registration (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.REG.BRTH.ZS.txt
+人口與健康｜Unmet need for contraception (% of married women ages 15-49) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.UWT.TFRT.txt

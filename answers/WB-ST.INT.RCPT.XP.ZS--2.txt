@@ -1,0 +1,46 @@
+第 2/2 頁，本頁 13 筆。本頁代碼 UGA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-ST.INT.RCPT.XP.ZS.txt
+企業與貿易｜International tourism, receipts (% of total exports) · WB-ST.INT.RCPT.XP.ZS
+1995、2000、2005、2010、2015、2018、2019、2020 · International tourism, receipts (% of total exports) · 189 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/ST.INT.RCPT.XP.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-ST.INT.RCPT.XP.ZS.html
+International tourism receipts are expenditures by international inbound visitors, including payments to national carriers for international transport. These receipts include any other prepayment made for goods or services received in the destination country. They also may include receipts from same-day visitors, except when these are important enough to justify separate classification. For some countries they do not include receipts for passenger transport items. Their share in exports is calculated as a ratio to exports of goods and services, which comprise all transactions between residents of a country and the rest of the world involving a change of ownership from residents to nonresidents of general merchandise, goods sent for processing and repairs, nonmonetary gold, and services.
+Yearbook of Tourism Statistics, Compendium of Tourism Statistics and data files, UN Tourism;
+IMF exports estimates, International Monetary Fund (IMF);
+World Bank exports estimates, World Bank (WB)
+Tourism can be either domestic or international. The data refers to international tourism, where the traveler's country of residence differs from the visiting country. International tourism consists of inbound (arrival) and outbound (departures) tourism.
+
+The data are from the World Tourism Organization (WTO), a United Nations agency. The data on inbound and outbound tourists refer to the number of arrivals and departures, not to the number of people traveling. Thus a person who makes several trips to a country during a given period is counted each time as a new arrival. The data on inbound tourism show the arrivals of nonresident tourists (overnight visitors) at national borders. When data on international tourists are unavailable or incomplete, the data show the arrivals of international visitors, which include tourists, same-day visitors, cruise passengers, and crew members.
+
+Sources and collection methods for arrivals differ across countries. In some cases data are from border statistics (police, immigration, and the like) and supplemented by border surveys. In other cases data are from tourism accommodation establishments. For some countries number of arrivals is limited to arrivals by air and for others to arrivals staying in hotels. Some countries include arrivals of nationals residing abroad while others do not. Caution should thus be used in comparing arrivals across countries.
+
+Expenditure associated with the activity of international visitors has been traditionally identified with the travel item of the Balance of Payments (BOP): in the case of inbound tourism, those expenditures associated with inbound visitors are registered as "credits" in the BOP and refers to "travel receipts".
+
+The 2008 International Recommendations for Tourism Statistics consider that "tourism industries and products" includes transport of passengers. Consequently, a better estimate of tourism-related expenditure by inbound and outbound visitors in an international scenario would be, in terms of the BOP, the value of the travel item plus that of the passenger transport item.
+
+Nevertheless, users should be aware that BOP estimates include, in addition to expenditures associated to visitors, those related to other types of travelers (these might be substantial in some countries; for instance, long-term students or patients, border and seasonal workers, etc.). Also data on expenditure by main purpose of the trip are BOP data.
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-ST.INT.RCPT.XP.ZS&plot=2020
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020
+烏干達	UGA	缺值	缺值	24.772653755374737	23.125203196312427	22.183927552026226	25.66770914585284	22.683749241178276	9.21438436794719
+烏克蘭	UKR	缺值	3.0667828739514107	8.309482475484446	7.155700484564045	3.4724833897455185	3.834259932068202	4.083013405500661	1.1272828708793463
+烏拉圭	URY	20.674118854796394	22.59804992425477	13.745336941995632	15.57070314625069	14.129983996365848	15.697937519625969	13.427846586926725	7.708392602413955
+美國	USA	11.800522912347352	10.946509063186955	9.04699580998223	8.652696531884631	10.112025457460675	9.515660194541267	9.377350975793247	3.875753126423979
+烏茲別克	UZB	缺值	缺值	缺值	缺值	5.808140849161624	9.29598328758047	9.861542537226715	2.717307826117653
+聖文森及格瑞那丁	VCT	缺值	缺值	缺值	缺值	74.36001014613348	71.78631014316375	77.58985678496937	46.03881513044984
+委內瑞拉	VEN	4.794487543969547	1.3511566938434503	1.2653790879455993	1.3026583061026231	1.5032754855763706	缺值	缺值	缺值
+越南	VNM	缺值	缺值	6.280206427654752	5.583648067053967	4.242007999215084	3.899608298273611	4.212572909915749	1.1136033959390688
+萬那杜	VUT	缺值	43.94995950649686	58.770375173246535	74.35550871116999	85.64548558086177	82.89347809523478	90.66091030830408	50.39752002126248
+薩摩亞	WSM	55.38079757256982	缺值	52.086586375285826	60.56858566941463	61.53462548511275	63.87741753079498	61.19693516059221	19.79074117952076
+葉門	YEM	缺值	缺值	缺值	13.925888715148627	6.212158836817146	缺值	缺值	缺值
+南非	ZAF	7.714637000035444	9.022756451464536	12.672985257803383	9.549468144522868	9.486590609371435	8.789393303746301	8.564402542652955	2.8854596014865788
+辛巴威	ZWE	缺值	缺值	缺值	3.8205868464322474	4.8181688315811195	3.6885731004190294	5.411127324921951	1.2539702596971005

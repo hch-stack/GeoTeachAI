@@ -1,0 +1,7 @@
+土壤液化圖能用來判定一棟房屋嗎？ · G-TW48D
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/G-TW48D.html
+來源 https://data.gov.tw/dataset/28708
+來源 https://www.gsmma.gov.tw/uploads/1797487055853L6fRJ1uB.csv
+來源 https://gis.liquid.net.tw/arcgis/rest/services/P04032/Soil_cgs_2026/MapServer/WMTS/1.0.0/WMTSCapabilities.xml
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

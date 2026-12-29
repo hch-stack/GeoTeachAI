@@ -1,0 +1,13 @@
+南亞｜出生時平均餘命 · C17
+本站 https://hch-stack.github.io/GeoTeachAI/data/C17.html
+來源 https://data.worldbank.org/indicator/SP.DYN.LE00.IN
+限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。
+只比較所列三地，不代表整個區域。SP.DYN.LE00.IN。排除無代碼、彙總及缺值，各表比較須取交集。
+2022 年｜尼泊爾、印度、斯里蘭卡 · 歲 · 3 筆
+The World Bank: World Development Indicators: SP.DYN.LE00.IN Life expectancy at birth, total (years) — World Population Prospects, United Nations (UN), uri: UN Population Division; Statistical databases and publications from national statistical offices, National Statistical Offices (NSOs), note: Derived from male and female life expectancy at birth from sources such as statistical databases and publications from national statistical offices.; Demographic Statistics, Eurostat (ESTAT), note: Derived from male and female life expectancy at birth from sources such as Eurostat: Demographic Statistics.。GeoTeachAI 節錄、欄名中文化。
+Python 南亞｜出生時平均餘命 · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C17&year=2022&chart=bar
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	代碼	年份	數值	單位
+尼泊爾	NPL	2022	70.087	歲
+印度	IND	2022	71.698	歲
+斯里蘭卡	LKA	2022	77.3	歲

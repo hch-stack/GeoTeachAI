@@ -1,0 +1,142 @@
+企業與貿易｜Lead time to import, median case (days) · WB-LP.IMP.DURS.MD
+2010、2018 · Lead time to import, median case (days) · 126 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/LP.IMP.DURS.MD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-LP.IMP.DURS.MD.html
+Lead time to import is the median time (the value for 50 percent of shipments) from port of discharge to arrival at the consignee. Data are from the Logistics Performance Index survey. Respondents provided separate values for the best case (10 percent of shipments) and the median case (50 percent of shipments). The data are exponentiated averages of the logarithm of single value responses and of midpoint values of range responses for the median case.
+Logistic Performance Index Surveys, World Bank (WB), uri: https://lpi.worldbank.org/, note: Summary results are published in Arvis and others' Connecting to Compete: Trade Logistics in the Global Economy, The Logistics Performance Index and Its Indicators report.;
+Turku School of Economics, uri: https://lpi.worldbank.org/, note: Summary results are published in Arvis and others' Connecting to Compete: Trade Logistics in the Global Economy, The Logistics Performance Index and Its Indicators report.
+The Logistics Performance Index is an interactive benchmarking tool created to help countries identify the challenges and opportunities they face in their performance on trade logistics and what they can do to improve their performance. Feedback from operators is supplemented with quantitative data on the performance of key components of the logistics chain in the country of work. Thus, the LPI consists of both qualitative and quantitative measures.
+
+In addition, despite being the most comprehensive data source for country logistics and trade facilitation, the LPI has two important limitations. First, the experience of international freight forwarders might not represent the broader logistics environment in poor countries, which often rely on traditional operators. And the international and traditional operators might differ in their interactions with government agencies - and in their service levels. Second, for landlocked countries and small-island states, the LPI might reflect access problems outside the country assessed, such as transit difficulties. The low rating of a landlocked country might not adequately reflect its trade facilitation efforts, which depend on the workings of complex international transit systems. Landlocked countries cannot eliminate transit inefficiencies with domestic reforms.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2010	2018
+阿富汗	AFG	4	缺值
+安哥拉	AGO	8	缺值
+阿爾巴尼亞	ALB	2	14
+阿拉伯聯合大公國	ARE	2.03	2
+阿根廷	ARG	3.79	5
+澳洲	AUS	2.83	1
+奧地利	AUT	3.74	3
+亞塞拜然	AZE	3	2
+比利時	BEL	1.62	3
+貝南	BEN	缺值	10
+布吉納法索	BFA	14	2
+孟加拉	BGD	1.41	缺值
+保加利亞	BGR	3.87	2
+巴林	BHR	2	缺值
+波士尼亞與赫塞哥維納	BIH	2	缺值
+白俄羅斯	BLR	缺值	2
+玻利維亞	BOL	28.28	6
+巴西	BRA	3.88	5
+汶萊	BRN	缺值	1
+加拿大	CAN	3.68	5
+瑞士	CHE	2.62	2
+智利	CHL	3.04	3
+中國	CHN	2.56	6
+象牙海岸	CIV	1	4
+喀麥隆	CMR	8.89	6
+剛果	COD	3	缺值
+哥倫比亞	COL	缺值	5
+哥斯大黎加	CRI	2	缺值
+捷克	CZE	3.46	5
+德國	DEU	缺值	2
+丹麥	DNK	1	3
+多明尼加共和國	DOM	3.46	缺值
+阿爾及利亞	DZA	7.07	缺值
+厄瓜多	ECU	3.41	缺值
+埃及	EGY	3.11	5
+厄利垂亞	ERI	3	缺值
+西班牙	ESP	7.07	3
+愛沙尼亞	EST	4	2
+衣索比亞	ETH	6	10
+芬蘭	FIN	1.83	3
+法國	FRA	缺值	3
+加彭	GAB	13.01	25
+英國	GBR	1.89	3
+喬治亞	GEO	缺值	2
+迦納	GHA	6.76	1
+甘比亞	GMB	3.46	缺值
+希臘	GRC	缺值	3
+瓜地馬拉	GTM	3.36	5
+香港	HKG	1.62	2
+克羅埃西亞	HRV	1	缺值
+匈牙利	HUN	5	缺值
+印尼	IDN	5.35	4
+印度	IND	5.31	3
+愛爾蘭	IRL	1	缺值
+伊朗	IRN	28.28	5
+以色列	ISR	2	缺值
+義大利	ITA	2.97	4
+約旦	JOR	4.58	缺值
+日本	JPN	1	3
+肯亞	KEN	5.92	4
+柬埔寨	KHM	4	缺值
+韓國	KOR	2	缺值
+科威特	KWT	3	3
+寮國	LAO	缺值	2
+黎巴嫩	LBN	2.15	缺值
+利比亞	LBY	10	缺值
+斯里蘭卡	LKA	2.45	4
+立陶宛	LTU	2.29	2
+盧森堡	LUX	1.59	2
+拉脫維亞	LVA	1.59	1
+摩洛哥	MAR	3.16	3
+馬達加斯加	MDG	缺值	1
+馬爾地夫	MDV	2	缺值
+墨西哥	MEX	2.52	5
+北馬其頓	MKD	缺值	2
+馬利	MLI	4	缺值
+馬爾他	MLT	缺值	1
+緬甸	MMR	8.37	4
+蒙古	MNG	12	缺值
+莫三比克	MOZ	缺值	5
+茅利塔尼亞	MRT	3	缺值
+模里西斯	MUS	缺值	2
+馬拉威	MWI	缺值	14
+馬來西亞	MYS	2.75	2
+納米比亞	NAM	3	4
+奈及利亞	NGA	4.09	2
+尼加拉瓜	NIC	3.16	缺值
+荷蘭	NLD	1.92	1
+挪威	NOR	2	2
+尼泊爾	NPL	6.32	2
+紐西蘭	NZL	1.59	缺值
+阿曼	OMN	缺值	2
+巴基斯坦	PAK	1.59	8
+巴拿馬	PAN	1.41	2
+秘魯	PER	3.8	4
+菲律賓	PHL	5	2
+巴布亞紐幾內亞	PNG	缺值	2
+波蘭	POL	3.55	1
+葡萄牙	PRT	缺值	3
+卡達	QAT	2.29	7
+羅馬尼亞	ROU	2	2
+俄羅斯	RUS	2.88	5
+沙烏地阿拉伯	SAU	6.32	5
+蘇丹	SDN	5	缺值
+塞內加爾	SEN	2.65	7
+新加坡	SGP	1.78	2
+獅子山	SLE	32	缺值
+塞爾維亞	SRB	3	2
+斯洛伐克	SVK	5	缺值
+斯洛維尼亞	SVN	2	3
+瑞典	SWE	缺值	3
+敘利亞	SYR	3.16	缺值
+泰國	THA	2.62	5
+突尼西亞	TUN	7	5
+土耳其	TUR	3.83	3
+坦尚尼亞	TZA	7.07	4
+烏干達	UGA	13.96	14
+烏克蘭	UKR	7	缺值
+烏拉圭	URY	3	缺值
+美國	USA	4.04	2
+烏茲別克	UZB	2	3
+委內瑞拉	VEN	12.05	12
+越南	VNM	1.73	3
+葉門	YEM	3.63	缺值
+南非	ZAF	3.25	缺值
+尚比亞	ZMB	4	缺值

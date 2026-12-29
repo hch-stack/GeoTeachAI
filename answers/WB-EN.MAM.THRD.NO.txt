@@ -1,0 +1,303 @@
+環境與資源｜Mammal species, threatened · WB-EN.MAM.THRD.NO
+2018、2022 · species · 215 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/EN.MAM.THRD.NO
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-EN.MAM.THRD.NO.html
+A threatened species is likely to become endangered within the foreseeable future, throughout all or a significant portion of its range. Threatened species are species classified by the IUCN as Critically Endangered (CR), Endangered (EN) and Vulnerable (VU).
+
+Mammal species are mammals excluding whales and porpoises.
+The IUCN Red List of Threatened Species, UN Environment Programme World Conservation Monitoring Centre (UNEP-WCMC), uri: https://www.iucnredlist.org/;
+International Union for Conservation of Nature (IUCN), uri: https://www.iucnredlist.org/
+Reporting the proportion of threatened species on the Red List is complicated by the fact that not all species groups have been fully evaluated, and also by the fact that some species have so little information available that they can only be assessed as Data Deficient (DD). For many of the incompletely evaluated groups, assessment efforts have focused on species that are likely to be threatened; therefore any percentage of threatened species reported for these groups would be heavily biased (i.e., the percentage of threatened species would likely be an overestimate).
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Some parts of the world, such as the Andes, Central and West Africa, Angola, parts of South and Southeast Asia, and Melanesia, still have sparse information available of their mammal faunas. In addition, many species' names, especially in the tropics, actually represent complexes of several species that have not yet been resolved. The information on the relative importance of different threatening processes to mammal species is incomplete. IUCN codes all threats that appear to have an important impact, but not their relative importance for each species.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Since IUCN has evaluated extinction risk for less than 5 percent of the world's described species, IUCN cannot provide an overall estimate for how many of the planet's species are threatened. For those groups that have been comprehensively evaluated, the proportion of threatened species can be calculated, but the number of threatened species is often uncertain because it is not known whether Data Deficient species are actually threatened or not.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Due to variations in consistency and methods of collection, data quality is highly variable across countries. Some countries update their information more frequently than others, some have more accurate data on extent of coverage, and many underreport the number or extent of protected areas. Also, because of differences in definitions, reporting practices, and reporting periods, cross-country comparability of threatened species is limited.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In order to ensure global uniformity when describing the habitat in which a taxon (a taxonomic group of any rank) occurs, the threats to a taxon, what conservation actions are in place or are needed, and whether or not the taxon is utilized, a set of standard terms, called Classification Schemes, are being developed, for documenting taxonomy on the IUCN Red List.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2018	2022
+荷屬阿魯巴	ABW	2	2
+阿富汗	AFG	11	12
+安哥拉	AGO	18	24
+阿爾巴尼亞	ALB	3	4
+安道爾	AND	2	2
+阿拉伯聯合大公國	ARE	8	8
+阿根廷	ARG	38	39
+亞美尼亞	ARM	9	7
+美屬薩摩亞	ASM	1	1
+安地卡及巴布達	ATG	2	2
+澳洲	AUS	63	69
+奧地利	AUT	3	5
+亞塞拜然	AZE	8	7
+蒲隆地	BDI	14	16
+比利時	BEL	2	3
+貝南	BEN	13	16
+布吉納法索	BFA	9	12
+孟加拉	BGD	37	39
+保加利亞	BGR	8	10
+巴林	BHR	3	3
+巴哈馬	BHS	5	5
+波士尼亞與赫塞哥維納	BIH	4	5
+白俄羅斯	BLR	4	4
+貝里斯	BLZ	10	10
+百慕達	BMU	4	4
+玻利維亞	BOL	21	24
+巴西	BRA	80	97
+巴貝多	BRB	3	3
+汶萊	BRN	33	37
+不丹	BTN	25	28
+波札那	BWA	11	11
+中非共和國	CAF	16	20
+加拿大	CAN	18	18
+瑞士	CHE	3	5
+智利	CHL	19	18
+中國	CHN	73	78
+象牙海岸	CIV	31	34
+喀麥隆	CMR	46	48
+剛果	COD	32	48
+剛果	COG	15	18
+哥倫比亞	COL	58	63
+葛摩	COM	5	6
+維德角	CPV	4	4
+哥斯大黎加	CRI	11	12
+古巴	CUB	10	10
+庫拉索	CUW	3	3
+開曼群島	CYM	1	1
+賽普勒斯	CYP	6	7
+捷克	CZE	3	4
+德國	DEU	5	7
+吉布地	DJI	11	11
+多米尼克	DMA	3	3
+丹麥	DNK	2	2
+多明尼加共和國	DOM	7	6
+阿爾及利亞	DZA	14	15
+厄瓜多	ECU	47	49
+埃及	EGY	18	19
+厄利垂亞	ERI	15	16
+西班牙	ESP	17	18
+愛沙尼亞	EST	1	1
+衣索比亞	ETH	34	40
+芬蘭	FIN	2	2
+斐濟	FJI	7	7
+法國	FRA	9	13
+法羅群島	FRO	4	4
+密克羅尼西亞	FSM	5	6
+加彭	GAB	18	18
+英國	GBR	5	4
+喬治亞	GEO	9	8
+迦納	GHA	21	23
+直布羅陀	GIB	3	4
+幾內亞	GIN	30	32
+甘比亞	GMB	10	10
+幾內亞比索	GNB	14	15
+赤道幾內亞	GNQ	23	24
+希臘	GRC	10	12
+格瑞那達	GRD	3	3
+格陵蘭	GRL	9	9
+瓜地馬拉	GTM	15	16
+關島	GUM	3	3
+蓋亞那	GUY	11	11
+香港	HKG	4	6
+宏都拉斯	HND	8	10
+克羅埃西亞	HRV	9	10
+海地	HTI	4	3
+匈牙利	HUN	3	6
+印尼	IDN	191	212
+曼島	IMN	0	0
+印度	IND	93	99
+愛爾蘭	IRL	5	4
+伊朗	IRN	18	18
+伊拉克	IRQ	13	13
+冰島	ISL	6	6
+以色列	ISR	15	16
+義大利	ITA	8	9
+牙買加	JAM	7	7
+約旦	JOR	13	13
+日本	JPN	29	29
+哈薩克	KAZ	16	17
+肯亞	KEN	30	32
+吉爾吉斯	KGZ	5	5
+柬埔寨	KHM	39	44
+吉里巴斯	KIR	2	2
+聖克里斯多福及尼維斯	KNA	2	2
+韓國	KOR	12	12
+科威特	KWT	7	7
+寮國	LAO	45	49
+黎巴嫩	LBN	10	10
+賴比瑞亞	LBR	24	26
+利比亞	LBY	10	11
+聖露西亞	LCA	2	2
+列支敦斯登	LIE	0	0
+斯里蘭卡	LKA	30	30
+賴索托	LSO	4	4
+立陶宛	LTU	2	1
+盧森堡	LUX	0	0
+拉脫維亞	LVA	1	1
+澳門	MAC	0	0
+法屬聖馬丁	MAF	2	2
+摩洛哥	MAR	18	19
+摩納哥	MCO	3	4
+摩爾多瓦	MDA	4	6
+馬達加斯加	MDG	121	133
+馬爾地夫	MDV	2	2
+墨西哥	MEX	96	97
+馬紹爾群島	MHL	1	1
+北馬其頓	MKD	6	7
+馬利	MLI	14	14
+馬爾他	MLT	2	3
+緬甸	MMR	49	54
+蒙特內哥羅	MNE	6	7
+蒙古	MNG	11	11
+北馬利安納群島	MNP	3	3
+莫三比克	MOZ	17	19
+茅利塔尼亞	MRT	18	18
+模里西斯	MUS	7	7
+馬拉威	MWI	10	10
+馬來西亞	MYS	71	80
+納米比亞	NAM	15	15
+新喀里多尼亞	NCL	9	8
+尼日	NER	13	14
+奈及利亞	NGA	31	35
+尼加拉瓜	NIC	7	9
+荷蘭	NLD	3	4
+挪威	NOR	8	8
+尼泊爾	NPL	29	30
+諾魯	NRU	2	2
+紐西蘭	NZL	9	9
+阿曼	OMN	10	9
+巴基斯坦	PAK	25	24
+巴拿馬	PAN	17	18
+秘魯	PER	53	51
+菲律賓	PHL	38	42
+帛琉	PLW	4	5
+巴布亞紐幾內亞	PNG	41	51
+波蘭	POL	4	4
+波多黎各	PRI	2	2
+北韓	PRK	10	10
+葡萄牙	PRT	13	15
+巴拉圭	PRY	10	11
+巴勒斯坦自治區	PSE	4	5
+法屬玻里尼西亞	PYF	0	0
+卡達	QAT	4	4
+羅馬尼亞	ROU	9	14
+俄羅斯	RUS	34	33
+盧安達	RWA	24	24
+沙烏地阿拉伯	SAU	11	11
+蘇丹	SDN	16	19
+塞內加爾	SEN	19	21
+新加坡	SGP	14	17
+索羅門群島	SLB	19	24
+獅子山	SLE	22	26
+薩爾瓦多	SLV	6	6
+聖馬利諾	SMR	0	1
+索馬利亞	SOM	16	18
+塞爾維亞	SRB	6	8
+南蘇丹	SSD	14	18
+聖多美普林西比	STP	4	4
+蘇利南	SUR	9	9
+斯洛伐克	SVK	4	5
+斯洛維尼亞	SVN	6	8
+瑞典	SWE	1	1
+史瓦帝尼	SWZ	9	9
+荷屬聖馬丁	SXM	2	2
+塞席爾	SYC	6	7
+敘利亞	SYR	14	15
+土克斯及開科斯群島	TCA	2	2
+查德	TCD	16	16
+多哥	TGO	13	16
+泰國	THA	59	64
+塔吉克	TJK	7	7
+土庫曼	TKM	10	9
+東帝汶	TLS	5	6
+東加	TON	2	2
+千里達及托巴哥	TTO	2	3
+突尼西亞	TUN	14	15
+土耳其	TUR	19	18
+吐瓦魯	TUV	2	2
+坦尚尼亞	TZA	41	45
+烏干達	UGA	31	32
+烏克蘭	UKR	11	13
+烏拉圭	URY	10	9
+美國	USA	40	43
+烏茲別克	UZB	10	10
+聖文森及格瑞那丁	VCT	2	2
+委內瑞拉	VEN	35	37
+英屬維京群島	VGB	1	1
+美屬維京群島	VIR	1	1
+越南	VNM	56	63
+萬那杜	VUT	8	8
+薩摩亞	WSM	2	2
+葉門	YEM	11	12
+南非	ZAF	30	33
+尚比亞	ZMB	13	13
+辛巴威	ZWE	10	10

@@ -1,0 +1,6 @@
+中亞兩國官方匯率 · R3903
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/R3903.html
+來源 https://nationalbank.kz/rss/get_rates.cfm?fdate=03.01.2024
+來源 https://cbu.uz/en/arkhiv-kursov-valyut/json/USD/2024-01-03/
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

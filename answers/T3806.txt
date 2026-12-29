@@ -1,0 +1,7 @@
+臺中市都市計畫範圍與人口 · T3806
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/T3806.html
+來源 https://newdatacenter.taichung.gov.tw/api/v1/no-auth/resource.download?rid=5a5c2c86-4be1-44c3-be8a-2f4c82903760
+來源 https://data.gov.tw/api/v2/rest/dataset/84136
+來源 https://data.gov.tw/license
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

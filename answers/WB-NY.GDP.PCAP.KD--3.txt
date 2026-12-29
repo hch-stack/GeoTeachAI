@@ -1,0 +1,18 @@
+第 3/3 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.KD.txt
+經濟與債務｜GDP per capita (constant 2015 US$) · WB-NY.GDP.PCAP.KD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · constant 2015 US$ · 213 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/NY.GDP.PCAP.KD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDP.PCAP.KD.html
+Gross domestic product is the total income earned through the production of goods and services in an economic territory during an accounting period. It can be measured in three different ways: using either the expenditure approach, the income approach, or the production approach. The core indicator has been divided by the general population to achieve a per capita estimate.This indicator is expressed in constant prices, meaning the series has been adjusted to account for price changes over time. The reference year for this adjustment is 2015. This indicator is expressed in United States dollars.
+Country official statistics, National Statistical Organizations and/or Central Banks;
+National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
+Staff estimates, World Bank (WB)
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+南非	ZAF	4544.230232121646	4337.297296869972	4700.875555007045	5406.075813776371	5953.945065128211	6112.273824859742	6117.2701406046945	6020.878206605443	5522.172102392441	5684.250072715292	5727.4517446630825	5686.027782355369	5641.180531685758	5629.4565671848695
+尚比亞	ZMB	878.5892059984772	768.0352015633683	804.4846341878296	929.0792558559046	1183.4171240919875	1295.877886800678	1321.250457115733	1301.181329761778	1228.7350011319488	1269.1082180889516	1298.8480495593024	1330.8599821675073	1343.3896638035292	1377.055113639066
+辛巴威	ZWE	1653.5652136122292	1621.4191954781377	1677.3489679325116	1088.6314842069837	1056.208845638889	1387.1263259502578	1472.1460384484215	1357.5308781875417	1230.8193336101517	1312.200013588064	1369.1976149557026	1418.4718462879905	1417.7143368981513	1506.5430209292485

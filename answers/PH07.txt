@@ -1,0 +1,14 @@
+窪地不一定低於海平面 · PH07
+本站 https://hch-stack.github.io/GeoTeachAI/data/PH07.html
+來源 https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_geography_regions_elevation_points.zip
+Natural Earth 公眾領域 https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/LICENSE.md
+圖載代表點與實際位置可能有差異。高程只用於本版判讀，非最新測量。索引從 0 開始，角度採北、東為正，南、西為負。
+圖資 5.0.0，比例尺 1:10,000,000 · 度、公尺 · 4 筆
+Natural Earth，圖資 5.0.0，比例尺 1:10,000,000，GeoTeachAI 篩選、譯註及整理。
+Python 窪地不一定低於海平面 · 經緯度示意 https://hch-stack.github.io/GeoTeachAI/?id=PH07&year=snapshot&chart=coordinates
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地名	原名	索引	經度	緯度	圖載高程公尺
+卡塔拉窪地	Qattara Depression	47	27.4963	30.0436	-133.0
+里查特窪地	Er Richat Depression	48	-11.373	21.2055	485.0
+吐魯番盆地	Turpan Depression	240	89.3401	42.7687	-154.0
+死亡谷	Death Valley	454	-116.8282	36.2423	-86.0

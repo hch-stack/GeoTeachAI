@@ -1,0 +1,39 @@
+第 2/2 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GC.LBL.TOTL.GD.ZS.txt
+公共部門｜Net incurrence of liabilities, total (% of GDP) · WB-GC.LBL.TOTL.GD.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · % · 138 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/GC.LBL.TOTL.GD.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-GC.LBL.TOTL.GD.ZS.html
+Net incurrence of government liabilities includes foreign financing (obtained from nonresidents) and domestic financing (obtained from residents), or the means by which a government provides financial resources to cover a budget deficit or allocates financial resources arising from a budget surplus. The net incurrence of liabilities should be offset by the net acquisition of financial assets. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.
+Government Finance Statistics Yearbook and data files, International Monetary Fund (IMF)
+For most countries central government finance data have been consolidated into one account, but for others only budgetary central government accounts are available. Countries reporting budgetary data are noted in the country metadata. Because budgetary accounts may not include all central government units (such as social security funds), they usually provide an incomplete picture. In federal states the central government accounts provide an incomplete view of total public finance.
+
+
+
+
+
+
+
+
+
+Data on government revenue and expense are collected by the IMF through questionnaires to member countries and by the Organisation for Economic Co-operation and Development (OECD). Despite IMF efforts to standardize data collection, statistics are often incomplete, untimely, and not comparable across countries.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-GC.LBL.TOTL.GD.ZS&plot=2024
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+南非	ZAF	3.268665274570949	4.832229876730853	1.6183158765751369	2.2066940386634855	6.768583654705421	4.879863898323871	5.215929608358457	7.1976282839607055	12.052127300755295	4.057146006552755	4.628691896997666	4.588307731300408	5.384862487156536
+尚比亞	ZMB	7.854332098111875	缺值	缺值	缺值	2.776388350595113	11.646945152916604	6.264415430044594	7.240982841136525	12.620091816654423	5.340316387239078	6.338403152621021	4.275104194388112	0.7953571928576687
+辛巴威	ZWE	缺值	缺值	缺值	缺值	缺值	5.406739706377832	3.0746964851031846	缺值	缺值	缺值	缺值	缺值	缺值

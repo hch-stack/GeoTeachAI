@@ -1,0 +1,7 @@
+生物紀錄分布｜Swiss National Databank of Vascular Plants · B37009
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/B37009.html
+來源 https://api.gbif.org/v1/occurrence/search?datasetKey=83fdfd3d-3a25-4705-9fbe-3db1d1892b13&hasCoordinate=true&hasGeospatialIssue=false&limit=0&facet=country&facetLimit=300
+來源 https://doi.org/10.15468/7jffp3
+來源 https://www.gbif.org/dataset/83fdfd3d-3a25-4705-9fbe-3db1d1892b13
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

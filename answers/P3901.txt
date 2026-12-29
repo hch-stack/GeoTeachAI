@@ -1,0 +1,8 @@
+花蓮及土耳其強震雙目錄解算 · P3901
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/P3901.html
+來源 https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2024-04-02T23:55:00&endtime=2024-04-03T00:05:00&minmagnitude=6&format=geojson
+來源 https://geofon.gfz.de/fdsnws/event/1/query?starttime=2024-04-02T23:55:00&endtime=2024-04-03T00:05:00&minmag=6&format=text
+來源 https://earthquake.usgs.gov/fdsnws/event/1/query?starttime=2023-02-06T01:10:00&endtime=2023-02-06T01:25:00&minmagnitude=7&format=geojson
+來源 https://geofon.gfz.de/fdsnws/event/1/query?starttime=2023-02-06T01:10:00&endtime=2023-02-06T01:25:00&minmag=7&format=text
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

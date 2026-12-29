@@ -1,0 +1,21 @@
+第 2/2 頁，本頁 7 筆。本頁代碼 VNM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-IC.BUS.NDNS.ZS.txt
+企業與貿易｜New business density (new registrations per 1,000 people ages 15-64) · WB-IC.BUS.NDNS.ZS
+2010、2015、2018、2019、2020、2021、2022、2023、2024 · Share (proportion) [SHARE] · 182 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/IC.BUS.NDNS.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-IC.BUS.NDNS.ZS.html
+The number of newly registered firms with limited liability per 1,000 working-age people (ages 15-64) per calendar year.
+Entrepreneurship Database, World Bank (WB), uri: https://www.worldbank.org/en/programs/entrepreneurship
+The definition of entrepreneurship used is limited to the formal sector. Yet, it should be noted that the exclusion of the informal sector is based on the difficulties of quantifying the number of firms that compose it, rather than on its relevance for developing economies. Data collected from economies categorized as offshore financial centers by Eurostat are excluded from the analysis, because registered entities in these countries may not fit the objective of the Entrepreneurship Database aiming at measuring formally registered companies with actual economic activities. The information provided by these economies likely reflects a number of shell companies, defined as companies that are registered for tax purposes but are not economically active. The information on offshore centers is collected and published by the Entrepreneurship Database, but it is not used for trend analysis purposes.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2010	2015	2018	2019	2020	2021	2022	2023	2024
+越南	VNM	缺值	1.14330533215942	1.62360260337604	1.67974902463351	1.67039724098331	1.40256324262775	1.81144358153395	2.01834455547472	1.99943682366206
+萬那杜	VUT	0.62363803188439	0.540230932451607	1.58357015277155	缺值	缺值	缺值	缺值	缺值	缺值
+薩摩亞	WSM	0.859216467706258	1.12037519541428	1.07214880744718	1.05701988042991	0.689608773169173	0.44374487181634	0.717803188381604	缺值	缺值
+科索沃	XKX	0.832594487898655	2.1341281468724	4.38668905101375	4.57023805334863	4.69151728451596	5.55691290192446	5.94159047772027	6.91259308723481	8.3470653784085
+南非	ZAF	6.160839418427	9.51222529522372	10.30996263823	10.5151126359587	12.1075016662141	11.4363835125996	10.3360229083136	9.68849964436226	11.4575083712974
+尚比亞	ZMB	0.876544228173497	1.04959867812828	1.05333604073613	0.952792910173331	1.02683053872067	1.29096673938159	1.54103326191134	1.5329568534997	1.50115324114478
+辛巴威	ZWE	0.698391100962693	1.18752104882698	2.08544234700967	3.03927597519617	2.40745266498942	2.70993334984863	3.09849311560839	2.85839914976046	2.77182112144801

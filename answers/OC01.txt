@@ -1,0 +1,6 @@
+西北太平洋及西北大西洋｜海流分量與觀測密度 · OC01
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/OC01.html
+來源 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D,V%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D,N%5B(142.0):1:(143.0)%5D%5B(34.0):1:(35.0)%5D
+來源 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D,V%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D,N%5B(-75.0):1:(-74.0)%5D%5B(35.0):1:(36.0)%5D
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

@@ -1,0 +1,6 @@
+亞利桑那圖森附近｜土壤水熱日變化 · SL01
+來源指引，本站此頁無數值。請讀原站取得資料，無法取用請說明，勿推估。
+本站 https://hch-stack.github.io/GeoTeachAI/data/SL01.html
+來源 https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2023/CRND0103-2023-AZ_Tucson_11_W.txt
+來源 https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。

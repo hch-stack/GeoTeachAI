@@ -1,0 +1,68 @@
+第 2/2 頁，本頁 41 筆。本頁代碼 SLB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.UNER.FE.ZS.txt
+教育｜Children out of school, female (% of female primary school age) · WB-SE.PRM.UNER.FE.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female children in primary school age · 187 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SE.PRM.UNER.FE.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.PRM.UNER.FE.ZS.html
+Children out of school are the percentage of primary-school-age children who are not enrolled in primary or secondary school. Children in the official primary age group that are in preprimary education should be considered out of school.
+Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), type: Bulk file (csv), date accessed: 2026-11-19, date published: 2026-11
+The administrative data used in the calculation of the rate of out-of-school children are based on enrolment at a specific date which can bias the results by either counting enrolled children who never attend school or by omitting those who enroll after the reference date for reporting enrolment data. Furthermore, children who drop out of school after the reference date are not counted as out of school. Discrepancies between enrolment and population data from different sources can also result in over- or underestimates of the rate. Lastly, the international comparability of this indicator can be affected by the use of different concepts of enrolment and out-of-school children across countries.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2024
+Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.UNER.FE.ZS&plot=2025
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+索羅門群島	SLB	缺值	缺值	缺值	27.532039642334	缺值	2.85431003570557	9.230860207	9.439735452	缺值	缺值	缺值	32.74366859	30.80283998	缺值
+薩爾瓦多	SLV	缺值	缺值	12.1072196960449	缺值	缺值	6.26087999343872	10.108039855957	12.6049404144287	13.1649799346924	14.0729598999023	13.9852304458618	13.0811595916748	14.0231599807739	缺值
+聖馬利諾	SMR	缺值	缺值	缺值	缺值	9.2821798324585	缺值	缺值	5.11628007888794	5.19158983230591	5.69306993484497	5.35031986236572	5.85105991363525	4.89510011672974	5
+塞爾維亞	SRB	缺值	缺值	缺值	缺值	6.68486976623535	缺值	1.29821002483368	1.68590998649597	2.95550990104675	3.5934100151062	2.44850993156433	缺值	5.90438985824585	缺值
+南蘇丹	SSD	缺值	缺值	缺值	缺值	缺值	68.4897384643555	缺值	缺值	缺值	缺值	缺值	缺值	61.5811614990234	缺值
+聖多美普林西比	STP	缺值	缺值	缺值	2.11231994628906	6.86253976821899	10.8442497253418	4.621623233	2.55489492	3.291124468	4.735988884	缺值	缺值	缺值	15.3534803390503
+蘇利南	SUR	缺值	缺值	缺值	18.0444793701172	17.61918951	15.8409996032715	19.2183799743652	17.71462059021	17.0053195953369	21.9765090942383	缺值	缺值	16.79012342	缺值
+斯洛伐克	SVK	缺值	缺值	缺值	2.78010010719299	4.72004985809326	6.05581998825073	6.86746978759766	5.89092016220093	4.89904022216797	4.30499982833862	2.78123998641968	1.19501996040344	0.972819983959198	缺值
+斯洛維尼亞	SVN	缺值	4.41359996795654	0.597530007362366	2.11152005195618	2.00440001487732	1.69497001171112	1.45631003379822	1.25428998470306	1.01414000988007	1.45297002792358	1.18823003768921	1.33490002155304	1.19551002979279	缺值
+瑞典	SWE	0.884559988975525	缺值	缺值	缺值	1.11789000034332	0.830290019512177	缺值	0.815850019454956	0.712109982967377	0.520850002765656	0.574090003967285	0.408470004796982	0.56904000043869	缺值
+史瓦帝尼	SWZ	24.3239593505859	23.7530708312988	缺值	缺值	14.0266704559326	12.7145204544067	11.2082395553589	9.7965202331543	缺值	缺值	4.64440011978149	缺值	缺值	缺值
+塞席爾	SYC	缺值	3.0081799030304	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	1.7280900478363	3.40136003494263	2.87200999259949	2.55187010765076
+敘利亞	SYR	8.03763008117676	8.28516960144043	9.26445960998535	缺值	缺值	缺值	缺值	缺值	33.362060546875	34.3563117980957	30.8185005187988	26.0173091888428	21.4494590759277	缺值
+土克斯及開科斯群島	TCA	缺值	缺值	3.80550003051758	8.97544002532959	缺值	13.99721448	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+查德	TCD	缺值	缺值	60.6120414733887	缺值	缺值	32.5847816467285	37.8141784667969	38.6072387695312	缺值	35.5904998779297	35.122989654541	33.181568145752	32.1921501159668	30.9602909088135
+多哥	TGO	49.2285804748535	38.1866607666016	缺值	18.0956001281738	缺值	10.1924200057983	11.6574401855469	8.52560043334961	5.11600017547607	4.66171979904175	1.80773997306824	1.54525005817413	1.29030001163483	8.31943035125732
+泰國	THA	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	1.09851002693176	1.25568997859955
+塔吉克	TJK	缺值	缺值	缺值	缺值	缺值	10.8444900512695	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+土庫曼	TKM	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	2.49661993980408	2.76990008354187	4.35576009750366	6.92961978912354
+東帝汶	TLS	缺值	缺值	缺值	缺值	4.893762217	3.699880649	3.622260877	3.377042299	3.074512767	缺值	缺值	4.67468976974487	缺值	缺值
+東加	TON	12.8930397033691	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+千里達及托巴哥	TTO	10.3176298141479	缺值	3.11408996582031	9.2903003692627	5.56438016891479	缺值	缺值	缺值	缺值	缺值	缺值	28.5627098083496	缺值	10.14388704
+突尼西亞	TUN	11.8792295455933	6.96156978607178	4.99286985397339	2.21237993240356	2.61725997924805	缺值	缺值	缺值	0.746510028839111	0.737429976463318	0.791499972343445	0.464260011911392	缺值	0.166170001029968
+土耳其	TUR	缺值	14.9610996246338	缺值	缺值	缺值	1.21554005146027	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+吐瓦魯	TUV	缺值	缺值	缺值	缺值	缺值	缺值	缺值	8.964451314	缺值	缺值	缺值	缺值	缺值	缺值
+坦尚尼亞	TZA	50.0833511352539	50.5276489257812	45.1105003356934	10.0795097351074	9.18572998046875	17.8403396606445	15.59815182	13.00069358	11.95532283	10.88149314	10.7405102	11.54212872	13.4939258	缺值
+烏干達	UGA	缺值	缺值	缺值	缺值	8.2214298248291	12.19002222	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+烏克蘭	UKR	缺值	缺值	缺值	8.99685955047607	8.39935970306396	20.4549407958984	21.8974494934082	21.8581504821777	21.948579788208	21.0497303009033	缺值	11.7400703430176	12.5538702011108	19.2029209136963
+烏拉圭	URY	缺值	5.07254981994629	缺值	0.45881000161171	1.90113997459412	0.622900009155273	缺值	缺值	缺值	缺值	缺值	缺值	3.39490008354187	缺值
+美國	USA	缺值	缺值	缺值	0.268880009651184	缺值	1.91737997531891	0.635680019855499	0.848990023136139	2.04341006278992	4.16418981552124	3.78526997566223	缺值	5.04626989364624	缺值
+烏茲別克	UZB	缺值	缺值	缺值	缺值	3.859636072	2.812651051	缺值	1.669766779	1.418429901	1.419042483	4.196514288	4.684006291	缺值	缺值
+聖文森及格瑞那丁	VCT	缺值	缺值	1.69035005569458	4.47840023040771	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+委內瑞拉	VEN	缺值	缺值	8.59418964385986	5.72068977355957	4.4192099571228	6.67328977584839	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+英屬維京群島	VGB	6.74274015426636	缺值	13.7848596572876	8.44106006622314	缺值	22.80494991	25.0797691345215	21.28463476	5.19480991363525	8.74575996398926	27.4672203063965	14.6289796829224	29.9779605865479	缺值
+越南	VNM	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	2.509408289	缺值	缺值	缺值	缺值
+萬那杜	VUT	缺值	缺值	8.02048969268799	缺值	缺值	缺值	缺值	缺值	缺值	缺值	1.729430585	2.536507133	2.046723176	缺值
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	缺值	0.464786005	2.478252707	2.35758996009827	缺值	0.560240964	4.294917681	3.024540971	7.762529833
+葉門	YEM	缺值	缺值	缺值	40.6853408813477	36.4693412780762	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+南非	ZAF	缺值	16.6256103515625	16.3862895965576	11.5593700408935	缺值	缺值	8.25098991394043	7.30402994155884	7.25290012359619	0.315959990024567	5.6380500793457	5.98218011856079	5.68557977676392	缺值
+尚比亞	ZMB	缺值	29.2959995269775	33.5496292114258	8.11660957336426	11.5357904434204	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+辛巴威	ZWE	缺值	缺值	4.99474000930786	缺值	缺值	17.7482204437256	17.5818004608154	17.1109600067139	15.9550304412842	8.357715148	7.177930076	8.106368351	9.622659058	11.6415192

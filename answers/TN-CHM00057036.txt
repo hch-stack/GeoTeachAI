@@ -1,0 +1,25 @@
+XIAN｜逐月平均氣溫 · TN-CHM00057036
+1991–2020 · °C · 12 筆
+每月最少 27 個有效年份。均一化資料，非官方常年值或面平均。位置以測站目錄為準。
+1991–2020 單站逐月均溫。請核對座標與有效年數。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · 本站衍生統計
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TN-CHM00057036.html
+緯度 34.3 經度 108.933
+Menne et al. 2018 https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TB-CHM00057036.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TN-CHM00057036&plot=line
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月份	月均溫 °C	有效年數
+1	-0.87	29
+2	3.21	29
+3	8.91	29
+4	15.09	29
+5	19.9	29
+6	24.7	29
+7	26.53	29
+8	24.71	29
+9	19.77	29
+10	13.39	29
+11	6.49	29
+12	0.54	29

@@ -1,0 +1,26 @@
+LERWICK｜逐月平均氣溫（1961–1990） · TB-UK000003005
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-UK000003005.html
+緯度 60.1331 經度 -1.1831
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-UK000003005.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-UK000003005&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-UK000003005&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	3.2	4.16	0.96	30	30
+2	3.06	3.82	0.76	30	30
+3	3.79	4.6	0.81	30	30
+4	5.14	6.09	0.95	30	30
+5	7.58	8.04	0.46	30	30
+6	10.0	10.31	0.31	30	30
+7	11.38	12.23	0.85	30	30
+8	11.75	12.57	0.82	30	30
+9	10.16	11.06	0.9	30	30
+10	8.28	8.52	0.24	30	30
+11	5.12	6.2	1.08	30	30
+12	3.86	4.53	0.67	30	30

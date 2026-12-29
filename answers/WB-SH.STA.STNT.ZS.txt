@@ -1,0 +1,157 @@
+人口與健康｜Prevalence of stunting, height for age (% of children under 5) · WB-SH.STA.STNT.ZS
+2000、2005、2010、2015、2018、2019、2021、2022 · Percentage · 135 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/SH.STA.STNT.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.STNT.ZS.html
+Prevalence of stunting is the percentage of children under age 5 whose height for age is more than two standard deviations below the median for the international reference population ages 0-59 months. For children up to two years old height is measured by recumbent length. For older children height is measured by stature while standing. The data are based on the WHO's 2006 Child Growth Standards.
+UNICEF, WHO, World Bank: Joint child Malnutrition Estimates (JME). Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology., UN Children's Fund (UNICEF), note: Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology;
+World Health Organization (WHO), note: Joint child Malnutrition Estimates (JME); Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology;
+World Bank (WB), note: Joint child Malnutrition Estimates (JME); Aggregation is based on UNICEF, WHO, and the World Bank harmonized dataset (adjusted, comparable data) and methodology
+Survey estimates come with levels of uncertainty due to both sampling error and non-sampling error (e.g., measurement technical error, recording error etc.,). None of the two sources of errors have been fully taken into account for deriving estimates neither at country nor at regional or worldwide levels.
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2019
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2022
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2021	2022
+阿富汗	AFG	缺值	缺值	缺值	缺值	38.2	缺值	缺值	44.6
+安哥拉	AGO	缺值	缺值	缺值	37.6	缺值	缺值	缺值	缺值
+阿爾巴尼亞	ALB	缺值	26.7	缺值	缺值	缺值	缺值	缺值	缺值
+阿根廷	ARG	缺值	7.2	缺值	缺值	8.7	缺值	缺值	缺值
+亞美尼亞	ARM	17.3	17.9	20.9	缺值	缺值	缺值	缺值	缺值
+亞塞拜然	AZE	24.2	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+蒲隆地	BDI	64	57.7	57.6	缺值	56.6	54	缺值	55.8
+貝南	BEN	缺值	缺值	缺值	缺值	32.2	缺值	34.1	缺值
+布吉納法索	BFA	缺值	缺值	34.9	30.1	24.9	23.8	21.1	缺值
+孟加拉	BGD	51.1	46.2	缺值	35	30.9	28	缺值	23.6
+波士尼亞與赫塞哥維納	BIH	12.1	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+白俄羅斯	BLR	缺值	4.5	缺值	缺值	缺值	1.1	1.2	1.2
+貝里斯	BLZ	缺值	缺值	缺值	15	缺值	缺值	缺值	缺值
+巴西	BRA	缺值	缺值	缺值	缺值	缺值	8	缺值	缺值
+不丹	BTN	缺值	缺值	33.5	缺值	缺值	缺值	缺值	缺值
+波札那	BWA	29.1	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+中非共和國	CAF	44.4	缺值	40.7	缺值	37.5	40.2	缺值	37.9
+中國	CHN	17.8	11.7	9.4	缺值	缺值	缺值	缺值	缺值
+象牙海岸	CIV	缺值	缺值	缺值	缺值	缺值	缺值	23.4	缺值
+喀麥隆	CMR	缺值	缺值	缺值	缺值	28.9	缺值	缺值	缺值
+剛果	COD	缺值	缺值	43.4	缺值	缺值	缺值	缺值	缺值
+剛果	COG	缺值	31.2	缺值	缺值	缺值	缺值	缺值	缺值
+哥倫比亞	COL	18.2	16	12.6	缺值	缺值	缺值	缺值	缺值
+葛摩	COM	46.9	缺值	缺值	缺值	缺值	缺值	缺值	18.2
+維德角	CPV	缺值	缺值	缺值	缺值	6	缺值	缺值	缺值
+哥斯大黎加	CRI	缺值	缺值	缺值	缺值	9	缺值	缺值	缺值
+古巴	CUB	7	缺值	缺值	缺值	缺值	7.1	缺值	缺值
+吉布地	DJI	缺值	缺值	缺值	缺值	缺值	20.9	缺值	缺值
+多明尼加共和國	DOM	7.7	缺值	缺值	缺值	缺值	6.7	缺值	缺值
+阿爾及利亞	DZA	23.6	缺值	缺值	缺值	缺值	9.8	缺值	缺值
+埃及	EGY	24.4	23.9	缺值	缺值	缺值	缺值	12.8	缺值
+厄利垂亞	ERI	缺值	缺值	52.5	缺值	缺值	缺值	缺值	缺值
+衣索比亞	ETH	57.4	50	缺值	缺值	缺值	36.8	缺值	缺值
+芬蘭	FIN	缺值	缺值	缺值	1.7	1.3	1.3	1.3	1.8
+斐濟	FJI	缺值	缺值	缺值	缺值	缺值	缺值	7.2	缺值
+加彭	GAB	25.9	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+英國	GBR	缺值	缺值	2.1	2	2	2	缺值	缺值
+喬治亞	GEO	缺值	14.6	缺值	缺值	5.8	缺值	缺值	缺值
+迦納	GHA	缺值	缺值	缺值	缺值	缺值	缺值	缺值	17.4
+幾內亞	GIN	缺值	39.3	缺值	缺值	30.3	缺值	缺值	26.1
+甘比亞	GMB	24.1	缺值	23.4	缺值	19	缺值	缺值	缺值
+幾內亞比索	GNB	33.8	缺值	32	缺值	缺值	28.1	缺值	缺值
+赤道幾內亞	GNQ	42.7	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+瓜地馬拉	GTM	51	缺值	缺值	46.7	缺值	缺值	46	缺值
+蓋亞那	GUY	13.9	缺值	缺值	缺值	缺值	9.5	缺值	缺值
+宏都拉斯	HND	缺值	缺值	缺值	缺值	缺值	18.7	缺值	缺值
+海地	HTI	28.8	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+印尼	IDN	42.3	缺值	39.2	缺值	30	26.6	24.4	21.6
+印度	IND	缺值	缺值	缺值	37.9	缺值	缺值	缺值	缺值
+伊朗	IRN	缺值	缺值	6.8	缺值	缺值	缺值	缺值	缺值
+伊拉克	IRQ	28.1	缺值	缺值	缺值	12.6	缺值	缺值	缺值
+牙買加	JAM	7.2	缺值	6	缺值	4.6	缺值	缺值	缺值
+約旦	JOR	缺值	缺值	缺值	缺值	缺值	7.4	缺值	缺值
+日本	JPN	5.8	缺值	7.1	缺值	缺值	缺值	缺值	缺值
+哈薩克	KAZ	缺值	缺值	13.1	8	缺值	缺值	缺值	缺值
+肯亞	KEN	40.8	40.3	缺值	缺值	缺值	缺值	缺值	17.6
+吉爾吉斯	KGZ	缺值	缺值	缺值	缺值	11.8	缺值	8.6	缺值
+柬埔寨	KHM	49	42.8	39.8	缺值	缺值	缺值	21.9	缺值
+吉里巴斯	KIR	缺值	缺值	缺值	缺值	15.2	缺值	缺值	缺值
+科威特	KWT	缺值	4.5	4	5.2	7	4.6	4.3	4.6
+寮國	LAO	47.5	缺值	缺值	35.5	缺值	缺值	缺值	缺值
+黎巴嫩	LBN	缺值	缺值	缺值	缺值	缺值	缺值	7	缺值
+賴比瑞亞	LBR	45.3	缺值	39	缺值	缺值	29.8	缺值	缺值
+利比亞	LBY	缺值	缺值	缺值	缺值	缺值	缺值	缺值	7.9
+斯里蘭卡	LKA	18.3	缺值	缺值	缺值	缺值	8.4	7.4	9.2
+賴索托	LSO	缺值	缺值	缺值	缺值	34.6	缺值	缺值	缺值
+立陶宛	LTU	缺值	缺值	缺值	缺值	缺值	缺值	0.7	0.9
+拉脫維亞	LVA	缺值	缺值	缺值	缺值	缺值	缺值	0.5	缺值
+摩洛哥	MAR	缺值	缺值	缺值	缺值	缺值	14.2	缺值	缺值
+摩爾多瓦	MDA	缺值	10.7	缺值	缺值	缺值	缺值	缺值	缺值
+馬達加斯加	MDG	缺值	缺值	缺值	缺值	41.6	缺值	39.8	缺值
+墨西哥	MEX	缺值	19.4	缺值	12.4	缺值	14.1	12.8	12.5
+北馬其頓	MKD	缺值	11.3	缺值	缺值	缺值	4.3	缺值	缺值
+馬利	MLI	缺值	缺值	27.8	30.4	26.9	26.4	22.1	21.8
+馬爾他	MLT	缺值	缺值	缺值	缺值	缺值	缺值	缺值	3.3
+緬甸	MMR	40.8	缺值	缺值	缺值	26.7	缺值	缺值	缺值
+蒙特內哥羅	MNE	缺值	7.9	缺值	缺值	7.2	缺值	缺值	缺值
+蒙古	MNG	29.8	27.5	15.3	缺值	9.4	缺值	缺值	缺值
+莫三比克	MOZ	缺值	缺值	缺值	42.3	缺值	缺值	缺值	36.7
+茅利塔尼亞	MRT	38.6	缺值	缺值	27.9	22.8	19.4	17.4	25.1
+馬拉威	MWI	54.7	缺值	47.3	37.4	39	34	缺值	缺值
+馬來西亞	MYS	缺值	缺值	缺值	17.8	缺值	25.5	缺值	21.2
+納米比亞	NAM	29.3	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+尼日	NER	53.5	缺值	47.4	46.4	48.5	47.1	44.4	47.7
+奈及利亞	NGA	缺值	缺值	缺值	33	36.8	缺值	33.8	缺值
+尼加拉瓜	NIC	缺值	21.5	缺值	缺值	缺值	缺值	缺值	缺值
+尼泊爾	NPL	缺值	缺值	41.5	缺值	缺值	31.5	缺值	24.8
+巴基斯坦	PAK	缺值	缺值	缺值	缺值	37.6	缺值	缺值	缺值
+巴拿馬	PAN	缺值	缺值	缺值	缺值	缺值	15.9	缺值	缺值
+秘魯	PER	31.3	29.2	23.3	14.7	12.2	13.1	11.5	11.7
+菲律賓	PHL	缺值	缺值	缺值	33.1	29.9	28.7	26.7	缺值
+巴布亞紐幾內亞	PNG	缺值	43.9	49.5	缺值	缺值	缺值	缺值	缺值
+波蘭	POL	缺值	缺值	缺值	缺值	1	缺值	缺值	缺值
+北韓	PRK	51	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+巴拉圭	PRY	缺值	17.1	缺值	缺值	缺值	缺值	缺值	缺值
+巴勒斯坦自治區	PSE	10.7	缺值	10.9	缺值	缺值	缺值	缺值	缺值
+卡達	QAT	缺值	缺值	缺值	缺值	缺值	缺值	5.4	6.3
+羅馬尼亞	ROU	12.8	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+盧安達	RWA	47.9	51.4	44.3	38.3	34.8	缺值	缺值	缺值
+沙烏地阿拉伯	SAU	缺值	缺值	缺值	13.7	11.6	13.2	缺值	缺值
+蘇丹	SDN	缺值	缺值	34.1	缺值	缺值	缺值	缺值	缺值
+塞內加爾	SEN	26	19.9	缺值	17.5	18.8	17.9	缺值	缺值
+新加坡	SGP	4.5	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+索羅門群島	SLB	缺值	缺值	缺值	31.7	缺值	缺值	缺值	缺值
+獅子山	SLE	35.5	45	32.7	缺值	缺值	29.5	26.3	缺值
+薩爾瓦多	SLV	缺值	缺值	缺值	缺值	缺值	缺值	10	缺值
+塞爾維亞	SRB	缺值	8.1	6.6	缺值	缺值	5.4	缺值	缺值
+南蘇丹	SSD	缺值	缺值	31.3	缺值	缺值	缺值	缺值	缺值
+聖多美普林西比	STP	缺值	缺值	缺值	缺值	缺值	11.7	缺值	缺值
+蘇利南	SUR	14.1	缺值	8.8	缺值	8.3	缺值	缺值	缺值
+史瓦帝尼	SWZ	36.5	缺值	30.9	缺值	缺值	缺值	20	缺值
+敘利亞	SYR	24.3	缺值	27.9	缺值	缺值	缺值	缺值	缺值
+查德	TCD	38.9	缺值	38.7	31.9	31.9	37.8	31.1	31.9
+多哥	TGO	缺值	缺值	27	缺值	缺值	缺值	缺值	缺值
+泰國	THA	缺值	缺值	缺值	缺值	缺值	13.4	缺值	12.4
+塔吉克	TJK	42.1	33.1	缺值	缺值	缺值	缺值	缺值	缺值
+土庫曼	TKM	27.2	缺值	缺值	11.5	缺值	7.2	缺值	缺值
+東加	TON	缺值	缺值	缺值	缺值	缺值	2.2	缺值	缺值
+千里達及托巴哥	TTO	5.3	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+突尼西亞	TUN	16.8	缺值	缺值	缺值	8.4	缺值	缺值	缺值
+土耳其	TUR	缺值	缺值	缺值	缺值	6	缺值	缺值	缺值
+吐瓦魯	TUV	缺值	缺值	缺值	缺值	缺值	5.7	缺值	缺值
+坦尚尼亞	TZA	缺值	缺值	42.1	34.5	31.8	缺值	32.7	30
+烏干達	UGA	44.9	缺值	缺值	30.4	23.9	缺值	缺值	24.4
+烏克蘭	UKR	22.9	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+烏拉圭	URY	缺值	缺值	缺值	缺值	6.9	缺值	缺值	缺值
+美國	USA	3.2	缺值	2.8	缺值	3.4	缺值	缺值	3.8
+烏茲別克	UZB	缺值	缺值	缺值	缺值	缺值	缺值	6.5	缺值
+委內瑞拉	VEN	17.4	16.2	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	42.9	33.3	22.7	24.6	23.2	22.4	缺值	18.9
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	7.3	缺值	缺值
+葉門	YEM	缺值	57	缺值	缺值	缺值	缺值	45.1	48.5
+南非	ZAF	缺值	缺值	缺值	21.2	缺值	缺值	缺值	缺值
+尚比亞	ZMB	缺值	缺值	缺值	缺值	34.6	缺值	缺值	缺值
+辛巴威	ZWE	缺值	35.3	32.2	27.1	缺值	23.5	缺值	缺值

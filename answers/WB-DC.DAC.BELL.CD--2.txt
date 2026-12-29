@@ -1,0 +1,29 @@
+第 2/2 頁，本頁 10 筆。本頁代碼 VEN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.BELL.CD.txt
+經濟與債務｜Net bilateral aid flows from DAC donors, Belgium (current US$) · WB-DC.DAC.BELL.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Net bilateral aid flows from DAC donors, Belgium (current US$) · 153 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/DC.DAC.BELL.CD
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DC.DAC.BELL.CD.html
+Net bilateral aid flows from DAC donors are the net disbursements of official development assistance (ODA) or official aid from the members of the Development Assistance Committee (DAC). Net disbursements are gross disbursements of grants and loans minus repayments of principal on earlier loans. ODA consists of loans made on concessional terms (with a grant element of at least 25 percent, calculated at a rate of discount of 10 percent) and grants made to promote economic development and welfare in countries and territories in the DAC list of ODA recipients. Official aid refers to aid flows from official donors to countries and territories in part II of the DAC list of recipients: more advanced countries of Central and Eastern Europe, the countries of the former Soviet Union, and certain advanced developing countries and territories. Official aid is provided under terms and conditions similar to those for ODA. Part II of the DAC List was abolished in 2005. The collection of data on official aid and other resource flows to Part II countries ended with 2004 data. DAC members are Australia, Austria, Belgium, Canada, Czech Republic, Denmark, Finland, France, Germany, Greece, Hungary, Iceland, Ireland, Italy, Japan, Korea, Luxembourg, The Netherlands, New Zealand, Norway, Poland, Portugal, Slovak Republic, Slovenia, Spain, Sweden, Switzerland, United Kingdom, United States, and European Union Institutions. Regional aggregates include data for economies not specified elsewhere. World and income group totals include aid not allocated by country or region. Data are in current U.S. dollars.
+Development Assistance Committee, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
+International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
+Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
+
+Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
+此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+委內瑞拉	VEN	370000.00476837205	910000.026226044	360000.01430511504	519999.980926514	180000.00715255702	19325.9995430708	7829.999551177019	7499.99983236194	缺值	4428.00018936396	9306.99985474348	6184.99983102083
+英屬維京群島	VGB	9999.99977648258	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+越南	VNM	310000.002384186	10270000.4577637	38040000.9155273	16299999.2370605	22239999.7711182	14139899.2538452	29810930.2520752	15644359.588623	6100529.19387817	8163217.54455566	4618690.96755981	4019758.2244873
+萬那杜	VUT	缺值	缺值	缺值	缺值	缺值	1386.99996750802	缺值	缺值	缺值	缺值	缺值	缺值
+薩摩亞	WSM	缺值	90000.0035762787	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
+科索沃	XKX	缺值	缺值	缺值	缺值	缺值	3401.00005269051	缺值	缺值	4557.99978226423	9460.9996303916	缺值	4757.99990817904
+葉門	YEM	缺值	9999.99977648258	缺值	469999.998807907	340000.00357627904	4032168.86520386	10322489.7384644	8931365.01312256	15325172.424316399	6848687.17193604	5258175.84991455	7305842.87643433
+南非	ZAF	缺值	5559999.94277954	4099999.90463257	18170000.0762939	15329999.923706101	12961828.231811501	11499920.8450317	10467625.617981	14452042.5796509	11623203.2775879	4541996.95587158	7797607.89871216
+尚比亞	ZMB	3740000.00953674	2140000.10490417	7800000.19073486	3380000.1144409203	1850000.02384186	1162474.03621674	1318910.00270844	1214331.03084564	1364712.9535675	1496103.04832458	1204087.97264099	1315230.96561432
+辛巴威	ZWE	1029999.97138977	3369999.8855590797	4269999.98092651	3690000.05722046	1679999.94754791	2192883.0146789597	741867.005825043	641505.002975464	720890.998840332	795727.014541626	322288.990020752	331066.012382507

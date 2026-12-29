@@ -1,0 +1,26 @@
+GOUVERNEUR 3 NW｜逐月平均氣溫（1961–1990） · TB-USC00303346
+1961–1990 · °C · 12 筆
+每月至少 27 個有效年。均一化單站月均溫，非官方常年值或區域平均。可與同站 1991–2020 同月比較，兩期差異不能直接推論成因或逐年趨勢。
+1961–1990 與 1991–2020 同站逐月比較。差值為後期減前期，不能推論原因。
+NOAA NCEI GHCNm v4 QCF · Menne et al. (2018) · GeoTeachAI 衍生統計，引用請署名
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/v4/
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TB-USC00303346.html
+緯度 44.3539 經度 -75.5122
+Menne et al. (2018) https://doi.org/10.1175/JCLI-D-18-0094.1
+同站另一期 https://hch-stack.github.io/GeoTeachAI/answers/TN-USC00303346.txt
+Python 折線圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USC00303346&plot=line
+Python 兩期比較 https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-USC00303346&plot=compare
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	1961–1990 °C	1991–2020 °C	後期減前期 °C	前期有效年	後期有效年
+1	-8.66	-7.49	1.17	28	30
+2	-7.44	-6.11	1.33	28	29
+3	-0.69	-0.7	-0.01	28	30
+4	6.71	7.01	0.3	28	30
+5	12.98	13.53	0.55	28	30
+6	17.98	18.73	0.75	29	29
+7	20.73	21.37	0.64	29	30
+8	19.38	20.37	0.99	28	30
+9	14.86	16.36	1.5	29	29
+10	8.99	9.73	0.74	29	29
+11	2.71	3.53	0.82	27	29
+12	-5.58	-3.15	2.43	28	30

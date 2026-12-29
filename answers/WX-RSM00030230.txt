@@ -1,0 +1,25 @@
+俄羅斯基廉斯克 KIRENSK｜月降水量、雨日與日最高最低均溫 · WX-RSM00030230
+1991–2020 · mm、天、°C · 12 筆
+每月三項每日皆完整才計入，至少 27 年。雨日為日降水 ≥1 mm，含雪水當量。最高、最低是日極值的平均。未均一化，僅代表本站，非官方常年值，不推斷氣候趨勢。
+增補測站的降水與溫度，按月列出有效年數。測站不能代表整個地區。
+NOAA NCEI GHCN-Daily v3 · Menne et al. (2012) · GeoTeachAI 計算，請署名引註
+來源 https://www.ncei.noaa.gov/pub/data/ghcn/daily/all/RSM00030230.dly
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00030230.html
+緯度 57.7667 經度 108.0667
+Menne et al. (2012), GHCN-Daily v3, NOAA NCDC, PRCP/TMAX/TMIN, 1991–2020, accessed 2026-12-28 UTC. https://doi.org/10.7289/V5D21VHZ · https://doi.org/10.1175/JTECH-D-11-00103.1
+Python 降水與高低溫 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00030230&plot=climate
+Python 雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00030230&plot=wet_days
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+月	平均月降水量（mm）	平均雨日（≥1 mm，天）	日最高溫平均（°C）	日最低溫平均（°C）	有效年數
+1	20.03	8.11	-20.37	-31.35	28
+2	15.05	5.18	-13.78	-27.78	28
+3	10.43	3.56	-2.8	-19.93	27
+4	14.14	4.68	6.25	-7.08	28
+5	33.78	7.81	15.5	1.06	27
+6	53.08	8.57	23.66	8.91	28
+7	64.7	9.11	25.67	12.43	28
+8	57.3	9.07	22.46	9.57	28
+9	40.19	8.64	12.96	2.28	28
+10	29.46	8.68	2.9	-5.91	28
+11	26.55	9.11	-10.69	-20.6	28
+12	25.19	9.32	-20.01	-30.15	28

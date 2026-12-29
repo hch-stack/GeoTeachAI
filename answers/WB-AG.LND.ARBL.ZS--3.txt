@@ -1,0 +1,37 @@
+第 3/3 頁，本頁 5 筆。本頁代碼 WSM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.ZS.txt
+環境與資源｜Arable land (% of land area) · WB-AG.LND.ARBL.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 · % (share) of land area · 206 筆
+間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
+按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
+World Bank WDI · CC BY 4.0
+來源 https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.ARBL.ZS.html
+Arable land includes land defined by the FAO as land under temporary crops (double-cropped areas are counted once), temporary meadows for mowing or for pasture, land under market or kitchen gardens, and land temporarily fallow. Land abandoned as a result of shifting cultivation is excluded.
+FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO), publisher: Food and Agriculture Organization of the United Nations (FAO)
+The Food and Agriculture Organization (FAO) tries to impose standard definitions and reporting methods, but complete consistency across countries and over time is not possible. Thus, data on agricultural land in different climates may not be comparable. For example, permanent pastures are quite different in nature and intensity in African countries and dry Middle Eastern countries.
+
+The data collected by the Food and Agriculture Organization (FAO) of the United Nations from official national sources through the questionnaire are supplemented with information from official secondary data sources. The secondary sources cover official country data from websites of national ministries, national publications and related country data reported by various international organizations. Data on agricultural land are valuable for conducting studies on various perspectives concerning agricultural production, food security and for deriving cropping intensity among others uses. Agricultural land indicator, along with land-use indicators, can also elucidate the environmental sustainability of countries' agricultural practices.
+
+True comparability of the data is limited, by variations in definitions, statistical methods, and quality of data. Countries use different definitions of land use. The Food and Agriculture Organization of the United Nations (FAO), the primary compiler of the data, occasionally adjusts its definitions of land use categories and revises earlier data. Because the data reflect changes in reporting procedures as well as actual changes in land use, apparent trends should be interpreted cautiously.
+
+Satellite images show land use that differs from that of ground-based measures in area under cultivation and type of land use. Moreover, land use data in some countries (India is an example) are based on reporting systems designed for collecting tax revenue. With land taxes no longer a major source of government revenue, the quality and coverage of land use data have declined.
+Python 1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=1990
+Python 1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=1995
+Python 2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2000
+Python 2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2005
+Python 2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2010
+Python 2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2015
+Python 2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2018
+Python 2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2019
+Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2020
+Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2021
+Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2022
+Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2023
+Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2024
+本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
+地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
+薩摩亞	WSM	6.713780918727916	6.007067137809187	4.946996466431095	3.8869257950530036	4.240282685512367	11.469964664310954	4.442446043165468	4.061151079136691	4.061151079136691	4.061151079136691	4.061151079136691	4.061151079136691	4.061151079136691
+葉門	YEM	2.884633596605868	3.092978767733015	2.926302630831297	2.5605432126825387	2.4452146902286116	2.157508949372123	2.2103528609580088	2.193306437865788	2.1674337557058165	2.1540617838134746	2.174687955755062	2.168513362501657	2.160718073822656
+南非	ZAF	10.551566660346717	11.12860546208443	11.385799899430381	10.860694589849063	10.331467574541048	9.892093744075048	9.892093744075048	9.892093744075048	9.892093744075048	9.892093744075048	9.892093744075048	9.892093744075048	9.892093744075048
+尚比亞	ZMB	3.8889412017917917	3.825717321997875	3.825717321997875	3.6683302169789744	4.573642368070596	4.977199047606237	5.111717940784783	5.111717940784783	5.111717940784783	5.111717940784783	5.111717940784783	5.111717940784783	5.111717940784783
+辛巴威	ZWE	7.747964327258627	8.123122657360735	9.567119038386972	10.081426909654905	10.339925035543493	10.455189349877212	10.431743569859119	10.423936926457284	10.416130283055448	10.408297789841024	10.400491146439188	10.392684503037353	10.392684503037353
