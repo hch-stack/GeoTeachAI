@@ -210,3 +210,7 @@ main{overflow-wrap:anywhere}.panel li{overflow-wrap:anywhere}
 #paths a{text-decoration:underline;text-underline-offset:3px;color:#155c40}
 #aiApps,#prepare{scroll-margin-top:90px}
 @media(max-width:680px){#paths{grid-template-columns:minmax(0,1fr)}#paths details{padding:0 12px}#paths summary{font-size:17px;padding-top:12px;padding-bottom:12px}}
+#paths .actions,#paths .actions button{font-size:16px;flex-wrap:wrap}
+#paths .actions button{margin-left:0}
+#fastFind,#fastFind label,#fastQuery{min-width:0;max-width:100%;box-sizing:border-box}
+#fastQuery{display:block;width:100%;margin:6px 0}
