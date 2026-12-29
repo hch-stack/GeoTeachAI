@@ -82,3 +82,21 @@ class StaticDigest(unittest.TestCase):
                 and r['area'] not in ('county','town')}
         for f in ('index.html','data/C08.html'):
             self.assertTrue(counts.issubset(links(Path(f).read_text())))
+
+    def test_encoded_chat_links(self):
+        import shutil
+        import subprocess
+        if not shutil.which('node'):
+            self.skipTest('Node is required for URL parsing tests')
+        parser=Path('core.js').read_text().split('const args=chartParams(')[0]
+        subprocess.run(['node','-e',parser+"""
+const assert=require('node:assert/strict')
+const valid='id=REGVNM&plot=SP.URB.TOTL.IN.ZS'
+assert.equal(chartParams('?'+valid).toString(),valid)
+const encoded='?id=REGVNM%26plot%3DSP.URB.TOTL.IN.ZS'
+assert.equal(chartParams(encoded+'&utm_source=chatgpt.com').toString(),valid)
+for(const bad of ['&plot=line','&id=REGVNM','&other=1','%26plot%3Dline','%26x%3D1']){
+ assert.equal(chartParams(encoded+bad).get('id').includes('&'),true)
+}
+assert.equal(chartParams('?q=a%26plot%3Db').has('plot'),false)
+"""],check=True)
