@@ -1,49 +1,81 @@
-<img src="logo.svg" width="68" alt="GeoTeachAI">
+<img src="logo.svg" width="64" alt="GeoTeachAI">
 
-# GeoTeachAI 地理教學 AI
+# GeoTeachAI｜地理教學 AI
 
-**從一個地理問題出發，找到可追溯的資料，畫出能核對的地圖。**
+**給地理教師和 AI 共用的免費地理資料庫**　·　開發者 [HgeoH](https://github.com/hch-stack)　·　[English](README_EN.md)
 
-由 **HgeoH** 開發。教師可以依課綱找資料，也能把網址交給自己的 AI。瀏覽器可免費執行 Python，無須安裝軟體或訂閱 AI。
+[開啟 GeoTeachAI](https://hch-stack.github.io/GeoTeachAI/) · [依課綱找資料](https://hch-stack.github.io/GeoTeachAI/curriculum.html) · [搜尋資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html) · [交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html) · [畫統計地圖](https://hch-stack.github.io/GeoTeachAI/stats.html)
 
-[核心資料庫](https://hch-stack.github.io/GeoTeachAI/core.html)　·　[開啟網站](https://hch-stack.github.io/GeoTeachAI/)　·　[依課綱找](https://hch-stack.github.io/GeoTeachAI/curriculum.html)　·　[搜尋資料](https://hch-stack.github.io/GeoTeachAI/directory.html)　·　[統計地圖](https://hch-stack.github.io/GeoTeachAI/stats.html)　·　[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)　·　[English](README_EN.md)
+備課時，我常想先弄清楚兩件事。這個數字從哪裡來？換一種畫法，學生會不會讀出不同的意思？
 
-[![資料送審](https://github.com/hch-stack/GeoTeachAI/actions/workflows/quality.yml/badge.svg)](https://github.com/hch-stack/GeoTeachAI/actions/workflows/quality.yml)
+我把政府機關、國際組織和研究機構發布的地理資料，依臺灣十二年國教課綱與教學主題整理成資料卡。你可以自己查原始出處、下載試算表，也可以把網址交給常用的 AI。**不用訂閱 AI，也不用安裝軟體，就能在瀏覽器裡用 Python 畫圖。**
 
-## 30 秒試一題
+## 第一次使用，先比較這兩張地圖
 
-**2025 年底，臺中市哪一區的高齡人口最多？換成「比例最高」，答案會一樣嗎？**
+**2025 年底，臺中市哪一區的高齡人口最多？哪一區的居民中，高齡人口占比最高？**
 
-[看 30 秒操作影片](https://hch-stack.github.io/GeoTeachAI/docs/media/taichung.mp4)　·　[直接看人數圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%87%BA%E4%B8%AD%E5%B8%82)　·　[直接看比例圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)
+1. 開啟[高齡人口數分級符號圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C08-2025-age65-symbol-%E8%87%BA%E4%B8%AD%E5%B8%82)，找出符號最大的行政區。
+2. 換看[高齡人口占比分層設色圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)，請學生對照圖例，看看哪些區落在最高一級。
+3. 打開 [29 區數值表](https://hch-stack.github.io/GeoTeachAI/answers/C49.txt)，確認同一級裡哪一區的數值最高。要放進簡報或學習單，可在製圖頁按「下載 SVG 地圖」。
 
-**自己找資料**　打開[課綱查詢](https://hch-stack.github.io/GeoTeachAI/curriculum.html)，選「國中地理」，輸入「地Ad-IV-2」。開啟 [C49 資料卡](https://hch-stack.github.io/GeoTeachAI/data/C49.html)，核對年份與欄位，按「開啟統計地圖」。畫好後可下載 SVG，放大投影或印在學習單上。
-
-**請 AI 找資料**　複製整段到 Muse、ChatGPT 或 Claude，也可以換成自己的問題。
-
-```text
-請使用 https://hch-stack.github.io/GeoTeachAI/read.html
-比較 2025 年底臺中市各區 65 歲以上戶籍人口的人數和比例。
-哪一區人數最多？哪一區比例最高？請列出原始來源、分母和算法。
-請用 Python 製圖。若無法執行，請從統計地圖目錄提供兩張圖的完整網址。
-讀不到資料時，請說明缺少什麼，不要猜數字或網址。
-```
-
-如果 AI 讀不到網址，開啟[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)，選好資料與地圖，再複製提問。也可以直接下載 [C49 試算表](https://hch-stack.github.io/GeoTeachAI/samples/C49.csv)。
+[看 30 秒操作影片](https://hch-stack.github.io/GeoTeachAI/docs/media/taichung.mp4) · [下載臺中市試算表](https://hch-stack.github.io/GeoTeachAI/samples/C49.csv) · [查看資料卡與來源](https://hch-stack.github.io/GeoTeachAI/data/C49.html)
 
 <details>
-<summary>展開核對答案與教學提示</summary>
+<summary>展開看答案、計算方式與課堂討論</summary>
 
-北屯區有 50,133 位高齡人口，人數最多。東勢區的高齡人口占比最高，計算方式為 11,821 ÷ 46,488 × 100 ≈ 25.43%。
+| 行政區 | 65 歲以上戶籍人口 | 年底戶籍總人口 | 高齡人口占比 |
+|---|---:|---:|---:|
+| 北屯區 | **50,133 人** | 317,182 人 | 15.81% |
+| 東勢區 | 11,821 人 | 46,488 人 | **25.43%** |
 
-可以請學生討論，規劃服務名額和比較人口結構，應該各看哪張圖？這裡計算的是年底戶籍人口，實際居住人數與照護需求還需其他證據。
+北屯區的高齡人口最多，東勢區的占比最高。以東勢區為例，11,821 ÷ 46,488 × 100 ≈ 25.43%。
 
-資料來自[內政部戶政司](https://data.gov.tw/dataset/77132)，也可查閱[本站欄位與來源紀錄](https://hch-stack.github.io/GeoTeachAI/data/C49.html)。C49 從 C08 摘出臺中市 29 區，兩者共用同一來源，不能互當獨立查證。
+**可以接著問學生**　如果要安排長者健檢名額，你會先看哪張圖？如果要比較各區的人口年齡結構呢？戶籍人口與實際居住人口可能不同，規劃服務時還需要哪些資料？
+
+資料來自[內政部戶政司](https://data.gov.tw/dataset/77132)。[C49](https://hch-stack.github.io/GeoTeachAI/data/C49.html) 擷取自 [C08](https://hch-stack.github.io/GeoTeachAI/data/C08.html) 的臺中市資料。兩張卡共用同一來源，不能當作兩份獨立證據。
 
 </details>
 
-## 哪一張圖適合這堂課？
+## 想請自己的 AI 幫忙？
 
-點圖即可用瀏覽器製圖。第一次需要連網載入 Python。
+把下面這段貼到 Muse、ChatGPT 或 Claude。換掉地區、年份和問題，就能用在其他單元。
+
+```text
+請使用 https://hch-stack.github.io/GeoTeachAI/
+我要帶高中生比較 2025 年底臺中市各區的人口老化情形。
+請找出 65 歲以上戶籍人口最多、占比最高的行政區，列出原始數值、分母、算法與出處。
+請用 Python 畫出人數的分級符號圖和占比的分層設色圖。
+如果你無法執行 Python，請提供本站對應的兩個完整製圖網址。
+請說明你實際查閱了哪些資料。無法核實的數字或連結，請不要猜。
+```
+
+各平台免費版能讀取的網頁與執行的工具不同。遇到以下情況，可以這樣做。
+
+| 遇到的情況 | 下一步 |
+|---|---|
+| AI 看得到首頁，卻找不到數字 | 把[問題索引](https://hch-stack.github.io/GeoTeachAI/answers/index.txt)的網址貼給它，或直接貼上需要的短表。 |
+| AI 完全打不開網頁 | 到[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)選取資料，複製數值和來源，再貼回對話。 |
+| AI 能分析，卻不能畫圖 | 開啟它提供的本站製圖連結，或自己選[統計地圖](https://hch-stack.github.io/GeoTeachAI/stats.html)。第一次使用需連網載入 Python。 |
+
+## 從正在教的單元找資料
+
+| 想帶學生探討的問題 | 可以從這裡開始 |
+|---|---|
+| 同一個地方，人口減少是因為出生少，還是遷出多？ | [鄉鎮市區歷年人口與遷移](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html) |
+| 東京一月均溫在兩個時期相差多少？ | [同一測站的兩期比較](https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047662&plot=compare) |
+| 山脈剖面上的最高樣點就是山頂嗎？ | [臺灣中央山脈高程剖面](https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&plot=line) |
+| 稻米種植面積最大的縣市，收穫量也最高嗎？ | [臺灣農業資料](https://hch-stack.github.io/GeoTeachAI/agriculture.html) |
+| 為什麼巴西同一年會有兩個人口數？ | [人口普查與世界銀行年中估計](https://hch-stack.github.io/GeoTeachAI/comparedata/brazil.html) |
+
+<details>
+<summary>查看課綱查詢畫面</summary>
+
+![依學段、主題與學習內容找資料](docs/media/curriculum.png)
+
+</details>
+
+<details>
+<summary>看四種統計地圖範例，點圖片可開啟製圖頁</summary>
 
 | 分層設色圖 · 比較比例 | 分級符號圖 · 比較總量 |
 |---|---|
@@ -53,11 +85,13 @@
 | [![各縣市稻米種植面積](docs/media/rice.png)](https://hch-stack.github.io/GeoTeachAI/stats.html?map=FARMRICEC-2025-area-dot-county) | [![喜馬拉雅山區高程](docs/media/elevation.png)](https://hch-stack.github.io/GeoTeachAI/stats.html?map=ETOPO-2022-height-contour-himalaya) |
 | 點位在區內隨機配置，不能據此定位稻田。 | NOAA 高程格網每 0.25° 取樣，適合判讀區域地形。 |
 
-[自備 Excel 或 CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1#map) 可畫百分比分層設色圖。國家填三碼代碼，如 JPN、KOR；臺灣填完整地名，如臺中市東勢區。系統依資料自動選擇全球、大洲、縣市或鄉鎮市區。20% 請填 20。檔案在瀏覽器內處理，請勿提供學生個資。
+[自備 Excel 或 CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1#map) 可畫百分比分層設色圖。國家填三碼代碼，如 JPN、KOR。臺灣填完整地名，如臺中市東勢區。系統依資料自動選擇全球、大洲、縣市或鄉鎮市區。20% 請填 20。檔案在瀏覽器內處理，請勿提供學生個資。
 
 [更多圖表](https://hch-stack.github.io/GeoTeachAI/charts.html)　·　[臺灣農業](https://hch-stack.github.io/GeoTeachAI/agriculture.html)　·　[跨年比較](https://hch-stack.github.io/GeoTeachAI/compare.html)　·　[多圖層空間分析](https://hch-stack.github.io/GeoTeachAI/spatial/explore.html)
 
-## 資料庫收錄了什麼？
+</details>
+
+## 資料如何整理與查證？
 
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
@@ -65,39 +99,31 @@
 | 11 | 7,717 | 6,571 | 280 | 200 | 8,305 |
 <!-- /counts -->
 
-[比較東京兩期氣溫](https://hch-stack.github.io/GeoTeachAI/core.html?id=TB-JA000047662&plot=compare) · [東部與南部非洲人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=ZONE-AFE&plot=SP.POP.TOTL) · [臺灣鄉鎮全年出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births)
+同一機關可以提供多張卡，同一張卡也能畫出多種地圖。**標示「來源指引」的卡片，仍需前往原站查詢數值。** 課綱附有試算表，表示有資料可供練習，涵蓋範圍請看各卡說明。
 
-[達爾文氣候圖](https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&plot=climate) · [鄉鎮高齡占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct) · [淨遷移地圖](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=net_moves) · [延伸資料來源](https://hch-stack.github.io/GeoTeachAI/resources.html)
+| 層次 | 收錄內容 | 用途 |
+|---|---|---|
+| A．可信任資料來源 | 政府機關、國際組織、研究機構與開放資料平臺 | 查發布單位、原始出處與授權 |
+| B．地理資料與空間服務 | [行政區界線、歷史地圖、衛星影像與圖磚服務](https://hch-stack.github.io/GeoTeachAI/atlas.html) | 確認範圍、年代與解析度。大型圖資保留原始服務入口 |
+| C．常用核心資料庫 | [整理過的統計表與空間資料](https://hch-stack.github.io/GeoTeachAI/core.html) | 下載、計算、比較與製圖 |
 
-[全部靜態數值表與來源](tables/index.html) · [鄉鎮八年合併表](comparedata/index.html) · [跨區人口比較](comparedata/population.html) · [巴西普查與年中估計](comparedata/brazil.html) · [河川、地質、農業及文化試算](tables/cases.html)
+上課前，請先核對**年份、空間範圍、統計定義、單位與分母**。缺值不能當成零，兩種現象出現在同一地點，也不足以證明因果。引用時請註明原始提供者、資料期間及處理方式，並遵守各資料的授權條款。
 
-網站、統計資料與空間資料在同一倉庫維護，追蹤檔案合計上限為 700 MB。可直接試看[臺灣中央山脈剖面](https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT016&plot=line)、[印度人口](https://hch-stack.github.io/GeoTeachAI/core.html?id=REGIND&plot=SP.POP.TOTL)、[臺灣鄉鎮出生登記](https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=births)及[森林面積占比](https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020)。[核心資料與品質說明](docs/core.md) · [AI 核心目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。
+## AI-Ready｜給 AI 與開發者
 
-同一來源可以有多張卡。一張卡也能依地區和圖種產生多個製圖連結。只有來源線索的卡片需要到原站取值，附試算表的課綱也可能只涵蓋部分問題。
+網站把原值、欄位、來源、使用限制與可用的 Python 製圖網址整理成純文字，讓無法操作網頁選單的 AI 也能取用。每頁最多 30,000 位元組。遇到分頁，請讀完全部資料再做整體排名。
 
-| 層次 | 教師可以查什麼 |
+| 需要的資料 | 入口 |
 |---|---|
-| A · 來源目錄 | 誰發布資料？從資料卡追到政府機關、國際組織或研究單位。 |
-| B · 資料與空間服務 | 哪一份表或地圖可用？查[行政界線、歷史地圖與圖磚](https://hch-stack.github.io/GeoTeachAI/atlas.html)。大型圖資保留服務入口。 |
-| C · 常用核心資料 | 哪些能直接計算？下載已整理的統計快照，核對欄位、期間、單位與授權。 |
+| 從教師問題找資料 | [純文字問題索引](https://hch-stack.github.io/GeoTeachAI/answers/index.txt) · [分層閱讀頁](https://hch-stack.github.io/GeoTeachAI/read.html) |
+| 依卡號取得網址、筆數與頁數 | [全庫 JSON 目錄](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [完整數值表](https://hch-stack.github.io/GeoTeachAI/tables/index.html) |
+| 查統計地圖與支援的設定 | [統計地圖目錄](https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json) · [核心資料目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json) |
+| 查資料處理與驗收方式 | [免費 AI 取用指引](docs/free-access.md) · [技術文件](docs/access.md) · [核心資料與品質說明](docs/core.md) |
 
-<details>
-<summary>查看課綱查詢畫面</summary>
+## 一起維護 GeoTeachAI
 
-![依學段、主題與學習內容找資料](docs/media/curriculum.png)
+發現數字有誤、連結失效，或想推薦教學資料，歡迎[填寫回報表單](https://forms.gle/mjpzQpvxg2ZSvfqYA)。不用寫程式，也不用有 GitHub 帳號。請附上資料卡編號或網址、問題所在和可供核對的來源，並移除學生個資。
 
-</details>
+網站與資料由同一個 GitHub 倉庫維護，容量預算為 700 MB。想參與編輯，請先閱讀[共同維護流程](CONTRIBUTING.md)與[資料審查規範](AI-READY.md)，也可以在 [GitHub Issues](https://github.com/hch-stack/GeoTeachAI/issues) 提出建議。
 
-## AI-Ready 與資料查證
-
-把 [AI 閱讀入口](https://hch-stack.github.io/GeoTeachAI/read.html) 交給能讀網頁的 AI。程式可從[短目錄](https://hch-stack.github.io/GeoTeachAI/read/index.json)進入，按問題選[完整統計表](https://hch-stack.github.io/GeoTeachAI/api/tables.json)或[製圖資料包](https://hch-stack.github.io/GeoTeachAI/api/ready.json)。
-
-要產生瀏覽器連結，請從[統計地圖目錄](https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json)依卡號開啟 `links`，核對年份、範圍、單位與圖種，原樣提供 `url`。詳見[技術取用與查證](docs/access.md)。
-
-**使用前請確認**資料年份、統計口徑、分母和界線版本。缺值不能當零，空間重疊不能單獨證明因果。引用時註明原始機關、期間、處理方式與授權。各資料依原提供者條款使用。
-
-## 一起維護
-
-不會寫程式也可以[回報錯誤](https://forms.gle/mjpzQpvxg2ZSvfqYA)或[推薦資料來源](https://hch-stack.github.io/GeoTeachAI/participate.html?type=suggest)。附上資料卡編號、原始網址與教學情境，就能幫助我們複核。請移除學生姓名、住址及其他可識別資訊。
-
-[共同維護流程](CONTRIBUTING.md)　·　[資料審查規範](AI-READY.md)　·　[GitHub Issues](https://github.com/hch-stack/GeoTeachAI/issues)
+[![資料送審](https://github.com/hch-stack/GeoTeachAI/actions/workflows/quality.yml/badge.svg)](https://github.com/hch-stack/GeoTeachAI/actions/workflows/quality.yml)
