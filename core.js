@@ -88,6 +88,47 @@ async function python(){
  for(const f of ['chart.py','stat_plot.py','core_plot.py'])py.runPython(await get(f,'text'))
  return py
 }
+// Share the displayed data, even when the receiving AI cannot follow links.
+function shareRows(c,table){
+ const [header,...rows]=Array.from(table.rows,r=>Array.from(r.cells,v=>v.textContent).join('\t'))
+ const filter=document.createElement('input')
+ filter.type='search'
+ filter.placeholder='選填地名、代碼或年份'
+ const label=document.createElement('label')
+ label.append('只複製含有這些字的列（空格分開，可選多地）',filter)
+ const status=document.createElement('p')
+ status.setAttribute('role','status')
+ const box=document.createElement('details')
+ const summary=document.createElement('summary')
+ summary.textContent='AI 打不開網址？選取要複製的資料'
+ box.append(summary,label,status)
+ $('feedback').before(box)
+ const norm=s=>s.toLowerCase().replaceAll('台','臺')
+ let matches
+ function select(){
+  const terms=norm(filter.value).trim().split(/\s+/)
+  matches=rows.filter(line=>terms.some(term=>norm(line).includes(term)))
+  const large=matches.join('\n').length>12000
+  status.textContent='符合 '+matches.length+' / '+rows.length+' 筆。'+(large?'請縮小範圍，或下載 CSV 交給 AI。':'按「複製給 AI」即可帶入數值與來源。')
+  return matches.length>0&&!large
+ }
+ filter.oninput=select
+ box.open=!select()
+ $('copy').onclick=()=>{
+  if(!select()){
+   box.open=true
+   $('feedback').textContent=matches.length?'資料較長，請輸入地名或年份後再複製。':'找不到符合的資料，請換個關鍵字。'
+   filter.focus()
+   return
+  }
+  const chart=c.charts[$('metric').value]
+  copy(['GeoTeachAI '+c.title,$('meta').textContent,c.limit,$('credit').textContent,
+   ...new Set([c.source,...(c.sources||[]),c.page,c.html,c.json,c.paired_json]),
+   '以下為 '+matches.length+' / '+rows.length+' 筆。'+(matches.length<rows.length?'僅為部分資料，不能推論全體排名。':''),
+   header,...matches,chart&&'本站製圖（整張資料卡，未依關鍵字篩選） '+chart,
+   '請依上列數值回答，列出計算、單位與來源。缺值不可當零，未讀原站請勿聲稱已獨立查證。'].filter(Boolean).join('\n'))
+ }
+}
 async function openCard(c,batch){
  const requested=args.get('plot')
  if(!c||args.size!==(args.has('plot')?2:1)||args.has('plot')&&!Object.hasOwn(c.charts,requested))throw Error('不支援這個製圖連結，請重新選擇。')
@@ -127,6 +168,7 @@ async function openCard(c,batch){
  $('table').append(table)
  $('credit').textContent=[c.license,data.credit||c.credit,data.method,data.definition,data.limitations,c.group==='world'?'空白代表缺值。不同年份的資料覆蓋與設色分級會改變。':''].filter(Boolean).join(' · ')
  if(c.economies){const a=document.createElement('a');a.href=c.economies;a.textContent='經濟體代碼與名稱';$('credit').append(' ',a)}
+ shareRows(c,table)
  $('details').hidden=false
  const options=Object.keys(c.charts)
  if(!options.length){$('details').open=true;return}

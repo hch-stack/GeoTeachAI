@@ -1,4 +1,5 @@
 {
+  "fast": "https://hch-stack.github.io/GeoTeachAI/quickdata/index.json",
   "core": "https://hch-stack.github.io/GeoTeachAI/core/guide.json",
   "stat_maps": "https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json",
   "entry": "https://hch-stack.github.io/GeoTeachAI/read.html",

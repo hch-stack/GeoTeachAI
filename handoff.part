@@ -2,6 +2,12 @@
 <div class="kicker">GeoTeachAI　／　教師工具</div>
 <h1>交給我的 AI</h1>
 <p>只想貼網址？<button type="button" data-copy="entryURL">複製 AI 入口網址</button><span id="entryURL" hidden>https://hch-stack.github.io/GeoTeachAI/read.html</span></p><p><a href="read.html">查看分層入口</a> · <a href="ready.txt">純文字摘要</a> · <a download href="spatial/inquiry36.txt">下載探究包（土地覆蓋與世界樣點）</a> · <a href="spatial/groups36.html?km=100">比較河川遠近</a> · <a href="guide/start.txt">全部資料短目錄</a> · <a href="api/ready.json">程式用目錄</a>。貼到 AI 後，說明地區、年份與想畫的圖。比較多份資料時，先讓 AI 自己找。若 AI 回傳已選好資料的連結，打開後按「複製合併資料」即可。</p><p id="firstTip">第一次用？按「人口老化」試試。選好學段後，按「複製給我的 AI」，到下方任一 AI 貼上並送出。</p>
+<details class="panel" id="fast"><summary>直接複製鄉鎮人口變化與測站降水量</summary>
+<p>適合無法開網址的 AI。可查 2018 和 2025 年底人口與高齡占比，或 1991–2020 年 1 月和 7 月的測站平均降水量。</p>
+<form id="fastFind"><label>輸入地名，多個地名用空格分開<input type="search" id="fastQuery" placeholder="例如 平溪區 伯斯" required></label><button type="submit">查數值</button></form>
+<p role="status" id="fastStatus"></p><textarea aria-label="核對要複製的資料" style="width:100%;box-sizing:border-box" rows="8" readonly hidden id="fastText"></textarea>
+<button id="fastCopy" disabled type="button">複製數值、來源和製圖連結</button>　<a href="core.html">查其他核心資料</a></details>
+<script type="module" src="fast-copy.js"></script>
 <details class="panel" id="multi">
 <summary>AI 讀不到網頁？合併多份資料</summary>
 <p>若已選好資料，請先確認下方名稱。也可選常用組合，或搜尋後逐一加入。按「複製」後貼給 AI，再說明你想比較什麼。只有來源的卡片需要另外查原站。</p>

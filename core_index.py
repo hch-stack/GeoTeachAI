@@ -7,7 +7,7 @@ def publish():
     for row in read('core/search.json'):
         key,slug,group,theme,title,words=row
         lookup[group].setdefault(theme,{}).setdefault(slug,[]).append([key,title,words])
-    guide=dict(tables=base+'tables/index.json',compare=base+'comparedata/index.json',resources=base+'library/resources/index.json',entry=base+'read.html',instructions='直接查值可讀 tables，跨期合併可讀 compare。選下方主題 → 依地區或類別找到卡號與批次 → 讀批次中的 json 或 csv。先核對期間、單位、適用限制及來源，再從 charts 選對應網址。跨期氣溫請從歷史測站讀 comparison 及 charts.compare，後期減前期。氣候圖請查 weather，鄉鎮高齡化查 ages，全年淨遷移查 annual。resources 是其他來源，先取得原值再計算，區域統計採官方彙總，鄉鎮全年登記數不可當作比率。若單檔無法讀取，回傳 page 讓瀏覽器自動取同版備份。不要把同源備份視為交叉查證。',topics=[],full=base+'core/index.json')
+    guide=dict(fast=base+'quickdata/index.json',tables=base+'tables/index.json',compare=base+'comparedata/index.json',resources=base+'library/resources/index.json',entry=base+'read.html',instructions='直接查值可讀 tables，跨期合併可讀 compare。選下方主題 → 依地區或類別找到卡號與批次 → 讀批次中的 json 或 csv。先核對期間、單位、適用限制及來源，再從 charts 選對應網址。跨期氣溫請從歷史測站讀 comparison 及 charts.compare，後期減前期。氣候圖請查 weather，鄉鎮高齡化查 ages，全年淨遷移查 annual。resources 是其他來源，先取得原值再計算，區域統計採官方彙總，鄉鎮全年登記數不可當作比率。若單檔無法讀取，回傳 page 讓瀏覽器自動取同版備份。不要把同源備份視為交叉查證。',topics=[],full=base+'core/index.json')
     for group,by_theme in lookup.items():
         themes=[]
         for i,(name,pages) in enumerate(by_theme.items()):
