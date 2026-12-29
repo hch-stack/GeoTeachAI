@@ -1,0 +1,45 @@
+海洋與水文｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+C107 北非｜農業取水占淡水取水 2022  長條圖 北非｜農業取水占淡水取水 · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C107&year=2022&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C107.html
+C108 中亞｜人均內部可再生淡水資源 2022  長條圖 中亞｜人均內部可再生淡水資源 · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C108&year=2022&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C108.html
+C110 陸域及海洋保護區占比 2024 全球 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024  長條圖 陸域及海洋保護區占比（%） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024  長條圖 陸域及海洋保護區占比（%） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C110&year=2024&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 全球 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 亞洲 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 非洲 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 歐洲 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 北美洲 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 南美洲 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C110 陸域及海洋保護區占比 2024 大洋洲 分層設色圖 陸域及海洋保護區占比（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C110-2024-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C110.html
+C21 水庫三類用水結構 2025  長條圖 2025｜水庫用水占比 · 農業百分比（%） https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E8%BE%B2%E6%A5%AD%E7%99%BE%E5%88%86%E6%AF%94 原表 https://hch-stack.github.io/GeoTeachAI/data/C21.html
+C21 水庫三類用水結構 2025  長條圖 2025｜水庫用水占比 · 生活百分比（%） https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E7%94%9F%E6%B4%BB%E7%99%BE%E5%88%86%E6%AF%94 原表 https://hch-stack.github.io/GeoTeachAI/data/C21.html
+C21 水庫三類用水結構 2025  長條圖 2025｜水庫用水占比 · 工業百分比（%） https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E5%B7%A5%E6%A5%AD%E7%99%BE%E5%88%86%E6%AF%94 原表 https://hch-stack.github.io/GeoTeachAI/data/C21.html
+C47 水庫、河川、所在地與功能 2025  長條圖 2025｜水庫登載功能項數 https://hch-stack.github.io/GeoTeachAI/?id=C47&year=2025&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C47.html
+Q04 主要流域基本資料 undated  散布圖 水利署｜主流長度與流域面積 · 原表未指定觀測年 https://hch-stack.github.io/GeoTeachAI/?id=Q04&year=undated&chart=scatter 原表 https://hch-stack.github.io/GeoTeachAI/data/Q04.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  折線圖 孟加拉｜農業取水占淡水取水（%） https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=BGD&metric=ER.H2O.FWAG.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  折線圖 孟加拉｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=BGD&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  散布圖 孟加拉｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=scatter&country=BGD 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  折線圖 印度｜農業取水占淡水取水（%） https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=IND&metric=ER.H2O.FWAG.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  折線圖 印度｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=IND&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  散布圖 印度｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=scatter&country=IND 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  折線圖 巴基斯坦｜農業取水占淡水取水（%） https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=PAK&metric=ER.H2O.FWAG.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  折線圖 巴基斯坦｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=line&country=PAK&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG11 南亞｜農業用水與人均水資源 2010-2022  散布圖 巴基斯坦｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG11&year=2010-2022&chart=scatter&country=PAK 原表 https://hch-stack.github.io/GeoTeachAI/data/RG11.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  折線圖 以色列｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  折線圖 以色列｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=ISR&metric=SP.URB.TOTL.IN.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  散布圖 以色列｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=ISR 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  折線圖 約旦｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=JOR&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  折線圖 約旦｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=JOR&metric=SP.URB.TOTL.IN.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  散布圖 約旦｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=JOR 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  折線圖 沙烏地阿拉伯｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=SAU&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  折線圖 沙烏地阿拉伯｜都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=line&country=SAU&metric=SP.URB.TOTL.IN.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG18 西亞｜乾燥區內部淡水與城市 2010-2021  散布圖 沙烏地阿拉伯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG18&year=2010-2021&chart=scatter&country=SAU 原表 https://hch-stack.github.io/GeoTeachAI/data/RG18.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  折線圖 吉爾吉斯｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=KGZ&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  折線圖 吉爾吉斯｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=KGZ&metric=SP.POP.GROW 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  散布圖 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=KGZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  折線圖 塔吉克｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=TJK&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  折線圖 塔吉克｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=TJK&metric=SP.POP.GROW 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  散布圖 塔吉克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=TJK 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  折線圖 烏茲別克｜人均內部可再生淡水資源（立方公尺／人） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=UZB&metric=ER.H2O.INTR.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  折線圖 烏茲別克｜人口年成長率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=line&country=UZB&metric=SP.POP.GROW 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html
+RG91 中亞｜人均淡水與人口成長 2010-2022  散布圖 烏茲別克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG91&year=2010-2022&chart=scatter&country=UZB 原表 https://hch-stack.github.io/GeoTeachAI/data/RG91.html

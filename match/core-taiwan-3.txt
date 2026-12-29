@@ -1,0 +1,196 @@
+臺灣鄉鎮｜核對範圍、期間與單位。原表列有來源。
+TWPD2019 / 2019 年底臺灣各鄉鎮市區人口、面積與人口密度 / 2019 / population density 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWPD2019.html
+年底戶籍人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2019&plot=population
+人口密度（人／平方公里） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2019&plot=density
+TWPD2021 / 2021 年底臺灣各鄉鎮市區人口、面積與人口密度 / 2021 / population density 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWPD2021.html
+年底戶籍人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2021&plot=population
+人口密度（人／平方公里） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2021&plot=density
+TWPD2022 / 2022 年底臺灣各鄉鎮市區人口、面積與人口密度 / 2022 / population density 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWPD2022.html
+年底戶籍人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2022&plot=population
+人口密度（人／平方公里） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2022&plot=density
+TWPD2023 / 2023 年底臺灣各鄉鎮市區人口、面積與人口密度 / 2023 / population density 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWPD2023.html
+年底戶籍人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2023&plot=population
+人口密度（人／平方公里） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2023&plot=density
+TWPD2024 / 2024 年底臺灣各鄉鎮市區人口、面積與人口密度 / 2024 / population density 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWPD2024.html
+年底戶籍人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2024&plot=population
+人口密度（人／平方公里） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWPD2024&plot=density
+TWVS201801 / 2018-01 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-01 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201801.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201801&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201801&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201801&plot=natural_change
+TWVS201802 / 2018-02 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-02 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201802.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201802&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201802&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201802&plot=natural_change
+TWVS201803 / 2018-03 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-03 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201803.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201803&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201803&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201803&plot=natural_change
+TWVS201804 / 2018-04 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-04 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201804.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201804&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201804&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201804&plot=natural_change
+TWVS201805 / 2018-05 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-05 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201805.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201805&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201805&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201805&plot=natural_change
+TWVS201806 / 2018-06 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-06 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201806.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201806&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201806&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201806&plot=natural_change
+TWVS201807 / 2018-07 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-07 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201807.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201807&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201807&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201807&plot=natural_change
+TWVS201808 / 2018-08 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-08 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201808.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201808&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201808&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201808&plot=natural_change
+TWVS201809 / 2018-09 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-09 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201809.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201809&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201809&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201809&plot=natural_change
+TWVS201810 / 2018-10 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-10 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201810.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201810&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201810&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201810&plot=natural_change
+TWVS201811 / 2018-11 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-11 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201811.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201811&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201811&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201811&plot=natural_change
+TWVS201812 / 2018-12 臺灣鄉鎮市區出生、死亡與自然增減 / 2018-12 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201812.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201812&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201812&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201812&plot=natural_change
+TWVS201901 / 2019-01 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-01 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201901.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201901&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201901&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201901&plot=natural_change
+TWVS201902 / 2019-02 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-02 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201902.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201902&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201902&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201902&plot=natural_change
+TWVS201903 / 2019-03 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-03 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201903.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201903&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201903&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201903&plot=natural_change
+TWVS201904 / 2019-04 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-04 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201904.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201904&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201904&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201904&plot=natural_change
+TWVS201905 / 2019-05 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-05 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201905.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201905&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201905&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201905&plot=natural_change
+TWVS201906 / 2019-06 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-06 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201906.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201906&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201906&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201906&plot=natural_change
+TWVS201907 / 2019-07 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-07 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201907.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201907&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201907&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201907&plot=natural_change
+TWVS201908 / 2019-08 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-08 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201908.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201908&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201908&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201908&plot=natural_change
+TWVS201909 / 2019-09 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-09 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201909.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201909&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201909&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201909&plot=natural_change
+TWVS201910 / 2019-10 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-10 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201910.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201910&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201910&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201910&plot=natural_change
+TWVS201911 / 2019-11 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-11 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201911.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201911&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201911&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201911&plot=natural_change
+TWVS201912 / 2019-12 臺灣鄉鎮市區出生、死亡與自然增減 / 2019-12 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS201912.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201912&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201912&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS201912&plot=natural_change
+TWVS202001 / 2020-01 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-01 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202001.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202001&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202001&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202001&plot=natural_change
+TWVS202002 / 2020-02 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-02 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202002.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202002&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202002&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202002&plot=natural_change
+TWVS202003 / 2020-03 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-03 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202003.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202003&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202003&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202003&plot=natural_change
+TWVS202004 / 2020-04 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-04 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202004.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202004&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202004&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202004&plot=natural_change
+TWVS202005 / 2020-05 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-05 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202005.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202005&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202005&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202005&plot=natural_change
+TWVS202006 / 2020-06 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-06 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202006.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202006&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202006&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202006&plot=natural_change
+TWVS202007 / 2020-07 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-07 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202007.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202007&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202007&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202007&plot=natural_change
+TWVS202008 / 2020-08 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-08 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202008.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202008&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202008&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202008&plot=natural_change
+TWVS202009 / 2020-09 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-09 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202009.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202009&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202009&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202009&plot=natural_change
+TWVS202010 / 2020-10 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-10 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202010.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202010&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202010&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202010&plot=natural_change
+TWVS202011 / 2020-11 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-11 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202011.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202011&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202011&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202011&plot=natural_change
+TWVS202012 / 2020-12 臺灣鄉鎮市區出生、死亡與自然增減 / 2020-12 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202012.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202012&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202012&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202012&plot=natural_change
+TWVS202101 / 2021-01 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-01 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202101.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202101&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202101&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202101&plot=natural_change
+TWVS202102 / 2021-02 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-02 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202102.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202102&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202102&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202102&plot=natural_change
+TWVS202103 / 2021-03 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-03 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202103.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202103&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202103&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202103&plot=natural_change
+TWVS202104 / 2021-04 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-04 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202104.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202104&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202104&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202104&plot=natural_change
+TWVS202105 / 2021-05 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-05 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202105.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202105&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202105&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202105&plot=natural_change
+TWVS202106 / 2021-06 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-06 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202106.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202106&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202106&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202106&plot=natural_change
+TWVS202107 / 2021-07 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-07 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202107.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202107&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202107&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202107&plot=natural_change
+TWVS202108 / 2021-08 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-08 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202108.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202108&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202108&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202108&plot=natural_change
+TWVS202109 / 2021-09 臺灣鄉鎮市區出生、死亡與自然增減 / 2021-09 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202109.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202109&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202109&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202109&plot=natural_change

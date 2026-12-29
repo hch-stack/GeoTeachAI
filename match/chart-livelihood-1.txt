@@ -1,0 +1,94 @@
+農業與能源｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+C15 大洋洲｜農林漁業附加價值占 GDP 2022  長條圖 大洋洲｜農林漁業附加價值占 GDP · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C15&year=2022&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C15.html
+C27 中美洲｜農林漁業附加價值占 GDP 2024  長條圖 中美洲｜農林漁業附加價值占 GDP · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C27&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C27.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 全球 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022  長條圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022  長條圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C51&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 全球 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 亞洲 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 非洲 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 歐洲 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 北美洲 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 南美洲 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C51 作物生產指數（2014 至 2016 年平均為 100） 2022 大洋洲 分層設色圖 作物生產指數（2014 至 2016 年平均為 100）（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C51-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C51.html
+C53 南美洲｜永久作物用地占比 2022  長條圖 南美洲｜永久作物用地占比 · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C53&year=2022&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C53.html
+C73 北歐｜再生能源占最終能源消費 2021  長條圖 北歐｜再生能源占最終能源消費 · 2021 https://hch-stack.github.io/GeoTeachAI/?id=C73&year=2021&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C73.html
+C74 東南亞｜再生能源發電占總發電 2021  長條圖 東南亞｜再生能源發電占總發電 · 2021 https://hch-stack.github.io/GeoTeachAI/?id=C74&year=2021&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C74.html
+C75 可耕地占土地面積 2022 全球 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022  長條圖 可耕地占土地面積（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022  長條圖 可耕地占土地面積（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C75&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 全球 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 亞洲 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 非洲 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 歐洲 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 北美洲 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 南美洲 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C75 可耕地占土地面積 2022 大洋洲 分層設色圖 可耕地占土地面積（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C75-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C75.html
+C78 可耕作地面積依主要灌溉水源 2020  長條圖 2020｜各縣市耕作地與水源 · 可耕作地公頃 https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E5%8F%AF%E8%80%95%E4%BD%9C%E5%9C%B0%E5%85%AC%E9%A0%83 原表 https://hch-stack.github.io/GeoTeachAI/data/C78.html
+C78 可耕作地面積依主要灌溉水源 2020  長條圖 2020｜各縣市耕作地與水源 · 灌溉公頃 https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E7%81%8C%E6%BA%89%E5%85%AC%E9%A0%83 原表 https://hch-stack.github.io/GeoTeachAI/data/C78.html
+C78 可耕作地面積依主要灌溉水源 2020  長條圖 2020｜各縣市耕作地與水源 · 主要水源地下水公頃 https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E4%B8%BB%E8%A6%81%E6%B0%B4%E6%BA%90%E5%9C%B0%E4%B8%8B%E6%B0%B4%E5%85%AC%E9%A0%83 原表 https://hch-stack.github.io/GeoTeachAI/data/C78.html
+C78 可耕作地面積依主要灌溉水源 2020  長條圖 2020｜各縣市耕作地與水源 · 無灌溉公頃 https://hch-stack.github.io/GeoTeachAI/?id=C78&year=2020&chart=bar&metric=%E7%84%A1%E7%81%8C%E6%BA%89%E5%85%AC%E9%A0%83 原表 https://hch-stack.github.io/GeoTeachAI/data/C78.html
+C82 北美洲｜農業用地占土地面積 2024  長條圖 北美洲｜農業用地占土地面積 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C82&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C82.html
+C83 南美洲南部｜穀物單位面積產量 2024  長條圖 南美洲南部｜穀物單位面積產量 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C83&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C83.html
+C84 糧食生產指數 2022 全球 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C84&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022  長條圖 糧食生產指數（2014–2016＝100） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C84&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022  長條圖 糧食生產指數（2014–2016＝100） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C84&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 全球 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 亞洲 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 非洲 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 歐洲 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 北美洲 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 南美洲 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C84 糧食生產指數 2022 大洋洲 分層設色圖 糧食生產指數（2014–2016＝100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C84-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C84.html
+C85 肥料施用強度 2020 全球 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020  長條圖 肥料施用強度（公斤／公頃可耕地） · 2020 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020  長條圖 肥料施用強度（公斤／公頃可耕地） · 2020 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C85&year=2020&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 全球 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 亞洲 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 非洲 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 歐洲 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 北美洲 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 南美洲 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C85 肥料施用強度 2020 大洋洲 分層設色圖 肥料施用強度（公斤／公頃可耕地） · 2020 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C85-2020-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C85.html
+C87 石油租占GDP 2018 全球 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018  長條圖 石油租占GDP（%） · 2018 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018  長條圖 石油租占GDP（%） · 2018 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C87&year=2018&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 全球 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 亞洲 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 非洲 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 歐洲 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 北美洲 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 南美洲 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C87 石油租占GDP 2018 大洋洲 分層設色圖 石油租占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C87-2018-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C87.html
+C91 俄羅斯與北美｜人均能源使用 2024  長條圖 俄羅斯與北美｜人均能源使用 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C91&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C91.html
+C92 人均用電量 2014 全球 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014  長條圖 人均用電量（度／人） · 2014 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014  長條圖 人均用電量（度／人） · 2014 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C92&year=2014&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 全球 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 亞洲 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 非洲 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 歐洲 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 北美洲 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 南美洲 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+C92 人均用電量 2014 大洋洲 分層設色圖 人均用電量（度／人） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C92-2014-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C92.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  折線圖 柬埔寨｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=KHM&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  折線圖 柬埔寨｜肥料施用強度（公斤／公頃可耕地） https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=KHM&metric=AG.CON.FERT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  散布圖 柬埔寨｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=KHM 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  折線圖 泰國｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=THA&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  折線圖 泰國｜肥料施用強度（公斤／公頃可耕地） https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=THA&metric=AG.CON.FERT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  散布圖 泰國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=THA 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  折線圖 越南｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=VNM&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  折線圖 越南｜肥料施用強度（公斤／公頃可耕地） https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=line&country=VNM&metric=AG.CON.FERT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG09 中南半島｜穀物單產和肥料 2010-2024  散布圖 越南｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG09&year=2010-2024&chart=scatter&country=VNM 原表 https://hch-stack.github.io/GeoTeachAI/data/RG09.html
+RG101 澳洲與紐西蘭｜穀物與耕地 2010-2024  折線圖 澳洲｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=AUS&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG101.html
+RG101 澳洲與紐西蘭｜穀物與耕地 2010-2024  折線圖 澳洲｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=AUS&metric=AG.LND.ARBL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG101.html
+RG101 澳洲與紐西蘭｜穀物與耕地 2010-2024  散布圖 澳洲｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=scatter&country=AUS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG101.html
+RG101 澳洲與紐西蘭｜穀物與耕地 2010-2024  折線圖 紐西蘭｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=NZL&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG101.html
+RG101 澳洲與紐西蘭｜穀物與耕地 2010-2024  折線圖 紐西蘭｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=line&country=NZL&metric=AG.LND.ARBL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG101.html
+RG101 澳洲與紐西蘭｜穀物與耕地 2010-2024  散布圖 紐西蘭｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG101&year=2010-2024&chart=scatter&country=NZL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG101.html
+RG104 澳洲與紐西蘭｜發電與能源消費 2010-2021  折線圖 澳洲｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=AUS&metric=EG.FEC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG104.html
+RG104 澳洲與紐西蘭｜發電與能源消費 2010-2021  折線圖 澳洲｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=AUS&metric=EG.ELC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG104.html
+RG104 澳洲與紐西蘭｜發電與能源消費 2010-2021  散布圖 澳洲｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=scatter&country=AUS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG104.html
+RG104 澳洲與紐西蘭｜發電與能源消費 2010-2021  折線圖 紐西蘭｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=NZL&metric=EG.FEC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG104.html
+RG104 澳洲與紐西蘭｜發電與能源消費 2010-2021  折線圖 紐西蘭｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=line&country=NZL&metric=EG.ELC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG104.html
+RG104 澳洲與紐西蘭｜發電與能源消費 2010-2021  散布圖 紐西蘭｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG104&year=2010-2021&chart=scatter&country=NZL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG104.html

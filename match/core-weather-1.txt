@@ -1,0 +1,52 @@
+世界降水與氣溫｜核對範圍、期間與單位。原表列有來源。
+WX-ASN00009021 / 伯斯 PERTH AIRPORT｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00009021.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00009021&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00009021&plot=wet_days
+WX-ASN00014015 / 達爾文 DARWIN AIRPORT｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00014015.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00014015&plot=wet_days
+WX-ASN00023034 / 阿德雷德 ADELAIDE AIRPORT｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00023034.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00023034&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00023034&plot=wet_days
+WX-ASN00066037 / 雪梨 SYDNEY AIRPORT AMO｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00066037.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00066037&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00066037&plot=wet_days
+WX-ASN00086282 / 墨爾本 MELBOURNE AIRPORT｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00086282.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00086282&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00086282&plot=wet_days
+WX-ASN00094008 / 荷巴特 HOBART AIRPORT｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-ASN00094008.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00094008&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-ASN00094008&plot=wet_days
+WX-GM000003319 / 柏林 BERLIN-DAHLEM｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-GM000003319.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-GM000003319&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-GM000003319&plot=wet_days
+WX-NO000001026 / 特羅姆瑟 TROMSO｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-NO000001026.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-NO000001026&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-NO000001026&plot=wet_days
+WX-NO000050540 / 卑爾根 BERGEN FLORIDA｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-NO000050540.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-NO000050540&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-NO000050540&plot=wet_days
+WX-RSM00024959 / 雅庫次克 JAKUTSK｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00024959.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00024959&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00024959&plot=wet_days
+WX-RSM00031510 / 布拉戈維申斯克 BLAGOVESCENSK｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-RSM00031510.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00031510&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-RSM00031510&plot=wet_days
+WX-USW00012839 / 邁阿密 MIAMI INTL AP｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00012839.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00012839&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00012839&plot=wet_days
+WX-USW00022521 / 檀香山 HONOLULU INTL AP｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00022521.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00022521&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00022521&plot=wet_days
+WX-USW00023174 / 洛杉磯 LOS ANGELES INTL AP｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00023174.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00023174&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00023174&plot=wet_days
+WX-USW00024233 / 西雅圖 SEATTLE TACOMA AP｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00024233.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00024233&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00024233&plot=wet_days
+WX-USW00026411 / 費爾班克斯 FAIRBANKS INTL AP｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00026411.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00026411&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00026411&plot=wet_days
+WX-USW00094846 / 芝加哥 CHICAGO OHARE INTL AP｜月降水量、雨日與日最高最低均溫 / 1991–2020 / climate wet_days 原表 https://hch-stack.github.io/GeoTeachAI/tables/WX-USW00094846.html
+氣候圖 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00094846&plot=climate
+雨日 https://hch-stack.github.io/GeoTeachAI/core.html?id=WX-USW00094846&plot=wet_days

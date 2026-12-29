@@ -1,0 +1,163 @@
+世界指標｜核對範圍、期間與單位。原表列有來源。
+WB-NY.GDP.TOTL.RT.ZS / 環境與資源｜Total natural resources rents (% of GDP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDP.TOTL.RT.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.TOTL.RT.ZS&plot=2021
+WB-NY.GDS.TOTL.CD / 經濟與債務｜Gross domestic savings (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDS.TOTL.CD.html
+WB-NY.GDS.TOTL.CN / 經濟與債務｜Gross domestic savings (current LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDS.TOTL.CN.html
+WB-NY.GDS.TOTL.ZS / 經濟與債務｜Gross domestic savings (% of GDP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDS.TOTL.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDS.TOTL.ZS&plot=2025
+WB-NY.GDY.TOTL.KN / 經濟與債務｜Gross domestic income (constant LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GDY.TOTL.KN.html
+WB-NY.GNP.ATLS.CD / 經濟與債務｜GNI, Atlas method (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.ATLS.CD.html
+WB-NY.GNP.MKTP.CD / 經濟與債務｜GNI (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.MKTP.CD.html
+WB-NY.GNP.MKTP.CN / 經濟與債務｜GNI (current LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.MKTP.CN.html
+WB-NY.GNP.MKTP.KD / 經濟與債務｜GNI (constant 2015 US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.MKTP.KD.html
+WB-NY.GNP.MKTP.KN / 經濟與債務｜GNI (constant LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.MKTP.KN.html
+WB-NY.GNP.MKTP.PP.CD / 經濟與債務｜GNI, PPP (current international $) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.MKTP.PP.CD.html
+WB-NY.GNP.MKTP.PP.KD / 經濟與債務｜GNI, PPP (constant 2021 international $) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.MKTP.PP.KD.html
+WB-NY.GNP.PCAP.CD / 經濟與債務｜GNI per capita, Atlas method (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.PCAP.CD.html
+WB-NY.GNP.PCAP.CN / 經濟與債務｜GNI per capita (current LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.PCAP.CN.html
+WB-NY.GNP.PCAP.KD / 經濟與債務｜GNI per capita (constant 2015 US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.PCAP.KD.html
+WB-NY.GNP.PCAP.KN / 經濟與債務｜GNI per capita (constant LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.PCAP.KN.html
+WB-NY.GNP.PCAP.PP.CD / 經濟與債務｜GNI per capita, PPP (current international $) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.PCAP.PP.CD.html
+WB-NY.GNP.PCAP.PP.KD / 經濟與債務｜GNI per capita, PPP (constant 2021 international $) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNP.PCAP.PP.KD.html
+WB-NY.GNS.ICTR.CD / 經濟與債務｜Gross savings (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNS.ICTR.CD.html
+WB-NY.GNS.ICTR.CN / 經濟與債務｜Gross savings (current LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNS.ICTR.CN.html
+WB-NY.GNS.ICTR.GN.ZS / 經濟與債務｜Gross savings (% of GNI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNS.ICTR.GN.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.GN.ZS&plot=2025
+WB-NY.GNS.ICTR.ZS / 經濟與債務｜Gross savings (% of GDP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.GNS.ICTR.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GNS.ICTR.ZS&plot=2025
+WB-NY.TAX.NIND.CD / 經濟與債務｜Taxes less subsidies on products (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.TAX.NIND.CD.html
+WB-NY.TAX.NIND.CN / 經濟與債務｜Taxes less subsidies on products (current LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.TAX.NIND.CN.html
+WB-NY.TAX.NIND.KN / 經濟與債務｜Taxes less subsidies on products (constant LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.TAX.NIND.KN.html
+WB-NY.TTF.GNFS.KN / 經濟與債務｜Terms of trade adjustment (constant LCU) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-NY.TTF.GNFS.KN.html
+WB-PA.NUS.ATLS / 金融｜DEC alternative conversion factor (LCU per US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PA.NUS.ATLS.html
+WB-PA.NUS.FCRF / 金融｜Official exchange rate (LCU per US$, period average) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PA.NUS.FCRF.html
+WB-PA.NUS.GDP.PLI / 經濟與債務｜Price level index (GDP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PA.NUS.GDP.PLI.html
+WB-PA.NUS.PPP / 經濟與債務｜PPP conversion factor, GDP (LCU per international $) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PA.NUS.PPP.html
+WB-PA.NUS.PRVT.PLI / 經濟與債務｜Price level index (Households and NPISHs Final consumption expenditure) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PA.NUS.PRVT.PLI.html
+WB-PA.NUS.PRVT.PP / 經濟與債務｜PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PA.NUS.PRVT.PP.html
+WB-PX.REX.REER / 金融｜Real effective exchange rate index (2010 = 100) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-PX.REX.REER.html
+WB-SE.ADT.1524.LT.FE.ZS / 教育｜Literacy rate, youth female (% of females ages 15-24) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.1524.LT.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.FE.ZS&plot=2024
+WB-SE.ADT.1524.LT.FM.ZS / 教育｜Literacy rate, youth (ages 15-24), gender parity index (GPI) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.1524.LT.FM.ZS.html
+WB-SE.ADT.1524.LT.MA.ZS / 教育｜Literacy rate, youth male (% of males ages 15-24) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.1524.LT.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.1524.LT.MA.ZS&plot=2024
+WB-SE.ADT.1524.LT.ZS / 教育｜Literacy rate, youth total (% of people ages 15-24) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.1524.LT.ZS.html
+WB-SE.ADT.LITR.FE.ZS / 教育｜Literacy rate, adult female (% of females ages 15 and above) / 2000、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.LITR.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2000
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.FE.ZS&plot=2024
+WB-SE.ADT.LITR.MA.ZS / 教育｜Literacy rate, adult male (% of males ages 15 and above) / 2000、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.LITR.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2000
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.MA.ZS&plot=2024
+WB-SE.ADT.LITR.ZS / 教育｜Literacy rate, adult total (% of people ages 15 and above) / 2000、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ADT.LITR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2000
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.ADT.LITR.ZS&plot=2024
+WB-SE.COM.DURS / 教育｜Compulsory education, duration (years) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.COM.DURS.html
+WB-SE.ENR.PRIM.FM.ZS / 教育｜School enrollment, primary (gross), gender parity index (GPI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ENR.PRIM.FM.ZS.html
+WB-SE.ENR.PRSC.FM.ZS / 教育｜School enrollment, primary and secondary (gross), gender parity index (GPI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ENR.PRSC.FM.ZS.html
+WB-SE.ENR.SECO.FM.ZS / 教育｜School enrollment, secondary (gross), gender parity index (GPI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ENR.SECO.FM.ZS.html
+WB-SE.ENR.TERT.FM.ZS / 教育｜School enrollment, tertiary (gross), gender parity index (GPI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ENR.TERT.FM.ZS.html
+WB-SE.PRE.DURS / 教育｜Preprimary education, duration (years) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.PRE.DURS.html
+WB-SE.PRE.ENRL.TC.ZS / 教育｜Pupil-teacher ratio, preprimary / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.PRE.ENRL.TC.ZS.html
+WB-SE.PRE.ENRR / 教育｜School enrollment, preprimary (% gross) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.PRE.ENRR.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRE.ENRR&plot=2021

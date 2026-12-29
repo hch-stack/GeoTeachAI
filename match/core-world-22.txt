@@ -1,0 +1,176 @@
+世界指標｜核對範圍、期間與單位。原表列有來源。
+WB-SH.ALC.PCAP.FE.LI / 人口與健康｜Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age) / 2000、2005、2010、2015、2018、2019、2020 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.ALC.PCAP.FE.LI.html
+WB-SH.ALC.PCAP.LI / 人口與健康｜Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age) / 2000、2005、2010、2015、2018、2019、2020 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.ALC.PCAP.LI.html
+WB-SH.ALC.PCAP.MA.LI / 人口與健康｜Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age) / 2000、2005、2010、2015、2018、2019、2020 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.ALC.PCAP.MA.LI.html
+WB-SH.ANM.ALLW.ZS / 人口與健康｜Prevalence of anemia among women of reproductive age (% of women ages 15-49) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.ANM.ALLW.ZS.html
+WB-SH.ANM.CHLD.ZS / 人口與健康｜Prevalence of anemia among children (% of children ages 6-59 months) / 2000、2005、2010、2015、2018、2019 / 2000 2005 2010 2015 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.ANM.CHLD.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.ANM.CHLD.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.ANM.CHLD.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.ANM.CHLD.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.ANM.CHLD.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.ANM.CHLD.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.ANM.CHLD.ZS&plot=2019
+WB-SH.ANM.NPRG.ZS / 人口與健康｜Prevalence of anemia among non-pregnant women (% of women ages 15-49) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.ANM.NPRG.ZS.html
+WB-SH.DTH.0509 / 人口與健康｜Number of deaths ages 5-9 years / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.0509.html
+WB-SH.DTH.1014 / 人口與健康｜Number of deaths ages 10-14 years / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.1014.html
+WB-SH.DTH.1519 / 人口與健康｜Number of deaths ages 15-19 years / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.1519.html
+WB-SH.DTH.2024 / 人口與健康｜Number of deaths ages 20-24 years / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.2024.html
+WB-SH.DTH.COMM.ZS / 人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) / 2000、2010、2015、2019、2020、2021、2022、2023 / 2000 2010 2015 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.COMM.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2000
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2015
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2023
+WB-SH.DTH.IMRT / 人口與健康｜Number of infant deaths / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.IMRT.html
+WB-SH.DTH.INJR.ZS / 人口與健康｜Cause of death, by injury (% of total) / 2000、2010、2015、2019、2020、2021、2022、2023 / 2000 2010 2015 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.INJR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2000
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2015
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.INJR.ZS&plot=2023
+WB-SH.DTH.MORT / 人口與健康｜Number of under-five deaths / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.MORT.html
+WB-SH.DTH.NCOM.ZS / 人口與健康｜Cause of death, by non-communicable diseases (% of total) / 2000、2010、2015、2019、2020、2021、2022、2023 / 2000 2010 2015 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.NCOM.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2000
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2015
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.NCOM.ZS&plot=2023
+WB-SH.DTH.NMRT / 人口與健康｜Number of neonatal deaths / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DTH.NMRT.html
+WB-SH.DYN.0509 / 人口與健康｜Probability of dying among children ages 5-9 years (per 1,000) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.0509.html
+WB-SH.DYN.1014 / 人口與健康｜Probability of dying among adolescents ages 10-14 years (per 1,000) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.1014.html
+WB-SH.DYN.1519 / 人口與健康｜Probability of dying among adolescents ages 15-19 years (per 1,000) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.1519.html
+WB-SH.DYN.2024 / 人口與健康｜Probability of dying among youth ages 20-24 years (per 1,000) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.2024.html
+WB-SH.DYN.AIDS.FE.ZS / 人口與健康｜Women's share of population ages 15+ living with HIV (%) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.AIDS.FE.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.FE.ZS&plot=2025
+WB-SH.DYN.AIDS.ZS / 人口與健康｜Prevalence of HIV, total (% of population ages 15-49) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.AIDS.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DYN.AIDS.ZS&plot=2025
+WB-SH.DYN.MORT / 人口與健康｜Mortality rate, under-5 (per 1,000 live births) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.MORT.html
+WB-SH.DYN.MORT.FE / 人口與健康｜Mortality rate, under-5, female (per 1,000 live births) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.MORT.FE.html
+WB-SH.DYN.MORT.MA / 人口與健康｜Mortality rate, under-5, male (per 1,000 live births) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.MORT.MA.html
+WB-SH.DYN.NCOM.FE.ZS / 人口與健康｜Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.NCOM.FE.ZS.html
+WB-SH.DYN.NCOM.MA.ZS / 人口與健康｜Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.NCOM.MA.ZS.html
+WB-SH.DYN.NCOM.ZS / 人口與健康｜Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.NCOM.ZS.html
+WB-SH.DYN.NMRT / 人口與健康｜Mortality rate, neonatal (per 1,000 live births) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.DYN.NMRT.html
+WB-SH.H2O.BASW.RU.ZS / 人口與健康｜People using at least basic drinking water services, rural (% of rural population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.H2O.BASW.RU.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.RU.ZS&plot=2024
+WB-SH.H2O.BASW.UR.ZS / 人口與健康｜People using at least basic drinking water services, urban (% of urban population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.H2O.BASW.UR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.UR.ZS&plot=2024
+WB-SH.H2O.BASW.ZS / 人口與健康｜People using at least basic drinking water services (% of population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.H2O.BASW.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.BASW.ZS&plot=2024
+WB-SH.H2O.SMDW.RU.ZS / 人口與健康｜People using safely managed drinking water services, rural (% of rural population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.H2O.SMDW.RU.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.RU.ZS&plot=2024
+WB-SH.H2O.SMDW.UR.ZS / 人口與健康｜People using safely managed drinking water services, urban (% of urban population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.H2O.SMDW.UR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.UR.ZS&plot=2024
+WB-SH.H2O.SMDW.ZS / 人口與健康｜People using safely managed drinking water services (% of population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.H2O.SMDW.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.H2O.SMDW.ZS&plot=2024
+WB-SH.HIV.0014 / 人口與健康｜Children (0-14) living with HIV / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.HIV.0014.html
+WB-SH.HIV.1524.FE.ZS / 人口與健康｜Prevalence of HIV, female (% ages 15-24) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.HIV.1524.FE.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.HIV.1524.FE.ZS&plot=2025

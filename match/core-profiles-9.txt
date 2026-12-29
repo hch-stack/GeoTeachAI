@@ -1,0 +1,188 @@
+各國與地區（各指標可用年份依原表）｜核對範圍、期間與單位。原表列有來源。
+REGMUS / 模里西斯（MUS） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGMUS.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMUS&plot=NY.GDP.PCAP.CD
+REGMWI / 馬拉威（MWI） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGMWI.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMWI&plot=NY.GDP.PCAP.CD
+REGMYS / 馬來西亞（MYS） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGMYS.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGMYS&plot=NY.GDP.PCAP.CD
+REGNAM / 納米比亞（NAM） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNAM.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNAM&plot=NY.GDP.PCAP.CD
+REGNCL / 新喀里多尼亞（NCL） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNCL.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNCL&plot=NY.GDP.PCAP.CD
+REGNER / 尼日（NER） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNER.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNER&plot=NY.GDP.PCAP.CD
+REGNGA / 奈及利亞（NGA） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNGA.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNGA&plot=NY.GDP.PCAP.CD
+REGNIC / 尼加拉瓜（NIC） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNIC.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNIC&plot=NY.GDP.PCAP.CD
+REGNLD / 荷蘭（NLD） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNLD.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNLD&plot=NY.GDP.PCAP.CD
+REGNOR / 挪威（NOR） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNOR.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNOR&plot=NY.GDP.PCAP.CD
+REGNPL / 尼泊爾（NPL） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNPL.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNPL&plot=NY.GDP.PCAP.CD
+REGNRU / 諾魯（NRU） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNRU.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNRU&plot=NY.GDP.PCAP.CD
+REGNZL / 紐西蘭（NZL） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGNZL.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGNZL&plot=NY.GDP.PCAP.CD
+REGOMN / 阿曼（OMN） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGOMN.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGOMN&plot=NY.GDP.PCAP.CD
+REGPAK / 巴基斯坦（PAK） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGPAK.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAK&plot=NY.GDP.PCAP.CD
+REGPAN / 巴拿馬（PAN） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGPAN.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPAN&plot=NY.GDP.PCAP.CD
+REGPER / 秘魯（PER） / 2010–2024 / SP.POP.TOTL EN.POP.DNST SP.POP.0014.TO.ZS SP.POP.65UP.TO.ZS SP.DYN.TFRT.IN SP.URB.TOTL.IN.ZS AG.LND.FRST.ZS AG.LND.AGRI.ZS EG.ELC.ACCS.ZS NY.GDP.PCAP.CD 原表 https://hch-stack.github.io/GeoTeachAI/tables/REGPER.html
+年中人口（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=SP.POP.TOTL
+人口密度（人／平方公里陸地） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=EN.POP.DNST
+0–14 歲占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=SP.POP.0014.TO.ZS
+65 歲以上占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=SP.POP.65UP.TO.ZS
+總生育率（每名女性生育數） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=SP.DYN.TFRT.IN
+都市人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=SP.URB.TOTL.IN.ZS
+森林占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=AG.LND.FRST.ZS
+農地占陸地面積（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=AG.LND.AGRI.ZS
+有電可用人口占比（%） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=EG.ELC.ACCS.ZS
+人均 GDP（當年美元） https://hch-stack.github.io/GeoTeachAI/core.html?id=REGPER&plot=NY.GDP.PCAP.CD

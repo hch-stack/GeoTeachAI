@@ -1,0 +1,7 @@
+河川、地質、農業與文化算例｜核對範圍、期間與單位。原表列有來源。
+CASE-FAITH / 英格蘭九區與威爾斯普查｜宗教自我認同 / 2021 年 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/CASE-FAITH.html
+CASE-GLACIER / 全球冰川清冊 19 分區面積與數量 / RGI 7.0，目標年代約 2000 年 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/CASE-GLACIER.html
+CASE-HERD / 臺中市家畜數｜市合計與 29 區列值之差 / 2025 年 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/CASE-HERD.html
+CASE-PERIOD / 地質年代｜各紀起訖與歷時 / 距今 0–2500 百萬年 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/CASE-PERIOD.html
+CASE-RELIEF / 全球 158 條高程剖面｜抽樣點高差 / ETOPO 2022 版 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/CASE-RELIEF.html
+CASE-RIVER / 美國 USGS-05428500 上游主流河段長與端點距離 / NLDI 服務快照，非觀測年 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/CASE-RIVER.html

@@ -1,0 +1,98 @@
+人口與聚落｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+C30 百萬以上城市人口占全體人口 2024 大洋洲 分層設色圖 百萬以上城市人口占全體人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C30-2024-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C30.html
+C31 可使用電力人口比例 2024 全球 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C31&year=2024&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024  長條圖 可使用電力人口比例（%） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C31&year=2024&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024  長條圖 可使用電力人口比例（%） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C31&year=2024&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 全球 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 亞洲 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 非洲 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 歐洲 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 北美洲 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 南美洲 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C31 可使用電力人口比例 2024 大洋洲 分層設色圖 可使用電力人口比例（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C31-2024-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C31.html
+C33 東亞｜65 歲以上人口占比 2024  長條圖 東亞｜65 歲以上人口占比 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C33&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C33.html
+C34 太平洋島國｜總人口 2024  長條圖 太平洋島國｜總人口 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C34&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C34.html
+C35 南部非洲｜人口密度 2024  長條圖 南部非洲｜人口密度 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C35&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C35.html
+C37 粗出生率 2024 全球 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C37&year=2024&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024  長條圖 粗出生率（‰） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C37&year=2024&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024  長條圖 粗出生率（‰） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C37&year=2024&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 全球 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 亞洲 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 非洲 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 歐洲 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 北美洲 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 南美洲 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C37 粗出生率 2024 大洋洲 分層設色圖 粗出生率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C37-2024-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C37.html
+C38 粗死亡率 2024 全球 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C38&year=2024&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024  長條圖 粗死亡率（‰） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C38&year=2024&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024  長條圖 粗死亡率（‰） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C38&year=2024&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 全球 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 亞洲 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 非洲 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 歐洲 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 北美洲 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 南美洲 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C38 粗死亡率 2024 大洋洲 分層設色圖 粗死亡率（‰） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C38-2024-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C38.html
+C39 東南亞｜總生育率 2024  長條圖 東南亞｜總生育率 · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C39&year=2024&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C39.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 全球 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022  長條圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022  長條圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C50&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 全球 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 亞洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 非洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 歐洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 北美洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 南美洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C50 每百名 15 至 64 歲人口對應的高齡人數 2022 大洋洲 分層設色圖 每百名 15 至 64 歲人口對應的高齡人數（每百人） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C50-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C50.html
+C68 東歐｜人口年成長率 2024  長條圖 東歐｜人口年成長率（%） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C68&year=2024&chart=bar&top=3 原表 https://hch-stack.github.io/GeoTeachAI/data/C68.html
+C98 淨移民人數 2024  長條圖 淨移民人數（人） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C98&year=2024&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C98.html
+C98 淨移民人數 2024  長條圖 淨移民人數（人） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C98&year=2024&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C98.html
+C99 國際移民存量占人口 2024 全球 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024  長條圖 國際移民存量占人口（%） · 2024 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024  長條圖 國際移民存量占人口（%） · 2024 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C99&year=2024&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 全球 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 亞洲 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 非洲 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 歐洲 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 北美洲 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 南美洲 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+C99 國際移民存量占人口 2024 大洋洲 分層設色圖 國際移民存量占人口（%） · 2024 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C99-2024-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C99.html
+D101 女性出生時預期壽命 2022 全球 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D101&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022  長條圖 女性出生時預期壽命（歲） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D101&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022  長條圖 女性出生時預期壽命（歲） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D101&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 全球 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 亞洲 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 非洲 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 歐洲 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 北美洲 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 南美洲 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D101 女性出生時預期壽命 2022 大洋洲 分層設色圖 女性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D101-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D101.html
+D102 男性出生時預期壽命 2022 全球 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D102&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022  長條圖 男性出生時預期壽命（歲） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D102&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022  長條圖 男性出生時預期壽命（歲） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D102&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 全球 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 亞洲 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 非洲 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 歐洲 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 北美洲 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 南美洲 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D102 男性出生時預期壽命 2022 大洋洲 分層設色圖 男性出生時預期壽命（歲） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D102-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D102.html
+D107 五歲以下死亡率 2022 全球 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D107&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022  長條圖 五歲以下死亡率（每千活產） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D107&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022  長條圖 五歲以下死亡率（每千活產） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D107&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 全球 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 亞洲 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 非洲 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 歐洲 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 北美洲 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 南美洲 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+D107 五歲以下死亡率 2022 大洋洲 分層設色圖 五歲以下死亡率（每千活產） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D107-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D107.html
+R3901 巴西人口普查各聯邦單位（須連線） 2022  長條圖 巴西｜2022 普查人口前五州 https://hch-stack.github.io/GeoTeachAI/?id=R3901&year=2022&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/R3901.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  折線圖 中國｜零至十四歲人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=CHN&metric=SP.POP.0014.TO.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  折線圖 中國｜65 歲以上人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=CHN&metric=SP.POP.65UP.TO.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  散布圖 中國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=scatter&country=CHN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  折線圖 日本｜零至十四歲人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=JPN&metric=SP.POP.0014.TO.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  折線圖 日本｜65 歲以上人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=JPN&metric=SP.POP.65UP.TO.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  散布圖 日本｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=scatter&country=JPN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  折線圖 韓國｜零至十四歲人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=KOR&metric=SP.POP.0014.TO.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html
+RG01 東亞｜幼年與高齡結構互換 2010-2024  折線圖 韓國｜65 歲以上人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG01&year=2010-2024&chart=line&country=KOR&metric=SP.POP.65UP.TO.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG01.html

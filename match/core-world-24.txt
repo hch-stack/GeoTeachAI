@@ -1,0 +1,202 @@
+世界指標｜核對範圍、期間與單位。原表列有來源。
+WB-SH.STA.HYGN.ZS / 人口與健康｜People with basic handwashing facilities including soap and water (% of population) / 2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.HYGN.ZS.html
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.HYGN.ZS&plot=2024
+WB-SH.STA.MALN.FE.ZS / 人口與健康｜Prevalence of underweight, weight for age, female (% of children under 5) / 2000、2005、2010、2018、2019 / 2000 2005 2010 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.MALN.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.FE.ZS&plot=2010
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.FE.ZS&plot=2019
+WB-SH.STA.MALN.MA.ZS / 人口與健康｜Prevalence of underweight, weight for age, male (% of children under 5) / 2000、2005、2010、2018、2019 / 2000 2005 2010 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.MALN.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.MA.ZS&plot=2010
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.MA.ZS&plot=2019
+WB-SH.STA.MALN.ZS / 人口與健康｜Prevalence of underweight, weight for age (% of children under 5) / 1995、2000、2005、2010、2015、2018、2019、2021 / 1995 2000 2005 2010 2015 2018 2019 2021 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.MALN.ZS.html
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2019
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.MALN.ZS&plot=2021
+WB-SH.STA.MMRT / 人口與健康｜Maternal mortality ratio (modeled estimate, per 100,000 live births) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.MMRT.html
+WB-SH.STA.MMRT.NE / 人口與健康｜Maternal mortality ratio (national estimate, per 100,000 live births) / 2000、2005、2010、2015、2018、2019、2020、2021、2022 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.MMRT.NE.html
+WB-SH.STA.ODFC.RU.ZS / 人口與健康｜People practicing open defecation, rural (% of rural population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.ODFC.RU.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.RU.ZS&plot=2024
+WB-SH.STA.ODFC.UR.ZS / 人口與健康｜People practicing open defecation, urban (% of urban population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.ODFC.UR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.UR.ZS&plot=2024
+WB-SH.STA.ODFC.ZS / 人口與健康｜People practicing open defecation (% of population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.ODFC.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.ODFC.ZS&plot=2024
+WB-SH.STA.ORCF.ZS / 人口與健康｜Diarrhea treatment (% of children under 5 receiving oral rehydration and continued feeding) / 2000、2010 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.ORCF.ZS.html
+WB-SH.STA.ORTH / 人口與健康｜Diarrhea treatment (% of children under 5 who received ORS packet) / 2000、2010 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.ORTH.html
+WB-SH.STA.OWGH.FE.ZS / 人口與健康｜Prevalence of overweight, weight for height, female (% of children under 5) / 2000、2005、2010、2018、2019 / 2000 2005 2010 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.OWGH.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.FE.ZS&plot=2010
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.FE.ZS&plot=2019
+WB-SH.STA.OWGH.MA.ZS / 人口與健康｜Prevalence of overweight, weight for height, male (% of children under 5) / 2000、2005、2010、2018、2019 / 2000 2005 2010 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.OWGH.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.MA.ZS&plot=2010
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.MA.ZS&plot=2019
+WB-SH.STA.OWGH.ZS / 人口與健康｜Prevalence of overweight, weight for height (% of children under 5) / 2000、2005、2010、2015、2018、2019、2021 / 2000 2005 2010 2015 2018 2019 2021 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.OWGH.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2019
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.OWGH.ZS&plot=2021
+WB-SH.STA.POIS.P5 / 人口與健康｜Mortality rate attributed to unintentional poisoning (per 100,000 population) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.POIS.P5.html
+WB-SH.STA.POIS.P5.FE / 人口與健康｜Mortality rate attributed to unintentional poisoning, female (per 100,000 female population) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.POIS.P5.FE.html
+WB-SH.STA.POIS.P5.MA / 人口與健康｜Mortality rate attributed to unintentional poisoning, male (per 100,000 male population) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.POIS.P5.MA.html
+WB-SH.STA.SMSS.RU.ZS / 人口與健康｜People using safely managed sanitation services, rural (% of rural population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SMSS.RU.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.RU.ZS&plot=2024
+WB-SH.STA.SMSS.UR.ZS / 人口與健康｜People using safely managed sanitation services, urban (% of urban population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SMSS.UR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.UR.ZS&plot=2024
+WB-SH.STA.SMSS.ZS / 人口與健康｜People using safely managed sanitation services (% of population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SMSS.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.SMSS.ZS&plot=2024
+WB-SH.STA.STNT.FE.ZS / 人口與健康｜Prevalence of stunting, height for age, female (% of children under 5) / 2000、2005、2010、2018、2019 / 2000 2005 2010 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.STNT.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.FE.ZS&plot=2010
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.FE.ZS&plot=2019
+WB-SH.STA.STNT.MA.ZS / 人口與健康｜Prevalence of stunting, height for age, male (% of children under 5) / 2000、2005、2010、2018、2019 / 2000 2005 2010 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.STNT.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.MA.ZS&plot=2010
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.MA.ZS&plot=2019
+WB-SH.STA.STNT.ZS / 人口與健康｜Prevalence of stunting, height for age (% of children under 5) / 2000、2005、2010、2015、2018、2019、2021、2022 / 2000 2005 2010 2015 2018 2019 2021 2022 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.STNT.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2019
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.STNT.ZS&plot=2022
+WB-SH.STA.SUIC.FE.P5 / 人口與健康｜Suicide mortality rate, female (per 100,000 female population) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SUIC.FE.P5.html
+WB-SH.STA.SUIC.MA.P5 / 人口與健康｜Suicide mortality rate, male (per 100,000 male population) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SUIC.MA.P5.html
+WB-SH.STA.SUIC.P5 / 人口與健康｜Suicide mortality rate (per 100,000 population) / 2000、2005、2010、2015、2018、2019、2020、2021 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.SUIC.P5.html
+WB-SH.STA.TRAF.P5 / 人口與健康｜Mortality caused by road traffic injury (per 100,000 population) / 2000、2005、2010、2015、2018、2019 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.TRAF.P5.html
+WB-SH.STA.WAST.FE.ZS / 人口與健康｜Prevalence of wasting, weight for height, female (% of children under 5) / 2000、2005、2010、2015、2018、2019 / 2000 2005 2010 2015 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.WAST.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.FE.ZS&plot=2019
+WB-SH.STA.WAST.MA.ZS / 人口與健康｜Prevalence of wasting, weight for height, male (% of children under 5) / 2000、2005、2010、2015、2018、2019 / 2000 2005 2010 2015 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.WAST.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.MA.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.MA.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.MA.ZS&plot=2019
+WB-SH.STA.WAST.ZS / 人口與健康｜Prevalence of wasting, weight for height (% of children under 5) / 2000、2005、2010、2015、2018、2019、2021、2022 / 2000 2005 2010 2015 2018 2019 2021 2022 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.STA.WAST.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2019
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.STA.WAST.ZS&plot=2022
+WB-SH.SVR.WAST.FE.ZS / 人口與健康｜Prevalence of severe wasting, weight for height, female (% of children under 5) / 2000、2005、2010、2015、2018、2019 / 2000 2005 2010 2015 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.SVR.WAST.FE.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.FE.ZS&plot=2019
+WB-SH.SVR.WAST.MA.ZS / 人口與健康｜Prevalence of severe wasting, weight for height, male (% of children under 5) / 2000、2005、2010、2015、2018、2019 / 2000 2005 2010 2015 2018 2019 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.SVR.WAST.MA.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.MA.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.MA.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.MA.ZS&plot=2019
+WB-SH.SVR.WAST.ZS / 人口與健康｜Prevalence of severe wasting, weight for height (% of children under 5) / 2000、2005、2010、2015、2018、2019、2021 / 2000 2005 2010 2015 2018 2019 2021 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.SVR.WAST.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2019
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.SVR.WAST.ZS&plot=2021

@@ -1,0 +1,159 @@
+GeoTeachAI 地區、年份、指標及製圖網址。依主題和卡號字典順序讀分頁，同一卡號可能跨頁。每筆只使用列出的設定。
+先核對範圍、期間與單位，原始來源請見原表。缺資料時不得以相近地區或年份代替。
+氣候與大氣｜地圖與圖表 1 A3701–CL42 https://hch-stack.github.io/GeoTeachAI/match/chart-climate-1.txt
+氣候與大氣｜地圖與圖表 2 CL42–G-GE5106 https://hch-stack.github.io/GeoTeachAI/match/chart-climate-2.txt
+臺灣地方｜地圖與圖表 1 C06–C08 https://hch-stack.github.io/GeoTeachAI/match/chart-taiwan-1.txt
+臺灣地方｜地圖與圖表 2 C08–C08 https://hch-stack.github.io/GeoTeachAI/match/chart-taiwan-2.txt
+臺灣地方｜地圖與圖表 3 C08–C42 https://hch-stack.github.io/GeoTeachAI/match/chart-taiwan-3.txt
+臺灣地方｜地圖與圖表 4 C42–FARM305C https://hch-stack.github.io/GeoTeachAI/match/chart-taiwan-4.txt
+臺灣地方｜地圖與圖表 5 FARM305C–FARMRICEC https://hch-stack.github.io/GeoTeachAI/match/chart-taiwan-5.txt
+臺灣地方｜地圖與圖表 6 FARMRICEC–T3903 https://hch-stack.github.io/GeoTeachAI/match/chart-taiwan-6.txt
+地形、地質與災害｜地圖與圖表 1 C109–ZE40 https://hch-stack.github.io/GeoTeachAI/match/chart-land-1.txt
+海洋與水文｜地圖與圖表 1 C107–RG91 https://hch-stack.github.io/GeoTeachAI/match/chart-water-1.txt
+生物與環境｜地圖與圖表 1 C76–RG96 https://hch-stack.github.io/GeoTeachAI/match/chart-ecology-1.txt
+人口與聚落｜地圖與圖表 1 C02–C30 https://hch-stack.github.io/GeoTeachAI/match/chart-people-1.txt
+人口與聚落｜地圖與圖表 2 C30–RG01 https://hch-stack.github.io/GeoTeachAI/match/chart-people-2.txt
+人口與聚落｜地圖與圖表 3 RG01–RG44 https://hch-stack.github.io/GeoTeachAI/match/chart-people-3.txt
+人口與聚落｜地圖與圖表 4 RG44–RG77 https://hch-stack.github.io/GeoTeachAI/match/chart-people-4.txt
+人口與聚落｜地圖與圖表 5 RG77–T3905 https://hch-stack.github.io/GeoTeachAI/match/chart-people-5.txt
+農業與能源｜地圖與圖表 1 C15–RG104 https://hch-stack.github.io/GeoTeachAI/match/chart-livelihood-1.txt
+農業與能源｜地圖與圖表 2 RG14–RG54 https://hch-stack.github.io/GeoTeachAI/match/chart-livelihood-2.txt
+農業與能源｜地圖與圖表 3 RG54–RG86 https://hch-stack.github.io/GeoTeachAI/match/chart-livelihood-3.txt
+農業與能源｜地圖與圖表 4 RG87–RG97 https://hch-stack.github.io/GeoTeachAI/match/chart-livelihood-4.txt
+產業與經貿｜地圖與圖表 1 C05–C72 https://hch-stack.github.io/GeoTeachAI/match/chart-economy-1.txt
+產業與經貿｜地圖與圖表 2 C72–D113 https://hch-stack.github.io/GeoTeachAI/match/chart-economy-2.txt
+產業與經貿｜地圖與圖表 3 D113–RG26 https://hch-stack.github.io/GeoTeachAI/match/chart-economy-3.txt
+產業與經貿｜地圖與圖表 4 RG26–RG72 https://hch-stack.github.io/GeoTeachAI/match/chart-economy-4.txt
+產業與經貿｜地圖與圖表 5 RG72–RG93 https://hch-stack.github.io/GeoTeachAI/match/chart-economy-5.txt
+文化、歷史與社會｜地圖與圖表 1 D104–D112 https://hch-stack.github.io/GeoTeachAI/match/chart-culture-1.txt
+其他地理主題｜地圖與圖表 1 C106–RG47 https://hch-stack.github.io/GeoTeachAI/match/chart-other-1.txt
+其他地理主題｜地圖與圖表 2 RG47–RG95 https://hch-stack.github.io/GeoTeachAI/match/chart-other-2.txt
+地圖與空間資料｜地圖與圖表 1 N10–PH42 https://hch-stack.github.io/GeoTeachAI/match/chart-maps-1.txt
+自然地理剖面 1 NAT001–NAT102 https://hch-stack.github.io/GeoTeachAI/match/core-nature-1.txt
+自然地理剖面 2 NAT103–NAT158 https://hch-stack.github.io/GeoTeachAI/match/core-nature-2.txt
+世界測站氣溫 1 TN-AEM00041194–TN-ASN00022823 https://hch-stack.github.io/GeoTeachAI/match/core-climate-1.txt
+世界測站氣溫 2 TN-ASN00023034–TN-BA000041150 https://hch-stack.github.io/GeoTeachAI/match/core-climate-2.txt
+世界測站氣溫 3 TN-BDM00078016–TN-CAN04012400 https://hch-stack.github.io/GeoTeachAI/match/core-climate-3.txt
+世界測站氣溫 4 TN-CAN04013660–TN-CHM00052818 https://hch-stack.github.io/GeoTeachAI/match/core-climate-4.txt
+世界測站氣溫 5 TN-CHM00052836–TN-CHM00058321 https://hch-stack.github.io/GeoTeachAI/match/core-climate-5.txt
+世界測站氣溫 6 TN-CHM00058362–TN-FIE00146258 https://hch-stack.github.io/GeoTeachAI/match/core-climate-6.txt
+世界測站氣溫 7 TN-FIE00146343–TN-GMM00010348 https://hch-stack.github.io/GeoTeachAI/match/core-climate-7.txt
+世界測站氣溫 8 TN-GMM00010368–TN-ITM00016280 https://hch-stack.github.io/GeoTeachAI/match/core-climate-8.txt
+世界測站氣溫 9 TN-ITM00016310–TN-KZ000034691 https://hch-stack.github.io/GeoTeachAI/match/core-climate-9.txt
+世界測站氣溫 10 TN-KZ000035067–TN-MXM00076692 https://hch-stack.github.io/GeoTeachAI/match/core-climate-10.txt
+世界測站氣溫 11 TN-MXM00076750–TN-ROE00100829 https://hch-stack.github.io/GeoTeachAI/match/core-climate-11.txt
+世界測站氣溫 12 TN-ROE00100900–TN-RSM00023711 https://hch-stack.github.io/GeoTeachAI/match/core-climate-12.txt
+世界測站氣溫 13 TN-RSM00023734–TN-RSM00027823 https://hch-stack.github.io/GeoTeachAI/match/core-climate-13.txt
+世界測站氣溫 14 TN-RSM00027857–TN-RSM00030635 https://hch-stack.github.io/GeoTeachAI/match/core-climate-14.txt
+世界測站氣溫 15 TN-RSM00030650–TN-RSM00034740 https://hch-stack.github.io/GeoTeachAI/match/core-climate-15.txt
+世界測站氣溫 16 TN-RSM00034759–TN-SPE00120458 https://hch-stack.github.io/GeoTeachAI/match/core-climate-16.txt
+世界測站氣溫 17 TN-SPE00120503–TN-TUM00017112 https://hch-stack.github.io/GeoTeachAI/match/core-climate-17.txt
+世界測站氣溫 18 TN-TUM00017116–TN-USC00042239 https://hch-stack.github.io/GeoTeachAI/match/core-climate-18.txt
+世界測站氣溫 19 TN-USC00042319–TN-USC00202094 https://hch-stack.github.io/GeoTeachAI/match/core-climate-19.txt
+世界測站氣溫 20 TN-USC00202423–TN-USC00317618 https://hch-stack.github.io/GeoTeachAI/match/core-climate-20.txt
+世界測站氣溫 21 TN-USC00319675–TN-USC00426708 https://hch-stack.github.io/GeoTeachAI/match/core-climate-21.txt
+世界測站氣溫 22 TN-USC00428119–TN-USR0000NTEX https://hch-stack.github.io/GeoTeachAI/match/core-climate-22.txt
+世界測站氣溫 23 TN-USR0000OALL–TN-USW00003945 https://hch-stack.github.io/GeoTeachAI/match/core-climate-23.txt
+世界測站氣溫 24 TN-USW00003952–TN-USW00023064 https://hch-stack.github.io/GeoTeachAI/match/core-climate-24.txt
+世界測站氣溫 25 TN-USW00023081–TN-UY000001915 https://hch-stack.github.io/GeoTeachAI/match/core-climate-25.txt
+世界測站氣溫 26 TN-UY000086330–TN-WF000917530 https://hch-stack.github.io/GeoTeachAI/match/core-climate-26.txt
+臺灣鄉鎮 1 TWMI201801–TWMI202202 https://hch-stack.github.io/GeoTeachAI/match/core-taiwan-1.txt
+臺灣鄉鎮 2 TWMI202203–TWPD2018 https://hch-stack.github.io/GeoTeachAI/match/core-taiwan-2.txt
+臺灣鄉鎮 3 TWPD2019–TWVS202109 https://hch-stack.github.io/GeoTeachAI/match/core-taiwan-3.txt
+臺灣鄉鎮 4 TWVS202110–TWVS202510 https://hch-stack.github.io/GeoTeachAI/match/core-taiwan-4.txt
+臺灣鄉鎮 5 TWVS202511–TWVS202512 https://hch-stack.github.io/GeoTeachAI/match/core-taiwan-5.txt
+各國與地區（各指標可用年份依原表） 1 REGABW–REGBFA https://hch-stack.github.io/GeoTeachAI/match/core-profiles-1.txt
+各國與地區（各指標可用年份依原表） 2 REGBGD–REGCHE https://hch-stack.github.io/GeoTeachAI/match/core-profiles-2.txt
+各國與地區（各指標可用年份依原表） 3 REGCHI–REGDEU https://hch-stack.github.io/GeoTeachAI/match/core-profiles-3.txt
+各國與地區（各指標可用年份依原表） 4 REGDJI–REGGAB https://hch-stack.github.io/GeoTeachAI/match/core-profiles-4.txt
+各國與地區（各指標可用年份依原表） 5 REGGBR–REGHRV https://hch-stack.github.io/GeoTeachAI/match/core-profiles-5.txt
+各國與地區（各指標可用年份依原表） 6 REGHTI–REGKGZ https://hch-stack.github.io/GeoTeachAI/match/core-profiles-6.txt
+各國與地區（各指標可用年份依原表） 7 REGKHM–REGMAC https://hch-stack.github.io/GeoTeachAI/match/core-profiles-7.txt
+各國與地區（各指標可用年份依原表） 8 REGMAF–REGMRT https://hch-stack.github.io/GeoTeachAI/match/core-profiles-8.txt
+各國與地區（各指標可用年份依原表） 9 REGMUS–REGPER https://hch-stack.github.io/GeoTeachAI/match/core-profiles-9.txt
+各國與地區（各指標可用年份依原表） 10 REGPHL–REGSEN https://hch-stack.github.io/GeoTeachAI/match/core-profiles-10.txt
+各國與地區（各指標可用年份依原表） 11 REGSGP–REGSYR https://hch-stack.github.io/GeoTeachAI/match/core-profiles-11.txt
+各國與地區（各指標可用年份依原表） 12 REGTCA–REGUSA https://hch-stack.github.io/GeoTeachAI/match/core-profiles-12.txt
+各國與地區（各指標可用年份依原表） 13 REGUZB–REGZWE https://hch-stack.github.io/GeoTeachAI/match/core-profiles-13.txt
+世界指標 1 WB-AG.CON.FERT.PT.ZS–WB-BM.KLT.DINV.CD.WD https://hch-stack.github.io/GeoTeachAI/match/core-world-1.txt
+世界指標 2 WB-BM.KLT.DINV.WD.GD.ZS–WB-DC.DAC.DNKL.CD https://hch-stack.github.io/GeoTeachAI/match/core-world-2.txt
+世界指標 3 WB-DC.DAC.ESPL.CD–WB-DT.NFL.UNCF.CD https://hch-stack.github.io/GeoTeachAI/match/core-world-3.txt
+世界指標 4 WB-DT.NFL.UNCR.CD–WB-EG.ELC.ACCS.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-4.txt
+世界指標 5 WB-EG.ELC.COAL.ZS–WB-EN.ATM.PM25.MC.M3 https://hch-stack.github.io/GeoTeachAI/match/core-world-5.txt
+世界指標 6 WB-EN.ATM.PM25.MC.T1.ZS–WB-EN.URB.LCTY https://hch-stack.github.io/GeoTeachAI/match/core-world-6.txt
+世界指標 7 WB-EN.URB.LCTY.UR.ZS–WB-FI.RES.TOTL.MO https://hch-stack.github.io/GeoTeachAI/match/core-world-7.txt
+世界指標 8 WB-FM.AST.CGOV.ZG.M3–WB-GC.LBL.TOTL.CN https://hch-stack.github.io/GeoTeachAI/match/core-world-8.txt
+世界指標 9 WB-GC.LBL.TOTL.GD.ZS–WB-GC.XPN.COMP.CN https://hch-stack.github.io/GeoTeachAI/match/core-world-9.txt
+世界指標 10 WB-GC.XPN.COMP.ZS–WB-IC.GOV.DURS.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-10.txt
+世界指標 11 WB-IC.TAX.GIFT.ZS–WB-NE.CON.PRVT.PP.KD https://hch-stack.github.io/GeoTeachAI/match/core-world-11.txt
+世界指標 12 WB-NE.CON.PRVT.ZS–WB-NE.GDI.TOTL.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-12.txt
+世界指標 13 WB-NE.IMP.GNFS.CD–WB-NV.MNF.TECH.ZS.UN https://hch-stack.github.io/GeoTeachAI/match/core-world-13.txt
+世界指標 14 WB-NV.MNF.TXTL.ZS.UN–WB-NY.GDP.PETR.RT.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-14.txt
+世界指標 15 WB-NY.GDP.TOTL.RT.ZS–WB-SE.PRE.ENRR https://hch-stack.github.io/GeoTeachAI/match/core-world-15.txt
+世界指標 16 WB-SE.PRE.ENRR.FE–WB-SE.PRM.GINT.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-16.txt
+世界指標 17 WB-SE.PRM.GINT.ZS–WB-SE.PRM.TCAQ.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-17.txt
+世界指標 18 WB-SE.PRM.TCAQ.ZS–WB-SE.SEC.CUAT.PO.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-18.txt
+世界指標 19 WB-SE.SEC.CUAT.PO.ZS–WB-SE.SEC.TCAQ.LO.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-19.txt
+世界指標 20 WB-SE.SEC.TCAQ.LO.ZS–WB-SE.TER.CUAT.MS.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-20.txt
+世界指標 21 WB-SE.TER.CUAT.ST.FE.ZS–WB-SG.GEN.PARL.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-21.txt
+世界指標 22 WB-SH.ALC.PCAP.FE.LI–WB-SH.HIV.1524.FE.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-22.txt
+世界指標 23 WB-SH.HIV.1524.MA.ZS–WB-SH.STA.HYGN.UR.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-23.txt
+世界指標 24 WB-SH.STA.HYGN.ZS–WB-SH.SVR.WAST.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-24.txt
+世界指標 25 WB-SH.TBS.CURE.ZS–WB-SI.DST.03RD.20 https://hch-stack.github.io/GeoTeachAI/match/core-world-25.txt
+世界指標 26 WB-SI.DST.04TH.20–WB-SL.AGR.EMPL.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-26.txt
+世界指標 27 WB-SL.EMP.1524.SP.FE.NE.ZS–WB-SL.EMP.TOTL.SP.FE.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-27.txt
+世界指標 28 WB-SL.EMP.TOTL.SP.MA.NE.ZS–WB-SL.IND.EMPL.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-28.txt
+世界指標 29 WB-SL.IND.EMPL.ZS–WB-SL.TLF.ADVN.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-29.txt
+世界指標 30 WB-SL.TLF.ADVN.ZS–WB-SL.TLF.PART.FE.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-30.txt
+世界指標 31 WB-SL.TLF.PART.MA.ZS–WB-SL.UEM.INTM.FE.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-31.txt
+世界指標 32 WB-SL.UEM.INTM.MA.ZS–WB-SM.POP.TOTL.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-32.txt
+世界指標 33 WB-SN.ITK.DEFC.ZS–WB-SP.POP.0509.FE.5Y https://hch-stack.github.io/GeoTeachAI/match/core-world-33.txt
+世界指標 34 WB-SP.POP.0509.MA.5Y–WB-SP.POP.3034.MA.5Y https://hch-stack.github.io/GeoTeachAI/match/core-world-34.txt
+世界指標 35 WB-SP.POP.3539.FE.5Y–WB-SP.POP.65UP.FE.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-35.txt
+世界指標 36 WB-SP.POP.65UP.MA.IN–WB-SP.POP.TOTL.MA.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-36.txt
+世界指標 37 WB-SP.REG.BRTH.FE.ZS–WB-TM.TAX.MRCH.BR.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-37.txt
+世界指標 38 WB-TM.TAX.MRCH.SM.AR.ZS–WB-TM.VAL.MMTL.ZS.UN https://hch-stack.github.io/GeoTeachAI/match/core-world-38.txt
+世界指標 39 WB-TM.VAL.MRCH.AL.ZS–WB-TX.UVI.MRCH.XD.WD https://hch-stack.github.io/GeoTeachAI/match/core-world-39.txt
+世界指標 40 WB-TX.VAL.AGRI.ZS.UN–WB-TX.VAL.MRCH.R6.ZS https://hch-stack.github.io/GeoTeachAI/match/core-world-40.txt
+世界指標 41 WB-TX.VAL.MRCH.RS.ZS–WB-per_si_allsi.cov_q4_tot https://hch-stack.github.io/GeoTeachAI/match/core-world-41.txt
+世界指標 42 WB-per_si_allsi.cov_q5_tot–WB-per_si_allsi.cov_q5_tot https://hch-stack.github.io/GeoTeachAI/match/core-world-42.txt
+歷史測站氣溫 1961–1990 1 TB-AG000060590–TB-ASN00095003 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-1.txt
+歷史測站氣溫 1961–1990 2 TB-AU000005010–TB-CAN06085700 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-2.txt
+歷史測站氣溫 1961–1990 3 TB-CAN06105976–TB-CHM00053646 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-3.txt
+歷史測站氣溫 1961–1990 4 TB-CHM00053673–TB-CHM00057461 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-4.txt
+歷史測站氣溫 1961–1990 5 TB-CHM00057494–TB-FIE00142116 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-5.txt
+歷史測站氣溫 1961–1990 6 TB-FIE00142511–TB-GM000010147 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-6.txt
+歷史測站氣溫 1961–1990 7 TB-GM000010393–TB-IR000040848 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-7.txt
+歷史測站氣溫 1961–1990 8 TB-IR000407540–TB-JA000047800 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-8.txt
+歷史測站氣溫 1961–1990 9 TB-JA000047805–TB-MG000044239 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-9.txt
+歷史測站氣溫 1961–1990 10 TB-MG000044259–TB-NZM00093780 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-10.txt
+歷史測站氣溫 1961–1990 11 TB-PL000012120–TB-RSM00022583 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-11.txt
+歷史測站氣溫 1961–1990 12 TB-RSM00022602–TB-RSM00025400 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-12.txt
+歷史測站氣溫 1961–1990 13 TB-RSM00025428–TB-RSM00028823 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-13.txt
+歷史測站氣溫 1961–1990 14 TB-RSM00028825–TB-RSM00030935 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-14.txt
+歷史測站氣溫 1961–1990 15 TB-RSM00030949–TB-RSM00034861 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-15.txt
+歷史測站氣溫 1961–1990 16 TB-RSM00034866–TB-SWE00138618 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-16.txt
+歷史測站氣溫 1961–1990 17 TB-SWE00138756–TB-UK000047811 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-17.txt
+歷史測站氣溫 1961–1990 18 TB-UK000070765–TB-USC00137702 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-18.txt
+歷史測站氣溫 1961–1990 19 TB-USC00141699–TB-USC00328913 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-19.txt
+歷史測站氣溫 1961–1990 20 TB-USC00331458–TB-USW00003860 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-20.txt
+歷史測站氣溫 1961–1990 21 TB-USW00003872–TB-USW00022536 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-21.txt
+歷史測站氣溫 1961–1990 22 TB-USW00023023–TB-USW00094014 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-22.txt
+歷史測站氣溫 1961–1990 23 TB-USW00094143–TB-UZM00038927 https://hch-stack.github.io/GeoTeachAI/match/core-baseline-23.txt
+世界區域統計（各指標可用年份依原表） 1 ZONE-AFE–ZONE-WLD https://hch-stack.github.io/GeoTeachAI/match/core-regions-1.txt
+臺灣鄉鎮全年統計 1 TWA2018–TWA2025 https://hch-stack.github.io/GeoTeachAI/match/core-annual-1.txt
+臺灣鄉鎮年齡結構 1 AGE2018–AGE2025 https://hch-stack.github.io/GeoTeachAI/match/core-ages-1.txt
+世界降水與氣溫 1 WX-ASN00009021–WX-USW00094846 https://hch-stack.github.io/GeoTeachAI/match/core-weather-1.txt
+亞洲降水與氣溫增補 1 WX-RSM00024606–WX-RSM00031733 https://hch-stack.github.io/GeoTeachAI/match/core-weatherplus-1.txt
+河川、地質、農業與文化算例 1 CASE-FAITH–CASE-RIVER https://hch-stack.github.io/GeoTeachAI/match/core-cases-1.txt
+臺灣地方｜僅供查來源 1 AG200–ZS01 https://hch-stack.github.io/GeoTeachAI/match/source-taiwan-1.txt
+氣候與大氣｜僅供查來源 1 C60–ZM68 https://hch-stack.github.io/GeoTeachAI/match/source-climate-1.txt
+地形、地質與災害｜僅供查來源 1 CU24–ZS68 https://hch-stack.github.io/GeoTeachAI/match/source-land-1.txt
+海洋與水文｜僅供查來源 1 CU21–ZO20 https://hch-stack.github.io/GeoTeachAI/match/source-water-1.txt
+生物與環境｜僅供查來源 1 B37001–ZW01 https://hch-stack.github.io/GeoTeachAI/match/source-ecology-1.txt
+人口與聚落｜僅供查來源 1 C3802–ZW08 https://hch-stack.github.io/GeoTeachAI/match/source-people-1.txt
+農業與能源｜僅供查來源 1 C24–ZW06 https://hch-stack.github.io/GeoTeachAI/match/source-livelihood-1.txt
+產業與經貿｜僅供查來源 1 CU03–W3711 https://hch-stack.github.io/GeoTeachAI/match/source-economy-1.txt
+文化、歷史與社會｜僅供查來源 1 CU04–W3703 https://hch-stack.github.io/GeoTeachAI/match/source-culture-1.txt
+地圖與空間資料｜僅供查來源 1 CU23–V3901 https://hch-stack.github.io/GeoTeachAI/match/source-maps-1.txt
+其他地理主題｜僅供查來源 1 C07–W3709 https://hch-stack.github.io/GeoTeachAI/match/source-other-1.txt

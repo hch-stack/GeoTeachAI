@@ -150,3 +150,7 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
  #topics .grid{grid-template-columns:1fr}
  .intro h1{font-size:26px}
 }
+#match{scroll-margin-top:88px;overflow-wrap:anywhere}
+#match pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;color:#204936;padding:12px;font:15px/1.8 system-ui,sans-serif}
+#match a{text-decoration:underline;text-underline-offset:3px}
+#match summary{cursor:pointer;padding-block:8px}

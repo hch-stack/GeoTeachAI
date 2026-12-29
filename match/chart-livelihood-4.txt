@@ -1,0 +1,43 @@
+農業與能源｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+RG87 中亞｜製造與農業 2011-2024  折線圖 吉爾吉斯｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=line&country=KGZ&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  折線圖 吉爾吉斯｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=line&country=KGZ&metric=NV.AGR.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  散布圖 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=scatter&country=KGZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  折線圖 塔吉克｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=line&country=TJK&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  折線圖 塔吉克｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=line&country=TJK&metric=NV.AGR.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  散布圖 塔吉克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=scatter&country=TJK 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  折線圖 烏茲別克｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=line&country=UZB&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  折線圖 烏茲別克｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=line&country=UZB&metric=NV.AGR.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG87 中亞｜製造與農業 2011-2024  散布圖 烏茲別克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG87&year=2011-2024&chart=scatter&country=UZB 原表 https://hch-stack.github.io/GeoTeachAI/data/RG87.html
+RG88 中亞｜再生能源與電力 2010-2021  折線圖 哈薩克｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KAZ&metric=EG.FEC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  折線圖 哈薩克｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KAZ&metric=EG.ELC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  散布圖 哈薩克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=KAZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  折線圖 吉爾吉斯｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KGZ&metric=EG.FEC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  折線圖 吉爾吉斯｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=KGZ&metric=EG.ELC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  散布圖 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=KGZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  折線圖 塔吉克｜再生能源占最終能源消費（%） https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=TJK&metric=EG.FEC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  折線圖 塔吉克｜再生能源發電占總發電（%） https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=line&country=TJK&metric=EG.ELC.RNEW.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG88 中亞｜再生能源與電力 2010-2021  散布圖 塔吉克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG88&year=2010-2021&chart=scatter&country=TJK 原表 https://hch-stack.github.io/GeoTeachAI/data/RG88.html
+RG89 裏海東側｜石油租與產業 2010-2019  折線圖 哈薩克｜石油租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=KAZ&metric=NY.GDP.PETR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG89.html
+RG89 裏海東側｜石油租與產業 2010-2019  折線圖 哈薩克｜工業含營造業增加值占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=KAZ&metric=NV.IND.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG89.html
+RG89 裏海東側｜石油租與產業 2010-2019  散布圖 哈薩克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=scatter&country=KAZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG89.html
+RG89 裏海東側｜石油租與產業 2010-2019  折線圖 土庫曼｜石油租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=TKM&metric=NY.GDP.PETR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG89.html
+RG89 裏海東側｜石油租與產業 2010-2019  折線圖 土庫曼｜工業含營造業增加值占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=line&country=TKM&metric=NV.IND.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG89.html
+RG89 裏海東側｜石油租與產業 2010-2019  散布圖 土庫曼｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG89&year=2010-2019&chart=scatter&country=TKM 原表 https://hch-stack.github.io/GeoTeachAI/data/RG89.html
+RG92 中亞｜穀物單產與施肥 2010-2024  折線圖 哈薩克｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  折線圖 哈薩克｜肥料施用強度（公斤／公頃可耕地） https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KAZ&metric=AG.CON.FERT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  散布圖 哈薩克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=KAZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  折線圖 吉爾吉斯｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KGZ&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  折線圖 吉爾吉斯｜肥料施用強度（公斤／公頃可耕地） https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=KGZ&metric=AG.CON.FERT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  散布圖 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=KGZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  折線圖 烏茲別克｜穀物單位面積產量（公斤／公頃） https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=UZB&metric=AG.YLD.CREL.KG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  折線圖 烏茲別克｜肥料施用強度（公斤／公頃可耕地） https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=line&country=UZB&metric=AG.CON.FERT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG92 中亞｜穀物單產與施肥 2010-2024  散布圖 烏茲別克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG92&year=2010-2024&chart=scatter&country=UZB 原表 https://hch-stack.github.io/GeoTeachAI/data/RG92.html
+RG97 大洋洲｜農業與服務 2010-2024  折線圖 斐濟｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=FJI&metric=NV.AGR.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  折線圖 斐濟｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=FJI&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  散布圖 斐濟｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=FJI 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  折線圖 巴布亞紐幾內亞｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=PNG&metric=NV.AGR.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  折線圖 巴布亞紐幾內亞｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=PNG&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  散布圖 巴布亞紐幾內亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=PNG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  折線圖 薩摩亞｜農林漁業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=WSM&metric=NV.AGR.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  折線圖 薩摩亞｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=line&country=WSM&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html
+RG97 大洋洲｜農業與服務 2010-2024  散布圖 薩摩亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG97&year=2010-2024&chart=scatter&country=WSM 原表 https://hch-stack.github.io/GeoTeachAI/data/RG97.html

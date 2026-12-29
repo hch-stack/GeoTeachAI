@@ -1,0 +1,203 @@
+世界指標｜核對範圍、期間與單位。原表列有來源。
+WB-AG.CON.FERT.PT.ZS / 環境與資源｜Fertilizer consumption (% of fertilizer production) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.CON.FERT.PT.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.CON.FERT.PT.ZS&plot=2024
+WB-AG.CON.FERT.ZS / 環境與資源｜Fertilizer consumption (kilograms per hectare of arable land) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.CON.FERT.ZS.html
+WB-AG.LND.AGRI.K2 / 環境與資源｜Agricultural land (sq. km) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.AGRI.K2.html
+WB-AG.LND.AGRI.ZS / 環境與資源｜Agricultural land (% of land area) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.AGRI.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.AGRI.ZS&plot=2024
+WB-AG.LND.ARBL.HA / 環境與資源｜Arable land (hectares) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.ARBL.HA.html
+WB-AG.LND.ARBL.HA.PC / 環境與資源｜Arable land (hectares per person) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.ARBL.HA.PC.html
+WB-AG.LND.ARBL.ZS / 環境與資源｜Arable land (% of land area) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.ARBL.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2024
+WB-AG.LND.CREL.HA / 環境與資源｜Land under cereal production (hectares) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.CREL.HA.html
+WB-AG.LND.CROP.ZS / 環境與資源｜Permanent cropland (% of land area) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.CROP.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.CROP.ZS&plot=2024
+WB-AG.LND.EL5M.RU.K2 / 環境與資源｜Rural land area where elevation is below 5 meters (sq. km) / 1990、2000、2015 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.EL5M.RU.K2.html
+WB-AG.LND.EL5M.RU.ZS / 環境與資源｜Rural land area where elevation is below 5 meters (% of total land area) / 1990、2000、2015 / 1990 2000 2015 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.EL5M.RU.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.RU.ZS&plot=1990
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.RU.ZS&plot=2000
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.RU.ZS&plot=2015
+WB-AG.LND.EL5M.UR.K2 / 環境與資源｜Urban land area where elevation is below 5 meters (sq. km) / 1990、2000、2015 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.EL5M.UR.K2.html
+WB-AG.LND.EL5M.UR.ZS / 環境與資源｜Urban land area where elevation is below 5 meters (% of total land area) / 1990、2000、2015 / 1990 2000 2015 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.EL5M.UR.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.UR.ZS&plot=1990
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.UR.ZS&plot=2000
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.UR.ZS&plot=2015
+WB-AG.LND.EL5M.ZS / 環境與資源｜Land area where elevation is below 5 meters (% of total land area) / 1990、2000、2015 / 1990 2000 2015 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.EL5M.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.ZS&plot=1990
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.ZS&plot=2000
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.EL5M.ZS&plot=2015
+WB-AG.LND.FRST.K2 / 環境與資源｜Forest area (sq. km) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.FRST.K2.html
+WB-AG.LND.FRST.ZS / 環境與資源｜Forest area (% of land area) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.FRST.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2024
+WB-AG.LND.IRIG.AG.ZS / 環境與資源｜Agricultural irrigated land (% of total agricultural land) / 2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.IRIG.AG.ZS.html
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.IRIG.AG.ZS&plot=2024
+WB-AG.LND.PRCP.MM / 環境與資源｜Average precipitation in depth (mm per year) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.PRCP.MM.html
+WB-AG.LND.TOTL.K2 / 環境與資源｜Land area (sq. km) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.TOTL.K2.html
+WB-AG.LND.TOTL.RU.K2 / 環境與資源｜Rural land area (sq. km) / 1990、2000、2015 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.TOTL.RU.K2.html
+WB-AG.LND.TOTL.UR.K2 / 環境與資源｜Urban land area (sq. km) / 1990、2000、2015 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.TOTL.UR.K2.html
+WB-AG.PRD.CREL.MT / 環境與資源｜Cereal production (metric tons) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.PRD.CREL.MT.html
+WB-AG.PRD.CROP.XD / 環境與資源｜Crop production index (2014-2016 = 100) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.PRD.CROP.XD.html
+WB-AG.PRD.FOOD.XD / 環境與資源｜Food production index (2014-2016 = 100) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.PRD.FOOD.XD.html
+WB-AG.PRD.LVSK.XD / 環境與資源｜Livestock production index (2014-2016 = 100) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.PRD.LVSK.XD.html
+WB-AG.SRF.TOTL.K2 / 環境與資源｜Surface area (sq. km) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.SRF.TOTL.K2.html
+WB-AG.YLD.CREL.KG / 環境與資源｜Cereal yield (kg per hectare) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.YLD.CREL.KG.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.YLD.CREL.KG&plot=2024
+WB-BG.GSR.NFSV.GD.ZS / 經濟與債務｜Trade in services (% of GDP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BG.GSR.NFSV.GD.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BG.GSR.NFSV.GD.ZS&plot=2025
+WB-BM.GSR.CMCP.ZS / 經濟與債務｜Communications, computer, etc. (% of service imports, BoP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.CMCP.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.CMCP.ZS&plot=2025
+WB-BM.GSR.FCTY.CD / 經濟與債務｜Primary income payments (BoP, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.FCTY.CD.html
+WB-BM.GSR.INSF.ZS / 經濟與債務｜Insurance and financial services (% of service imports, BoP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.INSF.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.INSF.ZS&plot=2025
+WB-BM.GSR.ROYL.CD / 經濟與債務｜Charges for the use of intellectual property, payments (BoP, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.ROYL.CD.html
+WB-BM.GSR.TRAN.ZS / 經濟與債務｜Transport services (% of service imports, BoP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.TRAN.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRAN.ZS&plot=2025
+WB-BM.GSR.TRVL.ZS / 經濟與債務｜Travel services (% of service imports, BoP) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.TRVL.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-BM.GSR.TRVL.ZS&plot=2025
+WB-BM.KLT.DINV.CD.WD / 經濟與債務｜Foreign direct investment, net outflows (BoP, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.KLT.DINV.CD.WD.html

@@ -1,0 +1,93 @@
+其他地理主題｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+C106 成人識字率 2011 全球 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/?id=C106&year=2011&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011  長條圖 成人識字率（%） · 2011 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C106&year=2011&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011  長條圖 成人識字率（%） · 2011 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C106&year=2011&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 全球 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 亞洲 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 非洲 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 歐洲 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 北美洲 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 南美洲 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C106 成人識字率 2011 大洋洲 分層設色圖 成人識字率（%） · 2011 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C106-2011-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C106.html
+C43 六項蔬菜種植、收穫及產量 2025  長條圖 2025｜臺中市蔬菜生產 · 甘藍生產公斤 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E7%94%98%E8%97%8D 原表 https://hch-stack.github.io/GeoTeachAI/data/C43.html
+C43 六項蔬菜種植、收穫及產量 2025  長條圖 2025｜臺中市蔬菜生產 · 竹筍生產公斤 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E7%AB%B9%E7%AD%8D 原表 https://hch-stack.github.io/GeoTeachAI/data/C43.html
+C43 六項蔬菜種植、收穫及產量 2025  長條圖 2025｜臺中市蔬菜生產 · 芋生產公斤 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%8A%8B 原表 https://hch-stack.github.io/GeoTeachAI/data/C43.html
+C43 六項蔬菜種植、收穫及產量 2025  長條圖 2025｜臺中市蔬菜生產 · 蔥生產公斤 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%94%A5 原表 https://hch-stack.github.io/GeoTeachAI/data/C43.html
+C43 六項蔬菜種植、收穫及產量 2025  長條圖 2025｜臺中市蔬菜生產 · 西瓜生產公斤 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E8%A5%BF%E7%93%9C 原表 https://hch-stack.github.io/GeoTeachAI/data/C43.html
+C43 六項蔬菜種植、收穫及產量 2025  長條圖 2025｜臺中市蔬菜生產 · 馬鈴薯生產公斤 https://hch-stack.github.io/GeoTeachAI/?id=C43&year=2025&chart=bar&metric=%E7%94%9F%E7%94%A2%E5%85%AC%E6%96%A4&place=%E9%A6%AC%E9%88%B4%E8%96%AF 原表 https://hch-stack.github.io/GeoTeachAI/data/C43.html
+C77 稻作種植家數依面積級距 2020  長條圖 2020｜各縣市稻作經營規模 · 稻作家數 https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E7%A8%BB%E4%BD%9C%E5%AE%B6%E6%95%B8 原表 https://hch-stack.github.io/GeoTeachAI/data/C77.html
+C77 稻作種植家數依面積級距 2020  長條圖 2020｜各縣市稻作經營規模 · 未滿半公頃（家） https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E6%9C%AA%E6%BB%BF%E5%8D%8A%E5%85%AC%E9%A0%83 原表 https://hch-stack.github.io/GeoTeachAI/data/C77.html
+C77 稻作種植家數依面積級距 2020  長條圖 2020｜各縣市稻作經營規模 · 十公頃以上（家） https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E5%8D%81%E5%85%AC%E9%A0%83%E4%BB%A5%E4%B8%8A 原表 https://hch-stack.github.io/GeoTeachAI/data/C77.html
+C94 貨櫃港口運量 2015  長條圖 貨櫃港口運量（TEU） · 2015 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C94&year=2015&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C94.html
+C94 貨櫃港口運量 2015  長條圖 貨櫃港口運量（TEU） · 2015 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C94&year=2015&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C94.html
+C96 鐵路路線長度 2018  長條圖 鐵路路線長度（公里） · 2018 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C96&year=2018&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C96.html
+C96 鐵路路線長度 2018  長條圖 鐵路路線長度（公里） · 2018 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C96&year=2018&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C96.html
+D109 受威脅魚種 2022  長條圖 受威脅魚種（種） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D109&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D109.html
+D109 受威脅魚種 2022  長條圖 受威脅魚種（種） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D109&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D109.html
+D111 小學規定修業年數 2022 全球 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D111&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022  長條圖 小學規定修業年數（年） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D111&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022  長條圖 小學規定修業年數（年） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D111&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 全球 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 亞洲 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 非洲 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 歐洲 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 北美洲 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 南美洲 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D111 小學規定修業年數 2022 大洋洲 分層設色圖 小學規定修業年數（年） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D111-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D111.html
+D116 跨洲比較｜女性上網比例 2022  長條圖 跨洲比較｜女性上網比例 · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D116&year=2022&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/D116.html
+D117 男性上網比例 2022 全球 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D117&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022  長條圖 男性上網比例（男性人口百分比） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D117&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022  長條圖 男性上網比例（男性人口百分比） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D117&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022 全球 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D117-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022 亞洲 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D117-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022 非洲 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D117-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022 歐洲 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D117-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022 北美洲 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D117-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+D117 男性上網比例 2022 南美洲 分層設色圖 男性上網比例（男性人口百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D117-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D117.html
+RG102 大洋洲｜自然增減 2010-2024  折線圖 巴布亞紐幾內亞｜粗出生率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CBRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  折線圖 巴布亞紐幾內亞｜粗死亡率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=PNG&metric=SP.DYN.CDRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  散布圖 巴布亞紐幾內亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=PNG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  折線圖 索羅門群島｜粗出生率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=SLB&metric=SP.DYN.CBRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  折線圖 索羅門群島｜粗死亡率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=SLB&metric=SP.DYN.CDRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  散布圖 索羅門群島｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=SLB 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  折線圖 萬那杜｜粗出生率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=VUT&metric=SP.DYN.CBRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  折線圖 萬那杜｜粗死亡率（‰） https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=line&country=VUT&metric=SP.DYN.CDRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG102 大洋洲｜自然增減 2010-2024  散布圖 萬那杜｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG102&year=2010-2024&chart=scatter&country=VUT 原表 https://hch-stack.github.io/GeoTeachAI/data/RG102.html
+RG12 東南亞島嶼｜通電與上網 2010-2024  折線圖 印尼｜可使用電力人口比例（%） https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=IDN&metric=EG.ELC.ACCS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG12.html
+RG12 東南亞島嶼｜通電與上網 2010-2024  折線圖 印尼｜使用網際網路人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=IDN&metric=IT.NET.USER.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG12.html
+RG12 東南亞島嶼｜通電與上網 2010-2024  散布圖 印尼｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=scatter&country=IDN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG12.html
+RG12 東南亞島嶼｜通電與上網 2010-2024  折線圖 菲律賓｜可使用電力人口比例（%） https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=PHL&metric=EG.ELC.ACCS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG12.html
+RG12 東南亞島嶼｜通電與上網 2010-2024  折線圖 菲律賓｜使用網際網路人口占比（%） https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=line&country=PHL&metric=IT.NET.USER.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG12.html
+RG12 東南亞島嶼｜通電與上網 2010-2024  散布圖 菲律賓｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG12&year=2010-2024&chart=scatter&country=PHL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG12.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  折線圖 哈薩克｜農業取水占淡水取水（%） https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KAZ&metric=ER.H2O.FWAG.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  折線圖 哈薩克｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KAZ&metric=AG.LND.ARBL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  散布圖 哈薩克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=scatter&country=KAZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  折線圖 吉爾吉斯｜農業取水占淡水取水（%） https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KGZ&metric=ER.H2O.FWAG.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  折線圖 吉爾吉斯｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=KGZ&metric=AG.LND.ARBL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  散布圖 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=scatter&country=KGZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  折線圖 烏茲別克｜農業取水占淡水取水（%） https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=UZB&metric=ER.H2O.FWAG.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  折線圖 烏茲別克｜可耕地占土地面積（%） https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=line&country=UZB&metric=AG.LND.ARBL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG19 中亞內陸｜灌溉需求的證據邊界 2010-2022  散布圖 烏茲別克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG19&year=2010-2022&chart=scatter&country=UZB 原表 https://hch-stack.github.io/GeoTeachAI/data/RG19.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  折線圖 肯亞｜嬰兒死亡率（每千活產） https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=line&country=KEN&metric=SP.DYN.IMRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  折線圖 肯亞｜出生時平均餘命（歲） https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=line&country=KEN&metric=SP.DYN.LE00.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  散布圖 肯亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=scatter&country=KEN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  折線圖 坦尚尼亞｜嬰兒死亡率（每千活產） https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=line&country=TZA&metric=SP.DYN.IMRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  折線圖 坦尚尼亞｜出生時平均餘命（歲） https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=line&country=TZA&metric=SP.DYN.LE00.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  散布圖 坦尚尼亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=scatter&country=TZA 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  折線圖 烏干達｜嬰兒死亡率（每千活產） https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=line&country=UGA&metric=SP.DYN.IMRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  折線圖 烏干達｜出生時平均餘命（歲） https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=line&country=UGA&metric=SP.DYN.LE00.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG22 東非｜嬰兒死亡與平均餘命 2010-2024  散布圖 烏干達｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG22&year=2010-2024&chart=scatter&country=UGA 原表 https://hch-stack.github.io/GeoTeachAI/data/RG22.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  折線圖 玻利維亞｜礦產租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=BOL&metric=NY.GDP.MINR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  折線圖 玻利維亞｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=BOL&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  散布圖 玻利維亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=scatter&country=BOL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  折線圖 智利｜礦產租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=CHL&metric=NY.GDP.MINR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  折線圖 智利｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=CHL&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  散布圖 智利｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=scatter&country=CHL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  折線圖 秘魯｜礦產租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=PER&metric=NY.GDP.MINR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  折線圖 秘魯｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=line&country=PER&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG38 安地斯山區｜礦產與服務業 2010-2021  散布圖 秘魯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG38&year=2010-2021&chart=scatter&country=PER 原表 https://hch-stack.github.io/GeoTeachAI/data/RG38.html
+RG47 非洲之角｜健康與壽命 2010-2024  折線圖 吉布地｜嬰兒死亡率（每千活產） https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=DJI&metric=SP.DYN.IMRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG47.html
+RG47 非洲之角｜健康與壽命 2010-2024  折線圖 吉布地｜出生時平均餘命（歲） https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=DJI&metric=SP.DYN.LE00.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG47.html
+RG47 非洲之角｜健康與壽命 2010-2024  散布圖 吉布地｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=scatter&country=DJI 原表 https://hch-stack.github.io/GeoTeachAI/data/RG47.html
+RG47 非洲之角｜健康與壽命 2010-2024  折線圖 衣索比亞｜嬰兒死亡率（每千活產） https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=ETH&metric=SP.DYN.IMRT.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG47.html
+RG47 非洲之角｜健康與壽命 2010-2024  折線圖 衣索比亞｜出生時平均餘命（歲） https://hch-stack.github.io/GeoTeachAI/?id=RG47&year=2010-2024&chart=line&country=ETH&metric=SP.DYN.LE00.IN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG47.html

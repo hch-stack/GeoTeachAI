@@ -1,0 +1,187 @@
+世界指標｜核對範圍、期間與單位。原表列有來源。
+WB-DT.NFL.UNCR.CD / 經濟與債務｜Net official flows from UN agencies, UNHCR (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNCR.CD.html
+WB-DT.NFL.UNCV.CD / 經濟與債務｜Net official flows from UN agencies, UNCOVID (current US$) / 2021、2022 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNCV.CD.html
+WB-DT.NFL.UNDP.CD / 經濟與債務｜Net official flows from UN agencies, UNDP (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNDP.CD.html
+WB-DT.NFL.UNFP.CD / 經濟與債務｜Net official flows from UN agencies, UNFPA (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNFP.CD.html
+WB-DT.NFL.UNIDO.CD / 經濟與債務｜Net official flows from UN agencies, UNIDO (current US$) / 2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNIDO.CD.html
+WB-DT.NFL.UNPB.CD / 經濟與債務｜Net official flows from UN agencies, UNPBF (current US$) / 2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNPB.CD.html
+WB-DT.NFL.UNTA.CD / 經濟與債務｜Net official flows from UN agencies, UNTA (current US$) / 1990、1995、2000、2005 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNTA.CD.html
+WB-DT.NFL.UNWN.CD / 經濟與債務｜Net official flows from UN agencies, UNWOMEN (current US$) / 2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.UNWN.CD.html
+WB-DT.NFL.WFPG.CD / 經濟與債務｜Net official flows from UN agencies, WFP (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.WFPG.CD.html
+WB-DT.NFL.WHOL.CD / 經濟與債務｜Net official flows from UN agencies, WHO (current US$) / 2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.WHOL.CD.html
+WB-DT.NFL.WITC.CD / 經濟與債務｜Net official flows from UN agencies, WTO-ITC (current US$) / 2020、2021、2022 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.NFL.WITC.CD.html
+WB-DT.ODA.ALLD.CD / 經濟與債務｜Net official development assistance and official aid received (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ALLD.CD.html
+WB-DT.ODA.ALLD.KD / 經濟與債務｜Net official development assistance and official aid received (constant 2023 US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ALLD.KD.html
+WB-DT.ODA.ODAT.CD / 經濟與債務｜Net official development assistance received (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.CD.html
+WB-DT.ODA.ODAT.GI.ZS / 經濟與債務｜Net ODA received (% of gross capital formation) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.GI.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GI.ZS&plot=2023
+WB-DT.ODA.ODAT.GN.ZS / 經濟與債務｜Net ODA received (% of GNI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.GN.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.GN.ZS&plot=2023
+WB-DT.ODA.ODAT.KD / 經濟與債務｜Net official development assistance received (constant 2023 US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.KD.html
+WB-DT.ODA.ODAT.MP.ZS / 經濟與債務｜Net ODA received (% of imports of goods, services and primary income) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.MP.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.MP.ZS&plot=2023
+WB-DT.ODA.ODAT.PC.ZS / 經濟與債務｜Net ODA received per capita (current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.PC.ZS.html
+WB-DT.ODA.ODAT.XP.ZS / 經濟與債務｜Net ODA received (% of central government expense) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.ODA.ODAT.XP.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.ODA.ODAT.XP.ZS&plot=2023
+WB-DT.TDS.DECT.CD / 經濟與債務｜Debt service on external debt, total (TDS, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DECT.CD.html
+WB-DT.TDS.DECT.EX.ZS / 經濟與債務｜Total debt service (% of exports of goods, services and primary income) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DECT.EX.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.EX.ZS&plot=2025
+WB-DT.TDS.DECT.GN.ZS / 經濟與債務｜Total debt service (% of GNI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DECT.GN.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.DECT.GN.ZS&plot=2025
+WB-DT.TDS.DIMF.CD / 經濟與債務｜IMF repurchases and charges (TDS, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DIMF.CD.html
+WB-DT.TDS.DPPG.CD / 經濟與債務｜Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DPPG.CD.html
+WB-DT.TDS.DPPG.GN.ZS / 經濟與債務｜Public and publicly guaranteed debt service (% of GNI) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DPPG.GN.ZS.html
+WB-DT.TDS.DPPG.XP.ZS / 經濟與債務｜Public and publicly guaranteed debt service (% of exports of goods, services and primary income) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DPPG.XP.ZS.html
+WB-DT.TDS.MLAT.CD / 經濟與債務｜Multilateral debt service (TDS, current US$) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.MLAT.CD.html
+WB-DT.TDS.MLAT.PG.ZS / 經濟與債務｜Multilateral debt service (% of public and publicly guaranteed debt service) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.MLAT.PG.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-DT.TDS.MLAT.PG.ZS&plot=2025
+WB-EG.CFT.ACCS.RU.ZS / 環境與資源｜Access to clean fuels and technologies for cooking, rural (% of rural population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.CFT.ACCS.RU.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.RU.ZS&plot=2024
+WB-EG.CFT.ACCS.UR.ZS / 環境與資源｜Access to clean fuels and technologies for cooking, urban (% of urban population) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.CFT.ACCS.UR.ZS.html
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.CFT.ACCS.UR.ZS&plot=2024
+WB-EG.EGY.PRIM.PP.KD / 環境與資源｜Energy intensity level of primary energy (MJ/$2021 PPP GDP) / 2000、2005、2010、2015、2018、2019、2020、2021、2022 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.EGY.PRIM.PP.KD.html
+WB-EG.ELC.ACCS.RU.ZS / 環境與資源｜Access to electricity, rural (% of rural population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.ELC.ACCS.RU.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.RU.ZS&plot=2024
+WB-EG.ELC.ACCS.UR.ZS / 環境與資源｜Access to electricity, urban (% of urban population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.ELC.ACCS.UR.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.UR.ZS&plot=2024
+WB-EG.ELC.ACCS.ZS / 環境與資源｜Access to electricity (% of population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.ELC.ACCS.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EG.ELC.ACCS.ZS&plot=2024

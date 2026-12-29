@@ -1,0 +1,96 @@
+產業與經貿｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+D113 畜產生產指數 2022 非洲 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022 歐洲 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022 北美洲 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022 南美洲 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022 大洋洲 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D114 高科技產品占製造品出口 2022 全球 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D114&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022  長條圖 高科技產品占製造品出口（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D114&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022  長條圖 高科技產品占製造品出口（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D114&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 全球 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 亞洲 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 非洲 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 歐洲 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 北美洲 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 南美洲 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D114 高科技產品占製造品出口 2022 大洋洲 分層設色圖 高科技產品占製造品出口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D114-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D114.html
+D115 食品占商品進口 2022 全球 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D115&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022  長條圖 食品占商品進口（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D115&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022  長條圖 食品占商品進口（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D115&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 全球 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 亞洲 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 非洲 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 歐洲 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 北美洲 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 南美洲 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D115 食品占商品進口 2022 大洋洲 分層設色圖 食品占商品進口（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D115-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D115.html
+D118 收到個人匯款占GDP 2022 全球 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D118&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022  長條圖 收到個人匯款占GDP（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D118&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022  長條圖 收到個人匯款占GDP（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D118&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 全球 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 亞洲 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 非洲 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 歐洲 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 北美洲 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 南美洲 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D118 收到個人匯款占GDP 2022 大洋洲 分層設色圖 收到個人匯款占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D118.html
+D119 外人直接投資淨流入占GDP 2022 全球 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D119&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022  長條圖 外人直接投資淨流入占GDP（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D119&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022  長條圖 外人直接投資淨流入占GDP（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D119&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 全球 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 亞洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 非洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 歐洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 北美洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 南美洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D119 外人直接投資淨流入占GDP 2022 大洋洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D119.html
+D120 研發支出占GDP 2022 全球 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D120&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022  長條圖 研發支出占GDP（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D120&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022  長條圖 研發支出占GDP（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D120&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022 全球 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D120-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022 亞洲 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D120-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022 非洲 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D120-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022 歐洲 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D120-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022 北美洲 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D120-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D120 研發支出占GDP 2022 南美洲 分層設色圖 研發支出占GDP（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D120-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D120.html
+D121 商品出口 2022  長條圖 商品出口（當年美元） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D121&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D121.html
+D121 商品出口 2022  長條圖 商品出口（當年美元） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D121&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D121.html
+D122 商品進口 2022  長條圖 商品進口（當年美元） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D122&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D122.html
+D122 商品進口 2022  長條圖 商品進口（當年美元） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D122&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D122.html
+RG04 中國｜製造業與服務業轉型 2010-2024  折線圖 中國｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=line&country=CHN&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG04.html
+RG04 中國｜製造業與服務業轉型 2010-2024  折線圖 中國｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=line&country=CHN&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG04.html
+RG04 中國｜製造業與服務業轉型 2010-2024  散布圖 中國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG04&year=2010-2024&chart=scatter&country=CHN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG04.html
+RG05 中國｜進出口依存變化 2010-2024  折線圖 中國｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=line&country=CHN&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG05.html
+RG05 中國｜進出口依存變化 2010-2024  折線圖 中國｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=line&country=CHN&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG05.html
+RG05 中國｜進出口依存變化 2010-2024  散布圖 中國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG05&year=2010-2024&chart=scatter&country=CHN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG05.html
+RG06 東北亞｜經濟成長與用電 2010-2024  折線圖 中國｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=NY.GDP.MKTP.KD.ZG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  折線圖 中國｜人均用電量（度／人） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=CHN&metric=EG.USE.ELEC.KH.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  散布圖 中國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=CHN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  折線圖 日本｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=NY.GDP.MKTP.KD.ZG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  折線圖 日本｜人均用電量（度／人） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=JPN&metric=EG.USE.ELEC.KH.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  散布圖 日本｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=JPN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  折線圖 韓國｜實質 GDP 年增率（%） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=KOR&metric=NY.GDP.MKTP.KD.ZG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  折線圖 韓國｜人均用電量（度／人） https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=line&country=KOR&metric=EG.USE.ELEC.KH.PC 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG06 東北亞｜經濟成長與用電 2010-2024  散布圖 韓國｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG06&year=2010-2024&chart=scatter&country=KOR 原表 https://hch-stack.github.io/GeoTeachAI/data/RG06.html
+RG100 大洋洲｜出口與進口 2010-2024  折線圖 澳洲｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=AUS&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  折線圖 澳洲｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=AUS&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  散布圖 澳洲｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=AUS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  折線圖 斐濟｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=FJI&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  折線圖 斐濟｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=FJI&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  散布圖 斐濟｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=FJI 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  折線圖 紐西蘭｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=NZL&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  折線圖 紐西蘭｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=line&country=NZL&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG100 大洋洲｜出口與進口 2010-2024  散布圖 紐西蘭｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG100&year=2010-2024&chart=scatter&country=NZL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG100.html
+RG105 大洋洲｜製造與服務 2010-2023  折線圖 澳洲｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=AUS&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  折線圖 澳洲｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=AUS&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  散布圖 澳洲｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=AUS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  折線圖 斐濟｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=FJI&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  折線圖 斐濟｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=FJI&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  散布圖 斐濟｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=FJI 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  折線圖 紐西蘭｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=NZL&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  折線圖 紐西蘭｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=line&country=NZL&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG105 大洋洲｜製造與服務 2010-2023  散布圖 紐西蘭｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG105&year=2010-2023&chart=scatter&country=NZL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG105.html
+RG26 南部非洲｜礦產租和礦石出口 2010-2021  折線圖 波札那｜礦產租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=NY.GDP.MINR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG26.html
+RG26 南部非洲｜礦產租和礦石出口 2010-2021  折線圖 波札那｜礦石與金屬占商品出口（%） https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=BWA&metric=TX.VAL.MMTL.ZS.UN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG26.html
+RG26 南部非洲｜礦產租和礦石出口 2010-2021  散布圖 波札那｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=scatter&country=BWA 原表 https://hch-stack.github.io/GeoTeachAI/data/RG26.html
+RG26 南部非洲｜礦產租和礦石出口 2010-2021  折線圖 納米比亞｜礦產租占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG26&year=2010-2021&chart=line&country=NAM&metric=NY.GDP.MINR.RT.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG26.html

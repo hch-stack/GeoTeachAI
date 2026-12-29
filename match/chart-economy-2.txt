@@ -1,0 +1,96 @@
+產業與經貿｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+C72 商品服務貿易占GDP 2018 全球 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C72 商品服務貿易占GDP 2018 亞洲 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C72 商品服務貿易占GDP 2018 非洲 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C72 商品服務貿易占GDP 2018 歐洲 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C72 商品服務貿易占GDP 2018 北美洲 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C72 商品服務貿易占GDP 2018 南美洲 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C72 商品服務貿易占GDP 2018 大洋洲 分層設色圖 商品服務貿易占GDP（%） · 2018 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C72-2018-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C72.html
+C86 礦產租占GDP 2014 全球 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014  長條圖 礦產租占GDP（%） · 2014 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014  長條圖 礦產租占GDP（%） · 2014 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C86&year=2014&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 全球 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 亞洲 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 非洲 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 歐洲 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 北美洲 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 南美洲 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C86 礦產租占GDP 2014 大洋洲 分層設色圖 礦產租占GDP（%） · 2014 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C86-2014-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C86.html
+C88 礦石與金屬占商品出口 2017 全球 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/?id=C88&year=2017&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017  長條圖 礦石與金屬占商品出口（%） · 2017 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C88&year=2017&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017  長條圖 礦石與金屬占商品出口（%） · 2017 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C88&year=2017&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 全球 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 亞洲 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 非洲 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 歐洲 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 北美洲 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 南美洲 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C88 礦石與金屬占商品出口 2017 大洋洲 分層設色圖 礦石與金屬占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C88-2017-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C88.html
+C89 製成品占商品出口 2017 全球 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/?id=C89&year=2017&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017  長條圖 製成品占商品出口（%） · 2017 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C89&year=2017&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017  長條圖 製成品占商品出口（%） · 2017 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C89&year=2017&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 全球 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 亞洲 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 非洲 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 歐洲 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 北美洲 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 南美洲 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C89 製成品占商品出口 2017 大洋洲 分層設色圖 製成品占商品出口（%） · 2017 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C89-2017-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C89.html
+C90 工業含營造業增加值占GDP 2015 全球 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/?id=C90&year=2015&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015  長條圖 工業含營造業增加值占GDP（%） · 2015 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C90&year=2015&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015  長條圖 工業含營造業增加值占GDP（%） · 2015 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C90&year=2015&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 全球 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 亞洲 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 非洲 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 歐洲 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 北美洲 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 南美洲 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C90 工業含營造業增加值占GDP 2015 大洋洲 分層設色圖 工業含營造業增加值占GDP（%） · 2015 https://hch-stack.github.io/GeoTeachAI/stats.html?map=C90-2015-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/C90.html
+C95 北美與歐洲｜航空客運量 2023  長條圖 北美與歐洲｜航空客運量 · 2023 https://hch-stack.github.io/GeoTeachAI/?id=C95&year=2023&chart=bar 原表 https://hch-stack.github.io/GeoTeachAI/data/C95.html
+C97 鐵路貨運周轉量 2010  長條圖 鐵路貨運周轉量（百萬噸公里） · 2010 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=C97&year=2010&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/C97.html
+C97 鐵路貨運周轉量 2010  長條圖 鐵路貨運周轉量（百萬噸公里） · 2010 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=C97&year=2010&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/C97.html
+D103 消費者物價通膨年增率 2022 全球 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D103&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022  長條圖 消費者物價通膨年增率（%） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D103&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022  長條圖 消費者物價通膨年增率（%） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D103&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 全球 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 亞洲 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 非洲 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 歐洲 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 北美洲 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 南美洲 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D103 消費者物價通膨年增率 2022 大洋洲 分層設色圖 消費者物價通膨年增率（%） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D103-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D103.html
+D105 購買力平價人均GDP 2022 全球 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D105&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022  長條圖 購買力平價人均GDP（當年國際元） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D105&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022  長條圖 購買力平價人均GDP（當年國際元） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D105&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 全球 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 亞洲 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 非洲 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 歐洲 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 北美洲 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 南美洲 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D105 購買力平價人均GDP 2022 大洋洲 分層設色圖 購買力平價人均GDP（當年國際元） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D105-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D105.html
+D106 青年失業率（ILO模型） 2022 全球 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D106&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022  長條圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D106&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022  長條圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D106&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 全球 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 亞洲 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 非洲 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 歐洲 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 北美洲 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 南美洲 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D106 青年失業率（ILO模型） 2022 大洋洲 分層設色圖 青年失業率（ILO模型）（15至24歲勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D106-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D106.html
+D108 總失業率（ILO模型） 2022 全球 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D108&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022  長條圖 總失業率（ILO模型）（勞動力百分比） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D108&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022  長條圖 總失業率（ILO模型）（勞動力百分比） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D108&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 全球 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 亞洲 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 非洲 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 歐洲 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 北美洲 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 南美洲 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D108 總失業率（ILO模型） 2022 大洋洲 分層設色圖 總失業率（ILO模型）（勞動力百分比） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D108-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/D108.html
+D113 畜產生產指數 2022 全球 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/?id=D113&year=2022&chart=map&method=quantile 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022  長條圖 畜產生產指數（2014至2016平均為100） · 2022 · 有值前5名 https://hch-stack.github.io/GeoTeachAI/?id=D113&year=2022&chart=bar&top=5 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022  長條圖 畜產生產指數（2014至2016平均為100） · 2022 · 有值前10名 https://hch-stack.github.io/GeoTeachAI/?id=D113&year=2022&chart=bar&top=10 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022 全球 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html
+D113 畜產生產指數 2022 亞洲 分層設色圖 畜產生產指數（2014至2016平均為100） · 2022 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D113-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/D113.html

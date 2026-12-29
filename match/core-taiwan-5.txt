@@ -1,0 +1,9 @@
+臺灣鄉鎮｜核對範圍、期間與單位。原表列有來源。
+TWVS202511 / 2025-11 臺灣鄉鎮市區出生、死亡與自然增減 / 2025-11 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202511.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202511&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202511&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202511&plot=natural_change
+TWVS202512 / 2025-12 臺灣鄉鎮市區出生、死亡與自然增減 / 2025-12 / births deaths natural_change 原表 https://hch-stack.github.io/GeoTeachAI/tables/TWVS202512.html
+出生登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=births
+死亡登記（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=deaths
+自然增減（人） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWVS202512&plot=natural_change

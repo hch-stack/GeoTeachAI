@@ -1,0 +1,219 @@
+世界指標｜核對範圍、期間與單位。原表列有來源。
+WB-SP.POP.65UP.MA.IN / 人口與健康｜Population ages 65 and above, male / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.65UP.MA.IN.html
+WB-SP.POP.65UP.MA.ZS / 人口與健康｜Population ages 65 and above, male (% of male population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.65UP.MA.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.MA.ZS&plot=2025
+WB-SP.POP.65UP.TO / 人口與健康｜Population ages 65 and above, total / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.65UP.TO.html
+WB-SP.POP.65UP.TO.ZS / 人口與健康｜Population ages 65 and above (% of total population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.65UP.TO.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2025
+WB-SP.POP.7074.FE.5Y / 人口與健康｜Population ages 70-74, female (% of female population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.7074.FE.5Y.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.FE.5Y&plot=2025
+WB-SP.POP.7074.MA.5Y / 人口與健康｜Population ages 70-74, male (% of male population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.7074.MA.5Y.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7074.MA.5Y&plot=2025
+WB-SP.POP.7579.FE.5Y / 人口與健康｜Population ages 75-79, female (% of female population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.7579.FE.5Y.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.FE.5Y&plot=2025
+WB-SP.POP.7579.MA.5Y / 人口與健康｜Population ages 75-79, male (% of male population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.7579.MA.5Y.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.7579.MA.5Y&plot=2025
+WB-SP.POP.80UP.FE.5Y / 人口與健康｜Population ages 80 and above, female (% of female population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.80UP.FE.5Y.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.FE.5Y&plot=2025
+WB-SP.POP.80UP.MA.5Y / 人口與健康｜Population ages 80 and above, male (% of male population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.80UP.MA.5Y.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.80UP.MA.5Y&plot=2025
+WB-SP.POP.BRTH.MF / 人口與健康｜Sex ratio at birth (male births per female births) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.BRTH.MF.html
+WB-SP.POP.DPND / 人口與健康｜Age dependency ratio (% of working-age population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.DPND.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND&plot=2025
+WB-SP.POP.DPND.OL / 人口與健康｜Age dependency ratio, old (% of working-age population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.DPND.OL.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.OL&plot=2025
+WB-SP.POP.DPND.YG / 人口與健康｜Age dependency ratio, young (% of working-age population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.DPND.YG.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.DPND.YG&plot=2025
+WB-SP.POP.GROW / 人口與健康｜Population growth (annual %) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.GROW.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2025
+WB-SP.POP.SCIE.RD.P6 / 基礎設施｜Researchers in R&D (per million people) / 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.SCIE.RD.P6.html
+WB-SP.POP.TECH.RD.P6 / 基礎設施｜Technicians in R&D (per million people) / 2000、2005、2010、2015、2018 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TECH.RD.P6.html
+WB-SP.POP.TOTL / 人口與健康｜Population, total / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.html
+WB-SP.POP.TOTL.FE.IN / 人口與健康｜Population, female / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.FE.IN.html
+WB-SP.POP.TOTL.FE.ZS / 人口與健康｜Population, female (% of total population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.FE.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.FE.ZS&plot=2025
+WB-SP.POP.TOTL.MA.IN / 人口與健康｜Population, male / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 無預設圖 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.MA.IN.html
+WB-SP.POP.TOTL.MA.ZS / 人口與健康｜Population, male (% of total population) / 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 / 1990 1995 2000 2005 2010 2015 2018 2019 2020 2021 2022 2023 2024 2025 原表 https://hch-stack.github.io/GeoTeachAI/tables/WB-SP.POP.TOTL.MA.ZS.html
+1990 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=1990
+1995 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=1995
+2000 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2000
+2005 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2005
+2010 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2010
+2015 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2015
+2018 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2018
+2019 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2019
+2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2020
+2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2021
+2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2022
+2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2023
+2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2024
+2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL.MA.ZS&plot=2025

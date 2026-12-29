@@ -1,0 +1,30 @@
+產業與經貿｜地圖與圖表｜核對範圍、期間與單位。原表列有來源。
+RG72 太平洋沿岸｜礦產與製造 2010-2021  折線圖 秘魯｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=line&country=PER&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG72.html
+RG72 太平洋沿岸｜礦產與製造 2010-2021  散布圖 秘魯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG72&year=2010-2021&chart=scatter&country=PER 原表 https://hch-stack.github.io/GeoTeachAI/data/RG72.html
+RG79 南美大國｜製造與服務 2010-2024  折線圖 阿根廷｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  折線圖 阿根廷｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=ARG&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  散布圖 阿根廷｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=ARG 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  折線圖 巴西｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=BRA&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  折線圖 巴西｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=BRA&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  散布圖 巴西｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=BRA 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  折線圖 哥倫比亞｜製造業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=COL&metric=NV.IND.MANF.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  折線圖 哥倫比亞｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=line&country=COL&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG79 南美大國｜製造與服務 2010-2024  散布圖 哥倫比亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG79&year=2010-2024&chart=scatter&country=COL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG79.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  折線圖 哥倫比亞｜商品服務貿易占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=COL&metric=NE.TRD.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  折線圖 哥倫比亞｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=COL&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  散布圖 哥倫比亞｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=COL 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  折線圖 哥斯大黎加｜商品服務貿易占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=CRI&metric=NE.TRD.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  折線圖 哥斯大黎加｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=CRI&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  散布圖 哥斯大黎加｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=CRI 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  折線圖 巴拿馬｜商品服務貿易占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=PAN&metric=NE.TRD.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  折線圖 巴拿馬｜服務業附加價值占 GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=line&country=PAN&metric=NV.SRV.TOTL.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG80 巴拿馬及鄰國｜貿易與服務 2010-2024  散布圖 巴拿馬｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG80&year=2010-2024&chart=scatter&country=PAN 原表 https://hch-stack.github.io/GeoTeachAI/data/RG80.html
+RG93 中亞｜進出口依存度 2010-2024  折線圖 哈薩克｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KAZ&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  折線圖 哈薩克｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KAZ&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  散布圖 哈薩克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=KAZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  折線圖 吉爾吉斯｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KGZ&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  折線圖 吉爾吉斯｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=KGZ&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  散布圖 吉爾吉斯｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=KGZ 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  折線圖 塔吉克｜商品服務出口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=TJK&metric=NE.EXP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  折線圖 塔吉克｜商品服務進口占GDP（%） https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=line&country=TJK&metric=NE.IMP.GNFS.ZS 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
+RG93 中亞｜進出口依存度 2010-2024  散布圖 塔吉克｜雙指標逐年比較 https://hch-stack.github.io/GeoTeachAI/?id=RG93&year=2010-2024&chart=scatter&country=TJK 原表 https://hch-stack.github.io/GeoTeachAI/data/RG93.html
