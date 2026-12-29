@@ -195,7 +195,7 @@ function teacherLayout() {
  const card = location.pathname.includes('/data/') && document.querySelector('main > article.narrow')
  const curriculum = get('keyword') && get('matches')
  const handoff = get('handoff')
- if (!(card || curriculum || handoff || get('search'))) return
+ if (get('home') || ['ai.html','quick.html'].includes(location.pathname.split('/').pop())) return
  const nav = document.querySelector('header nav')
  const brand = nav?.querySelector('.brand')
  const links = nav?.querySelector('.actions')
@@ -263,27 +263,35 @@ function teacherLayout() {
      intro.append(intro.nextSibling)
    }
  } else if (handoff) {
-   const quick = title.nextElementSibling
-   const resources = quick.nextElementSibling
-   const help = document.createElement('details')
-   help.innerHTML = '<summary>更多資料入口與使用提示</summary>'
-   resources.before(help)
-   help.append(resources)
    handoff.prepend(intro)
-   intro.append(handoff.querySelector('.kicker'),title,quick)
-   // The bare entry URL cannot carry a selected table or a teacher's question.
-   if (get('mapPick').value && get('firstTip') && !location.hash) {
-     intro.append(get('firstTip'))
-     help.querySelector('summary').after(quick)
-     help.querySelector('summary').textContent='只複製入口網址（不含表格）與其他資料入口'
-     intro.after(get('prepare'))
+   intro.append(handoff.querySelector('.kicker'),title,get('paths'))
+   if(get('mapPick').value){
+     get('firstTip').textContent='已帶入資料。先選地圖或圖表，系統會填入範例問題。也可以自行輸入問題。'
    }
+   function openMethod(){
+     const target=get(location.hash.slice(1))
+     if(!target || !['manual','agent','fast','multi'].includes(target.id))return
+     target.open=true
+     target.scrollIntoView({block:'start'})
+   }
+   window.addEventListener('hashchange',openMethod)
+   openMethod()
  } else {
    const filters = document.querySelector(curriculum ? 'main > .panel' : '.filters')
-   if (!filters || filters.parentNode !== title.parentNode) return
+   if (!title)return
+   if (!filters || filters.parentNode !== title.parentNode) {
+     title.before(intro)
+     intro.append(title)
+     return
+   }
    title.before(intro)
    while (intro.nextSibling && intro.nextSibling !== filters) intro.append(intro.nextSibling)
    intro.append(filters)
  }
 }
 teacherLayout()
+
+if (!get('handoff') && !['ai.html','quick.html'].includes(location.pathname.split('/').pop()) &&
+    (!get('home') || location.search)){
+  import(new URL('teacher-guide.js',document.currentScript.src).href)
+}

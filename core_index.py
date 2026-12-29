@@ -38,7 +38,7 @@ def publish_resources():
           '<a href="core.html">← 核心資料庫</a><h1>更多原始資料來源</h1>'
           '<p>選一個主題，先看適用範圍和授權，再前往來源網站。部分服務提供大型檔案。</p>'
           '<a href="library/resources/index.json">給 AI 的來源清單</a>')
-    Path('resources.html').write_text(head+''.join('<h2>'+escape(g)+'</h2>'+''.join(items) for g,items in sections.items())+'</main></html>',encoding='utf-8')
+    Path('resources.html').write_text(head+''.join('<h2>'+escape(g)+'</h2>'+''.join(items) for g,items in sections.items())+'</main><script type="module" src="teacher-guide.js"></script></html>',encoding='utf-8')
 
 def publish_tables():
     """Keep numbers reachable even when a reader cannot run the application JS."""

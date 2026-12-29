@@ -33,4 +33,4 @@ async function draw(){
  document.querySelector('#msg').textContent='比較完成。可複製目前網址分享這個分組。'
 }
 draw().catch(e=>document.querySelector('#msg').textContent=String(e).includes('其中一組')?'其中一組沒有樣點，請調整距離。':String(e).includes('請輸入')?'請輸入 1 至 499 的整數':'無法完成計算，請重試或下載探究包。')
-</script></html>
+</script><script type="module" src="../teacher-guide.js"></script></html>

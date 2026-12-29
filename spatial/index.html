@@ -14,4 +14,4 @@
 const box=document.querySelector('#ask'),select=document.querySelector('#example'),copy=document.querySelector('#copy');
 function change(){box.value=['2024 年規模至少 6 的地震中，有多少震央距板塊邊界不到 100 公里？','基隆和恆春兩個氣候樣點落在哪個流域？請比較兩地格網高程和冬季日均降水。','達卡樣點附近的地勢和主要河段怎麼分布？地圖能直接判斷洪水範圍嗎？','請用 ZO01 畫出臺灣東方海流樣點位置，並比較東向和北向流速。','請比較阿爾卑斯山西段冰覆範圍與地勢，先下載東經 6 到 11 度、北緯 45 到 47 度的高程。','臺灣西部的土壤和土地覆蓋樣點，能解釋農業分布嗎？還缺哪些證據？','1900–2024 年重大火山噴發地點是否接近板塊邊界？請同時比較事件數與火山數。','大屯地區樣點的岩性及地質年代如何判讀？年代是否可能橫跨不同的紀？','請用 world.py 查東經 120.733 度、北緯 23.93 度的土壤、岩性、地質年代與土地覆蓋，附上局部地圖。'][select.selectedIndex]+'\n請讀取 '+new URL('README.txt',location.href)+' 或附件，先依 methods.json 推薦方法，讓我選擇、比較或自訂。確認後以 Python 計算、繪圖，列出來源、年期、未配對筆數及限制。無法取得資料或執行時請明說。';copy.textContent='複製給 AI'}
 select.onchange=change;change();copy.onclick=async()=>{try{await navigator.clipboard.writeText(box.value);copy.textContent='已複製'}catch{box.select();copy.textContent='請手動複製選取的文字'}}
-</script></html>
+</script><script type="module" src="../teacher-guide.js"></script></html>
