@@ -12,9 +12,11 @@ import assert from 'node:assert/strict'
 import fs from 'node:fs'
 const read=p=>JSON.parse(fs.readFileSync(p+'.json'))
 const files=""" + json.dumps({p.stem:list(csv.reader(p.read_text(encoding='utf-8-sig').splitlines())) for p in Path('official').glob('*.csv')},ensure_ascii=False)+"""
+const refs=read('official/sources')
+const parsed=Object.fromEntries(Object.entries(files).map(([k,rows])=>[k,inspect(rows)]))
 for(const [name,rows] of Object.entries(files)){
  const data=inspect(rows)
- assert.equal(data.values.size,name.startsWith('world')?206:name.startsWith('forest')?212:22)
+ assert.equal(data.values.size,refs[name].rows)
  match(data,inspect([rows[0],...rows.slice(1).reverse()]))
  const change=structuredClone(rows)
  change[1][1]='0.0001'
@@ -24,18 +26,19 @@ for(const [name,rows] of Object.entries(files)){
   bad[1][col]=value
   assert.throws(()=>inspect(bad))
  }
- for(const [other,raw] of Object.entries(files)){
-  const b=inspect(raw)
+ for(const other of [...refs[name].same_year,...refs[name].same_indicator]){
+  const b=parsed[other]
+  const n=[...data.values.keys()].filter(k=>b.values.has(k)).length
   if(data.title===b.title&&data.year>b.year){
    const diff=combine(data,b)
    assert.ok(diff.delta)
-   assert.equal(diff.values.length,data.values.size)
+   assert.equal(diff.values.length,n)
    for(const [k,n] of diff.values)assert.ok(Math.abs(+n-(+data.values.get(k)-Number(b.values.get(k))))<1e-9)
-  }else if(data.year===b.year&&data.title!==b.title&&(data.unit==='%')===(b.unit==='%')){
+  }else if(data.year===b.year&&data.title!==b.title){
    const joined=combine(data,b)
    assert.ok(!joined.delta)
-   assert.equal(joined.values.length,data.unit==='%'?205:22)
-   assert.equal(joined.excluded.length,data.unit==='%'?8:0)
+   assert.equal(joined.values.length,n)
+   assert.equal(joined.excluded.length,data.values.size+b.values.size-2*n)
   }
  }
  if(!['taiwan','income'].includes(name))continue

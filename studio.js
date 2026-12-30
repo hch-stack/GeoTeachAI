@@ -1,4 +1,4 @@
-import {inspect,match,combine,share} from './official-csv.js?v=14'
+import {inspect,match,combine,share} from './official-csv.js?v=15'
 const $=id=>document.getElementById(id),args=new URLSearchParams(location.search)
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const own=args.has('官方')||args.size===1&&args.get('custom')==='1',id=args.get('id')
@@ -287,7 +287,7 @@ function resetAudit(){
  for(const k of ['author','type','measure','unit'])$(k).disabled=false
 }
 async function snapshot(key,refs,py){
- if(!Object.hasOwn(refs,key)||!/^[a-z]+[0-9]*$/.test(key))throw Error('製圖 CSV｜沒有對應的官方資料。')
+ if(!Object.hasOwn(refs,key)||!/^[a-z][a-z0-9]*$/.test(key))throw Error('製圖 CSV｜沒有對應的官方資料。')
  const res=await fetch('official/'+key+'.csv',{signal:AbortSignal.timeout(30000)})
  if(!res.ok)throw Error('製圖 CSV｜請重新載入官方檔案。')
  const bytes=await res.arrayBuffer()
@@ -314,8 +314,9 @@ function pairTable(a,b,result,names){
  box.append(detail)
 }
 async function standard(data,py,token,preset=null){
- const refs=preset?.refs||await request('official/sources.json')
- const key=Object.keys(refs).find(k=>refs[k].title===data.title&&refs[k].year===data.year)
+ const refs=preset?.refs||await request('official/sources.json?v=7')
+ const scope=/^[A-Z]{3}$/.test(data.values.keys().next().value)?'world':data.values.keys().next().value.length===3?'county':'town'
+ const key=Object.keys(refs).find(k=>refs[k].title===data.title&&refs[k].year===data.year&&refs[k].scope===scope)
  let note='來源為檔案自述，尚未查證。'
  if(key){
   if(!preset)match(data,await snapshot(key,refs,py))
@@ -354,12 +355,13 @@ async function standard(data,py,token,preset=null){
    const other=choices.get(menu.value)
    if(other){
     const b=await snapshot(other,refs,py)
-    const result=combine(data,b),names=unit==='%'?await request('geo/world-tw.json'):{}
+    const result=combine(data,b),names=refs[key].scope==='world'?await request('geo/world-tw.json'):{}
     if(v!==serial)return
     values=result.values
     if(result.delta){
      title+='差額';credit+=' − '+b.year
-     if(mode==='percent'){unit='百分點';mode='intensity'}
+     if(mode==='percent')unit='百分點'
+     mode='intensity'
     }
     $('formula').textContent=(result.delta?data.year+' 年減 '+b.year+' 年，單位為'+unit:'地圖只畫第一項。兩項只並列，無法據此推論因果')+'。共同地區 '+values.length+' 筆。'+(result.excluded.length?'排除未配對地區 '+result.excluded.join('、')+'。':'')+b.agency+' '+b.year+' 年 · '+b.url+' '+refs[other].limit
     pairTable(data,b,result,names)
@@ -383,7 +385,7 @@ async function standard(data,py,token,preset=null){
  }
  return menu.onchange()
 }
-const officialName=r=>r.year+'年'+(r.scope==='world'?'全球':'臺灣縣市')+r.title
+const officialName=r=>r.year+'年'+({world:'全球',county:'臺灣縣市',town:'臺灣鄉鎮市區'}[r.scope])+r.title
 async function officialMap(){
  clear();const token=serial
  $('go').disabled=true
@@ -392,7 +394,7 @@ async function officialMap(){
  status('正在核對資料來源和檔案版本…')
  try{
   if(args.getAll('官方').length!==1||args.size!==1+Number(args.has('比較'))||!args.get('官方')||args.has('比較')&&!args.get('比較'))throw Error()
-  const refs=await request('official/sources.json')
+  const refs=await request('official/sources.json?v=7')
   const keyFor=name=>Object.keys(refs).find(k=>officialName(refs[k])===name.replaceAll('台','臺'))
   const key=keyFor(args.get('官方')),other=args.has('比較')?keyFor(args.get('比較')):null
   if(!key||other===undefined)throw Error()

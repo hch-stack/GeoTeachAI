@@ -182,7 +182,7 @@ for t in idx['topics']:
 extra={key:site+'api/'+key+'.json' for key in ['evidence','regions','comparison','verified','wmts','options']}
 import table_packets
 table_packets.publish(D,S,R,site,dump)
-extra['official_selection']=site+'official/route.json'
+extra['official_selection']=site+'official/finder.json'
 extra['tables']=site+'api/tables.json'
 extra['brazil_summary']=site+'api/R3901-summary.json'
 import map_packets

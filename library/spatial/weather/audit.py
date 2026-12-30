@@ -4,14 +4,17 @@ from fractions import Fraction
 from pathlib import Path
 import csv,json,hashlib,sys
 
-def check(folder):
+def check(folder,live=False):
     get=lambda n:json.loads(Path(n).read_bytes())
     count=0
     sources=get('provenance.json')['sha256']
     for c in get('index.json'):
         raw=folder/(c['id'][3:]+'.dly')
         card=get(c['id']+'.json')
-        assert card['source_sha256']==sources[raw.name]==hashlib.sha256(raw.read_bytes()).hexdigest()
+        assert card['source_sha256']==sources[raw.name]
+        if sources[raw.name]!=hashlib.sha256(raw.read_bytes()).hexdigest():
+            if not live:raise ValueError(raw.name+' 原始檔已變動')
+            print(raw.name,'完整檔案已變動，逐日重算 1991–2020 資料')
         assert card['station']==raw.stem and all(c[k]==card[k] for k in c)
         with open(c['id']+'.csv',encoding='utf-8-sig') as f:
             csvrows=list(csv.DictReader(f))
@@ -54,4 +57,6 @@ def check(folder):
                 check=(1 if val>=0 else -1)*int(abs(val)+Fraction(1,2))/100
                 assert r[1+i]==check,(raw,m,i,r[1+i],check)
     print('PASS',count,'station days')
-if __name__=='__main__':check(Path(sys.argv[1]))
+if __name__=='__main__':
+    if not __debug__:raise RuntimeError('請啟用檢查')
+    check(Path(sys.argv[1]),sys.argv[2:]==['--live'])

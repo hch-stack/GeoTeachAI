@@ -1,5 +1,21 @@
 # 用官方資料製圖
 
+## 第七階段官方原表與製圖
+
+[查詢 59 項指標](https://hch-stack.github.io/GeoTeachAI/official/index.html) · [AI 精簡索引](https://hch-stack.github.io/GeoTeachAI/official/finder.json)
+
+147 份不同的官方下載檔可重建 204 份年度統計表，共 47,496 筆。原檔數不等於獨立觀測來源數。臺灣鄉鎮市區涵蓋 2023 至 2025 年戶籍統計及九種作物，世界銀行新增指標涵蓋 2019 至 2022 年。請依各表記載的提供者、授權、年份與限制引用。未列出的鄉鎮不得當作零。
+
+先查 finder.json，依指標讀取分組 JSON，再查年份及地區。只有在資料符合需求時才回傳 map。跨年比較限同指標，同年不同指標只看共同地區，第一項上圖。若需重建，將 choose.py、convert.py、local_tw.py 放在同一資料夾，從空目錄執行下例。
+
+```sh
+python choose.py '2025年臺灣鄉鎮市區香蕉全年收量' --compare '2023年臺灣鄉鎮市區香蕉全年收量' --verify
+```
+
+維護者可在倉庫根目錄執行 `python official/recheck.py`，每份原檔只下載一次，逐表重建並比對。另以 `python official/stations.py` 核對 NOAA 17 站氣候統計。這些檢查無法取代[獨立來源查證](https://hch-stack.github.io/GeoTeachAI/official/crosscheck.md)。部分農業資料在不同平台有公斤級差異，請看個別表的 limit。
+
+## 原有縣市及世界土地利用範例
+
 教師可先下載下表任一 CSV，交給自己的 AI 或匯入地理製圖工坊。13 份檔案共 1,408 筆，每份均為單一指標、單一年份。若 AI 無法連網或執行程式，可直接提供下載連結，不可聲稱已經查證原站。
 
 | 下載 CSV（年份） | 指標及範圍 | 原始資料 |
@@ -58,7 +74,7 @@ python choose.py '2022年亞洲實測年降水量' --topic 降水
 
 要直接取用官方原表，可把 choose.py 與 convert.py 存在同一資料夾，於空目錄執行上面的第一或第二條指令並加上 `--verify`。程式會下載核准的原始資料、重新轉檔、逐份檢查筆數及內容校驗值後才寫出 CSV。官方修訂或讀取失敗即停止。未加此選項時只查目錄。
 
-## 引用
+## 上列原有範例引用
 
 臺灣兩份原表標示免費，適用[政府資料開放授權條款第 1 版](https://data.gov.tw/license)。重製請註明提供機關、資料集名稱與編號、年份及 GeoTeachAI 節錄與欄名整理。
 

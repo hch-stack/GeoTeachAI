@@ -14,7 +14,7 @@
 <h1>想找什麼地理資料？</h1>
 <p>查地理資料、核對來源，或用瀏覽器畫地圖。<br><a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/explore/">依問題找資料</a> · <a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/maps/">查數值、來源與 Python 製圖連結</a> · <a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/digest/">全庫輕量版</a> · <a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/studio.html">地理製圖工坊</a></p>
 <form action="directory.html" role="search"><svg aria-hidden="true" class="i"><use href="#hub1"/></svg><input type="search" name="q" aria-label="搜尋資料" placeholder="例如 臺中市、高齡、東京"><button>搜尋</button></form>
-<details><summary>想讓 AI 幫忙畫地圖？</summary>先看<a href="https://hch-stack.github.io/GeoTeachAI/official/route.json">官方資料與比較</a>，年份、地區、單位或指標不明先追問。符合內建圖再用 https://hch-stack.github.io/GeoTeachAI/studio.html?需求=完整中文句子 （保留年份、範圍、指標與圖層）。查不到時，請 AI 依<a href="https://hch-stack.github.io/GeoTeachAI/official/">官方資料查證與 CSV 指引</a>核對原表，附上 CSV 和 https://hch-stack.github.io/GeoTeachAI/?custom=1#map 。未讀取原表須明說。<br>把首頁網址貼給 AI，說明地區、年份和想比較的資料。例如「請畫 2025 年臺灣各縣市人口分布，疊上臺鐵車站」。<br><a href="https://hch-stack.github.io/GeoTeachAI/studio/zh.html">中文製圖</a>例：studio.html?製圖=2025年臺中市高齡人口比例&amp;圖層=河川、臺鐵車站。請 AI 從<a href="https://hch-stack.github.io/GeoTeachAI/studio/mix.html">完整疊圖網址</a>按主題找圖，核對來源後照抄符合全部圖層的連結。若缺資料，說明缺項。<br>統計圖使用 studio.html?map=圖號，依支援清單加 &amp;layers= 和指定代碼，逗號分隔。河川 rivers、緯線 latitude、城市 cities，臺灣全臺可選臺鐵車站 rail、補充河段 streams 與城鎮 places（取代 cities）。</details>
+<details><summary>想讓 AI 幫忙畫地圖？</summary>先看<a href="https://hch-stack.github.io/GeoTeachAI/official/finder.json">官方資料與比較</a>，年份、地區、單位或指標不明先追問。符合內建圖再用 https://hch-stack.github.io/GeoTeachAI/studio.html?需求=完整中文句子 （保留年份、範圍、指標與圖層）。查不到時，請 AI 依<a href="https://hch-stack.github.io/GeoTeachAI/official/">官方資料查證與 CSV 指引</a>核對原表，附上 CSV 和 https://hch-stack.github.io/GeoTeachAI/?custom=1#map 。未讀取原表須明說。<br>把首頁網址貼給 AI，說明地區、年份和想比較的資料。例如「請畫 2025 年臺灣各縣市人口分布，疊上臺鐵車站」。<br><a href="https://hch-stack.github.io/GeoTeachAI/studio/zh.html">中文製圖</a>例：studio.html?製圖=2025年臺中市高齡人口比例&amp;圖層=河川、臺鐵車站。請 AI 從<a href="https://hch-stack.github.io/GeoTeachAI/studio/mix.html">完整疊圖網址</a>按主題找圖，核對來源後照抄符合全部圖層的連結。若缺資料，說明缺項。<br>統計圖使用 studio.html?map=圖號，依支援清單加 &amp;layers= 和指定代碼，逗號分隔。河川 rivers、緯線 latitude、城市 cities，臺灣全臺可選臺鐵車站 rail、補充河段 streams 與城鎮 places（取代 cities）。</details>
 <div class="hot"><span>常用主題</span><a href="comparedata/population.html">世界人口</a><a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
 </div>
 <div class="wrap">
@@ -9709,7 +9709,7 @@ W3709 未滿五歲兒童發育遲緩率%</pre></details></details>
 <a class="trail" href="charts.html">← 可製圖資料</a><h1 id="title">準備製圖</h1>
 <div class="panel"><div id="options" class="choice"></div>
 <div id="local" hidden><label>選擇 Excel（.xlsx）或 CSV 檔<input id="file" type="file" accept=".xlsx,.csv"></label><p class="muted">使用第一張工作表，第一列為欄名。最多 500 列、30 欄，檔案上限 2 MB。請將公式先貼成值。檔案只在本機處理，請勿放個資。</p>
-<p><a href="official/">請 AI 找官方資料，下載範例 CSV</a></p>
+<p><a href="official/">依年份選官方資料、比較或下載 CSV</a></p>
 <div id="audit" hidden style="overflow-wrap:anywhere"><p id="evidence"></p><label id="compareLabel">數值處理<select id="compare"></select></label><p id="formula"></p><div id="paired"></div></div>
 <details id="paste"><summary>或貼上資料，試用範例</summary><textarea id="rows" aria-label="自備 CSV"></textarea><button id="read">辨識欄位</button></details>
 <label>圖表類型<select id="type"></select></label><label id="level" hidden>地圖範圍<select id="scale"><option value="auto">自動辨識範圍</option><option value="world">全球（各國 ISO 三碼）</option><option value="continent">大洲（同洲各國或各洲統計）</option><option value="county">臺灣縣市（完整名稱）</option><option value="town">臺灣鄉鎮市區（含縣市）</option></select></label><div id="mapHelp" hidden><label>數值類型<select id="measure"><option value="percent">百分比 · 分層設色圖</option><option value="intensity">密度、平均值 · 分層設色圖</option><option value="amount">總量 · 比例符號圖</option></select></label>
@@ -9723,7 +9723,7 @@ W3709 未滿五歲兒童發育遲緩率%</pre></details></details>
 <div class="plot"><img class="result" id="output" hidden alt="製圖結果"></div>
 <div class="actions"><a id="save" hidden class="btn" download>下載圖表 SVG</a><a id="csv" hidden>下載資料 CSV</a></div>
 <details><summary>處理過程</summary><p id="process"></p><p>首次載入會從 jsDelivr 取得 Python。完成後下載的是向量圖。手機可在圖表上左右滑動。<a href="chart.py">查看 Python 程式</a></p></details>
-<div id="values"></div></div></main><script src="print.js"></script><script type="module" src="studio.js?v=14"></script>
+<div id="values"></div></div></main><script src="print.js"></script><script type="module" src="studio.js?v=15"></script>
 
 <footer class="bottom"><div class="wrap">
 <a class="mark" href="./"><img src="logo.svg" alt="">GeoTeachAI</a>

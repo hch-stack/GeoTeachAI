@@ -502,7 +502,7 @@
     "verified": "https://hch-stack.github.io/GeoTeachAI/api/verified.json",
     "wmts": "https://hch-stack.github.io/GeoTeachAI/api/wmts.json",
     "options": "https://hch-stack.github.io/GeoTeachAI/api/options.json",
-    "official_selection": "https://hch-stack.github.io/GeoTeachAI/official/route.json",
+    "official_selection": "https://hch-stack.github.io/GeoTeachAI/official/finder.json",
     "tables": "https://hch-stack.github.io/GeoTeachAI/api/tables.json",
     "brazil_summary": "https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json",
     "review": "https://hch-stack.github.io/GeoTeachAI/review/index.json",

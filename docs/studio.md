@@ -49,3 +49,11 @@ GeoTeachAI 負責提供可信任的地理資料、正確的地理分析方法及
 ### 第六階段
 
 官方選表與比較以 official/sources.json 為依據。加入來源需實際取得原表，記錄欄位、時間、授權與可比名單，更新官方轉換測試及官方節錄。重建執行 python build.py。公開目錄使用受限的官方資料名稱，不接受遠端檔案參數。教師自備表格只在瀏覽器讀取。
+
+## 第七階段官方原表與製圖
+
+[查詢 59 項指標](https://hch-stack.github.io/GeoTeachAI/official/index.html) · [AI 精簡索引](https://hch-stack.github.io/GeoTeachAI/official/finder.json)
+
+147 份不同的官方下載檔可重建 204 份年度統計表，共 47,496 筆。原檔數不等於獨立觀測來源數。臺灣鄉鎮市區涵蓋 2023 至 2025 年戶籍統計及九種作物，世界銀行新增指標涵蓋 2019 至 2022 年。請依各表記載的提供者、授權、年份與限制引用。未列出的鄉鎮不得當作零。
+
+先查 finder.json，依指標讀取分組 JSON，再查年份及地區。只有在資料符合需求時才回傳 map。跨年比較限同指標，同年不同指標只看共同地區，第一項上圖。詳見[官方原表重建說明](https://hch-stack.github.io/GeoTeachAI/official/README.md)。

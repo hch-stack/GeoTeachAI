@@ -97,3 +97,11 @@ python geoteach.py C49 1
 從 [資料選擇表](official/route.json) 讀取製圖與比較網址。精確匹配才採用，缺必要條件先追問。可讀取 [官方來源清單](official/sources.json) 的 download、fields、limit、terms、same_indicator、same_year 核對原表與可比性。支援程式執行的 AI 可使用 [選表程式](official/choose.py)。單一年度的 API 和同機構跨年度查詢屬同源複核。
 
 跨年限同地區代碼與相同指標定義，百分比差額用百分點。異指標僅同年同尺度並列，按共同代碼配對，列出未配對地區，不做因果推論。世界地名用 [臺灣慣用對照](geo/world-tw.json) 顯示，不以譯名合併代碼。圖上測站、車站及其他參考地物各有自己的時點。
+
+## 第七階段官方原表與製圖
+
+[查詢 59 項指標](https://hch-stack.github.io/GeoTeachAI/official/index.html) · [AI 精簡索引](https://hch-stack.github.io/GeoTeachAI/official/finder.json)
+
+147 份不同的官方下載檔可重建 204 份年度統計表，共 47,496 筆。原檔數不等於獨立觀測來源數。臺灣鄉鎮市區涵蓋 2023 至 2025 年戶籍統計及九種作物，世界銀行新增指標涵蓋 2019 至 2022 年。請依各表記載的提供者、授權、年份與限制引用。未列出的鄉鎮不得當作零。
+
+先查 finder.json，依指標讀取分組 JSON，再查年份及地區。只有在資料符合需求時才回傳 map。跨年比較限同指標，同年不同指標只看共同地區，第一項上圖。詳見[官方原表重建說明](https://hch-stack.github.io/GeoTeachAI/official/README.md)。

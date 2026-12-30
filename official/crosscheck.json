@@ -1,0 +1,101 @@
+{
+  "us": {
+    "scope": "美國 50 州及華盛頓特區常住人口",
+    "date": "2020-04-01",
+    "unit": "人",
+    "provenance": "independent_estimate_same_publisher",
+    "independent_estimate": true,
+    "independent_second_enumeration": false,
+    "publisher": "U.S. Census Bureau",
+    "sources": [
+      "https://www.census.gov/newsroom/press-releases/2021/2020-census-apportionment-results.html",
+      "https://www.census.gov/newsroom/press-releases/2020/2020-demographic-analysis-estimates.html",
+      "https://www2.census.gov/programs-surveys/popest/tables/2020/2020-demographic-analysis-estimates/table-1.xlsx"
+    ],
+    "table_sha256": "68eb98ed9ab4a5a00eaeef5661b42ce8233380721408ee7c4a36c4694fc6b914",
+    "census": 331449281,
+    "estimate": {
+      "low": 330730000,
+      "middle": 332601000,
+      "high": 335514000,
+      "precision_people": 1000
+    },
+    "census_minus_middle": -1151719,
+    "in_scenario_range": true,
+    "limit": "獨立人口估計，非第二次普查。低中高為情境，非信賴區間。不得推論各州結果或直接認定漏計。"
+  },
+  "us_survey": {
+    "source": "https://www.census.gov/newsroom/press-releases/2022/2020-census-estimates-of-undercount-and-overcount.html",
+    "date": "2020-04-01",
+    "publisher": "U.S. Census Bureau",
+    "provenance": "independent_sample_linked_to_census",
+    "comparable_resident_total": false,
+    "scope": "美國家戶人口，不含集體居住處所與阿拉斯加偏遠地區",
+    "net_coverage_error_percent": -0.24,
+    "standard_error_percentage_points": 0.25,
+    "significant": false,
+    "limit": "另抽樣調查後與普查紀錄比對。母體不同，不能換算或補正全國常住人口。"
+  },
+  "taiwan": {
+    "provenance": "same_population_register",
+    "independent_estimate": false,
+    "sources": [
+      "https://data.gov.tw/dataset/77132",
+      "https://data.gov.tw/dataset/14229"
+    ],
+    "scope": "臺灣年末戶籍人口",
+    "indicators": [
+      "扶養比",
+      "老化指數"
+    ],
+    "checks": [
+      {
+        "year": 2022,
+        "towns": 368,
+        "counties": 22,
+        "matched_values": 44,
+        "ages_sha256": "d6f1ff75b4d8e55d599e225de549655d5038ab222176c7e33fe2f00dd66f9e03",
+        "county_csv": {
+          "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11100&ymt=11100",
+          "sha256": "acc2d3a40e1500c16836477e5cc743fa500df9214c041a1f7fb6ef44e3665cc8"
+        }
+      },
+      {
+        "year": 2023,
+        "towns": 368,
+        "counties": 22,
+        "matched_values": 44,
+        "ages_sha256": "41c00ba57fb23ad7441ccdd782fed46db3e24c393cc46a13a1ed983c6215b280",
+        "county_csv": {
+          "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11200&ymt=11200",
+          "sha256": "9f46f85ed5199daddfa8e3bf4462d4a0d76cb19ce3d304cdccff057b16213cb3"
+        }
+      },
+      {
+        "year": 2024,
+        "towns": 368,
+        "counties": 22,
+        "matched_values": 44,
+        "ages_sha256": "5328c90da584d55383dcf309003af2163eefe959513676689e0f5aa4b84b5797",
+        "county_csv": {
+          "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11300&ymt=11300",
+          "sha256": "ae49a39b9122eb0ae4bc4e9375b73497cdb87dc0a59360f6d6d1bd5e3b916268"
+        }
+      },
+      {
+        "year": 2025,
+        "towns": 368,
+        "counties": 22,
+        "matched_values": 44,
+        "ages_sha256": "7e2e5d143110242486eefd671e6cda08014c79d28e1b0da4a5a26b1a3c51e6ca",
+        "county_csv": {
+          "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11400&ymt=11400",
+          "sha256": "3c851abfea7bfcd78dc26192cff083885e0bf7e15c4ff977fbcc2f01a6edec1a"
+        }
+      }
+    ],
+    "live_county_csv": true,
+    "live_township_data": false,
+    "limit": "戶政司分齡節錄與統計處年末比率同屬戶籍統計，只能驗證彙整及抄錄。"
+  }
+}

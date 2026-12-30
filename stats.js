@@ -224,10 +224,10 @@ try{
  const {args,key,layers,valid,focus}=parseMap(location)
  if(!valid&&args.size===1&&args.has('製圖')&&!location.hash){
   const label=args.get('製圖').trim().replaceAll('台','臺').replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'')
-  if(/^\d{4}年(?:全球|臺灣縣市)/.test(label)){
+  if(/^\d{4}年(?:全球|臺灣縣市|臺灣鄉鎮市區)/.test(label)){
    try{
-    const {series}=await load('official/route.json')
-    if(Object.hasOwn(series,label))location.replace('./?官方='+encodeURIComponent(label)+'#map')
+    const {series}=await load('official/finder.json')
+    if(series.some(s=>s.years.some(y=>y+'年'+s.label===label)))location.replace('./?官方='+encodeURIComponent(label)+'#map')
    }catch{ /* Keep the ordinary search available offline. */ }
   }
  }

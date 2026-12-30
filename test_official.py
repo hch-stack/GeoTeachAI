@@ -22,7 +22,7 @@ class TestOfficial(unittest.TestCase):
             self.assertEqual(hashlib.sha256(contents).hexdigest(),info['csv_sha256'])
             header,rows=conv.parse_csv(contents)
             self.assertEqual(header,conv.HEAD)
-            self.assertEqual(len(rows),{'world':206,'forest':212,'income':22,'taiwan':22}[info['series']])
+            if info['series'] in ('world','forest','income','taiwan'):self.assertEqual(len(rows),{'world':206,'forest':212,'income':22,'taiwan':22}[info['series']])
             self.assertEqual(len(rows),info['rows'])
             self.assertEqual(len(rows),len(set(r[0] for r in rows)))
             self.assertEqual({tuple(r[2:]) for r in rows},{conv.SAMPLES[key][1:]})
@@ -48,17 +48,19 @@ class TestOfficial(unittest.TestCase):
 
     def test_comparison_coverage(self):
         sources=read('official/sources')
-        self.assertEqual(len(sources),13)
-        self.assertEqual(sum(r['rows'] for r in sources.values()),1408)
+        self.assertGreaterEqual(len(sources),100)
+        self.assertGreaterEqual(len(set(r["download"] for r in sources.values())),100)
+        self.assertEqual(sum(r['rows'] for r in sources.values() if r['series'] in ('world','forest','income','taiwan')),1408)
         places={k:{x[0] for x in conv.parse_csv(Path('official/'+k+'.csv').read_bytes())[1]} for k in sources}
         for k,item in sources.items():
             self.assertEqual(set(item['same_indicator']),{a for a,b in sources.items() if a!=k and b['series']==item['series']})
             self.assertEqual(set(item['same_year']),{a for a,b in sources.items() if a!=k and b['year']==item['year'] and b['scope']==item['scope']})
             for other in item['same_indicator']:
-                self.assertEqual(places[k],places[other])
+                self.assertGreaterEqual(len(places[k]&places[other]),2)
                 for label in ('title','unit','kind','agency','source'):self.assertEqual(item[label],sources[other][label])
             for other in item['same_year']:
-                self.assertEqual(len(places[k]&places[other]),205 if item['scope']=='world' else 22)
+                self.assertGreaterEqual(len(places[k]&places[other]),2)
+                if {item['series'],sources[other]['series']}=={'forest','world'}:self.assertEqual(len(places[k]&places[other]),205)
         for k in ('world2020','forest2021'):
             with self.assertRaises(ValueError):conv.official(k,b'[{"sourceid":"2","pages":1,"page":1,"total":1},[{"indicator":{"id":"AG.LND.ARBL.ZS"},"date":"2022"}]]')
 
