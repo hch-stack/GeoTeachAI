@@ -1,7 +1,7 @@
 import {inspect,match,combine,share} from './official-csv.js?v=15'
 const $=id=>document.getElementById(id),args=new URLSearchParams(location.search)
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
-const own=args.has('官方')||args.size===1&&args.get('custom')==='1',id=args.get('id')
+const own=args.has('探究')||args.has('官方')||args.size===1&&args.get('custom')==='1',id=args.get('id')
 let continents={},runtime,all,current,table,serial=0
 const charts={coordinates:'經緯網與定位圖',map:'分層設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
 function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
@@ -314,7 +314,7 @@ function pairTable(a,b,result,names){
  box.append(detail)
 }
 async function standard(data,py,token,preset=null){
- const refs=preset?.refs||await request('official/sources.json?v=9')
+ const refs=preset?.refs||await request('official/sources.json?v=10')
  const scope=/^[A-Z]{3}$/.test(data.values.keys().next().value)?'world':data.values.keys().next().value.length===3?'county':'town'
  const key=Object.keys(refs).find(k=>refs[k].title===data.title&&refs[k].year===data.year&&refs[k].scope===scope)
  let note='來源為檔案自述，尚未查證。'
@@ -365,6 +365,23 @@ async function standard(data,py,token,preset=null){
     }
     $('formula').textContent=(result.delta?data.year+' 年減 '+b.year+' 年，單位為'+unit:'地圖只畫第一項。兩項只並列，無法據此推論因果')+'。共同地區 '+values.length+' 筆。'+(result.excluded.length?'排除未配對地區 '+result.excluded.join('、')+'。':'')+b.agency+' '+b.year+' 年 · '+b.url+' '+refs[other].limit
     pairTable(data,b,result,names)
+    if(!result.delta&&preset&&data.mode!=='amount'&&b.mode!=='amount'){
+     await loadQuestion(py)
+     if(v!==serial)return
+     py.globals.set('pair_json',JSON.stringify(result.pairs))
+     const rho=py.runPython('rank_association(json.loads(pair_json))')
+     if(rho!=null)$('formula').textContent+=' 共同地區的斯皮爾曼等級相關係數為 '+rho+'，各區等權。此數值描述排序關係，不能推論因果。'
+    }
+    if(!result.delta&&preset){
+     const swap=new URL(location.href)
+     swap.search=new URLSearchParams(args).toString()
+     swap.searchParams.set('官方',officialName(refs[other]))
+     swap.searchParams.set('比較',officialName(refs[key]))
+     swap.hash='map'
+     const link=document.createElement('a')
+     link.href=swap.href;link.textContent='改看另一張圖（相同地區）'
+     $('paired').append(link)
+    }
    }else if(menu.value==='share'){
     values=share(data,await request('api/C08.json'))
     title+='占比';mode='percent';unit='%';credit+='／內政部 C08'
@@ -372,8 +389,13 @@ async function standard(data,py,token,preset=null){
    }
    if(v!==serial)return
    if(preset){
+    const hi=Math.max(...values.map(x=>Number(x[1]))),lo=Math.min(...values.map(x=>Number(x[1])))
+    const labelsFor=n=>values.filter(x=>Number(x[1])===n).map(x=>x[0]).join('、')
+    $('formula').textContent+=' 有資料地區中最高為 '+labelsFor(hi)+'（'+hi+unit+'），最低為 '+labelsFor(lo)+'（'+lo+unit+'）。'
     const link=new URL(location.href)
+    link.search=new URLSearchParams(args).toString()
     link.searchParams.delete('比較')
+    link.hash='map'
     if(other)link.searchParams.set('比較',officialName(refs[other]))
     history.replaceState(null,'',link)
    }
@@ -386,6 +408,11 @@ async function standard(data,py,token,preset=null){
  return menu.onchange()
 }
 const officialName=r=>r.year+'年'+({world:'全球',county:'臺灣縣市',town:'臺灣鄉鎮市區'}[r.scope])+r.title
+let questionModule
+async function loadQuestion(py){
+ if(!questionModule)questionModule=request('official/intent.py?v=10b',false).then(code=>py.runPython(code))
+ await questionModule
+}
 async function officialMap(){
  clear();const token=serial
  $('go').disabled=true
@@ -393,15 +420,21 @@ async function officialMap(){
  $('rows').value=''
  status('正在核對資料來源和檔案版本…')
  try{
-  if(args.getAll('官方').length!==1||args.size!==1+Number(args.has('比較'))||!args.get('官方')||args.has('比較')&&!args.get('比較'))throw Error()
-  const refs=await request('official/sources.json?v=9')
+  if(args.getAll('官方').length!==1||args.size!==1+Number(args.has('比較'))+Number(args.has('圖層'))||!args.get('官方')||args.has('比較')&&!args.get('比較'))throw Error()
+  const refs=await request('official/sources.json?v=10')
   const keyFor=name=>Object.keys(refs).find(k=>officialName(refs[k])===name.replaceAll('台','臺'))
   const key=keyFor(args.get('官方')),other=args.has('比較')?keyFor(args.get('比較')):null
   if(!key||other===undefined)throw Error()
+  const requested=args.has('圖層')?args.get('圖層').split(','):[]
+  const valid=refs[key].scope==='world'?['cities','rivers','latitude']:['weather','rail','places','streams','latitude','rivers']
+  if(requested.length>2||new Set(requested).size!==requested.length||requested.some(k=>!valid.includes(k)))throw Error('製圖 CSV｜請確認地區與圖層。')
   const py=await python()
   const data=await snapshot(key,refs,py)
   if(token!==serial)return
   if(await standard(data,py,token,{refs,other})){
+   const checks=[...$('ownChecks').querySelectorAll('input')]
+   if(requested.some(k=>!checks.some(c=>c.value===k)))throw Error('製圖 CSV｜圖層無法套用。')
+   for(const c of checks)c.checked=requested.includes(c.value)
    await run()
    if(!$('output').hidden&&scrollY<50)$('go').scrollIntoView({block:'start'})
   }
@@ -447,7 +480,7 @@ async function start(){
  $('share').hidden=$('details').hidden=true;$('local').hidden=false
  $('process').textContent='Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
  for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分層設色或比例符號）':charts[type],type))
- const initial=location.hash==='#map'?'map':'line'
+ const initial=own&&(args.has('探究')||args.has('官方')||location.hash==='#map')?'map':'line'
  $('type').value=initial;$('rows').value=examples[initial]
  const locations=request('geo/continents.json').then(data=>{continents=data;previewScale()}).catch(()=>{continents=null;previewScale()})
  $('sampleScale').onchange=()=>{
@@ -471,6 +504,25 @@ async function start(){
  $('read').onclick=()=>read(null)
  $('author').oninput=()=>{clear();status('請重新製圖。')}
  $('type').onchange=()=>{if([...Object.values(examples),...Object.values(demos)].includes($('rows').value)&&$('author').value==='教學虛構示例'){$('rows').value=examples[$('type').value];read(null,true)}else fields()}
+ if(args.has('探究')){
+  $('rows').value='';$('go').disabled=true;$('title').textContent='依問題選擇製圖資料'
+  if(args.size!==1||!args.get('探究')||args.get('探究').length>350)return status('請只輸入一個簡短問題。',true)
+  try{
+   status('正在確認地區、年份、指標和圖層…')
+   const [py,finder]=await Promise.all([python(),request('official/finder.json?v=10',false)])
+   await loadQuestion(py)
+   py.globals.set('teacher_request',JSON.stringify([args.get('探究'),JSON.parse(finder)]))
+   const result=JSON.parse(py.runPython('json.dumps(resolve(*json.loads(teacher_request)),ensure_ascii=False)'))
+   if(result.action!=='resolved'){
+    status(result.ask,true)
+    $('title').textContent='製圖前需要確認'
+    return
+   }
+   args.delete('探究');args.set('官方',result.labels[0])
+   if(result.labels[1])args.set('比較',result.labels[1])
+   if(result.layers.length)args.set('圖層',result.layers.join(','))
+  }catch(e){return status('未能讀取問題或目錄，請重新載入，或從官方資料清單選擇。',true)}
+ }
  if(args.has('官方')){await locations;return officialMap()}
  $('paste').open=true
  return read(null,true)

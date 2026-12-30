@@ -190,7 +190,7 @@ def pairs(name,raw):
     if not match:
         raise ValueError('無此臺灣鄉鎮資料表。')
     metric,year=match.groups()
-    if int(year)>=2023 and metric[:3] in CROPS and metric[3:] in ('area','harvest'):
+    if int(year)>=2021 and metric[:3] in CROPS and metric[3:] in ('area','harvest'):
         data,_=agricultural(raw,int(year),metric[:3])
         col=0 if metric[3:]=='area' else 3
         return sorted((place,values[col]) for place,values in data.items())

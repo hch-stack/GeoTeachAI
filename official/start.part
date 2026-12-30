@@ -1,6 +1,10 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 查證與製圖｜GeoTeachAI</title><link rel="stylesheet" href="guide.css">
 <a href="../">← 地理教學 AI</a>
-<h1>選指標，再選年份</h1>
+<h1>想畫什麼地圖？</h1>
+<form action="../#map" method="get"><label for="question">請寫明地區、年份和想比較的資料</label>
+<input id="question" name="探究" type="text" maxlength="350" required style="box-sizing:border-box;width:100%;padding:.8rem;font:inherit;margin:.6rem 0" placeholder="例如 2023年全球各國人口，加上河川"><button>用瀏覽器畫圖</button></form>
+<p>只輸入公開的製圖條件，請勿填入個資。也可以從下方清單選資料。</p>
+<p>給 AI 的快速用法　把教師的完整中文問題編碼後放入 https://hch-stack.github.io/GeoTeachAI/?探究=問題#map 。能執行 Python 時用 <code>python flow.zip "完整中文問題"</code>。缺少必要條件先追問。<a href="../?探究=比較2018到2025年臺灣各鄉鎮高齡人口比例變化加上河川和臺鐵車站#map">試看人口老化範例</a></p>
 <p>@@DATA@@</p>
 <p>老師可直接點下方指標，選「直接製圖」。若交給 AI，請說明地區、年份和想比較的資料。</p>
 <h2>AI 如何取用</h2>
@@ -8,5 +12,5 @@
 <p>能連網執行 Python 時，下載 <a href="https://hch-stack.github.io/GeoTeachAI/official/flow.zip">flow.zip</a>，執行 <code>python flow.zip "2023年全球總人口"</code>，把引號內換成所需年份和完整指標。只在 verified 為 true 時說明原表已核對。</p>
 <p>若 Python 無法連網，下載 <a href="https://hch-stack.github.io/GeoTeachAI/official/offline.zip">offline.zip</a> 後以相同方式執行，改用站內留存資料並說明未即時查證。<a href="flow.md">跨年比較與使用說明</a></p>
 <h2>查詢資料</h2>
-<p>找不到主題？<a href="../studio/zh.html">查其他地圖</a> · <a href="../directory.html">搜尋全部資料</a></p>
+<p>找不到主題？<a href="../studio/zh.html">查其他地圖</a> · <a href="crosscheck.md">查證範例</a> · <a href="../directory.html">搜尋全部資料</a></p>
 <ul>@@LIST@@</ul></html>

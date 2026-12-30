@@ -20,6 +20,9 @@ else:
 # WDI's annual snapshots are estimates where indicated by the publisher.
 # Deliberately omit AG.LND.PRCP.MM, a long-term mean, from annual comparisons.
 SERIES = """
+ER.H2O.INTR.K3 境內可再生淡水資源量 十億立方公尺 總量 FAO 境內形成的多年平均可再生水資源量，非該年實測降雨或用水量，不可比較年度變化。
+ER.H2O.INTR.PC 人均境內可再生淡水資源量 立方公尺／人 強度 FAO 境內多年平均可再生淡水資源量除以人口，變化不代表當年降水量改變。
+AG.LND.CREL.HA 穀物收穫面積 公頃 總量 FAO 多期作可重複計算，不代表實際土地覆蓋。
 NY.GDP.MKTP.CD 國內生產毛額 當期美元 總量 各國統計機關等 按當年價格及匯率換算，跨年名目差額不等同實質成長。
 NY.GDP.PCAP.CD 平均每人國內生產毛額 當期美元／人 強度 各國統計機關等 當期美元GDP除以年中人口，非個人所得或購買力平價。
 IT.NET.USER.ZS 網際網路使用人口占比 % 百分比 國際電信聯合會 近三個月曾使用網際網路的人口占比，非家戶連線率。
@@ -88,6 +91,8 @@ def build(cache, output):
         info, = [m for m in meta if m['id']==code and m['source']['id']=='2']
         agency = '世界銀行 WDI／'+owner
         for year in ('2018','2019','2020','2021','2022','2023'):
+            if code.startswith('ER.H2O.') and year=='2023':continue
+            if code=='ER.H2O.INTR.K3' and year!='2022':continue
             key = series+year
             url = f'https://api.worldbank.org/v2/country/all/indicator/{code}?date={year}&format=json&per_page=400'
             raw = cached(cache/key, url)

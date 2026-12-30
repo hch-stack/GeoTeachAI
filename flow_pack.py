@@ -7,7 +7,7 @@ def publish():
     paths=['geo/world.json','geo/county.json','geo/town.json','overlay-world.json','overlay-tw.json']
     assets={p:hashlib.sha256(Path(p).read_bytes()).hexdigest() for p in paths}
     records={r['key']:record_hash(r) for path in sorted((base/'groups').glob('*.json')) for r in json.loads(path.read_text()).values()}
-    files={k+'.py':(base/(k+'.py')).read_bytes() for k in ('choose','convert','local_tw','flow')}
+    files={k+'.py':(base/(k+'.py')).read_bytes() for k in ('choose','convert','local_tw','flow','intent')}
     files['pins.py']=('ASSETS='+repr(assets)+'\nRECORDS='+repr(records)).encode()
     files['rendering.py']=b'\n'.join(Path(k+'.py').read_bytes() for k in ('chart','stat_plot','print_svg'))
     files['__main__.py']=b"""from flow import main

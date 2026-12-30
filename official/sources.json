@@ -120,7 +120,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "taiwan2022": {
@@ -337,7 +340,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "forest2020": {
@@ -400,7 +405,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "world2021": {
@@ -463,7 +470,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "forest2021": {
@@ -526,7 +535,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "forest2022": {
@@ -589,7 +600,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "twlocalhomes2023": {
@@ -1934,7 +1948,9 @@
     "series": "twlocal601area",
     "same_indicator": [
       "twlocal601area2024",
-      "twlocal601area2025"
+      "twlocal601area2025",
+      "twlocal601area2021",
+      "twlocal601area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -1992,7 +2008,9 @@
     "series": "twlocal601harvest",
     "same_indicator": [
       "twlocal601harvest2024",
-      "twlocal601harvest2025"
+      "twlocal601harvest2025",
+      "twlocal601harvest2021",
+      "twlocal601harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2050,7 +2068,9 @@
     "series": "twlocal602area",
     "same_indicator": [
       "twlocal602area2024",
-      "twlocal602area2025"
+      "twlocal602area2025",
+      "twlocal602area2021",
+      "twlocal602area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2108,7 +2128,9 @@
     "series": "twlocal602harvest",
     "same_indicator": [
       "twlocal602harvest2024",
-      "twlocal602harvest2025"
+      "twlocal602harvest2025",
+      "twlocal602harvest2021",
+      "twlocal602harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2166,7 +2188,9 @@
     "series": "twlocal620area",
     "same_indicator": [
       "twlocal620area2024",
-      "twlocal620area2025"
+      "twlocal620area2025",
+      "twlocal620area2021",
+      "twlocal620area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2224,7 +2248,9 @@
     "series": "twlocal620harvest",
     "same_indicator": [
       "twlocal620harvest2024",
-      "twlocal620harvest2025"
+      "twlocal620harvest2025",
+      "twlocal620harvest2021",
+      "twlocal620harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2282,7 +2308,9 @@
     "series": "twlocal621area",
     "same_indicator": [
       "twlocal621area2024",
-      "twlocal621area2025"
+      "twlocal621area2025",
+      "twlocal621area2021",
+      "twlocal621area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2340,7 +2368,9 @@
     "series": "twlocal621harvest",
     "same_indicator": [
       "twlocal621harvest2024",
-      "twlocal621harvest2025"
+      "twlocal621harvest2025",
+      "twlocal621harvest2021",
+      "twlocal621harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2398,7 +2428,9 @@
     "series": "twlocal305area",
     "same_indicator": [
       "twlocal305area2024",
-      "twlocal305area2025"
+      "twlocal305area2025",
+      "twlocal305area2021",
+      "twlocal305area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2456,7 +2488,9 @@
     "series": "twlocal305harvest",
     "same_indicator": [
       "twlocal305harvest2024",
-      "twlocal305harvest2025"
+      "twlocal305harvest2025",
+      "twlocal305harvest2021",
+      "twlocal305harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2514,7 +2548,9 @@
     "series": "twlocal419area",
     "same_indicator": [
       "twlocal419area2024",
-      "twlocal419area2025"
+      "twlocal419area2025",
+      "twlocal419area2021",
+      "twlocal419area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2572,7 +2608,9 @@
     "series": "twlocal419harvest",
     "same_indicator": [
       "twlocal419harvest2024",
-      "twlocal419harvest2025"
+      "twlocal419harvest2025",
+      "twlocal419harvest2021",
+      "twlocal419harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2630,7 +2668,9 @@
     "series": "twlocal001area",
     "same_indicator": [
       "twlocal001area2024",
-      "twlocal001area2025"
+      "twlocal001area2025",
+      "twlocal001area2021",
+      "twlocal001area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2688,7 +2728,9 @@
     "series": "twlocal001harvest",
     "same_indicator": [
       "twlocal001harvest2024",
-      "twlocal001harvest2025"
+      "twlocal001harvest2025",
+      "twlocal001harvest2021",
+      "twlocal001harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2746,7 +2788,9 @@
     "series": "twlocal002area",
     "same_indicator": [
       "twlocal002area2024",
-      "twlocal002area2025"
+      "twlocal002area2025",
+      "twlocal002area2021",
+      "twlocal002area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2804,7 +2848,9 @@
     "series": "twlocal002harvest",
     "same_indicator": [
       "twlocal002harvest2024",
-      "twlocal002harvest2025"
+      "twlocal002harvest2025",
+      "twlocal002harvest2021",
+      "twlocal002harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2862,7 +2908,9 @@
     "series": "twlocal201area",
     "same_indicator": [
       "twlocal201area2024",
-      "twlocal201area2025"
+      "twlocal201area2025",
+      "twlocal201area2021",
+      "twlocal201area2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -2920,7 +2968,9 @@
     "series": "twlocal201harvest",
     "same_indicator": [
       "twlocal201harvest2024",
-      "twlocal201harvest2025"
+      "twlocal201harvest2025",
+      "twlocal201harvest2021",
+      "twlocal201harvest2022"
     ],
     "same_year": [
       "twlocalhomes2023",
@@ -4295,7 +4345,9 @@
     "series": "twlocal601area",
     "same_indicator": [
       "twlocal601area2023",
-      "twlocal601area2025"
+      "twlocal601area2025",
+      "twlocal601area2021",
+      "twlocal601area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4353,7 +4405,9 @@
     "series": "twlocal601harvest",
     "same_indicator": [
       "twlocal601harvest2023",
-      "twlocal601harvest2025"
+      "twlocal601harvest2025",
+      "twlocal601harvest2021",
+      "twlocal601harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4411,7 +4465,9 @@
     "series": "twlocal602area",
     "same_indicator": [
       "twlocal602area2023",
-      "twlocal602area2025"
+      "twlocal602area2025",
+      "twlocal602area2021",
+      "twlocal602area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4469,7 +4525,9 @@
     "series": "twlocal602harvest",
     "same_indicator": [
       "twlocal602harvest2023",
-      "twlocal602harvest2025"
+      "twlocal602harvest2025",
+      "twlocal602harvest2021",
+      "twlocal602harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4527,7 +4585,9 @@
     "series": "twlocal620area",
     "same_indicator": [
       "twlocal620area2023",
-      "twlocal620area2025"
+      "twlocal620area2025",
+      "twlocal620area2021",
+      "twlocal620area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4585,7 +4645,9 @@
     "series": "twlocal620harvest",
     "same_indicator": [
       "twlocal620harvest2023",
-      "twlocal620harvest2025"
+      "twlocal620harvest2025",
+      "twlocal620harvest2021",
+      "twlocal620harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4643,7 +4705,9 @@
     "series": "twlocal621area",
     "same_indicator": [
       "twlocal621area2023",
-      "twlocal621area2025"
+      "twlocal621area2025",
+      "twlocal621area2021",
+      "twlocal621area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4701,7 +4765,9 @@
     "series": "twlocal621harvest",
     "same_indicator": [
       "twlocal621harvest2023",
-      "twlocal621harvest2025"
+      "twlocal621harvest2025",
+      "twlocal621harvest2021",
+      "twlocal621harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4759,7 +4825,9 @@
     "series": "twlocal305area",
     "same_indicator": [
       "twlocal305area2023",
-      "twlocal305area2025"
+      "twlocal305area2025",
+      "twlocal305area2021",
+      "twlocal305area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4817,7 +4885,9 @@
     "series": "twlocal305harvest",
     "same_indicator": [
       "twlocal305harvest2023",
-      "twlocal305harvest2025"
+      "twlocal305harvest2025",
+      "twlocal305harvest2021",
+      "twlocal305harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4875,7 +4945,9 @@
     "series": "twlocal419area",
     "same_indicator": [
       "twlocal419area2023",
-      "twlocal419area2025"
+      "twlocal419area2025",
+      "twlocal419area2021",
+      "twlocal419area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4933,7 +5005,9 @@
     "series": "twlocal419harvest",
     "same_indicator": [
       "twlocal419harvest2023",
-      "twlocal419harvest2025"
+      "twlocal419harvest2025",
+      "twlocal419harvest2021",
+      "twlocal419harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -4991,7 +5065,9 @@
     "series": "twlocal001area",
     "same_indicator": [
       "twlocal001area2023",
-      "twlocal001area2025"
+      "twlocal001area2025",
+      "twlocal001area2021",
+      "twlocal001area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -5049,7 +5125,9 @@
     "series": "twlocal001harvest",
     "same_indicator": [
       "twlocal001harvest2023",
-      "twlocal001harvest2025"
+      "twlocal001harvest2025",
+      "twlocal001harvest2021",
+      "twlocal001harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -5107,7 +5185,9 @@
     "series": "twlocal002area",
     "same_indicator": [
       "twlocal002area2023",
-      "twlocal002area2025"
+      "twlocal002area2025",
+      "twlocal002area2021",
+      "twlocal002area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -5165,7 +5245,9 @@
     "series": "twlocal002harvest",
     "same_indicator": [
       "twlocal002harvest2023",
-      "twlocal002harvest2025"
+      "twlocal002harvest2025",
+      "twlocal002harvest2021",
+      "twlocal002harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -5223,7 +5305,9 @@
     "series": "twlocal201area",
     "same_indicator": [
       "twlocal201area2023",
-      "twlocal201area2025"
+      "twlocal201area2025",
+      "twlocal201area2021",
+      "twlocal201area2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -5281,7 +5365,9 @@
     "series": "twlocal201harvest",
     "same_indicator": [
       "twlocal201harvest2023",
-      "twlocal201harvest2025"
+      "twlocal201harvest2025",
+      "twlocal201harvest2021",
+      "twlocal201harvest2022"
     ],
     "same_year": [
       "twlocalhomes2024",
@@ -6656,7 +6742,9 @@
     "series": "twlocal601area",
     "same_indicator": [
       "twlocal601area2023",
-      "twlocal601area2024"
+      "twlocal601area2024",
+      "twlocal601area2021",
+      "twlocal601area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -6714,7 +6802,9 @@
     "series": "twlocal601harvest",
     "same_indicator": [
       "twlocal601harvest2023",
-      "twlocal601harvest2024"
+      "twlocal601harvest2024",
+      "twlocal601harvest2021",
+      "twlocal601harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -6772,7 +6862,9 @@
     "series": "twlocal602area",
     "same_indicator": [
       "twlocal602area2023",
-      "twlocal602area2024"
+      "twlocal602area2024",
+      "twlocal602area2021",
+      "twlocal602area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -6830,7 +6922,9 @@
     "series": "twlocal602harvest",
     "same_indicator": [
       "twlocal602harvest2023",
-      "twlocal602harvest2024"
+      "twlocal602harvest2024",
+      "twlocal602harvest2021",
+      "twlocal602harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -6888,7 +6982,9 @@
     "series": "twlocal620area",
     "same_indicator": [
       "twlocal620area2023",
-      "twlocal620area2024"
+      "twlocal620area2024",
+      "twlocal620area2021",
+      "twlocal620area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -6946,7 +7042,9 @@
     "series": "twlocal620harvest",
     "same_indicator": [
       "twlocal620harvest2023",
-      "twlocal620harvest2024"
+      "twlocal620harvest2024",
+      "twlocal620harvest2021",
+      "twlocal620harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7004,7 +7102,9 @@
     "series": "twlocal621area",
     "same_indicator": [
       "twlocal621area2023",
-      "twlocal621area2024"
+      "twlocal621area2024",
+      "twlocal621area2021",
+      "twlocal621area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7062,7 +7162,9 @@
     "series": "twlocal621harvest",
     "same_indicator": [
       "twlocal621harvest2023",
-      "twlocal621harvest2024"
+      "twlocal621harvest2024",
+      "twlocal621harvest2021",
+      "twlocal621harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7120,7 +7222,9 @@
     "series": "twlocal305area",
     "same_indicator": [
       "twlocal305area2023",
-      "twlocal305area2024"
+      "twlocal305area2024",
+      "twlocal305area2021",
+      "twlocal305area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7178,7 +7282,9 @@
     "series": "twlocal305harvest",
     "same_indicator": [
       "twlocal305harvest2023",
-      "twlocal305harvest2024"
+      "twlocal305harvest2024",
+      "twlocal305harvest2021",
+      "twlocal305harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7236,7 +7342,9 @@
     "series": "twlocal419area",
     "same_indicator": [
       "twlocal419area2023",
-      "twlocal419area2024"
+      "twlocal419area2024",
+      "twlocal419area2021",
+      "twlocal419area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7294,7 +7402,9 @@
     "series": "twlocal419harvest",
     "same_indicator": [
       "twlocal419harvest2023",
-      "twlocal419harvest2024"
+      "twlocal419harvest2024",
+      "twlocal419harvest2021",
+      "twlocal419harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7352,7 +7462,9 @@
     "series": "twlocal001area",
     "same_indicator": [
       "twlocal001area2023",
-      "twlocal001area2024"
+      "twlocal001area2024",
+      "twlocal001area2021",
+      "twlocal001area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7410,7 +7522,9 @@
     "series": "twlocal001harvest",
     "same_indicator": [
       "twlocal001harvest2023",
-      "twlocal001harvest2024"
+      "twlocal001harvest2024",
+      "twlocal001harvest2021",
+      "twlocal001harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7468,7 +7582,9 @@
     "series": "twlocal002area",
     "same_indicator": [
       "twlocal002area2023",
-      "twlocal002area2024"
+      "twlocal002area2024",
+      "twlocal002area2021",
+      "twlocal002area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7526,7 +7642,9 @@
     "series": "twlocal002harvest",
     "same_indicator": [
       "twlocal002harvest2023",
-      "twlocal002harvest2024"
+      "twlocal002harvest2024",
+      "twlocal002harvest2021",
+      "twlocal002harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7584,7 +7702,9 @@
     "series": "twlocal201area",
     "same_indicator": [
       "twlocal201area2023",
-      "twlocal201area2024"
+      "twlocal201area2024",
+      "twlocal201area2021",
+      "twlocal201area2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7642,7 +7762,9 @@
     "series": "twlocal201harvest",
     "same_indicator": [
       "twlocal201harvest2023",
-      "twlocal201harvest2024"
+      "twlocal201harvest2024",
+      "twlocal201harvest2021",
+      "twlocal201harvest2022"
     ],
     "same_year": [
       "twlocalhomes2025",
@@ -7737,7 +7859,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdisppoptotl2020": {
@@ -7804,7 +7928,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdisppoptotl2021": {
@@ -7871,7 +7997,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdisppoptotl2022": {
@@ -7938,7 +8066,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdisppop65uptozs2019": {
@@ -8003,7 +8134,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdisppop65uptozs2020": {
@@ -8070,7 +8203,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdisppop65uptozs2021": {
@@ -8137,7 +8272,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdisppop65uptozs2022": {
@@ -8204,7 +8341,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdisppop0014tozs2019": {
@@ -8269,7 +8409,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdisppop0014tozs2020": {
@@ -8336,7 +8478,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdisppop0014tozs2021": {
@@ -8403,7 +8547,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdisppop0014tozs2022": {
@@ -8470,7 +8616,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdisppop1564tozs2019": {
@@ -8535,7 +8684,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdisppop1564tozs2020": {
@@ -8602,7 +8753,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdisppop1564tozs2021": {
@@ -8669,7 +8822,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdisppop1564tozs2022": {
@@ -8736,7 +8891,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdispurbtotlinzs2019": {
@@ -8801,7 +8959,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdispurbtotlinzs2020": {
@@ -8868,7 +9028,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdispurbtotlinzs2021": {
@@ -8935,7 +9097,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdispurbtotlinzs2022": {
@@ -9002,7 +9166,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdisprurtotlzs2019": {
@@ -9067,7 +9234,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdisprurtotlzs2020": {
@@ -9134,7 +9303,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdisprurtotlzs2021": {
@@ -9201,7 +9372,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdisprurtotlzs2022": {
@@ -9268,7 +9441,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdispurbtotl2019": {
@@ -9333,7 +9509,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdispurbtotl2020": {
@@ -9400,7 +9578,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdispurbtotl2021": {
@@ -9467,7 +9647,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdispurbtotl2022": {
@@ -9534,7 +9716,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdisprurtotl2019": {
@@ -9599,7 +9784,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdisprurtotl2020": {
@@ -9666,7 +9853,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdisprurtotl2021": {
@@ -9733,7 +9922,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdisprurtotl2022": {
@@ -9800,7 +9991,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdispdynle00in2019": {
@@ -9865,7 +10059,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdispdynle00in2020": {
@@ -9932,7 +10128,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdispdynle00in2021": {
@@ -9999,7 +10197,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdispdynle00in2022": {
@@ -10066,7 +10266,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdispdyncbrtin2019": {
@@ -10131,7 +10334,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdispdyncbrtin2020": {
@@ -10198,7 +10403,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdispdyncbrtin2021": {
@@ -10265,7 +10472,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdispdyncbrtin2022": {
@@ -10332,7 +10541,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdispdyncdrtin2019": {
@@ -10397,7 +10609,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdispdyncdrtin2020": {
@@ -10464,7 +10678,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdispdyncdrtin2021": {
@@ -10531,7 +10747,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdispdyncdrtin2022": {
@@ -10598,7 +10816,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdispdyntfrtin2019": {
@@ -10663,7 +10884,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdispdyntfrtin2020": {
@@ -10730,7 +10953,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdispdyntfrtin2021": {
@@ -10797,7 +11022,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdispdyntfrtin2022": {
@@ -10864,7 +11091,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdienpopdnst2019": {
@@ -10929,7 +11159,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdienpopdnst2020": {
@@ -10996,7 +11228,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdienpopdnst2021": {
@@ -11063,7 +11297,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdienpopdnst2022": {
@@ -11130,7 +11366,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndagrizs2019": {
@@ -11195,7 +11434,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndagrizs2020": {
@@ -11262,7 +11503,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndagrizs2021": {
@@ -11329,7 +11572,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndagrizs2022": {
@@ -11396,7 +11641,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndcropzs2019": {
@@ -11461,7 +11709,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndcropzs2020": {
@@ -11528,7 +11778,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndcropzs2021": {
@@ -11595,7 +11847,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndcropzs2022": {
@@ -11662,7 +11916,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndagrik22019": {
@@ -11727,7 +11984,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndagrik22020": {
@@ -11794,7 +12053,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndagrik22021": {
@@ -11861,7 +12122,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndagrik22022": {
@@ -11928,7 +12191,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndfrstk22019": {
@@ -11993,7 +12259,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndfrstk22020": {
@@ -12060,7 +12328,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndfrstk22021": {
@@ -12127,7 +12397,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndfrstk22022": {
@@ -12194,7 +12466,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndarblhapc2019": {
@@ -12259,7 +12534,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndarblhapc2020": {
@@ -12326,7 +12603,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndarblhapc2021": {
@@ -12393,7 +12672,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndarblhapc2022": {
@@ -12460,7 +12741,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndarblha2019": {
@@ -12525,7 +12809,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndarblha2020": {
@@ -12592,7 +12878,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndarblha2021": {
@@ -12659,7 +12947,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndarblha2022": {
@@ -12726,7 +13016,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiagyldcrelkg2019": {
@@ -12791,7 +13084,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiagyldcrelkg2020": {
@@ -12858,7 +13153,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiagyldcrelkg2021": {
@@ -12925,7 +13222,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiagyldcrelkg2022": {
@@ -12992,7 +13291,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiagprdcrelmt2019": {
@@ -13057,7 +13359,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiagprdcrelmt2020": {
@@ -13124,7 +13428,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiagprdcrelmt2021": {
@@ -13191,7 +13497,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiagprdcrelmt2022": {
@@ -13258,7 +13566,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiagsrftotlk22019": {
@@ -13323,7 +13634,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiagsrftotlk22020": {
@@ -13390,7 +13703,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiagsrftotlk22021": {
@@ -13457,7 +13772,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiagsrftotlk22022": {
@@ -13524,7 +13841,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiaglndtotlk22019": {
@@ -13589,7 +13909,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiaglndtotlk22020": {
@@ -13656,7 +13978,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiaglndtotlk22021": {
@@ -13723,7 +14047,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiaglndtotlk22022": {
@@ -13790,7 +14116,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiegelcaccszs2019": {
@@ -13855,7 +14184,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiegelcaccszs2020": {
@@ -13922,7 +14253,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiegelcaccszs2021": {
@@ -13989,7 +14322,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiegelcaccszs2022": {
@@ -14056,7 +14391,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdienghgallpccear52019": {
@@ -14121,7 +14459,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdienghgallpccear52020": {
@@ -14188,7 +14528,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdienghgallpccear52021": {
@@ -14255,7 +14597,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdienghgallpccear52022": {
@@ -14322,7 +14666,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdienghgco2pccear52019": {
@@ -14387,7 +14734,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdienghgco2pccear52020": {
@@ -14454,7 +14803,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdienghgco2pccear52021": {
@@ -14521,7 +14872,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdienghgco2pccear52022": {
@@ -14588,7 +14941,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdisppoptotl2018": {
@@ -14653,7 +15009,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdisppoptotl2023": {
@@ -14718,7 +15076,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdisppop65uptozs2018": {
@@ -14783,7 +15142,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdisppop65uptozs2023": {
@@ -14848,7 +15209,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdisppop0014tozs2018": {
@@ -14913,7 +15275,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdisppop0014tozs2023": {
@@ -14978,7 +15342,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdisppop1564tozs2018": {
@@ -15043,7 +15408,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdisppop1564tozs2023": {
@@ -15108,7 +15475,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdispurbtotlinzs2018": {
@@ -15173,7 +15541,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdispurbtotlinzs2023": {
@@ -15238,7 +15608,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdisprurtotlzs2018": {
@@ -15303,7 +15674,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdisprurtotlzs2023": {
@@ -15368,7 +15741,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdispurbtotl2018": {
@@ -15433,7 +15807,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdispurbtotl2023": {
@@ -15498,7 +15874,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdisprurtotl2018": {
@@ -15563,7 +15940,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdisprurtotl2023": {
@@ -15628,7 +16007,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdispdynle00in2018": {
@@ -15693,7 +16073,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdispdynle00in2023": {
@@ -15758,7 +16140,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdispdyncbrtin2018": {
@@ -15823,7 +16206,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdispdyncbrtin2023": {
@@ -15888,7 +16273,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdispdyncdrtin2018": {
@@ -15953,7 +16339,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdispdyncdrtin2023": {
@@ -16018,7 +16406,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdispdyntfrtin2018": {
@@ -16083,7 +16472,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdispdyntfrtin2023": {
@@ -16148,7 +16539,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdienpopdnst2018": {
@@ -16213,7 +16605,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdienpopdnst2023": {
@@ -16278,7 +16672,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndagrizs2018": {
@@ -16343,7 +16738,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndagrizs2023": {
@@ -16408,7 +16805,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndcropzs2018": {
@@ -16473,7 +16871,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndcropzs2023": {
@@ -16538,7 +16938,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndagrik22018": {
@@ -16603,7 +17004,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndagrik22023": {
@@ -16668,7 +17071,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndfrstk22018": {
@@ -16733,7 +17137,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndfrstk22023": {
@@ -16798,7 +17204,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndarblhapc2018": {
@@ -16863,7 +17270,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndarblhapc2023": {
@@ -16928,7 +17337,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndarblha2018": {
@@ -16993,7 +17403,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndarblha2023": {
@@ -17058,7 +17470,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiagyldcrelkg2018": {
@@ -17123,7 +17536,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiagyldcrelkg2023": {
@@ -17188,7 +17603,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiagprdcrelmt2018": {
@@ -17253,7 +17669,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiagprdcrelmt2023": {
@@ -17318,7 +17736,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiagsrftotlk22018": {
@@ -17383,7 +17802,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiagsrftotlk22023": {
@@ -17448,7 +17869,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiaglndtotlk22018": {
@@ -17513,7 +17935,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiaglndtotlk22023": {
@@ -17578,7 +18002,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiegelcaccszs2018": {
@@ -17643,7 +18068,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiegelcaccszs2023": {
@@ -17708,7 +18135,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdienghgallpccear52018": {
@@ -17773,7 +18201,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdienghgallpccear52023": {
@@ -17838,7 +18268,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdienghgco2pccear52018": {
@@ -17903,7 +18334,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdienghgco2pccear52023": {
@@ -17968,7 +18401,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdinygdpmktpcd2018": {
@@ -18033,7 +18467,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdinygdpmktpcd2019": {
@@ -18098,7 +18534,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdinygdpmktpcd2020": {
@@ -18165,7 +18603,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdinygdpmktpcd2021": {
@@ -18232,7 +18672,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdinygdpmktpcd2022": {
@@ -18299,7 +18741,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdinygdpmktpcd2023": {
@@ -18364,7 +18809,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdinygdppcapcd2018": {
@@ -18429,7 +18875,9 @@
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdinygdppcapcd2019": {
@@ -18494,7 +18942,9 @@
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdinygdppcapcd2020": {
@@ -18561,7 +19011,9 @@
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdinygdppcapcd2021": {
@@ -18628,7 +19080,9 @@
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdinygdppcapcd2022": {
@@ -18695,7 +19149,10 @@
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdinygdppcapcd2023": {
@@ -18760,7 +19217,8 @@
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdiitnetuserzs2018": {
@@ -18825,7 +19283,9 @@
       "wdinygdppcapcd2018",
       "wdinvagrtotlzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdiitnetuserzs2019": {
@@ -18890,7 +19350,9 @@
       "wdinygdppcapcd2019",
       "wdinvagrtotlzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdiitnetuserzs2020": {
@@ -18957,7 +19419,9 @@
       "wdinygdppcapcd2020",
       "wdinvagrtotlzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdiitnetuserzs2021": {
@@ -19024,7 +19488,9 @@
       "wdinygdppcapcd2021",
       "wdinvagrtotlzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdiitnetuserzs2022": {
@@ -19091,7 +19557,10 @@
       "wdinygdppcapcd2022",
       "wdinvagrtotlzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdiitnetuserzs2023": {
@@ -19156,7 +19625,8 @@
       "wdinygdppcapcd2023",
       "wdinvagrtotlzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdinvagrtotlzs2018": {
@@ -19221,7 +19691,9 @@
       "wdinygdppcapcd2018",
       "wdiitnetuserzs2018",
       "wdinvindtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdinvagrtotlzs2019": {
@@ -19286,7 +19758,9 @@
       "wdinygdppcapcd2019",
       "wdiitnetuserzs2019",
       "wdinvindtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdinvagrtotlzs2020": {
@@ -19353,7 +19827,9 @@
       "wdinygdppcapcd2020",
       "wdiitnetuserzs2020",
       "wdinvindtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdinvagrtotlzs2021": {
@@ -19420,7 +19896,9 @@
       "wdinygdppcapcd2021",
       "wdiitnetuserzs2021",
       "wdinvindtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdinvagrtotlzs2022": {
@@ -19487,7 +19965,10 @@
       "wdinygdppcapcd2022",
       "wdiitnetuserzs2022",
       "wdinvindtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdinvagrtotlzs2023": {
@@ -19552,7 +20033,8 @@
       "wdinygdppcapcd2023",
       "wdiitnetuserzs2023",
       "wdinvindtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdinvindtotlzs2018": {
@@ -19617,7 +20099,9 @@
       "wdinygdppcapcd2018",
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
-      "wdinvsrvtotlzs2018"
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdinvindtotlzs2019": {
@@ -19682,7 +20166,9 @@
       "wdinygdppcapcd2019",
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
-      "wdinvsrvtotlzs2019"
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdinvindtotlzs2020": {
@@ -19749,7 +20235,9 @@
       "wdinygdppcapcd2020",
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
-      "wdinvsrvtotlzs2020"
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdinvindtotlzs2021": {
@@ -19816,7 +20304,9 @@
       "wdinygdppcapcd2021",
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
-      "wdinvsrvtotlzs2021"
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdinvindtotlzs2022": {
@@ -19883,7 +20373,10 @@
       "wdinygdppcapcd2022",
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
-      "wdinvsrvtotlzs2022"
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdinvindtotlzs2023": {
@@ -19948,7 +20441,8 @@
       "wdinygdppcapcd2023",
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
-      "wdinvsrvtotlzs2023"
+      "wdinvsrvtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "wdinvsrvtotlzs2018": {
@@ -20013,7 +20507,9 @@
       "wdinygdppcapcd2018",
       "wdiitnetuserzs2018",
       "wdinvagrtotlzs2018",
-      "wdinvindtotlzs2018"
+      "wdinvindtotlzs2018",
+      "wdierh2ointrpc2018",
+      "wdiaglndcrelha2018"
     ]
   },
   "wdinvsrvtotlzs2019": {
@@ -20078,7 +20574,9 @@
       "wdinygdppcapcd2019",
       "wdiitnetuserzs2019",
       "wdinvagrtotlzs2019",
-      "wdinvindtotlzs2019"
+      "wdinvindtotlzs2019",
+      "wdierh2ointrpc2019",
+      "wdiaglndcrelha2019"
     ]
   },
   "wdinvsrvtotlzs2020": {
@@ -20145,7 +20643,9 @@
       "wdinygdppcapcd2020",
       "wdiitnetuserzs2020",
       "wdinvagrtotlzs2020",
-      "wdinvindtotlzs2020"
+      "wdinvindtotlzs2020",
+      "wdierh2ointrpc2020",
+      "wdiaglndcrelha2020"
     ]
   },
   "wdinvsrvtotlzs2021": {
@@ -20212,7 +20712,9 @@
       "wdinygdppcapcd2021",
       "wdiitnetuserzs2021",
       "wdinvagrtotlzs2021",
-      "wdinvindtotlzs2021"
+      "wdinvindtotlzs2021",
+      "wdierh2ointrpc2021",
+      "wdiaglndcrelha2021"
     ]
   },
   "wdinvsrvtotlzs2022": {
@@ -20279,7 +20781,10 @@
       "wdinygdppcapcd2022",
       "wdiitnetuserzs2022",
       "wdinvagrtotlzs2022",
-      "wdinvindtotlzs2022"
+      "wdinvindtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
     ]
   },
   "wdinvsrvtotlzs2023": {
@@ -20344,7 +20849,8 @@
       "wdinygdppcapcd2023",
       "wdiitnetuserzs2023",
       "wdinvagrtotlzs2023",
-      "wdinvindtotlzs2023"
+      "wdinvindtotlzs2023",
+      "wdiaglndcrelha2023"
     ]
   },
   "twlocalhomes2018": {
@@ -23748,7 +24254,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalpop2021": {
@@ -23795,7 +24319,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalmale2021": {
@@ -23842,7 +24384,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalfemale2021": {
@@ -23889,7 +24449,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalchild2021": {
@@ -23965,7 +24543,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalworking2021": {
@@ -24111,7 +24707,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalsenior2021": {
@@ -24229,7 +24843,25 @@
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalchildpct2021": {
@@ -24306,7 +24938,25 @@
       "twlocalsenior2021",
       "twlocalworkingpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalworkingpct2021": {
@@ -24453,7 +25103,25 @@
       "twlocalsenior2021",
       "twlocalchildpct2021",
       "twlocalseniorpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalseniorpct2021": {
@@ -24572,7 +25240,25 @@
       "twlocalsenior2021",
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
-      "twlocaldependency2021"
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocaldependency2021": {
@@ -24820,7 +25506,25 @@
       "twlocalsenior2021",
       "twlocalchildpct2021",
       "twlocalworkingpct2021",
-      "twlocalseniorpct2021"
+      "twlocalseniorpct2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
     ]
   },
   "twlocalhomes2022": {
@@ -24867,7 +25571,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalpop2022": {
@@ -24914,7 +25636,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalmale2022": {
@@ -24961,7 +25701,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalfemale2022": {
@@ -25008,7 +25766,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalchild2022": {
@@ -25084,7 +25860,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalworking2022": {
@@ -25230,7 +26024,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalsenior2022": {
@@ -25348,7 +26160,25 @@
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalchildpct2022": {
@@ -25425,7 +26255,25 @@
       "twlocalsenior2022",
       "twlocalworkingpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalworkingpct2022": {
@@ -25572,7 +26420,25 @@
       "twlocalsenior2022",
       "twlocalchildpct2022",
       "twlocalseniorpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocalseniorpct2022": {
@@ -25691,7 +26557,25 @@
       "twlocalsenior2022",
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
-      "twlocaldependency2022"
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
     ]
   },
   "twlocaldependency2022": {
@@ -25939,7 +26823,2994 @@
       "twlocalsenior2022",
       "twlocalchildpct2022",
       "twlocalworkingpct2022",
-      "twlocalseniorpct2022"
+      "twlocalseniorpct2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal601area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal601area2021.csv",
+    "rows": 332,
+    "title": "香蕉全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=601&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "cb8ce81f7b21202340dfbc22948172145310ff11fe64780ce996711accb04971",
+    "values_sha256": "c57cfe16e721a765e7ad2f0a2ad6ef257bf3c638af8b7d03e49c49f23126d7f3",
+    "csv_sha256": "2ba8d00e5175a624f5f8f9e8f6246835df9a618bcbf5afb2c3ed6d69a464de29",
+    "scope": "town",
+    "series": "twlocal601area",
+    "same_indicator": [
+      "twlocal601area2023",
+      "twlocal601area2024",
+      "twlocal601area2025",
+      "twlocal601area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal601harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal601harvest2021.csv",
+    "rows": 332,
+    "title": "香蕉全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=601&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 15 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "cb8ce81f7b21202340dfbc22948172145310ff11fe64780ce996711accb04971",
+    "values_sha256": "44cbe93c3eff7979e69cefd65d28b7755a42818888571be511d41ad41bb21484",
+    "csv_sha256": "697d9c67c98e9f19d1dabe83c7f9b2eee5e418885694284dccec6fe25fe089f1",
+    "scope": "town",
+    "series": "twlocal601harvest",
+    "same_indicator": [
+      "twlocal601harvest2023",
+      "twlocal601harvest2024",
+      "twlocal601harvest2025",
+      "twlocal601harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal602area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal602area2021.csv",
+    "rows": 201,
+    "title": "鳳梨全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=602&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "c7e8dfcdf8e31a45547e40190b3ac8b45ddc9ee45259bb282d814328123f9abd",
+    "values_sha256": "7decd3a986a05c8ba385b54a43c26208f716156566f3ebe6599ce79bff36e5cf",
+    "csv_sha256": "0523bcd954d3b0b61cc682e3589f5fe303e83b07545657e6212fba00f1e5bbbc",
+    "scope": "town",
+    "series": "twlocal602area",
+    "same_indicator": [
+      "twlocal602area2023",
+      "twlocal602area2024",
+      "twlocal602area2025",
+      "twlocal602area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal602harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal602harvest2021.csv",
+    "rows": 201,
+    "title": "鳳梨全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=602&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計少 6 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "c7e8dfcdf8e31a45547e40190b3ac8b45ddc9ee45259bb282d814328123f9abd",
+    "values_sha256": "65ee7f5cd4941639f5999df2c984e9edabf1d4fa2b8a1e4e164d41f539c1c0cf",
+    "csv_sha256": "bdf214bc31b9a7ba14e9cf208ef63abe3547b734f0935ace25221d30c26da45d",
+    "scope": "town",
+    "series": "twlocal602harvest",
+    "same_indicator": [
+      "twlocal602harvest2023",
+      "twlocal602harvest2024",
+      "twlocal602harvest2025",
+      "twlocal602harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal620area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal620area2021.csv",
+    "rows": 164,
+    "title": "本地種芒果全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=620&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "c9cbdb982d915936284d91a5ebb9cbaf963eccc7c5c45fb17bd02071321e5d8c",
+    "values_sha256": "e1632a628ce143d3b824e2461f9cdcedc390cebbc58d7d9419ae80d27e330744",
+    "csv_sha256": "5875cb4a18c766a48bb2c6fadfe67839a9d1a6fded028786377407d44dffc61e",
+    "scope": "town",
+    "series": "twlocal620area",
+    "same_indicator": [
+      "twlocal620area2023",
+      "twlocal620area2024",
+      "twlocal620area2025",
+      "twlocal620area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal620harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal620harvest2021.csv",
+    "rows": 164,
+    "title": "本地種芒果全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=620&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。",
+    "raw_sha256": "c9cbdb982d915936284d91a5ebb9cbaf963eccc7c5c45fb17bd02071321e5d8c",
+    "values_sha256": "24b0a2ad605a91dd4563375f15b21f82aa850cf2f3821b4278ba7c02b23f17d2",
+    "csv_sha256": "127d4c67efb08e3ee40bcf4008657ac4c26d78b7f2c874f91adf2f7902c32bc8",
+    "scope": "town",
+    "series": "twlocal620harvest",
+    "same_indicator": [
+      "twlocal620harvest2023",
+      "twlocal620harvest2024",
+      "twlocal620harvest2025",
+      "twlocal620harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal621area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal621area2021.csv",
+    "rows": 243,
+    "title": "改良種芒果全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=621&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "28c3d217f0bd9332402bc41eace45f683fb86212c043b59001e33ca21b72cc69",
+    "values_sha256": "76b639c129876d8aa02d2e060e34fd8daab9b32aa993e6cd060098f9a0d91b44",
+    "csv_sha256": "5be7852e36605a7031f7c1259fa9cc62232511504a71e60af6df11eb1604afb0",
+    "scope": "town",
+    "series": "twlocal621area",
+    "same_indicator": [
+      "twlocal621area2023",
+      "twlocal621area2024",
+      "twlocal621area2025",
+      "twlocal621area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal621harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal621harvest2021.csv",
+    "rows": 243,
+    "title": "改良種芒果全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=621&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計少 7 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "28c3d217f0bd9332402bc41eace45f683fb86212c043b59001e33ca21b72cc69",
+    "values_sha256": "6dd9973cb342bb6749dde54731d7b6c51ff25837752a0a34310afe483614c7f4",
+    "csv_sha256": "de885713448dca5be677d85bba27fb98bfb5a1fdf28c1ab12f7d199a7f9defbc",
+    "scope": "town",
+    "series": "twlocal621harvest",
+    "same_indicator": [
+      "twlocal621harvest2023",
+      "twlocal621harvest2024",
+      "twlocal621harvest2025",
+      "twlocal621harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal305area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal305area2021.csv",
+    "rows": 107,
+    "title": "茶全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=305&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "d8e9110ad6dc36b03e6448ca87af384c8507104eafb96d6a1218e5d0f916cbec",
+    "values_sha256": "357bc1b8bc7d00c08aeca8ef966bb2d8fef38d3fd7426a0ce2d724847500d751",
+    "csv_sha256": "4838fd4fef634f1e2a1716c0e04d31a2635ed1dbd73c85f84c706e8219568c51",
+    "scope": "town",
+    "series": "twlocal305area",
+    "same_indicator": [
+      "twlocal305area2023",
+      "twlocal305area2024",
+      "twlocal305area2025",
+      "twlocal305area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal305harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal305harvest2021.csv",
+    "rows": 107,
+    "title": "茶全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=305&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。",
+    "raw_sha256": "d8e9110ad6dc36b03e6448ca87af384c8507104eafb96d6a1218e5d0f916cbec",
+    "values_sha256": "868b118f703eb0137b03fb74b3db85c852936d79b651252a27ad36b91dbbe214",
+    "csv_sha256": "6e5aead620e8392f0874de3c152f0fe68461dd05d894f90cecae9758122f1492",
+    "scope": "town",
+    "series": "twlocal305harvest",
+    "same_indicator": [
+      "twlocal305harvest2023",
+      "twlocal305harvest2024",
+      "twlocal305harvest2025",
+      "twlocal305harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal419area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal419area2021.csv",
+    "rows": 289,
+    "title": "甘藍全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=419&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "64fc1114d149a0048bc60f74c7cb73b93139c9086161a3c8ccb58e0ad3605c1c",
+    "values_sha256": "4bd85c7173e82d5648ce17ce87ecd94fdad8c1ebdd9896f4d95efca680f78ced",
+    "csv_sha256": "f58d1ce456885d86660a864ac509b5584612dfdebecce3a62185ec562e083ff6",
+    "scope": "town",
+    "series": "twlocal419area",
+    "same_indicator": [
+      "twlocal419area2023",
+      "twlocal419area2024",
+      "twlocal419area2025",
+      "twlocal419area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal419harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal419harvest2021.csv",
+    "rows": 289,
+    "title": "甘藍全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=419&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 6 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "64fc1114d149a0048bc60f74c7cb73b93139c9086161a3c8ccb58e0ad3605c1c",
+    "values_sha256": "ac7edb7ef11ed7632580a19f125b68fc9e890364777e94d82f21aed67b6f8610",
+    "csv_sha256": "4c228d0364daf809f162944a6b5a1fa551b853bf811f63065c5c1f8d74fa4911",
+    "scope": "town",
+    "series": "twlocal419harvest",
+    "same_indicator": [
+      "twlocal419harvest2023",
+      "twlocal419harvest2024",
+      "twlocal419harvest2025",
+      "twlocal419harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal001area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal001area2021.csv",
+    "rows": 73,
+    "title": "硬質玉米全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=001&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "9f21d4c59a7edc7e7b9a0da87f965df2f89841f4c4d74567b7c7529a94d9ac3b",
+    "values_sha256": "c8e906d310ca86ddc05e3500cd2d33f477e9ba75c91af7f5d91dc513604fe89b",
+    "csv_sha256": "9c0f1ef20bb7ccdbd723b3c343790063f9e392983c698495a9dee6b10685f0a3",
+    "scope": "town",
+    "series": "twlocal001area",
+    "same_indicator": [
+      "twlocal001area2023",
+      "twlocal001area2024",
+      "twlocal001area2025",
+      "twlocal001area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal001harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal001harvest2021.csv",
+    "rows": 73,
+    "title": "硬質玉米全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=001&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 4 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "9f21d4c59a7edc7e7b9a0da87f965df2f89841f4c4d74567b7c7529a94d9ac3b",
+    "values_sha256": "38178899e5b1111cc2724da35d8ca9af0413eb0bbee4983545a27a5c1a0c41f2",
+    "csv_sha256": "a52e3c5e7d4f2b5b75de1f2761079665b57e76b749911f16e9362a0f307214ca",
+    "scope": "town",
+    "series": "twlocal001harvest",
+    "same_indicator": [
+      "twlocal001harvest2023",
+      "twlocal001harvest2024",
+      "twlocal001harvest2025",
+      "twlocal001harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal002area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal002area2021.csv",
+    "rows": 319,
+    "title": "食用玉米全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=002&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "66a0fb127c11a4776ceb652401ad7660f64d75ae3bd32fb6a2b7f58719c40411",
+    "values_sha256": "9707aa9e60c37d68b49fc541e7b07bc9db2c3538ce35bc1bd70506dc4455317c",
+    "csv_sha256": "212d11e63b5c8aea27495454ca61ae4c20e65f98dd894a1b3f5bc057c010c406",
+    "scope": "town",
+    "series": "twlocal002area",
+    "same_indicator": [
+      "twlocal002area2023",
+      "twlocal002area2024",
+      "twlocal002area2025",
+      "twlocal002area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal002harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal002harvest2021.csv",
+    "rows": 319,
+    "title": "食用玉米全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=002&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計少 6 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "66a0fb127c11a4776ceb652401ad7660f64d75ae3bd32fb6a2b7f58719c40411",
+    "values_sha256": "487952e6d134af017c389b0089ffddb1b929f71a427e982fd8251e5ed62d0352",
+    "csv_sha256": "9bc289b726abea7ca98fd967dc4afd35bf4d086ba4a633613c245e603c4507ac",
+    "scope": "town",
+    "series": "twlocal002harvest",
+    "same_indicator": [
+      "twlocal002harvest2023",
+      "twlocal002harvest2024",
+      "twlocal002harvest2025",
+      "twlocal002harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal201area2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal201area2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal201area2021.csv",
+    "rows": 260,
+    "title": "甘藷全年種植面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=201&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "581128a41a01627bce2899c7fcadcbe1efaad6610b5491d2066777ecb28e52b2",
+    "values_sha256": "98bd0bd8b3569fab46acdde57fcaf29468eb08bae65341848073fa3a86594f0d",
+    "csv_sha256": "af8d51188477e7a0e81a65cbf636d3984ac72c807cec86beb1a0a089a9073165",
+    "scope": "town",
+    "series": "twlocal201area",
+    "same_indicator": [
+      "twlocal201area2023",
+      "twlocal201area2024",
+      "twlocal201area2025",
+      "twlocal201area2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201harvest2021"
+    ]
+  },
+  "twlocal201harvest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal201harvest2021.csv",
+    "rows": 260,
+    "title": "甘藷全年收量",
+    "year": "2021",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=110&item=03&crop=201&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 5 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "581128a41a01627bce2899c7fcadcbe1efaad6610b5491d2066777ecb28e52b2",
+    "values_sha256": "aa8a0995817e09ea8b35c001946efbcb79bdc7009f2b28528b02d177080b4d34",
+    "csv_sha256": "c2ee107c094df8a4eef699b812b55c9ca1555744560487ba35eaf9a0c5bfbfcf",
+    "scope": "town",
+    "series": "twlocal201harvest",
+    "same_indicator": [
+      "twlocal201harvest2023",
+      "twlocal201harvest2024",
+      "twlocal201harvest2025",
+      "twlocal201harvest2022"
+    ],
+    "same_year": [
+      "twlocalhomes2021",
+      "twlocalpop2021",
+      "twlocalmale2021",
+      "twlocalfemale2021",
+      "twlocalchild2021",
+      "twlocalworking2021",
+      "twlocalsenior2021",
+      "twlocalchildpct2021",
+      "twlocalworkingpct2021",
+      "twlocalseniorpct2021",
+      "twlocaldependency2021",
+      "twlocal601area2021",
+      "twlocal601harvest2021",
+      "twlocal602area2021",
+      "twlocal602harvest2021",
+      "twlocal620area2021",
+      "twlocal620harvest2021",
+      "twlocal621area2021",
+      "twlocal621harvest2021",
+      "twlocal305area2021",
+      "twlocal305harvest2021",
+      "twlocal419area2021",
+      "twlocal419harvest2021",
+      "twlocal001area2021",
+      "twlocal001harvest2021",
+      "twlocal002area2021",
+      "twlocal002harvest2021",
+      "twlocal201area2021"
+    ]
+  },
+  "twlocal601area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal601area2022.csv",
+    "rows": 332,
+    "title": "香蕉全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=601&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "65ba04f3d8a47f2d0dd67c54d0c058387494b07493f5e6ee4ec7d514da7cd540",
+    "values_sha256": "49d2eb2f6ef610f0ac2a0f5314efc1bb206298b12df8ba9c28fe92efbbb91090",
+    "csv_sha256": "c7ab96a61c379e514ac3c1de1978e73fd3aa799dc4b0731290b342cd511f7280",
+    "scope": "town",
+    "series": "twlocal601area",
+    "same_indicator": [
+      "twlocal601area2023",
+      "twlocal601area2024",
+      "twlocal601area2025",
+      "twlocal601area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal601harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal601harvest2022.csv",
+    "rows": 332,
+    "title": "香蕉全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=601&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 6 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "65ba04f3d8a47f2d0dd67c54d0c058387494b07493f5e6ee4ec7d514da7cd540",
+    "values_sha256": "2c25782265a2268757bcb2197c267712c9f8cee92d2b46fe357c7896e1ae1182",
+    "csv_sha256": "ab2c1a99ae74b5ba209959ba27f2b7222b0362fdcde8f5d7f31943b72e77a055",
+    "scope": "town",
+    "series": "twlocal601harvest",
+    "same_indicator": [
+      "twlocal601harvest2023",
+      "twlocal601harvest2024",
+      "twlocal601harvest2025",
+      "twlocal601harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal602area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal602area2022.csv",
+    "rows": 204,
+    "title": "鳳梨全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=602&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "838ef71a10a8228e957b51dc4829da6778ab8ba4b0dd3689499f54e0bdb4ce02",
+    "values_sha256": "38d13a2c2e3134b53d554c1af3f4525bed4283781c8c6d253a7492130b65f016",
+    "csv_sha256": "dad69718c502ea95c25cc2842dd55ec60e85f8d5590d40fb3bc79b7a44a17e52",
+    "scope": "town",
+    "series": "twlocal602area",
+    "same_indicator": [
+      "twlocal602area2023",
+      "twlocal602area2024",
+      "twlocal602area2025",
+      "twlocal602area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal602harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal602harvest2022.csv",
+    "rows": 204,
+    "title": "鳳梨全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=602&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計少 2 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "838ef71a10a8228e957b51dc4829da6778ab8ba4b0dd3689499f54e0bdb4ce02",
+    "values_sha256": "867051dc23f198ca80b7d11efb845a4c165a1d4393efc1659c8e68022fc6373d",
+    "csv_sha256": "df1a999bf69c71f2376bea6d9a577c7c65a336fa534d3351ecbd7fdbeb66c23e",
+    "scope": "town",
+    "series": "twlocal602harvest",
+    "same_indicator": [
+      "twlocal602harvest2023",
+      "twlocal602harvest2024",
+      "twlocal602harvest2025",
+      "twlocal602harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal620area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal620area2022.csv",
+    "rows": 163,
+    "title": "本地種芒果全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=620&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "c76780fc6280140437248beb73c2dec9297290b4f659c90ee521fee55af97d66",
+    "values_sha256": "bddf0413dc3678568cec81fdc75ec61ceee030bcf33fd7da96909d689874d37f",
+    "csv_sha256": "5480dc385cd345c647acf304a7e2602c0cf234bfed5f2683c0884f4f7ef1760d",
+    "scope": "town",
+    "series": "twlocal620area",
+    "same_indicator": [
+      "twlocal620area2023",
+      "twlocal620area2024",
+      "twlocal620area2025",
+      "twlocal620area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal620harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal620harvest2022.csv",
+    "rows": 163,
+    "title": "本地種芒果全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=620&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 1 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "c76780fc6280140437248beb73c2dec9297290b4f659c90ee521fee55af97d66",
+    "values_sha256": "d859024d0ebfdb5646f81fdf82919d90fd0bcf53db865ab7f689534e34dfd2fc",
+    "csv_sha256": "c6642048d3a3f04c1277b9984d032e110fa0805b836ee0a98c3b06ac936aa57d",
+    "scope": "town",
+    "series": "twlocal620harvest",
+    "same_indicator": [
+      "twlocal620harvest2023",
+      "twlocal620harvest2024",
+      "twlocal620harvest2025",
+      "twlocal620harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal621area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal621area2022.csv",
+    "rows": 250,
+    "title": "改良種芒果全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=621&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "e807d8465441448736ae45cdfe744be025dacc44ea04376b7f5eeffa5e3bc4eb",
+    "values_sha256": "879befa6dcb49184afae3838cf6d75e71e07bfc28b74d2c43a500a2be320f563",
+    "csv_sha256": "b4bd2a394770a6e8f03969395118e25a178f34f5da572c1dd6491851c4059106",
+    "scope": "town",
+    "series": "twlocal621area",
+    "same_indicator": [
+      "twlocal621area2023",
+      "twlocal621area2024",
+      "twlocal621area2025",
+      "twlocal621area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal621harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal621harvest2022.csv",
+    "rows": 250,
+    "title": "改良種芒果全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=621&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計少 2 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "e807d8465441448736ae45cdfe744be025dacc44ea04376b7f5eeffa5e3bc4eb",
+    "values_sha256": "e4313ff8cff27ffe6d23b0e9bb62745116236b63485e4e3632f55858d0fb5a0e",
+    "csv_sha256": "b87eef9c77484d865af49cbad79a0bd72ea2d9bc069710bb56252c840438b913",
+    "scope": "town",
+    "series": "twlocal621harvest",
+    "same_indicator": [
+      "twlocal621harvest2023",
+      "twlocal621harvest2024",
+      "twlocal621harvest2025",
+      "twlocal621harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal305area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal305area2022.csv",
+    "rows": 107,
+    "title": "茶全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=305&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "49076faa39599d8469f3665ea146a32af72d5ccfd18dc74ba8edbf0537b13329",
+    "values_sha256": "aa2151b4fee97558e1d3ae1a2fd07497bf6b8c37c05187dc501e3746e411a4d3",
+    "csv_sha256": "41b3ce23f631affda59b3cad3f6c69045cfa62f54cd7cf7f283d6242d254e405",
+    "scope": "town",
+    "series": "twlocal305area",
+    "same_indicator": [
+      "twlocal305area2023",
+      "twlocal305area2024",
+      "twlocal305area2025",
+      "twlocal305area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal305harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal305harvest2022.csv",
+    "rows": 107,
+    "title": "茶全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=305&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。",
+    "raw_sha256": "49076faa39599d8469f3665ea146a32af72d5ccfd18dc74ba8edbf0537b13329",
+    "values_sha256": "7025902fdca8a283dece38776d97c89b3c91e9c44ff0246470854171840faac5",
+    "csv_sha256": "833f3ccf51ec392539f2aa59af578233a9b7b32b5fe3a15af6d7a8868cd177aa",
+    "scope": "town",
+    "series": "twlocal305harvest",
+    "same_indicator": [
+      "twlocal305harvest2023",
+      "twlocal305harvest2024",
+      "twlocal305harvest2025",
+      "twlocal305harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal419area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal419area2022.csv",
+    "rows": 292,
+    "title": "甘藍全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=419&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "de5d525224183dc2866560a91737b160ac415c33dd64d5b3304436eff05923a5",
+    "values_sha256": "503743e06ede532724fa52a6eee2daffa9679db5945d535f9171e7a2ff0807a8",
+    "csv_sha256": "b43e127b5277e91722f37ad2758f02ffea6debc1de8e5861a5f936d4592d3307",
+    "scope": "town",
+    "series": "twlocal419area",
+    "same_indicator": [
+      "twlocal419area2023",
+      "twlocal419area2024",
+      "twlocal419area2025",
+      "twlocal419area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal419harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal419harvest2022.csv",
+    "rows": 292,
+    "title": "甘藍全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=419&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 7 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "de5d525224183dc2866560a91737b160ac415c33dd64d5b3304436eff05923a5",
+    "values_sha256": "3b206688d81bb5eb957b2373daeb833160870a25ee9880b11e336c21ea49dd89",
+    "csv_sha256": "bf1cd3745055a8ed01a365be7f2e57248f9a6b19680d519582b2f6377b90fab5",
+    "scope": "town",
+    "series": "twlocal419harvest",
+    "same_indicator": [
+      "twlocal419harvest2023",
+      "twlocal419harvest2024",
+      "twlocal419harvest2025",
+      "twlocal419harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal001area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal001area2022.csv",
+    "rows": 99,
+    "title": "硬質玉米全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=001&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "8c66917068f16691445ac8f32ef3955eb28ed63448617e6b48481a3257698d30",
+    "values_sha256": "d0948cb0f43bb0835e7a6002bd84d49e136514fe42ee801694372f4896ed4ec3",
+    "csv_sha256": "0c84f20a9e5ba9ddb2b52a8e1c75b6bf46deded37dd77d986f1e7a6dc86e2553",
+    "scope": "town",
+    "series": "twlocal001area",
+    "same_indicator": [
+      "twlocal001area2023",
+      "twlocal001area2024",
+      "twlocal001area2025",
+      "twlocal001area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal001harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal001harvest2022.csv",
+    "rows": 99,
+    "title": "硬質玉米全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=001&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 2 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "8c66917068f16691445ac8f32ef3955eb28ed63448617e6b48481a3257698d30",
+    "values_sha256": "ac215e0d4f71d7087b2e77009729f0b80c442b1b43081011fbd14789e01d8661",
+    "csv_sha256": "6b9b70b3166b04bd488be94e86ffa41f66aec457a28b2667111eccaeb87e55e9",
+    "scope": "town",
+    "series": "twlocal001harvest",
+    "same_indicator": [
+      "twlocal001harvest2023",
+      "twlocal001harvest2024",
+      "twlocal001harvest2025",
+      "twlocal001harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal002area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal002area2022.csv",
+    "rows": 317,
+    "title": "食用玉米全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=002&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "26762813c227f6f453fa51f7ba7ef7be15119b66c03f41fa880c9ec0b955ee19",
+    "values_sha256": "ba7d521f97176f4fd2117bbd0018d0c10dbda73af72b70d3f3a93d2c3706ce64",
+    "csv_sha256": "d40e4b2d0ffc2788835b3e4d7ffe89c7a8117c2c8cc9f13ff22f4d4ff662258d",
+    "scope": "town",
+    "series": "twlocal002area",
+    "same_indicator": [
+      "twlocal002area2023",
+      "twlocal002area2024",
+      "twlocal002area2025",
+      "twlocal002area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal002harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal002harvest2022.csv",
+    "rows": 317,
+    "title": "食用玉米全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=002&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。",
+    "raw_sha256": "26762813c227f6f453fa51f7ba7ef7be15119b66c03f41fa880c9ec0b955ee19",
+    "values_sha256": "ed112f0148c345c525ab6bbebee82e60da18150db8d14316426f43c241b3d2ef",
+    "csv_sha256": "80c7d4b0ceec54713a250399b523345af844984bb88348d2acdaf6a440ddff6d",
+    "scope": "town",
+    "series": "twlocal002harvest",
+    "same_indicator": [
+      "twlocal002harvest2023",
+      "twlocal002harvest2024",
+      "twlocal002harvest2025",
+      "twlocal002harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal201area2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal201area2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal201area2022.csv",
+    "rows": 255,
+    "title": "甘藷全年種植面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=201&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "種植面積"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。種植面積可含不同期作，同一地塊可能重複計入，不代表實際土地覆蓋。",
+    "raw_sha256": "2c4ff39d5cd2b1a5b2dd3dd376c320b50334e2944f68aa089b868d449f83f884",
+    "values_sha256": "a7438e0560fb21c7c50f6c38a87742730400a1de1b84ebee1e7855c2104ab1ad",
+    "csv_sha256": "710b755b250d174abf16db146abb7ce622c32c1dc631ef1f33ef346c50ef3695",
+    "scope": "town",
+    "series": "twlocal201area",
+    "same_indicator": [
+      "twlocal201area2023",
+      "twlocal201area2024",
+      "twlocal201area2025",
+      "twlocal201area2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201harvest2022"
+    ]
+  },
+  "twlocal201harvest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/twlocal201harvest2022.csv",
+    "rows": 255,
+    "title": "甘藷全年收量",
+    "year": "2022",
+    "unit": "公斤",
+    "kind": "總量",
+    "agency": "農業部農糧署",
+    "source": "https://data.gov.tw/dataset/7302",
+    "download": "https://agr.afa.gov.tw/afa/pgcropmeaqty_all.jsp?accountingyear=111&item=03&crop=201&isPrint=&desc_asc=desc",
+    "fields": [
+      "縣市鄉鎮名稱",
+      "收量"
+    ],
+    "credit": "農業部農糧署，農情報告資源網全年作鄉鎮表（農情調查 7302），GeoTeachAI 擷取鄉鎮列並統一地名。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "全年作，僅列原表有資料的鄉鎮市區。未列不當作零。全年收量，非每公頃收量。鄉鎮列加總較原表合計多 4 公斤，保留各列原值，全國值請查原表。",
+    "raw_sha256": "2c4ff39d5cd2b1a5b2dd3dd376c320b50334e2944f68aa089b868d449f83f884",
+    "values_sha256": "7069883c6b8f61e6a933a77bdb0b0d0d0dd773f8ed4e2a0dbd86988cd43766ae",
+    "csv_sha256": "b0ffd3658c8fae6b21b8d63b2d98d52380b0cd97f30f3c2e1478833b8b7dd5e9",
+    "scope": "town",
+    "series": "twlocal201harvest",
+    "same_indicator": [
+      "twlocal201harvest2023",
+      "twlocal201harvest2024",
+      "twlocal201harvest2025",
+      "twlocal201harvest2021"
+    ],
+    "same_year": [
+      "twlocalhomes2022",
+      "twlocalpop2022",
+      "twlocalmale2022",
+      "twlocalfemale2022",
+      "twlocalchild2022",
+      "twlocalworking2022",
+      "twlocalsenior2022",
+      "twlocalchildpct2022",
+      "twlocalworkingpct2022",
+      "twlocalseniorpct2022",
+      "twlocaldependency2022",
+      "twlocal601area2022",
+      "twlocal601harvest2022",
+      "twlocal602area2022",
+      "twlocal602harvest2022",
+      "twlocal620area2022",
+      "twlocal620harvest2022",
+      "twlocal621area2022",
+      "twlocal621harvest2022",
+      "twlocal305area2022",
+      "twlocal305harvest2022",
+      "twlocal419area2022",
+      "twlocal419harvest2022",
+      "twlocal001area2022",
+      "twlocal001harvest2022",
+      "twlocal002area2022",
+      "twlocal002harvest2022",
+      "twlocal201area2022"
+    ]
+  },
+  "wdierh2ointrk32022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdierh2ointrk32022.csv",
+    "rows": 181,
+    "title": "境內可再生淡水資源量",
+    "year": "2022",
+    "unit": "十億立方公尺",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.K3",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.K3?date=2022&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, ER.H2O.INTR.K3, Renewable internal freshwater resources, total (billion cubic meters). AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.K3",
+    "limit": "境內形成的多年平均可再生水資源量，非該年實測降雨或用水量，不可比較年度變化。",
+    "raw_sha256": "c26585e246d7dbaf739240ecbe5d70a6da030bb9568470676ae3b4bed9a70f06",
+    "values_sha256": "d3dd49cbc274cd0d57532db89339b52c8137b207d19ae54e2b616210499156c1",
+    "csv_sha256": "6896ac813d27707f10502409f7cfba88bd2adff8d6836246e12077b5ccb63b3d",
+    "scope": "world",
+    "series": "wdierh2ointrk3",
+    "same_indicator": [],
+    "same_year": [
+      "world",
+      "forest2022",
+      "wdisppoptotl2022",
+      "wdisppop65uptozs2022",
+      "wdisppop0014tozs2022",
+      "wdisppop1564tozs2022",
+      "wdispurbtotlinzs2022",
+      "wdisprurtotlzs2022",
+      "wdispurbtotl2022",
+      "wdisprurtotl2022",
+      "wdispdynle00in2022",
+      "wdispdyncbrtin2022",
+      "wdispdyncdrtin2022",
+      "wdispdyntfrtin2022",
+      "wdienpopdnst2022",
+      "wdiaglndagrizs2022",
+      "wdiaglndcropzs2022",
+      "wdiaglndagrik22022",
+      "wdiaglndfrstk22022",
+      "wdiaglndarblhapc2022",
+      "wdiaglndarblha2022",
+      "wdiagyldcrelkg2022",
+      "wdiagprdcrelmt2022",
+      "wdiagsrftotlk22022",
+      "wdiaglndtotlk22022",
+      "wdiegelcaccszs2022",
+      "wdienghgallpccear52022",
+      "wdienghgco2pccear52022",
+      "wdinygdpmktpcd2022",
+      "wdinygdppcapcd2022",
+      "wdiitnetuserzs2022",
+      "wdinvagrtotlzs2022",
+      "wdinvindtotlzs2022",
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrpc2022",
+      "wdiaglndcrelha2022"
+    ]
+  },
+  "wdierh2ointrpc2018": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdierh2ointrpc2018.csv",
+    "rows": 183,
+    "title": "人均境內可再生淡水資源量",
+    "year": "2018",
+    "unit": "立方公尺／人",
+    "kind": "強度",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.PC?date=2018&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, ER.H2O.INTR.PC, Renewable internal freshwater resources per capita (cubic meters). AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.PC",
+    "limit": "境內多年平均可再生淡水資源量除以人口，變化不代表當年降水量改變。",
+    "raw_sha256": "0695b098341a993c35bcb1d5a1ce6e65a2d68501ed854b36861cac9ca437ccfe",
+    "values_sha256": "05f1ac0cf5cea6c9988275477152f96bc04b0cdd2ebdaf11f054c617c1843b90",
+    "csv_sha256": "ea8d8e1526bc88bfe00dd4dac90c2066c93af3b8ff247c9a22900d82955f7890",
+    "scope": "world",
+    "series": "wdierh2ointrpc",
+    "same_indicator": [
+      "wdierh2ointrpc2019",
+      "wdierh2ointrpc2020",
+      "wdierh2ointrpc2021",
+      "wdierh2ointrpc2022"
+    ],
+    "same_year": [
+      "wdisppoptotl2018",
+      "wdisppop65uptozs2018",
+      "wdisppop0014tozs2018",
+      "wdisppop1564tozs2018",
+      "wdispurbtotlinzs2018",
+      "wdisprurtotlzs2018",
+      "wdispurbtotl2018",
+      "wdisprurtotl2018",
+      "wdispdynle00in2018",
+      "wdispdyncbrtin2018",
+      "wdispdyncdrtin2018",
+      "wdispdyntfrtin2018",
+      "wdienpopdnst2018",
+      "wdiaglndagrizs2018",
+      "wdiaglndcropzs2018",
+      "wdiaglndagrik22018",
+      "wdiaglndfrstk22018",
+      "wdiaglndarblhapc2018",
+      "wdiaglndarblha2018",
+      "wdiagyldcrelkg2018",
+      "wdiagprdcrelmt2018",
+      "wdiagsrftotlk22018",
+      "wdiaglndtotlk22018",
+      "wdiegelcaccszs2018",
+      "wdienghgallpccear52018",
+      "wdienghgco2pccear52018",
+      "wdinygdpmktpcd2018",
+      "wdinygdppcapcd2018",
+      "wdiitnetuserzs2018",
+      "wdinvagrtotlzs2018",
+      "wdinvindtotlzs2018",
+      "wdinvsrvtotlzs2018",
+      "wdiaglndcrelha2018"
+    ]
+  },
+  "wdierh2ointrpc2019": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdierh2ointrpc2019.csv",
+    "rows": 183,
+    "title": "人均境內可再生淡水資源量",
+    "year": "2019",
+    "unit": "立方公尺／人",
+    "kind": "強度",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.PC?date=2019&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, ER.H2O.INTR.PC, Renewable internal freshwater resources per capita (cubic meters). AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.PC",
+    "limit": "境內多年平均可再生淡水資源量除以人口，變化不代表當年降水量改變。",
+    "raw_sha256": "a2d48a418c00677f9518bf27bd78685811c48527b931a163eb4a80ecb1d10cf2",
+    "values_sha256": "8231110749b7425551253e0e2dbf39af723ead43a9631022876f55d86abf6ef0",
+    "csv_sha256": "ec2ddf9558ead5015787e0dc9b1554eda3ea08cd565b36d50fa78e356a4b6813",
+    "scope": "world",
+    "series": "wdierh2ointrpc",
+    "same_indicator": [
+      "wdierh2ointrpc2018",
+      "wdierh2ointrpc2020",
+      "wdierh2ointrpc2021",
+      "wdierh2ointrpc2022"
+    ],
+    "same_year": [
+      "wdisppoptotl2019",
+      "wdisppop65uptozs2019",
+      "wdisppop0014tozs2019",
+      "wdisppop1564tozs2019",
+      "wdispurbtotlinzs2019",
+      "wdisprurtotlzs2019",
+      "wdispurbtotl2019",
+      "wdisprurtotl2019",
+      "wdispdynle00in2019",
+      "wdispdyncbrtin2019",
+      "wdispdyncdrtin2019",
+      "wdispdyntfrtin2019",
+      "wdienpopdnst2019",
+      "wdiaglndagrizs2019",
+      "wdiaglndcropzs2019",
+      "wdiaglndagrik22019",
+      "wdiaglndfrstk22019",
+      "wdiaglndarblhapc2019",
+      "wdiaglndarblha2019",
+      "wdiagyldcrelkg2019",
+      "wdiagprdcrelmt2019",
+      "wdiagsrftotlk22019",
+      "wdiaglndtotlk22019",
+      "wdiegelcaccszs2019",
+      "wdienghgallpccear52019",
+      "wdienghgco2pccear52019",
+      "wdinygdpmktpcd2019",
+      "wdinygdppcapcd2019",
+      "wdiitnetuserzs2019",
+      "wdinvagrtotlzs2019",
+      "wdinvindtotlzs2019",
+      "wdinvsrvtotlzs2019",
+      "wdiaglndcrelha2019"
+    ]
+  },
+  "wdierh2ointrpc2020": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdierh2ointrpc2020.csv",
+    "rows": 183,
+    "title": "人均境內可再生淡水資源量",
+    "year": "2020",
+    "unit": "立方公尺／人",
+    "kind": "強度",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.PC?date=2020&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, ER.H2O.INTR.PC, Renewable internal freshwater resources per capita (cubic meters). AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.PC",
+    "limit": "境內多年平均可再生淡水資源量除以人口，變化不代表當年降水量改變。",
+    "raw_sha256": "4235b8b6997bf50df5168f5beade938212dca2322ca376b37445ccc9fa6fcd9c",
+    "values_sha256": "a23aa34c251fff2c1ded21d48085df18af3d7c9d362e7bad5d92a44b08228a21",
+    "csv_sha256": "77540e87ca2aee1dab491d82ce0120ee97e3a369f490aafb6e2ba05dafa1fd80",
+    "scope": "world",
+    "series": "wdierh2ointrpc",
+    "same_indicator": [
+      "wdierh2ointrpc2018",
+      "wdierh2ointrpc2019",
+      "wdierh2ointrpc2021",
+      "wdierh2ointrpc2022"
+    ],
+    "same_year": [
+      "world2020",
+      "forest2020",
+      "wdisppoptotl2020",
+      "wdisppop65uptozs2020",
+      "wdisppop0014tozs2020",
+      "wdisppop1564tozs2020",
+      "wdispurbtotlinzs2020",
+      "wdisprurtotlzs2020",
+      "wdispurbtotl2020",
+      "wdisprurtotl2020",
+      "wdispdynle00in2020",
+      "wdispdyncbrtin2020",
+      "wdispdyncdrtin2020",
+      "wdispdyntfrtin2020",
+      "wdienpopdnst2020",
+      "wdiaglndagrizs2020",
+      "wdiaglndcropzs2020",
+      "wdiaglndagrik22020",
+      "wdiaglndfrstk22020",
+      "wdiaglndarblhapc2020",
+      "wdiaglndarblha2020",
+      "wdiagyldcrelkg2020",
+      "wdiagprdcrelmt2020",
+      "wdiagsrftotlk22020",
+      "wdiaglndtotlk22020",
+      "wdiegelcaccszs2020",
+      "wdienghgallpccear52020",
+      "wdienghgco2pccear52020",
+      "wdinygdpmktpcd2020",
+      "wdinygdppcapcd2020",
+      "wdiitnetuserzs2020",
+      "wdinvagrtotlzs2020",
+      "wdinvindtotlzs2020",
+      "wdinvsrvtotlzs2020",
+      "wdiaglndcrelha2020"
+    ]
+  },
+  "wdierh2ointrpc2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdierh2ointrpc2021.csv",
+    "rows": 183,
+    "title": "人均境內可再生淡水資源量",
+    "year": "2021",
+    "unit": "立方公尺／人",
+    "kind": "強度",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.PC?date=2021&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, ER.H2O.INTR.PC, Renewable internal freshwater resources per capita (cubic meters). AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.PC",
+    "limit": "境內多年平均可再生淡水資源量除以人口，變化不代表當年降水量改變。",
+    "raw_sha256": "6c033a6a35f896a9e677797f26e5afe21d61cd6602bf0a0cab7e86e2b27452c2",
+    "values_sha256": "85f49620f67c59f43140b71fc386f1428b014a6b029f7917e47472a0d043731c",
+    "csv_sha256": "9a666ff80b2fa83ca83916184c57e01ae0adb40bb9380c3ab18187629f26fc83",
+    "scope": "world",
+    "series": "wdierh2ointrpc",
+    "same_indicator": [
+      "wdierh2ointrpc2018",
+      "wdierh2ointrpc2019",
+      "wdierh2ointrpc2020",
+      "wdierh2ointrpc2022"
+    ],
+    "same_year": [
+      "world2021",
+      "forest2021",
+      "wdisppoptotl2021",
+      "wdisppop65uptozs2021",
+      "wdisppop0014tozs2021",
+      "wdisppop1564tozs2021",
+      "wdispurbtotlinzs2021",
+      "wdisprurtotlzs2021",
+      "wdispurbtotl2021",
+      "wdisprurtotl2021",
+      "wdispdynle00in2021",
+      "wdispdyncbrtin2021",
+      "wdispdyncdrtin2021",
+      "wdispdyntfrtin2021",
+      "wdienpopdnst2021",
+      "wdiaglndagrizs2021",
+      "wdiaglndcropzs2021",
+      "wdiaglndagrik22021",
+      "wdiaglndfrstk22021",
+      "wdiaglndarblhapc2021",
+      "wdiaglndarblha2021",
+      "wdiagyldcrelkg2021",
+      "wdiagprdcrelmt2021",
+      "wdiagsrftotlk22021",
+      "wdiaglndtotlk22021",
+      "wdiegelcaccszs2021",
+      "wdienghgallpccear52021",
+      "wdienghgco2pccear52021",
+      "wdinygdpmktpcd2021",
+      "wdinygdppcapcd2021",
+      "wdiitnetuserzs2021",
+      "wdinvagrtotlzs2021",
+      "wdinvindtotlzs2021",
+      "wdinvsrvtotlzs2021",
+      "wdiaglndcrelha2021"
+    ]
+  },
+  "wdierh2ointrpc2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdierh2ointrpc2022.csv",
+    "rows": 181,
+    "title": "人均境內可再生淡水資源量",
+    "year": "2022",
+    "unit": "立方公尺／人",
+    "kind": "強度",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/ER.H2O.INTR.PC?date=2022&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, ER.H2O.INTR.PC, Renewable internal freshwater resources per capita (cubic meters). AQUASTAT - FAO's Global Information System on Water and Agriculture, Food and Agriculture Organization of the United Nations (FAO), uri: https://data.apps.fao.org/aquastat/, publisher: Food and Agriculture Organization of the United Nations (FAO), date accessed: 20240529。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.PC",
+    "limit": "境內多年平均可再生淡水資源量除以人口，變化不代表當年降水量改變。",
+    "raw_sha256": "6ca7285d9bf40e6bbf27a9892f17e91a7935581166803474928c7cd062c37ae1",
+    "values_sha256": "93c7d2e92224d8a3ecf03f540a660f07cfb738e6fa4cdab7e15dec0a26b5e5ec",
+    "csv_sha256": "f0a3c79734a9e046d64843a178aecc1394ef645a4b07a32c14d3b608bb3aa074",
+    "scope": "world",
+    "series": "wdierh2ointrpc",
+    "same_indicator": [
+      "wdierh2ointrpc2018",
+      "wdierh2ointrpc2019",
+      "wdierh2ointrpc2020",
+      "wdierh2ointrpc2021"
+    ],
+    "same_year": [
+      "world",
+      "forest2022",
+      "wdisppoptotl2022",
+      "wdisppop65uptozs2022",
+      "wdisppop0014tozs2022",
+      "wdisppop1564tozs2022",
+      "wdispurbtotlinzs2022",
+      "wdisprurtotlzs2022",
+      "wdispurbtotl2022",
+      "wdisprurtotl2022",
+      "wdispdynle00in2022",
+      "wdispdyncbrtin2022",
+      "wdispdyncdrtin2022",
+      "wdispdyntfrtin2022",
+      "wdienpopdnst2022",
+      "wdiaglndagrizs2022",
+      "wdiaglndcropzs2022",
+      "wdiaglndagrik22022",
+      "wdiaglndfrstk22022",
+      "wdiaglndarblhapc2022",
+      "wdiaglndarblha2022",
+      "wdiagyldcrelkg2022",
+      "wdiagprdcrelmt2022",
+      "wdiagsrftotlk22022",
+      "wdiaglndtotlk22022",
+      "wdiegelcaccszs2022",
+      "wdienghgallpccear52022",
+      "wdienghgco2pccear52022",
+      "wdinygdpmktpcd2022",
+      "wdinygdppcapcd2022",
+      "wdiitnetuserzs2022",
+      "wdinvagrtotlzs2022",
+      "wdinvindtotlzs2022",
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdiaglndcrelha2022"
+    ]
+  },
+  "wdiaglndcrelha2018": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdiaglndcrelha2018.csv",
+    "rows": 181,
+    "title": "穀物收穫面積",
+    "year": "2018",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2018&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.CREL.HA, Land under cereal production (hectares). FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.CREL.HA",
+    "limit": "多期作可重複計算，不代表實際土地覆蓋。",
+    "raw_sha256": "48aa09bf2092a726fb193bc86ccd9959345326d9262496d72374a54c664db61e",
+    "values_sha256": "d3bf62e32e3eedc85a4ade4d66b86e6225bc7701d58007357651602e42c7632e",
+    "csv_sha256": "667f2e858d33d5407b0a4a369f55579fbc18db56a8ce792516a3452016b98b6b",
+    "scope": "world",
+    "series": "wdiaglndcrelha",
+    "same_indicator": [
+      "wdiaglndcrelha2019",
+      "wdiaglndcrelha2020",
+      "wdiaglndcrelha2021",
+      "wdiaglndcrelha2022",
+      "wdiaglndcrelha2023"
+    ],
+    "same_year": [
+      "wdisppoptotl2018",
+      "wdisppop65uptozs2018",
+      "wdisppop0014tozs2018",
+      "wdisppop1564tozs2018",
+      "wdispurbtotlinzs2018",
+      "wdisprurtotlzs2018",
+      "wdispurbtotl2018",
+      "wdisprurtotl2018",
+      "wdispdynle00in2018",
+      "wdispdyncbrtin2018",
+      "wdispdyncdrtin2018",
+      "wdispdyntfrtin2018",
+      "wdienpopdnst2018",
+      "wdiaglndagrizs2018",
+      "wdiaglndcropzs2018",
+      "wdiaglndagrik22018",
+      "wdiaglndfrstk22018",
+      "wdiaglndarblhapc2018",
+      "wdiaglndarblha2018",
+      "wdiagyldcrelkg2018",
+      "wdiagprdcrelmt2018",
+      "wdiagsrftotlk22018",
+      "wdiaglndtotlk22018",
+      "wdiegelcaccszs2018",
+      "wdienghgallpccear52018",
+      "wdienghgco2pccear52018",
+      "wdinygdpmktpcd2018",
+      "wdinygdppcapcd2018",
+      "wdiitnetuserzs2018",
+      "wdinvagrtotlzs2018",
+      "wdinvindtotlzs2018",
+      "wdinvsrvtotlzs2018",
+      "wdierh2ointrpc2018"
+    ]
+  },
+  "wdiaglndcrelha2019": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdiaglndcrelha2019.csv",
+    "rows": 181,
+    "title": "穀物收穫面積",
+    "year": "2019",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2019&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.CREL.HA, Land under cereal production (hectares). FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.CREL.HA",
+    "limit": "多期作可重複計算，不代表實際土地覆蓋。",
+    "raw_sha256": "aca081c5dc15e19698fda37635fb6ab3cdc744a0ee6d678103488594980c7041",
+    "values_sha256": "eec9d065deb4571aeff06ee3da17f34e420aacc84514d09ac163127e392a9c29",
+    "csv_sha256": "2d3efbf193529870c3d8426caf99524b7231d03563207c314668f760ebf42e35",
+    "scope": "world",
+    "series": "wdiaglndcrelha",
+    "same_indicator": [
+      "wdiaglndcrelha2018",
+      "wdiaglndcrelha2020",
+      "wdiaglndcrelha2021",
+      "wdiaglndcrelha2022",
+      "wdiaglndcrelha2023"
+    ],
+    "same_year": [
+      "wdisppoptotl2019",
+      "wdisppop65uptozs2019",
+      "wdisppop0014tozs2019",
+      "wdisppop1564tozs2019",
+      "wdispurbtotlinzs2019",
+      "wdisprurtotlzs2019",
+      "wdispurbtotl2019",
+      "wdisprurtotl2019",
+      "wdispdynle00in2019",
+      "wdispdyncbrtin2019",
+      "wdispdyncdrtin2019",
+      "wdispdyntfrtin2019",
+      "wdienpopdnst2019",
+      "wdiaglndagrizs2019",
+      "wdiaglndcropzs2019",
+      "wdiaglndagrik22019",
+      "wdiaglndfrstk22019",
+      "wdiaglndarblhapc2019",
+      "wdiaglndarblha2019",
+      "wdiagyldcrelkg2019",
+      "wdiagprdcrelmt2019",
+      "wdiagsrftotlk22019",
+      "wdiaglndtotlk22019",
+      "wdiegelcaccszs2019",
+      "wdienghgallpccear52019",
+      "wdienghgco2pccear52019",
+      "wdinygdpmktpcd2019",
+      "wdinygdppcapcd2019",
+      "wdiitnetuserzs2019",
+      "wdinvagrtotlzs2019",
+      "wdinvindtotlzs2019",
+      "wdinvsrvtotlzs2019",
+      "wdierh2ointrpc2019"
+    ]
+  },
+  "wdiaglndcrelha2020": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdiaglndcrelha2020.csv",
+    "rows": 181,
+    "title": "穀物收穫面積",
+    "year": "2020",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2020&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.CREL.HA, Land under cereal production (hectares). FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.CREL.HA",
+    "limit": "多期作可重複計算，不代表實際土地覆蓋。",
+    "raw_sha256": "02c567e0d98401f0b319dbb813d1cfaf4f3e7ce9028b98390be3054db2454e4c",
+    "values_sha256": "667ae3395964387b0830c3fd648941a1c7a0db833a0ddb4d1479d36631875821",
+    "csv_sha256": "ff787ac012eece69e63aace60c8315dad24bd47493dfc5d2c3e6e33ffda808a7",
+    "scope": "world",
+    "series": "wdiaglndcrelha",
+    "same_indicator": [
+      "wdiaglndcrelha2018",
+      "wdiaglndcrelha2019",
+      "wdiaglndcrelha2021",
+      "wdiaglndcrelha2022",
+      "wdiaglndcrelha2023"
+    ],
+    "same_year": [
+      "world2020",
+      "forest2020",
+      "wdisppoptotl2020",
+      "wdisppop65uptozs2020",
+      "wdisppop0014tozs2020",
+      "wdisppop1564tozs2020",
+      "wdispurbtotlinzs2020",
+      "wdisprurtotlzs2020",
+      "wdispurbtotl2020",
+      "wdisprurtotl2020",
+      "wdispdynle00in2020",
+      "wdispdyncbrtin2020",
+      "wdispdyncdrtin2020",
+      "wdispdyntfrtin2020",
+      "wdienpopdnst2020",
+      "wdiaglndagrizs2020",
+      "wdiaglndcropzs2020",
+      "wdiaglndagrik22020",
+      "wdiaglndfrstk22020",
+      "wdiaglndarblhapc2020",
+      "wdiaglndarblha2020",
+      "wdiagyldcrelkg2020",
+      "wdiagprdcrelmt2020",
+      "wdiagsrftotlk22020",
+      "wdiaglndtotlk22020",
+      "wdiegelcaccszs2020",
+      "wdienghgallpccear52020",
+      "wdienghgco2pccear52020",
+      "wdinygdpmktpcd2020",
+      "wdinygdppcapcd2020",
+      "wdiitnetuserzs2020",
+      "wdinvagrtotlzs2020",
+      "wdinvindtotlzs2020",
+      "wdinvsrvtotlzs2020",
+      "wdierh2ointrpc2020"
+    ]
+  },
+  "wdiaglndcrelha2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdiaglndcrelha2021.csv",
+    "rows": 180,
+    "title": "穀物收穫面積",
+    "year": "2021",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2021&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.CREL.HA, Land under cereal production (hectares). FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.CREL.HA",
+    "limit": "多期作可重複計算，不代表實際土地覆蓋。",
+    "raw_sha256": "a585e03f164a5c5f7c8aaae6817fbf32402d58f66485105ed1ecc74753cc348a",
+    "values_sha256": "f633ee888ed9188dffc3cc4257c3d4f59f000ea6b7508ff8b14bbac33d3ad6be",
+    "csv_sha256": "984f4a14733596cb105ad07a22fc90e2a45b7ae6db6fc701a7f7d457f696e111",
+    "scope": "world",
+    "series": "wdiaglndcrelha",
+    "same_indicator": [
+      "wdiaglndcrelha2018",
+      "wdiaglndcrelha2019",
+      "wdiaglndcrelha2020",
+      "wdiaglndcrelha2022",
+      "wdiaglndcrelha2023"
+    ],
+    "same_year": [
+      "world2021",
+      "forest2021",
+      "wdisppoptotl2021",
+      "wdisppop65uptozs2021",
+      "wdisppop0014tozs2021",
+      "wdisppop1564tozs2021",
+      "wdispurbtotlinzs2021",
+      "wdisprurtotlzs2021",
+      "wdispurbtotl2021",
+      "wdisprurtotl2021",
+      "wdispdynle00in2021",
+      "wdispdyncbrtin2021",
+      "wdispdyncdrtin2021",
+      "wdispdyntfrtin2021",
+      "wdienpopdnst2021",
+      "wdiaglndagrizs2021",
+      "wdiaglndcropzs2021",
+      "wdiaglndagrik22021",
+      "wdiaglndfrstk22021",
+      "wdiaglndarblhapc2021",
+      "wdiaglndarblha2021",
+      "wdiagyldcrelkg2021",
+      "wdiagprdcrelmt2021",
+      "wdiagsrftotlk22021",
+      "wdiaglndtotlk22021",
+      "wdiegelcaccszs2021",
+      "wdienghgallpccear52021",
+      "wdienghgco2pccear52021",
+      "wdinygdpmktpcd2021",
+      "wdinygdppcapcd2021",
+      "wdiitnetuserzs2021",
+      "wdinvagrtotlzs2021",
+      "wdinvindtotlzs2021",
+      "wdinvsrvtotlzs2021",
+      "wdierh2ointrpc2021"
+    ]
+  },
+  "wdiaglndcrelha2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdiaglndcrelha2022.csv",
+    "rows": 180,
+    "title": "穀物收穫面積",
+    "year": "2022",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2022&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.CREL.HA, Land under cereal production (hectares). FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.CREL.HA",
+    "limit": "多期作可重複計算，不代表實際土地覆蓋。",
+    "raw_sha256": "71e6be80c4b275a2a69e5f3b0ca8b77164d407a65ddfd41f9de362afd778977a",
+    "values_sha256": "db8dee3ec1d9678c8e242699f3529a944935b9a6bb8ba2417821a0edd70024ab",
+    "csv_sha256": "bffd21ffb67ae86f3309ecd4f5c4fc0dce49b252068b0170307c209e10686764",
+    "scope": "world",
+    "series": "wdiaglndcrelha",
+    "same_indicator": [
+      "wdiaglndcrelha2018",
+      "wdiaglndcrelha2019",
+      "wdiaglndcrelha2020",
+      "wdiaglndcrelha2021",
+      "wdiaglndcrelha2023"
+    ],
+    "same_year": [
+      "world",
+      "forest2022",
+      "wdisppoptotl2022",
+      "wdisppop65uptozs2022",
+      "wdisppop0014tozs2022",
+      "wdisppop1564tozs2022",
+      "wdispurbtotlinzs2022",
+      "wdisprurtotlzs2022",
+      "wdispurbtotl2022",
+      "wdisprurtotl2022",
+      "wdispdynle00in2022",
+      "wdispdyncbrtin2022",
+      "wdispdyncdrtin2022",
+      "wdispdyntfrtin2022",
+      "wdienpopdnst2022",
+      "wdiaglndagrizs2022",
+      "wdiaglndcropzs2022",
+      "wdiaglndagrik22022",
+      "wdiaglndfrstk22022",
+      "wdiaglndarblhapc2022",
+      "wdiaglndarblha2022",
+      "wdiagyldcrelkg2022",
+      "wdiagprdcrelmt2022",
+      "wdiagsrftotlk22022",
+      "wdiaglndtotlk22022",
+      "wdiegelcaccszs2022",
+      "wdienghgallpccear52022",
+      "wdienghgco2pccear52022",
+      "wdinygdpmktpcd2022",
+      "wdinygdppcapcd2022",
+      "wdiitnetuserzs2022",
+      "wdinvagrtotlzs2022",
+      "wdinvindtotlzs2022",
+      "wdinvsrvtotlzs2022",
+      "wdierh2ointrk32022",
+      "wdierh2ointrpc2022"
+    ]
+  },
+  "wdiaglndcrelha2023": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/wdiaglndcrelha2023.csv",
+    "rows": 180,
+    "title": "穀物收穫面積",
+    "year": "2023",
+    "unit": "公頃",
+    "kind": "總量",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.CREL.HA?date=2023&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.CREL.HA, Land under cereal production (hectares). FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)。GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "license_evidence": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/AG.LND.CREL.HA",
+    "limit": "多期作可重複計算，不代表實際土地覆蓋。",
+    "raw_sha256": "39c01e309e24bd7a630d9fac44ddef93e79797e399a54f9e32ae3d89060a8abd",
+    "values_sha256": "8418ed46585e6a9b8b45f66c8d081cf20c36eb481dd5024607f52c5bbc274425",
+    "csv_sha256": "2445cc52413951c8f0b950e5ee9753fa2fe979e5443ee88f2e3375eba319b036",
+    "scope": "world",
+    "series": "wdiaglndcrelha",
+    "same_indicator": [
+      "wdiaglndcrelha2018",
+      "wdiaglndcrelha2019",
+      "wdiaglndcrelha2020",
+      "wdiaglndcrelha2021",
+      "wdiaglndcrelha2022"
+    ],
+    "same_year": [
+      "wdisppoptotl2023",
+      "wdisppop65uptozs2023",
+      "wdisppop0014tozs2023",
+      "wdisppop1564tozs2023",
+      "wdispurbtotlinzs2023",
+      "wdisprurtotlzs2023",
+      "wdispurbtotl2023",
+      "wdisprurtotl2023",
+      "wdispdynle00in2023",
+      "wdispdyncbrtin2023",
+      "wdispdyncdrtin2023",
+      "wdispdyntfrtin2023",
+      "wdienpopdnst2023",
+      "wdiaglndagrizs2023",
+      "wdiaglndcropzs2023",
+      "wdiaglndagrik22023",
+      "wdiaglndfrstk22023",
+      "wdiaglndarblhapc2023",
+      "wdiaglndarblha2023",
+      "wdiagyldcrelkg2023",
+      "wdiagprdcrelmt2023",
+      "wdiagsrftotlk22023",
+      "wdiaglndtotlk22023",
+      "wdiegelcaccszs2023",
+      "wdienghgallpccear52023",
+      "wdienghgco2pccear52023",
+      "wdinygdpmktpcd2023",
+      "wdinygdppcapcd2023",
+      "wdiitnetuserzs2023",
+      "wdinvagrtotlzs2023",
+      "wdinvindtotlzs2023",
+      "wdinvsrvtotlzs2023"
     ]
   }
 }

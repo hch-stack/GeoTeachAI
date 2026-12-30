@@ -2,11 +2,11 @@
 
 ## 第七階段官方原表與製圖
 
-[查詢 65 項指標](https://hch-stack.github.io/GeoTeachAI/official/index.html) · [AI 精簡索引](https://hch-stack.github.io/GeoTeachAI/official/finder.json)
+[查詢 68 項指標](https://hch-stack.github.io/GeoTeachAI/official/index.html) · [AI 精簡索引](https://hch-stack.github.io/GeoTeachAI/official/finder.json)
 
 [從首頁查資料與製圖](https://hch-stack.github.io/GeoTeachAI/official/start.html) · [自動查證與 Python 製圖](https://hch-stack.github.io/GeoTeachAI/official/flow.md) · [下載 Python 工具包](https://hch-stack.github.io/GeoTeachAI/official/flow.zip)
 
-240 份不同的官方下載檔可重建 347 份年度統計表，共 85,722 筆。原檔數不等於獨立觀測來源數。臺灣鄉鎮市區涵蓋 2018 至 2025 年戶籍統計及 2023 至 2025 年九種作物，世界銀行新增指標涵蓋 2018 至 2023 年。請依各表記載的提供者、授權、年份與限制引用。未列出的鄉鎮不得當作零。
+270 份不同的官方下載檔可重建 395 份年度統計表，共 95,913 筆。原檔數不等於獨立觀測來源數。臺灣鄉鎮市區涵蓋 2018 至 2025 年戶籍統計及 2021 至 2025 年九種作物，世界銀行各指標期間不同，請查看各年可用資料。請依各表記載的提供者、授權、年份與限制引用。未列出的鄉鎮不得當作零。
 
 先查 finder.json，依指標讀取分組 JSON，再查年份及地區。只有在資料符合需求時才回傳 map。跨年比較限同指標，同年不同指標只看共同地區，第一項上圖。若需重建，將 choose.py、convert.py、local_tw.py 放在同一資料夾，從空目錄執行下例。
 

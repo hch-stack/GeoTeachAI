@@ -1,13 +1,14 @@
 """Public Python 3.9+ workflow. Only vetted data files are fetched at runtime."""
+from urllib.parse import urlencode
 import argparse, csv, hashlib, io, json, tempfile
 from decimal import Decimal
 from pathlib import Path
 from urllib.request import urlopen
 
 if __package__:
-    from . import choose
+    from . import choose,intent
 else:
-    import choose
+    import choose,intent
 
 def plan(refs):
     r=refs[0]
@@ -21,7 +22,7 @@ def plan(refs):
     else:
         layer,why='latitude','以緯線比較區位，勿僅依緯度推論成因。'
     return dict(method='新年減舊年，僅比較共同地區' if change else
-                '兩指標並列共同地區，地圖呈現第一項，不能推論因果' if len(refs)==2 else
+                '兩指標僅比共同地區，分圖判讀，不可由並列推論因果' if len(refs)==2 else
                 '比較總量，圓面積隨數值改變' if total else '比較地區差異，依分位數分層',
                 map_type='比例符號圖' if total else '分層設色圖',
                 layer=layer,reason=why,change=change,
@@ -57,15 +58,31 @@ def produce(result,files,render,assets,overlay=True,offline=False):
         rows.append([k,v])
         w.writerow([k,*a,v])
     scale=r['scope']
-    params=dict(scale=scale,mode=p['mode'],unit=p['unit'],layers=[p['layer']] if overlay else [])
+    params=dict(scale=scale,mode=p['mode'],unit=p['unit'],layers=result.get('selected_layers',[p['layer']]) if overlay else [])
     shapes=assets('geo/'+scale+'.json')
     layers=assets('overlay-'+('world' if scale=='world' else 'tw')+'.json') if overlay else None
     svg,note,items=json.loads(render.teacher_map(dict(params=params,credit=r['agency']),rows,shapes,layers))
     if dict(items)!={k:float(v) for k,v in rows[1:]}:raise ValueError('圖值不一致')
-    report=dict(result,verified=not offline,snapshot_checked=True,note='使用站內留存資料，已核對檔案，未即時查證官方原表。' if offline else '已由官方原檔重建並核對節錄值，非獨立第二來源。瀏覽器網址不預選參考圖層。',
+    report=dict(result,verified=not offline,snapshot_checked=True,note='使用站內留存資料，已核對檔案，未即時查證官方原表。' if offline else '已由官方原檔重建並核對節錄值，非獨立第二來源。',
                 analysis=p,drawn_layers=params['layers'],legend=note,count=len(common),
                 excluded=[sorted(set(d)-set(common)) for d in values])
-    return {'map.svg':svg.encode(),'print.svg':render.print_svg(svg).encode(),
+    extra={}
+    if len(refs)==2 and not p['change']:
+        other=refs[1]
+        second=[['地區',choose.full_name(other)]]+[[k,format(values[1][k],'f')] for k in common]
+        cfg=dict(params,mode=plan([other])['mode'],unit=other['unit'])
+        svg2,note2,items2=json.loads(render.teacher_map(dict(params=cfg,credit=other['agency']),second,shapes,layers))
+        if dict(items2)!={k:float(values[1][k]) for k in common}:raise ValueError('第二張圖配對失敗')
+        extra={'second.svg':svg2.encode(),'second-print.svg':render.print_svg(svg2).encode()}
+        if all(x['kind']!='總量' for x in refs):
+            report['association']=dict(spearman=intent.rank_association([(k,values[0][k],values[1][k]) for k in common]),
+                n=len(common),note='各地區等權，並列值取平均名次。僅描述共同地區的排序關係，不代表因果或個人關係。數值無變異或不足三區不計算。')
+        report['second']=dict(legend=note2,map_type=plan([other])['map_type'],unit=other['unit'])
+    numbers={k:Decimal(v) for k,v in rows[1:]}
+    report['extremes']={name:dict(value=str(val),places=[k for k in common if numbers[k]==val])
+                        for name,val in [('max',max(numbers.values())),('min',min(numbers.values()))]}
+    report['coverage']='僅計入有值的共同地區。差額取新年減舊年，不是年成長率。' if p['change'] else '僅計入有資料的地區。'
+    return {**extra,'map.svg':svg.encode(),'print.svg':render.print_svg(svg).encode(),
             'values.csv':buf.getvalue().encode('utf-8-sig'),
             'report.json':json.dumps(report,ensure_ascii=False,indent=2).encode(),**files}
 
@@ -89,13 +106,30 @@ def main(offline=False):
     if args.list or not args.label:
         print(json.dumps(read('official/finder.json')['series'],ensure_ascii=False))
         return 0
-    result=choose.choose(args.label,args.compare,read=read)
+    finder=read('official/finder.json')
+    exact={choose.normalize(y+'年'+r['label']) for r in finder['series'] for y in r['years']}
+    query=args.label
+    picked=None
+    if not args.compare and choose.normalize(query) not in exact:
+        picked=intent.resolve(query,finder)
+        if picked['action']!='resolved':
+            print(json.dumps(picked,ensure_ascii=False))
+            return 2
+        query,*rest=picked['labels']
+        args.compare=rest[0] if rest else ''
+    def lookup(path):
+        return finder if path=='official/finder.json' else read(path)
+    result=choose.choose(query,args.compare,read=lookup)
     if result['action']!='snapshot':
         print(json.dumps(result,ensure_ascii=False))
         return 2
     for r in result['evidence']:
         if record_hash(r)!=RECORDS.get(r['key']):raise ValueError('資料目錄有變更，請更新工具。')
-    print(json.dumps(dict(recommendation=plan(result['evidence']),map=result['map'],verified=False),ensure_ascii=False),flush=True)
+    recommendation=plan(result['evidence'])
+    selected=[] if args.no_overlay else picked['layers'] if picked else [recommendation['layer']]
+    result['selected_layers']=selected
+    result['browser']=result['map'] if not selected else result['map'].removesuffix('#map')+'&'+urlencode({'圖層':','.join(selected)})+'#map'
+    print(json.dumps(dict(recommendation=recommendation,layers=selected,map=result['browser'],verified=False),ensure_ascii=False),flush=True)
     if args.plan:return 0
     if offline:
         files={}

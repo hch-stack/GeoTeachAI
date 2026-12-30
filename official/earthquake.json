@@ -1,0 +1,25 @@
+{
+  "event": "2024 年 4 月 3 日花蓮地震",
+  "USGS": {
+    "source": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/us7000m9g4.geojson",
+    "taiwan_time": "2024-04-03T07:58:12.173000+08:00",
+    "longitude": 121.5976,
+    "latitude": 23.8356,
+    "depth_km": 40,
+    "magnitude": 7.4,
+    "type": "Mww"
+  },
+  "GFZ": {
+    "source": "https://geofon.gfz.de/fdsnws/event/1/query?starttime=2024-04-02T23:57:00&endtime=2024-04-02T23:59:00&minmag=7&format=text",
+    "taiwan_time": "2024-04-03T07:58:10.670000+08:00",
+    "longitude": 121.678,
+    "latitude": 23.88,
+    "depth_km": 29.0,
+    "magnitude": 7.36,
+    "type": "Mw"
+  },
+  "seconds": 1.503,
+  "epicentre_difference_km": 9.55,
+  "depth_difference_km": 11.0,
+  "limitation": "兩機構各自發布的震源解，可能共用測站。不能視為兩套完全獨立觀測，也不應平均規模或混用震央與深度。時間與距離門檻僅用於本事件初篩。"
+}
