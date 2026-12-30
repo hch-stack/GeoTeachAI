@@ -37,7 +37,10 @@ class StudioCatalogTests(unittest.TestCase):
                 self.assertEqual(r['layers'],cfg['layers'])
             elif cfg.get('geo')=='world':
                 self.assertEqual(set(r['layers']),{'rivers','latitude','cities'})
-            elif cfg.get('county') or cfg['kind']=='contour':
+            elif cfg.get('county'):
+                a=read('local-layers')['areas']
+                self.assertEqual(set(r['layers']),{k for n,v in a.items() if n.startswith(cfg['county']) for k in v})
+            elif cfg['kind']=='contour':
                 self.assertEqual(r['layers'],[])
             else:
                 self.assertEqual(set(r['layers']),{'rivers','latitude','rail','streams','places'})

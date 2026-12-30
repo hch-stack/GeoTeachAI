@@ -12,6 +12,12 @@
 
 [安裝「地理資料」Skill](skills/README.md) · [複製簡版設定](https://hch-stack.github.io/GeoTeachAI/handoff.html#geo-skill)
 
+## 用中文指定地圖與圖層
+
+[試畫臺中市各區高齡人口與臺鐵車站](https://hch-stack.github.io/GeoTeachAI/studio.html?製圖=2025年臺中市高齡人口比例&圖層=臺鐵車站) · [中文製圖目錄](https://hch-stack.github.io/GeoTeachAI/studio/zh.html) · [用自己的 Excel、CSV 疊圖](https://hch-stack.github.io/GeoTeachAI/?custom=1#map)
+
+鄉鎮統計地圖可在「只看這個區域」選縣市或完整鄉鎮市區名稱，再選取當地有資料的圖層。複製製圖連結即可分享本站地圖。自備資料只在瀏覽器處理，請勿放入學生個資，分享時請下載圖檔。
+
 ## 第一次使用，先比較這兩張地圖
 
 **2025 年底，臺中市哪一區的高齡人口最多？哪一區的居民中，高齡人口占比最高？**

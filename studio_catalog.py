@@ -32,8 +32,13 @@ def page(name, title, body):
 def dump(name,rows):
     (OUT/name).write_text(json.dumps(rows,ensure_ascii=False,separators=(',',':'))+'\n')
 
+LOCAL=read('local-layers')['areas']
+
 def layers(r):
-    if r.get('county') or r['kind']=='contour':
+    if r.get('county'):
+        covered={k for n,v in LOCAL.items() if n.startswith(r['county']) for k in v}
+        return [k for k in ['rivers','latitude','rail','streams','places'] if k in covered]
+    if r['kind']=='contour':
         return []
     if r.get('geo')=='world':
         return ['rivers','latitude','cities']
@@ -147,6 +152,8 @@ def publish():
     studio_gaps.publish()
     import studio_routes
     studio_routes.publish(groups,catalog)
+    import studio_chinese
+    studio_chinese.publish(maps,catalog,stats)
     sections=''
     for key,title in themes.items():
         items=sorted(by_theme[key],key=lambda d:(not d['maps'],d['id']))
@@ -171,9 +178,9 @@ def publish():
         assert set(chosen.split(','))<=set(regions[region]['layers'])
         url=SITE+'blank.html?region='+region+'&mode=blank&layers='+chosen
         blank+='<li>'+label+'<br>'+link(url,url)+'</li>'
-    page('index.html','地理製圖速查', '<section>'+link(ROOT+'mix.html','依主題和圖層找完整網址')+' · '+link(ROOT+'available.html','依指標找可直接開啟的地圖')+
+    page('index.html','地理製圖速查', '<section>'+link(ROOT+'zh.html','中文製圖網址')+' · '+link(ROOT+'mix.html','依主題和圖層找完整網址')+' · '+link(ROOT+'available.html','依指標找可直接開啟的地圖')+
          '<p>'+link(ROOT+'grid-1.html','地形與土地覆蓋')+' · '+link(ROOT+'gaps.html','其他資料能怎麼用？')+' · '+link(ROOT+'twlocal-1.html','臺灣刑案、所得與人口')+' · '+link(ROOT+'T3903.html','臺鐵車站')+' · '+link(ROOT+'audit.csv','314 張試算卡審查表')+'</p>'+
-         '<p>'+escape(RULES)+'</p>各圖以列出的支援圖層為準。臺灣全臺縣市或鄉鎮圖可加河川、緯線、選錄城鎮及臺鐵車站。單縣市及等值線圖不可另加圖層。</section>'
+         '<p>'+escape(RULES)+'</p>各圖以列出的支援圖層為準。臺灣全臺縣市或鄉鎮圖可加河川、緯線、選錄城鎮及臺鐵車站。單縣市依實際覆蓋範圍列出可用圖層。</section>'
          '<h2>統計地圖組合範例</h2><ul>'+examples+'</ul><h2>純空白地圖</h2>'+
          link(SITE+'workshop/guide.txt','查底圖範圍與專用圖層代碼')+'<ul>'+blank+'</ul><h2>依主題核對資料卡</h2><p>'+
          str(len(catalog))+' 張資料卡（含 21 張工坊專題）中有 '+str(len(groups)-1)+' 張可直接製圖。另有 ETOPO 地形底圖，共 '+str(len(maps))+

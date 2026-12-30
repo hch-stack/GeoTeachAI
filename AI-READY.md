@@ -80,4 +80,8 @@ python geoteach.py C49 1
 
 ### 第三階段完整製圖網址
 
-需要疊圖時，從 [主題速查](studio/mix.html) 優先選現成連結。各卡亦可從 studio/mix-卡號.html 查詢。保留地區、指標、年代和圖種，逐一比對附加圖層。查 [來源與圖層代碼](studio/layers.json)。臺灣選錄城鎮用 places，臺鐵車站用 rail，補充河段用 streams，三者均限制在相容的全臺圖。無完整配對時僅提供已確認的部分並說明缺口，不能宣稱已完成全部需求。僅見圖號時不得宣稱已實際執行 Python 或核對上游原檔。
+需要疊圖時，從 [主題速查](studio/mix.html) 優先選現成連結。各卡亦可從 studio/mix-卡號.html 查詢。保留地區、指標、年代和圖種，逐一比對附加圖層。查 [來源與圖層代碼](studio/layers.json)。臺灣選錄城鎮用 places，臺鐵車站用 rail，補充河段用 streams，依全臺或局部圖層覆蓋範圍選用。無完整配對時僅提供已確認的部分並說明缺口，不能宣稱已完成全部需求。僅見圖號時不得宣稱已實際執行 Python 或核對上游原檔。
+
+### 使用中文製圖網址
+
+先開 [中文目錄](studio/zh.html) 或 [完整中文圖名](studio/zh.json)。優先複製目錄中的圖名，圖層按需求選用，沒有要求時省略。範例為 https://hch-stack.github.io/GeoTeachAI/studio.html?製圖=2025年臺灣鄉鎮人口密度&範圍=臺中市豐原區&圖層=臺鐵車站 。鄉鎮請用含縣市的完整地名。局部圖層須按中文目錄中的各縣市清單核對。無選錄資料時明說，不可把縣市統計當成鄉鎮值。不能確定唯一圖種時先詢問。自備資料請引導至 https://hch-stack.github.io/GeoTeachAI/?custom=1#map ，不要把教師提供的資料列放入網址。

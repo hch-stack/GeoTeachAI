@@ -40,7 +40,7 @@ def publish(groups,catalog):
         ref=sources['taiwan' if rows[0]['overlay']==SITE+'overlay-tw.json' else 'world']
         refs=' · '.join(link(url,LABELS[k]+'來源') for k,url in ref.items() if k in rows[0]['layers'])
         for j,body in enumerate(parts):
-            page(filename(j),key+' '+title,link(ROOT+key+'.html','統計或圖資來源')+' · '+link(rows[0]['data'],'製圖資料')+' '+refs+'<p>'+notes+'</p>'+nav+body+nav)
+            page(filename(j),key+' '+title,link(ROOT+key+'.html','統計或圖資來源')+' · '+link(rows[0]['data'],'製圖資料')+' '+refs+'<p>'+notes+'</p>'+nav+body+(nav if len(parts)<20 else ''))
     index=''
     for i,(topic,items) in enumerate(sorted(topics.items()),1):
         base='mix-topic-'+str(i)+'-'

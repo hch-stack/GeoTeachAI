@@ -16,7 +16,7 @@ async function request(url,json=true){
 }
 async function init(){
  const src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'
- const code=await request('chart.py',false)
+ const code=await request('chart.py',false)+(own?'\n'+await request('stat_plot.py?v=12',false):'')
  if(!window.loadPyodide)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src+'pyodide.js';s.onload=resolve;s.onerror=reject;document.head.append(s)})
  const py=await window.loadPyodide({indexURL:src});py.runPython(code);return py
 }
@@ -44,7 +44,7 @@ async function run(){
  status('啟動瀏覽器內的 Python，首次載入需要一些時間…')
  const py=await python()
  if(token!==serial)return
- let r=current,raw='',rows=[],geo={},origin=''
+ let r=current,raw='',rows=[],geo={},origin='',overlay=null
  if(own){
   const type=$('type').value,credit=$('author').value.trim(),cols=[...$('fields').querySelectorAll('select')].map(s=>+s.value)
   if(!table||!credit||new Set(cols).size!==cols.length)throw Error('請選擇不同欄位並填寫來源、期間。')
@@ -55,7 +55,15 @@ async function run(){
   if(type==='map'){
    const plan=mapPlan(rows.slice(1).map(row=>row[0]))
    if(plan.error)throw Error(plan.error)
-   r.params.scale=plan.scale
+   const mode=$('measure').value,unit=mode==='percent'?'%':$('unit').value.trim()
+   if(!unit||mode!=='percent'&&/[%％]/.test(unit))throw Error('請填寫正確的單位。百分比請選百分比類型。')
+   if(mode!=='percent'&&/[%％]/.test(rows[0][1]))throw Error('欄名含百分比，請確認數值類型。')
+   const layers=[...$('ownChecks').querySelectorAll('input:checked')].map(c=>c.value)
+   Object.assign(r.params,{scale:plan.scale,region:plan.group||null,mode,unit,layers})
+   if(layers.length){
+    overlay=await request(plan.scale==='world'?'overlay-world.json':'overlay-tw.json')
+    if(plan.county)overlay.local=localAreas
+   }
    geo=await request('geo/'+plan.scale+'.json')
    if(plan.group)geo=geo.filter(g=>continents[g[0]]===plan.group)
    if(plan.byRegion){
@@ -101,8 +109,9 @@ async function run(){
   }else [rows,geo]=await Promise.all([request('api/'+id+'.json'),r.geo?request(r.geo==='districts'?'districts.json':'geo/'+r.geo+'.json'):{}])
  }
  if(token!==serial)return
- py.globals.set('payload',JSON.stringify([r,raw,geo,rows]))
- const [svg,note,items]=JSON.parse(py.runPython('render(*json.loads(payload))'))
+ const mine=own&&r.params.chart==='map'
+ py.globals.set('payload',JSON.stringify(mine?[r,rows,geo,overlay]:[r,raw,geo,rows]))
+ const [svg,note,items]=JSON.parse(py.runPython(mine?'teacher_map(*json.loads(payload))':'render(*json.loads(payload))'))
  if(token!==serial)return
  $('output').src=$('save').href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
  $('output').alt=r.title;$('save').download=r.params.id+'-'+r.params.chart+'.svg'
@@ -110,7 +119,7 @@ async function run(){
  $('output').hidden=$('save').hidden=false;status(origin+note);showRows(items)
  }catch(e){
  if(token!==serial)return
- console.warn(e);status(e.name==='Error'?e.message:own&&$('type').value==='map'?'請確認地區與所選範圍一致、沒有重複、百分比在 0 至 100 之間，且不要輸入 % 符號。':own?'請確認值為有限數字、沒有空白，折線圖第一欄須遞增，長條圖不接受負值或重複名稱。':'無法完成製圖。請查看資料來源及版本，未核實不會出圖。',true)
+ console.warn(e);status(e.name==='Error'?e.message:own&&$('type').value==='map'?'請確認地區與範圍相符、沒有重複或空值。百分比請填 0 至 100，總量不得為負。若只在疊圖時失敗，請檢查選錄地物是否涵蓋此區。':own?'請確認值為有限數字、沒有空白，折線圖第一欄須遞增，長條圖不接受負值或重複名稱。':'無法完成製圖。請查看資料來源及版本，未核實不會出圖。',true)
  }finally{if(token===serial)$('go').disabled=false}
 }
 $('go').onclick=run
@@ -202,10 +211,26 @@ function mapPlan(keys){
  }
  return {error:'無法配對。請勿混用尺度。請用 ISO 三碼、洲名或含縣市的完整地名。'}
 }
+let localAreas={}
 function previewScale(){
+ const previous=new Set([ ...$('ownChecks').querySelectorAll('input:checked') ].map(c=>c.value))
+ $('ownChecks').replaceChildren()
+ $('ownLayers').hidden=true
  const select=$('fields').querySelector('select')
  if(!table||!select||$('type').value!=='map')return
  const plan=mapPlan(table.slice(1).map(a=>a[select.value]))
+ if(!plan.error){
+  const layers=plan.scale==='world'?(plan.byRegion?['rivers','latitude']:['rivers','latitude','cities']):['rivers','streams','latitude','places','rail']
+  const labels={rivers:'主要河段',streams:'補充河段',latitude:'參考緯線',rail:'臺鐵車站',places:'城鎮',cities:'城市'}
+  for(const k of layers){
+   if(plan.county&&!Object.entries(localAreas).some(([name,row])=>name.startsWith(plan.county)&&row[k]))continue
+   const label=document.createElement('label'),box=document.createElement('input')
+   box.type='checkbox';box.value=k;box.checked=previous.has(k);box.style.width='auto'
+   box.onchange=()=>{clear();status('圖層已調整，請重新製圖。')}
+   label.style.display='inline-flex';label.style.marginRight='1rem';label.append(box,labels[k]);$('ownChecks').append(label)
+  }
+  $('ownLayers').hidden=!$('ownChecks').childElementCount
+ }
  $('detected').textContent=plan.error||'將繪製「'+plan.label+'」，製圖時逐筆核對界線。'
 }
 function fields(){
@@ -213,7 +238,7 @@ function fields(){
  if(!table)return
  const type=$('type').value,h=table[0],used=new Set()
  $('level').hidden=$('mapHelp').hidden=type!=='map'
- const labels=type==='map'?['地區或代碼','比例（0 至 100）']:type==='pyramid'?['年齡組（由小到大）','男（人）','女（人）']:['橫軸或名稱','數值或縱軸']
+ const labels=type==='map'?['地區或代碼',$('measure').value==='percent'?'比例（0 至 100）':'統計數值']:type==='pyramid'?['年齡組（由小到大）','男（人）','女（人）']:['橫軸或名稱','數值或縱軸']
  const hints=type==='map'?[/ISO|代碼|國家|縣市|鄉鎮|地區|行政區|大洲|洲名/i,/比例|占比|率|%|％/]:type==='pyramid'?[/年齡|age/i,/男|^male/i,/女|female/i]:[/年|日期|地區|地名|名稱|時間|year|name/i,/數值|人數|氣溫|人口|value/i]
  labels.forEach((v,j)=>{
  const l=document.createElement('label'),s=document.createElement('select');l.textContent=v
@@ -224,7 +249,7 @@ function fields(){
  l.append(s);$('fields').append(l);s.onchange=()=>{clear();previewScale();status('已調整欄位，請重新製圖。')}
  })
  previewScale()
- $('explain').textContent=type==='map'?'百分比請填 20 表示 20%，不加 %。國家用 ISO 三碼（如 JPN），同洲自動放大，跨洲顯示全球。洲別請填亞洲、歐洲等，直接使用所填比例。臺灣請填臺中市或臺中市東勢區等全名。未提供的地區會留灰。':type==='pyramid'?'年齡組由小到大排列，男女均為非負整數，最多 26 組。':'欄名須包含單位，請確認系統選擇。折線圖橫軸需為遞增數值。'
+ $('explain').textContent=type==='map'?($('measure').value==='percent'?'百分比請填 20 表示 20%，不加 %。':'請填寫數值單位。')+'國家用 ISO 三碼（如 JPN），同洲自動放大，跨洲顯示全球。洲別請填亞洲、歐洲等，直接使用所填比例。臺灣請填臺中市或臺中市東勢區等全名。未提供的地區會留灰。':type==='pyramid'?'年齡組由小到大排列，男女均為非負整數，最多 26 組。':'欄名須包含單位，請確認系統選擇。折線圖橫軸需為遞增數值。'
  status('讀到 '+(table.length-1)+' 筆。日期及百分比以原始儲存值為準，請先核對預覽、單位與時間。')
  showRows(table.slice(0,6));$('values').querySelector('summary').textContent='資料預覽（前五筆）';$('values').querySelector('details').open=true
 }
@@ -286,7 +311,7 @@ async function start(){
  $('title').textContent='用自己的資料畫圖';
  $('share').hidden=$('details').hidden=true;$('local').hidden=false
  $('process').textContent='Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
- for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分層設色圖）':charts[type],type))
+ for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分層設色或比例符號）':charts[type],type))
  const initial=location.hash==='#map'?'map':'line'
  $('type').value=initial;$('rows').value=examples[initial]
  request('geo/continents.json').then(data=>{continents=data;previewScale()}).catch(()=>{continents=null;previewScale()})
@@ -297,6 +322,14 @@ async function start(){
   if(($('file').files.length||![...Object.values(demos),...Object.values(examples)].includes($('rows').value))&&!confirm('要用範例取代目前的資料嗎？'))return
   $('file').value='';$('scale').value='auto';$('rows').value=demos[key];read(null,true)
  }
+ request('local-layers.json').then(d=>{localAreas=d.areas;previewScale()}).catch(()=>status('局部圖層載入失敗，仍可使用統計底圖。'))
+ $('measure').onchange=()=>{
+  clear();$('unitLabel').hidden=$('measure').value==='percent'
+  const l=$('fields').querySelectorAll('label')[1]
+  if(l)l.firstChild.textContent=$('measure').value==='percent'?'比例（0 至 100）':'統計數值'
+  $('explain').textContent=$('measure').value==='percent'?'填 20 表示 20%，不加 %。':'請確認單位與欄位相符。總量不可為負值。'
+ }
+ $('unit').oninput=clear
  $('scale').onchange=()=>{clear();previewScale();status('範圍已變更，請檢查地區欄位。')}
  $('file').onchange=()=>{if($('file').files.length){$('rows').value='';read($('file').files[0])}}
  $('rows').oninput=()=>{clear();table=null;$('detected').textContent='';$('file').value='';$('fields').replaceChildren();$('author').value='';status('請按辨識欄位。')}

@@ -15,7 +15,7 @@ class LocalMaps(unittest.TestCase):
         cls.draw=staticmethod(ns['render'])
         cls.cfgs=configurations()
         cls.geo={kind:read('geo/'+kind) for kind in ['town','county']}
-        cls.overlay=read('overlay-tw')
+        cls.overlay=dict(read('overlay-tw'),local=read('local-layers')['areas'])
 
     def test_registered_metrics(self):
         self.assertEqual(len(self.cfgs),28)
@@ -32,7 +32,7 @@ class LocalMaps(unittest.TestCase):
                     self.assertIn(cfg['title'],''.join(svg.itertext()))
                     self.assertIn(cfg['limit'],note)
                     self.assertEqual(len(table),29 if cfg['geo']=='town' else 6 if card=='T3804' else 22)
-                    if layers:self.assertIn('北緯 23.5°',note)
+                    if 'latitude' in layers:self.assertIn('北緯 23.5°',note)
                     if card=='C111' and cfg['column']==4:self.assertIn(['臺中市豐原區','1009726 公斤'],table)
                     if card=='C43' and cfg['metric']=='甘藍產量':self.assertIn(['臺中市豐原區','15600.0 公斤'],table)
                     if card=='T3804':
@@ -43,7 +43,7 @@ class LocalMaps(unittest.TestCase):
     def test_rejection(self):
         cfg=self.cfgs['C111'][0]
         rows=read('api/C111')
-        for update in [dict(geo='county'),dict(kind='shade'),dict(year='2011'),dict(layers=['rivers'])]:
+        for update in [dict(geo='county'),dict(kind='shade'),dict(year='2011'),dict(layers=['latitude'])]:
             with self.assertRaises(ValueError):self.draw(dict(cfg,**update),rows,self.geo['town'],self.overlay)
         with self.assertRaises(ValueError):self.draw(cfg,rows[:-1],self.geo['town'],None)
         with self.assertRaises(ValueError):self.draw(cfg,rows,self.geo['county'],None)

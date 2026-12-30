@@ -22,7 +22,7 @@ main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhe
 <body><header><nav><a href="./"><strong>GeoTeachAI</strong></a><a href="core.html">核心資料庫</a><a href="charts.html">全部圖表</a><a href="./?custom=1#map">用自己的 Excel 或 CSV</a></nav></header>
 <main><h1>統計地圖</h1><a href="blank.html">純空白底圖</a>　·　<a href="studio/">依資料卡找地圖</a>
 <p>選擇圖種，再選資料。地圖會依資料範圍配對界線，也可以切換到單一大洲或縣市。</p>
-<div class="panel">
+<div class="panel"><a href="studio/zh.html">中文製圖網址</a> · <a href="./?custom=1#map">自備資料疊圖</a>
 <label>快速找圖<input id="lookup" type="search" placeholder="例如：2025臺灣縣市刑案發生率加上臺鐵車站" style="width:100%;box-sizing:border-box;font:inherit;padding:.6rem"></label>
 <div id="matches" aria-live="polite"></div>
 <div class="filters">
@@ -36,6 +36,7 @@ main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhe
 <label>3　地圖範圍<select id="area" disabled></select></label>
 <label>4　顯示內容<select id="metric" disabled></select></label>
 </div>
+<label id="focusLabel" hidden>只看這個區域<select id="focus"></select></label>
 <fieldset id="extras"><legend>加上參考圖層（可複選）</legend>
 <label><input type="checkbox" value="rivers">主要河段</label>
 <label><input type="checkbox" value="latitude">參考緯線</label>
@@ -51,4 +52,4 @@ main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhe
 <div id="result"><img id="preview" alt=""></div>
 <details><summary>處理過程與數值</summary><p id="credit"></p><p id="note"></p><div class="table"><table id="values"></table></div></details></section>
 <p><a href="studio/">AI 製圖目錄</a>　<a href="stat_plot.py">查看 Python 程式</a></p></main>
-<script src="print.js"></script><script type="module" src="stats.js?v=11"></script><script type="module" src="teacher-guide.js"></script></body></html>
+<script src="print.js"></script><script type="module" src="stats.js?v=12"></script><script type="module" src="teacher-guide.js"></script></body></html>

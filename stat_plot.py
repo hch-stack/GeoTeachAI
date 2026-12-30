@@ -124,7 +124,7 @@ def overlay_paths(cfg,shapes,overlay):
     layers=cfg['layers']
     world=cfg.get('geo')=='world'
     allowed={'rivers','latitude','cities'} if world else {'rivers','latitude','rail','streams','places'}
-    if (cfg.get('geo') not in ('world','county','town') or cfg.get('county') or cfg['kind']=='contour'
+    if (cfg.get('geo') not in ('world','county','town') or not shapes or cfg['kind']=='contour'
             or not isinstance(layers,list) or any(k not in allowed for k in layers)
             or len(set(layers))!=len(layers) or not overlay or overlay.get('epsg')!=(8857 if world else 3826)):
         raise ValueError('圖層與底圖不相容。')
@@ -136,6 +136,15 @@ def overlay_paths(cfg,shapes,overlay):
             snapshot=json.dumps(overlay.get(layer),ensure_ascii=False,separators=(',',':'),sort_keys=True)
             if hashlib.sha256(snapshot.encode()).hexdigest()!=digest:
                 raise ValueError('參考圖層版本不符，請重新載入。')
+    local=cfg.get('geo')=='town' and len(shapes)<368
+    if local:
+        areas=overlay.get('local',{})
+        if not all(s[1] in areas for s in shapes):raise ValueError('缺少局部圖資。')
+        overlay=dict(overlay)
+        for layer in layers:
+            parts=[item for s in shapes for item in areas[s[1]].get(layer,[])]
+            if not parts:raise ValueError('這個範圍沒有可用的選錄圖層。')
+            overlay[layer]={'local':parts} if layer=='streams' else parts
     rings=[r for _,_,_,parts in shapes for r in parts if world or
            all(-50000<=x<=370000 and -2930000<=y<=-2400000 for x,y in r)]
     xs,ys=zip(*(p for r in rings for p in r))
@@ -164,6 +173,7 @@ def overlay_paths(cfg,shapes,overlay):
                 label='赤道' if degree=='0' else degree.lstrip('-')+'°'+('S' if degree.startswith('-') else 'N')
                 x,py=xy(a,y)
                 body+=f'<text data-part="legend" x="{x+1}" y="{py-5}" font-size="12" stroke="white" stroke-width="3" paint-order="stroke" fill="#361d48">{html.escape(label)}</text>'
+        elif local:parts=overlay['latitude']
         else:
             parts=[[(x,y) for x,y in overlay['latitude'][0] if x0<=x<=x1]]
         body+=lines(parts,'#482763',' stroke-dasharray="8 5"')
@@ -228,6 +238,9 @@ def compose_layers(body,h,cfg,shapes,overlay):
         body+=text(24,h-25,source,14)
         h+=26
     note=' · '.join(s for s in [legend,source] if s)+'。參考圖層供定位，不代表統計年份的變化或因果關係。'
+    if cfg.get('geo')=='town' and len(shapes)<368:
+        note+='僅顯示簡化行政界內的選錄地物，邊界附近可能有偏差。'
+        return body,h,note
     if 'rail' in cfg['layers']:note+='臺鐵 T3903 共 246 個站點，非路線、月臺或出入口。'
     if 'streams' in cfg['layers']:note+='補充選錄 25 組名稱的簡化河段，非完整河網或流域。'
     if 'places' in cfg['layers']:note+='選錄本島 15 處城鎮，僅供定位，不代表市中心、都市範圍或人口規模。'
@@ -261,6 +274,9 @@ def stat_render(cfg,rows,shapes,credit,overlay=None):
             pop=population(k,rows,opts)
             values={name:dict(total=t,age65=a,rate=100*a/t)[cfg['metric']] for name,(t,a) in pop.items()}
         assert values.keys()<={g[1] for g in shapes}
+        if cfg.get('focus'):
+            shapes,values=focus_towns(cfg,shapes,values)
+            title=cfg['focus']+' ｜ '+title.replace('臺灣 368 鄉鎮市區｜','').replace('臺灣鄉鎮市區','')
         if kind=='shade':
             body,h,note=cartography(shapes,values,'quantile',unit=cfg['unit'])
             table=[[name,fmt(v)+cfg['unit']] for name,v in values.items()]
@@ -272,3 +288,35 @@ def stat_render(cfg,rows,shapes,credit,overlay=None):
         note+=layer_note
     result=svg(text(22,36,title,20,part='title')+body+text(22,h-16,credit+' · GeoTeachAI',14),h)
     return json.dumps([result,note,table])
+
+
+def focus_towns(cfg,shapes,values):
+    if cfg.get('geo')!='town':raise ValueError('只能選擇鄉鎮尺度。')
+    name=cfg['focus']
+    selected=[s for s in shapes if s[1]==name or s[1][:3]==name]
+    filtered={s[1]:values[s[1]] for s in selected if s[1] in values}
+    if not filtered:raise ValueError('此區未提供資料。')
+    return selected,filtered
+
+def teacher_map(entry,rows,shapes,overlay):
+    cfg=entry['params']
+    world=cfg['scale']=='world'
+    keys={s[0] if world else s[1] for s in shapes}
+    values={}
+    unit=cfg['unit']
+    for name,cell in rows[1:]:
+        key=name.strip().upper() if world else name.strip().replace('台','臺')
+        v=num(cell)
+        if not cell.strip() or key not in keys or key in values or key.startswith('_'):raise ValueError()
+        if cfg['mode']=='percent' and not 0<=v<=100:raise ValueError()
+        if cfg['mode']=='amount' and v<0:raise ValueError()
+        values[key]=v
+    if len(values)<2 or not unit or len(unit)>12:raise ValueError()
+    body,h,note=cartography(shapes,values,'quantile',cfg['mode']=='amount',world,unit)
+    if cfg['layers']:
+        body,h,extra=compose_layers(body,h,dict(cfg,geo=cfg['scale'],kind='shade'),shapes,overlay)
+        note+=extra
+    title=rows[0][1]+'（'+unit+'）'
+    if cfg['mode']=='amount':note+='圓面積表示總量，代表點不是實際位置。'
+    body=text(24,37,title,20,part='title')+body+text(22,h-16,entry['credit']+' · GeoTeachAI',15)
+    return json.dumps([svg(body,h),note+' 灰色為未提供資料。',list(values.items())])

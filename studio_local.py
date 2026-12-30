@@ -22,7 +22,7 @@ def configurations():
         for label,column,unit,*filterval in specs:
             result.setdefault(k,[]).append(dict(id=k,area=area,metric=label,title=year+' '+area+'｜'+label,
                 geo='town' if city else 'county',kind='shade' if k=='C22' else 'proportional',
-                year=year,unit=unit,limit=cards[k]['limit'],layers=[] if city else ['rivers','latitude','rail','streams','places'],
+                year=year,unit=unit,limit=cards[k]['limit'],layers=['rivers','streams','places','rail'] if city else ['rivers','latitude','rail','streams','places'],
                 credit=credit+' · 政府資料開放授權條款第 1 版 · GeoTeachAI 節錄',
                 source='https://hch-stack.github.io/GeoTeachAI/data/'+k+'.html',
                 column=column,namecol=namecol,yearcol=yearcol,filtercol=filtercol,
@@ -65,13 +65,15 @@ def render(cfg,rows,geo,overlay):
         values[name]=num(val)
         table.append([name,val+' '+cfg['unit']])
     if set(values)!=names:raise ValueError('地區未完全配對。')
+    if cfg.get('focus'):
+        shapes,values=focus_towns(cfg,shapes,values)
+        table=[r for r in table if r[0] in values]
     body,h,note=cartography(shapes,values,'quantile',symbol=not shade,unit=cfg['unit'])
     if not shade:note+='圓面積與數值成正比，圖上為行政區代表點，位置非實際分布。零值無圓，灰色地區未列。'
     if cfg.get('layers'):
-        if town:raise ValueError('臺中各區未提供額外圖層。')
         # cartography uses the full-width frame for both shade and proportional symbols.
         body,h,layer_note=compose_layers(body,h,dict(cfg,kind='shade'),shapes,overlay)
         note+=layer_note
-    title=cfg['title']+'（'+cfg['unit']+'）'
+    title=(cfg['focus']+' ｜ ' if cfg.get('focus') else '')+cfg['title']+'（'+cfg['unit']+'）'
     result=svg(text(22,36,title,20,part='title')+body+text(22,h-16,cfg['credit'],14),h)
     return json.dumps([result,note+cfg['limit'],table])
