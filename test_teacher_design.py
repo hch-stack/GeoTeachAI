@@ -48,3 +48,20 @@ class TeacherDesign(unittest.TestCase):
         for item in json.loads(Path('official/sources.json').read_text()).values():
             self.assertTrue(item['csv'].startswith(ROOT))
             self.assertTrue(Path(item['csv'][len(ROOT):]).is_file())
+
+    def test_short_map_discovery(self):
+        start = ROOT + 'maps/'
+        self.assertIn(start, Entry('index.html', 2048).links)
+        index = Entry('maps/index.html', 4096).links
+        short = set()
+        for topic in Path('maps/topics').glob('*.html'):
+            self.assertIn(ROOT + topic.as_posix(), index)
+            self.assertLessEqual(topic.stat().st_size, 4096)
+            links = Entry(topic, 4096).links - {ROOT, start}
+            self.assertTrue(links)
+            self.assertFalse(short & links)
+            short.update(links)
+        full = {ROOT + p.as_posix() for p in Path('maps').glob('*.html')
+                if p.name != 'index.html'}
+        self.assertIn(start + 'C49.html', full)
+        self.assertEqual(short, full)

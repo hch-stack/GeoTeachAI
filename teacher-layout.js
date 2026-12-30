@@ -95,6 +95,7 @@ function home(){
   tools.append(extra)
   const sources=element('div','shortcuts')
   sources.append(...intro.querySelectorAll('p a'))
+  const maps=sources.querySelector('a[href$="/maps/"]')
   extra.prepend(sources,info)
   intro.querySelector('p').textContent='輸入地名或主題，查來源、下載資料或畫地圖。'
   const shelf=shortcuts.parentElement
@@ -104,6 +105,10 @@ function home(){
   const start=one('#entryURL')
   start.textContent=root.href
   tools.querySelector('p').replaceChildren('複製首頁網址，貼給 AI 並說明地區、年份和想比較的資料。',link('handoff.html','幫我整理提問 →'),' · ',link('official/start.html','官方指標與查證'))
+  if(maps){
+    maps.textContent='數值與製圖連結'
+    tools.querySelector('p').append(' · ',maps)
+  }
   const way=one('.way[href="studio.html"]')
   if(way){
     way.href=new URL('charts.html',root)

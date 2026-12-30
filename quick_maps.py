@@ -41,6 +41,39 @@ def page(slug, title, sources, maps, fields, rows, notes):
     return START+slug+'.html'
 
 
+def short_index(sections):
+    """Keep every data link reachable when only the first 4 KiB are read."""
+    topics = {
+        'population': ('世界人口、健康、教育與網路', 'C02 C100 C102 C103 C104 C105 C106 C18 C29 C30 C37 C38 C50 C99 D101 D102 D107 D111 D112 D117'),
+        'resources': ('世界農業、能源、礦產、保護區與降水', 'C110 C31 C51 C52 C75 C84 C85 C86 C87 C88 C92 D113 D115 G-WB5104'),
+        'economy': ('世界所得、產業、就業與貿易', 'C05 C16 C20 C26 C32 C36 C40 C71 C72 C89 C90 D103 D105 D106 D108 D114 D118 D119 D120'),
+    }
+    groups = {}
+    for title, links in sections.items():
+        if title.startswith('世界'):
+            for key, (label, ids) in topics.items():
+                targets = tuple('maps/'+k+'.html"' for k in ids.split())
+                groups[key] = (label, [a for a in links if any(t in a for t in targets)])
+        else:
+            slug, label = next(pair for prefix, pair in {
+                '臺灣年底': ('ages','臺灣歷年鄉鎮人口與扶養比'),
+                '臺灣人口': ('taiwan','臺灣人口、密度與臺中市高齡比例'),
+                '2025': ('local', title.split('｜')[0]+'人口與高齡比例'),
+                '臺灣農業': ('crops','臺灣農作物面積與產量'),
+                '地形': ('terrain',title)
+            }.items() if title.startswith(prefix))
+            groups[slug] = (label, links)
+    assert sorted(a for _, links in groups.values() for a in links) == sorted(a for links in sections.values() for a in links)
+    (ROOT/'topics').mkdir(exist_ok=True)
+    menu = []
+    for slug,(title,links) in groups.items():
+        path = 'topics/'+slug
+        write(path,title,'<p>選擇資料，讀取原始來源與數值。核對年份、範圍及單位，再複製相符的完整製圖網址。未取得全部資料請勿排名。</p>'+' · '.join(links))
+        assert links and (ROOT/(path+'.html')).stat().st_size <= 4096
+        menu.append(link(START+path+'.html',title))
+    return '<p>精簡目錄 · '+' · '.join(menu)+'</p>'
+
+
 def publish():
     ROOT.mkdir(exist_ok=True)
     stats = read('api/stat-all.json')
@@ -122,5 +155,5 @@ def publish():
             body += ('分層設色圖網址為 '+base+'stats.html?map=代碼-年份-value-shade-範圍。各項已列代碼-年份，範圍用 '+
                      '、'.join(v+'='+k for k,v in dict(world='全球',**REGIONS).items())+'。只可用所列範圍。<br>')
         body += ' · '.join(links)+'</p>\n'
-    write('index','按地區與指標找數值和地圖',body)
+    write('index','按地區與指標找數值和地圖',short_index(sections)+body)
     return '<details class="fastmaps"><summary>依指標直接查數值與地圖</summary>'+body+'</details>'
