@@ -48,6 +48,8 @@ def draw_practice(cfg,g,item,code,maps,number,total,form,mode):
         text(47,661,'找出最暖月與降水量最多的月份，並描述兩者是否重合。')
         def months(seq):return '、'.join(str(i+1) for i,v in enumerate(seq) if v==max(seq))+'月'
         answer=f'最暖 {months(temp)}（{max(temp)}°C）　最多雨 {months(rain)}（{max(rain)} mm）'
+        overlap=any(t==max(temp) and r==max(rain) for t,r in zip(temp,rain))
+        answer+='　有月份重合' if overlap else '　月份不重合'
         if not blank:
             for j,t in enumerate(temp):
                 text(122+74*j,636,f'{t:g}',12)

@@ -105,3 +105,16 @@ class TestExam(unittest.TestCase):
         for k,section in maps['sections'].items():
             self.assertEqual(len(section['z']),115)
             self.assertTrue(section['paths']['500'])
+
+    def test_balanced(self):
+        from workshop.publish import render
+        self.assertEqual(render(),Path('workshop/assign.html').read_text())
+        for c in courses:
+            for seed in range(9):
+                cfg=dict(config(c,1+seed%6,seed),balance='1')
+                pages=plan(cfg,courses,banks,maps)
+                self.assertEqual(pages,plan(cfg,courses,banks,maps))
+                for k,n in cfg['counts'].items():
+                    rows=[r for _,page in pages for r in page if r[0]==k]
+                    a,b=[{r[f] for r in rows} for f in (1,2)]
+                    self.assertEqual((len(a),len(b),len(a&b)),(n,n,max(0,2*n-len(banks[k]['items']))))

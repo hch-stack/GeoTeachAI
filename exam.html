@@ -26,11 +26,13 @@ aside select{width:100%}#refs,#levelNote{font-size:14px;color:#456253;margin-top
 <select id="saved" aria-label="已存題庫"></select>
 <button id="restore">套用</button> <button id="remove">刪除</button>
 <p id="feedback" role="status"></p>
-<button id="prompt">複製已教範圍給 AI</button><textarea id="hand" readonly hidden aria-label="已教範圍"></textarea>
-<p>名稱只存在這個瀏覽器。教師網址包含題點代碼，請勿傳給學生。</p></details><div id="options"></div>
-<label><input id="pair" type="checkbox">同時製作甲、乙卷</label></section>
+<button id="shareBank">複製題庫網址</button><button id="prompt">複製已教範圍給 AI</button><textarea id="hand" readonly hidden aria-label="已教範圍"></textarea>
+<p>網址保留勾選範圍與配題，可交給其他老師或 AI 接續。名稱只存在這個瀏覽器。教師網址包含題點代碼，請勿傳給學生。</p></details><div id="options"></div>
+<label><input id="pair" type="checkbox">同時製作甲、乙卷</label>
+<label><input id="balance" type="checkbox">盡量平衡兩卷的判讀負擔</label>
+<a href="workshop/assign.html">組卷速查與題點代碼</a> · <a href="exam.html">重新設定</a></section>
 <section><h2><i>3</i>作答提示</h2><select id="level" aria-label="難度"><option value="easy">入門 · 較多提示</option><option value="normal">標準 · 基本提示</option><option value="hard">挑戰 · 減少提示</option></select><div id="levelNote"></div></section>
-</fieldset><details><summary>處理過程與資料來源</summary>依各主題題數抽題，優先減少重複。相容圖層合併，題點太近或超過六題時分頁。甲乙卷各主題題數相同，難度仍請老師核對。<p><a href="workshop/exam.txt">查看資料依據與限制</a></p><a href="workshop/banks.json">查看題點</a></details></aside>
+</fieldset><details><summary>處理過程與資料來源</summary>依各主題題數抽題，優先減少重複。相容圖層合併，題點太近或超過六題時分頁。甲乙卷各主題題數相同，平衡模式會比較答案類型、位置分布或圖表特徵，實際難度請老師核對。<p><a href="workshop/exam.txt">查看資料依據與限制</a></p><a href="workshop/banks.json">查看題點</a></details></aside>
 <article><div class="bar"><select id="form" aria-label="卷別"><option value="A">甲卷</option><option value="B">乙卷</option></select>
 <select id="mode" aria-label="預覽"><option value="quiz">填代號卷</option><option value="blank">空白卷</option><option value="key">教師解答</option></select>
 <select id="style" aria-label="色彩"><option value="bw">黑白印刷</option><option value="color">彩色</option></select>
@@ -39,4 +41,4 @@ aside select{width:100%}#refs,#levelNote{font-size:14px;color:#456253;margin-top
 <div class="bar"><select id="page" aria-label="預覽頁次"></select><button id="student" class="green">學生卷 PDF</button><button id="teacher">解答 PDF</button><button id="empty">空白卷 PDF</button><button id="copy">複製教師網址</button></div>
 <input id="link" hidden readonly aria-label="教師網址"><div style="padding:12px;font-size:14px">下載整份 A4 試卷，甲乙卷依序排列。教師網址可查看答案，請只發學生卷給學生。</div></article></div>
 <p><a href="workshop/exam.txt">交給 AI 組卷</a>　·　<a href="exam.html">重設考卷</a>　·　HgeoH</p></main>
-<script src="workshop/exam.js?v=4" defer></script></html>
+<script src="workshop/links.js?v=5" defer></script><script src="workshop/exam.js?v=5" defer></script></html>

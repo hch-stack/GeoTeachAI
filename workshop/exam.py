@@ -2,7 +2,25 @@
 if __name__!='__main__':
     from workshop.sheet import sheet,deal,require,json
 
-def plan(config,courses,banks):
+def balanced_draw(pool,n,seed,items,k,maps):
+    """Choose between deterministic draws without changing quotas or forced overlap."""
+    def features(ids):
+        labels=[items[i]['name'] for i in ids]
+        if k=='monthly':
+            temps=[maps[k][i][0] for i in ids]
+            return [sum(min(t)<0 for t in temps),sum(t.count(max(t))>1 for t in temps)]
+        if k=='profile':
+            zs=[maps['sections'][i]['z'] for i in ids]
+            return [sum(max(z)//1000 for z in zs),sum(sum(a<b>c for a,b,c in zip(z,z[1:],z[2:])) for z in zs)/5]
+        pts=[items[i]['ll'] for i in ids]
+        return [n-len(set(labels)),sum(len(s) for s in labels)/5,
+                sum(y<0 for x,y in pts),sum(abs(y)>23.44 for x,y in pts)]
+    def score(pair):
+        return sum(abs(x-y) for x,y in zip(*map(features,pair)))
+    draws=(deal(pool,n,seed+suffix,True,limit=len(items)) for suffix in ['']+[':'+str(j) for j in range(1,16)])
+    return min(draws,key=score)
+
+def plan(config,courses,banks,maps=None):
     course=next((c for c in courses if c['id']==config['course']),None)
     require(course and config['grade'] in course['grades'],'請確認年級與課綱主題。')
     require(config['level'] in ('easy','normal','hard'),'請確認難度。')
@@ -28,6 +46,8 @@ def plan(config,courses,banks):
             z=deal(z,n,config['seed']+':B',True)[0]
             if all(next(i for i,p in enumerate(strata) if x in p)==next(i for i,p in enumerate(strata) if y in p) for x,y in zip(a,z)):
                 z=z[1:]+z[:1]
+        elif config.get('balance')=='1' and config.get('pair'):
+            a,z=balanced_draw(pool,n,config['seed']+':'+k,b['items'],k,maps)
         groups.setdefault(b['group'],[]).extend(zip([k]*n,a,z))
     # Keep identical section breaks for A and B. Separate near-coincident dots.
     pages=[]

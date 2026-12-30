@@ -12,7 +12,7 @@ async function get(file){
 }
 function report(msg){$('message').textContent=msg}
 function fail(e){report(e.message.split('ValueError: ').pop().split('\n')[0]);$('preview').removeAttribute('src');lock(true)}
-function lock(v){for(const id of ['page','student','teacher','empty','copy'])$(id).disabled=v}
+function lock(v){for(const id of ['page','student','teacher','empty','copy','shareBank','prompt','store'])$(id).disabled=v}
 function select(id,opts,value){
  const el=$(id)
  el.replaceChildren(...opts.map(([k,v])=>new Option(v,k)))
@@ -109,6 +109,11 @@ function library(){
    rows.splice(i,1);localStorage.setItem(storeKey,JSON.stringify(rows));list(rows);feedback('已刪除。')
   }
  }
+ $('shareBank').onclick=async()=>{
+  $('hand').value=share();$('hand').hidden=false
+  try{await navigator.clipboard.writeText($('hand').value);feedback('已複製題庫網址。其他教師開啟後可另存自己的版本。')}
+  catch{$('hand').select();feedback('請手動複製網址。')}
+ }
  $('prompt').onclick=async()=>{
   if($('student').disabled)return feedback('請先完成有效的題目設定。')
   const text='請使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 為 '+cfg.grade+' 年級組卷，只用下列已教範圍。請核對課綱及題數，保留題點限制，回覆可點擊的教師組卷網址。\n'+share()+'\n'+Object.entries(cfg.counts).map(([k,n])=>banks[k].title+' '+n+' 題，'+(pools[k]?.map(id=>banks[k].items[id].name).join('、')||'全選')).join('\n')
@@ -170,16 +175,14 @@ async function update(){
  try{
   const counts={}
   for(const s of document.querySelectorAll('[data-topic]'))if(+s.value)counts[s.dataset.topic]=+s.value
-  cfg={grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts,pools}
+  cfg={balance:$('balance').checked?'1':'0',grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts,pools}
   $('levelNote').textContent={easy:'保留行政界與緯線，附題型提示。',normal:'保留參考緯線和基本題型提示。',hard:'移除參考緯線與分類提示，保留必要判讀資料。'}[cfg.level]
   $('form').hidden=!cfg.pair
   if(!cfg.pair)$('form').value='A'
   if(!Object.keys(counts).length)throw Error('請選擇至少一個主題的題數。')
   report('正在組卷…')
-  py.globals.set('settings_json',JSON.stringify(cfg))
-  pages=JSON.parse(py.runPython('cfg=json.loads(settings_json)\npages=plan(cfg,courses,banks)\njson.dumps(pages)'))
   const files=new Set()
-  for(const [g] of pages){
+  for(const g of Object.keys(counts).map(k=>banks[k].group)){
    if(['profile','monthly','zones','potential'].includes(g)){files.add(g==='profile'?'sections':g);continue}
    files.add(g==='tw'?'tw':'world')
    for(const f of ({tw:['tw_ranges','tw_rivers'],currents:['observations','drift'],landforms:['landforms'],plates:['plates'],water:['water']}[g]||[]))files.add(f)
@@ -189,16 +192,18 @@ async function update(){
    py.globals.set('raw_map',data);py.runPython("maps['"+k+"']=json.loads(raw_map)");loaded.add(k)
   }))
   if(token!==revision)return
+  py.globals.set('settings_json',JSON.stringify(cfg))
+  pages=JSON.parse(py.runPython('cfg=json.loads(settings_json)\npages=plan(cfg,courses,banks,maps)\njson.dumps(pages)'))
   select('page',pages.map(([g],i)=>[i,(i+1)+' / '+pages.length+'　'+names[g]]),0)
   preview()
   const total=Object.values(counts).reduce((a,b)=>a+b,0)
   const shared=Object.entries(counts).reduce((a,[k,n])=>a+Math.max(0,2*n-(pools[k]??Object.keys(banks[k].items)).length),0)
-  report('每卷 '+total+' 題，共 '+pages.length+' 頁'+(cfg.pair?'　甲乙卷共用 '+shared+' 個題點':''))
+  report('每卷 '+total+' 題，共 '+pages.length+' 頁'+(cfg.pair?'　甲乙卷共用 '+shared+' 個題點'+(shared?'，若要完全不同，請將各主題候選數增至題數的兩倍。':''):''))
   history.replaceState(null,'',share());lock(false)
  }catch(e){if(token===revision)fail(e)}
 }
 async function download(mode){
- const controls=[...document.querySelectorAll('button,select')]
+ const controls=[...document.querySelectorAll('button,select,input')]
  const before=controls.map(e=>e.disabled)
  controls.forEach(e=>e.disabled=true)
  const summary=$('message').textContent
@@ -227,15 +232,14 @@ async function download(mode){
 }
 async function start(){
  lock(true)
- const args=new URLSearchParams(location.search)
- for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])args.delete(key)
- check([...args.keys()].every(k=>['grade','course','level','style','pair','seed','topics','pool'].includes(k)&&args.getAll(k).length===1))
- const grade=args.get('grade')??'7'
- seed=args.get('seed')??'43'
- check(/^\d{1,10}$/.test(seed))
  const [cs,baseBanks,extra,rec]=await Promise.all(['courses','banks','practice','recommendations'].map(k=>get(k+'.json')))
  recommendations=JSON.parse(rec);const bs=JSON.stringify({...JSON.parse(baseBanks),...JSON.parse(extra)})
  courses=JSON.parse(cs);banks=JSON.parse(bs)
+ const args=examArgs(location.search,courses,banks)
+ const grade=args.get('grade')??'7'
+ seed=args.get('seed')??'43'
+ check(/^\d{1,10}$/.test(seed))
+ $('balance').checked=args.get('balance')==='1'
  select('grade',[5,6,7,8,9,10,11,12].map(n=>[n,n<7?'國小'+n+'年級':n<10?'國中'+n+'年級':'高中'+(n-9)+'年級']),grade)
  gradeChanged(args.get('course'));topics(args.get('topics'),args.get('pool'));library()
  $('level').value=args.get('level')??(+grade<7?'easy':+grade>=10?'hard':'normal')

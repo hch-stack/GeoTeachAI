@@ -17,6 +17,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover
+      - run: node workshop/test-links.cjs
       - run: python3 build.py
       - run: python3 quality.py
       - run: python3 verify.py

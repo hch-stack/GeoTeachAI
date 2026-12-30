@@ -1,3 +1,4 @@
+填圖組卷優先讀 https://hch-stack.github.io/GeoTeachAI/workshop/assign.html 可省略 course，由 grade 和 topics 自動配對。pool 可用唯一完整中文題名或代碼。
 GeoTeachAI 跨主題填圖考卷｜免費 AI 可直接複製、改寫下列網址
 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&course=taiwan&level=normal&topics=tw_ranges:2,tw_rivers:2,plain:2&pair=1&seed=43
 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&course=ocean&level=hard&topics=wind:3,currents:4&pair=1

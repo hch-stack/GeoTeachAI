@@ -1,0 +1,80 @@
+<!doctype html><html lang="zh-Hant-TW"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>填圖考卷速查｜GeoTeachAI</title>
+<style>body{font:17px/1.8 system-ui;margin:2rem auto;padding:0 5%;max-width:48rem;color:#203d34;background:#faf9f4;overflow-wrap:anywhere}a{color:#075b4a}section{background:white;padding:1em;border-radius:16px;margin:1em 0}h2{margin:0;font-size:1.2em}code{color:#72501b}</style>
+<a href="../">GeoTeachAI</a> ／ <a href="../exam.html">開啟組卷</a> ／ <a href="exam.txt">課綱與來源</a>
+<h1>填圖考卷速查</h1>
+選年級，從同一列挑主題，再指定每卷題數。開啟後可在「我的題庫」勾選範圍。教師網址含解答線索，學生請用 PDF。
+<p>AI 請提供一條完整網址。只列要考的 topics，每主題 1 至 6 題，不超過候選數。grade 填 5 至 12，可省略 course。預設黑白甲乙卷，單卷 pair=0，彩色 style=color。level=easy、normal、hard 分別為入門、標準、挑戰。balance=1 平衡配題，seed 為 1 至 10 位數字。</p>
+限定範圍加 pool，各主題以逗號隔開，題點用半形句點分開。使用代碼或唯一完整中文名稱，同名請用代碼。未列入 pool 的主題可抽該主題全部題點。兩卷完全不重複須每主題至少雙倍候選。若條件衝突請明說，不要放寬限制。
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=8&amp;topics=hill:1,plain:1&amp;pool=hill:苗栗丘陵.恆春丘陵&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=8&amp;topics=hill:1,plain:1&amp;pool=hill:苗栗丘陵.恆春丘陵&amp;pair=1</a></p>
+<h2>可搭配的主題</h2>
+<div>5–6 年級 · island · <a href="#tw_ranges">tw_ranges</a> <a href="#tw_rivers">tw_rivers</a> <a href="#plain">plain</a> <a href="#basin">basin</a></div>
+<div>7–9 年級 · terrain · <a href="#tw_ranges">tw_ranges</a> <a href="#plain">plain</a> <a href="#basin">basin</a> <a href="#hill">hill</a> <a href="#shore">shore</a></div>
+<div>7–9 年級 · taiwan · <a href="#tw_ranges">tw_ranges</a> <a href="#tw_rivers">tw_rivers</a> <a href="#plain">plain</a> <a href="#basin">basin</a> <a href="#hill">hill</a> <a href="#shore">shore</a></div>
+<div>10–12 年級 · local · <a href="#tw_ranges">tw_ranges</a> <a href="#tw_rivers">tw_rivers</a> <a href="#plain">plain</a> <a href="#basin">basin</a> <a href="#hill">hill</a> <a href="#shore">shore</a></div>
+<div>10–12 年級 · world · <a href="#landforms">landforms</a> <a href="#river">river</a> <a href="#lake">lake</a> <a href="#strait">strait</a> <a href="#canal">canal</a> <a href="#plates">plates</a></div>
+<div>10–12 年級 · weather · <a href="#climate">climate</a></div>
+<div>10–12 年級 · ocean · <a href="#wind">wind</a> <a href="#currents">currents</a></div>
+<div>10–12 年級 · earth · <a href="#landforms">landforms</a> <a href="#river">river</a> <a href="#lake">lake</a> <a href="#strait">strait</a> <a href="#canal">canal</a> <a href="#plates">plates</a> <a href="#climate">climate</a> <a href="#wind">wind</a> <a href="#currents">currents</a></div>
+<div>7–9 年級 · atlas · <a href="#landforms">landforms</a> <a href="#river">river</a> <a href="#lake">lake</a> <a href="#strait">strait</a> <a href="#canal">canal</a> <a href="#climate">climate</a> <a href="#wind">wind</a> <a href="#currents">currents</a></div>
+<div>10–12 年級 · readmap · <a href="#profile">profile</a> <a href="#landforms">landforms</a></div>
+<div>10–12 年級 · chart · <a href="#monthly">monthly</a> <a href="#zones">zones</a> <a href="#potential">potential</a> <a href="#climate">climate</a></div>
+<div>7–9 年級 · junior · <a href="#profile">profile</a> <a href="#monthly">monthly</a> <a href="#zones">zones</a></div>
+<section id="tw_ranges"><h2>臺灣五大山脈 · tw_ranges（5）</h2>
+雪山山脈 <code>snow</code>　中央山脈 <code>central</code>　玉山山脈 <code>jade</code>　阿里山山脈 <code>ali</code>　海岸山脈 <code>coast</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=tw_ranges:1&amp;pool=tw_ranges:snow.central&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=tw_ranges:1&amp;pool=tw_ranges:snow.central&amp;pair=1</a></p></section>
+<section id="tw_rivers"><h2>臺灣主要河川 · tw_rivers（11）</h2>
+淡水河 <code>tamsui</code>　大甲溪 <code>dajia</code>　濁水溪 <code>zhuoshui</code>　曾文溪 <code>zengwen</code>　高屏溪 <code>gaoping</code>　花蓮溪 <code>hualien</code>　卑南溪 <code>beinan</code>　秀姑巒溪 <code>xiuguluan</code>　蘭陽溪 <code>lanyang</code>　頭前溪 <code>touqian</code>　大安溪 <code>daan</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=tw_rivers:1&amp;pool=tw_rivers:tamsui.dajia&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=tw_rivers:1&amp;pool=tw_rivers:tamsui.dajia&amp;pair=1</a></p></section>
+<section id="landforms"><h2>世界地形區 · landforms（14）</h2>
+安地斯山脈 <code>andes</code>　洛磯山脈 <code>rockies</code>　喜馬拉雅山脈 <code>himalaya</code>　阿爾卑斯山脈 <code>alps</code>　烏拉山脈 <code>ural</code>　大分水嶺 <code>divide</code>　華北平原 <code>china</code>　北美大平原 <code>plains</code>　剛果盆地 <code>congo</code>　亞馬孫盆地 <code>amazon</code>　澳洲西部高原 <code>west</code>　青藏高原 <code>tibet</code>　衣索比亞高原 <code>ethiopia</code>　阿特拉斯山脈 <code>atlas</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=landforms:1&amp;pool=landforms:andes.rockies&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=landforms:1&amp;pool=landforms:andes.rockies&amp;pair=1</a></p></section>
+<section id="plates"><h2>世界板塊界線 · plates（10）</h2>
+非洲／南美洲 <code>af_sa</code>　澳洲／南極洲 <code>au_an</code>　太平洋／南極洲 <code>pa_an</code>　歐亞／印度 <code>eu_in</code>　北美洲／歐亞 <code>na_eu</code>　北美洲／太平洋 <code>na_pa</code>　納斯卡／太平洋 <code>nz_pa</code>　納斯卡／南美洲 <code>nz_sa</code>　索馬利亞／非洲 <code>so_af</code>　加勒比海／北美洲 <code>ca_na</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=plates:1&amp;pool=plates:af_sa.au_an&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=plates:1&amp;pool=plates:af_sa.au_an&amp;pair=1</a></p></section>
+<section id="currents"><h2>世界主要洋流 · currents（10）</h2>
+黑潮 <code>kuroshio</code>　墨西哥灣流 <code>gulf</code>　秘魯涼流 <code>peru</code>　厄加勒斯暖流 <code>agulhas</code>　東澳暖流 <code>east_aus</code>　加利福尼亞涼流 <code>california</code>　巴西暖流 <code>brazil</code>　本吉拉涼流 <code>benguela</code>　北太平洋北赤道洋流 <code>north_eq</code>　南極繞極流 <code>acc</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=currents:1&amp;pool=currents:kuroshio.gulf&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=currents:1&amp;pool=currents:kuroshio.gulf&amp;pair=1</a></p></section>
+<section id="plain"><h2>平原 · plain（3）</h2>
+嘉南平原 <code>west</code>　蘭陽平原 <code>east</code>　屏東平原 <code>south</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=plain:1&amp;pool=plain:west.east&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=plain:1&amp;pool=plain:west.east&amp;pair=1</a></p></section>
+<section id="basin"><h2>盆地 · basin（3）</h2>
+臺北盆地 <code>taipei</code>　臺中盆地 <code>taichung</code>　埔里盆地 <code>puli</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=basin:1&amp;pool=basin:taipei.taichung&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&amp;topics=basin:1&amp;pool=basin:taipei.taichung&amp;pair=1</a></p></section>
+<section id="hill"><h2>丘陵 · hill（2）</h2>
+苗栗丘陵 <code>miaoli</code>　恆春丘陵 <code>hengchun</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&amp;topics=hill:1&amp;pool=hill:miaoli.hengchun&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&amp;topics=hill:1&amp;pool=hill:miaoli.hengchun&amp;pair=1</a></p></section>
+<section id="shore"><h2>海岸地標 · shore（3）</h2>
+三貂角 <code>cape</code>　清水斷崖 <code>cliff</code>　野柳岬 <code>yehliu</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&amp;topics=shore:1&amp;pool=shore:cape.cliff&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&amp;topics=shore:1&amp;pool=shore:cape.cliff&amp;pair=1</a></p></section>
+<section id="lake"><h2>湖泊 · lake（5）</h2>
+蘇必略湖 <code>lake_superior</code>　維多利亞湖 <code>lake_victoria</code>　貝加爾湖 <code>lake_baikal</code>　的的喀喀湖 <code>lago_titicaca</code>　坦干伊喀湖 <code>lake_tanganyika</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=lake:1&amp;pool=lake:lake_superior.lake_victoria&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=lake:1&amp;pool=lake:lake_superior.lake_victoria&amp;pair=1</a></p></section>
+<section id="river"><h2>世界河川 · river（6）</h2>
+亞馬孫河 <code>amazonas</code>　長江 <code>chang_jiang</code>　多瑙河 <code>danube</code>　密西西比河 <code>mississippi</code>　尼羅河 <code>nile</code>　伏爾加河 <code>volga</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=river:1&amp;pool=river:amazonas.chang_jiang&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=river:1&amp;pool=river:amazonas.chang_jiang&amp;pair=1</a></p></section>
+<section id="canal"><h2>運河 · canal（2）</h2>
+蘇伊士運河 <code>suez_canal</code>　巴拿馬運河 <code>panama_canal</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=canal:1&amp;pool=canal:suez_canal.panama_canal&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=canal:1&amp;pool=canal:suez_canal.panama_canal&amp;pair=1</a></p></section>
+<section id="strait"><h2>海峽 · strait（5）</h2>
+直布羅陀海峽 <code>gibraltar</code>　麻六甲海峽 <code>malacca</code>　臺灣海峽 <code>taiwan</code>　白令海峽 <code>bering</code>　德雷克海峽 <code>drake</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=strait:1&amp;pool=strait:gibraltar.malacca&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=strait:1&amp;pool=strait:gibraltar.malacca&amp;pair=1</a></p></section>
+<section id="climate"><h2>氣候與自然植被 · climate（6）</h2>
+熱帶雨林氣候／熱帶雨林 新加坡 <code>CL05</code>　熱帶沙漠氣候／沙漠疏生植被 利雅德 <code>CL10</code>　熱帶沙漠氣候／沙漠疏生植被 亞斯文 <code>CL11</code>　熱帶雨林氣候／熱帶雨林 基桑加尼 <code>CL14</code>　地中海型氣候／硬葉灌叢 開普敦 <code>CL15</code>　地中海型氣候／硬葉灌叢 雅典 <code>CL17</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=climate:1&amp;pool=climate:CL05.CL10&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=climate:1&amp;pool=climate:CL05.CL10&amp;pair=1</a></p></section>
+<section id="wind"><h2>行星風系與季風 · wind（6）</h2>
+東北信風 [-148, 17] <code>ne</code>　東南信風 [-110, -18] <code>se</code>　盛行西風 [-30, 48] <code>west</code>　盛行西風 [76, -48] <code>wests</code>　西南季風 [65, 14] <code>sw</code>　東北季風 [115, 15] <code>winter</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=wind:1&amp;pool=wind:ne.se&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=wind:1&amp;pool=wind:ne.se&amp;pair=1</a></p></section>
+<section id="monthly"><h2>氣候圖判讀 · monthly（103）</h2>
+新潟 <code>m000</code>　東京 <code>m001</code>　上海 <code>m002</code>　烏魯木齊 <code>m003</code>　昆明 <code>m004</code>　成都 <code>m005</code>　首爾 <code>m006</code>　仙台 <code>m007</code>　曼谷 <code>m009</code>　河內 <code>m010</code>　峴港 <code>m011</code>　孟買 <code>m012</code>　清奈 <code>m013</code>　德里 <code>m014</code>　加爾各答 <code>m015</code>　塔什干 <code>m016</code>　阿斯塔納 <code>m017</code>　貝魯特 <code>m018</code>　亞歷山卓 <code>m020</code>　尼阿美 <code>m022</code>　阿比讓 <code>m023</code>　奈洛比 <code>m024</code>　蒙巴薩 <code>m025</code>　金夏沙 <code>m027</code>　德班 <code>m029</code>　倫敦 <code>m030</code>　華沙 <code>m031</code>　柏林 <code>m033</code>　莫斯科 <code>m034</code>　雅庫次克 <code>m035</code>　特隆赫姆 <code>m036</code>　厄斯特松德 <code>m037</code>　溫哥華 <code>m038</code>　卡加利 <code>m039</code>　洛杉磯 <code>m040</code>　查爾斯頓 <code>m041</code>　丹佛 <code>m042</code>　聖路易 <code>m043</code>　墨西哥城 <code>m044</code>　韋拉克魯斯 <code>m045</code>　基多 <code>m046</code>　瑪瑙斯 <code>m047</code>　安托法加斯塔 <code>m048</code>　里約熱內盧 <code>m049</code>　科伊艾克 <code>m050</code>　里瓦達維亞海軍准將城 <code>m051</code>　達爾文 <code>m052</code>　伯斯 <code>m053</code>　愛麗斯泉 <code>m054</code>　布里斯本 <code>m055</code>　霍基蒂卡 <code>m056</code>　基督城 <code>m057</code>　蘇瓦 <code>m058</code>　阿皮亞 <code>m059</code>　特羅姆瑟 <code>m060</code>　因納里 <code>m061</code>　麥克默多站附近 <code>m062</code>　沃斯托克站附近 <code>m063</code>　羅馬 <code>m064</code>　聖地牙哥 <code>m065</code>　檀香山 <code>m066</code>　努美阿 <code>m067</code>　臺北 <code>m068</code>　那霸 <code>m069</code>　基隆 <code>m070</code>　恆春 <code>m071</code>　阿迪斯阿貝巴 <code>m072</code>　吉布地市 <code>m073</code>　塞內加爾達卡 <code>m074</code>　蒙羅維亞 <code>m075</code>　圖阿馬西納 <code>m076</code>　穆龍達瓦 <code>m077</code>　哈拉雷 <code>m078</code>　貝拉 <code>m079</code>　恩德培 <code>m080</code>　鯨灣港 <code>m082</code>　溫荷克 <code>m083</code>　利蒙 <code>m084</code>　蓬塔雷納斯 <code>m085</code>　京斯敦 <code>m086</code>　哈瓦那 <code>m087</code>　瓜亞基爾 <code>m089</code>　彼得羅利納 <code>m090</code>　雷西費 <code>m091</code>　布宜諾斯艾利斯 <code>m092</code>　門多薩 <code>m093</code>　奇姆肯特 <code>m095</code>　比斯凱克 <code>m096</code>　杜尚貝 <code>m097</code>　希瓦 <code>m098</code>　阿什哈巴德 <code>m099</code>　阿拉爾斯克 <code>m100</code>　阿克套 <code>m101</code>　莫士比港 <code>m102</code>　馬當 <code>m103</code>　維拉港 <code>m104</code>　荷尼阿拉 <code>m105</code>　塔拉瓦 <code>m106</code>　富納富提 <code>m107</code>　墨爾本 <code>m109</code>　奧克蘭 <code>m110</code>　達尼丁 <code>m111</code>　孟加拉達卡 <code>m112</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=monthly:1&amp;pool=monthly:m000.m001&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=monthly:1&amp;pool=monthly:m000.m001&amp;pair=1</a></p></section>
+<section id="profile"><h2>等高線與地形剖面 · profile（12）</h2>
+臺灣 22.44°N 東西剖面 <code>p0</code>　臺灣 22.64°N 東西剖面 <code>p1</code>　臺灣 22.84°N 東西剖面 <code>p2</code>　臺灣 23.04°N 東西剖面 <code>p3</code>　臺灣 23.24°N 東西剖面 <code>p4</code>　臺灣 23.44°N 東西剖面 <code>p5</code>　臺灣 23.64°N 東西剖面 <code>p6</code>　臺灣 23.84°N 東西剖面 <code>p7</code>　臺灣 24.04°N 東西剖面 <code>p8</code>　臺灣 24.24°N 東西剖面 <code>p9</code>　臺灣 24.44°N 東西剖面 <code>p10</code>　臺灣 24.64°N 東西剖面 <code>p11</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=profile:1&amp;pool=profile:p0.p1&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=profile:1&amp;pool=profile:p0.p1&amp;pair=1</a></p></section>
+<section id="zones"><h2>全球氣候帶判讀 · zones（10）</h2>
+熱帶 [-55.5, -2.5] <code>z1a</code>　熱帶 [122.5, 12.5] <code>z1b</code>　乾燥帶 [13.5, 21.5] <code>z2a</code>　乾燥帶 [144.5, -33.5] <code>z2b</code>　溫帶 [115.5, 29.5] <code>z3a</code>　溫帶 [-62.5, -35.5] <code>z3b</code>　冷帶 [37.5, 58.5] <code>z4a</code>　冷帶 [-142.5, 66.5] <code>z4b</code>　極地 [149.5, -77.5] <code>z5a</code>　極地 [-30.5, 81.5] <code>z5b</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=zones:1&amp;pool=zones:z1a.z1b&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=zones:1&amp;pool=zones:z1a.z1b&amp;pair=1</a></p></section>
+<section id="potential"><h2>典型植被推論 · potential（12）</h2>
+熱帶雨林 [-60.5, -1.5] <code>p1a</code>　熱帶雨林 [115.5, 2.5] <code>p1b</code>　熱帶莽原 [19.5, -9.5] <code>p2a</code>　熱帶莽原 [134.5, -13.5] <code>p2b</code>　沙漠疏生植被 [9.5, 22.5] <code>p3a</code>　沙漠疏生植被 [141.5, -30.5] <code>p3b</code>　半乾燥草原 [146.5, -24.5] <code>p4a</code>　半乾燥草原 [18.5, -18.5] <code>p4b</code>　硬葉林與灌叢 [26.5, 38.5] <code>p5a</code>　硬葉林與灌叢 [-6.5, 40.5] <code>p5b</code>　苔原 [-91.5, 74.5] <code>p6a</code>　苔原 [91.5, 30.5] <code>p6b</code>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=potential:1&amp;pool=potential:p1a.p1b&amp;pair=1">https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&amp;topics=potential:1&amp;pool=potential:p1a.p1b&amp;pair=1</a></p></section>
+</html>
