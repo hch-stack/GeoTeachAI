@@ -4,9 +4,9 @@
 
 GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
 
-**舊版 SVG 界線與疊圖座標**　[座標規格及 Python 範例](https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json)。臺灣縣市與鄉鎮（3826）、世界（8857）的繪圖界線和配套圖層儲存為 SVG 方向。用本站繪圖保留原值。轉 GIS 時將每個座標對還原為 `(x, -y)` 一次，再轉經緯度。不可取絕對值。GeoJSON、經緯度及已縮放的 districts.json 不適用。
-
 按問題查[原值、來源與製圖網址](https://hch-stack.github.io/GeoTeachAI/answers/index.txt)。先讀[免費 AI 入口](https://hch-stack.github.io/GeoTeachAI/read.html)，內含鄉鎮高齡變化及測站降水。另見[主題數值摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)，可直接查測站降水、同站溫差、人口等範例。未列出時查[全部靜態表](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[跨年合併表](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)。勿以不同期間或格網代替測站。
+
+**舊版 SVG 界線與疊圖座標**　[座標規格及 Python 範例](https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json)。臺灣縣市與鄉鎮（3826）、世界（8857）的繪圖界線和配套圖層儲存為 SVG 方向。用本站繪圖保留原值。轉 GIS 時將每個座標對還原為 `(x, -y)` 一次，再轉經緯度。不可取絕對值。GeoJSON、經緯度及已縮放的 districts.json 不適用。
 
 全球指標、地形剖面、世界測站、各國長期表或臺灣鄉鎮請查[核心資料庫短目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)。依主題開啟原表，使用 charts 所列網址。
 

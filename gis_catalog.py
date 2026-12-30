@@ -44,6 +44,16 @@ def locations():
     return table
 
 
+def compact():
+    # Surface a complete station prefix in short HTML readers that skip navigation.
+    links = ' · '.join(data_link('gis/'+path,label) for path,label in [
+        ('index.html','全站點與來源'),('tw-weather.geojson','測站'),('town.geojson','鄉鎮界線'),
+        ('county.geojson','縣市界線'),('tw-rivers.geojson','河川'),('stations.csv','經緯度 CSV')])
+    subset = '\n'.join('|'.join(map(str,r[:4]+r[5:])) for r in locations() if r[0].startswith('46'))
+    return ('<details><summary>測站與界線下載（WGS84）</summary>GeoJSON 依經度、緯度排列，不翻轉 Y。'+links+
+            '<p>46 開頭測站｜站號、站名、經度、緯度、套疊鄉鎮</p><pre style="white-space:pre-wrap;overflow-wrap:anywhere">'+escape(subset)+'</pre></details>')
+
+
 def publish():
     rows = locations()
     with (ROOT/'stations.csv').open('w',encoding='utf-8-sig',newline='') as f:
