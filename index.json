@@ -527,6 +527,8 @@
     "comparisons": "https://hch-stack.github.io/GeoTeachAI/comparedata/index.json",
     "reading": "https://hch-stack.github.io/GeoTeachAI/read.html",
     "reading_index": "https://hch-stack.github.io/GeoTeachAI/read/index.json",
+    "blank_maps": "https://hch-stack.github.io/GeoTeachAI/workshop/guide.txt",
+    "blank_regions": "https://hch-stack.github.io/GeoTeachAI/workshop/regions.json",
     "ready_text": "https://hch-stack.github.io/GeoTeachAI/ready.txt",
     "investigate": "https://hch-stack.github.io/GeoTeachAI/investigate/start.txt",
     "investigate_index": "https://hch-stack.github.io/GeoTeachAI/investigate/index.json",

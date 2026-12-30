@@ -222,6 +222,8 @@ extra["tables_index"]=site+"tables/index.json"
 extra["comparisons"]=site+"comparedata/index.json"
 extra["reading"]=site+"read.html"
 extra["reading_index"]=site+"read/index.json"
+extra["blank_maps"]=site+"workshop/guide.txt"
+extra["blank_regions"]=site+"workshop/regions.json"
 extra["ready_text"]=site+"ready.txt"
 extra['investigate']=site+'investigate/start.txt'
 extra['investigate_index']=site+'investigate/index.json'
@@ -301,7 +303,7 @@ search_rows = [[key,group,theme,title,extra,key in plot_ids,text_atlas.ALIASES.g
                for key,_,group,theme,title,extra in json.loads(P('core/search.json').read_text())]
 dump('find-core.json',dict(groups=core_catalog['groups'],rows=search_rows,towns=[[t['name'],t['code']] for t in json.loads(P('comparedata/index.json').read_text())['towns']],maps=[k for k,v in routes.items() if set(v)&{'map','symbol','points','coordinates'}]))
 page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p class="find-links"><a href="external.html">外部來源</a><a href="agriculture.html">臺灣農業</a><a href="core.html">核心資料庫</a><a href="tables/index.html">數值表</a><noscript>下方列出原目錄 {len(D):,} 張資料卡，請使用瀏覽器的尋找功能。</noscript></p>'+filters+listing(D))
-page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a href="core.html">核心資料庫製圖 · 世界指標、地形剖面、測站氣溫與臺灣鄉鎮</a></p><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。或直接選擇<a href="stats.html">統計地圖</a>。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a class="btn" href="blank.html">空白地圖工坊</a>　製作填圖練習、隨機甲乙卷和教師解答</p><p><a href="core.html">核心資料庫製圖 · 世界指標、地形剖面、測站氣溫與臺灣鄉鎮</a></p><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。或直接選擇<a href="stats.html">統計地圖</a>。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)
 for k,i in D.items():
@@ -485,6 +487,7 @@ text_atlas.publish()
 explore.publish()
 front=P('index.html')
 front.write_text(front.read_text().replace('@@SHORTCUTS@@',explore.shortcuts()))
+urls.append(site+'blank.html')
 urls.extend(site+p.as_posix() for p in sorted(P('explore').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('digest').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
