@@ -5,7 +5,7 @@
   const container=document.getElementById('alignment'),version=++revision
   const link=document.createElement('a')
   link.href='curriculum.html?maps=1'
-  link.textContent='依課綱找空白圖與填圖練習'
+  link.textContent='依課綱找空白圖'
   container.replaceChildren(link)
   try{
    pending??=fetch('workshop/lessons-v6.json?v=7',{cache:'no-cache'}).then(r=>r.json())

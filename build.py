@@ -222,7 +222,8 @@ extra["tables_index"]=site+"tables/index.json"
 extra["comparisons"]=site+"comparedata/index.json"
 extra["reading"]=site+"read.html"
 extra["reading_index"]=site+"read/index.json"
-extra["blank_maps"]=site+"workshop/guide.txt"
+extra["blank_maps"]=site+"studio/index.html"
+extra["studio"]=site+"studio.html"
 extra["blank_regions"]=site+"workshop/regions.json"
 extra["ready_text"]=site+"ready.txt"
 extra['investigate']=site+'investigate/start.txt'
@@ -303,7 +304,7 @@ search_rows = [[key,group,theme,title,extra,key in plot_ids,text_atlas.ALIASES.g
                for key,_,group,theme,title,extra in json.loads(P('core/search.json').read_text())]
 dump('find-core.json',dict(groups=core_catalog['groups'],rows=search_rows,towns=[[t['name'],t['code']] for t in json.loads(P('comparedata/index.json').read_text())['towns']],maps=[k for k,v in routes.items() if set(v)&{'map','symbol','points','coordinates'}]))
 page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p class="find-links"><a href="external.html">外部來源</a><a href="agriculture.html">臺灣農業</a><a href="core.html">核心資料庫</a><a href="tables/index.html">數值表</a><noscript>下方列出原目錄 {len(D):,} 張資料卡，請使用瀏覽器的尋找功能。</noscript></p>'+filters+listing(D))
-page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a class="btn" href="blank.html">空白地圖工坊</a>　製作填圖練習、隨機甲乙卷和教師解答</p><p><a href="core.html">核心資料庫製圖 · 世界指標、地形剖面、測站氣溫與臺灣鄉鎮</a></p><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。或直接選擇<a href="stats.html">統計地圖</a>。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
+page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a class="btn" href="studio.html">地理製圖工坊</a>　選擇底圖、資料和圖層，下載地圖。</p><p><a href="core.html">核心資料庫製圖 · 世界指標、地形剖面、測站氣溫與臺灣鄉鎮</a></p><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。或直接選擇<a href="stats.html">統計地圖</a>。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)
 for k,i in D.items():
@@ -443,7 +444,7 @@ msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="core/guide.json">核心資料庫短目錄</a></p><p><a class="btn" href="read.html">從問題找資料</a>　<a href="read/index.json">分層目錄</a></p><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="investigate/start.txt">跨資料查證</a>　<a href="investigate/index.json">合併檔目錄</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="studio/">地理製圖工坊 · AI 速查</a></p><p><a href="core/guide.json">核心資料庫短目錄</a></p><p><a class="btn" href="read.html">從問題找資料</a>　<a href="read/index.json">分層目錄</a></p><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="investigate/start.txt">跨資料查證</a>　<a href="investigate/index.json">合併檔目錄</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
@@ -487,7 +488,7 @@ text_atlas.publish()
 explore.publish()
 front=P('index.html')
 front.write_text(front.read_text().replace('@@SHORTCUTS@@',explore.shortcuts()))
-urls.append(site+'blank.html')
+urls.extend(site+name for name in ('blank.html','studio.html','studio/index.html'))
 urls.extend(site+p.as_posix() for p in sorted(P('explore').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('digest').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
@@ -508,3 +509,6 @@ standalone=P('GeoTeachAI.html')
 before,rest=standalone.read_text().split('/* print-start */')
 _,after=rest.split('/* print-end */')
 standalone.write_text(before+'/* print-start */'+print_code+'/* print-end */'+after)
+
+import studio_catalog
+studio_catalog.publish()

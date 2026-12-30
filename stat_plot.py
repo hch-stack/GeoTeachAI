@@ -119,7 +119,66 @@ def contour(config,grid):
     body+=text(24,663,'北 ↑　經緯度格網 · 負值為海平面以下，零線非精確海岸。僅供區域判讀，不可量距。',16)
     return body,730,'取樣間距 0.25°，格心間以三角形線性內插，僅列畫面內出現的等值線。',table
 
-def stat_render(cfg,rows,shapes,credit):
+def overlay_paths(cfg,shapes,overlay):
+    """Use the projected metres of the basemap, including cartography's reversed y axis."""
+    layers=cfg['layers']
+    world=cfg.get('geo')=='world'
+    allowed={'rivers','latitude','cities'} if world else {'rivers','latitude'}
+    if (cfg.get('geo') not in ('world','county','town') or cfg.get('county') or cfg['kind']=='contour'
+            or not isinstance(layers,list) or any(k not in allowed for k in layers)
+            or len(set(layers))!=len(layers) or not overlay or overlay.get('epsg')!=(8857 if world else 3826)):
+        raise ValueError('圖層與底圖不相容。')
+    rings=[r for _,_,_,parts in shapes for r in parts if world or
+           all(-50000<=x<=370000 and -2930000<=y<=-2400000 for x,y in r)]
+    xs,ys=zip(*(p for r in rings for p in r))
+    x0,x1,y0,y1=min(xs),max(xs),min(ys),max(ys)
+    cx,cy,w,h=(500,338,930,505) if cfg['kind']=='shade' else (333,340,615,540)
+    scale=min(w/(x1-x0),h/(y1-y0))
+    dx=cx-(x0+x1)*scale/2
+    dy=cy-(y0+y1)*scale/2
+    def xy(x,y):return round(dx+scale*x,2),round(dy+scale*y,2)
+    def lines(parts,ink,dash=''):
+        path=''.join('M'+' '.join('%g,%g'%xy(x,y) for x,y in segment) for segment in parts)
+        if not path:raise ValueError('所選範圍沒有對應圖層。')
+        # A white casing keeps strokes legible over the darkest class in monochrome.
+        return ''.join(f'<path d="{path}" fill="none" stroke="{c}" stroke-width="{width}"{dash}/>'
+                       for c,width in [('white',2.4),(ink,1.15)])
+    body='<g pointer-events="none">'
+    labels=[]
+    sources=[]
+    if 'latitude' in layers:
+        if world:
+            parts=[]
+            for degree,((left,y),(right,_)) in overlay['latitude'].items():
+                if not y0<=y<=y1 or max(x0,left)>=min(x1,right):continue
+                a,b=max(x0,left),min(x1,right)
+                parts.append([(a,y),(b,y)])
+                label='赤道' if degree=='0' else degree.lstrip('-')+'°'+('S' if degree.startswith('-') else 'N')
+                x,py=xy(a,y)
+                body+=f'<text data-part="legend" x="{x+1}" y="{py-5}" font-size="12" stroke="white" stroke-width="3" paint-order="stroke" fill="#361d48">{html.escape(label)}</text>'
+        else:
+            parts=[[(x,y) for x,y in overlay['latitude'][0] if x0<=x<=x1]]
+        body+=lines(parts,'#482763',' stroke-dasharray="8 5"')
+        labels.append('虛線為選錄緯線' if world else '虛線為北緯 23.5°')
+    if 'rivers' in layers:
+        paths=overlay['rivers']
+        if world:
+            paths=paths[cfg['region']] if cfg.get('region') else [p for group in paths.values() for p in group]
+        body+=lines(paths,'#1153a0')
+        labels.append('白邊實線為選錄河段')
+        if not world:sources.append('經濟部水利署 RIVERLIN（政府資料開放授權條款第 1 版）')
+    body+='</g>'
+    if 'cities' in layers:
+        cities=[item for item in overlay['cities'].values() if item[1] in {s[0] for s in shapes}]
+        if not cities:raise ValueError('此區沒有選錄城市。')
+        for name,_,a,b in cities:
+            x,y=xy(a,b)
+            body+=f'<circle cx="{x}" cy="{y}" r="3.6" fill="#391712" stroke="white" stroke-width="1.4"><title>{html.escape(name)}（定位用）</title></circle>'
+        labels.append('圓點為選錄城市，非城市統計')
+    if world and ('rivers' in layers or 'cities' in layers):sources.append('Natural Earth')
+    return body,' · '.join(labels),' · '.join(sources)
+
+def stat_render(cfg,rows,shapes,credit,overlay=None):
     k,kind=cfg['id'],cfg['kind']
     title=cfg['title']
     if kind=='contour':
@@ -153,5 +212,15 @@ def stat_render(cfg,rows,shapes,credit):
         else:
             body,h,note,table=totals(shapes,values,kind,cfg['unit'])
         note+=cfg['limit']
+    if cfg.get('layers'):
+        paths,legend,source=overlay_paths(cfg,shapes,overlay)
+        # In symbol/dot maps keep statistical marks above the reference layers.
+        i=body.find('<circle cx=') if kind in ('symbol','dot') else -1
+        if i<0:i=len(body)
+        body=body[:i]+paths+body[i:]+text(24,h-25,legend,14,part='legend')
+        # Source must survive the teacher's optional hide-legend print setting.
+        if source:body+=text(970,h-25,source,14,'end')
+        h+=26
+        note+=' · '.join(s for s in [legend,source] if s)+'。圖層供定位，不代表統計年份的變化或因果關係。'
     result=svg(text(22,36,title,20,part='title')+body+text(22,h-16,credit+' · GeoTeachAI',14),h)
     return json.dumps([result,note,table])

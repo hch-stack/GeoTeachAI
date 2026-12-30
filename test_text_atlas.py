@@ -50,4 +50,5 @@ class TextAtlas(unittest.TestCase):
         ids={t['card'] for t in read('api/tables.json')['tables']}
         for k,c in read('api/cards.json').items():
             d=read('api/tables/'+k+'.json') if k in ids else {}
+            if k=='G-WB5104':d['rows']=read('api/G-WB5104.json')
             check(k,d.get('rows',[]),[*c['links'],*[r['url'] for r in d.get('routes',[])]])

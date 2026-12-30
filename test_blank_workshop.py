@@ -72,4 +72,15 @@ class Workshop(unittest.TestCase):
             self.assertIn('region='+k+' ',guide)
             for code,point in v['points'].items():self.assertIn(code+'='+point[0],guide)
         for f in ['index.html','ready.txt','index.json','api/guide.json']:
-            self.assertIn('workshop/guide.txt',Path(f).read_text())
+            self.assertIn('studio/',Path(f).read_text())
+            self.assertNotIn('workshop/guide.txt',Path(f).read_text())
+
+class BaseMaps(unittest.TestCase):
+    def test_question_free(self):
+        for k,m in read('regions').items():
+            for style in ('bw','color'):
+                cfg=dict(options(k,m),mode='blank',plain=True,layout='map',pair=False,style=style)
+                source=sheet(read(k),cfg)['svg']
+                ET.fromstring(source)
+                for phrase in ['姓名','答案','作答','請自行','空白卷','填圖練習','自由定位']:
+                    self.assertNotIn(phrase,source,k)

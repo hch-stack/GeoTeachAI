@@ -13,6 +13,12 @@
 | 7. Python 製圖 | 提供 python、command、含參數的圖號和可重現的程序。執行前審閱程式，資料列不可執行。檢查版本、筆數與配對，揭露限制，禁止假稱已執行或查證。 |
 | 8. 瀏覽器備援 | 每張圖有相符的 routes[].url。無法執行 Python 時回傳原網址。讀不到資料包時改由教師下載上傳，問題無相符設定就說明缺口。 |
 
+## 永久製圖原則
+
+GeoTeachAI 負責提供可信任的地理資料、正確的地理分析方法及可重現的製圖工具。教師決定教學目的，AI 協助實現教師的需求，網站保留最大的使用彈性。
+
+優先查 [製圖目錄](https://hch-stack.github.io/GeoTeachAI/studio/index.html) 與 [相容性規格](docs/studio.md)。
+
 ## 教師和 AI 使用
 
 教師先貼 https://hch-stack.github.io/GeoTeachAI/read.html 和問題。原製圖文字備援為 https://hch-stack.github.io/GeoTeachAI/ready.txt 。程式用 https://hch-stack.github.io/GeoTeachAI/api/ready.json 。也可以在資料卡複製單份網址，或下載 JSON。先找到 topics 的主題頁，再開啟 items 的 packet。看 routes 中的 title、params 和 number。題意不明時先確認必要條件。

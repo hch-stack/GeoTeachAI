@@ -44,6 +44,13 @@ def publish(charts,site,dump):
         for kind in (['shade'] if metric in ('density','rate') else ['symbol','dot']):
             add(metric,kind,county or geo,geo=geo,county=county,metric=metric,
                 column=meta.get('column'),unit=unit,limit=meta.get('limit',''))
+    card,year='G-WB5104','2022'
+    title='長期平均年降水量（毫米／年，2022 資料欄）'
+    source=site+'rain.html'
+    r={'credit':'World Bank WDI · FAOSTAT · AG.LND.PRCP.MM · CC BY 4.0 · 節錄，非 2022 單年實測'}
+    for area in ['world',*REGIONS]:
+        add('value','shade',area,geo='world',region=REGIONS.get(area),unit='毫米／年',
+            limit='國家長期平均，非測站或單年雨量。世界銀行未在此欄提供各國平均期間。')
     card='ETOPO'
     year='2022'
     source=site+'spatial/atlas.json'

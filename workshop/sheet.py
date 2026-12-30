@@ -47,10 +47,11 @@ def sheet(data,q):
     version=q['form']
     chosen=b if version=='B' else a
     mode=q['mode']
+    plain=q.get('plain',False) and mode=='blank'
     quiz=mode!='blank'
     key=mode=='key'
     codes=symbols(q['labels'],len(chosen),q['custom'])
-    side=q['layout']=='side' or key
+    side=not plain and (q['layout']=='side' or key)
     inline=q['layout']=='inline'
     color=q['style']=='color'
     ink,edge,accent,fog,sea,riv=('#173831','#53675d','#006c58','#e1f0e7','#edf5ed','#2075ae') if color else ('#111','#555','#111','#eee','white','#222')
@@ -64,10 +65,12 @@ def sheet(data,q):
     prefix=('甲卷' if version=='A' else '乙卷')+'  /  ' if q['pair'] else ''
     prefix=data.get('examForm',prefix)
     title=data['title']+('' if topic else '縣市定位' if tw else '主要城市定位')+('（局部）' if q['crop'] else '')
+    if plain:title=data['title']+('（局部）' if q['crop'] else '')
     out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif" stroke-linejoin="round" stroke-linecap="round">',
          rect(0,0,W,H,'white'),text(36,38,'GeoTeachAI    /    地理教學 AI     ·     填圖練習',15,700,c=accent),
          text(W-36,41,prefix+label,19,700,'end',accent),text(W-36,84,'教師用  ·  請分開列印' if key else '班級 ______   姓名 __________',16,400,'end'),
          rect(36,105,W-72,2,ink)]
+    if plain:out=[out[0],out[1]]
     if q['title']:out.append(text(36,83,title,27,700))
     dx,dy=pos(0,0)
     out.append(f'<defs><pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse">{dot(2,2,1,ink)}</pattern></defs>')
@@ -158,9 +161,9 @@ def sheet(data,q):
     out.append(rect(X-16,132,1,H-205,'#999'))
     header='解答對照' if key else '自由定位' if not quiz else '寫出地名' if side or inline else '讀圖練習'
     if topic and quiz and not key:header=data['task']
-    out.append(text(X,Y+15,header,20,700))
+    if not plain:out.append(text(X,Y+15,header,20,700))
     note='請依代號核對答案。' if key else '請自行在圖上標出地點。' if not quiz else '依代號在下方填答。' if side else '請在圖上填答。' if inline else '請另紙作答。'
-    out.append(text(X,Y+47,data.get('instruction',note) if quiz else note,15))
+    if not plain:out.append(text(X,Y+47,data.get('instruction',note) if quiz else note,15))
     leg=[v for k,v in layers.items() if k in q['layers']] if q['legend'] else []
     if q['legend'] and topic=='relief':leg.extend((label,shade,11,'none') for _,label,shade in bands)
     if q['legend'] and topic=='flow':leg.append(('↑ 風向示意' if data.get('wind') else '↑ 局部平均流向',riv,2.8,'none'))
@@ -178,7 +181,7 @@ def sheet(data,q):
     for j,(caption,c,sw,dash) in enumerate(leg):
         y=ly+22+j*23
         out.extend([path(f'M{X},{y}h36',c,sw,dash=dash),text(X+45,y+5,caption,14)])
-    out.append(text(X,H-64,data['hint'] if topic else '代號指縣市範圍，非政府位置。' if tw else '邊界依底圖，河段經簡化。',13))
+    if not plain:out.append(text(X,H-64,data['hint'] if topic else '代號指縣市範圍，非政府位置。' if tw else '邊界依底圖，河段經簡化。',13))
     credit='內政部地政司 · 2025-10-31 村里界合併簡化 · 本島 · 政府資料開放授權條款第 1 版 · TWD97 TM2 121' if tw else 'Natural Earth 1:50m · v5.1.2 · 公眾領域 · 等距圓柱投影 · 教學示意，不供量距'
     if outline:credit='示意輪廓供教學定位，黑點為區內代表位置，請勿用於量距或界址認定。'
     if topic:out.append(text(35,H-56,data['credit'],11))

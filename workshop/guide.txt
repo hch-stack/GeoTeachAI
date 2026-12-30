@@ -1,59 +1,24 @@
-跨圖層讀圖練習已支援黑白甲乙卷，專用網址 https://hch-stack.github.io/GeoTeachAI/inquiry.html?topic=tw 。臺灣地形河川、地震與人口密度用 tw。世界緯度及自然環境搭配國家統計時，將 tw 換為可耕地 agriculture、製造業占 GDP industry、都市人口年成長率 population、港口貨櫃量 transport、貿易占 GDP trade。固定卷不加年級。請列出完整純文字網址，單獨的 stats.html 或 exam.html 無法產生跨圖層卷。
-填圖考卷 https://hch-stack.github.io/GeoTeachAI/workshop/v7.html 指定地名用 only=完整名稱,完整名稱，各主題都要列，勿與 pool 混用。
-填圖考卷第六版 https://hch-stack.github.io/GeoTeachAI/workshop/v6.html 核對每卷總數 total，甲乙卷題點不得重複用 pair=1&disjoint=1。
-填圖組卷優先讀 https://hch-stack.github.io/GeoTeachAI/workshop/assign.html 可省略 course，由 grade 和 topics 自動配對。pool 可用唯一完整中文題名或代碼。
-GeoTeachAI 空白地圖工坊｜空白底圖、地名定位、甲乙卷專用。統計數字請回原有製圖索引。
-老師只需點開完整教師網址，瀏覽器執行 Python。AI 請先確認範圍及圖層，再提供一條完整連結。未看到圖檔請勿宣稱已製圖。教師網址含答案資訊，請提醒老師下載學生專用檔，勿將網址發給學生。
-
-跨主題考卷、依課綱命題優先用 exam.html，詳見 https://hch-stack.github.io/GeoTeachAI/workshop/exam.txt
-教師自選範圍用 pool=主題:題點.題點,主題:題點.題點。只看首頁無法讀取教師私人題庫。收到已教清單時逐一比對，pool 省略的主題會用該主題全部題點；未教主題必須從 topics 移除。不可超抽或擅自放寬。若教師已有設定網址，沿用其 pool。學生只拿 PDF。無須登入、不能執行 Python 也能用瀏覽器產卷。
-國一各抽山脈、河川一題，只考中央與雪山山脈、淡水河與濁水溪
-https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&course=taiwan&topics=tw_ranges:1,tw_rivers:1&pool=tw_ranges:central.snow,tw_rivers:tamsui.zhuoshui&pair=1
-高中氣候圖及典型植被推論各一題
-https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&course=chart&topics=monthly:1,potential:1&pair=1
-高中等高線、地形剖面一題
-https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&course=readmap&topics=profile:1&pair=1
-國小五年級臺灣自然環境入門 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&course=island&level=easy&pair=1
-國一山脈、河川、平原各兩題 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&course=taiwan&level=normal&topics=tw_ranges:2,tw_rivers:2,plain:2&pair=1&seed=43
-高中全球自然地理綜合 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&course=earth&level=hard&pair=1
-
-以下為 blank.html 單圖模式。自然地理｜每次選一個主題，建議省略 layers，必備圖層會自動保留。指定題目用 places=代碼,代碼。以下是黑白隨機甲乙卷。
-region=tw_ranges 臺灣五大山脈，寫出山峰所屬山脈。點為代表山峰，非山脈範圍。 必備 relief，可用 coast,relief,borders,tropic
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&draw=random&n=3&seed=42&pair=1
+地理製圖工坊｜底圖與圖層
+統計地圖及資料查證 https://hch-stack.github.io/GeoTeachAI/studio/
+純地圖直接回傳 https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw&mode=blank&layers=coast,borders,rivers
+不需標題與圖例可加 &title=0&legend=0，彩色加 &style=color。只選該範圍提供的圖層。
+自然地理底圖每次選一個主題，建議省略 layers 以保留必要圖層。列出代表位置供查核，空白底圖不顯示題目。
+region=tw_ranges 臺灣五大山脈 點為代表山峰，非山脈範圍。 可用圖層 coast,relief,borders,tropic 必備 relief
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&mode=blank
 snow=雪山山脈 central=中央山脈 jade=玉山山脈 ali=阿里山山脈 coast=海岸山脈
-region=tw_rivers 臺灣主要河川，寫出河川名稱。黑點在選錄河段，非源頭。 必備 rivers，可用 coast,rivers,borders,tropic
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_rivers&draw=random&n=5&seed=42&pair=1
+region=tw_rivers 臺灣主要河川 黑點在選錄河段，非源頭。 可用圖層 coast,rivers,borders,tropic 必備 rivers
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_rivers&mode=blank
 tamsui=淡水河 dajia=大甲溪 zhuoshui=濁水溪 zengwen=曾文溪 gaoping=高屏溪 hualien=花蓮溪 beinan=卑南溪 xiuguluan=秀姑巒溪 lanyang=蘭陽溪 touqian=頭前溪 daan=大安溪
-region=landforms 世界地形區，寫出地形區名稱。點為區內示例，非精確分界。 必備 relief，可用 coast,relief,borders,rivers,equator,grid
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=landforms&draw=random&n=5&seed=42&pair=1
+region=landforms 世界地形區 點為區內示例，非精確分界。 可用圖層 coast,relief,borders,rivers,equator,grid 必備 relief
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=landforms&mode=blank
 andes=安地斯山脈 rockies=洛磯山脈 himalaya=喜馬拉雅山脈 alps=阿爾卑斯山脈 ural=烏拉山脈 divide=大分水嶺 china=華北平原 plains=北美大平原 congo=剛果盆地 amazon=亞馬孫盆地 west=澳洲西部高原 tibet=青藏高原 ethiopia=衣索比亞高原 atlas=阿特拉斯山脈
-region=plates 世界板塊界線，寫出兩側板塊。依 PB2002 模型，非斷層圖。 必備 plates，可用 coast,plates,borders,rivers,equator,grid
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=plates&draw=random&n=5&seed=42&pair=1
+region=plates 世界板塊界線 依 PB2002 模型，非斷層圖。 可用圖層 coast,plates,borders,rivers,equator,grid 必備 plates
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=plates&mode=blank
 af_sa=非洲／南美洲 au_an=澳洲／南極洲 pa_an=太平洋／南極洲 eu_in=歐亞／印度 na_eu=北美洲／歐亞 na_pa=北美洲／太平洋 nz_pa=納斯卡／太平洋 nz_sa=納斯卡／南美洲 so_af=索馬利亞／非洲 ca_na=加勒比海／北美洲
-region=currents 世界主要洋流，寫出洋流名稱。箭頭為局部年平均，非流速。 必備 flow，可用 coast,flow,borders,rivers,equator,grid
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=currents&draw=random&n=5&seed=42&pair=1
+region=currents 世界主要洋流 箭頭為局部年平均，非流速。 可用圖層 coast,flow,borders,rivers,equator,grid 必備 flow
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=currents&mode=blank
 kuroshio=黑潮 gulf=墨西哥灣流 peru=秘魯涼流 agulhas=厄加勒斯暖流 east_aus=東澳暖流 california=加利福尼亞涼流 brazil=巴西暖流 benguela=本吉拉涼流 north_eq=北太平洋北赤道洋流 acc=南極繞極流
-自然題庫 https://hch-stack.github.io/GeoTeachAI/workshop/nature.json
-來源與限制 https://hch-stack.github.io/GeoTeachAI/workshop/sources.txt
-
-可直接使用
-臺灣本島 19 縣市隨機各 10 題甲乙卷，兩卷僅重複 1 題
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw&draw=random&n=10&seed=42&pair=1
-東南亞曼谷、河內、雅加達，保留海岸、主要河段、赤道
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=sea&places=bangkok,hanoi,jakarta&layers=coast,rivers,equator
-世界空白地圖加經緯線
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=world&mode=blank&layers=coast,borders,grid,equator
-南亞城市彩色教師解答
-https://hch-stack.github.io/GeoTeachAI/blank.html?region=south&style=color&mode=key
-
-組合規則
-以 https://hch-stack.github.io/GeoTeachAI/blank.html?region=sea 為例，替換 region，其他選項用 & 接續，不放空格。只使用下列參數與該區清單列出的代碼。
-places=代碼,代碼　指定題序或隨機候選池，不能重複。省略時自行指定模式取預設五題，隨機模式使用完整池。
-draw=fixed 自行指定（預設）。draw=random 隨機抽題，搭配 n=題數（不可超出候選數），seed=1 至 10 位數字（預設 42，改值換題）。
-pair=1 同時製作甲乙卷，至少兩個候選。form=A 或 B 指定預覽。指定地點全部出題時僅改變順序。隨機兩卷各抽 n 題，重複數為 max(0,2n-候選數)，不保證等難度。
-mode=blank 空白、quiz 填代號（預設）、key 教師解答。空白卷供自由定位，解答對應填代號卷。
-labels=abc 英文、han 天干地支依序、num 數字、circle 圈號、custom 自訂（另傳 custom=甲,乙,丙，須與題數一樣多，限不重複的一至兩字）。
-layout=side 旁側、inline 圖上、map 純地圖另紙作答。style=bw 黑白或 color 彩色。paper=A4 或 A3。title=0 隱藏圖名。legend=0 隱藏圖例。
+來源 https://hch-stack.github.io/GeoTeachAI/workshop/sources.txt
 layers=coast,borders,rivers,equator,grid 擇一或多個。coast 海岸線，borders 國界或縣市界，rivers 主要河段，equator 赤道，grid 每10度經緯線，tropic 北回歸線約23.5度。只用下列各區有的圖層。框選及標示請由老師操作，不推測座標。
 未收錄的地點或圖層須說明，勿編造。不同區域不能混在同一網址。建議老師先核對位置、代號與出題範圍。
 來源　臺灣本島不含離島，內政部地政司 2025-10-31 村里界合併簡化，政府資料開放授權條款第 1 版。其餘為 Natural Earth v5.1.2，1:50m，公眾領域，非完整河網。城市為代表點，非首都資格清單。國界依底圖表達。

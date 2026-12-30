@@ -114,7 +114,11 @@ def publish():
         g='original-'+c['topic']
         head=['本站 '+c['url'],*['來源 '+u for u in c['links']],c.get('terms'),c.get('limit')]
         cols,rows=[],[]
-        if k in packets:
+        if k=='G-WB5104':
+            cols=['經濟體','代碼','欄位年份','長期平均毫米／年']
+            rows=read('api/G-WB5104.json')
+            head.extend(['World Bank WDI · FAOSTAT · CC BY 4.0 · 節錄。2022 欄非單年實測。',base+'rain.html',*stat[k]])
+        elif k in packets:
             d=read('api/tables/'+k+'.json')
             cols,rows=d['fields'],d['rows']
             head.extend([str(d['period'])+' · '+str(d['unit'])+' · '+str(len(rows))+' 筆',d['credit']])

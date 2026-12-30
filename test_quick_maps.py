@@ -40,7 +40,11 @@ class QuickMaps(unittest.TestCase):
             k,_,county = path.stem.partition('-')
             html = unescape(path.read_text())
             lines = html.split('<pre>')[1].split('</pre>')[0].splitlines()[1:]
-            if k.startswith('AGE'):
+            if path.stem=='G-WB5104':
+                rows=read('api/G-WB5104.json')
+                self.assertEqual(len(rows),180)
+                self.assertIn('AG.LND.PRCP.MM',html)
+            elif k.startswith('AGE'):
                 data = read('library/data/ages/'+k+'.json')
                 rows = [[v[f] for f in ('name','population','age0_14','age15_64','age65','senior_pct','dependency_ratio')] for v in data]
             else:

@@ -45,7 +45,7 @@ Check class breaks when comparing maps. Symbols represent size classes. Dots are
 <!-- counts -->
 | Original topics | All cards | CSV tables | Curriculum items | With tables | Map settings |
 |---:|---:|---:|---:|---:|---:|
-| 11 | 7,717 | 6,571 | 280 | 200 | 8,305 |
+| 11 | 7,717 | 6,571 | 280 | 200 | 8,312 |
 <!-- /counts -->
 
 Totals include the [new core library](https://hch-stack.github.io/GeoTeachAI/core.html) and the original catalog. The [AI guide](https://hch-stack.github.io/GeoTeachAI/core/guide.json) links to terrain transects, paired historical station averages, monthly and annual township records, World Bank regional aggregates, economy profiles and world indicators.

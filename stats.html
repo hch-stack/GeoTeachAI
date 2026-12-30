@@ -8,11 +8,17 @@ main{max-width:1100px;padding-bottom:4rem}select{width:100%;min-width:0}label{mi
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 #preview{width:100%;height:auto;background:white}
 #legend{color:#355842}#result{overflow:auto}
-#result.large img{min-width:950px}
-@media(max-width:670px){.filters{grid-template-columns:minmax(0,1fr)}}
+#result.large img{min-width:max(950px,150%)}
+@media(max-width:670px){.filters label:first-child{grid-column:auto}.filters{grid-template-columns:minmax(0,1fr)}}
+#extras{min-width:0;margin-top:1.5rem;padding:12px 16px;border:1px solid #cad8cb;border-radius:12px}
+#extras label{display:inline-flex;align-items:center;gap:7px;margin-right:18px;min-height:44px}
+#extras input{width:19px;height:19px;accent-color:#245340;margin:0}
+#extras small{display:block;color:#405d4b}
+main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhere}select{max-width:100%}
+#status{overflow-wrap:anywhere}#values{width:auto}#extras label[hidden]{display:none}
 </style></head>
 <body><header><nav><a href="./"><strong>GeoTeachAI</strong></a><a href="core.html">核心資料庫</a><a href="charts.html">全部圖表</a><a href="./?custom=1#map">用自己的 Excel 或 CSV</a></nav></header>
-<main><h1>統計地圖</h1><a href="blank.html">製作空白地圖、填圖練習與甲乙卷 →</a>
+<main><h1>統計地圖</h1><a href="blank.html">純空白底圖</a>　·　<a href="studio/">依資料卡找地圖</a>
 <p>選擇圖種，再選資料。地圖會依資料範圍配對界線，也可以切換到單一大洲或縣市。</p>
 <div class="panel">
 <div class="filters">
@@ -25,12 +31,17 @@ main{max-width:1100px;padding-bottom:4rem}select{width:100%;min-width:0}label{mi
 <label>2　資料與年份<select id="dataset" disabled></select></label>
 <label>3　地圖範圍<select id="area" disabled></select></label>
 <label>4　統計指標<select id="metric" disabled></select></label>
-</div><p id="legend"></p>
+</div>
+<fieldset id="extras"><legend>加上參考圖層（可複選）</legend>
+<label><input type="checkbox" value="rivers">主要河段</label>
+<label><input type="checkbox" value="latitude">參考緯線</label>
+<label><input type="checkbox" value="cities">選錄城市</label>
+<small id="support"></small></fieldset><p id="legend"></p>
 <div class="actions"><button id="draw" disabled>用 Python 製圖</button><button class="alt" id="copy" disabled>複製製圖連結</button><a id="source">查資料來源</a></div>
 </div>
 <p role="status" id="status">準備資料中…</p>
-<section id="done" hidden><div class="actions"><a class="btn" id="download" download>下載 SVG 地圖</a><button class="alt" id="zoom">放大地圖</button></div>
+<section id="done" hidden><div class="actions"><a class="btn" id="download" download>下載彩色 SVG</a><button class="alt" id="zoom">放大地圖</button></div>
 <div id="result"><img id="preview" alt=""></div>
 <details><summary>處理過程與數值</summary><p id="credit"></p><p id="note"></p><div class="table"><table id="values"></table></div></details></section>
-<p><a href="api/stat-maps.json">AI 製圖目錄</a>　<a href="stat_plot.py">查看 Python 程式</a></p></main>
-<script src="print.js"></script><script type="module" src="stats.js?v=3"></script><script type="module" src="teacher-guide.js"></script></body></html>
+<p><a href="studio/">AI 製圖目錄</a>　<a href="stat_plot.py">查看 Python 程式</a></p></main>
+<script src="print.js"></script><script type="module" src="stats.js?v=9"></script><script type="module" src="teacher-guide.js"></script></body></html>

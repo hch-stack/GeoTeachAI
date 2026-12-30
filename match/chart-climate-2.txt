@@ -29,3 +29,10 @@ CL55 澳洲｜西南與東南 2001-2025  氣候圖 墨爾本｜2001–2025 年�
 CL56 紐西蘭｜南北島緯度差 2001-2025  氣候圖 奧克蘭｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL56&year=2001-2025&chart=climate&place=%E5%A5%A7%E5%85%8B%E8%98%AD 原表 https://hch-stack.github.io/GeoTeachAI/data/CL56.html
 CL56 紐西蘭｜南北島緯度差 2001-2025  氣候圖 達尼丁｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/?id=CL56&year=2001-2025&chart=climate&place=%E9%81%94%E5%B0%BC%E4%B8%81 原表 https://hch-stack.github.io/GeoTeachAI/data/CL56.html
 G-GE5106 去除季節變化後的濃度 1991-2025  折線圖 1991 至 2025｜茂納羅亞序列每年1月去季節化 CO₂（ppm） https://hch-stack.github.io/GeoTeachAI/?id=G-GE5106&year=1991-2025&chart=line 原表 https://hch-stack.github.io/GeoTeachAI/data/G-GE5106.html
+G-WB5104 長期平均年降水深度（毫米） 2022 全球 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-world 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
+G-WB5104 長期平均年降水深度（毫米） 2022 亞洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-asia 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
+G-WB5104 長期平均年降水深度（毫米） 2022 非洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-africa 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
+G-WB5104 長期平均年降水深度（毫米） 2022 歐洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-europe 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
+G-WB5104 長期平均年降水深度（毫米） 2022 北美洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-north 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
+G-WB5104 長期平均年降水深度（毫米） 2022 南美洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-south 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
+G-WB5104 長期平均年降水深度（毫米） 2022 大洋洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄） https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-oceania 原表 https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html

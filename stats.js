@@ -17,7 +17,7 @@ async function python(){
  const script=document.createElement('script')
  script.src=base+'pyodide.js'
  if(!window.loadPyodide)await new Promise((ok,no)=>{script.onload=ok;script.onerror=no;document.head.append(script)})
- const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py',true),load('stat_plot.py',true)])
+ const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py',true),load('stat_plot.py?v=9',true)])
  py.runPython(code+'\n'+extra)
  return py
 }
@@ -29,8 +29,14 @@ function choose(id,options,current){
  select.disabled=options.size<2
  return select.value
 }
-function configure(entry,updateURL=true){
+const checks=Array.from(el('extras').querySelectorAll('input'))
+function allowed(r){
+ if(r.kind==='contour'||r.county)return []
+ return r.geo==='world'?['rivers','latitude','cities']:['rivers','latitude']
+}
+function configure(entry,updateURL=true,requested=null){
  version++
+ el('result').classList.remove('large');el('zoom').textContent='放大地圖'
  if(blob)URL.revokeObjectURL(blob)
  el('done').hidden=true
  el('copy').textContent='複製製圖連結'
@@ -43,8 +49,22 @@ function configure(entry,updateURL=true){
  rows=rows.filter(([,r])=>r.area===area)
  const metric=choose('metric',new Map(rows.map(([,r])=>[r.metric||'value',names[r.metric]||r.title.split('｜').pop()])),entry?.metric||el('metric').value)
  const [slug,r]=rows.find(([,r])=>(r.metric||'value')===metric)
- selected=r
- if(updateURL)history.replaceState(null,'','?map='+encodeURIComponent(slug))
+ if(entry&&r!==entry)throw Error('目錄配對不一致')
+ const available=allowed(r)
+ const layers=requested??checks.filter(c=>c.checked&&available.includes(c.value)).map(c=>c.value)
+ const invalid=layers.length!==new Set(layers).size||layers.some(k=>!available.includes(k))
+ for(const c of checks){
+  c.disabled=c.parentNode.hidden=!available.includes(c.value)
+  c.checked=layers.includes(c.value)
+ }
+ el('support').textContent=available.length?(r.geo==='world'?'緯線選錄赤道、南北緯 23.5°、45°、65°。城市為選錄參考點。':'緯線為北緯 23.5°。河段僅選錄本島部分河川。'):'單一縣市與等值線圖目前僅支援原始底圖。'
+ selected={...r,layers,url:location.origin+location.pathname+'?map='+encodeURIComponent(slug)+(layers.length?'&layers='+layers.join(','):'')}
+ if(invalid){
+  el('status').textContent='圖層重複或不適用於所選範圍。請重新選擇圖層或資料。'
+  el('draw').disabled=el('copy').disabled=true
+  return
+ }
+ if(updateURL)history.replaceState(null,'',selected.url)
  el('source').href=r.source
  el('legend').textContent=hints[kind]+' '+(r.limit||'')
  el('draw').disabled=el('copy').disabled=false
@@ -56,13 +76,14 @@ async function draw(){
  el('draw').disabled=true
  el('status').textContent='瀏覽器正在用 Python 製圖，首次載入需要一些時間…'
  try{
-  const [py,data,geo,groups]=await Promise.all([
+  const [py,data,geo,groups,overlay]=await Promise.all([
    runtime??=python().catch(e=>{runtime=null;throw e}),
    load(r.box?'spatial/relief.json':'api/'+r.id+'.json'),
-   r.geo?load('geo/'+r.geo+'.json'):[],r.region?load('geo/continents.json'):null])
+   r.geo?load('geo/'+r.geo+'.json'):[],r.region?load('geo/continents.json'):null,
+   r.layers.length?load('overlay-'+(r.geo==='world'?'world':'tw')+'.json'):null])
   if(ticket!==version)return
   const shapes=groups?geo.filter(g=>groups[g[0]]===r.region):geo
-  py.globals.set('payload',JSON.stringify([r,data,shapes,r.credit]))
+  py.globals.set('payload',JSON.stringify([r,data,shapes,r.credit,overlay]))
   const [svg,note,table]=JSON.parse(py.runPython('stat_render(*json.loads(payload))'))
   if(blob)URL.revokeObjectURL(blob)
   blob=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
@@ -99,20 +120,47 @@ async function worldChart(key){
 }
 try{
  ;[catalog,index]=await Promise.all([load('api/stat-all.json'),load('api/stat-maps.json')])
- const args=new URLSearchParams(location.search),key=args.get('map')
+ if(el('inspect')){
+  const result=el('inspection'),verified=el('verified')
+  el('candidate').oninput=()=>{verified.hidden=true;result.textContent=''}
+  el('inspect').onsubmit=event=>{
+   event.preventDefault()
+   verified.hidden=true
+   try{
+    const u=new URL(el('candidate').value)
+    if(u.origin!=='https://hch-stack.github.io'||!['/GeoTeachAI/studio.html','/GeoTeachAI/stats.html'].includes(u.pathname)||u.hash||u.username||u.password)throw Error()
+    const {key,layers,valid}=parseMap(u)
+    if(!valid)throw Error()
+    const r=catalog[key]
+    if(layers.some(k=>!allowed(r).includes(k))||layers.length!==new Set(layers).size)throw Error()
+    const names=layers.map(k=>checks.find(c=>c.value===k).parentNode.textContent)
+    result.textContent=[r.title,index.areas[r.area]||r.county||r.area,index.kinds[r.kind],names.join('、')||'無附加圖層','請核對是否符合你的需求。'].join(' · ')
+    verified.href='studio.html?map='+encodeURIComponent(key)+(layers.length?'&layers='+layers.join(','):'')
+    verified.hidden=false
+   }catch{result.textContent='無法確認這組網址。請檢查網站、圖號與適用圖層，或從下方選擇資料。'}
+  }
+ }
+ const {args,key,layers,valid}=parseMap(location)
+ function parseMap(url){
+ const args=new URLSearchParams(url.search),key=args.get('map')
  for(const tag of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(tag)
- const valid=args.size===1&&Object.hasOwn(catalog,key)
- if(!valid&&args.size===1&&args.has('map')&&await worldChart(key)){
+ const layers=args.has('layers')?args.get('layers').split(','):[]
+ const valid=args.size===(args.has('layers')?2:1)&&args.getAll('map').length===1&&Object.hasOwn(catalog,key)&&!url.hash
+ return {args,key,layers,valid}
+ }
+ for(const c of checks)c.onchange=()=>configure()
+ if(!valid&&!location.hash&&args.size===1&&args.has('map')&&await worldChart(key)){
   el('status').textContent='已核對世界銀行指標與年份，正在開啟全球地圖。'
  }else{
  el('kind').disabled=false
  for(const id of ['kind','dataset','area','metric'])el(id).onchange=()=>configure()
  const r=catalog[valid?key:'C08-2025-rate-shade-county']
  el('kind').value=r.kind
- configure(r,valid||!args.size)
- if(args.size&&!valid){
+ configure(r,valid||(!args.size&&!location.hash),valid?layers:[])
+ if(!valid&&(args.size||location.hash)){
   el('status').textContent='連結不在目錄內，未製圖。請重新選擇資料。'
+  el('dataset').selectedIndex=-1;el('source').removeAttribute('href');for(const c of checks)c.disabled=true
   el('draw').disabled=el('copy').disabled=true
- }else draw()
+ }else if(!el("draw").disabled)draw()
  }
 }catch(e){console.warn(e);el('status').textContent='無法讀取製圖目錄，請重新整理。'}

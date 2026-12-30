@@ -19,8 +19,9 @@ class TestExam(unittest.TestCase):
             for item in c['related']:
                 self.assertTrue(any(all(r[k]==v for k,v in item.items()) for r in rows))
         self.assertEqual(set(banks),set.union(*(set(c['topics']) for c in courses)))
-        self.assertIn('exam.txt',Path('workshop/guide.txt').read_text())
-        self.assertIn('exam.html',Path('blank.html').read_text())
+        self.assertTrue(Path('workshop/exam.txt').is_file())
+        self.assertNotIn('exam.html',Path('workshop/guide.txt').read_text())
+        self.assertTrue(Path('exam.html').is_file())
         for b in banks.values():
             for item in b['items'].values():
                 if 'xy' not in item:
@@ -108,8 +109,12 @@ class TestExam(unittest.TestCase):
 
     def test_balanced(self):
         from workshop.publish import render,compact
-        for file in ("index.html","workshop/exam.txt"):
-            self.assertIn(compact(),Path(file).read_text())
+        self.assertIn(compact(),Path("workshop/exam.txt").read_text())
+        for file in ('index.html','charts.html','core.html','ready.txt','ai.html'):
+            public=Path(file).read_text()
+            self.assertIn('studio',public)
+            for archived in ('exam.html','inquiry.html','check.html','甲乙卷','組卷'):
+                self.assertNotIn(archived,public)
         self.assertEqual(render(),Path('workshop/assign.html').read_text())
         for c in courses:
             for seed in range(9):

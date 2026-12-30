@@ -18,7 +18,7 @@ class Nature(unittest.TestCase):
         for k,count in zip(['tw_ranges','tw_rivers','landforms','plates','currents'],[5,11,14,10,10]):
             m=load(k)
             self.assertEqual(len(m['points']),count)
-            self.assertIn('blank.html?region='+k+'&draw=random',guide)
+            self.assertIn('blank.html?region='+k+'&mode=blank',guide)
             for code,(name,x,y) in m['points'].items():
                 self.assertIn(code+'='+name,guide)
                 self.assertTrue(0<x<m['w'] and 0<y<m['h'])

@@ -20,15 +20,14 @@
 2. 換看[高齡人口占比分層設色圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)，請學生對照圖例，看看哪些區落在最高一級。
 3. 打開 [29 區數值表](https://hch-stack.github.io/GeoTeachAI/answers/C49.txt)，確認同一級裡哪一區的數值最高。要放進簡報或學習單，可在製圖頁按「下載 SVG 地圖」。
 
-**我的題庫**　在[組卷頁](https://hch-stack.github.io/GeoTeachAI/exam.html)勾選已教題點，設定題數，命名後儲存在目前的瀏覽器。跨裝置請保留教師網址。外部 AI 只看首頁時用公開題庫，需要個人進度時可按「複製已教範圍給 AI」。請將學生 PDF 與教師網址分開。
+### 選底圖、統計資料和參考圖層
 
-**跨主題組卷**　[選年級、課綱與難度](https://hch-stack.github.io/GeoTeachAI/exam.html)，依主題分配題數，產生甲乙卷及教師解答。[AI 組卷指引](workshop/exam.txt)
+[地理製圖工坊](https://hch-stack.github.io/GeoTeachAI/studio.html) · [純空白底圖](https://hch-stack.github.io/GeoTeachAI/blank.html) · [AI 製圖速查](https://hch-stack.github.io/GeoTeachAI/studio/index.html) · [專案規格](docs/studio.md)
 
-**自然地理填圖**　[臺灣五大山脈甲乙卷](https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&draw=random&n=3&seed=42&pair=1) 可切換主要河川、世界地形區、板塊界線及洋流。[題點查核](workshop/sources.txt) · [AI 製圖網址](workshop/guide.txt)
+- [亞洲各國長期平均年降水量，搭配河川與緯線](https://hch-stack.github.io/GeoTeachAI/studio.html?map=G-WB5104-2022-value-shade-asia&layers=rivers,latitude)。2022 是資料欄年份，這張圖呈現長期平均。
+- [臺灣鄉鎮水稻種植面積與河川](https://hch-stack.github.io/GeoTeachAI/studio.html?map=FARMRICET-2025-area-symbol-town&layers=rivers)。圓心代表行政區，不能當作稻田位置。
 
-**地名填圖與甲乙卷**　[空白地圖工坊](https://hch-stack.github.io/GeoTeachAI/blank.html) 支援指定地點與隨機抽題。[直接試做臺灣本島各抽 10 題](https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw&draw=random&n=10&pair=1&seed=42)。檢查代號與題序後按「下載與列印」，發給學生請選「學生專用 PDF」。教師網址可重現解答，請勿公開給考生。[AI 製圖規則](workshop/guide.txt) · [圖資與限制](workshop/README.md)
-
-**製作學習單或考卷**　製圖後按「學生練習版」，勾選要保留的圖名、地名、數值與圖例，再選黑白或彩色。預設只勾圖例。可下載 SVG，或按「列印練習版或另存 PDF」。地名開關只控制原圖已有的標示，圖名可能包含地名，圖例會保留級距。請先確認預覽。詳見[永久性製圖規範](CONTRIBUTING.md#永久性製圖規範)。
+把首頁網址貼給自己的 AI，說明想畫的地區、指標和年份。請 AI 依製圖目錄提供相符網址，開啟後即可預覽、調整及下載。不需登入或付費。
 
 **要印給學生？** 製圖完成後，按「列印預覽」，再按「列印或另存 PDF」。預覽會依圖形比例安排 A4 直向或橫向。若要放進講義並保留放大時的清晰度，按「下載黑白版 SVG」。[試看臺中市高齡人口比例黑白版](https://hch-stack.github.io/GeoTeachAI/C49-bw.svg)
 
@@ -112,7 +111,7 @@
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
 |---:|---:|---:|---:|---:|---:|
-| 11 | 7,717 | 6,571 | 280 | 200 | 8,305 |
+| 11 | 7,717 | 6,571 | 280 | 200 | 8,312 |
 <!-- /counts -->
 
 同一機關可以提供多張卡，同一張卡也能畫出多種地圖。**標示「來源指引」的卡片，仍需前往原站查詢數值。** 課綱附有試算表，表示有資料可供練習，涵蓋範圍請看各卡說明。

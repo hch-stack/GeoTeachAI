@@ -79,7 +79,13 @@ def publish():
                        maps,[],[],['列出的是製圖範圍，請勿套用山峰點位圖的範圍。'])
             sections['地形等值線圖'].append(link(url,'、'.join(t[0] for t in TERRAIN.values())))
             continue
-        d = read('api/tables/'+k+'.json')
+        if k=='G-WB5104':
+            d=dict(title='各國長期平均年降水量（資料欄年份）',unit='毫米／年',
+                   rows=read('api/G-WB5104.json'),fields=['經濟體','代碼','資料欄年份','長期平均'],
+                   source=read('api/cards.json')[k]['links'],limit=first['limit'],
+                   credit=first['credit'],terms='https://data.worldbank.org/summary-terms-of-use')
+        else:
+            d = read('api/tables/'+k+'.json')
         rows = d['rows']
         years = '、'.join(sorted({r['year'] for _,r in items}))
         title = d['title']+' · '+years+' · '+d['unit']

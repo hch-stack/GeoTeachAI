@@ -16,7 +16,7 @@
 微量降水會改變連續無雨天數嗎？ 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-R184.txt
 綠度與地表溫度散點圖 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-TH5303.txt
 溫度排名與估計不確定度 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-TH5306.txt
-長期平均年降水深度（毫米） 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/G-WB5104.txt
+長期平均年降水深度（毫米） 數值 https://hch-stack.github.io/GeoTeachAI/answers/G-WB5104.txt
 洋流與海岸氣候 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-08.txt
 地中海型氣候與南北半球 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-19.txt
 都市熱島與地表溫度 來源指引 https://hch-stack.github.io/GeoTeachAI/answers/M-30.txt

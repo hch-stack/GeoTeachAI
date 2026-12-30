@@ -35,7 +35,6 @@ G-TH5306 溫度排名與估計不確定度 https://hch-stack.github.io/GeoTeachA
 G-W0801 凱米颱風中心氣壓 https://hch-stack.github.io/GeoTeachAI/data/G-W0801.html
 G-W0802 颱風風圈的四個方向 https://hch-stack.github.io/GeoTeachAI/data/G-W0802.html
 G-W0804 颱風何時靠近陸地？ https://hch-stack.github.io/GeoTeachAI/data/G-W0804.html
-G-WB5104 長期平均年降水深度（毫米） https://hch-stack.github.io/GeoTeachAI/data/G-WB5104.html
 M-08 洋流與海岸氣候 https://hch-stack.github.io/GeoTeachAI/data/M-08.html
 M-19 地中海型氣候與南北半球 https://hch-stack.github.io/GeoTeachAI/data/M-19.html
 M-30 都市熱島與地表溫度 https://hch-stack.github.io/GeoTeachAI/data/M-30.html

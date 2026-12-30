@@ -13,16 +13,17 @@ const offer=(list,v)=>list.some(x=>x===v)
 function parse(search){
  const args=new URLSearchParams(search)
  for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])args.delete(key)
+ const plain=!['draw','places','pair','n','labels','custom','form','seed'].some(k=>args.has(k))&&(!args.has('mode')||args.get('mode')==='blank')
  const get=(name,d)=>args.get(name)??d
  const accepted=['v','region','layers','places','n','pair','seed','title','legend','custom','box','edits',...Object.keys(fixed)]
  for(const k of args.keys())valid(accepted.includes(k)&&args.getAll(k).length===1,'不支援或重複的參數：'+k)
  valid(get('v','1')==='1','這份設定的版本不相容。')
  const region=get('region','sea')
  valid(Object.hasOwn(regions,region),'目前沒有此地區，請改選已收錄的範圍。')
- const m=regions[region],s={region,seed:get('seed','42'),custom:get('custom','')}
+ const m=regions[region],s={region,plain,seed:get('seed','42'),custom:get('custom','')}
  valid(/^\d{1,10}$/.test(s.seed)&&s.custom.length<=99)
  for(const [k,opts] of Object.entries(fixed)){
-   s[k]=get(k,k==='mode'?'quiz':opts[0]);valid(opts.includes(s[k]))
+   s[k]=get(k,k==='mode'?(plain?'blank':'quiz'):k==='layout'&&plain?'map':opts[0]);valid(opts.includes(s[k]))
  }
  for(const k of ['title','legend','pair']){
    const val=get(k,k==='pair'?'0':'1')
@@ -56,6 +57,7 @@ function parse(search){
 }
 function share(){
  const params=new URLSearchParams({v:1,region:q.region,draw:q.draw,places:q.pool.join(','),layers:q.layers.join(','),mode:q.mode})
+ if(q.plain)for(const k of ['draw','places'])params.delete(k)
  if(q.draw==='random'){params.set('n',q.n);params.set('seed',q.seed)}
  if(q.pair){params.set('pair','1');params.set('form',q.form)}
  if(q.labels==='custom')params.set('custom',q.custom)
@@ -139,7 +141,7 @@ function save(data,name,type){
  a.download=name;a.href=url;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000)
 }
 async function clipboard(value){
- try{await navigator.clipboard.writeText(value);say('已複製。教師設定含答案，請勿當考卷發送。')}
+ try{await navigator.clipboard.writeText(value);say(q.plain?'已複製製圖網址。':'已複製。教師設定含答案，請勿當考卷發送。')}
  catch{const area=document.createElement('textarea');area.value=value;popup('請手動複製').append(area);area.select()}
 }
 function editor(show,select=false){
@@ -156,7 +158,7 @@ function point(e){
 }
 function cropTo(box){
  const ids=Object.keys(meta.points).filter(k=>inside(box,meta.points[k]))
- if(!ids.length||box[2]-box[0]<meta.w*.1||box[3]-box[1]<meta.h*.1){say('請擴大框選範圍，至少包含一個出題點。');return}
+ if(!ids.length||box[2]-box[0]<meta.w*.1||box[3]-box[1]<meta.h*.1){say('請擴大框選範圍，至少包含一個參考點。');return}
  q.box=box;q.pair=q.pair&&ids.length>1
  if(!q.pair)q.form='A'
  q.labels='abc';editor(false);changePool(q.draw==='fixed'?ids.slice(0,5):ids)
@@ -250,6 +252,11 @@ async function download(kind,format='pdf'){
 }
 function files(){
  const box=popup('下載與列印')
+ if(q.plain){
+  para(box,q.paper+' · '+$('style').selectedOptions[0].text)
+  for(const f of ['pdf','png','svg'])button(box,f.toUpperCase(),()=>download('one',f))
+  return
+ }
  para(box,q.paper+' · '+$('style').selectedOptions[0].text+' · '+(q.pair?'甲、乙兩卷':'單一題組')+'。可在預覽下方切換彩色或黑白。')
  para(box,'發給學生 · 只有空白卷和填代號卷，請檢查自訂文字與代號。')
  button(box,'學生專用 PDF',()=>download('students'),'green')
@@ -316,7 +323,7 @@ function actions(){
  $('resetBox').onclick=()=>cropTo([0,0,meta.w,meta.h])
 }
 async function get(file){
- const r=await fetch('workshop/'+file+'?v=7',{cache:'no-cache'})
+ const r=await fetch('workshop/'+file+'?v=9',{cache:'no-cache'})
  if(!r.ok)throw Error('資料讀取失敗，請重新整理。')
  return r.text()
 }
@@ -354,7 +361,13 @@ async function start(){
   $('source').textContent=meta.credit+'。'+meta.hint+(meta.base==='tw'?' 臺灣本島，內政部地政司村里界合併簡化。':' Natural Earth 世界底圖，等距圓柱投影。')
   $('source').insertAdjacentHTML('beforeend',' <a href="workshop/sources.txt">查核題點與資料來源</a>')
  }
- actions();update();say('首次載入瀏覽器 Python，請稍候。可以先選地點。')
+ document.body.classList.toggle('archive',!q.plain)
+ if(q.plain){
+  modes.blank='空白底圖'
+  $('tool').value='arrow'
+  $('topicNote').textContent=meta.hint||'勾選想保留的圖層。圖名和圖例可在更多設定關閉。'
+ }
+ actions();update();say('首次載入瀏覽器 Python，請稍候。')
  const extra=meta.required==='flow'?'observations':q.region
  const [engine,program,raw,addon]=await Promise.all([python(),get('sheet.py'),get((meta.base||q.region)+'.json'),meta.base?get(extra+'.json'):null])
  let data=raw

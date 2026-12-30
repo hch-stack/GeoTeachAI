@@ -149,3 +149,6 @@ https://hch-stack.github.io/GeoTeachAI/stats.html?map=D118-2022-value-shade-ocea
 2022 大洋洲 分層設色圖 外人直接投資淨流入占GDP（%） · 2022
 https://hch-stack.github.io/GeoTeachAI/stats.html?map=D119-2022-value-shade-oceania
 原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/D119.txt
+2022 大洋洲 分層設色圖 長期平均年降水量（毫米／年，2022 資料欄）
+https://hch-stack.github.io/GeoTeachAI/stats.html?map=G-WB5104-2022-value-shade-oceania
+原值與來源 https://hch-stack.github.io/GeoTeachAI/answers/G-WB5104.txt

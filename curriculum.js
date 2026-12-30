@@ -60,15 +60,3 @@ for (const {node} of lessons) {
     item.append('　',link)
   }
 }
-
-// Only reviewed links. Keep the text curriculum usable without this optional file.
-fetch('workshop/recommendations.json').then(r=>r.json()).then(rows=>{
- for(const [code,{grade,course,topics}] of Object.entries(rows)){
-  const lesson=document.getElementById(code)
-  if(!lesson||code==='地Aa-Ⅳ-1')continue
-  const a=document.createElement('a')
-  a.href='exam.html?'+new URLSearchParams({grade,course,topics,pair:1})
-  a.textContent='建議配題 · 請核對已教範圍'
-  lesson.querySelector('summary').after(a)
- }
-}).catch(()=>{})

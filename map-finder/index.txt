@@ -206,6 +206,7 @@ shade 分層設色圖、symbol 分級符號圖、dot 點子圖。中文縣市名
 臺灣鄉鎮市區人口密度（人／平方公里） T36104-2015-density-shade- 結尾 town
 臺灣鄉鎮市區人口密度（人／平方公里） T36109-2020-density-shade- 結尾 town
 臺灣鄉鎮市區人口密度（人／平方公里） T36114-2025-density-shade- 結尾 town
+長期平均年降水量（毫米／年，2022 資料欄） G-WB5104-2022-value-shade- 結尾 world,asia,africa,europe,north,south,oceania
 全臺鄉鎮市區年齡結構，各年份資料代碼 AGE2018, AGE2019, AGE2020, AGE2021, AGE2022, AGE2023, AGE2024, AGE2025
 原表 https://hch-stack.github.io/GeoTeachAI/answers/{代碼}.txt
 製圖 https://hch-stack.github.io/GeoTeachAI/core.html?id={代碼}&plot={選項}

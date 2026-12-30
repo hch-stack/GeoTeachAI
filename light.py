@@ -102,7 +102,7 @@ def first_page(site,packets,groups):
         out.append(line)
     import inquiry37
     text=inquiry37.compact(out,site,packets)
-    text.insert(1,"空白地圖與甲乙卷 "+site+"workshop/guide.txt")
+    text.insert(1,"地理製圖工坊 "+site+"studio/index.html")
     write(path,text)
 
 

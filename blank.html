@@ -2,16 +2,18 @@
 <title>空白地圖工坊｜GeoTeachAI 地理教學 AI</title>
 <link rel="icon" href="logo.svg"><link rel="stylesheet" href="workshop/ui.css">
 <header><a href="./"><img src="logo.svg" alt="">GeoTeachAI <small>地理教學 AI</small></a><nav><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖工具</a><a href="handoff.html">交給我的 AI</a></nav></header>
-<main>
-<div class="row head"><div><h1>空白地圖工坊</h1><a href="exam.html">依年級與課綱跨主題組卷 →</a><br><a href="check.html">核對 AI 組卷網址</a> · <a href="inquiry.html">跨圖層讀圖</a></div><div class="buttons" id="actions"><button id="copy">複製教師製圖網址</button><button class="green" id="download">↓　下載與列印</button></div></div>
+<style>
+body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool option[value=move]{display:none!important}
+</style><main>
+<div class="row head"><div><h1>空白底圖</h1><a href="studio.html">加入統計資料 →</a></div><div class="buttons" id="actions"><button id="copy">複製教師製圖網址</button><button class="green" id="download">↓　下載與列印</button></div></div>
 <div id="status" role="status">載入地圖中…</div>
 <div class="layout">
 <aside>
 <section><h2><i>1</i>範圍與主題</h2><select id="region" aria-label="地圖範圍"></select>
-<details><summary>對照課綱學習內容</summary><div id="alignment"></div></details><div id="topicNote"><a href="blank.html?region=tw_ranges">試試自然地理填圖 →</a></div>
+<details><summary>對照課綱學習內容</summary><div id="alignment"></div></details><div id="topicNote"><a href="blank.html?region=tw_ranges">查看臺灣地形 →</a></div>
 <div class="row"><button class="plain" id="crop">⛶　框選地圖範圍</button><button id="resetBox" hidden>完整範圍</button></div></section>
 <section><h2><i>2</i>選擇圖層</h2><div class="grid" id="layers"></div></section>
-<section><h2><i>3</i>選擇題目</h2>
+<section class="old"><h2><i>3</i>選擇題目</h2>
 <div class="tabs"><button data-draw="fixed">自行指定</button><button data-draw="random">隨機出題</button></div>
 <div id="random" class="row"><label>抽 <select id="n"></select> 題</label><button id="shuffle">↻　重新抽題</button></div>
 <label class="pair"><input type="checkbox" id="pair">同時製作甲、乙卷</label>
@@ -20,13 +22,13 @@
 <button id="recommend" class="plain">✧　請我的 AI 推薦地點</button>
 </section>
 <details><summary>更多設定</summary>
-<label>題目代號<select id="labels"><option value="abc">A、B、C</option><option value="han">甲、乙、丙</option><option value="num">1、2、3</option><option value="circle">①、②、③</option><option value="custom">自訂代號</option></select></label>
-<input id="custom" placeholder="例　子,丑,寅" aria-label="自訂代號">
-<label>作答區<select id="layout"><option value="side">旁側作答欄</option><option value="inline">在圖上填答</option><option value="map">純地圖（另紙作答）</option></select></label>
+<label class="old">題目代號<select id="labels"><option value="abc">A、B、C</option><option value="han">甲、乙、丙</option><option value="num">1、2、3</option><option value="circle">①、②、③</option><option value="custom">自訂代號</option></select></label>
+<input class="old" id="custom" placeholder="例　子,丑,寅" aria-label="自訂代號">
+<label class="old">作答區<select id="layout"><option value="side">旁側作答欄</option><option value="inline">在圖上填答</option><option value="map">純地圖（另紙作答）</option></select></label>
 <div class="row"><label><input id="title" type="checkbox">圖名</label><label><input id="legend" type="checkbox">圖例</label><select id="paper" aria-label="紙張"><option>A4</option><option>A3</option></select></div>
 </details>
 <details><summary>處理過程與資料來源</summary>
-<p id="source"></p><p>Python 依圖層與範圍繪製，固定同一組座標。同一組隨機設定可重現，兩卷優先選不同地點。全選時改變題序，並非等難度保證。</p>
+<p id="source"></p><p>Python 依圖層與範圍繪製，固定同一組座標。</p>
 <a href="workshop/sheet.py">檢視製圖程式</a> · <a href="workshop/guide.txt">AI 製圖網址規則</a>
 </details>
 </aside>
@@ -34,12 +36,12 @@
 <div class="row toolbar"><div class="tabs" id="modes"><button data-mode="blank">空白卷</button><button data-mode="quiz">填代號卷</button><button data-mode="key">教師解答卷</button></div><div class="row"><div class="tabs" id="forms"><button data-form="A">甲卷</button><button data-form="B">乙卷</button></div><button class="plain" id="edit">✎ 編輯標示</button></div></div>
 <div id="editor" hidden><div class="row"><select id="tool" aria-label="編輯工具"><option value="move">移動代號</option><option value="arrow">畫箭頭</option><option value="text">加入文字</option><option value="mesh">網點區域</option><option value="box">作答框</option><option value="erase">刪除標示</option></select>
 <input id="note" maxlength="16" placeholder="教學提示" aria-label="教學提示"><button id="undo">復原</button><button id="clear">清除編輯</button></div>
-<p>在圖面拖曳，文字請點一下。自行加入的標示會印在本卷所有版本，請勿填入答案。移動代號不會改變地理位置。</p></div>
-<div class="stage"><div id="canvas"><img id="sheet" alt="試卷預覽"><div id="rubber" hidden></div></div></div>
+<p>在圖面拖曳，文字請點一下。自行加入的標示會保留在分享網址中。</p></div>
+<div class="stage"><div id="canvas"><img id="sheet" alt="地圖預覽"><div id="rubber" hidden></div></div></div>
 <div class="row bottom"><select id="style" aria-label="列印樣式"><option value="bw">黑白印刷</option><option value="color">彩色</option></select><button class="plain" id="zoom">⛶ 放大預覽</button><button class="plain" id="single">↓ 單張 PDF</button></div>
 </article></div>
-<footer>教師網址可還原題目與解答。請將學生專用檔發給學生。<a href="workshop/guide.txt">AI 製圖指引</a> · <a href="https://forms.gle/mjpzQpvxg2ZSvfqYA">回報問題</a>　HgeoH</footer>
-<noscript>請開啟 JavaScript。製圖示例　<a href="blank.html?region=tw&amp;draw=random&amp;n=10&amp;pair=1&amp;seed=42">臺灣本島隨機十題甲乙卷</a>。</noscript>
+<footer><a href="workshop/guide.txt">AI 製圖指引</a> · <a href="https://forms.gle/mjpzQpvxg2ZSvfqYA">回報問題</a>　HgeoH</footer>
+<noscript>請開啟 JavaScript 使用瀏覽器製圖。</noscript>
 </main>
 <dialog id="modal"><form method="dialog"><button>關閉</button></form><h2 id="dialogTitle"></h2><div id="content"></div></dialog>
-<script defer src="workshop/align.js?v=7"></script><script src="workshop/ui.js?v=7" defer></script></html>
+<script defer src="workshop/align.js?v=9"></script><script src="workshop/ui.js?v=9" defer></script></html>
