@@ -8,13 +8,19 @@ def plan(config,courses,banks):
     require(config['level'] in ('easy','normal','hard'),'請確認難度。')
     counts=config['counts']
     require(counts and set(counts)<=set(course['topics']),'這個課綱組合不支援指定題目。')
+    pools=config.get('pools',{})
+    require(isinstance(pools,dict) and set(pools)<=set(course['topics']),'題庫含其他課程的題點。')
+    for k,pool in pools.items():
+        require(isinstance(pool,list) and len(set(pool))==len(pool) and set(pool)<=set(banks[k]['items']),'題點無效或重複。')
     groups={}
     for k,n in counts.items():
         b=banks[k]
         require(type(n)==int and 1<=n<=min(6,len(b['items'])),'題數超出範圍。')
-        a,z=deal(b['items'],n,config['seed']+':'+k,True)
+        pool=pools.get(k,list(b['items']))
+        require(n<=len(pool),'已教題點不足，請減少題數或增加勾選。')
+        a,z=deal(pool,n,config['seed']+':'+k,True,limit=len(b['items']))
         # For three-question sets, pair corresponding climate types and wind regimes.
-        if n==3 and k in ('climate','wind'):
+        if k not in pools and n==3 and k in ('climate','wind'):
             strata=[('CL05','CL14'),('CL10','CL11'),('CL15','CL17')] if k=='climate' else [('ne','se'),('west','wests'),('sw','winter')]
             pairs=[deal(pair,1,config['seed']+':'+k,True) for pair in strata]
             a,z=([pair[f][0] for pair in pairs] for f in (0,1))
@@ -26,6 +32,9 @@ def plan(config,courses,banks):
     # Keep identical section breaks for A and B. Separate near-coincident dots.
     pages=[]
     for group,rows in groups.items():
+        if group in ('monthly','profile','zones','potential'):
+            pages.extend([group,[row]] for row in rows)
+            continue
         current=[]
         for row in rows:
             def close(other,form):
@@ -40,6 +49,11 @@ def plan(config,courses,banks):
 
 def exam_page(cfg,banks,maps,number,form,mode,pages):
     g,rows=pages[number]
+    if g in ('monthly','profile','zones','potential'):
+        if __name__!='__main__':from workshop.practice import draw_practice as draw
+        else:draw=draw_practice
+        code=rows[0][1 if form=='A' else 2]
+        return draw(cfg,g,banks[g]['items'][code],code,maps,number,len(pages),form,mode)
     tw=g=='tw'
     base='tw' if tw else 'world'
     raw=maps[base]

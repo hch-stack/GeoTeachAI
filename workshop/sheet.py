@@ -4,8 +4,8 @@ import html,json,math,hashlib,re
 def require(ok,message):
     if not ok:raise ValueError(message)
 
-def deal(pool,count,seed,shuffle):
-    require(1<=count<=len(pool)<=20 and len(set(pool))==len(pool),'請確認題數和可用地點。')
+def deal(pool,count,seed,shuffle,limit=20):
+    require(1<=count<=len(pool)<=limit and len(set(pool))==len(pool),'請確認題數和可用地點。')
     order=list(pool)
     if shuffle:
         order.sort(key=lambda k:hashlib.sha256((seed+':'+k).encode()).digest())

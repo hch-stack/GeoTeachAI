@@ -12,6 +12,7 @@ const num=x=>Number(x.toFixed(2))
 const offer=(list,v)=>list.some(x=>x===v)
 function parse(search){
  const args=new URLSearchParams(search)
+ for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])args.delete(key)
  const get=(name,d)=>args.get(name)??d
  const accepted=['v','region','layers','places','n','pair','seed','title','legend','custom','box','edits',...Object.keys(fixed)]
  for(const k of args.keys())valid(accepted.includes(k)&&args.getAll(k).length===1,'不支援或重複的參數：'+k)

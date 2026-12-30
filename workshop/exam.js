@@ -1,8 +1,8 @@
 'use strict'
 const $=id=>document.getElementById(id)
-const titles={island:'臺灣自然環境',terrain:'臺灣地形與海岸',taiwan:'臺灣地形與水系',local:'臺灣自然環境',world:'世界地形與水域',weather:'氣候與自然植被',ocean:'大氣環流與洋流',earth:'全球自然地理綜合',atlas:'世界區域地理延伸'}
-const names={tw:'臺灣地形與水系',water:'世界水域',plates:'板塊',climate:'氣候與植被',wind:'風系',currents:'洋流',landforms:'地形區'}
-const presets={island:'tw_ranges:1,plain:1,tw_rivers:1',terrain:'plain:1,basin:1,hill:1,shore:1',taiwan:'tw_ranges:2,tw_rivers:2,plain:2',local:'tw_ranges:2,tw_rivers:2,basin:2',world:'landforms:3,river:2,lake:2,strait:1,canal:1',weather:'climate:3',ocean:'wind:3,currents:4',earth:'landforms:3,river:2,lake:2,climate:3,wind:3,currents:4',atlas:'landforms:3,river:2,strait:2'}
+const titles={readmap:'地形剖面與地圖判讀',chart:'氣候圖與全球分布',junior:'自然地理讀圖練習',island:'臺灣自然環境',terrain:'臺灣地形與海岸',taiwan:'臺灣地形與水系',local:'臺灣自然環境',world:'世界地形與水域',weather:'氣候與自然植被',ocean:'大氣環流與洋流',earth:'全球自然地理綜合',atlas:'世界區域地理延伸'}
+const names={profile:'等高線與剖面',monthly:'氣候圖',zones:'氣候帶',potential:'典型植被',tw:'臺灣地形與水系',water:'世界水域',plates:'板塊',climate:'氣候與植被',wind:'風系',currents:'洋流',landforms:'地形區'}
+const presets={readmap:'profile:1,landforms:2',chart:'monthly:1,zones:1,potential:1',junior:'profile:1,monthly:1',island:'tw_ranges:1,plain:1,tw_rivers:1',terrain:'plain:1,basin:1,hill:1,shore:1',taiwan:'tw_ranges:2,tw_rivers:2,plain:2',local:'tw_ranges:2,tw_rivers:2,basin:2',world:'landforms:3,river:2,lake:2,strait:1,canal:1',weather:'climate:3',ocean:'wind:3,currents:4',earth:'landforms:3,river:2,lake:2,climate:3,wind:3,currents:4',atlas:'landforms:3,river:2,strait:2'}
 let courses,banks,py,seed,cfg,pages,url,revision=0
 function check(ok){if(!ok)throw Error('請核對年級、課綱主題、題數與網址參數。')}
 async function get(file){
@@ -23,10 +23,111 @@ function gradeChanged(course){
  const list=courses.filter(c=>c.grades.includes(+$('grade').value))
  select('course',list.map(c=>[c.id,titles[c.id]]),course??list[0].id)
 }
-function topics(spec){
+let pools={},recommendations
+const storeKey='geoteachai.exam.v1'
+function poolSpec(){
+ return Object.entries(pools).map(([k,ids])=>k+':'+ids.join('.')).join(',')
+}
+function preparePools(spec){
+ pools={}
+ const course=courses.find(c=>c.id===$('course').value)
+ if(spec!==null){
+  for(const entry of spec.split(',')){
+   const [k,list,...rest]=entry.split(':')
+   check(!rest.length&&course.topics.includes(k)&&!Object.hasOwn(pools,k)&&list!==undefined)
+   const ids=list?list.split('.'):[]
+   check(ids.every(id=>Object.hasOwn(banks[k].items,id))&&new Set(ids).size===ids.length)
+   pools[k]=ids
+  }
+ }
+ $('pool').replaceChildren(...course.topics.map(k=>{
+  const box=document.createElement('details'),head=document.createElement('summary')
+  const sel=document.querySelector('[data-topic="'+k+'"]')
+  const items=banks[k].items,all=Object.keys(items),selected=pools[k]??all
+  check(+sel.value<=selected.length)
+  const tick=all.map(id=>{
+   const l=document.createElement('label'),input=document.createElement('input')
+   input.type='checkbox';input.value=id;input.checked=selected.includes(id)
+   const d=items[id]
+   const hint=d.cue?d.source:['wind','zones','potential'].includes(k)?d.ll.join('°, ')+'°':''
+   l.append(input,d.name+(hint?' · '+hint:''))
+   return l
+  })
+  function refresh(initial=false){
+   const ids=tick.filter(l=>l.firstChild.checked).map(l=>l.firstChild.value)
+   if(ids.length===all.length)delete pools[k]
+   else pools[k]=ids
+   head.textContent=banks[k].title+'　'+ids.length+' / '+all.length
+   for(const o of sel.options)o.disabled=+o.value>ids.length
+   sel.value=Math.min(+sel.value,ids.length)
+   if(!initial)update()
+  }
+  box.append(head)
+  for(const flag of [true,false]){
+   const b=document.createElement('button')
+   b.textContent=flag?'全選':'清空'
+   b.onclick=()=>{for(const l of tick)l.firstChild.checked=flag;refresh()}
+   box.append(b)
+  }
+  box.append(...tick)
+  box.onchange=e=>{e.stopPropagation();refresh()}
+  refresh(true)
+  return box
+ }))
+ $('feedback').textContent='勾選範圍後，請在下方確認各主題題數。'
+}
+function library(){
+ const feedback=t=>$('feedback').textContent=t
+ function read(){
+  const records=JSON.parse(localStorage.getItem(storeKey)||'[]')
+  check(Array.isArray(records));return records
+ }
+ function list(rows){
+  const sel=$('saved')
+  sel.replaceChildren(...rows.map(([name],i)=>new Option(name,i)))
+  sel.disabled=$('restore').disabled=$('remove').disabled=!rows.length
+ }
+ try{list(read())}catch{feedback('瀏覽器無法儲存，仍可複製教師網址。')}
+ $('store').onclick=()=>{
+  if($('student').disabled)return feedback('請先完成有效的題目設定。')
+  const name=$('bankName').value.trim()
+  if(!name)return feedback('請先填入題庫名稱。')
+  try{
+   const rows=read()
+   if(rows.some(r=>r[0]===name)&&!confirm('覆寫同名題庫？'))return
+   const next=[[name,new URL(share()).search],...rows.filter(r=>r[0]!==name)]
+   localStorage.setItem(storeKey,JSON.stringify(next));list(next);feedback('已儲存，可從清單套用。')
+  }catch{feedback('儲存失敗，請複製教師網址備份。')}
+ }
+ $('restore').onclick=()=>{
+  const row=read()[+$('saved').value]
+  if(row&&row[1].startsWith('?'))location.search=row[1]
+ }
+ $('remove').onclick=()=>{
+  const rows=read(),i=+$('saved').value
+  if(rows[i]&&confirm('刪除「'+rows[i][0]+'」？')){
+   rows.splice(i,1);localStorage.setItem(storeKey,JSON.stringify(rows));list(rows);feedback('已刪除。')
+  }
+ }
+ $('prompt').onclick=async()=>{
+  if($('student').disabled)return feedback('請先完成有效的題目設定。')
+  const text='請使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 為 '+cfg.grade+' 年級組卷，只用下列已教範圍。請核對課綱及題數，保留題點限制，回覆可點擊的教師組卷網址。\n'+share()+'\n'+Object.entries(cfg.counts).map(([k,n])=>banks[k].title+' '+n+' 題，'+(pools[k]?.map(id=>banks[k].items[id].name).join('、')||'全選')).join('\n')
+  $('hand').value=text;$('hand').hidden=false
+  try{await navigator.clipboard.writeText(text);feedback('已複製，請貼給自己的 AI。')}catch{$('hand').select();feedback('請手動複製文字。')}
+ }
+}
+
+function topics(spec,allowed=null){
  const course=courses.find(c=>c.id===$('course').value)
  $('refs').replaceChildren(...course.related.map(r=>{
-  const p=document.createElement('p');p.textContent=r.code+'　'+r.content;return p
+  const p=document.createElement('p');p.textContent=r.code+'　'+r.content
+  const hit=recommendations[r.code]
+  if(hit&&courses.find(c=>c.id===hit.course).grades.includes(+$('grade').value)){
+   const btn=document.createElement('button');btn.textContent='套用建議配題'
+   btn.onclick=()=>{if(!Object.keys(pools).length||confirm('改用建議配題並重設已教範圍？')){gradeChanged(hit.course);topics(hit.topics);update()}}
+   p.append(document.createElement('br'),btn)
+  }
+  return p
  }))
  const counts=new Map()
  for(const entry of (spec??presets[course.id]).split(',')){
@@ -43,10 +144,12 @@ function topics(spec){
   l.append(banks[k].title+'（'+total+'）',sel)
   return l
  }))
+ preparePools(allowed)
 }
 function share(){
- const {counts,...opts}=cfg
+ const {counts,pools:choices,...opts}=cfg
  const params=new URLSearchParams({...opts,pair:cfg.pair?'1':'0',topics:Object.entries(counts).map(([k,n])=>k+':'+n).join(',')})
+ if(Object.keys(choices).length)params.set('pool',poolSpec())
  return location.origin+location.pathname+'?'+params
 }
 function svg(i,form,mode){
@@ -63,11 +166,11 @@ function preview(){
 const loaded=new Set()
 async function update(){
  const token=++revision
- lock(true);$('link').hidden=true;$('preview').removeAttribute('src')
+ lock(true);$('link').hidden=true;$('hand').hidden=true;$('preview').removeAttribute('src')
  try{
   const counts={}
   for(const s of document.querySelectorAll('[data-topic]'))if(+s.value)counts[s.dataset.topic]=+s.value
-  cfg={grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts}
+  cfg={grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts,pools}
   $('levelNote').textContent={easy:'保留行政界與緯線，附題型提示。',normal:'保留參考緯線和基本題型提示。',hard:'移除參考緯線與分類提示，保留必要判讀資料。'}[cfg.level]
   $('form').hidden=!cfg.pair
   if(!cfg.pair)$('form').value='A'
@@ -77,6 +180,7 @@ async function update(){
   pages=JSON.parse(py.runPython('cfg=json.loads(settings_json)\npages=plan(cfg,courses,banks)\njson.dumps(pages)'))
   const files=new Set()
   for(const [g] of pages){
+   if(['profile','monthly','zones','potential'].includes(g)){files.add(g==='profile'?'sections':g);continue}
    files.add(g==='tw'?'tw':'world')
    for(const f of ({tw:['tw_ranges','tw_rivers'],currents:['observations','drift'],landforms:['landforms'],plates:['plates'],water:['water']}[g]||[]))files.add(f)
   }
@@ -88,7 +192,7 @@ async function update(){
   select('page',pages.map(([g],i)=>[i,(i+1)+' / '+pages.length+'　'+names[g]]),0)
   preview()
   const total=Object.values(counts).reduce((a,b)=>a+b,0)
-  const shared=Object.entries(counts).reduce((a,[k,n])=>a+Math.max(0,2*n-Object.keys(banks[k].items).length),0)
+  const shared=Object.entries(counts).reduce((a,[k,n])=>a+Math.max(0,2*n-(pools[k]??Object.keys(banks[k].items)).length),0)
   report('每卷 '+total+' 題，共 '+pages.length+' 頁'+(cfg.pair?'　甲乙卷共用 '+shared+' 個題點':''))
   history.replaceState(null,'',share());lock(false)
  }catch(e){if(token===revision)fail(e)}
@@ -124,25 +228,28 @@ async function download(mode){
 async function start(){
  lock(true)
  const args=new URLSearchParams(location.search)
- check([...args.keys()].every(k=>['grade','course','level','style','pair','seed','topics'].includes(k)&&args.getAll(k).length===1))
+ for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])args.delete(key)
+ check([...args.keys()].every(k=>['grade','course','level','style','pair','seed','topics','pool'].includes(k)&&args.getAll(k).length===1))
  const grade=args.get('grade')??'7'
  seed=args.get('seed')??'43'
  check(/^\d{1,10}$/.test(seed))
- const [cs,bs]=await Promise.all([get('courses.json'),get('banks.json')])
+ const [cs,baseBanks,extra,rec]=await Promise.all(['courses','banks','practice','recommendations'].map(k=>get(k+'.json')))
+ recommendations=JSON.parse(rec);const bs=JSON.stringify({...JSON.parse(baseBanks),...JSON.parse(extra)})
  courses=JSON.parse(cs);banks=JSON.parse(bs)
  select('grade',[5,6,7,8,9,10,11,12].map(n=>[n,n<7?'國小'+n+'年級':n<10?'國中'+n+'年級':'高中'+(n-9)+'年級']),grade)
- gradeChanged(args.get('course'));topics(args.get('topics'))
+ gradeChanged(args.get('course'));topics(args.get('topics'),args.get('pool'));library()
  $('level').value=args.get('level')??(+grade<7?'easy':+grade>=10?'hard':'normal')
  $('style').value=args.get('style')??'bw'
  check($('level').value&&$('style').value&&['0','1'].includes(args.get('pair')??'1'))
  $('pair').checked=args.get('pair')!=='0'
  const base='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'
  await new Promise((ok,no)=>{const s=document.createElement('script');s.src=base+'pyodide.js';s.onload=ok;s.onerror=()=>no(Error('Python 載入失敗，請檢查網路。'));document.head.append(s)})
- const [engine,sheet,exam]=await Promise.all([loadPyodide({indexURL:base}),get('sheet.py'),get('exam.py')])
+ const [engine,sheet,exam,practice]=await Promise.all([loadPyodide({indexURL:base}),get('sheet.py'),get('exam.py'),get('practice.py')])
  py=engine;py.globals.set('cs',cs);py.globals.set('bs',bs)
- py.runPython(sheet+'\n'+exam+'\ncourses=json.loads(cs);banks=json.loads(bs);maps={}')
+ py.runPython(sheet+'\n'+practice+'\n'+exam+'\ncourses=json.loads(cs);banks=json.loads(bs);maps={}')
  $('settings').disabled=false
  $('settings').onchange=e=>{
+  if(e.target.closest('#mine'))return
   if(e.target.id==='grade'){gradeChanged();$('level').value=+$('grade').value<7?'easy':+$('grade').value>=10?'hard':'normal'}
   if(['grade','course'].includes(e.target.id))topics()
   update()

@@ -20,6 +20,8 @@
 2. 換看[高齡人口占比分層設色圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)，請學生對照圖例，看看哪些區落在最高一級。
 3. 打開 [29 區數值表](https://hch-stack.github.io/GeoTeachAI/answers/C49.txt)，確認同一級裡哪一區的數值最高。要放進簡報或學習單，可在製圖頁按「下載 SVG 地圖」。
 
+**我的題庫**　在[組卷頁](https://hch-stack.github.io/GeoTeachAI/exam.html)勾選已教題點，設定題數，命名後儲存在目前的瀏覽器。跨裝置請保留教師網址。外部 AI 只看首頁時用公開題庫，需要個人進度時可按「複製已教範圍給 AI」。請將學生 PDF 與教師網址分開。
+
 **跨主題組卷**　[選年級、課綱與難度](https://hch-stack.github.io/GeoTeachAI/exam.html)，依主題分配題數，產生甲乙卷及教師解答。[AI 組卷指引](workshop/exam.txt)
 
 **自然地理填圖**　[臺灣五大山脈甲乙卷](https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&draw=random&n=3&seed=42&pair=1) 可切換主要河川、世界地形區、板塊界線及洋流。[題點查核](workshop/sources.txt) · [AI 製圖網址](workshop/guide.txt)

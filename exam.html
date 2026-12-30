@@ -9,6 +9,7 @@
 aside select{width:100%}#refs,#levelNote{font-size:14px;color:#456253;margin-top:8px}
 #link{width:100%}button:disabled{opacity:.45}article{min-width:0}
 @media(max-width:820px){.layout{display:flex;flex-direction:column}article,aside{width:100%;position:static}.bar{padding:10px}#preview{max-height:none}}
+#mine{padding:10px 0;font-size:14px}#mine details{padding:7px 0}#mine :is(input:not([type=checkbox]),select,textarea){width:100%;margin:7px 0}#mine label{padding:5px 0}#mine textarea{height:130px}#feedback{overflow-wrap:anywhere}#refs button{margin-bottom:6px;font-size:14px}
 </style>
 <header><a href="./"><img src="logo.svg" alt="">GeoTeachAI</a><a href="blank.html">單一主題填圖</a></header>
 <main><div class="head"><h1>跨主題組卷</h1>選好年級和題數，預覽後分開下載學生卷與解答。</div>
@@ -16,7 +17,17 @@ aside select{width:100%}#refs,#levelNote{font-size:14px;color:#456253;margin-top
 <section><h2><i>1</i>年級與課綱主題</h2>
 <select id="grade" aria-label="年級"></select><select id="course" aria-label="課綱主題" style="margin-top:8px"></select>
 <details><summary>對照課綱學習內容</summary><div id="refs"></div>僅練習定位和判讀，年級為教學建議。<a href="curriculum.html">查閱課綱</a></details></section>
-<section><h2><i>2</i>每卷題數</h2><div id="options"></div>
+<section><h2><i>2</i>每卷題數</h2>
+<details id="mine"><summary>我的題庫 · 勾選已教內容</summary>
+<p>只從勾選的題點出題。取消全部勾選會停用該主題。切換課程前請先儲存。</p>
+<div id="pool"></div>
+<input id="bankName" maxlength="32" placeholder="題庫名稱，例如第一次段考" aria-label="題庫名稱">
+<button id="store">儲存在這台裝置</button>
+<select id="saved" aria-label="已存題庫"></select>
+<button id="restore">套用</button> <button id="remove">刪除</button>
+<p id="feedback" role="status"></p>
+<button id="prompt">複製已教範圍給 AI</button><textarea id="hand" readonly hidden aria-label="已教範圍"></textarea>
+<p>名稱只存在這個瀏覽器。教師網址包含題點代碼，請勿傳給學生。</p></details><div id="options"></div>
 <label><input id="pair" type="checkbox">同時製作甲、乙卷</label></section>
 <section><h2><i>3</i>作答提示</h2><select id="level" aria-label="難度"><option value="easy">入門 · 較多提示</option><option value="normal">標準 · 基本提示</option><option value="hard">挑戰 · 減少提示</option></select><div id="levelNote"></div></section>
 </fieldset><details><summary>處理過程與資料來源</summary>依各主題題數抽題，優先減少重複。相容圖層合併，題點太近或超過六題時分頁。甲乙卷各主題題數相同，難度仍請老師核對。<p><a href="workshop/exam.txt">查看資料依據與限制</a></p><a href="workshop/banks.json">查看題點</a></details></aside>
@@ -28,4 +39,4 @@ aside select{width:100%}#refs,#levelNote{font-size:14px;color:#456253;margin-top
 <div class="bar"><select id="page" aria-label="預覽頁次"></select><button id="student" class="green">學生卷 PDF</button><button id="teacher">解答 PDF</button><button id="empty">空白卷 PDF</button><button id="copy">複製教師網址</button></div>
 <input id="link" hidden readonly aria-label="教師網址"><div style="padding:12px;font-size:14px">下載整份 A4 試卷，甲乙卷依序排列。教師網址可查看答案，請只發學生卷給學生。</div></article></div>
 <p><a href="workshop/exam.txt">交給 AI 組卷</a>　·　<a href="exam.html">重設考卷</a>　·　HgeoH</p></main>
-<script src="workshop/exam.js" defer></script></html>
+<script src="workshop/exam.js?v=4" defer></script></html>

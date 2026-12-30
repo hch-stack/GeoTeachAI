@@ -92,8 +92,11 @@ save('banks.json',banks)
 items=read('curriculum.json')['items']
 courses=[]
 for slug,i,grades,topics in [
+ ('readmap',[132,133,134,142],[10,11,12],'profile landforms'),
+ ('chart',[135,137,138],[10,11,12],'monthly zones potential climate'),
+ ('junior',[57,61,62,65],[7,8,9],'profile monthly zones'),
  ('island',8,[5,6],'tw_ranges tw_rivers plain basin'),
- ('terrain',62,[7,8,9],'tw_ranges plain basin hill shore'),
+ ('terrain',[61,62],[7,8,9],'tw_ranges plain basin hill shore'),
  ('taiwan', [62,67],[7,8,9],'tw_ranges tw_rivers plain basin hill shore'),
  ('local',163,[10,11,12],'tw_ranges tw_rivers plain basin hill shore'),
  ('world', [141,142],[10,11,12],'landforms river lake strait canal plates'),
@@ -103,4 +106,14 @@ for slug,i,grades,topics in [
  ('atlas', [65,81,92,96,100,104,108,112],[7,8,9],'landforms river lake strait canal climate wind currents')]:
     codes=[{key:items[j][key] for key in ['code','topic','content']} for j in (i if isinstance(i,list) else [i])]
     courses.append(dict(id=slug,grades=grades,related=codes,topics=topics.split()))
+courses=courses[3:]+courses[:3]
 save('courses.json',courses)
+suggestions={}
+for i,cid,spec in [
+ (8,'island','tw_ranges:1,plain:1,tw_rivers:1'),(57,'junior','profile:1'),(61,'terrain','shore:2,plain:1,hill:1'),(62,'terrain','plain:1,basin:1,hill:1,tw_ranges:1'),
+ (65,'junior','monthly:2'),(67,'taiwan','tw_rivers:3'),(132,'readmap','profile:1'),(133,'readmap','profile:1,landforms:2'),(134,'readmap','profile:2'),
+ (135,'chart','monthly:2'),(136,'ocean','wind:3,currents:3'),(137,'chart','zones:2,monthly:1'),(138,'chart','potential:2,climate:3'),
+ (141,'world','landforms:3,river:2'),(142,'readmap','landforms:2,profile:1'),(163,'local','tw_ranges:2,tw_rivers:2,basin:1')]:
+    course=next(c for c in courses if c['id']==cid)
+    suggestions[items[i]['code']]=dict(course=cid,grade=course['grades'][0],topics=spec)
+save('recommendations.json',suggestions)

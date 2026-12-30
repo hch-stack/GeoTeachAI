@@ -57,3 +57,15 @@ for (const {node} of lessons) {
     item.append('　',link)
   }
 }
+
+// Only reviewed links. Keep the text curriculum usable without this optional file.
+fetch('workshop/recommendations.json').then(r=>r.json()).then(rows=>{
+ for(const [code,{grade,course,topics}] of Object.entries(rows)){
+  const lesson=document.getElementById(code)
+  if(!lesson)continue
+  const a=document.createElement('a')
+  a.href='exam.html?'+new URLSearchParams({grade,course,topics,pair:1})
+  a.textContent='依這條課綱組卷 · 可勾選已教題點'
+  lesson.querySelector('summary').after(a)
+ }
+}).catch(()=>{})

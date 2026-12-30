@@ -5,8 +5,8 @@ from collections import Counter
 
 def read(k):
     return json.loads(Path('workshop',k+'.json').read_text())
-banks,courses=read('banks'),read('courses')
-maps={k:read(k) for k in 'tw tw_ranges tw_rivers world observations drift water landforms plates'.split()}
+banks,courses={**read('banks'),**read('practice')},read('courses')
+maps={k:read(k) for k in 'tw tw_ranges tw_rivers world observations drift monthly zones potential sections water landforms plates'.split()}
 
 def config(c,n,seed):
     return dict(grade=c['grades'][0],course=c['id'],pair=True,style='bw',level='normal',
@@ -23,6 +23,11 @@ class TestExam(unittest.TestCase):
         self.assertIn('exam.html',Path('blank.html').read_text())
         for b in banks.values():
             for item in b['items'].values():
+                if 'xy' not in item:
+                    self.assertIn(b['group'],['profile','monthly','zones','potential'])
+                    lon,lat=item['ll']
+                    self.assertTrue(-180<=lon<=180 and -90<=lat<=90)
+                    continue
                 x,y=item['xy']
                 self.assertTrue(0<x<1000 and 0<y<(1000 if b['group']=='tw' else 500))
                 self.assertTrue(item['source'])
@@ -59,6 +64,12 @@ class TestExam(unittest.TestCase):
                         quiz=draw('quiz')
                         key=draw('key')
                         blank=draw('blank')
+                        if rows[0][0] in read('practice'):
+                            from xml.etree.ElementTree import fromstring
+                            for svg in (quiz,key,blank):fromstring(svg)
+                            self.assertIn('參考解答',key)
+                            self.assertNotIn('參考解答',quiz+blank)
+                            continue
                         for r in rows:
                             label='>'+banks[r[0]]['items'][r[idx]]['name']+'<'
                             self.assertIn(label,key)
@@ -66,3 +77,31 @@ class TestExam(unittest.TestCase):
                             self.assertNotIn(label,blank)
                         self.assertEqual(re.findall('<circle [^>]+>',quiz),re.findall('<circle [^>]+>',key))
                         self.assertEqual('北回歸線' in key or '赤道 0°' in key,level!='hard')
+    def test_strict_teacher_pool(self):
+        cfg=dict(config(courses[0],2,1),counts={'tw_ranges':2},pools={'tw_ranges':['jade','snow','ali']})
+        for seed in range(25):
+            rows=[r for _,g in plan(dict(cfg,seed=str(seed)),courses,banks) for r in g]
+            self.assertEqual({i for row in rows for i in row[1:]},{'snow','jade','ali'})
+        for pool in [[],['ali'],['ali','ali'],['outside','jade']]:
+            with self.assertRaises(ValueError):plan(dict(cfg,pools={'tw_ranges':pool}),courses,banks)
+        # Three handpicked climate questions must not trigger the default stratified draw.
+        c=next(v for v in courses if v['id']=='weather')
+        pool=['CL05','CL10','CL11']
+        pages=plan(dict(config(c,3,43),pools={'climate':pool}),courses,banks)
+        self.assertEqual({x for _,page in pages for r in page for x in r[1:]},set(pool))
+    def test_recommended(self):
+        for code,hit in read('recommendations').items():
+            c=next(v for v in courses if v['id']==hit['course'])
+            self.assertIn(code,[r['code'] for r in c['related']])
+            counts={k:int(n) for k,n in (p.split(':') for p in hit['topics'].split(','))}
+            self.assertTrue(plan(dict(config(c,1,43),grade=hit['grade'],counts=counts),courses,banks))
+    def test_geodata(self):
+        coords={tuple(i['ll']) for b in banks.values() for i in b['items'].values()}
+        self.assertGreaterEqual(len(coords),200)
+        climate=json.loads(Path('spatial/climate.geojson').read_text())['features']
+        for k,(t,r) in maps['monthly'].items():
+            p=climate[int(k[1:])]['properties']
+            self.assertEqual((t,r),(p['temp_c'],p['rain_mm_day']))
+        for k,section in maps['sections'].items():
+            self.assertEqual(len(section['z']),115)
+            self.assertTrue(section['paths']['500'])
