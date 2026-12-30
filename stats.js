@@ -1,6 +1,10 @@
 const el=id=>document.getElementById(id)
 const hints={
- shade:'顏色依有資料的區域分級。切換地區後會重新分級，請以各圖圖例為準。',
+ point:'僅供樣點或設施定位，不代表周邊地區。',
+ extent:'矩形標示資料範圍，不是現象的實際界線。',
+ route:'連線表示地形剖面的取樣路線。',
+ proportional:'圓面積與數量成正比，圓心僅供定位。',
+ shade:'顏色依有資料的區域分級。切換地區後分級可能不同，請以各圖圖例為準。',
  symbol:'符號大小表示數量級別。圓心是行政區代表點，符號可能重疊。',
  dot:'每點代表一定數量。點位在區內隨機配置，不能當作實際住址或耕地。',
  contour:'由 0.25° 高程格網估算等值線，適合看大範圍地形。'
@@ -31,6 +35,7 @@ function choose(id,options,current){
 }
 const checks=Array.from(el('extras').querySelectorAll('input'))
 function allowed(r){
+ if(r.engine)return r.layers
  if(r.kind==='contour'||r.county)return []
  return r.geo==='world'?['rivers','latitude','cities']:['rivers','latitude']
 }
@@ -42,12 +47,12 @@ function configure(entry,updateURL=true,requested=null){
  el('copy').textContent='複製製圖連結'
  const kind=el('kind').value
  let rows=Object.entries(catalog).filter(([,r])=>r.kind===kind)
- const choices=new Map(rows.map(([,r])=>[dataset(r),r.id+' · '+(r.id==='ETOPO'?'地形與海深':r.id.startsWith('FARM')?r.title.split('｜')[0].replace(/^\d{4} /,'')+(r.geo==='town'?'・鄉鎮':'・縣市'):r.geo==='world'?r.title.split(' · ')[0]:r.metric==='density'?'臺灣人口密度':r.id==='C49'?'臺中市人口':'臺灣人口')+(r.id==='C02'?'':' · '+r.year)]))
+ const choices=new Map(rows.map(([,r])=>[dataset(r),r.id+' · '+(r.engine?r.label:r.id==='ETOPO'?'地形與海深':r.id.startsWith('FARM')?r.title.split('｜')[0].replace(/^\d{4} /,'')+(r.geo==='town'?'・鄉鎮':'・縣市'):r.geo==='world'?r.title.split(' · ')[0]:r.metric==='density'?'臺灣人口密度':r.id==='C49'?'臺中市人口':'臺灣人口')+(r.id==='C02'?'':' · '+r.year)]))
  const key=choose('dataset',choices,entry?dataset(entry):el('dataset').value)
  rows=rows.filter(([,r])=>dataset(r)===key)
- const area=choose('area',new Map(rows.map(([,r])=>[r.area,index.areas[r.area]||r.county||r.title.split('｜')[0]])),entry?.area||el('area').value)
+ const area=choose('area',new Map(rows.map(([,r])=>[r.area,r.engine?r.area:index.areas[r.area]||r.county||r.title.split('｜')[0]])),entry?.area||el('area').value)
  rows=rows.filter(([,r])=>r.area===area)
- const metric=choose('metric',new Map(rows.map(([,r])=>[r.metric||'value',names[r.metric]||r.title.split('｜').pop()])),entry?.metric||el('metric').value)
+ const metric=choose('metric',new Map(rows.map(([,r])=>[r.metric||'value',r.engine?r.metric:names[r.metric]||r.title.split('｜').pop()])),entry?.metric||el('metric').value)
  const [slug,r]=rows.find(([,r])=>(r.metric||'value')===metric)
  if(entry&&r!==entry)throw Error('目錄配對不一致')
  const available=allowed(r)
@@ -57,7 +62,7 @@ function configure(entry,updateURL=true,requested=null){
   c.disabled=c.parentNode.hidden=!available.includes(c.value)
   c.checked=layers.includes(c.value)
  }
- el('support').textContent=available.length?(r.geo==='world'?'緯線選錄赤道、南北緯 23.5°、45°、65°。城市為選錄參考點。':'緯線為北緯 23.5°。河段僅選錄本島部分河川。'):'單一縣市與等值線圖目前僅支援原始底圖。'
+ el('support').textContent=available.length?(r.geo==='world'?'緯線選錄赤道、南北緯 23.5°、45°、65°。城市為選錄參考點。':'緯線為北緯 23.5°。河段僅選錄本島部分河川。'):'這張圖僅支援原始底圖。'
  selected={...r,layers,url:location.origin+location.pathname+'?map='+encodeURIComponent(slug)+(layers.length?'&layers='+layers.join(','):'')}
  if(invalid){
   el('status').textContent='圖層重複或不適用於所選範圍。請重新選擇圖層或資料。'
@@ -78,13 +83,22 @@ async function draw(){
  try{
   const [py,data,geo,groups,overlay]=await Promise.all([
    runtime??=python().catch(e=>{runtime=null;throw e}),
-   load(r.box?'spatial/relief.json':'api/'+r.id+'.json'),
-   r.geo?load('geo/'+r.geo+'.json'):[],r.region?load('geo/continents.json'):null,
+   load(r.engine?r.dataPath:r.box?'spatial/relief.json':'api/'+r.id+'.json'),
+   r.geo?load('geo/'+r.geo+'.json'):[],!r.engine&&r.region?load('geo/continents.json'):null,
    r.layers.length?load('overlay-'+(r.geo==='world'?'world':'tw')+'.json'):null])
   if(ticket!==version)return
   const shapes=groups?geo.filter(g=>groups[g[0]]===r.region):geo
-  py.globals.set('payload',JSON.stringify([r,data,shapes,r.credit,overlay]))
-  const [svg,note,table]=JSON.parse(py.runPython('stat_render(*json.loads(payload))'))
+  if(r.engine){
+   if(!['regions','points','local'].includes(r.engine))throw Error('未知的製圖模式')
+   const src=await load('studio_'+r.engine+'.py?v=10',true)
+   if(ticket!==version)return
+   py.globals.set('addon_src',src)
+   py.globals.set('payload',JSON.stringify([r,data,geo,overlay]))
+  }else py.globals.set('payload',JSON.stringify([r,data,shapes,r.credit,overlay]))
+  const [svg,note,table]=JSON.parse(py.runPython(r.engine?`scope=globals().copy()
+scope["__name__"]="studio_runtime"
+exec(addon_src,scope)
+scope["render"](*json.loads(payload))`:'stat_render(*json.loads(payload))'))
   if(blob)URL.revokeObjectURL(blob)
   blob=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
   el('preview').alt=r.title
@@ -120,6 +134,30 @@ async function worldChart(key){
 }
 try{
  ;[catalog,index]=await Promise.all([load('api/stat-all.json'),load('api/stat-maps.json')])
+ const extras=await load('studio/extra.json?v=10')
+ for(const rows of Object.values(extras))for(const r of rows)catalog[r.slug]=r
+ for(const [k,label] of Object.entries({point:'位置圖 · 找樣點或車站',extent:'範圍圖 · 看資料涵蓋區域',route:'剖面路線圖 · 找取樣位置',proportional:'比例符號圖 · 看總量'})){
+  index.kinds[k]=label
+  el('kind').add(new Option(label,k))
+ }
+ const lookup=el('lookup'),matches=el('matches')
+ lookup.oninput=()=>{
+  matches.replaceChildren()
+  const tokens=lookup.value.trim().toLowerCase().replaceAll('台','臺').split(/\s+/)
+  if(!tokens[0])return
+  const found=Object.values(catalog).filter(r=>{
+   const text=[r.id,r.label,r.title,r.year,index.areas[r.area]||r.county||r.area,index.kinds[r.kind]].join(' ').toLowerCase().replaceAll('台','臺')
+   return tokens.every(t=>text.includes(t))
+  })
+  matches.textContent=found.length?'共 '+found.length+' 組，點選後再按製圖。'+(found.length>6?'僅列前六組，可再輸入年份縮小範圍。':''):'找不到符合的地圖，請改用其他關鍵字。'
+  for(const r of found.slice(0,6)){
+   const btn=document.createElement('button')
+   btn.type='button'
+   btn.textContent=[r.id,r.title,index.areas[r.area]||r.county||r.area,index.kinds[r.kind]].join(' · ')
+   btn.onclick=()=>{el('kind').value=r.kind;configure(r,true,[]);matches.replaceChildren();lookup.value='';el('draw').focus()}
+   matches.append(btn)
+  }
+ }
  if(el('inspect')){
   const result=el('inspection'),verified=el('verified')
   el('candidate').oninput=()=>{verified.hidden=true;result.textContent=''}

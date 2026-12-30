@@ -24,6 +24,8 @@
 
 [地理製圖工坊](https://hch-stack.github.io/GeoTeachAI/studio.html) · [純空白底圖](https://hch-stack.github.io/GeoTeachAI/blank.html) · [AI 製圖速查](https://hch-stack.github.io/GeoTeachAI/studio/index.html) · [專案規格](docs/studio.md)
 
+- [2025 年縣市刑案發生率](https://hch-stack.github.io/GeoTeachAI/studio.html?map=TWCR2025-1) 按機關別統計。也能[查其他年份、扶養比與所得](https://hch-stack.github.io/GeoTeachAI/studio/twlocal-1.html)。
+- [臺鐵車站定位](https://hch-stack.github.io/GeoTeachAI/studio.html?map=T3903-1) 和 [臺灣海峽至琉球海溝剖面取樣路線](https://hch-stack.github.io/GeoTeachAI/studio.html?map=ZE01-1)。
 - [亞洲各國長期平均年降水量，搭配河川與緯線](https://hch-stack.github.io/GeoTeachAI/studio.html?map=G-WB5104-2022-value-shade-asia&layers=rivers,latitude)。2022 是資料欄年份，這張圖呈現長期平均。
 - [臺灣鄉鎮水稻種植面積與河川](https://hch-stack.github.io/GeoTeachAI/studio.html?map=FARMRICET-2025-area-symbol-town&layers=rivers)。圓心代表行政區，不能當作稻田位置。
 

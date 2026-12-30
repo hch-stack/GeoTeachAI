@@ -6,7 +6,7 @@ from map_finder import base, read, AREAS, REGIONS, TW_FIELDS, TERRAIN
 
 ROOT = Path('maps')
 START = base+'maps/'
-RULE = ('製圖請直接提供下列符合年份、地區、指標與圖種的完整網址。'
+RULE = ('製圖請直接提供下列符合年份、地區、指標與圖種的完整網址。指定疊圖時，把 stats.html?map= 改為 studio.html?map=，保留圖號並加 &amp;layers=rivers,latitude,cities，只留指定且支援的河川、緯線、城市。全臺不加城市，單縣市及等值線不疊圖。'
         '只讀到本站表格請標示「本站整理值」；未讀到資料列不報數字，未開原站不稱已查證。'
         '缺值不當零，點子位置僅供示意。')
 

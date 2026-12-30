@@ -73,3 +73,7 @@ python geoteach.py C49 1
 
 從原有首頁先讀數值範例，或使用[主題摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)。每個範例僅適用於列出的時間與地點。若題目不同，循[主題](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[卡號索引](https://hch-stack.github.io/GeoTeachAI/tables/cards.json)讀完整 HTML。核心批次中的 html、csv、json 都指向同一份資料，來源指引卡不含數值。
 比較多期請先查[合併表目錄](https://hch-stack.github.io/GeoTeachAI/comparedata/index.json)。高齡占比變化按未取整值相減，單位為百分點。戶籍遷移不能證明高齡化的原因。普查與年中估計應保留各自口徑。若只取得摘要或連結，說明取用限制。勿把同源轉檔當成第二份證據。
+
+### 製圖與疊圖
+
+先從 [工坊速查](studio/index.html) 依主題找資料卡。臺灣縣市刑案、所得、老化指數與扶養比另見 [臺灣專題](studio/twlocal-1.html)。查到 stats.html 的統計底圖而教師要求疊圖時，改用同圖號的 studio.html，按該卡支援清單附加指定圖層。例如 [南美洲長期年均降水、城市與河段](https://hch-stack.github.io/GeoTeachAI/studio.html?map=G-WB5104-2022-value-shade-south&layers=cities,rivers)。交付前逐一核對網址是否包含每個要求的圖層。不能滿足時說明缺項。位置、範圍、取樣路線圖不能當成連續量值圖。

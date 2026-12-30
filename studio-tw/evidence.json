@@ -1,0 +1,80 @@
+{
+  "sources": {
+    "103351-111": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11100&ymt=11100",
+      "sha256": "2509c9a99ffba1d3c21025a45582b7b53adbe9b1917aa9e8a21be48d8db6f517"
+    },
+    "103351-112": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11200&ymt=11200",
+      "sha256": "364fd664c6d0ebef937757cc1ee92029ca0f2be3a75419be7619ec148396157c"
+    },
+    "103351-113": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11300&ymt=11300",
+      "sha256": "6b9c6deba2d2909b2c266a31ebfa598a3b3650047af400eb1b4cb44d4aae9b84"
+    },
+    "103351-114": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11400&ymt=11400",
+      "sha256": "36d16ef55f5acb231b0508a0e254637905504dfb6bcf54037e03a84b6150db1d"
+    },
+    "14229-111": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11100&ymt=11100",
+      "sha256": "acc2d3a40e1500c16836477e5cc743fa500df9214c041a1f7fb6ef44e3665cc8"
+    },
+    "14229-112": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11200&ymt=11200",
+      "sha256": "9f46f85ed5199daddfa8e3bf4462d4a0d76cb19ce3d304cdccff057b16213cb3"
+    },
+    "14229-113": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11300&ymt=11300",
+      "sha256": "ae49a39b9122eb0ae4bc4e9375b73497cdb87dc0a59360f6d6d1bd5e3b916268"
+    },
+    "14229-114": {
+      "url": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0110202&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fldlst=1111&codspc0=0,2,3,2,6,1,9,1,12,1,15,16,&rdm=XAp0Ulbe&ym=11400&ymt=11400",
+      "sha256": "3c851abfea7bfcd78dc26192cff083885e0bf7e15c4ff977fbcc2f01a6edec1a"
+    },
+    "17963-110": {
+      "url": "https://www.fia.gov.tw/WEB/fia/ias/ias110/110_8-1.csv",
+      "sha256": "44fdde794c4000fbfe7890ac2d7bed280f2a067bc972d2767197bbc9d4483070"
+    },
+    "17963-111": {
+      "url": "https://www.fia.gov.tw/WEB/fia/ias/ias111/111_8-1.csv",
+      "sha256": "4addb56a32b9457157286b90197a4678ffdfc6f04180f81da39bce4cb7f131ad"
+    },
+    "17963-112": {
+      "url": "https://www.fia.gov.tw/WEB/fia/ias/ias112/112_8-1.csv",
+      "sha256": "07b2ba331bf49cb691c1265c8a75873e943151b2764578c3a00397667622bff2"
+    },
+    "18114-110": {
+      "url": "https://www.fia.gov.tw/WEB/fia/ias/ias110/110_14-1.csv",
+      "sha256": "a936ecbf789577d4fe1dd5e7ad34ce2d8363041f7adb191c3143c1e2835c8a68"
+    },
+    "18114-111": {
+      "url": "https://www.fia.gov.tw/WEB/fia/ias/ias111/111_14-1.csv",
+      "sha256": "f8b8d66eb4b95eb57d62dac31626bb1fd544d259c07d208d7cb7258802859ec5"
+    },
+    "18114-112": {
+      "url": "https://www.fia.gov.tw/WEB/fia/ias/ias112/112_14-1.csv",
+      "sha256": "6d97a761d22246136366e17eeb490da34164d40e0098d75e8477de8acc5456d2"
+    }
+  },
+  "extracts": {
+    "TWCR2022": "a5c509d7858e6b4a3361f93b923051227d169bc4cd3acd91574378c40c2cee32",
+    "TWCR2023": "ecbc80cf539535a7509207931b0baaddf85e65d01375d6c5835d16c248a7c41c",
+    "TWCR2024": "be3ce4227946ff112caf46ebc977fbe18882b312d803512bd0e77f009c6cf938",
+    "TWCR2025": "97d2a4b31955fdfe36b8eac99b59e8fe24b37afcbae608c87f9d981d2611f4ef",
+    "TWDR2022": "2f0dae9b3f7acad4e8f7aff49d7c3ae6d25a24750a45febcac5b57ab41adf296",
+    "TWDR2023": "497a32f44548b470918e4d733f48d914bc7b6cbd1271ae3da8e9a6ef43897896",
+    "TWDR2024": "32577c798a1af6334d4602b6aaec03d78721da820b3977f9bd1561e7d4a81e43",
+    "TWDR2025": "72af97e3950b882f8ca36529682dd958b481c79a4ac8673ec3144f4b044ac26c",
+    "TWAI2022": "4dea82486f36e18c642221442832c679db31ff060abe2332088f9ea5ba771a9f",
+    "TWAI2023": "3fe1ac7e667852a63a9873bb0f766a071d00850e75190b61753a9b47872fcdbf",
+    "TWAI2024": "cd8ecb695ed7daafe0cbc34b36e5f16552f982a7e7d00b06241c9803b4e75052",
+    "TWAI2025": "4baa9168c328658214b23ad0848c2a7914d6340cbee68259c5ac355bd4c3e0e5",
+    "TWIG2021": "99622d5657408a228ccb95d793ed5d8b02e64d093d5eb45717cf941f2f665f43",
+    "TWIG2022": "ff4af54a0d3b9e3b30bd1fdfe2cdb2bf4683ac1a34446e64900f3a0a1fa67995",
+    "TWIG2023": "1477cc86294a467570a961b308281b37b5a00a808c19620adf3f69c07a866504",
+    "TWIT2021": "2feda1046979c5710ca1d5c301ee4965047e0d3aeaf59e4de19060ccdaafc36b",
+    "TWIT2022": "082e2c8b1db223dfeeb68ca4a6548ae409eba6f8930061ce1b256d5da3631523",
+    "TWIT2023": "2d6b95fa6797cee5c343f702c0a85794af41a9c5168d658af0f0c76887fa1028"
+  }
+}
