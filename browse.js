@@ -201,44 +201,10 @@ function teacherLayout() {
  const links = nav?.querySelector('.actions')
  if (!brand || !links) return
  const find = path => links.querySelector('a[href$="'+path+'"]')
- const primary = [find('directory.html'),find('curriculum.html'),find('charts.html')]
  const cta = find('handoff.html')
- if (!cta || !primary.every(Boolean)) return
+ if (!cta) return
+ cta.className='cta'
  document.body.classList.add('teacher')
- nav.parentElement.classList.add('top')
- nav.className = 'wrap'
- brand.className = 'mark'
- const group = document.createElement('div')
- group.className = 'links'
- primary[2].textContent = '製圖'
- for (const link of primary) {
-   if (link.pathname === location.pathname) link.setAttribute('aria-current','page')
-   group.append(link.cloneNode(true))
- }
- const more = document.createElement('details')
- more.className = 'menu'
- more.innerHTML = '<summary aria-label="更多選單"><span>更多</span><svg aria-hidden="true" class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 5h18M3 12h18M3 19h18"/></svg></summary>'
- cta.className = 'cta'
- links.removeAttribute('class')
- links.prepend(...primary)
- for (const [path,label] of [['compare.html','跨年比較'],['atlas.html','界線與歷史地圖']]) {
-   const a = document.createElement('a')
-   a.href = new URL(path,brand.href)
-   a.textContent = label
-   links.insertBefore(a,find('ai.html'))
- }
- more.append(links)
- nav.append(group,more,cta)
- document.addEventListener('click', e => {
-   if (!more.contains(e.target)) more.open = false
- })
- document.addEventListener('keydown', e => {
-   if (more.open && e.key === 'Escape') {
-     more.open = false
-     more.querySelector('summary').focus()
-   }
- })
-
  const title = document.querySelector('main h1')
  const intro = document.createElement('div')
  intro.className = 'page-head'
@@ -291,7 +257,7 @@ function teacherLayout() {
 }
 teacherLayout()
 
-if (!get('handoff') && !['ai.html','quick.html'].includes(location.pathname.split('/').pop()) &&
-    (!get('home') || location.search)){
-  import(new URL('teacher-guide.js',document.currentScript.src).href)
-}
+const teacherBase = document.currentScript.src
+if (!get('home') || location.search) {
+  import(new URL('teacher-guide.js',teacherBase).href)
+} else import(new URL('teacher-layout.js',teacherBase).href)

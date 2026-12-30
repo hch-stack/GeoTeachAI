@@ -168,3 +168,8 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
 #home .moreplots>p a{display:inline-block;text-decoration:underline;text-underline-offset:4px}
 #home .intro .mapstart{display:inline-block;padding:.3rem 0}
 .blank-guide{font-size:14px;color:#466453;margin:8px auto 14px}.blank-guide summary{cursor:pointer}.blank-guide a{text-decoration:underline}
+#home .intro p{margin-bottom:22px}
+#home .intro .hot{margin-top:18px}
+#home .shelves .moreplots{border:none;padding:0;margin-top:8px}
+#home .shelves .gt-fold>summary{padding:10px 0}
+#home .shelves .gt-fold .shortcuts{margin-top:14px}

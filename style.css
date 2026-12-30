@@ -214,3 +214,37 @@ main{overflow-wrap:anywhere}.panel li{overflow-wrap:anywhere}
 #paths .actions button{margin-left:0}
 #fastFind,#fastFind label,#fastQuery{min-width:0;max-width:100%;box-sizing:border-box}
 #fastQuery{display:block;width:100%;margin:6px 0}
+
+/* Shared reader view. All source tables remain available without scripts. */
+.gt-nav{background:white;color:#214638;font:16px/1.5 system-ui,sans-serif}
+.gt-nav .menu .gt-menu{width:min(304px,90vw);max-height:min(76vh,640px);padding:4px 16px;z-index:30;overflow:auto}
+.gt-menu section{margin:0;padding:10px 0;border-top:1px solid #dfebe2}
+.gt-menu section:first-child{display:none}
+.gt-menu section:nth-child(2){border-top:none}
+.gt-menu section b{display:block;font-size:13px;letter-spacing:.08em;color:#516b5c;padding:3px 9px}
+.gt-nav .gt-menu a{border-radius:6px;padding:8px 10px}
+.gt-nav .gt-menu a:hover,.gt-nav .gt-menu a:focus-visible{background:#eff5ee;text-decoration:none}
+.gt-nav .menu summary::after{content:"⌄";margin:-5px 0 0 6px}
+.gt-nav .menu[open] summary::after{transform:rotate(180deg);margin-top:4px}
+.gt-fold{margin:12px 0 0;padding:0;border:none;background:transparent}
+.gt-fold>summary{padding:8px 0;font-size:15px;color:#355e47;cursor:pointer}
+.gt-ways{display:flex;gap:8px 22px;flex-wrap:wrap;margin:12px 0 20px}
+.gt-ways a{font-size:16px;font-weight:600}
+.teacher .page-head aside.gt-next{background:none;padding:0;margin:6px 0 16px}
+.teacher .page-head .gt-fold p{margin:8px 0}
+@media(max-width:960px){
+ .gt-menu section:first-child{display:block;border:none}
+ .gt-menu section:nth-child(2){border-top:1px solid #dfebe2}
+ .gt-nav .menu summary{width:52px;font-size:15px}
+ .gt-nav .menu .gt-menu{right:0}
+ .gt-nav .gt-menu a{min-height:44px}
+}
+@media(max-width:400px){
+ .gt-nav .mark{font-size:18px;gap:6px}
+ .gt-nav .mark img{width:28px}
+ .gt-nav .wrap{width:94%}
+ .gt-nav .menu summary::after{display:none}
+ .gt-nav .menu summary{width:38px}
+}
+@media screen{.gt-later{display:none!important}}
+@media print{.gt-nav,.find-more{display:none!important}}

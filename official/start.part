@@ -13,4 +13,4 @@
 <p>若 Python 無法連網，下載 <a href="https://hch-stack.github.io/GeoTeachAI/official/offline.zip">offline.zip</a> 後以相同方式執行，改用站內留存資料並說明未即時查證。<a href="flow.md">跨年比較與使用說明</a></p>
 <h2>查詢資料</h2>
 <p>找不到主題？<a href="../studio/zh.html">查其他地圖</a> · <a href="crosscheck.md">查證範例</a> · <a href="../directory.html">搜尋全部資料</a></p>
-<ul>@@LIST@@</ul></html>
+<ul>@@LIST@@</ul><script src="reader.js" defer></script></html>

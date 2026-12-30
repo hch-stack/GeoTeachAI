@@ -1,4 +1,1 @@
-aside.gt-next{display:flex;flex-wrap:wrap;align-items:center;gap:4px 16px;margin:12px 0 18px;padding:12px 16px;border-radius:12px;background:#e6f2ea;color:#254936;font:normal 15px/1.65 system-ui,sans-serif;letter-spacing:normal;text-align:left}
-.gt-next span{flex:1 1 360px}
-aside.gt-next a{display:inline-flex;align-items:center;min-height:36px;color:#145638;font-weight:650;text-decoration:underline;text-underline-offset:4px}
-@media(max-width:680px){.gt-next span{flex-basis:100%}aside.gt-next a{min-height:42px}}
+aside.gt-next{margin:8px 0 18px;color:#405d4b;font:normal 16px/1.65 system-ui,sans-serif;letter-spacing:normal;text-align:left}

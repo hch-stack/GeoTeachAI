@@ -1,14 +1,3 @@
-const menu = document.querySelector('.menu')
-document.addEventListener('click', e => {
-  if (!menu.contains(e.target)) menu.open = false
-})
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && menu.open) {
-    menu.open = false
-    menu.querySelector('summary').focus()
-  }
-})
-
 // Show the whole chart first, retaining horizontal inspection on small screens.
 const plot = document.querySelector('#studio .plot')
 const output = document.getElementById('output')
