@@ -12,7 +12,7 @@ def generate(cards,site,page,link,dump):
     exercises=publish(rows)
     levels=list(dict.fromkeys(i['stage'] for i in rows))
     note='學習內容依國家教育研究院《十二年國民基本教育課程綱要 社會領域》。主題、配對及提醒由 GeoTeachAI 整理。資料可能只支援部分探究，請核對年代與地區。'
-    body='<h1>依課綱找資料</h1><p>選學段與主題，點開學習內容就能看原始來源。也可以直接輸入關鍵字或課綱代碼。</p>'
+    body='<h1>依課綱找資料</h1><a href="workshop/v7.html">空白圖與指定地名組卷</a><p>選學段與主題，點開學習內容就能看原始來源。也可以直接輸入關鍵字或課綱代碼。</p>'
     body+='<section class="panel"><div class="grid"><label>學段<select id="stage"><option value="">全部學段</option>'+''.join('<option>'+e(s)+'</option>' for s in levels)+'</select></label>'
     body+='<label>主題<select id="theme"><option value="">全部主題</option></select></label><label>學習內容或代碼<input type="search" id="keyword" placeholder="例如人口、颱風、地Ad-IV-2"></label></div><p><label><input type="checkbox" id="downloadable" style="width:auto;display:inline"> 只看有試算表的條目</label>　<label><input type="checkbox" id="mapped" style="width:auto;display:inline"> 只看有空白圖或填圖練習</label>　<button id="reset">清除條件</button></p><div role="status" id="matches">共 280 條</div></section>'
     body+='<p>國小涵蓋中、高年級社會領域，部分條目尚無地理資料。國中與普高列地理學習內容。</p>'

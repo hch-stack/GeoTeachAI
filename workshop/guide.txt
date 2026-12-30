@@ -1,3 +1,4 @@
+填圖考卷 https://hch-stack.github.io/GeoTeachAI/workshop/v7.html 指定地名用 only=完整名稱,完整名稱，各主題都要列，勿與 pool 混用。
 填圖考卷第六版 https://hch-stack.github.io/GeoTeachAI/workshop/v6.html 核對每卷總數 total，甲乙卷題點不得重複用 pair=1&disjoint=1。
 填圖組卷優先讀 https://hch-stack.github.io/GeoTeachAI/workshop/assign.html 可省略 course，由 grade 和 topics 自動配對。pool 可用唯一完整中文題名或代碼。
 GeoTeachAI 空白地圖工坊｜空白底圖、地名定位、甲乙卷專用。統計數字請回原有製圖索引。

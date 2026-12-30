@@ -4,9 +4,9 @@ function examArgs(search,courses,banks){
  const args=new URLSearchParams(search.replaceAll('&amp;','&'))
  for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])args.delete(k)
  for(const k of [...args.keys()]){
-  if(!'grade course level style pair seed topics pool balance disjoint total'.split(' ').includes(k)||args.getAll(k).length!==1)
+  if(!'grade course level style pair seed topics pool only balance disjoint total'.split(' ').includes(k)||args.getAll(k).length!==1)
    throw Error('網址有重複或不支援的設定，請核對 '+k)
-  args.set(k,args.get(k).trim().replaceAll('台','臺'))
+  args.set(k,args.get(k).trim())
  }
  const grades=['小五','小六','國一','國二','國三','高一','高二','高三']
  const grade=args.get('grade')??'7'
@@ -18,11 +18,37 @@ function examArgs(search,courses,banks){
  if(args.get('disjoint')==='1'&&args.get('pair')==='0')throw Error('單卷不能指定甲乙卷題點不重複。')
  const aliases={山脈:'tw_ranges',臺灣山脈:'tw_ranges',臺灣河川:'tw_rivers',世界地形:'landforms',地形區:'landforms',板塊:'plates',洋流:'currents',風系:'wind',氣候圖:'monthly',剖面:'profile',氣候帶:'zones',典型植被:'potential'}
  const topics=new Map(),sizes=new Map()
+ const normalize=s=>s.normalize('NFC').replaceAll('台','臺')
+ const named=(k,name)=>Object.keys(banks[k].items).filter(id=>{
+  const d=banks[k].items[id]
+  return normalize(d.name)===normalize(name)||(k==='climate'&&normalize(d.source)===normalize(name))
+ })
+ // Resolve only full names, exclusively within the explicitly selected topics.
+ // Convert to pool before running the same quota and disjoint checks as old links.
+ function resolveOnly(){
+  if(args.has('pool'))throw Error('only 與 pool 請擇一使用，不可混用兩份限定範圍。')
+  if(!topics.size)throw Error('請用 topics 指定每個主題及每卷題數。')
+  const grouped=new Map([...topics.keys()].map(k=>[k,[]]))
+  for(const raw of args.get('only').split(/[,，、]/)){
+   const name=raw.trim()
+   if(!name)throw Error('限定範圍含空白題點，請檢查地名與分隔符號。')
+   const matches=[...topics.keys()].flatMap(k=>named(k,name).map(id=>[k,id]))
+   if(!matches.length)throw Error('指定主題找不到「'+name+'」，請核對完整題名。')
+   if(matches.length>1)throw Error('「'+name+'」對應多個題點，請改用 pool 指定主題及代碼。')
+   const [k,id]=matches[0]
+   grouped.get(k).push(id)
+  }
+  for(const [k,ids] of grouped)if(!ids.length)throw Error('缺少'+banks[k].title+'的指定題點。若只限制部分主題，請改用 pool。')
+  args.set('pool',[...grouped].map(([k,ids])=>k+':'+ids.join('.')).join(','))
+  args.delete('only')
+ }
  for(const key of ['topics','pool']){
+  if(key==='pool'&&args.has('only'))resolveOnly()
   if(!args.has(key))continue
   const seen=new Set()
   const entries=args.get(key).split(/[,，]/).map(entry=>{
-   const [label,value,...extra]=entry.split(/[:：]/).map(s=>s.trim())
+   const [subject,value,...extra]=entry.split(/[:：]/).map(s=>s.trim())
+   const label=normalize(subject)
    const k=Object.hasOwn(aliases,label)?aliases[label]:Object.keys(banks).find(i=>i===label||banks[i].title===label)
    if(!k||seen.has(k)||extra.length||value===undefined)throw Error('請核對主題名稱與格式，主題不能重複。'+label)
    seen.add(k)
@@ -36,7 +62,7 @@ function examArgs(search,courses,banks){
    const ids=value?value.split(/[.、]/).map(v=>{
     const name=v.trim()
     if(Object.hasOwn(items,name))return name
-    const matches=Object.keys(items).filter(i=>items[i].name===name||(k==='climate'&&items[i].source===name))
+    const matches=named(k,name)
     if(matches.length!==1)throw Error(title+'無法唯一辨識「'+name+'」，請改用題點代碼。')
     return matches[0]
    }):[]

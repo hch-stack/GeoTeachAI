@@ -6,7 +6,7 @@ const presets={readmap:'profile:1,landforms:2',chart:'monthly:1,zones:1,potentia
 let courses,banks,py,seed,cfg,pages,url,revision=0
 function check(ok){if(!ok)throw Error('請核對年級、課綱主題、題數與網址參數。')}
 async function get(file){
- const r=await fetch('workshop/'+file+'?v=6',{cache:'no-cache'})
+ const r=await fetch('workshop/'+file+'?v=7',{cache:'no-cache'})
  if(!r.ok)throw Error('無法載入資料，請重新整理。')
  return r.text()
 }
@@ -55,7 +55,8 @@ function preparePools(spec){
   })
   function refresh(initial=false){
    const ids=tick.filter(l=>l.firstChild.checked).map(l=>l.firstChild.value)
-   if(ids.length===all.length)delete pools[k]
+   // Preserve explicit all-item lists on load. A later bank expansion must not broaden them.
+   if(ids.length===all.length&&(!initial||!Object.hasOwn(pools,k)))delete pools[k]
    else pools[k]=ids
    head.textContent=banks[k].title+'　'+ids.length+' / '+all.length
    for(const o of sel.options)o.disabled=+o.value>ids.length
@@ -179,7 +180,7 @@ async function update(){
   for(const s of document.querySelectorAll('[data-topic]'))if(+s.value)counts[s.dataset.topic]=+s.value
   $('balance').disabled=$('disjoint').disabled=!$('pair').checked
   $('pairNote').hidden=!$('pair').checked
-  window.showLessons?.("exam",Object.keys(counts),+$("grade").value)
+  window.showLessons?.("exam",Object.keys(counts),+$("grade").value,pools)
   cfg={disjoint:$('pair').checked&&$('disjoint').checked?'1':'0',balance:$('balance').checked?'1':'0',grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts,pools}
   $('levelNote').textContent={easy:'保留行政界與緯線，附題型提示。',normal:'保留參考緯線和基本題型提示。',hard:'移除參考緯線與分類提示，保留必要判讀資料。'}[cfg.level]
   $('form').hidden=!cfg.pair
@@ -222,6 +223,15 @@ async function update(){
   const total=Object.values(counts).reduce((a,b)=>a+b,0)
   const label=$('grade').selectedOptions[0].text
   report(label+' · '+(cfg.pair?'甲乙卷':'單卷')+' · 每卷 '+total+' 題，共 '+pages.length+' 頁'+(cfg.pair?'　甲乙卷共用 '+shared+' 個題點'+(shared?'，若要完全不同，請將各主題候選數增至題數的兩倍。':''):''))
+  const restrictions=Object.keys(counts).filter(k=>pools[k]).map(k=>{
+   const ids=pools[k]
+   if(ids.length>5)return banks[k].title+' '+ids.length+' 個（詳見我的題庫）'
+   return ids.map(id=>{
+    const item=banks[k].items[id]
+    return k==='climate'?item.source:['wind','zones','potential'].includes(k)?item.name+'（'+id+'）':item.name
+   }).join('、')
+  })
+  if(restrictions.length)$('message').append('　限定題點：'+restrictions.join('、'))
   history.replaceState(null,'',share());lock(false)
  }catch(e){if(token===revision)fail(e)}
 }

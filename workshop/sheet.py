@@ -26,6 +26,7 @@ def symbols(kind,n,custom):
 
 def sheet(data,q):
     topic=data.get('required')
+    outline=data.get('outline')
     tw=data.get('base',q['region'])=='tw'
     require(not topic or topic in q['layers'],'缺少主題圖層。')
     X,Y=(523,167) if tw else (838,138)
@@ -40,7 +41,8 @@ def sheet(data,q):
     pool=q['pool']
     require(all(k in pts and x0<=pts[k][1]<=x1 and y0<=pts[k][2]<=y1 for k in pool),'請重新選擇範圍內的地點。')
     require(q['layers'] and set(q['layers'])<=set(data['layers']),'請至少選一個支援的圖層。')
-    a,b=deal(pool,q['n'],q['seed'],q['draw']=='random')
+    if outline:require(q['n']<=12,'輪廓圖每張最多 12 題。')
+    a,b=deal(pool,q['n'],q['seed'],q['draw']=='random',limit=len(pts) if outline else 20)
     require(not q['pair'] or len(pool)>1,'甲乙卷至少需要兩個候選地點。')
     version=q['form']
     chosen=b if version=='B' else a
@@ -73,6 +75,9 @@ def sheet(data,q):
     layers={'grid':('經緯線 10°',edge,.65,'2 4'),'borders':('縣市界' if tw else '國界',edge,1.12,'none' if tw else '4 2'),
             'coast':('海岸線',ink,1.85,'none'),'rivers':('主要河段',riv,1.4,'none'),
             'tropic':('北回歸線 ≈ 23.5°N',accent,1.6,'10 5'),'equator':('赤道 0°',accent,1.6,'10 5')}
+    if outline:
+        layers['borders']=('鄉鎮市區界線' if outline=='town' else '國家與地區界線',ink,1.2 if outline=='town' else .95,'none')
+        if color:out.append(path(data['paths']['borders'],'none',0,sea))
     if color and 'coast' in q['layers']:out.append(path(data['paths']['land'],'none',0,sea))
     if topic in ('plates','flow','rivers'):
         layers['coast']=('海岸線',edge,1.1,'none')
@@ -99,7 +104,7 @@ def sheet(data,q):
                        path('M0 12V-12M-6 -4L0 -12L6 -4','white',5)+
                        path('M0 12V-12M-6 -4L0 -12L6 -4',riv,2.8)+'</g>')
     out.append('</g></svg>')
-    out.append(text(42,129,'北 ↑',14,700))
+    if outline!='world':out.append(text(42,129,'北 ↑',14,700))
     # Independent teaching annotations never replace authoritative point coordinates.
     for shape,x,y,x2,y2,val in q['notes']:
         require(all(math.isfinite(v) for v in [x,y,x2,y2]) and min(x,x2)>=32 and max(x,x2)<X-19 and min(y,y2)>110 and max(y,y2)<H-56,'標示超出地圖。')
@@ -142,7 +147,11 @@ def sheet(data,q):
         placed.append(location)
     if quiz:
         for (x,y),(u,v) in zip(points,placed):
-            if math.hypot(u-x,v-y)>13:out.extend([path(f'M{x},{y}L{u},{v}','white',3.6),path(f'M{x},{y}L{u},{v}',ink,1.5),dot(x,y,5.3,'white'),dot(x,y,3.8,ink)])
+            if outline:
+                out.extend([path(f'M{x},{y}L{u},{v}','white',2.5),path(f'M{x},{y}L{u},{v}',ink,1.25)])
+            elif math.hypot(u-x,v-y)>13:out.extend([path(f'M{x},{y}L{u},{v}','white',3.6),path(f'M{x},{y}L{u},{v}',ink,1.5),dot(x,y,5.3,'white'),dot(x,y,3.8,ink)])
+        if outline:
+            for x,y in points:out.extend([dot(x,y,2.6,'white'),dot(x,y,1.8,ink)])
         for (u,v),code in zip(placed,codes):
             out.extend([dot(u,v,15,'white'),dot(u,v,13.6,accent),text(u,v+5,code,13 if len(code)>1 else 16,700,'middle','white')])
             if inline:out.extend([rect(u+15,v-13,width-3,26,'white'),rect(u+18,v+10,width-10,1,ink)])
@@ -171,6 +180,7 @@ def sheet(data,q):
         out.extend([path(f'M{X},{y}h36',c,sw,dash=dash),text(X+45,y+5,caption,14)])
     out.append(text(X,H-64,data['hint'] if topic else '代號指縣市範圍，非政府位置。' if tw else '邊界依底圖，河段經簡化。',13))
     credit='內政部地政司 · 2025-10-31 村里界合併簡化 · 本島 · 政府資料開放授權條款第 1 版 · TWD97 TM2 121' if tw else 'Natural Earth 1:50m · v5.1.2 · 公眾領域 · 等距圓柱投影 · 教學示意，不供量距'
+    if outline:credit='示意輪廓供教學定位，黑點為區內代表位置，請勿用於量距或界址認定。'
     if topic:out.append(text(35,H-56,data['credit'],11))
     elif tw and 'rivers' in q['layers']:
         out.append(text(35,H-56,'經濟部水利署 RIVERLIN · 選錄 11 條河川同名河段，非完整河系 · 政府資料開放授權條款第 1 版',11))

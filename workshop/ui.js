@@ -38,10 +38,13 @@ function parse(search){
  const preferred=region==='tw'?['10002','10005','10008','10015','10013']:[]
  const available=[...new Set([...preferred,...Object.keys(m.points)])].filter(k=>inside(s.box,m.points[k]))
  const places=get('places',available.slice(0,s.draw==='fixed'?5:undefined).join(',')).split(',')
- s.pool=places.map(a=>available.find(k=>k===a||m.points[k][0]===a))
+ s.pool=places.map(a=>available.find(k=>k===a||m.points[k][0]===a||
+  (m.outline==='world'&&(a.toUpperCase()===k||a.replace('台','臺')===m.points[k][0]))||
+  (m.outline==='town'&&m.title.slice(0,3)+m.points[k][0]===a.replace('台','臺'))))
  valid(s.pool.every(Boolean)&&new Set(s.pool).size===s.pool.length,'找不到指定地點、地點重複或地點不在範圍內。')
  s.n=Number(get('n',s.draw==='fixed'?s.pool.length:Math.min(5,s.pool.length)))
  valid(Number.isInteger(s.n)&&s.n>0&&s.n<=s.pool.length&&(s.draw==='random'||s.n===s.pool.length),'題數須在候選地點數量內，抽題請使用 draw=random。')
+ if(m.outline)valid(s.n<=12,'輪廓圖每張最多 12 題。請減少題數或改用隨機抽題。')
  s.edits=args.has('edits')?JSON.parse(get('edits')):blankEdits()
  for(const f of ['A','B']){
    const e=s.edits[f]
@@ -68,6 +71,7 @@ function boxes(id,items,checked,onchange){
   const l=document.createElement('label'),b=document.createElement('input')
   b.type='checkbox';b.value=k;b.checked=checked.includes(k)
   b.disabled=id==='layers'&&k===meta.required
+  if(id==='places'&&meta.outline&&q.draw==='fixed'&&q.pool.length>=12&&!b.checked)b.disabled=true
   b.onchange=()=>onchange(b.checked?[...checked,k]:checked.filter(x=>x!==k))
   l.append(b,val);wrap.append(l)
  }
@@ -80,10 +84,10 @@ function sync(){
  for(const k of ['layout','style','labels','custom','paper'])$(k).value=q[k]
  $('custom').hidden=q.labels!=='custom'
  $('forms').hidden=!q.pair;$('random').hidden=!rnd
- $('n').replaceChildren(...q.pool.map((_,i)=>new Option(i+1,i+1)));$('n').value=q.n
+ $('n').replaceChildren(...q.pool.slice(0,meta.outline?12:20).map((_,i)=>new Option(i+1,i+1)));$('n').value=q.n
  for(const k of ['draw','form','mode'])for(const el of $$('[data-'+k+']'))el.setAttribute('aria-pressed',q[k]===el.dataset[k])
  $('selectTitle').textContent=(rnd?'候選地點':'增減練習地點')+'（'+q.pool.length+'）'
- boxes('layers',Object.fromEntries(meta.layers.map(k=>[k,k==='borders'&&(meta.base||q.region)==='tw'?'縣市界':layers[k]])),q.layers,v=>{q.layers=v;update()})
+ boxes('layers',Object.fromEntries(meta.layers.map(k=>[k,meta.outline?(meta.outline==='world'?'國家與地區界線':'鄉鎮市區界線'):k==='borders'&&(meta.base||q.region)==='tw'?'縣市界':layers[k]])),q.layers,v=>{q.layers=v;update()})
  boxes('places',Object.fromEntries(Object.entries(meta.points).filter(([,p])=>inside(q.box,p)).map(([k,p])=>[k,p[0]])),q.pool,changePool)
  $('resetBox').hidden=!q.crop
  document.body.classList.toggle('portrait',(meta.base||q.region)==='tw')
@@ -281,7 +285,11 @@ function actions(){
  $('zoom').onclick=()=>{const img=new Image();img.src=oldURL;popup('放大預覽 · 可左右捲動',true).append(img)}
  $('region').onchange=()=>location.search='?region='+$('region').value
  $('shuffle').onclick=()=>{q.seed=random();resetEdits();update()}
- $('all').onclick=()=>changePool(Object.keys(meta.points).filter(k=>inside(q.box,meta.points[k])))
+ $('all').onclick=()=>{
+  const ids=Object.keys(meta.points).filter(k=>inside(q.box,meta.points[k]))
+  if(meta.outline&&ids.length>12&&q.draw==='fixed')return say('輪廓圖每張最多 12 題。請切換至隨機抽題再全選。')
+  changePool(ids)
+ }
  $('none').onclick=()=>changePool([])
  for(const k of ['pair','title','legend'])$(k).onchange=()=>{q[k]=$(k).checked;if(!q.pair)q.form='A';update()}
  for(const k of ['n','layout','style','labels','custom','paper'])$(k).onchange=()=>{
@@ -308,7 +316,7 @@ function actions(){
  $('resetBox').onclick=()=>cropTo([0,0,meta.w,meta.h])
 }
 async function get(file){
- const r=await fetch('workshop/'+file+'?v=6',{cache:'no-cache'})
+ const r=await fetch('workshop/'+file+'?v=7',{cache:'no-cache'})
  if(!r.ok)throw Error('資料讀取失敗，請重新整理。')
  return r.text()
 }
@@ -319,10 +327,10 @@ async function python(){
 }
 async function start(){
  lock(true)
- const [legacy,nature]=await Promise.all([get('regions.json'),get('nature.json').catch(()=>'{}')])
+ const [legacy,nature,outlines]=await Promise.all([get('regions.json'),get('nature.json').catch(()=>'{}'),get('extra7.json').catch(()=>'{}')])
  regions={}
  $('region').replaceChildren()
- for(const [title,json] of [['地名定位',legacy],['自然地理',nature]]){
+ for(const [title,json] of [['地名定位',legacy],['自然地理',nature],['國家與鄉鎮輪廓',outlines]]){
   const group=document.createElement('optgroup');group.label=title
   const items=JSON.parse(json)
   Object.assign(regions,items)
@@ -333,6 +341,14 @@ async function start(){
  q=parse(location.search);meta=regions[q.region]
  window.showLessons?.('blank',[q.region])
  $('source').innerHTML=(meta.base||q.region)==='tw'?'本島 19 縣市，未含離島。代號為境內代表點。<a href="https://data.gov.tw/dataset/130549">內政部地政司</a> 2025-10-31 村里界合併簡化，政府資料開放授權條款第 1 版。北回歸線以 23.5°N 近似。<a href="https://data.gov.tw/dataset/25780">水利署</a>選錄 11 條河川同名河段，非完整河網。':'<a href="https://www.naturalearthdata.com/">Natural Earth</a> v5.1.2 公眾領域，1:50m，等距圓柱投影。僅含選定城市與主要河段，國界依資料集表達，僅供教學。'
+ if(meta.outline){
+  $('topicNote').textContent=meta.task+'。'+meta.hint+' 每張最多 12 題，密集區建議框選放大。'
+  $('source').textContent=meta.credit+' '+meta.hint
+  const a=document.createElement('a')
+  a.href=meta.outline==='town'?'https://data.gov.tw/dataset/130549':'https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-countries-2/'
+  a.textContent=' 原始資料來源'
+  $('source').append(a)
+ }
  if(meta.base){
   $('topicNote').textContent=meta.task+'。'+meta.hint
   $('source').textContent=meta.credit+'。'+meta.hint+(meta.base==='tw'?' 臺灣本島，內政部地政司村里界合併簡化。':' Natural Earth 世界底圖，等距圓柱投影。')

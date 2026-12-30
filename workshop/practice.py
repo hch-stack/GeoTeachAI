@@ -50,6 +50,9 @@ def draw_practice(cfg,g,item,code,maps,number,total,form,mode):
         answer=f'最暖 {months(temp)}（{max(temp)}°C）　最多雨 {months(rain)}（{max(rain)} mm）'
         overlap=any(t==max(temp) and r==max(rain) for t,r in zip(temp,rain))
         answer+='　有月份重合' if overlap else '　月份不重合'
+        if cfg['level']=='hard':
+            text(47,688,'再算年溫差（最高月均溫減最低月均溫）。')
+            answer+=f'　年溫差 {max(temp)-min(temp):.1f}°C'
         credit='NASA POWER 2001–2025 · CC BY 4.0 · 日均降水乘平年各月天數，圖上方標示雨量，下方標示氣溫。'
     elif g=='profile':
         seg=maps['sections'][code]
@@ -79,6 +82,10 @@ def draw_practice(cfg,g,item,code,maps,number,total,form,mode):
             for p in pts[::12]:path('M'+p+'h1',ink,5)
         text(47,664,'沿 A–B 線估繪剖面，標出最高處。黑點高程對應下方直線，單位為公尺，海面以下以 0 表示。')
         answer=f'最高格點約 {max(z):,} 公尺，經度約 {lon+(seg["end"]-lon)*z.index(max(z))/(len(z)-1):.2f}°E。'
+        if cfg['level']=='hard':
+            a,b,c=[max(0,z[i]) for i in (0,(len(z)-1)//2,len(z)-1)]
+            text(47,688,'比較 A 到中點及中點到 B 兩段的端點高差（取絕對值）。')
+            answer+=f'　西段 {abs(b-a)} 公尺，東段 {abs(c-b)} 公尺。'
         credit='NOAA ETOPO 2022 · 臺灣 60 角秒地表網格，等高線由高程內插。垂直比例放大，非實測峰高。'
     else:
         easy=cfg['level']=='easy'

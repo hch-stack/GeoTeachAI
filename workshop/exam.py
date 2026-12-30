@@ -88,6 +88,8 @@ def exam_page(cfg,banks,maps,number,form,mode,pages):
     }[g]
     layers=list(dict.fromkeys(['coast',topic]))
     if tw and 'tw_rivers' in cfg['counts']:layers.append('rivers')
+    if g=='tw' and 'tw_rivers' in cfg['counts']:
+        hint='河川以選錄河段為準，山峰指所屬山脈。'
     if g=='currents':layers.append('drift')
     if cfg['level']!='hard':layers.append('tropic' if tw else 'equator')
     if cfg['level']=='easy':layers.append('borders')
@@ -107,6 +109,12 @@ def exam_page(cfg,banks,maps,number,form,mode,pages):
     for file in {'tw':['tw_ranges','tw_rivers'],'water':['water'],'landforms':['landforms'],'plates':['plates'],'currents':['drift']}.get(g,[]):paths.update(maps[file])
     data=dict(raw,base=base,title=f'{number+1} / {len(pages)}　'+title,paths=paths,points=pts,layers=layers,
               required=topic,flow=flow,task=task,hint=hint,credit=credit,cues=cues,wind=g=='wind')
+    rivers=[(v[2],chr(65+j)) for j,(id,v) in enumerate(pts.items()) if id.startswith(('river.','tw_rivers.'))]
+    if len(rivers)>1 and cfg['level']=='hard' and mode!='blank':
+        # Projected north is up on both bases. Skip indistinguishable latitudes.
+        ordered=sorted(rivers)
+        if ordered[1][0]-ordered[0][0]>raw['h']*.025:
+            data['instruction']='最北河段：'+ordered[0][1] if mode=='key' else '另圈出最北河段代號'
     if g=='climate':data['instruction']='一月／七月雨量 mm/日'
     query=dict(region=base,box=[0,0,raw['w'],raw['h']],pool=list(pts),layers=layers,n=len(pts),
         draw='fixed',seed='0',form='A',pair=False,mode=mode,labels='abc',custom='',layout='side',
