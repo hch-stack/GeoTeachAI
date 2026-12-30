@@ -112,6 +112,9 @@ def main(offline=False):
     picked=None
     if not args.compare and choose.normalize(query) not in exact:
         picked=intent.resolve(query,finder)
+        if picked['action']=='browser':
+            print(json.dumps(picked,ensure_ascii=False))
+            return 0 if args.plan else 2
         if picked['action']!='resolved':
             print(json.dumps(picked,ensure_ascii=False))
             return 2

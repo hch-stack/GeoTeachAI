@@ -439,7 +439,7 @@ async function standard(data,py,token,preset=null){
 const officialName=r=>r.year+'年'+({world:'全球',county:'臺灣縣市',town:'臺灣鄉鎮市區'}[r.scope])+r.title
 let questionModule
 async function loadQuestion(py){
- if(!questionModule)questionModule=request('official/intent.py?v=10b',false).then(code=>py.runPython(code))
+ if(!questionModule)questionModule=request('official/intent.py?v=12a',false).then(code=>py.runPython(code))
  await questionModule
 }
 async function officialMap(){
@@ -542,6 +542,12 @@ async function start(){
    await loadQuestion(py)
    py.globals.set('teacher_request',JSON.stringify([args.get('探究'),JSON.parse(finder)]))
    const result=JSON.parse(py.runPython('json.dumps(resolve(*json.loads(teacher_request)),ensure_ascii=False)'))
+   if(result.action==='browser'){
+    const dest=new URL(result.map)
+    if(dest.origin!=='https://hch-stack.github.io'||dest.pathname!=='/GeoTeachAI/stats.html')throw Error()
+    location.replace('stats.html'+dest.search)
+    return
+   }
    if(result.action!=='resolved'){
     status(result.ask,true)
     $('title').textContent='製圖前需要確認'

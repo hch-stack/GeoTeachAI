@@ -52,3 +52,29 @@ class QuickMaps(unittest.TestCase):
                 self.assertIn(d['source'][0],html)
                 rows=[r for r in d['rows'] if r[0].startswith(county)]
             self.assertEqual(lines,['|'.join(map(str,r)) for r in rows],path)
+
+    def test_short_counties_and_direct_sources(self):
+        from official.intent import resolve
+        from urllib.parse import unquote
+        maps = read('api/stat-all.json')
+        raw = read('official/groups/twlocalpop.json')['2025']['download']
+        local = list(ROOT.glob('C08-*.html'))
+        self.assertEqual(len(local), 22)
+        for p in local:
+            county = p.stem[4:]
+            head = p.read_bytes()[:4096].decode('utf8','ignore')
+            self.assertIn('</pre>',head)
+            self.assertIn(raw,head)
+            for question,code in [('總人口','total-symbol'),('高齡人口數','age65-symbol'),('65歲以上人口比例','rate-shade')]:
+                r = resolve('2025年底'+county+question,{})
+                self.assertFalse(r['verified'])
+                self.assertEqual(r['action'],'browser')
+                self.assertEqual(unquote(r['data']),base+p.as_posix())
+                self.assertEqual(r['map'],maps['C08-2025-'+code+'-'+county]['url'])
+                self.assertIn(r['map'],head)
+        for q in ['2024年新竹市總人口','2025年1月宜蘭縣高齡人口數','2025年底嘉義高齡人口比例',
+                  '2025年底花蓮縣總人口和高齡人口','2025年底宜蘭縣總人口加河川','2025年底雲林縣各區總人口']:
+            self.assertEqual(resolve(q,{'series':[]})['action'],'clarify')
+        for k in ('C02','C29','C75','D117'):
+            table = read('api/tables/'+k+'.json')
+            self.assertIn('https://api.worldbank.org/v2/country/all/indicator/'+table['source'][0].split('/')[-1]+'?date='+table['rows'][0][2],(ROOT/(k+'.html')).read_text())

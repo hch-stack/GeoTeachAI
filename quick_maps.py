@@ -30,12 +30,33 @@ details{{margin:1em 0}}summary{{font-weight:bold;cursor:pointer}}</style>
 
 def page(slug, title, sources, maps, fields, rows, notes):
     body = '<p>原始來源 '+ ' · '.join(link(u) for u in sources)+'</p>'
-    body += '<p>'+RULE+'</p>'
+    local = slug.startswith('C08-')
+    wb = 'https://data.worldbank.org/indicator/'
+    if local or slug in ('C08','C49'):
+        original = read('official/groups/twlocalpop.json')['2025']
+        assert original['source'] in sources and {str(r[1]) for r in rows} == {'2025'}
+        body += '<p>'+link(original['download'],'內政部 2025 年 12 月村里原表 CSV')+'。依區域別合計人口數及 65 歲以上各年齡男女，高齡人口占比為高齡人數除以總人口再乘 100%。不足全區筆數請勿排名。</p>'
+    elif sources and sources[0].startswith(wb) and fields == ['經濟體','代碼','年份','數值']:
+        year, = {str(r[2]) for r in rows}
+        indicator = sources[0].removeprefix(wb)
+        url = f'https://api.worldbank.org/v2/country/all/indicator/{indicator}?date={year}&format=json&per_page=400'
+        body += '<p>'+link(url,'世界銀行 '+year+' 年原始資料 JSON')+'。依三碼及年份核對，排除區域彙總。缺值不可當零或替換年份。只使用下列有資料的範圍。</p>'
+    if not local:
+        body += '<p>'+RULE+'</p>'
+    else:
+        body += '<p>未核對原表請註明本站整理值。比例用分層設色，人數用分級符號。點子圖見表後。</p>'
+    later = ''
     for label,url in maps:
-        body += f'<p><b>{e(label)}</b><br>\n{link(url)}\n</p>'
+        item = f'<p><b>{e(label)}</b><br>\n{link(url)}\n</p>'
+        if local and '-dot-' in url:
+            later += item
+        else:
+            body += item
     if rows:
         body += '<h2>本站整理值 · '+str(len(rows))+' 筆</h2>'
         body += '<pre>'+e('\n'.join('|'.join(map(str,row)) for row in [fields,*rows]))+'</pre>'
+    if local:
+        body += later + '<p>'+RULE+'</p>'
     body += '<h2>資料說明與使用限制</h2>'+''.join('<p>'+e(s)+'</p>' for s in notes if s)
     write(slug,title,body)
     return START+slug+'.html'

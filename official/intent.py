@@ -33,9 +33,40 @@ def norm(s):
 def ask(message):
     return dict(action='clarify',ask=message)
 
+def local_population(text):
+    """Only route a single supported county and a single unambiguous indicator."""
+    from urllib.parse import quote
+    counties = ('基隆市 臺北市 新北市 桃園市 新竹市 新竹縣 苗栗縣 臺中市 彰化縣 南投縣 '
+                '雲林縣 嘉義市 嘉義縣 臺南市 高雄市 屏東縣 宜蘭縣 花蓮縣 臺東縣 澎湖縣 金門縣 連江縣')
+    match = re.fullmatch(
+        r'(?:請)?(?:幫我)?(?:畫出|畫|繪製)?(?:2025年(?:底|12月(?:底)?)?)?'
+        r'('+'|'.join(counties.split())+r')(?:2025年(?:底|12月(?:底)?)?)?'
+        r'(?:各鄉鎮市區|各鄉鎮市|各鄉鎮|各區)?(?:的)?(?:戶籍)?'
+        r'(總人口數?|(?:高齡|老年|65歲以上)人口(?:數|人數|占比|佔比|比例))'
+        r'(?:分布|分佈)?(?:地圖|圖)?[。？?]?',text)
+    if not match or text.count('2025') != 1:
+        return None
+    county, metric = match.groups()
+    if ('各區' in text and county.endswith('縣')) or ('各鄉鎮' in text and county.endswith('市')):
+        return None
+    if metric.startswith('總'):
+        code = 'total-symbol'
+    elif metric.endswith('數'):
+        code = 'age65-symbol'
+    else:
+        code = 'rate-shade'
+    root = 'https://hch-stack.github.io/GeoTeachAI/'
+    return dict(action='browser',verified=False,county=county,
+                map=root+'stats.html?map=C08-2025-'+code+'-'+quote(county),
+                data=root+'maps/C08-'+quote(county)+'.html',
+                note='2025 年底縣市內各鄉鎮市區。請開啟製圖網址，未核對原表前僅能稱本站整理值。')
+
+
 def resolve(question,finder):
     if len(question)>350:return ask('請縮短需求，指定一個範圍和一至兩項指標。')
     s=norm(question)
+    local=local_population(s)
+    if local:return local
     if re.search('近幾年|最近|去年|前年|最新|今年|歷年|每年|逐年|趨勢|每一年',s):
         return ask('請指定一個西元年份，或要比較的兩個年份。差額圖只比較兩個時間點。')
     years=re.findall(r'(?<!\d)(?:19|20)\d\d(?!\d)',s)
