@@ -25,7 +25,7 @@ def international(c,packet,plot,geo):
     for k,n,path in shapes:
         v=vals.get(k)
         fill='#dadfe0' if v is None else colors[bisect_right(cuts,v)]
-        label=html.escape(k+' '+n+' '+('未配對' if v is None else str(v)))
+        label=html.escape(k+' '+WORLD_TW.get(k,n)+' '+('未配對' if v is None else str(v)))
         s.append(f'<path d="{path}" stroke="#537674" stroke-width=".45" fill="{fill}" fill-rule="evenodd"><title>{label}</title></path>')
     def pretty(v):return f'{v:.5g}'
     for i in range(len(cuts)+1):

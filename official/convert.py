@@ -22,8 +22,40 @@ SAMPLES = {
     'income': ('https://www.fia.gov.tw/WEB/fia/ias/ias112/112_8-1.csv', '綜所稅申報每戶平均總所得','2023','千元／納稅單位','強度','財政部財政資訊中心','https://data.gov.tw/dataset/17963'),
     'world': ('https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2022&format=json&per_page=400', '可耕地占土地面積','2022','%','百分比','世界銀行 WDI／FAO','https://data.worldbank.org/indicator/AG.LND.ARBL.ZS'),
 }
+
+# Original short names remain stable. New entries identify the year explicitly.
+for _year in ('2022','2023','2024'):
+    _url,_title,_,*_fields=SAMPLES['taiwan']
+    _roc=str(int(_year)-1911)
+    SAMPLES['taiwan'+_year]=(_url.replace('11400',_roc+'00'),_title,_year,*_fields)
+for _year in ('2021','2022'):
+    _url,_title,_,*_fields=SAMPLES['income']
+    _roc=str(int(_year)-1911)
+    SAMPLES['income'+_year]=(_url.replace('112',_roc),_title,_year,*_fields)
+for _year in ('2020','2021','2022'):
+    _url,_title,_,*_fields=SAMPLES['world']
+    _url=_url.replace('date=2022','date='+_year)
+    if _year!='2022':
+        SAMPLES['world'+_year]=(_url,_title,_year,*_fields)
+    SAMPLES['forest'+_year]=(_url.replace('AG.LND.ARBL.ZS','AG.LND.FRST.ZS'),
+        '森林占土地面積',_year,'%','百分比','世界銀行 WDI／FAO','https://data.worldbank.org/indicator/AG.LND.FRST.ZS')
+
 # SHA-256 of selected, sorted raw indicator values; ignore release timestamp changes.
-EXPECTED = {'taiwan': 'fc0337f32a3bcffbe17f0d0341f3e314614512914b00289c330704cdb0a6a4c3', 'income': '3242e8079216c41e442b8fdb1786e88ac5831fe3c38493772caf1664f7fdf602', 'world': 'c3d6ce75082c2e059326cc279b844a7354d1945c953791cb518cd038a54d57eb'}
+EXPECTED = {
+    "taiwan": "fc0337f32a3bcffbe17f0d0341f3e314614512914b00289c330704cdb0a6a4c3",
+    "income": "3242e8079216c41e442b8fdb1786e88ac5831fe3c38493772caf1664f7fdf602",
+    "world": "c3d6ce75082c2e059326cc279b844a7354d1945c953791cb518cd038a54d57eb",
+    "taiwan2022": "8aeaa99979fbd1164acfb1abd781ce32342bd0090fa35e9e5647e2ec58e6a1c5",
+    "taiwan2023": "bb02efaa86504d1cc2e3cf9ed37e2893ea8b4854c91ce1f594cfde524081f122",
+    "taiwan2024": "475a2e8e930e130e2448c455cc5de6cd5bd7c0870c8c0f58d962a6485e51a5d7",
+    "income2021": "54157ca3e2b8e59250710141d1c6e71550131338b143ad6201075fd32fff6b32",
+    "income2022": "1c7a31d804f839aa8e55fbb93e991fd5bafcb12f198127ebaa6a9996c14a566b",
+    "world2020": "e2d8bc73ee581207bd8653144cce64ae57f66a1c61b69dce003c9ed57d067025",
+    "forest2020": "c74fce434fe2b62511e27f7e91c8a949054070f33b33c44b0dce44579ab6e8e9",
+    "world2021": "7264660c6f7bad3fa2a68a853f17e972baf5a3fc65a244502db43cd9b6d310aa",
+    "forest2021": "fecb9f333e7d6f6eb0567eafe8b0c9b8dee186744e05cefd7e6cd2e10c98b5da",
+    "forest2022": "eac404729660b5fcbaa58d016748111abdc0c5e4a844a648243a97c0db604d8d"
+}
 
 def read_bytes(file):
     data = file.read(MAX+1)
@@ -86,20 +118,24 @@ def generic(raw,area,value,period,meta,scope):
 
 def official(name,raw):
     _,*meta=SAMPLES[name]
-    if name=='world':
+    world=name.startswith(('world','forest'))
+    if world:
+        indicator=meta[-1].rsplit('/',1)[-1]
         header,table=json.loads(raw.decode('utf-8-sig'),parse_float=Decimal)
         if header['sourceid']!='2' or header['pages']!=1 or header['page']!=1 or header['total']!=len(table):
             raise ValueError('世界銀行資料庫或分頁不符。')
         pairs=[]
         for r in table:
-            if r['indicator']['id']!='AG.LND.ARBL.ZS' or r['date']!='2022':raise ValueError('指標或年份不符。')
+            if r['indicator']['id']!=indicator or r['date']!=meta[1]:raise ValueError('指標或年份不符。')
             if r['countryiso3code'] in WORLD and r['value'] is not None:
                 pairs.append((r['countryiso3code'],r['value']))
     else:
         header,table=parse_csv(raw)
-        if name=='taiwan':
+        if name.startswith('taiwan'):
             if header!=['刑案發生及破獲率','刑案發生率_件_10萬人口']:raise ValueError('刑案欄位變更。')
-            pairs=[(label[6:],value) for label,value in table if label.startswith('114年/ ') and label[6:] not in ('署所屬機關','機關別總計')]
+            prefix=str(int(meta[1])-1911)+'年/ '
+            pairs=[(label[len(prefix):],value) for label,value in table
+                   if label.startswith(prefix) and label[len(prefix):] not in ('署所屬機關','機關別總計')]
         else:
             if header[:4]!=['縣市別','納稅單位(戶)','總所得','平均數'] or table[-1][0]!='合計':
                 raise ValueError('綜所稅欄位變更。')
@@ -109,7 +145,7 @@ def official(name,raw):
                 if int(count)<=0 or abs(Decimal(total)/int(count)-Decimal(mean))>Decimal('.5'):
                     raise ValueError('單位平均所得與合計數不符。')
                 pairs.append((place,mean))
-    result=canonical(pairs,meta,'world' if name=='world' else 'county')
+    result=canonical(pairs,meta,'world' if world else 'county')
     digest=hashlib.sha256(json.dumps([r[:2] for r in result],ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
     if digest!=EXPECTED[name]:raise ValueError('與核定快照不同，請先查明官方修訂、缺列或口徑變化，停止輸出。')
     return result

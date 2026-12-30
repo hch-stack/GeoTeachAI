@@ -22,21 +22,45 @@ class TestOfficial(unittest.TestCase):
             self.assertEqual(hashlib.sha256(contents).hexdigest(),info['csv_sha256'])
             header,rows=conv.parse_csv(contents)
             self.assertEqual(header,conv.HEAD)
-            self.assertEqual(len(rows),206 if key=='world' else 22)
+            self.assertEqual(len(rows),{'world':206,'forest':212,'income':22,'taiwan':22}[info['series']])
             self.assertEqual(len(rows),info['rows'])
             self.assertEqual(len(rows),len(set(r[0] for r in rows)))
             self.assertEqual({tuple(r[2:]) for r in rows},{conv.SAMPLES[key][1:]})
             self.assertEqual(info['download'],conv.SAMPLES[key][0])
             self.assertEqual(info['values_sha256'],conv.EXPECTED[key])
-            if key=='world':
-                reference={code:Decimal(value) for name,code,year,value in read('api/C75') if year=='2022'}
-            else:
-                reference={name:Decimal(value) for name,year,value in read('studio-tw/'+('TWIG2023' if key=='income' else 'TWCR2025'))}
-            self.assertEqual(reference,{r[0]:Decimal(r[1]) for r in rows})
-            scope='world' if key=='world' else 'county'
+            scope=info['scope']
+            local_values={r[0]:Decimal(r[1]) for r in rows}
+            if scope=='county':
+                source_card=('TWIG' if key.startswith('income') else 'TWCR')+info['year']
+                reference={name:Decimal(value) for name,year,value in read('studio-tw/'+source_card)}
+                self.assertEqual(reference,local_values)
+            elif key=='world':
+                self.assertEqual({code:Decimal(value) for _,code,_,value in read('api/C75')},local_values)
+            elif info['series']=='forest':
+                reference={code:Decimal(value) for _,code,year,value,*rest in read('api/RG15') if year==info['year']}
+                self.assertEqual(len(reference),3)
+                for code,val in reference.items():self.assertEqual(val,local_values[code])
+            digest=hashlib.sha256(json.dumps([r[:2] for r in rows],ensure_ascii=False,separators=(',',':')).encode()).hexdigest()
+            self.assertEqual(digest,conv.EXPECTED[key])
             self.assertEqual(conv.generic(contents,'地區','數值','年份',conv.SAMPLES[key][1:],scope),rows)
             if os.environ.get('RECHECK_GEO_OFFICIAL')=='1':
                 self.assertEqual(conv.official(key,conv.download(key)),rows)
+
+    def test_comparison_coverage(self):
+        sources=read('official/sources')
+        self.assertEqual(len(sources),13)
+        self.assertEqual(sum(r['rows'] for r in sources.values()),1408)
+        places={k:{x[0] for x in conv.parse_csv(Path('official/'+k+'.csv').read_bytes())[1]} for k in sources}
+        for k,item in sources.items():
+            self.assertEqual(set(item['same_indicator']),{a for a,b in sources.items() if a!=k and b['series']==item['series']})
+            self.assertEqual(set(item['same_year']),{a for a,b in sources.items() if a!=k and b['year']==item['year'] and b['scope']==item['scope']})
+            for other in item['same_indicator']:
+                self.assertEqual(places[k],places[other])
+                for label in ('title','unit','kind','agency','source'):self.assertEqual(item[label],sources[other][label])
+            for other in item['same_year']:
+                self.assertEqual(len(places[k]&places[other]),205 if item['scope']=='world' else 22)
+        for k in ('world2020','forest2021'):
+            with self.assertRaises(ValueError):conv.official(k,b'[{"sourceid":"2","pages":1,"page":1,"total":1},[{"indicator":{"id":"AG.LND.ARBL.ZS"},"date":"2022"}]]')
 
     def test_no_unsafe_or_unverified_values(self):
         header='縣市,年,數據\n'

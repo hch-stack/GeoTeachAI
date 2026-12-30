@@ -47,3 +47,19 @@ export function share(data,census){
   return [k,String(+((+v)*100/totals.get(k)).toFixed(6))]
  })
 }
+
+// Only a matching series may be subtracted. Compare unlike measures side by side.
+export function combine(a,b){
+ const delta=a.title===b.title
+ requireValid(delta?a.year>b.year&&a.unit===b.unit&&a.kind===b.kind&&a.agency===b.agency&&a.url===b.url:a.year===b.year,'年份或統計定義不符。')
+ const pairs=[],values=[]
+ for(const [key,v] of a.values){
+  if(!b.values.has(key))continue
+  const other=b.values.get(key)
+  pairs.push([key,v,other])
+  values.push([key,delta?String(+(Number(v)-Number(other)).toFixed(10)):v])
+ }
+ requireValid(pairs.length>=2,'缺少可配對的共同地區。')
+ const excluded=[...a.values.keys(),...b.values.keys()].filter(k=>a.values.has(k)!==b.values.has(k))
+ return {delta,pairs,values,excluded}
+}

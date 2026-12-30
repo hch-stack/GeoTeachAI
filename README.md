@@ -16,7 +16,7 @@
 
 在「快速找圖」輸入一句話，按「依這句話製圖」。例如[畫 2025 年臺灣縣市刑案發生率加河流](https://hch-stack.github.io/GeoTeachAI/studio.html?需求=畫2025年臺灣縣市刑案發生率加河流)。工坊會比對已收錄的指標、地區、年份和圖層。無法唯一配對時，請改從清單選擇。
 
-想找其他指標，請把[官方資料轉 CSV 指引](https://hch-stack.github.io/GeoTeachAI/official/index.html)交給 AI。下載後用工坊開啟，只有與三份存檔逐筆吻合時才會標示相符。另可在刑案發生率及平均總所得範例中選擇與前一年相減。
+想找其他指標，請把[官方資料轉 CSV 指引](https://hch-stack.github.io/GeoTeachAI/official/index.html)交給 AI。清單內 13 份官方節錄可直接製圖，或下載 CSV 自行疊圖。相同指標可跨年相減，不同指標可並列同年共同地區。查核範圍及限制列在每份資料旁。
 
 [試畫臺中市各區高齡人口與臺鐵車站](https://hch-stack.github.io/GeoTeachAI/studio.html?製圖=2025年臺中市高齡人口比例&圖層=臺鐵車站) · [中文製圖目錄](https://hch-stack.github.io/GeoTeachAI/studio/zh.html) · [用自己的 Excel、CSV 疊圖](https://hch-stack.github.io/GeoTeachAI/?custom=1#map)
 

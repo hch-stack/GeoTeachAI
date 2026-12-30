@@ -10,6 +10,7 @@ def put(p,s):
 def build(site,packets):
     root=Path('direct')
     maps={}
+    world_names=json.loads(Path("geo/world-tw.json").read_bytes())
     catalog={}
     for key,p in packets.items():
         catalog[key]={'count':p['count'],'access':p['access'],'rows':site+'api/'+key+'.json' if p['rows'] else None,'source':p['source'] if not p['rows'] else None,'fields':p['fields'],'info':site+'lite/'+key+'.txt','geometry':list(p['boundaries'])}
@@ -25,6 +26,7 @@ def build(site,packets):
             records=items.items() if geo=='districts' else ((r[0],r) for r in items)
             for code,r in records:
                 name=code if geo=='districts' else r[1]
+                if geo=="world":name=world_names[code]  # Localize the index, not the lossless geometry fragments.
                 data=encode(r)
                 stem=code if geo!='districts' else next(x[0] for x in json.loads(Path('geo/town.json').read_bytes()) if x[1]==name)
                 assert stem.replace('_','').isalnum() and code not in index

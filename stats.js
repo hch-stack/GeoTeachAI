@@ -1,4 +1,4 @@
-import {namesFor,chineseRequest,blankRequest} from './map-request.js?v=13'
+import {namesFor,chineseRequest,blankRequest} from './map-request.js?v=14'
 let localAreas,zh,lookupZH,bySlug
 const el=id=>document.getElementById(id)
 const hints={
@@ -24,7 +24,7 @@ async function python(){
  const script=document.createElement('script')
  script.src=base+'pyodide.js'
  if(!window.loadPyodide)await new Promise((ok,no)=>{script.onload=ok;script.onerror=no;document.head.append(script)})
- const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py',true),load('stat_plot.py?v=13',true)])
+ const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py?v=14',true),load('stat_plot.py?v=13',true)])
  py.runPython(code+'\n'+extra)
  return py
 }
@@ -222,6 +222,15 @@ try{
   if(blank)location.replace(blank)
  }
  const {args,key,layers,valid,focus}=parseMap(location)
+ if(!valid&&args.size===1&&args.has('製圖')&&!location.hash){
+  const label=args.get('製圖').trim().replaceAll('台','臺').replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'')
+  if(/^\d{4}年(?:全球|臺灣縣市)/.test(label)){
+   try{
+    const {series}=await load('official/route.json')
+    if(Object.hasOwn(series,label))location.replace('./?官方='+encodeURIComponent(label)+'#map')
+   }catch{ /* Keep the ordinary search available offline. */ }
+  }
+ }
  if(!valid&&args.has('製圖')&&args.has('圖層')&&args.size===2&&!location.hash){
   const areas={'世界':'world','全球':'world','東亞':'east','東南亞':'sea','南亞':'south','臺灣本島':'tw','非洲':'africa','歐洲':'europe','南美洲':'sa','北美洲':'na','澳洲與紐西蘭':'oceania'}
   const kinds={'國界':'borders','縣市界':'borders','海岸線':'coast','海岸':'coast','赤道':'equator','河川':'rivers','河流':'rivers','經緯線':'grid','北回歸線':'tropic'}

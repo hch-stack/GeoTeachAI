@@ -14,7 +14,7 @@ const read=p=>JSON.parse(fs.readFileSync(p+'.json'))
 const files=""" + json.dumps({p.stem:list(csv.reader(p.read_text(encoding='utf-8-sig').splitlines())) for p in Path('official').glob('*.csv')},ensure_ascii=False)+"""
 for(const [name,rows] of Object.entries(files)){
  const data=inspect(rows)
- assert.equal(data.values.size,name==='world'?206:22)
+ assert.equal(data.values.size,name.startsWith('world')?206:name.startsWith('forest')?212:22)
  match(data,inspect([rows[0],...rows.slice(1).reverse()]))
  const change=structuredClone(rows)
  change[1][1]='0.0001'
@@ -24,7 +24,21 @@ for(const [name,rows] of Object.entries(files)){
   bad[1][col]=value
   assert.throws(()=>inspect(bad))
  }
- if(name==='world')continue
+ for(const [other,raw] of Object.entries(files)){
+  const b=inspect(raw)
+  if(data.title===b.title&&data.year>b.year){
+   const diff=combine(data,b)
+   assert.ok(diff.delta)
+   assert.equal(diff.values.length,data.values.size)
+   for(const [k,n] of diff.values)assert.ok(Math.abs(+n-(+data.values.get(k)-Number(b.values.get(k))))<1e-9)
+  }else if(data.year===b.year&&data.title!==b.title&&(data.unit==='%')===(b.unit==='%')){
+   const joined=combine(data,b)
+   assert.ok(!joined.delta)
+   assert.equal(joined.values.length,data.unit==='%'?205:22)
+   assert.equal(joined.excluded.length,data.unit==='%'?8:0)
+  }
+ }
+ if(!['taiwan','income'].includes(name))continue
  const base=read('studio-tw/'+(name==='income'?'TWIG2022':'TWCR2024'))
  const out=new Map(difference(data,base))
  for(const [k,y,v] of base)assert.equal(+out.get(k),+((+data.values.get(k))-(+v)).toFixed(2))

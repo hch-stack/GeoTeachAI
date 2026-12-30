@@ -19,7 +19,15 @@
     "limit": "年度值，按機關別列示。不等於居民受害機率，不能以此直接評斷治安。勿加總月份或把機關總計當縣市。",
     "raw_sha256": "36d16ef55f5acb231b0508a0e254637905504dfb6bcf54037e03a84b6150db1d",
     "values_sha256": "fc0337f32a3bcffbe17f0d0341f3e314614512914b00289c330704cdb0a6a4c3",
-    "csv_sha256": "e8731187afdc64d3b2fae8cd31ef6fb4d334ef36c341e4ab471a50b34675b063"
+    "csv_sha256": "e8731187afdc64d3b2fae8cd31ef6fb4d334ef36c341e4ab471a50b34675b063",
+    "scope": "county",
+    "series": "taiwan",
+    "same_indicator": [
+      "taiwan2022",
+      "taiwan2023",
+      "taiwan2024"
+    ],
+    "same_year": []
   },
   "income": {
     "csv": "https://hch-stack.github.io/GeoTeachAI/official/income.csv",
@@ -41,7 +49,16 @@
     "limit": "按納稅單位計算。未含政府移轉、免稅或分離課稅所得等，不是個人薪資或家庭可支配所得。",
     "raw_sha256": "07b2ba331bf49cb691c1265c8a75873e943151b2764578c3a00397667622bff2",
     "values_sha256": "3242e8079216c41e442b8fdb1786e88ac5831fe3c38493772caf1664f7fdf602",
-    "csv_sha256": "8f072abcae42f0c1e6847d961eb02cf774072f911f94215abe2f3712b3090fb5"
+    "csv_sha256": "8f072abcae42f0c1e6847d961eb02cf774072f911f94215abe2f3712b3090fb5",
+    "scope": "county",
+    "series": "income",
+    "same_indicator": [
+      "income2021",
+      "income2022"
+    ],
+    "same_year": [
+      "taiwan2023"
+    ]
   },
   "world": {
     "csv": "https://hch-stack.github.io/GeoTeachAI/official/world.csv",
@@ -63,6 +80,324 @@
     "limit": "各經濟體按可耕地占土地面積計算，排除永久作物用地。非作物產量，並非主權國家清單。只列出有數值且可配對本站底圖者。",
     "raw_sha256": "bb02ccf2c0989db73751aae230f673ab777095178bd8dabc5349f13b254401cc",
     "values_sha256": "c3d6ce75082c2e059326cc279b844a7354d1945c953791cb518cd038a54d57eb",
-    "csv_sha256": "ded138545390353cbcfe6e31d0d5815a0ffcadba9107f2bbeacd8c6691926d76"
+    "csv_sha256": "ded138545390353cbcfe6e31d0d5815a0ffcadba9107f2bbeacd8c6691926d76",
+    "scope": "world",
+    "series": "world",
+    "same_indicator": [
+      "world2020",
+      "world2021"
+    ],
+    "same_year": [
+      "forest2022"
+    ]
+  },
+  "taiwan2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/taiwan2022.csv",
+    "rows": 22,
+    "title": "刑案發生率（按機關別）",
+    "year": "2022",
+    "unit": "件／十萬人口",
+    "kind": "強度",
+    "agency": "內政部統計處",
+    "source": "https://data.gov.tw/dataset/103351",
+    "download": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11100&ymt=11100",
+    "fields": [
+      "刑案發生及破獲率",
+      "刑案發生率_件_10萬人口"
+    ],
+    "credit": "內政部統計處，刑案發生率─按機關別分，資料集 103351 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "年度值，按機關別列示。不等於居民受害機率，不能以此直接評斷治安。勿加總月份或把機關總計當縣市。",
+    "raw_sha256": "2509c9a99ffba1d3c21025a45582b7b53adbe9b1917aa9e8a21be48d8db6f517",
+    "values_sha256": "8aeaa99979fbd1164acfb1abd781ce32342bd0090fa35e9e5647e2ec58e6a1c5",
+    "csv_sha256": "c7daae1f8a12162e381af68211bd2c07301dd6dedae9cd7be30c41a8d3a7b76e",
+    "scope": "county",
+    "series": "taiwan",
+    "same_indicator": [
+      "taiwan",
+      "taiwan2023",
+      "taiwan2024"
+    ],
+    "same_year": [
+      "income2022"
+    ]
+  },
+  "taiwan2023": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/taiwan2023.csv",
+    "rows": 22,
+    "title": "刑案發生率（按機關別）",
+    "year": "2023",
+    "unit": "件／十萬人口",
+    "kind": "強度",
+    "agency": "內政部統計處",
+    "source": "https://data.gov.tw/dataset/103351",
+    "download": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11200&ymt=11200",
+    "fields": [
+      "刑案發生及破獲率",
+      "刑案發生率_件_10萬人口"
+    ],
+    "credit": "內政部統計處，刑案發生率─按機關別分，資料集 103351 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "年度值，按機關別列示。不等於居民受害機率，不能以此直接評斷治安。勿加總月份或把機關總計當縣市。",
+    "raw_sha256": "364fd664c6d0ebef937757cc1ee92029ca0f2be3a75419be7619ec148396157c",
+    "values_sha256": "bb02efaa86504d1cc2e3cf9ed37e2893ea8b4854c91ce1f594cfde524081f122",
+    "csv_sha256": "935b550617f3032d1b129ac198896ddbddc1915f0882a740eebb2e9816838335",
+    "scope": "county",
+    "series": "taiwan",
+    "same_indicator": [
+      "taiwan",
+      "taiwan2022",
+      "taiwan2024"
+    ],
+    "same_year": [
+      "income"
+    ]
+  },
+  "taiwan2024": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/taiwan2024.csv",
+    "rows": 22,
+    "title": "刑案發生率（按機關別）",
+    "year": "2024",
+    "unit": "件／十萬人口",
+    "kind": "強度",
+    "agency": "內政部統計處",
+    "source": "https://data.gov.tw/dataset/103351",
+    "download": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11300&ymt=11300",
+    "fields": [
+      "刑案發生及破獲率",
+      "刑案發生率_件_10萬人口"
+    ],
+    "credit": "內政部統計處，刑案發生率─按機關別分，資料集 103351 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "年度值，按機關別列示。不等於居民受害機率，不能以此直接評斷治安。勿加總月份或把機關總計當縣市。",
+    "raw_sha256": "6b9c6deba2d2909b2c266a31ebfa598a3b3650047af400eb1b4cb44d4aae9b84",
+    "values_sha256": "475a2e8e930e130e2448c455cc5de6cd5bd7c0870c8c0f58d962a6485e51a5d7",
+    "csv_sha256": "07b1fcab83992acc62782e6036312db6dffad2647cbf9ed570d00db8710d7067",
+    "scope": "county",
+    "series": "taiwan",
+    "same_indicator": [
+      "taiwan",
+      "taiwan2022",
+      "taiwan2023"
+    ],
+    "same_year": []
+  },
+  "income2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/income2021.csv",
+    "rows": 22,
+    "title": "綜所稅申報每戶平均總所得",
+    "year": "2021",
+    "unit": "千元／納稅單位",
+    "kind": "強度",
+    "agency": "財政部財政資訊中心",
+    "source": "https://data.gov.tw/dataset/17963",
+    "download": "https://www.fia.gov.tw/WEB/fia/ias/ias110/110_8-1.csv",
+    "fields": [
+      "縣市別",
+      "平均數"
+    ],
+    "credit": "財政部財政資訊中心，110 年度綜稅總所得各縣市申報統計分析表，資料集 17963 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "按納稅單位計算。未含政府移轉、免稅或分離課稅所得等，不是個人薪資或家庭可支配所得。",
+    "raw_sha256": "44fdde794c4000fbfe7890ac2d7bed280f2a067bc972d2767197bbc9d4483070",
+    "values_sha256": "54157ca3e2b8e59250710141d1c6e71550131338b143ad6201075fd32fff6b32",
+    "csv_sha256": "8a44c982276be7243482637364d418fd22f8dd012c6f7e574c02eceaf42e9b15",
+    "scope": "county",
+    "series": "income",
+    "same_indicator": [
+      "income",
+      "income2022"
+    ],
+    "same_year": []
+  },
+  "income2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/income2022.csv",
+    "rows": 22,
+    "title": "綜所稅申報每戶平均總所得",
+    "year": "2022",
+    "unit": "千元／納稅單位",
+    "kind": "強度",
+    "agency": "財政部財政資訊中心",
+    "source": "https://data.gov.tw/dataset/17963",
+    "download": "https://www.fia.gov.tw/WEB/fia/ias/ias111/111_8-1.csv",
+    "fields": [
+      "縣市別",
+      "平均數"
+    ],
+    "credit": "財政部財政資訊中心，111 年度綜稅總所得各縣市申報統計分析表，資料集 17963 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "按納稅單位計算。未含政府移轉、免稅或分離課稅所得等，不是個人薪資或家庭可支配所得。",
+    "raw_sha256": "4addb56a32b9457157286b90197a4678ffdfc6f04180f81da39bce4cb7f131ad",
+    "values_sha256": "1c7a31d804f839aa8e55fbb93e991fd5bafcb12f198127ebaa6a9996c14a566b",
+    "csv_sha256": "5573ed218cf3032c9a224e02f5b9e213cc9223ae82d1f0e8689d734947ee09a7",
+    "scope": "county",
+    "series": "income",
+    "same_indicator": [
+      "income",
+      "income2021"
+    ],
+    "same_year": [
+      "taiwan2022"
+    ]
+  },
+  "world2020": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/world2020.csv",
+    "rows": 206,
+    "title": "可耕地占土地面積",
+    "year": "2020",
+    "unit": "%",
+    "kind": "百分比",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2020&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.ARBL.ZS, Arable land (% of land area), FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO). GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "limit": "各經濟體按可耕地占土地面積計算，排除永久作物用地。非作物產量，並非主權國家清單。只列出有數值且可配對本站底圖者。",
+    "raw_sha256": "f144b8fa4cdaa88bd6ea9d14231f9c7c13e0db8559fd4413d119e57068725f95",
+    "values_sha256": "e2d8bc73ee581207bd8653144cce64ae57f66a1c61b69dce003c9ed57d067025",
+    "csv_sha256": "d2e9e430668c41fd44a2fb185bb249e406c11dee9696eebff8689391b8bf2b00",
+    "scope": "world",
+    "series": "world",
+    "same_indicator": [
+      "world",
+      "world2021"
+    ],
+    "same_year": [
+      "forest2020"
+    ]
+  },
+  "forest2020": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/forest2020.csv",
+    "rows": 212,
+    "title": "森林占土地面積",
+    "year": "2020",
+    "unit": "%",
+    "kind": "百分比",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?date=2020&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.FRST.ZS, Forest area (% of land area), FAOSTAT, Food and Agriculture Organization of the United Nations (FAO). GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "limit": "森林占土地面積比例，不等同衛星判讀的樹冠覆蓋率。不含果園、農林複合經營的樹木、都市公園及花園。",
+    "raw_sha256": "1485506b9608b8af0a047e53873fa5bf15148474fad96a21784c7a71a8272b22",
+    "values_sha256": "c74fce434fe2b62511e27f7e91c8a949054070f33b33c44b0dce44579ab6e8e9",
+    "csv_sha256": "54679f1df13f5c8d4e7b8850e05e6b37264ae4432ef97b192268b81fcc8069b7",
+    "scope": "world",
+    "series": "forest",
+    "same_indicator": [
+      "forest2021",
+      "forest2022"
+    ],
+    "same_year": [
+      "world2020"
+    ]
+  },
+  "world2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/world2021.csv",
+    "rows": 206,
+    "title": "可耕地占土地面積",
+    "year": "2021",
+    "unit": "%",
+    "kind": "百分比",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2021&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.ARBL.ZS, Arable land (% of land area), FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO). GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "limit": "各經濟體按可耕地占土地面積計算，排除永久作物用地。非作物產量，並非主權國家清單。只列出有數值且可配對本站底圖者。",
+    "raw_sha256": "c0312775e39c1fce30ba04715a9d56b14b10668fd22a12be5ee478381bc02d46",
+    "values_sha256": "7264660c6f7bad3fa2a68a853f17e972baf5a3fc65a244502db43cd9b6d310aa",
+    "csv_sha256": "b5abd51fab3b488962b0fd8e345e671d3f5e3e9b902e4126d3269a789600f7dc",
+    "scope": "world",
+    "series": "world",
+    "same_indicator": [
+      "world",
+      "world2020"
+    ],
+    "same_year": [
+      "forest2021"
+    ]
+  },
+  "forest2021": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/forest2021.csv",
+    "rows": 212,
+    "title": "森林占土地面積",
+    "year": "2021",
+    "unit": "%",
+    "kind": "百分比",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?date=2021&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.FRST.ZS, Forest area (% of land area), FAOSTAT, Food and Agriculture Organization of the United Nations (FAO). GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "limit": "森林占土地面積比例，不等同衛星判讀的樹冠覆蓋率。不含果園、農林複合經營的樹木、都市公園及花園。",
+    "raw_sha256": "6a4c32b5f42be52f2e315f35f625da4ac5007861c4d461e71e73249bbad1665a",
+    "values_sha256": "fecb9f333e7d6f6eb0567eafe8b0c9b8dee186744e05cefd7e6cd2e10c98b5da",
+    "csv_sha256": "ab192129de43f33765e67d284afeaf4b7bc21e425b5e71a21a9ae6285ae8e50d",
+    "scope": "world",
+    "series": "forest",
+    "same_indicator": [
+      "forest2020",
+      "forest2022"
+    ],
+    "same_year": [
+      "world2021"
+    ]
+  },
+  "forest2022": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/forest2022.csv",
+    "rows": 212,
+    "title": "森林占土地面積",
+    "year": "2022",
+    "unit": "%",
+    "kind": "百分比",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.FRST.ZS?date=2022&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.FRST.ZS, Forest area (% of land area), FAOSTAT, Food and Agriculture Organization of the United Nations (FAO). GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "limit": "森林占土地面積比例，不等同衛星判讀的樹冠覆蓋率。不含果園、農林複合經營的樹木、都市公園及花園。",
+    "raw_sha256": "f781fc44575295f301818cbbe630de06f1986c2b5172649dfa66d9873c365760",
+    "values_sha256": "eac404729660b5fcbaa58d016748111abdc0c5e4a844a648243a97c0db604d8d",
+    "csv_sha256": "b3b3191be8e9e14f4dbf05b18224f6218fad593d9dd314437433f1e31452cb28",
+    "scope": "world",
+    "series": "forest",
+    "same_indicator": [
+      "forest2020",
+      "forest2021"
+    ],
+    "same_year": [
+      "world"
+    ]
   }
 }
