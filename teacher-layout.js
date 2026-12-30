@@ -107,7 +107,7 @@ function home(){
   tools.querySelector('p').replaceChildren('複製首頁網址，貼給 AI 並說明地區、年份和想比較的資料。',link('handoff.html','幫我整理提問 →'),' · ',link('official/start.html','官方指標與查證'))
   if(maps){
     maps.textContent='數值與製圖連結'
-    tools.querySelector('p').append(' · ',maps,' · ',link('geo/coordinates.html','測站與界線座標'))
+    tools.querySelector('p').append(' · ',maps,' · ',link('gis/index.html','下載地理圖層'),' · ',link('rank/index.html','查統計排名'))
   }
   const way=one('.way[href="studio.html"]')
   if(way){

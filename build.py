@@ -216,6 +216,8 @@ import stat_catalog, digest
 stat_links=stat_catalog.publish(R,site,dump)
 import core_index, plain_tables
 core_index.publish()
+extra['gis']=site+'gis/start.txt'
+extra['rank']=site+'rank/index.json'
 extra['coordinate_guide']=site+'geo/coordinates.json'
 extra['core']=site+'core/guide.json'
 extra['stat_maps']=site+'api/stat-maps.json'
@@ -518,3 +520,7 @@ import official_guide
 official_guide.publish()
 import flow_pack
 flow_pack.publish()
+
+import gis_catalog, rank_audit
+gis_catalog.publish()
+rank_audit.main()

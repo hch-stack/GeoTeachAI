@@ -1,5 +1,7 @@
 {
   "version": 1,
+  "preferred_wgs84": "https://hch-stack.github.io/GeoTeachAI/gis/start.txt",
+  "wgs84_rule": "標準 GeoJSON 使用經度、緯度，不翻轉 Y。以下僅適用舊 SVG 繪圖檔。",
   "rule": "僅限下列繪圖檔。EPSG 指還原後的投影。儲存值為 SVG 公尺座標 [X, -Y]，向右為東、向下為南。標準 GIS 請先將 Y 乘 -1 一次，絕不可取絕對值。若沿用本站 SVG 製圖，維持原值。",
   "encoding": "svg_y_down",
   "unit": "metre",

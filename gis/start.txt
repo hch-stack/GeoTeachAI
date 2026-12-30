@@ -1,0 +1,27 @@
+WGS84 GeoJSON [經度,緯度]，不翻轉 Y。先確認涵蓋範圍及來源 https://hch-stack.github.io/GeoTeachAI/gis/index.json
+測站經緯度與套疊鄉鎮 https://hch-stack.github.io/GeoTeachAI/gis/stations.csv
+臺灣鄉鎮市區 https://hch-stack.github.io/GeoTeachAI/gis/town.geojson
+臺灣縣市 https://hch-stack.github.io/GeoTeachAI/gis/county.geojson
+世界國家與地區 https://hch-stack.github.io/GeoTeachAI/gis/world.geojson
+臺灣氣象站 https://hch-stack.github.io/GeoTeachAI/gis/tw-weather.geojson
+臺灣主要河段 https://hch-stack.github.io/GeoTeachAI/gis/tw-rivers.geojson
+臺灣補充河段 https://hch-stack.github.io/GeoTeachAI/gis/tw-streams.geojson
+臺鐵車站 https://hch-stack.github.io/GeoTeachAI/gis/tw-rail.geojson
+臺灣城鎮參考點 https://hch-stack.github.io/GeoTeachAI/gis/tw-places.geojson
+世界城市參考點 https://hch-stack.github.io/GeoTeachAI/gis/world-cities.geojson
+世界河段與湖心線 https://hch-stack.github.io/GeoTeachAI/gis/world-rivers.geojson
+臺灣參考緯線 https://hch-stack.github.io/GeoTeachAI/gis/tw-latitude.geojson
+世界參考緯線 https://hch-stack.github.io/GeoTeachAI/gis/world-latitude.geojson
+全球主要河段及湖心線 https://hch-stack.github.io/GeoTeachAI/spatial/rivers.geojson
+全球湖泊 https://hch-stack.github.io/GeoTeachAI/spatial/lakes.geojson
+海岸線 https://hch-stack.github.io/GeoTeachAI/spatial/coasts.geojson
+臺灣流域面 https://hch-stack.github.io/GeoTeachAI/spatial/basins.geojson
+全球板塊邊界 https://hch-stack.github.io/GeoTeachAI/spatial/plates.geojson
+全球規模至少 6 地震 https://hch-stack.github.io/GeoTeachAI/spatial/quakes.geojson
+世界氣候樣點 https://hch-stack.github.io/GeoTeachAI/spatial/climate.geojson
+世界陸海剖面樣點 https://hch-stack.github.io/GeoTeachAI/spatial/profiles.geojson
+海流、海溫及觀測密度 https://hch-stack.github.io/GeoTeachAI/spatial/ocean.geojson
+岩性與地質年代 https://hch-stack.github.io/GeoTeachAI/spatial/geology.geojson
+土壤樣點 https://hch-stack.github.io/GeoTeachAI/spatial/soil.geojson
+冰川與冰覆蓋區 https://hch-stack.github.io/GeoTeachAI/spatial/ice.geojson
+歷史重大火山噴發紀錄 https://hch-stack.github.io/GeoTeachAI/spatial/volcano.geojson

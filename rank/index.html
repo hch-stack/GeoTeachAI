@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>排名與缺值查核｜GeoTeachAI</title>
+<style>
+body{margin:2em auto;max-width:54rem;padding:0 1rem;color:#17394a;font:1rem/1.65 system-ui;overflow-wrap:anywhere}
+h1,h2{line-height:1.3}h1{font-size:1.85rem}h2{font-size:1.25rem}a{color:#00665b}form{display:flex;gap:.4rem}
+input,button,select{min-width:0;max-width:100%;padding:.65rem;font:inherit;border:1px solid #709093;border-radius:5px;background:white}
+input{flex:1}button{background:#00665b;color:white;cursor:pointer}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+td,th{border-bottom:1px solid #d7e2e5;text-align:left;padding:.45rem}td:last-child,th:last-child{text-align:right}
+th{position:sticky;top:0;background:#e8f2ef}tr.focus,#summary{background:#eef6eb}#summary{padding:1rem}#links a{margin-right:1rem}
+</style>
+<main>
+<a href="../">GeoTeachAI 首頁</a> · <a href="index.json">查核索引 JSON</a>
+<h1>排名與缺值查核</h1>
+<p id="counts">載入卡片索引中…</p>
+<form id="search"><input aria-label="卡號、官方資料鍵或關鍵字" id="query" placeholder="卡號、官方資料鍵或關鍵字" required><button>查詢</button></form>
+<p>例如 <a href="?id=C02">C02 高齡占比</a>、<a href="?id=AGE2025">AGE2025 年齡結構</a>、<a href="?id=world">官方可耕地占比</a></p>
+<p>同期間、指標及尺度分組。依本站快照數值由高到低排名，同值並列後跳號（1、1、3）。僅計原表列，空白、非數值和非有限值不排名。未收錄的地區不計入缺值。極值限本組，名次不代表優劣。</p>
+<section id="result" aria-live="polite"></section>
+</main>
+<script>
+const el=id=>document.getElementById(id), result=el('result');
+function add(tag,txt,parent=result){
+ const n=document.createElement(tag);n.textContent=txt;parent.append(n);return n
+}
+async function get(file,asText=false){
+ const r=await fetch(file);if(!r.ok)throw Error(file);return asText?r.text():r.json()
+}
+async function run(){
+ const {cards,official,ranked}=await get('index.json');
+ el('counts').textContent=Object.keys(cards).length+' 張卡中有 '+ranked.cards+' 張可比較。另有 '+ranked.official+' 份可比較的官方分年資料。';
+ const all={...cards,...official};
+ const q=new URLSearchParams(location.search).get('id')||'C02';
+ el('query').value=q;
+ const id=Object.keys(all).find(k=>k.toLowerCase()===q.toLowerCase());
+ if(!id){
+  const matches=Object.keys(all).filter(k=>(k+' '+all[k].title).toLowerCase().includes(q.toLowerCase()));
+  add('p','找到 '+matches.length+' 筆，最多列出前 100 筆。');
+  for(const k of matches.slice(0,100))add('a',k+' '+all[k].title,add('div','')).href='?id='+encodeURIComponent(k);
+  return
+ }
+ const c=all[id];add('h2',id+' '+c.title);
+ const links=add('p','');links.id='links';
+ if(c.card)add('a','資料卡',links).href=c.card;
+ if(c.reason)add('p','無法排名。'+c.reason);
+ if(!c.file)return;
+ add('a','查核 JSON',links).href=c.file;
+ const d=await get(c.file);
+ add('a','來源資料',links).href=d.source;
+ add('p',d.scope+' · '+d.note);
+ const sel=add('select','');sel.setAttribute('aria-label','期間與指標');
+ d.groups.forEach((g,i)=>add('option',g.period+' ｜ '+g.metric+(g.metric.includes(g.unit)?'':'（'+g.unit+'）'),sel).value=i);
+ const out=add('section','');
+ let csv;
+ if(d.groups.some(g=>g.rank64))csv=(await get(d.source,true)).trimEnd().split(/\r?\n/).map(row=>row.split(','));
+ function render(){
+  out.replaceChildren();
+  const g=d.groups[sel.value];
+  const summary=add('div','有效 '+g.valid+' 筆，缺值 '+g.missing+' 筆',out); summary.id='summary';
+  if(g.reason){add('p',g.reason,summary);return}
+  let names=d.labels?.[g.labels], values=g.value, ranks=g.rank;
+  if(g.rank64){
+   const col=csv[0].indexOf(g.period);
+   names=csv.slice(1).map(r=>r[0]);values=csv.slice(1).map(r=>r[col]);ranks=Array.from(atob(g.rank64),v=>v.charCodeAt(0))
+  }
+  for(const [txt,e] of [['最高',g.max],['最低',g.min]])add('div',txt+' '+e.value+' '+g.unit+' ｜ '+e.names.join('、'),summary);
+  const here=names.findIndex(n=>n.split(' ')[0]===id);
+  if(here>=0)add('b',id+(ranks[here]?' 第 '+ranks[here]+' 名，數值 '+values[here]:' 缺值'),summary);
+  const t=add('table','',out),head=add('tr','',add('thead','',t)),body=add('tbody','',t);
+  for(const s of ['名次',d.scope,g.unit])add('th',s,head);
+  const order=names.map((_,i)=>i).sort((a,b)=>(ranks[a]||Infinity)-(ranks[b]||Infinity));
+  for(const i of order){
+   const row=add('tr','',body);if(i===here)row.className='focus';
+   add('td',ranks[i]||'—',row);add('td',names[i],row);add('td',ranks[i]?values[i]:'缺值',row)
+  }
+ }
+ sel.onchange=render;render()
+}
+el('search').onsubmit=e=>{e.preventDefault();location.search='?id='+encodeURIComponent(el('query').value.trim())};
+run().catch(()=>add('p','資料讀取失敗。請使用網站或本機 HTTP 伺服器開啟。'))
+</script></html>

@@ -1,0 +1,1 @@
+{"scope":"地區","source":"../api/tables/C73.json","note":"只比較所列三地，不代表整個區域。分母為最終能源消費。排除區域合計和缺值。","labels":[["瑞典 SWE","芬蘭 FIN","挪威 NOR"]],"groups":[{"period":"2021","metric":"北歐｜再生能源占最終能源消費","unit":"%","valid":3,"missing":0,"max":{"value":"61.4","names":["挪威 NOR"]},"min":{"value":"50.2","names":["芬蘭 FIN"]},"rank":[2,3,1],"value":["57.9","50.2","61.4"],"labels":0}]}

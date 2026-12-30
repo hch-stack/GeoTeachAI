@@ -3,7 +3,7 @@
 <title>測站、界線與圖層座標｜GeoTeachAI</title>
 <style>body{margin:2rem auto;padding:0 5%;max-width:44rem;font:1rem/1.75 system-ui;color:#214638}a{color:#11624c}h1{font-size:1.6rem}h2{font-size:1.15rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf5ef;padding:1em}</style>
 <a href="../">GeoTeachAI 首頁</a>
-<h1>測站、界線與圖層座標</h1>
+<h1>測站、界線與圖層座標</h1><p>要套疊或分析？<a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">直接下載 WGS84 圖層</a>，不必翻轉 Y。以下僅說明舊版 SVG 繪圖檔。</p>
 <p>使用本站繪圖工具請保留原值。將本站 SVG 方向的公尺座標轉入 GIS 時，對各點、各線與各環使用 <b>(x, -y)</b> 一次。不可取絕對值。經緯度、一般 GeoJSON 及已縮放的 districts.json 不適用。</p>
 <h2>臺北站示範</h2>
 <p><a href="https://hch-stack.github.io/GeoTeachAI/overlay-tw.json">臺灣測站與圖層原檔</a>的 weather 欄依序為站號、站名、X、繪圖 Y。臺北站 466920 儲存 [301954, -2770047]，還原為 EPSG:3826 的 [301954, 2770047] 公尺，約為東經 121.51485、北緯 25.03765，位於臺北市中正區。整公尺座標換算會有些微誤差。<a href="https://data.gov.tw/dataset/48901">氣象署資料來源</a></p>

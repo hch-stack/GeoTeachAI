@@ -6,6 +6,10 @@
 
 **[開啟 GeoTeachAI](https://hch-stack.github.io/GeoTeachAI/)**　·　開發者 [HgeoH](https://github.com/hch-stack)　·　[English](README_EN.md)
 
+[下載地理圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.html) · [測站與鄉鎮 CSV](https://hch-stack.github.io/GeoTeachAI/gis/stations.csv) · [查統計排名](https://hch-stack.github.io/GeoTeachAI/rank/index.html)
+
+GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
+
 ## 今天想做什麼？
 
 | 我想… | 從這裡開始 |
