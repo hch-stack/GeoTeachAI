@@ -66,3 +66,27 @@ class PrintVersion(unittest.TestCase):
         self.assertIn(bundle,Path('GeoTeachAI.html').read_text())
         for f in ('geoteach.py','draw.py'):
             self.assertIn(source,Path(f).read_text())
+
+    def test_exercise_parts(self):
+        from chart import graph
+        data='地區,人數\n甲區,32\n乙區,10'
+        image=json.loads(graph('bar',data,'custom',['','','','調查'],{}))[0]
+        for variant in [image,print_svg(image)]:
+            root=ET.fromstring(variant)
+            for role,label in [('title','人數 ｜ 地區'),('place','甲區'),('value','32')]:
+                self.assertIn(label,[n.text for n in root.iter() if n.get('data-part')==role])
+        marker=self.convert('<circle data-part="legend" cx="5" cy="8" r="4" fill="#b93615"/>')
+        self.assertIn('data-part="legend"',marker)
+        ui=Path('print.part').read_text()
+        for role in ['title','place','value','legend']:
+            self.assertIn('name="'+role+'"',ui)
+        self.assertIn('學生練習版',ui)
+        self.assertIn('列印練習版或另存 PDF',ui)
+
+    def test_offline_print_bundle(self):
+        import zipfile
+        with zipfile.ZipFile('spatial/bundle.zip') as z:
+            self.assertEqual(z.read('print_svg.py'),Path('print_svg.py').read_bytes())
+            for f in z.namelist():
+                if f.endswith('.py') and f!='print_svg.py':
+                    self.assertEqual(z.read(f),Path('spatial',f).read_bytes())

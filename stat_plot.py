@@ -43,17 +43,17 @@ def totals(shapes,values,kind,unit):
     weight=next(inc*10**i for i in range(-3,15) for inc in [1,2,5] if inc*10**i>=sum(nums)/1600)
     dot=kind=='dot'
     def size(i):return 2+2*i if len(values)>100 else 5+4*i
-    body=text(676,105,'點子圖' if dot else '分級符號圖',23)
+    body=text(676,105,'點子圖' if dot else '分級符號圖',23,part='legend')
     table=[]
     marks=[]
     if dot:
-        body+=text(676,150,'每點約 '+fmt(weight)+' '+unit,19)+text(676,188,'各區獨立四捨五入，可能為零點。',15)
-        body+=text(676,218,'區內隨機示意，非實際位置。',16)
+        body+=text(676,150,'每點約 '+fmt(weight)+' '+unit,19,part='legend')+text(676,188,'各區獨立四捨五入，可能為零點。',15,part='legend')
+        body+=text(676,218,'區內隨機示意，非實際位置。',16,part='legend')
     else:
         for i in range(len(cuts)+1):
             label=('≥ '+fmt(cuts[i-1]) if i else '> 0')+(' 且 < '+fmt(cuts[i]) if i<len(cuts) else '')
-            body+=f'<circle cx="697" cy="{150+45*i}" r="{size(i)}" fill="#c75423"/>'+text(725,156+45*i,label+' '+unit,15)
-    body+=text(676,366,'灰色為缺資料，淡綠為有資料。',16)+text(676,397,'零值不畫符號，符號可能重疊。',16)
+            body+=f'<circle data-part="legend" cx="697" cy="{150+45*i}" r="{size(i)}" fill="#c75423"/>'+text(725,156+45*i,label+' '+unit,15,part='legend')
+    body+=text(676,366,'灰色為缺資料，淡綠為有資料。',16,part='legend')+text(676,397,'零值不畫符號，符號可能重疊。',16,part='legend')
     for name,pt,rings in regions:
         value=values.get(name)
         path=''.join('M'+' '.join('%g,%g'%xy(p) for p in ring)+'Z' for ring in rings)
@@ -90,8 +90,8 @@ def contour(config,grid):
     def xy(x,y):return 65+(x-w)*scale*ratio,90+(n-y)*scale
     width,height=(e-w)*ratio*scale,(n-s)*scale
     body=f'<rect x="65" y="90" width="{width}" height="{height}" fill="#f0f6f5" stroke="#7e9895"/>'
-    for x in (w,e):body+=text(xy(x,s)[0],620,str(x)+'°',15,'middle')
-    for y in (s,n):body+=text(55,xy(w,y)[1],str(y)+'°',15,'end')
+    for x in (w,e):body+=text(xy(x,s)[0],620,str(x)+'°',15,'middle',part='value')
+    for y in (s,n):body+=text(55,xy(w,y)[1],str(y)+'°',15,'end',part='value')
     levels=[-4000,-2000,-500,0,500,1000,2000,3000,4000,5000]
     colors=['#123963','#1a72ac','#4aaed4','#182e2e','#589b55','#a89c24','#d47d28','#af491e','#8c2743','#49133b']
     paths=[[] for _ in levels]
@@ -108,13 +108,13 @@ def contour(config,grid):
                         t=(h-a[2])/(b[2]-a[2])
                         return '%.2f,%.2f'%(a[0]+t*(b[0]-a[0]),a[1]+t*(b[1]-a[1]))
                     paths[k].append('M'+cross(low,high)+'L'+(cross(low,mid) if h<mid[2] else cross(mid,high)))
-    body+=text(814,97,'高程（公尺）',18)
+    body+=text(814,97,'高程（公尺）',18,part='legend')
     table=[]
     for k,segments in enumerate(paths):
         if not segments:continue
         y=137+39*len(table)
         table.append([levels[k],'公尺'])
-        body+='<path fill="none" stroke="'+colors[k]+'" stroke-width="1.25" d="'+''.join(segments)+f'M816,{y}h36"/>'+text(864,y+6,levels[k],16)
+        body+='<path data-key-tail="true" fill="none" stroke="'+colors[k]+'" stroke-width="1.25" d="'+''.join(segments)+f'M816,{y}h36"/>'+text(864,y+6,levels[k],16,part='legend')
     assert table
     body+=text(24,663,'北 ↑　經緯度格網 · 負值為海平面以下，零線非精確海岸。僅供區域判讀，不可量距。',16)
     return body,730,'取樣間距 0.25°，格心間以三角形線性內插，僅列畫面內出現的等值線。',table
@@ -153,5 +153,5 @@ def stat_render(cfg,rows,shapes,credit):
         else:
             body,h,note,table=totals(shapes,values,kind,cfg['unit'])
         note+=cfg['limit']
-    result=svg(text(22,36,title,20)+body+text(22,h-16,credit+' · GeoTeachAI',14),h)
+    result=svg(text(22,36,title,20,part='title')+body+text(22,h-16,credit+' · GeoTeachAI',14),h)
     return json.dumps([result,note,table])

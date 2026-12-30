@@ -82,9 +82,9 @@ def compute(p,fetch):
       boundary=zones.source(p['zone']) if p['zone'] else None,source=[t['url'] for t in p['tiles']],credit=meta['credit'])
     z=min(500/W,450/H)
     parts=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 660" width="920" height="660" font-family="sans-serif" fill="#194436"><rect width="920" height="660" fill="#f9faf4"/>',
-           f'<text x="24" y="38" font-size="21">2021 土地覆蓋　{escape(area)}　北 ↑</text>',
-           f'<text x="24" y="70">{method}　有效 {valid} 格　缺值 {counts[0]} 格</text>',
-           f'<text x="24" y="95" font-size="13">西、南、東、北　{", ".join(str(round(v,6)) for v in p["box"])}</text>',
+           f'<text data-part="title" x="24" y="38" font-size="21">2021 土地覆蓋　{escape(area)}　北 ↑</text>',
+           f'<text data-part="value" x="24" y="70">{method}　有效 {valid} 格　缺值 {counts[0]} 格</text>',
+           f'<text data-part="value" x="24" y="95" font-size="13">西、南、東、北　{", ".join(str(round(v,6)) for v in p["box"])}</text>',
            f'<g shape-rendering="crispEdges" transform="translate({24+(500-W*z)/2} {110+(450-H*z)/2}) scale({z})">']
     for j,line in enumerate(cells):
         col=0
@@ -92,11 +92,11 @@ def compute(p,fetch):
             length=len(list(group))
             if k is not None:parts.append(f'<rect x="{col}" y="{j}" width="{length}" height="1" fill="{grid34.COLORS[k]}"/>')
             col+=length
-    parts.append('</g><text x="557" y="123">類別　　　　有效格占比</text>')
+    parts.append('</g><text data-part="legend" x="557" y="123">類別　　　　有效格占比</text>')
     for a,r in enumerate(rows):
         yy=159+32*a
-        parts.append(f'<rect x="557" y="{yy-14}" width="17" height="17" fill="{grid34.COLORS[r["code"]]}"/><text x="585" y="{yy}">{r["label"]}</text><text x="755" y="{yy}">{r["percent"]}%</text>')
-    parts.append('<text x="557" y="535">灰色為缺值，界外留白</text><text x="24" y="594">經緯度示意，格數比例不等同面積比例。單年影像無法推論變化或原因。</text>')
+        parts.append(f'<rect data-part="legend" x="557" y="{yy-14}" width="17" height="17" fill="{grid34.COLORS[r["code"]]}"/><text data-part="legend" x="585" y="{yy}">{r["label"]}</text><text data-part="value" x="755" y="{yy}">{r["percent"]}%</text>')
+    parts.append('<text data-part="legend" x="557" y="535">灰色為缺值，界外留白</text><text x="24" y="594">經緯度示意，格數比例不等同面積比例。單年影像無法推論變化或原因。</text>')
     parts.append(f'<text x="24" y="633" font-size="11">{escape(meta["credit"])}</text></svg>')
     return dict(summary=summary,svg=''.join(parts))
 

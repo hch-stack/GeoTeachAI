@@ -84,10 +84,12 @@ def fetch(x,y,keys,out):
         shutil.copyfile(analyze.ROOT/name,out/name)
     if 'cover' in index:
         import subprocess,sys
-        with (out/'map.svg').open('w',encoding='utf8') as fp:
-            subprocess.run([sys.executable,'map_layers.py','cover',*(['soil'] if 'soil' in index else ['geology'] if 'geology' in index else []),
-                            '--card',report['card'],'--bbox',*map(str,report['bbox']),'--title',f'2021 土地覆蓋 · {x}°, {y}°'],
-                           cwd=out,stdout=fp,check=True)
+        printer=analyze.ROOT/'print_svg.py'
+        if not printer.exists():printer=analyze.ROOT.parent/'print_svg.py'
+        shutil.copyfile(printer,out/'print_svg.py')
+        subprocess.run([sys.executable,'map_layers.py','cover',*(['soil'] if 'soil' in index else ['geology'] if 'geology' in index else []),
+                        '--card',report['card'],'--bbox',*map(str,report['bbox']),'--title',f'2021 土地覆蓋 · {x}°, {y}°',
+                        '--output','map.svg'],cwd=out,check=True)
     return report
 
 

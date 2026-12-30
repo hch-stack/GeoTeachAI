@@ -254,18 +254,19 @@ def render(query):
     footer=[]
     if grid:
         for i,(color,label) in enumerate(zip(palette,['<0','0','1–99','100–499','500–999','1000–1999','2000–3499','≥3500 m'])):
-            footer.append(f'<rect x="{10+i*111}" y="{H+12}" width="14" height="14" fill="{color}"/><text x="{30+i*111}" y="{H+25}">{escape(label)}</text>')
+            footer.append(f'<rect data-part="legend" x="{10+i*111}" y="{H+12}" width="14" height="14" fill="{color}"/><text data-part="legend" x="{30+i*111}" y="{H+25}">{escape(label)}</text>')
     for i,(color,label) in enumerate(legend):
         x,y=12+i%2*440,H+52+i//2*25
-        footer.append(f'<circle cx="{x}" cy="{y-6}" r="6" fill="{color}"/><text x="{x+12}" y="{y}">{escape(label)}</text>')
+        footer.append(f'<circle data-part="legend" cx="{x}" cy="{y-6}" r="6" fill="{color}"/><text data-part="legend" x="{x+12}" y="{y}">{escape(label)}</text>')
     h=H+78+25*((len(legend)+1)//2)
     method={'ew':'東西分區','ns':'南北分區','all':'全框','near':f'框內距中心 ≤ {r:g} 公里'}[mode]
     if q.get('analysis') in ('river','overlay'):method+=f' · 河線環域 {r:g} km'
     if zone:method=method.replace('全框','區內')
     title='GeoTeachAI · '+method+' ｜'+(spec[base]['title'] if grid else '無高度底圖')
-    for content in [title,lines[0],*desc]:
+    for idx,content in enumerate([title,lines[0],*desc]):
+        part = "title" if idx==0 else "place value" if idx==1 else "credit"
         while content:
-            footer.append(f'<text x="8" y="{h}" font-size="13">{escape(content[:64])}</text>')
+            footer.append(f'<text data-part="{part}" x="8" y="{h}" font-size="13">{escape(content[:64])}</text>')
             content=content[64:]
             h+=19
     image=f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 {h}" font-family="sans-serif" font-size="15"><rect width="900" height="{h}" fill="white"/><svg width="900" height="{H}" overflow="hidden">{"".join(svg)}</svg><rect width="900" height="{H}" stroke="#55665f" fill="none"/>{"".join(footer)}</svg>'

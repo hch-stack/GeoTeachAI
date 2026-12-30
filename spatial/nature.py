@@ -65,12 +65,12 @@ def render(key,option):
         svg=svg.replace(' · '+str(len(list(a.select('climate',[],(w,s,e,n)))))+' 筆',' · '+str(len(values))+' 個位置')
         extra='<g font-size="15" fill="#163d3b">'
         # Number points and show their actual month-specific values in the download.
-        extra+='<text x="515" y="113">2001–2025　地名　氣溫 °C　日均降水 mm</text>'
+        extra+='<text x="515" y="113" data-part="legend">2001–2025　地名　氣溫 °C　日均降水 mm</text>'
         for i,(name,_,lon,lat,*rest) in enumerate(values,1):
             x=40+(lon-w)*scale
             y=85+(n-lat)*scale
             extra+=f'<text x="{x+5:.1f}" y="{y-4:.1f}" stroke="white" stroke-width="3" paint-order="stroke">{i}</text>'
-            extra+=f'<text x="515" y="{115+28*i}">{i}　{escape(name)}　{rest[-2]}　{rest[-1]}</text>'
+            extra+=f'<text x="515" y="{115+28*i}">{i}<tspan data-part="place">　{escape(name)}</tspan><tspan data-part="value">　{rest[-2]}　{rest[-1]}</tspan></text>'
         side=round((e-w)*scale)+65
         extra=extra.replace('<text x="515"',f'<text x="{side}"')
         svg=svg.replace('width="1080"',f'width="{max(1080,side+400)}"')

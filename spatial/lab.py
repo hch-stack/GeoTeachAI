@@ -32,8 +32,8 @@ def render(topic,year,km):
     title=f'{period} 全球{TOPICS[topic]}與板塊邊界'
     svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="820" viewBox="0 0 1160 820" font-family="sans-serif">',
          '<rect width="1160" height="820" fill="white"/>',
-         f'<text x="40" y="50" fill="#163d34" font-size="30">{title}</text>',
-         f'<text x="40" y="90" font-size="21">距邊界 {km} 公里內（含）共 {stat["near"]} / {len(rows)} 起事件，占 {stat["percent"]}%</text>',
+         f'<text data-part="title" x="40" y="50" fill="#163d34" font-size="30">{title}</text>',
+         f'<text data-part="value" x="40" y="90" font-size="21">距邊界 {km} 公里內（含）共 {stat["near"]} / {len(rows)} 起事件，占 {stat["percent"]}%</text>',
          '<rect x="40" y="120" width="1080" height="540" fill="#f2f7f6"/>']
     for k,color in [('coasts','#8b9f9b'),('plates','#733b96')]:
         raw=(ROOT/(k+'.geojson')).read_bytes()
@@ -54,7 +54,7 @@ def render(topic,year,km):
         svg.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3.5" fill="{color}" stroke="white" stroke-width=".6"><title>{escape(str(r["id"]))} · {r["plates_km"]:.2f} km</title></circle>')
     for i,(col,label) in enumerate([('#ce401d',f'≤ {km} km'),('#086889',f'超過 {km} km'),('#733b96','板塊模型邊界'),('#8b9f9b','海岸線')]):
         x=50+i*255
-        svg.append(f'<rect x="{x}" y="683" width="17" height="17" fill="{col}"/><text x="{x+26}" y="699" font-size="19">{label}</text>')
+        svg.append(f'<rect data-part="legend" x="{x}" y="683" width="17" height="17" fill="{col}"/><text data-part="legend" x="{x+26}" y="699" font-size="19">{label}</text>')
     owner='USGS ComCat' if topic=='quakes' else 'NOAA NCEI Significant Volcanic Eruptions'
     svg.extend(['<text x="40" y="738" font-size="16">北向上 · 等距圓柱示意 · 球面最短距離 · 點位可重疊 · 接近邊界不能證明因果或預測災害</text>',
         f'<text x="40" y="771" font-size="15">{owner} · Natural Earth · PB2002 Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen · ODC-By 1.0</text>',

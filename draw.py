@@ -102,7 +102,8 @@ def print_svg(svg):
                 x,y=(a['cx'],a['cy']) if tag=='circle' else (float(a['x'])+8,float(a['y'])+8)
                 r=float(a.get('r',6))
                 shape=['M-1 0A1 1 0 1 0 1 0A1 1 0 1 0 -1 0Z','M0 -1.2L1 1H-1Z','M-1 -1H1V1H-1Z','M0 -1.2L1 0L0 1.2L-1 0Z'][i%4]
-                return f'<path transform="translate({x} {y}) scale({r})" d="{shape}" fill="{("#111" if i<4 else "#fff")}" stroke="#111" stroke-width=".28"'+('/>' if attrs.endswith('/') else '>')
+                key = ' data-part="legend"' if 'data-part="legend"' in attrs else ''
+                return f'<path transform="translate({x} {y}) scale({r})"{key} d="{shape}" fill="{("#111" if i<4 else "#fff")}" stroke="#111" stroke-width=".28"'+('/>' if attrs.endswith('/') else '>')
             if f in gray or f in ('aa0751','2161a0','366cce','80439b','733b96','aa2764','236354','283c82'):
                 attr('fill',tone(gray.get(f,20)))
                 if f in lines or f=='aa0751':
@@ -162,7 +163,7 @@ def fetch(path,digest):
 def draw(key,number=None):
     if not __debug__:raise ValueError('請用一般模式執行。')
     bucket=hashlib.sha256(key.encode()).digest()[0]%16
-    files=fetch(f'lite/files-{bucket}.json',['e46162047de9cd798cfe0ece0c6f72d94383876adc67b75a26f06a8bc625df3c', '48e28d20627329202507829568dfa3bba2355269c1ca1fe2937c13655d19349f', '99cbbcc08df23cd35ee60d869d7199239eca50c47bd74d92215910c0dc341fb1', '8472ba1118bef7bb425fa117bc8bfdba67c3bf89916257cacfee2890cb0f3de2', '14c1ec5f9856a71af23a7653430e714b6c3a91ea9cfd9a0f41034b9e1ae66bd4', '50ce3cc85fafab4c252f6bd5c0b58226f5128ceb41fdbbe113e65c3ce7ec33c7', '430b4431607df72a5656d5dc86ff9184c38d91de2b742a900db844c473662e1f', '94d37c29fd14b044ba924184b610fb12c4ea9efdae77fcbf11577391e23032f5', '124cb7ef38781360f3458e64778720c5f97a8913fa079886a6cce0643acc6fa8', '1c145463da8cfccc70b9b97848ec8c27b3c15ab4e1f2317077aee7e753e4d9d7', 'a05ae4e05ca6a3ce975d96ea07c104bf571865767d2b6c120ce539879ac18307', '850997ecb036eb5fc47c55042a1beb1abc776fff3084ad338e64b65643960f14', 'a03f6e4b9302b180cf4bb7b51378e0ac238d6cf7e103842b8f01d5978520a170', 'de9a337788ef417ab177013166905298efebb97ec1406b87d13b4b0a2c3762e7', 'f5dfc715116ee61d81941d07e641e151a8b7bdf15ff1251dd0e1c9a7a4236b31', 'c023260f3f624f2b661c6f5a4f0ab89802b8754671aaea2b93c4398982656b39'][bucket])
+    files=fetch(f'lite/files-{bucket}.json',['cdc3fb6b440873c24269f4e61658eb87e25889ee0ac03279a3d77089616f11e3', '538581c32c17c52f37f3d8e1ccb7362d69ef2f651fa8251fd36af16dd3518476', 'c4bf24e8678b4699435ec1bbc5eba5af9f9316d7de27df6f29dc9a9417b1b521', '3926aeba7865f737e647b60365ccd58d1fcbd7b23389ca4bc3c4e291c9f75202', 'b1a517e3f77f11aa23dcb88b6a747efee13cf8171c91aba0da05c1c3f6cf8c88', '17a73027d6a5a28812e3ee95af13bb603d257203fe5769ad7c0a54cf28d9f0c2', '871ac280ce9728239cbd90317d8301de149b764eb38d45c42af23d044d89121b', '3a20c7e9817cc67cf14f1eee0bfa474e9100ee672a44aedbcf7171cb86bd073c', '095b74281c1e2a80d95e259276d44a4d9c3b499540fa4dd8f8a4103c9fe38cc5', '46f4be00fb103e95685e9463cab4eea781df9657f0f706a22385b9c8886693e2', '95c43fe8ed079980cf1ef395b9cf8458a5b323e1880844a18fbf5e9bd2c8402c', 'b4fef799fc8e13e4595d09ff79ba85942025e053d44e3a2792f4c12b1f4c0999', 'f2a7a1db74ca462caf7cb9e981e762a9ef32df095ade50a14a974c3434b9eaad', '77d2ad37a484382f945291e69f0455777d42dc72d3178dd482f597af2257856a', '3d348cd8121a5cfa6e475b5cdfff33947093fc7986d3694e164b4a225646113b', '46f4593a6af21ef41a548917604c85e6ee7cea81df9fb42fd55538be2f674c05'][bucket])
     if 'api/'+key+'-links.json' not in files:raise ValueError('查無卡號。')
     def get(path):return fetch(path,files[path])
     routes=get('api/'+key+'-links.json')

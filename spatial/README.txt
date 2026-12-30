@@ -11,7 +11,8 @@ AI 先讀 layers.json 查來源與期間。取 analyze.py、map_layers.py 和所
 再加任意組合：plates 板塊、rivers 河段及湖心線、coasts 海岸線（輸出最近球面線段距離公里），basins 臺灣流域或 lakes 湖泊（點落在哪些面），tw 臺灣、bd 孟加拉周邊、aus 澳洲、south 南美高程（最近格心，公尺）。
 距離使用地球半徑 6371.0088 公里，忽略深度。統計按未四捨五入距離。河道與湖泊為小比例尺概化圖，不作地方精測。流域名稱 review 為 true 時須查原名。空陣列僅代表沒有命中資料內圖形，null 不能補零。
 python analyze.py quakes plates --year 2024 > matched.json
-python map_layers.py coasts plates quakes --year 2024 > earthquakes.svg
+python map_layers.py coasts plates quakes --year 2024 --output earthquakes.svg
+上述指令使用壓縮檔內的 print_svg.py，同時輸出 earthquakes.svg 和 earthquakes-黑白.svg。若自行下載單一檔案，請將網站根目錄的 print_svg.py 放在 map_layers.py 旁。
 python analyze.py climate tw basins --card CL36 > taiwan.json
 python map_layers.py tw basins climate --bbox 119.8 21.8 122.1 25.5 > taiwan.svg
 python analyze.py climate bd rivers --bbox 87 21 92 27 > dhaka.json
@@ -41,5 +42,5 @@ cover.json 的 card 選 TC 或 ZS 樣區，範圍須配合各圖磚。點恰落�
 python world.py 120.733 23.93 --out example
 python example/analyze.py geology cover
 python example/analyze.py soil cover
-讀取 example/result.json 和 layers.json，附上原圖引用、缺漏與限制。若取到土地覆蓋會產生 map.svg。地圖顯示地表分類，岩性與年代請查 result.json，不能把小比例尺地質資料畫成精細地界。
+讀取 example/result.json 和 layers.json，附上原圖引用、缺漏與限制。若取到土地覆蓋會產生 map.svg 與 map-黑白.svg。地圖顯示地表分類，岩性與年代請查 result.json，不能把小比例尺地質資料畫成精細地界。
 土壤為 ISRIC 模型三個深度，查詢間隔至少 13 秒。Macrostrat 每點保留所有圖件及出處，地質年代以原單元為準。ESA WorldCover 2021 只讀取 120×120 格，需免費 GDAL 的 gdal_translate，約 10 公尺格網不等於實際地界。缺圖磚、海域或服務中斷不補值。若有失敗，程式回傳代碼 2，查看 errors，已取得的項目仍可用。勿於無網路或缺少工具時宣稱已取用。

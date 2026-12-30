@@ -30,8 +30,8 @@ def international(c,packet,plot,geo):
     def pretty(v):return f'{v:.5g}'
     for i in range(len(cuts)+1):
         label=('全部' if not cuts else '< '+pretty(cuts[0]) if i==0 else '≥ '+pretty(cuts[-1]) if i==len(cuts) else pretty(cuts[i-1])+'–<'+pretty(cuts[i]))
-        s.append(f'<rect x="{20+i*173}" y="600" width="16" height="16" fill="{colors[i]}"/>'+text(40+i*173,614,label,12))
-    s.append(text(888,614,'灰色缺值',15))
+        s.append(f'<rect data-part="legend" x="{20+i*173}" y="600" width="16" height="16" fill="{colors[i]}"/>'+text(40+i*173,614,label,12,part='legend'))
+    s.append(text(888,614,'灰色缺值',15,part='legend'))
     s.append(text(18,657,'Natural Earth 1:50m · Equal Earth · '+str(len(vals))+' 個經濟體配對 · 按當年數值分位，圖例已取近似值',15))
     return ''.join(s),f'配對 {len(vals)} 個經濟體。只比較同一年，分界隨年份改變，灰色不等於零。'
 def series(c,packet,plot):
@@ -46,14 +46,14 @@ def series(c,packet,plot):
     if lo==hi:lo,hi=lo-1,hi+1
     def px(v):return 128+816*(v-min(xx))/(max(xx)-min(xx))
     def py(v):return 560-392*(v-lo)/(hi-lo)
-    s=text(122,133,caption,20)
+    s=text(122,133,caption,20,part='legend')
     for i in range(5):
         val=lo+(hi-lo)*i/4
-        s+=f'<path d="M128 {py(val)}h816" stroke="#d8e4dc"/>'+text(117,py(val)+5,f'{val:.5g}',14,'end')
+        s+=f'<path d="M128 {py(val)}h816" stroke="#d8e4dc"/>'+text(117,py(val)+5,f'{val:.5g}',14,'end',part='value')
     if lo<0<hi:s+=f'<path d="M128 {py(0)}h816" stroke="#678796" stroke-dasharray="5 3"/>'
     last=None
     for i,(a,b) in enumerate(pairs):
-        if i%max(1,math.ceil(len(xx)/10))==0 or i==len(xx)-1 and len(xx)<=16:s+=text(px(a),595,f'{a:g}',14,'middle')
+        if i%max(1,math.ceil(len(xx)/10))==0 or i==len(xx)-1 and len(xx)<=16:s+=text(px(a),595,f'{a:g}',14,'middle',part='value')
         if b==None:
             last=None
             continue
@@ -61,7 +61,7 @@ def series(c,packet,plot):
         if last:s+=f'<path d="M{last}L{X},{Y}" stroke="#176e60" stroke-width="2.6"/>'
         last=f'{X},{Y}'
         s+=f'<circle cx="{X}" cy="{Y}" r="3.2" fill="#155548"><title>{a} · {b}</title></circle>'
-    return s+text(20,649,c['limit'][:62],14),'採原表數值，缺值不連線。'
+    return s+text(20,649,c['limit'][:62],14,part='place value'),'採原表數值，缺值不連線。'
 def period_plot(c,packet,plot):
     compare=plot=='compare'
     rain=plot=='climate'
@@ -85,18 +85,18 @@ def period_plot(c,packet,plot):
     body=text(28,145,'°C' if compare or rain else '日',16)
     for i in range(6):
         yy=558-388*i/5
-        body+=f'<path d="M77 {yy}h840" stroke="#d8e4dc"/>'+text(65,yy+5,fmt(lo+(hi-lo)*i/5),15,'end')
-        if rain:body+=text(932,yy+5,fmt(ceiling*i/5),15)
+        body+=f'<path d="M77 {yy}h840" stroke="#d8e4dc"/>'+text(65,yy+5,fmt(lo+(hi-lo)*i/5),15,'end',part='value')
+        if rain:body+=text(932,yy+5,fmt(ceiling*i/5),15,part='value')
     if rain:
-        body+=text(930,145,'mm',16)+text(670,100,'▉ 月降水量（右軸）',17,fill='#397d80')
+        body+=text(930,145,'mm',16)+text(670,100,'▉ 月降水量（右軸）',17,fill='#397d80',part='legend')
     for r in rows:
         xx=x(r[0])
-        body+=text(xx,588,str(r[0])+'月',15,'middle')
+        body+=text(xx,588,str(r[0])+'月',15,'middle',part='value')
         if rain:
             h=388*r[1]/ceiling
             body+=f'<rect x="{xx-19}" y="{558-h}" width="38" height="{h}" fill="#98cecc"><title>{r[1]} mm</title></rect>'
     for i,(j,label,color) in enumerate(lines):
-        body+=text(105+i*269,100,('● ' if i==0 else '■ ')+label,18,fill=color)
+        body+=text(105+i*269,100,('● ' if i==0 else '■ ')+label,18,fill=color,part='legend')
         points=' '.join(f'{x(r[0])},{y(r[j])}' for r in rows)
         body+=f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="3"/>'
         for r in rows:
@@ -104,13 +104,13 @@ def period_plot(c,packet,plot):
             marker=f'<circle cx="{xx}" cy="{yy}" r="4"' if i==0 else f'<rect x="{xx-4}" y="{yy-4}" width="8" height="8"'
             body+=marker+f' fill="{color}"><title>{r[0]}月 {r[j]}</title>'+('</circle>' if i==0 else '</rect>')
     if compare:
-        body+=text(10,623,'差值 °C',14)
-        for r in rows:body+=text(x(r[0]),623,f'{r[3]:+.2f}',14,'middle')
+        body+=text(10,623,'差值 °C',14,part='value')
+        for r in rows:body+=text(x(r[0]),623,f'{r[3]:+.2f}',14,'middle',part='value')
         note='差值為後期減前期，兩期各月均至少 27 個有效年。單站差值無法判定變化成因。'
     else:
         note=('各月至少 27 個有效年。雙軸各自縮放，勿依交點判斷乾濕。日高低溫為平均值。' if rain else
               '雨日採每日降水至少 1 mm，含雪水當量。各月至少 27 個有效年，僅代表本站。')
-    return body+text(20,664,note,14),note
+    return body+text(20,664,note,14,part='value'),note
 
 def core_chart(c,packet,plot,geo):
     assert plot in c['charts']
@@ -135,7 +135,7 @@ def core_chart(c,packet,plot,geo):
         vals={r['name']:num(r[plot]) for r in packet}
         if plot in ('net_moves','natural_change'):
             body,_,note=cartography(shapes,vals,'signed',unit=' 人')
-            body+=text(22,62,'登記總數之差，非比率。橙色為負，藍色為正，米白為零。',15)
+            body+=text(22,62,'登記總數之差，非比率。橙色為負，藍色為正，米白為零。',15,part='legend')
         elif plot=='senior_pct':
             vals={r['name']:100*r['age65']/r['population'] for r in packet}
             body,_,note=cartography(shapes,vals,'fixed')
@@ -148,5 +148,5 @@ def core_chart(c,packet,plot,geo):
         if group=='profiles':title=c['name']+' ｜ '+c['period']
         if group=='climate':title=c['title'].split('（1961')[0]+' ｜ '+c['period']+' ｜ '+str(c['lat'])+'°, '+str(c['lon'])+'°'
         body,note=series(c,packet,plot)
-    header=''.join(text(22,30+j*23,v,17) for j,v in enumerate(textwrap.wrap(title,88)))
+    header=''.join(text(22,30+j*23,v,17,part='title') for j,v in enumerate(textwrap.wrap(title,88)))
     return json.dumps([svg(header+body+text(20,711,footer+' · '+c['id']+' · GeoTeachAI',14),730),note])

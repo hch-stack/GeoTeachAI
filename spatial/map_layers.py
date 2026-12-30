@@ -26,8 +26,8 @@ def draw(keys,box,title,year=None,card=None,grid=None):
     x=lambda a:40+scale*(a-w)
     y=lambda a:85+scale*(n-a)
     body=[];notes=[]
-    def text(a,b,t,size=16,color='#163d3b'):
-        return f'<text x="{a}" y="{b}" font-size="{size}" fill="{color}">{escape(t)}</text>'
+    def text(a,b,t,size=16,color='#163d3b',part=''):
+        return f'<text data-part="{part}" x="{a}" y="{b}" font-size="{size}" fill="{color}">{escape(t)}</text>'
     if raster:
         k=raster[0];g=grid or load(k);step=g['step'];r=step*scale
         bins=[-1e6,0,20,200,1000,2000];colors=['#cce4f1','#deefd5','#a8cf9b','#f3e4ad','#d49a61','#966748']
@@ -87,12 +87,12 @@ def draw(keys,box,title,year=None,card=None,grid=None):
                 body.append(f'<circle cx="{x(p["lon"]):.2f}" cy="{y(p["lat"]):.2f}" r="3.6" fill="{color}" stroke="white" stroke-width=".7"><title>{tip}</title></circle>')
         notes.append((color,label))
     H=180+height+26*math.ceil(len(notes)/2)+21*len(keys)
-    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="{math.ceil(H)}" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/>'+text(40,38,title,26)
-    svg+=text(40,67,f'經度 {w:.9g} 至 {e:.9g}°　緯度 {s:.9g} 至 {n:.9g}°　北向上 · 等距圓柱示意 · 空白不表示零 · 不以圖面量距',15)
+    svg=f'<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="{math.ceil(H)}" font-family="sans-serif"><rect width="100%" height="100%" fill="#fff"/>'+text(40,38,title,26,part='title')
+    svg+=text(40,67,f'經度 {w:.9g} 至 {e:.9g}°　緯度 {s:.9g} 至 {n:.9g}°　北向上 · 等距圓柱示意 · 空白不表示零 · 不以圖面量距',15,part='value')
     svg+=f'<defs><clipPath id="frame"><rect x="40" y="85" width="{width}" height="{height}"/></clipPath></defs><g clip-path="url(#frame)"><rect width="100%" height="100%" fill="#f3f6f5"/>'+''.join(body)+'</g>'
     for i,(color,label) in enumerate(notes):
         bx,by=40+i%2*510,116+height+i//2*26
-        svg+=f'<rect x="{bx}" y="{by-14}" width="16" height="16" fill="{color}"/>'+text(bx+24,by,label)
+        svg+=f'<rect data-part="legend" x="{bx}" y="{by-14}" width="16" height="16" fill="{color}"/>'+text(bx+24,by,label,part='legend')
     offset=140+height+26*math.ceil(len(notes)/2)
     for i,k in enumerate(keys):
         credit={'region':'NOAA NCEI ETOPO 2022','volcano':'NOAA NCEI Significant Volcanic Eruptions','geology':'Macrostrat CC BY 4.0','soil':'ISRIC SoilGrids CC BY 4.0','cover':'© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium','tw':'NOAA ETOPO 2022','bd':'NOAA ETOPO 2022','south':'NOAA ETOPO 2022','aus':'NOAA ETOPO 2022','profiles':'NOAA ETOPO1 2009','climate':'NASA POWER / MERRA-2 2001–2025 CC BY 4.0','plates':'Peter Bird 2003 / Hugo Ahlenius, Nordpil via fraxen · ODC-By 1.0','quakes':'USGS ComCat','basins':'水利署 河川流域範圍圖 · 政府資料開放授權條款第 1 版','ocean':'NOAA Global Drifter Program / AOML · CC BY 4.0'}
@@ -107,6 +107,18 @@ if __name__=='__main__':
     parser.add_argument('--year',type=int)
     parser.add_argument('--card')
     parser.add_argument('--title',default='地理圖層比較')
+    parser.add_argument('--output',type=Path,help='同時輸出彩色與黑白 SVG')
     args=parser.parse_args()
     grid=register_grid(args.grid) if args.grid else None
-    print(draw(args.layers,args.bbox,args.title,args.year,args.card,grid))
+    image=draw(args.layers,args.bbox,args.title,args.year,args.card,grid)
+    if args.output:
+        if args.output.suffix.lower()!='.svg':parser.error('輸出檔名須以 .svg 結尾')
+        import sys
+        if not Path(__file__).with_name('print_svg.py').exists():
+            sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+        from print_svg import print_svg
+        mono=print_svg(image)
+        args.output.write_text(image,encoding='utf-8')
+        args.output.with_name(args.output.stem+'-黑白.svg').write_text(mono,encoding='utf-8')
+    else:
+        print(image)

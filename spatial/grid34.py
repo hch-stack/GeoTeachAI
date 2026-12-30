@@ -30,8 +30,8 @@ def render(x,y,n,raw):
     if not valid or set(counts)-set(COLORS):raise ValueError('無可用資料或未知類別')
     meta=analyze.INDEX['cover']
     parts=['<svg xmlns="http://www.w3.org/2000/svg" width="880" height="652" viewBox="0 0 880 652" font-family="sans-serif" fill="#153d35"><rect width="100%" height="100%" fill="#fafbf6"/>',
-           f'<text x="28" y="39" font-size="23">2021 土地覆蓋　{x}°, {y}°　｜　北 ↑</text>',
-           f'<text x="28" y="68" font-size="16">{n} × {n} 格　有效 {valid} 格　缺值 {counts[0]} 格　經緯度格網示意</text>',
+           f'<text data-part="title" x="28" y="39" font-size="23">2021 土地覆蓋　{x}°, {y}°　｜　北 ↑</text>',
+           f'<text data-part="value" x="28" y="68" font-size="16">{n} × {n} 格　有效 {valid} 格　缺值 {counts[0]} 格　經緯度格網示意</text>',
            f'<g transform="translate(28,92) scale({480/n})" shape-rendering="crispEdges">']
     for row in range(n):
         col=0
@@ -39,14 +39,14 @@ def render(x,y,n,raw):
             length=len(list(g))
             parts.append(f'<rect x="{col}" y="{row}" width="{length}" height="1" fill="{COLORS[code]}"/>')
             col+=length
-    parts.append('</g><text x="544" y="113" font-size="18">類別　　格數　　有效格占比</text>')
+    parts.append('</g><text data-part="legend" x="544" y="113" font-size="18">類別　　格數　　有效格占比</text>')
     rows=[]
     for i,(code,num) in enumerate(counts.most_common()):
         label=meta['classes'].get(str(code),'缺值')
         pct=round(num*100/valid,2) if code else None
         rows.append(dict(code=code,label=label,count=num,percent=pct))
         yy=143+34*i
-        parts.append(f'<rect x="544" y="{yy-14}" width="16" height="16" fill="{COLORS[code]}"/><text x="570" y="{yy}">{label}　{num}　{str(pct)+"%" if pct is not None else "—"}</text>')
+        parts.append(f'<rect data-part="legend" x="544" y="{yy-14}" width="16" height="16" fill="{COLORS[code]}"/><text data-part="legend" x="570" y="{yy}">{label}<tspan data-part="value">　{num}　{str(pct)+"%" if pct is not None else "—"}</tspan></text>')
     parts.append('<text x="28" y="599" font-size="15">色塊代表地表覆蓋。比例僅以有效格數計，不等同實際面積比例或土地用途。</text>')
     parts.append(f'<text x="28" y="632" font-size="11">{meta["credit"]}</text></svg>')
     return dict(**info,valid=valid,missing=counts[0],classes=rows,credit=meta['credit'],svg=''.join(parts))

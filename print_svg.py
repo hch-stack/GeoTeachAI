@@ -92,7 +92,8 @@ def print_svg(svg):
                 x,y=(a['cx'],a['cy']) if tag=='circle' else (float(a['x'])+8,float(a['y'])+8)
                 r=float(a.get('r',6))
                 shape=['M-1 0A1 1 0 1 0 1 0A1 1 0 1 0 -1 0Z','M0 -1.2L1 1H-1Z','M-1 -1H1V1H-1Z','M0 -1.2L1 0L0 1.2L-1 0Z'][i%4]
-                return f'<path transform="translate({x} {y}) scale({r})" d="{shape}" fill="{("#111" if i<4 else "#fff")}" stroke="#111" stroke-width=".28"'+('/>' if attrs.endswith('/') else '>')
+                key = ' data-part="legend"' if 'data-part="legend"' in attrs else ''
+                return f'<path transform="translate({x} {y}) scale({r})"{key} d="{shape}" fill="{("#111" if i<4 else "#fff")}" stroke="#111" stroke-width=".28"'+('/>' if attrs.endswith('/') else '>')
             if f in gray or f in ('aa0751','2161a0','366cce','80439b','733b96','aa2764','236354','283c82'):
                 attr('fill',tone(gray.get(f,20)))
                 if f in lines or f=='aa0751':
