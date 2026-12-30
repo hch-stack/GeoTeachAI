@@ -77,3 +77,7 @@ python geoteach.py C49 1
 ### 製圖與疊圖
 
 先從 [工坊速查](studio/index.html) 依主題找資料卡。臺灣縣市刑案、所得、老化指數與扶養比另見 [臺灣專題](studio/twlocal-1.html)。查到 stats.html 的統計底圖而教師要求疊圖時，改用同圖號的 studio.html，按該卡支援清單附加指定圖層。例如 [南美洲長期年均降水、城市與河段](https://hch-stack.github.io/GeoTeachAI/studio.html?map=G-WB5104-2022-value-shade-south&layers=cities,rivers)。交付前逐一核對網址是否包含每個要求的圖層。不能滿足時說明缺項。位置、範圍、取樣路線圖不能當成連續量值圖。
+
+### 第三階段完整製圖網址
+
+需要疊圖時，從 [主題速查](studio/mix.html) 優先選現成連結。各卡亦可從 studio/mix-卡號.html 查詢。保留地區、指標、年代和圖種，逐一比對附加圖層。查 [來源與圖層代碼](studio/layers.json)。臺灣選錄城鎮用 places，臺鐵車站用 rail，補充河段用 streams，三者均限制在相容的全臺圖。無完整配對時僅提供已確認的部分並說明缺口，不能宣稱已完成全部需求。僅見圖號時不得宣稱已實際執行 Python 或核對上游原檔。

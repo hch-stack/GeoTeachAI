@@ -23,7 +23,7 @@ main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhe
 <main><h1>統計地圖</h1><a href="blank.html">純空白底圖</a>　·　<a href="studio/">依資料卡找地圖</a>
 <p>選擇圖種，再選資料。地圖會依資料範圍配對界線，也可以切換到單一大洲或縣市。</p>
 <div class="panel">
-<label>快速找圖<input id="lookup" type="search" placeholder="輸入地區、指標或資料卡代碼" style="width:100%;box-sizing:border-box;font:inherit;padding:.6rem"></label>
+<label>快速找圖<input id="lookup" type="search" placeholder="例如：2025臺灣縣市刑案發生率加上臺鐵車站" style="width:100%;box-sizing:border-box;font:inherit;padding:.6rem"></label>
 <div id="matches" aria-live="polite"></div>
 <div class="filters">
 <label>1　想看什麼？<select id="kind" disabled>
@@ -34,13 +34,16 @@ main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhe
 </select></label>
 <label>2　資料與年份<select id="dataset" disabled></select></label>
 <label>3　地圖範圍<select id="area" disabled></select></label>
-<label>4　統計指標<select id="metric" disabled></select></label>
+<label>4　顯示內容<select id="metric" disabled></select></label>
 </div>
 <fieldset id="extras"><legend>加上參考圖層（可複選）</legend>
 <label><input type="checkbox" value="rivers">主要河段</label>
 <label><input type="checkbox" value="latitude">參考緯線</label>
 <label><input type="checkbox" value="cities">選錄城市</label>
-<small id="support"></small></fieldset><p id="legend"></p>
+<label><input type="checkbox" value="streams">補充河段</label>
+<label><input type="checkbox" value="rail">臺鐵車站</label>
+<label><input type="checkbox" value="places">選錄城鎮</label>
+<small id="support"></small></fieldset><p><a id="moreMaps">查看這份資料的所有製圖連結</a></p><p id="legend"></p>
 <div class="actions"><button id="draw" disabled>用 Python 製圖</button><button class="alt" id="copy" disabled>複製製圖連結</button><a id="source">查資料來源</a></div>
 </div>
 <p role="status" id="status">準備資料中…</p>
@@ -48,4 +51,4 @@ main{padding-inline:clamp(14px,4vw,44px);margin:auto}main a{overflow-wrap:anywhe
 <div id="result"><img id="preview" alt=""></div>
 <details><summary>處理過程與數值</summary><p id="credit"></p><p id="note"></p><div class="table"><table id="values"></table></div></details></section>
 <p><a href="studio/">AI 製圖目錄</a>　<a href="stat_plot.py">查看 Python 程式</a></p></main>
-<script src="print.js"></script><script type="module" src="stats.js?v=10"></script><script type="module" src="teacher-guide.js"></script></body></html>
+<script src="print.js"></script><script type="module" src="stats.js?v=11"></script><script type="module" src="teacher-guide.js"></script></body></html>

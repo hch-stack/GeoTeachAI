@@ -8,7 +8,7 @@ class StudioCatalogTests(unittest.TestCase):
         cards, catalog = read('api/cards'),read('studio/catalog')
         extra=read('studio/extra')
         self.assertEqual(set(cards)|set(extra),set(catalog))
-        self.assertEqual(len(set(extra)-set(cards)),18)
+        self.assertEqual(len(set(extra)-set(cards)),21)
         mapped = {r['id'] for r in read('api/stat-all').values()}-{'ETOPO'}
         mapped.update(extra)
         for k,r in catalog.items():
@@ -40,7 +40,7 @@ class StudioCatalogTests(unittest.TestCase):
             elif cfg.get('county') or cfg['kind']=='contour':
                 self.assertEqual(r['layers'],[])
             else:
-                self.assertEqual(set(r['layers']),{'rivers','latitude'})
+                self.assertEqual(set(r['layers']),{'rivers','latitude','rail','streams','places'})
             for key in ('overlay','data','boundary'):
                 if r[key]:
                     self.assertTrue((OUT.parent/r[key].removeprefix(SITE)).is_file(),slug)

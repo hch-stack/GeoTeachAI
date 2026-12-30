@@ -12,7 +12,7 @@ def configurations():
     result=official()
     for card, entries in result.items():
         for item in entries:
-            item.update(id=card,geo='county',metric=item['title'].split('縣市')[-1],
+            item.update(id=card,geo='county',layers=['rivers','latitude','rail','streams','places'],metric=item['title'].split('縣市')[-1],
                         column=2,namecol=0,yearcol=1,filtercol=None,
                         signature=local_signature(json.loads(Path('studio-tw/'+card+'.json').read_text())))
     def add(k,year,credit,specs,yearcol=None,namecol=0,filtercol=None):
@@ -22,7 +22,7 @@ def configurations():
         for label,column,unit,*filterval in specs:
             result.setdefault(k,[]).append(dict(id=k,area=area,metric=label,title=year+' '+area+'｜'+label,
                 geo='town' if city else 'county',kind='shade' if k=='C22' else 'proportional',
-                year=year,unit=unit,limit=cards[k]['limit'],layers=[] if city else ['rivers','latitude'],
+                year=year,unit=unit,limit=cards[k]['limit'],layers=[] if city else ['rivers','latitude','rail','streams','places'],
                 credit=credit+' · 政府資料開放授權條款第 1 版 · GeoTeachAI 節錄',
                 source='https://hch-stack.github.io/GeoTeachAI/data/'+k+'.html',
                 column=column,namecol=namecol,yearcol=yearcol,filtercol=filtercol,
@@ -70,13 +70,8 @@ def render(cfg,rows,geo,overlay):
     if cfg.get('layers'):
         if town:raise ValueError('臺中各區未提供額外圖層。')
         # cartography uses the full-width frame for both shade and proportional symbols.
-        paths,legend,source=overlay_paths(dict(cfg,kind='shade'),shapes,overlay)
-        i=body.find('<circle cx=')
-        if i<0:i=len(body)
-        body=body[:i]+paths+body[i:]+text(24,h-25,legend,14,part='legend')
-        if source:body+=text(970,h-25,source,14,'end')
-        h+=26
-        note+=' · '.join(s for s in [legend,source] if s)+'。參考圖層不代表統計年份的變化或因果關係。'
+        body,h,layer_note=compose_layers(body,h,dict(cfg,kind='shade'),shapes,overlay)
+        note+=layer_note
     title=cfg['title']+'（'+cfg['unit']+'）'
     result=svg(text(22,36,title,20,part='title')+body+text(22,h-16,cfg['credit'],14),h)
     return json.dumps([result,note+cfg['limit'],table])

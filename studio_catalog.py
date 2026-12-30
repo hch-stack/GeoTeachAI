@@ -14,7 +14,7 @@ STATUS = {'source':'來源線索，須另行取值查證','csv':'可下載試算
           'live':'須連線取值，工坊未配對底圖','map':'工坊可直接製圖'}
 RULES = ('只使用列出的製圖網址，依年份、地區、單位及指標核對。缺值不可補零，不能以相近指標取代。'
          '可在網址後加 &layers= 及該圖支援的英文圖層代碼，以半形逗號分隔。'
-         'rivers 選錄河段、latitude 選錄緯線（臺灣僅北緯 23.5°）、cities 選錄城市（僅供定位，非城市統計）。不加圖層時省略整個 layers 參數。')
+         'rivers 選錄河段、latitude 選錄緯線（臺灣僅北緯 23.5°）、cities 選錄城市（僅供定位，非城市統計）。全臺另有 places 選錄城鎮、rail 臺鐵車站（未列觀測日，不含路線）、streams 補充河段（非完整河網）。不加圖層時省略整個 layers 參數。')
 STYLE = '''body{font:17px/1.75 system-ui,sans-serif;color:#203b34;background:#faf9f4;margin:auto;max-width:50rem;padding:1rem 5%;overflow-wrap:anywhere}a{color:#095c49;text-underline-offset:.2em}nav{padding:.7em 0}h1{font-size:1.7em;line-height:1.4}h2{font-size:1.2em}section{padding:.75em 1em;border-radius:1em;background:white;margin:1em 0}li{margin:.6em 0}small{display:block;color:#465850}'''
 
 def read(path):
@@ -38,36 +38,38 @@ def layers(r):
     if r.get('geo')=='world':
         return ['rivers','latitude','cities']
     if r.get('geo') in ('town','county'):
-        return ['rivers','latitude']
+        return ['rivers','latitude','rail','streams','places']
     raise ValueError(r)
 
 def extend(cards, themes, maps, groups):
-    import studio_points, studio_local, studio_regions, studio_audit
+    import studio_surface,studio_market,studio_points, studio_local, studio_regions, studio_audit
     extra={}
     themes['twlocal']='臺灣縣市專題 · 刑案、所得及人口'
-    for engine,module in [('points',studio_points),('local',studio_local),('regions',studio_regions)]:
+    themes['grid']='地形與土地覆蓋格網'
+    for engine,module in [('surface',studio_surface),('market',studio_market),('points',studio_points),('local',studio_local),('regions',studio_regions)]:
         for key,rows in module.configurations().items():
             assert key not in groups
             supplement=key not in cards
             if supplement:
                 c=rows[0]
-                cards[key]=dict(title=c['title'],links=[c['source']],url=c['source'],
-                                period=c['year'],limit=c['limit'],browse='twlocal')
+                cards[key]=dict(title=c.get('label',c['title']),links=[c['source']],url=c['source'],
+                                period=c['year'],limit=c['limit'],browse='grid' if engine=='surface' else 'twlocal')
             card=cards[key]
             extra[key]=rows
             for i,r in enumerate(rows,1):
                 slug=f'{key}-{i}'
                 geo=r.get('geo','world')
                 path=('studio-tw/' if supplement else 'api/')+key+'.json'
+                path=r.get('dataPath',path)
                 r.update(id=key,engine=engine,slug=slug,geo=geo,label=card['title'],
                          dataPath=path,url=SITE+'studio.html?map='+slug)
                 r.setdefault('source',card['url'])
                 r.setdefault('metric',r['title'])
-                method={'shade':'分層設色圖，限本圖分級','proportional':'比例符號圖，圓面積表示總量',
+                method={'terrain':'地形分層設色圖','cover':'土地覆蓋類別圖','shade':'分層設色圖，限本圖分級','proportional':'比例符號圖，圓面積表示總量',
                         'point':'位置圖，僅標示樣點','extent':'範圍圖，非實際邊界','route':'剖面路線圖，非交通線'}[r['kind']]
                 row={k:r[k] for k in ('id','year','title','unit','area','layers','url','limit')}
                 row.update(method=method,card=card['url'],sources=card['links'],data=SITE+path,
-                           boundary=SITE+'geo/'+geo+'.json',
+                           boundary=SITE+'geo/'+geo+'.json' if geo else None,
                            overlay=SITE+('overlay-world.json' if geo=='world' else 'overlay-tw.json') if r['layers'] else None)
                 groups[key].append(row)
                 maps[slug]=row
@@ -108,11 +110,11 @@ def publish():
         name=key+'.html'
         card=cards.get(key)
         title=card['title'] if card else relief['title']
-        credit=card.get('limit','') if card else relief['credit']
+        credit=rows[0]['limit'] if key in ('C45','C46') else card.get('limit','') if card else relief['credit']
         if key=='G-WB5104':
             credit='2022 是資料欄位。長期平均降水深度不代表 2022 單年實測雨量。'+credit
         source=' · '.join(link(u,'原始來源 '+str(i)) for i,u in enumerate(rows[0]['sources'],1))
-        header=link(rows[0]['card'],'資料與限制')+' · '+link(rows[0]['data'],'製圖資料 JSON')+' · '+source+'<p>'+escape(credit)+'</p><p>'+escape(RULES)+'</p>'
+        header=link(ROOT+'mix-'+key+'.html','選圖層，複製完整網址')+' · '+link(rows[0]['card'],'資料與限制')+' · '+link(rows[0]['data'],'製圖資料 JSON')+' · '+source+'<p>'+escape(credit)+'</p><p>'+escape(RULES)+'</p>'
         if card:
             if card.get('csv'):
                 header+=link(card['csv'],'下載 CSV')
@@ -141,6 +143,10 @@ def publish():
         catalog[key]=item
         by_theme[c['browse']].append(item)
     dump('catalog.json',catalog)
+    import studio_gaps
+    studio_gaps.publish()
+    import studio_routes
+    studio_routes.publish(groups,catalog)
     sections=''
     for key,title in themes.items():
         items=sorted(by_theme[key],key=lambda d:(not d['maps'],d['id']))
@@ -154,7 +160,7 @@ def publish():
             page(key+'-'+str(i//24+1)+'.html',title+' · 第 '+str(i//24+1)+' 頁','分頁　'+nav+'<ul>'+body+'</ul>'+nav)
     examples=''
     asian='G-WB5104-2022-value-shade-asia'
-    for slug in [asian if asian in maps else 'C75-2022-value-shade-asia','FARMRICET-2025-area-symbol-town','C08-2025-rate-shade-county']:
+    for slug in ['TWCR2025-1','C45-1',asian if asian in maps else 'C75-2022-value-shade-asia','FARMRICET-2025-area-symbol-town','C08-2025-rate-shade-county']:
         r=maps[slug]
         url=r['url']+'&layers='+','.join(r['layers'])
         examples+='<li>'+escape(r['area']+' · '+r['title']+('，非單年實測' if slug==asian else ''))+'<br>'+link(url,url)+'</li>'
@@ -165,12 +171,12 @@ def publish():
         assert set(chosen.split(','))<=set(regions[region]['layers'])
         url=SITE+'blank.html?region='+region+'&mode=blank&layers='+chosen
         blank+='<li>'+label+'<br>'+link(url,url)+'</li>'
-    page('index.html','地理製圖速查', '<section>'+link(ROOT+'available.html','依指標找可直接開啟的地圖')+
-         '<p>'+link(ROOT+'twlocal-1.html','臺灣刑案、所得與人口')+' · '+link(ROOT+'T3903.html','臺鐵車站')+' · '+link(ROOT+'audit.csv','314 張試算卡審查表')+'</p>'+
-         '<p>'+escape(RULES)+'</p>各圖以列出的支援圖層為準。臺灣全臺縣市或鄉鎮圖可加河川、緯線。單縣市及等值線圖不可另加圖層。</section>'
+    page('index.html','地理製圖速查', '<section>'+link(ROOT+'mix.html','依主題和圖層找完整網址')+' · '+link(ROOT+'available.html','依指標找可直接開啟的地圖')+
+         '<p>'+link(ROOT+'grid-1.html','地形與土地覆蓋')+' · '+link(ROOT+'gaps.html','其他資料能怎麼用？')+' · '+link(ROOT+'twlocal-1.html','臺灣刑案、所得與人口')+' · '+link(ROOT+'T3903.html','臺鐵車站')+' · '+link(ROOT+'audit.csv','314 張試算卡審查表')+'</p>'+
+         '<p>'+escape(RULES)+'</p>各圖以列出的支援圖層為準。臺灣全臺縣市或鄉鎮圖可加河川、緯線、選錄城鎮及臺鐵車站。單縣市及等值線圖不可另加圖層。</section>'
          '<h2>統計地圖組合範例</h2><ul>'+examples+'</ul><h2>純空白地圖</h2>'+
          link(SITE+'workshop/guide.txt','查底圖範圍與專用圖層代碼')+'<ul>'+blank+'</ul><h2>依主題核對資料卡</h2><p>'+
-         str(len(catalog))+' 張資料卡（含 18 張工坊專題）中有 '+str(len(groups)-1)+' 張可直接製圖。另有 ETOPO 地形底圖，共 '+str(len(maps))+
+         str(len(catalog))+' 張資料卡（含 21 張工坊專題）中有 '+str(len(groups)-1)+' 張可直接製圖。另有 ETOPO 地形底圖，共 '+str(len(maps))+
          ' 組設定。其他資料請先確認原始來源及適用範圍。</p><ul>'+sections+'</ul>'+
          '<h2>程式讀取</h2>'+link(ROOT+'catalog.json','全部資料卡與製圖狀態 JSON')+' · '+link(ROOT+'maps.json','製圖設定與來源 JSON'))
 

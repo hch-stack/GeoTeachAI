@@ -14,7 +14,7 @@
 <h1>想找什麼地理資料？</h1>
 <p>查地理資料、核對來源，或用瀏覽器畫地圖。<br><a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/explore/">依問題找資料</a> · <a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/maps/">查數值、來源與 Python 製圖連結</a> · <a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/digest/">全庫輕量版</a> · <a class="mapstart" href="https://hch-stack.github.io/GeoTeachAI/studio.html">地理製圖工坊</a></p>
 <form action="directory.html" role="search"><svg aria-hidden="true" class="i"><use href="#hub1"/></svg><input type="search" name="q" aria-label="搜尋資料" placeholder="例如 臺中市、高齡、東京"><button>搜尋</button></form>
-<details><summary>想讓 AI 幫忙畫地圖？</summary>指定疊圖時，把 stats.html?map= 改為 studio.html?map=，保留圖號並加 &amp;layers=rivers,latitude,cities，只留指定且支援的河川、緯線、城市。全臺不加城市，單縣市及等值線不疊圖。把本站網址貼給 AI，說明地區、主題和年份。請它先查來源與單位，再從<a href="https://hch-stack.github.io/GeoTeachAI/studio/">地理製圖工坊 AI 速查</a>選擇相容的底圖、資料和圖層，提供可直接開啟的製圖網址。若沒有相符資料，請說明缺少什麼。</details>
+<details><summary>想讓 AI 幫忙畫地圖？</summary>把首頁網址貼給 AI，說明地區、年份和想比較的資料。例如「請畫 2025 年臺灣各縣市人口分布，疊上臺鐵車站」。<br>請 AI 從<a href="https://hch-stack.github.io/GeoTeachAI/studio/mix.html">完整疊圖網址</a>按主題找圖，核對來源後照抄符合全部圖層的連結。若缺資料，說明缺項。<br>統計圖使用 studio.html?map=圖號，依支援清單加 &amp;layers= 和指定代碼，逗號分隔。河川 rivers、緯線 latitude、城市 cities，臺灣全臺可選臺鐵車站 rail、補充河段 streams 與城鎮 places（取代 cities）。</details>
 <div class="hot"><span>常用主題</span><a href="comparedata/population.html">世界人口</a><a href="directory.html?q=高齡">人口老化</a><a href="topics/climate.html">氣候</a><a href="agriculture.html">臺灣農業</a><a href="directory.html?q=地震">地震</a></div>
 </div>
 <div class="wrap">

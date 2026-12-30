@@ -1,5 +1,5 @@
 """Reviewed data only. Uses chart.py in the same Python runtime."""
-import random, zlib, array, sys
+import random, zlib, array, sys, hashlib
 
 def inside(x,y,ring):
     odd=False
@@ -123,11 +123,19 @@ def overlay_paths(cfg,shapes,overlay):
     """Use the projected metres of the basemap, including cartography's reversed y axis."""
     layers=cfg['layers']
     world=cfg.get('geo')=='world'
-    allowed={'rivers','latitude','cities'} if world else {'rivers','latitude'}
+    allowed={'rivers','latitude','cities'} if world else {'rivers','latitude','rail','streams','places'}
     if (cfg.get('geo') not in ('world','county','town') or cfg.get('county') or cfg['kind']=='contour'
             or not isinstance(layers,list) or any(k not in allowed for k in layers)
             or len(set(layers))!=len(layers) or not overlay or overlay.get('epsg')!=(8857 if world else 3826)):
         raise ValueError('圖層與底圖不相容。')
+    # Fail closed if a cached map pack or a changed station feed is paired with this renderer.
+    for layer,digest in [('places','1ec1d180974863d2f6b827d0795aec31829e1ed3394a0f2567e0c0bf49b1bd4e'),
+                         ('rail','42d7031dab2e54fe9d90eae75e05e1966bf16297fb34ee6cf8341bde0de2f9b0'),
+                         ('streams','85a48d1999c6b2dd69cab6b29584435c55a8bfae926803ae5abec363ccd3005e')]:
+        if layer in layers:
+            snapshot=json.dumps(overlay.get(layer),ensure_ascii=False,separators=(',',':'),sort_keys=True)
+            if hashlib.sha256(snapshot.encode()).hexdigest()!=digest:
+                raise ValueError('參考圖層版本不符，請重新載入。')
     rings=[r for _,_,_,parts in shapes for r in parts if world or
            all(-50000<=x<=370000 and -2930000<=y<=-2400000 for x,y in r)]
     xs,ys=zip(*(p for r in rings for p in r))
@@ -160,14 +168,42 @@ def overlay_paths(cfg,shapes,overlay):
             parts=[[(x,y) for x,y in overlay['latitude'][0] if x0<=x<=x1]]
         body+=lines(parts,'#482763',' stroke-dasharray="8 5"')
         labels.append('虛線為選錄緯線' if world else '虛線為北緯 23.5°')
+    if 'streams' in layers:
+        extra=[seg for group in overlay['streams'].values() for seg in group]
+        body+=lines(extra,'#015d7c',' stroke-dasharray="3 1.5"')
+        labels.append('短虛線為補充選錄河段')
     if 'rivers' in layers:
         paths=overlay['rivers']
         if world:
             paths=paths[cfg['region']] if cfg.get('region') else [p for group in paths.values() for p in group]
         body+=lines(paths,'#1153a0')
         labels.append('白邊實線為選錄河段')
-        if not world:sources.append('經濟部水利署 RIVERLIN（政府資料開放授權條款第 1 版）')
+    if not world and ('rivers' in layers or 'streams' in layers):
+        sources.append('經濟部水利署 RIVERLIN')
     body+='</g>'
+    if 'rail' in layers:
+        body+='<g id="tra-stations">'
+        for code,name,x,y in overlay['rail']:
+            a,b=xy(x,y)
+            if not (x0<=x<=x1 and y0<=y<=y1):raise ValueError('車站超出圖幅，請確認全臺底圖。')
+            body+=(f'<rect x="{a-1.5:.2f}" y="{b-1.5:.2f}" width="3" height="3" fill="#351334" stroke="white" stroke-width=".6">'
+                   f'<title>臺鐵 {html.escape(code)} {html.escape(name)}</title></rect>')
+        body+='</g>'
+        labels.append('方點為臺鐵車站（原表未列觀測日，密集處重疊）')
+        sources.append('國營臺灣鐵路股份有限公司 33425')
+    if sources:sources.append('政府資料開放授權條款第 1 版')
+    if 'places' in layers:
+        body+='<g id="town-places">'
+        for ident,name,town,x,y in overlay['places']:
+            if not (x0<=x<=x1 and y0<=y<=y1):raise ValueError('城鎮超出圖幅，請確認全臺底圖。')
+            a,b=xy(x,y)
+            path=f'M{a},{b-5:.2f}l5,5 -5,5 -5,-5 Z'
+            body+=f'<path d="{path}" fill="none" stroke="white" stroke-width="3.1"/>'
+            body+=(f'<path d="{path}" fill="none" stroke="#4e1020" stroke-width="1.55">'
+                   f'<title>城鎮 {html.escape(name)}（定位用）</title></path>')
+        body+='</g>'
+        labels.append('空心菱形為選錄城鎮')
+        sources.append('Natural Earth 5.1.2 · 1:1,000 萬')
     if 'cities' in layers:
         cities=[item for item in overlay['cities'].values() if item[1] in {s[0] for s in shapes}]
         if not cities:raise ValueError('此區沒有選錄城市。')
@@ -177,6 +213,25 @@ def overlay_paths(cfg,shapes,overlay):
         labels.append('圓點為選錄城市，非城市統計')
     if world and ('rivers' in layers or 'cities' in layers):sources.append('Natural Earth')
     return body,' · '.join(labels),' · '.join(sources)
+
+
+def compose_layers(body,h,cfg,shapes,overlay):
+    paths,legend,source=overlay_paths(cfg,shapes,overlay)
+    # Lines stay behind the symbols, station squares stay visible over them.
+    under,marker,over=paths.partition('<g id="tra-stations">')
+    if not marker:under,marker,over=paths.partition('<g id="town-places">')
+    i=body.find('<circle cx=')
+    if i<0:i=len(body)
+    body=body[:i]+under+body[i:]+marker+over+text(24,h-25,legend,14,part='legend')
+    h+=26
+    if source:
+        body+=text(24,h-25,source,14)
+        h+=26
+    note=' · '.join(s for s in [legend,source] if s)+'。參考圖層供定位，不代表統計年份的變化或因果關係。'
+    if 'rail' in cfg['layers']:note+='臺鐵 T3903 共 246 個站點，非路線、月臺或出入口。'
+    if 'streams' in cfg['layers']:note+='補充選錄 25 組名稱的簡化河段，非完整河網或流域。'
+    if 'places' in cfg['layers']:note+='選錄本島 15 處城鎮，僅供定位，不代表市中心、都市範圍或人口規模。'
+    return body,h,note
 
 def stat_render(cfg,rows,shapes,credit,overlay=None):
     k,kind=cfg['id'],cfg['kind']
@@ -213,14 +268,7 @@ def stat_render(cfg,rows,shapes,credit,overlay=None):
             body,h,note,table=totals(shapes,values,kind,cfg['unit'])
         note+=cfg['limit']
     if cfg.get('layers'):
-        paths,legend,source=overlay_paths(cfg,shapes,overlay)
-        # In symbol/dot maps keep statistical marks above the reference layers.
-        i=body.find('<circle cx=') if kind in ('symbol','dot') else -1
-        if i<0:i=len(body)
-        body=body[:i]+paths+body[i:]+text(24,h-25,legend,14,part='legend')
-        # Source must survive the teacher's optional hide-legend print setting.
-        if source:body+=text(970,h-25,source,14,'end')
-        h+=26
-        note+=' · '.join(s for s in [legend,source] if s)+'。圖層供定位，不代表統計年份的變化或因果關係。'
+        body,h,layer_note=compose_layers(body,h,cfg,shapes,overlay)
+        note+=layer_note
     result=svg(text(22,36,title,20,part='title')+body+text(22,h-16,credit+' · GeoTeachAI',14),h)
     return json.dumps([result,note,table])
