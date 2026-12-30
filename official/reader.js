@@ -31,3 +31,4 @@
     status.textContent=count?'符合 '+count+' 項':'找不到相符指標，請縮短關鍵字或搜尋全部資料。'
   }
 }
+import('../map-navigation.js')

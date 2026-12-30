@@ -382,3 +382,4 @@ async function start(){
  active=q.region;update()
 }
 start().catch(e=>{say(e.message+' ');const a=document.createElement('a');a.href='blank.html';a.textContent='回到預設地圖';$('status').append(a)})
+import('../map-navigation.js')
