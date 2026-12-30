@@ -18,3 +18,15 @@ python flow.zip '2025年臺灣鄉鎮市區年底戶籍65 歲以上人口占比' 
 若只要統計底圖可用 --no-overlay。總量用比例符號圖，比例或強度用分層設色圖。同指標比較以新年減舊年，百分比差值用百分點。同年不同指標只並列共同地區，地圖只呈現第一項。分位數分層是相對位置，差額圖請讀圖例，不以顏色判斷正負。
 
 圖層代號 rivers 為河川，cities 為世界城市，places 為臺灣城鎮，latitude 為緯線。僅用於判讀位置，並非當年觀測。圖層來源與說明請參考工坊及輸出紀錄。
+
+## Python 無法連網時
+
+請先下載 [offline.zip](https://hch-stack.github.io/GeoTeachAI/official/offline.zip)。它含有指標索引、年度 CSV、底圖與參考圖層。不需要安裝套件，執行時不需要網路。兩個版本都可加 --list 查詢名稱及年份。相同指標可能分成兩個年份區段，請依年份取用。
+
+```sh
+python offline.zip --list
+python offline.zip "2023年全球網際網路使用人口占比"
+python offline.zip "2025年臺灣鄉鎮市區年底戶籍人口數" --compare "2018年臺灣鄉鎮市區年底戶籍人口數"
+```
+
+離線模式報告固定標示 verified=false，snapshot_checked=true 只表示留存檔案內容符合版本紀錄。若上游資料修訂或驗證失敗，不得用離線結果掩蓋失敗。請說明原因並保留使用版本。維護者更新索引及工具後請執行 python flow_pack.py 重新產生兩個版本。

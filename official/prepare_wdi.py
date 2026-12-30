@@ -20,6 +20,12 @@ else:
 # WDI's annual snapshots are estimates where indicated by the publisher.
 # Deliberately omit AG.LND.PRCP.MM, a long-term mean, from annual comparisons.
 SERIES = """
+NY.GDP.MKTP.CD 國內生產毛額 當期美元 總量 各國統計機關等 按當年價格及匯率換算，跨年名目差額不等同實質成長。
+NY.GDP.PCAP.CD 平均每人國內生產毛額 當期美元／人 強度 各國統計機關等 當期美元GDP除以年中人口，非個人所得或購買力平價。
+IT.NET.USER.ZS 網際網路使用人口占比 % 百分比 國際電信聯合會 近三個月曾使用網際網路的人口占比，非家戶連線率。
+NV.AGR.TOTL.ZS 農林漁業附加價值占GDP比率 % 百分比 各國統計機關等 包含林業與漁業，不代表農業就業人口比率。
+NV.IND.TOTL.ZS 工業附加價值占GDP比率 % 百分比 各國統計機關等 工業包含營建業，不等於製造業。
+NV.SRV.TOTL.ZS 服務業附加價值占GDP比率 % 百分比 各國統計機關等 各產業加總可能因稅及補貼等因素不等於百分之百。
 SP.POP.TOTL 總人口 人 總量 聯合國等 年中居住人口估計，不以國籍或戶籍為限。
 SP.POP.65UP.TO.ZS 65歲以上人口占比 % 百分比 聯合國 含65歲，分母為全體人口，非老化指數。
 SP.POP.0014.TO.ZS 0至14歲人口占比 % 百分比 聯合國 年齡含首尾，分母為全體人口。
@@ -70,8 +76,13 @@ def build(cache, output):
         series = 'wdi'+code.lower().replace('.', '')
         source = 'https://data.worldbank.org/indicator/'+code
         terms = 'https://databank.worldbank.org/metadataglossary/world-development-indicators/series/'+code
+        if code in ('NY.GDP.MKTP.CD','NY.GDP.PCAP.CD'):
+            terms=source
         license_text = re.sub('<[^>]+>', ' ', cached(cache/(series+'lic'), terms).decode())
-        if not re.search(r'License Type\s+CC BY-4\.0\b', license_text):
+        if terms==source:
+            if not re.search(re.escape('"'+code+'",')+r'.{0,20}"License_Type".{0,40}"CC BY-4.0"', license_text):
+                raise ValueError('Check WDI indicator licence: '+code)
+        elif not re.search(r'License Type\s+CC BY-4\.0\b', license_text):
             raise ValueError('Check licence: '+code)
         meta = json.loads(cached(cache/series, 'https://api.worldbank.org/v2/indicator/'+code+'?format=json'))[1]
         info, = [m for m in meta if m['id']==code and m['source']['id']=='2']

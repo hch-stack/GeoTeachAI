@@ -19,3 +19,23 @@ except Exception as e:
     with zipfile.ZipFile(base/'flow.zip','w') as z:
         for k,data in files.items():
             z.writestr(zipfile.ZipInfo(k),data)
+
+def offline():
+    """Release step. CI compares decompressed entries for zlib portability."""
+    root=Path('official')
+    with zipfile.ZipFile(root/'flow.zip') as live, zipfile.ZipFile(root/'offline.zip','w') as out:
+        def add(name,data):
+            out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
+        for name in live.namelist():
+            data=live.read(name)
+            if name=='__main__.py':data=data.replace(b'main()',b'main(offline=True)')
+            add(name,data)
+        for path in [root/'finder.json',*sorted((root/'groups').glob('*.json')),
+                     *[root/(k+'.csv') for k in json.loads((root/'sources.json').read_text())],
+                     *[Path('geo/'+k+'.json') for k in ('world','county','town')],
+                     Path('overlay-world.json'),Path('overlay-tw.json')]:
+            add(path.as_posix(),path.read_bytes())
+
+if __name__=='__main__':
+    publish()
+    offline()

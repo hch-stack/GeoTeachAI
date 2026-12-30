@@ -314,7 +314,7 @@ function pairTable(a,b,result,names){
  box.append(detail)
 }
 async function standard(data,py,token,preset=null){
- const refs=preset?.refs||await request('official/sources.json?v=8')
+ const refs=preset?.refs||await request('official/sources.json?v=9')
  const scope=/^[A-Z]{3}$/.test(data.values.keys().next().value)?'world':data.values.keys().next().value.length===3?'county':'town'
  const key=Object.keys(refs).find(k=>refs[k].title===data.title&&refs[k].year===data.year&&refs[k].scope===scope)
  let note='來源為檔案自述，尚未查證。'
@@ -394,7 +394,7 @@ async function officialMap(){
  status('正在核對資料來源和檔案版本…')
  try{
   if(args.getAll('官方').length!==1||args.size!==1+Number(args.has('比較'))||!args.get('官方')||args.has('比較')&&!args.get('比較'))throw Error()
-  const refs=await request('official/sources.json?v=8')
+  const refs=await request('official/sources.json?v=9')
   const keyFor=name=>Object.keys(refs).find(k=>officialName(refs[k])===name.replaceAll('台','臺'))
   const key=keyFor(args.get('官方')),other=args.has('比較')?keyFor(args.get('比較')):null
   if(!key||other===undefined)throw Error()

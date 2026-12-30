@@ -123,7 +123,14 @@ def population(raw,year):
         if len(row)!=210 or row[0]!=str(year-1911)+'12':
             raise ValueError('不是指定年十二月資料。')
         code,place=row[1:3]
-        if (not re.fullmatch(r'[0-9]{11}',code) or TOWN_CODES.get(place)!=code[:8]
+        if year in (2018,2019):place=place.replace("\u3000","")  # 舊表在單字區名補全形空白，仍須核對代碼。
+        # 舊版分所按代碼及名稱雙重對應。保留完整村里代碼檢查重複。
+        prefix=code[:8]
+        if year in (2018,2019):
+            district={('64000051','高雄市三民一'):'高雄市三民區',('64000052','高雄市三民二'):'高雄市三民區',
+                      ('64000121','高雄市鳳山一'):'高雄市鳳山區',('64000122','高雄市鳳山二'):'高雄市鳳山區'}.get((prefix,place))
+            if district:place,prefix=district,TOWN_CODES[district]
+        if (not re.fullmatch(r'[0-9]{11}',code) or TOWN_CODES.get(place)!=prefix
                 or code in villages or not row[3] or not all(x.isdecimal() for x in row[4:])):
             raise ValueError('村里代碼、地名或數值異常。')
         villages.add(code)
@@ -135,7 +142,8 @@ def population(raw,year):
         for i,v in enumerate(values):
             totals[i]+=v
     if set(towns)!=TOWNS or (len(villages),sum(v[1] for v in towns.values()))!={
-            2023:(7748,23420442),2024:(7748,23400220),2025:(7752,23299132)}[year]:
+            2018:(7760,23588932),2019:(7760,23603121),2020:(7760,23561236),
+            2021:(7734,23375314),2022:(7748,23264640),2023:(7748,23420442),2024:(7748,23400220),2025:(7752,23299132)}[year]:
         raise ValueError('村里數或人口總數與核定快照不同。')
     result={}
     for place,(homes,pop,male,female,child,working,senior) in towns.items():
@@ -178,11 +186,11 @@ def agricultural(raw,year,code):
 
 
 def pairs(name,raw):
-    match=re.fullmatch(r'twlocal([a-z0-9]+)(202[345])',name)
+    match=re.fullmatch(r'twlocal([a-z0-9]+)(201[89]|202[0-5])',name)
     if not match:
         raise ValueError('無此臺灣鄉鎮資料表。')
     metric,year=match.groups()
-    if metric[:3] in CROPS and metric[3:] in ('area','harvest'):
+    if int(year)>=2023 and metric[:3] in CROPS and metric[3:] in ('area','harvest'):
         data,_=agricultural(raw,int(year),metric[:3])
         col=0 if metric[3:]=='area' else 3
         return sorted((place,values[col]) for place,values in data.items())

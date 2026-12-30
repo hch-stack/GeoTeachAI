@@ -31,7 +31,13 @@ def normalize(label):
     text=re.sub(r'^(?:請)?(?:幫我)?(?:繪製|畫出|畫|製作)?(?:一張)?','',text)
     text=text.replace('臺灣各鄉鎮市區','臺灣鄉鎮市區').replace('臺灣各縣市','臺灣縣市').replace('全球各國','全球')
     text=text.replace('全年產量','全年收量')
-    return text.removesuffix('地圖')
+    text=text.removesuffix('地圖')
+    text=text.replace('全球各國','全球').replace('世界各國','全球')
+    text=text.replace('臺灣各鄉鎮','臺灣鄉鎮')
+    text=re.sub('臺灣鄉鎮(?!市區)','臺灣鄉鎮市區',text)
+    text=text.replace('年底臺灣鄉鎮市區','年臺灣鄉鎮市區年底')
+    text=text.replace('年底高齡人口比例','年底戶籍65歲以上人口占比')
+    return text.replace('人均GDP（當期美元）','平均每人國內生產毛額').replace('GDP（當期美元）','國內生產毛額')
 
 def choose(label,compare='',topic='',read=reader):
     label=label.strip().replace('台','臺')

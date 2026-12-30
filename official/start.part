@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AI 查證與製圖｜GeoTeachAI</title><link rel="stylesheet" href="guide.css">
+<a href="../">← 地理教學 AI</a>
+<h1>選指標，再選年份</h1>
+<p>@@DATA@@</p>
+<p>老師可直接點下方指標，選「直接製圖」。若交給 AI，請說明地區、年份和想比較的資料。</p>
+<h2>AI 如何取用</h2>
+<p>依下方指標頁或 <a href="https://hch-stack.github.io/GeoTeachAI/official/finder.json">精簡目錄</a> 選年份。無法執行程式時，回傳該年「直接製圖」的完整網址及來源。不要只給首頁。找不到相符資料請說明，勿自行更換年份、口徑或尺度。</p>
+<p>能連網執行 Python 時，下載 <a href="https://hch-stack.github.io/GeoTeachAI/official/flow.zip">flow.zip</a>，執行 <code>python flow.zip "2023年全球總人口"</code>，把引號內換成所需年份和完整指標。只在 verified 為 true 時說明原表已核對。</p>
+<p>若 Python 無法連網，下載 <a href="https://hch-stack.github.io/GeoTeachAI/official/offline.zip">offline.zip</a> 後以相同方式執行，改用站內留存資料並說明未即時查證。<a href="flow.md">跨年比較與使用說明</a></p>
+<h2>查詢資料</h2>
+<p>找不到主題？<a href="../studio/zh.html">查其他地圖</a> · <a href="../directory.html">搜尋全部資料</a></p>
+<ul>@@LIST@@</ul></html>
