@@ -33,3 +33,17 @@ for(const heading of document.querySelectorAll('h1')){
   heading.after(box)
 }
 if(document.querySelector('link[href$="style.css"]')) import('./teacher-layout.js')
+
+// Spatial tools retain their individual controls and the original static links.
+if(path.startsWith('spatial/') && !document.querySelector('header,nav')){
+  const nav=document.createElement('nav')
+  nav.className='gt-spatial'
+  nav.setAttribute('aria-label','地理工具')
+  for(const [url,name] of [['./','GeoTeachAI'],['gis/index.html','下載圖層'],['charts.html','製圖']]){
+    const a=document.createElement('a')
+    a.href=new URL(url,root)
+    a.textContent=name
+    nav.append(a)
+  }
+  document.body.prepend(nav)
+}

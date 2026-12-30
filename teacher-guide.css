@@ -1,1 +1,5 @@
 aside.gt-next{margin:8px 0 18px;color:#405d4b;font:normal 16px/1.65 system-ui,sans-serif;letter-spacing:normal;text-align:left}
+.gt-spatial{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px;border-bottom:1px solid #cddfcc;margin:0 0 16px;padding-bottom:6px}
+.gt-spatial a{display:inline-block;color:#214638;font:600 15px/44px system-ui;text-underline-offset:4px}
+.gt-spatial a:first-child{margin-right:auto;font-size:18px;text-decoration:none}
+@media print{.gt-spatial{display:none}}

@@ -51,7 +51,8 @@ function navigation(){
   menu.append(toggle,panel)
   const groups = [
     ['常用',main],
-    ['資料',[['core.html','核心資料庫'],['atlas.html','界線與歷史地圖'],['external.html','外部資料來源']]],
+    ['資料與查證',[['core.html','核心資料庫'],['external.html','原始資料來源'],['official/start.html','查官方原表'],['rank/index.html','查排名與缺值']]],
+    ['地圖與分析',[['gis/index.html','下載地理圖層'],['atlas.html','界線與歷史地圖'],['compare.html','跨年比較'],['spatial/explore.html','空間分析']]],
     ['協助',[['./#ai-tools','AI 使用方式'],['ai.html','AI 與程式入口'],['https://forms.gle/mjpzQpvxg2ZSvfqYA','回報問題']]]
   ]
   for(const [title,items] of groups){
@@ -102,20 +103,156 @@ function home(){
   shelf.querySelector('h2').textContent='更多資料與工具'
   const more=one('.moreplots')
   if(more)shelf.append(more)
+  const groups=element('div','gt-groups')
+  const existing=new Map([...shortcuts.querySelectorAll('a')].map(a=>[a.getAttribute('href'),a]))
+  for(const [title,items] of [
+    ['查資料與來源',[['core.html','核心資料庫'],['official/start.html','查官方原表'],['external.html','外部資料來源']]],
+    ['看數值與比較',[['tables/index.html','直接讀數值'],['comparedata/index.html','跨年與跨區比較'],['rank/index.html','排名與缺值']]],
+    ['地圖與圖層',[['gis/index.html','下載地理圖層'],['atlas.html','歷史地圖與衛星影像'],['curriculum.html?maps=1','依課綱找底圖']]],
+    ['臺灣農業',[['crops.html','作物分布圖'],['agriculture.html','農業統計與農情查詢']]]
+  ]){
+    const col=element('section','')
+    col.append(element('h3','',title))
+    for(const [url,label] of items){
+      const a=existing.get(url)||link(url,label)
+      a.textContent=label
+      col.append(a)
+    }
+    groups.append(col)
+  }
+  shortcuts.before(groups)
+  if(!shortcuts.childElementCount)shortcuts.remove()
+  shelf.querySelector('.extras a[href="atlas.html"]')?.remove()
   const start=one('#entryURL')
   start.textContent=root.href
-  tools.querySelector('p').replaceChildren('複製首頁網址，貼給 AI 並說明地區、年份和想比較的資料。',link('handoff.html','幫我整理提問 →'),' · ',link('official/start.html','官方指標與查證'))
-  if(maps){
-    maps.textContent='數值與製圖連結'
-    tools.querySelector('p').append(' · ',maps,' · ',link('gis/index.html','下載地理圖層'),' · ',link('rank/index.html','查統計排名'))
-  }
+  tools.querySelector('p').replaceChildren('將網址貼給 AI，告訴它地區、年份和想比較的指標。',link('handoff.html','幫我整理提問 →'))
+  if(maps)maps.textContent='數值與製圖連結'
   const samples=one('#home .row a[href="charts.html"]')
   if(samples)samples.hash='catalog'
-  shortcuts.append(link('curriculum.html?maps=1','依課綱找底圖'))
+
+}
+
+// Search the existing text only. Keep every source URL and the original order.
+function filterList(items,anchor,label){
+  if(!anchor || !items.length)return
+  const box=element('div','gt-filter')
+  const field=element('input','')
+  field.type='search'
+  field.placeholder=label
+  field.setAttribute('aria-label',label)
+  const output=element('output','')
+  output.setAttribute('aria-live','polite')
+  box.append(field,output)
+  anchor.before(box)
+  const norm=s=>s.normalize('NFKC').toLowerCase().replaceAll('台','臺')
+  const sections=[...anchor.parentElement.querySelectorAll(':scope > h2')].map(title=>{
+    const children=[]
+    for(let el=title.nextElementSibling;el&&el.tagName!=='H2';el=el.nextElementSibling){
+      if(items.includes(el))children.push(el)
+    }
+    return {title,children}
+  })
+  const texts=items.map(item=>norm(item.textContent+' '+(item.dataset.keywords||'')))
+  function apply(){
+    const words=norm(field.value.trim()).split(/\s+/)
+    let n=0
+    items.forEach((item,i)=>{
+      item.hidden=!words.every(w=>texts[i].includes(w))
+      if(!item.hidden)n++
+    })
+    for(const {title,children} of sections){
+      if(children.length)title.hidden=children.every(item=>item.hidden)
+    }
+    output.textContent=n?'符合 '+n+' 筆':'沒找到資料，請縮短關鍵字。'
+  }
+  field.addEventListener('input',apply)
+  apply()
+  if(anchor.matches('ul')&&items.length>20)batches(items,output)
+}
+
+function guide(){
+  const main=one('main .narrow')
+  if(!main)return
+  const title=main.querySelector('h1')
+  const groups=[]
+  for(const child of [...main.children]){
+    if(child.matches('h2'))groups.push([child,[]])
+    else if(groups.length)groups.at(-1)[1].push(child)
+  }
+  const start=element('div','gt-ways')
+  start.append(link('handoff.html','交給我的 AI'),link('read.html','精簡閱讀頁'),link('gis/start.txt','GIS 圖層清單'))
+  const more=fold('完整索引、資料包與程式下載')
+  const first=groups[0]?.[0]
+  for(let x=title.nextElementSibling;x&&x!==first;){
+    const next=x.nextElementSibling
+    if(x.matches('p')&&x.querySelector('a')&&!x.id)more.append(x)
+    x=next
+  }
+  title.after(start)
+  const text=main.querySelector('pre#ai')
+  if(text){
+    const preview=fold('查看要複製的入口說明')
+    text.before(preview)
+    preview.append(text)
+  }
+  const summary=main.querySelector(':scope > p')
+  if(summary?.textContent.includes('資料卡'))summary.prepend('本頁分層目錄涵蓋範圍 · ')
+  const fallback=main.querySelector(':scope > section')
+  if(fallback?.querySelector('h2')?.textContent.includes('讀不到')){
+    const help=fold('AI 讀不到網頁時，改用這份範例')
+    fallback.before(help)
+    help.append(fallback)
+  }
+  if(first)first.before(more)
+  else main.append(more)
+  for(const [h,nodes] of groups){
+    const d=fold(h.textContent)
+    h.before(d)
+    if(h.id)d.id=h.id
+    h.remove()
+    d.append(...nodes)
+  }
+}
+
+function cardGuide(){
+  const article=one('main article')
+  if(!article)return
+  const source=[...article.querySelectorAll('section')].find(s=>s.querySelector('h2')?.textContent==='來源與使用方式')
+  const note=source?.querySelector('p')
+  if(!note)return
+  const box=element('div','gt-source')
+  const routes=element('div','gt-ways')
+  source.id ||= 'card-source'
+  routes.append(link(location.pathname+location.search+'#'+source.id,'查來源與授權'))
+  for(const [selector,id,label] of [['section','card-plots','選擇圖表'],['h2','card-values','查看數值']]){
+    const target=[...article.children].find(el=>el.matches(selector)&&
+      (selector==='section'?el.querySelector('h2')?.textContent==='用瀏覽器畫圖':el.textContent.startsWith('資料內容')))
+    if(target){
+      target.id ||= id
+      routes.append(link(location.pathname+location.search+'#'+target.id,label))
+    }
+  }
+  const head=article.querySelector('.page-head')
+  if(!head)return
+  box.append(element('b','','使用前先確認'),note,routes)
+  head.after(box)
+  const report=article.querySelector('a[href*="forms.gle"],a[href*="participate.html"]')
+  if(report?.parentElement.matches('article > p') && report.parentElement.childElementCount===1)article.append(report.parentElement)
 }
 
 function simplify(){
   const head=one('.page-head')
+  if(path==='ai.html')guide()
+  if(path==='compare.html')one('main h1')?.after(link('comparedata/index.html','查臺灣鄉鎮歷年人口或跨區比較 →','gt-related'))
+  if(path==='agriculture.html')one('main h1')?.after(link('crops.html','依作物找分布圖 →','gt-related'))
+  if(path.startsWith('topics/'))filterList([...document.querySelectorAll('.listing li')],one('.listing'),'在這個主題搜尋地名、年份或指標')
+  if(path==='resources.html')filterList([...document.querySelectorAll('main > details')],one('main > h2'),'搜尋來源或資料名稱')
+  if(path==='external.html'){
+    const first=one('main > details')
+    if(first)first.before(link('resources.html','更多自然與人文地理來源 →','gt-related'))
+  }
+  if(path==='atlas.html')one('#areas')?.after(link('gis/index.html','下載臺灣與世界界線、測站及河川圖層 →','gt-related'))
+  if(path==='core.html')one('#browse h1')?.after(link('rank/index.html','查統計排名與缺值 →','gt-related'))
   if(path==='directory.html' && head){
     const links=head.querySelector('.find-links')
     if(links)head.append(fold('其他資料目錄',links))
@@ -140,6 +277,8 @@ function simplify(){
   }
   if(path==='handoff.html'){
     const skill=one('#geo-skill')
+    const help=one('#handoff > h2')
+    if(help?.textContent.includes('讀不到'))help.textContent='AI 讀不到資料？改用下方工具'
     const last=one('#handoff > section:last-of-type')
     if(skill && last && last!==skill){
       const advanced=fold('進階設定與其他使用方式')
@@ -149,6 +288,7 @@ function simplify(){
     one('#handoff .kicker')?.remove()
   }
   if(path.startsWith('data/')){
+    cardGuide()
     const start=one('.card-start')
     if(start){
       const article=start.parentElement
@@ -200,7 +340,7 @@ function simplify(){
 
 // Keep the full filtered list in the document for printing and deep links.
 function batches(selector,status){
-  const rows=[...document.querySelectorAll(selector)]
+  const rows=Array.isArray(selector)?selector:[...document.querySelectorAll(selector)]
   if(!rows.length || !status)return
   const button=element('button','find-more','顯示更多')
   button.type='button'
