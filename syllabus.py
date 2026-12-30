@@ -9,6 +9,8 @@ def generate(cards,site,page,link,dump):
     rows=source['items']
     assert len(rows)==len({i['code'] for i in rows})==280
     from workshop.matching import publish,panel
+    from workshop.routing import supplements,supplement_panel
+    extra=supplements()
     exercises=publish(rows)
     levels=list(dict.fromkeys(i['stage'] for i in rows))
     note='學習內容依國家教育研究院《十二年國民基本教育課程綱要 社會領域》。主題、配對及提醒由 GeoTeachAI 整理。資料可能只支援部分探究，請核對年代與地區。'
@@ -18,7 +20,7 @@ def generate(cards,site,page,link,dump):
     body+='<p>國小涵蓋中、高年級社會領域，部分條目尚無地理資料。國中與普高列地理學習內容。</p>'
     reverse={}
     Path('api/lessons').mkdir(exist_ok=True)
-    lookup={'instructions':'依 code 或 alias 精確比對。讀 url，先查 task、practice（如有）、gap、method，再讀 cards。source 須回原站，csv 只支援部分問題。依欄位核算，從 charts 選完全符合的網址，無合適設定時明說。無資料不得猜值。','items':[]}
+    lookup={'instructions':'依 code 或 alias 精確比對。讀 url，先查 task、practice（如有）、supplement（延伸讀圖，僅支援部分探究）、gap、method，再讀 cards。source 須回原站，csv 只支援部分問題。依欄位核算，從 charts 選完全符合的網址，無合適設定時明說。無資料不得猜值。','items':[]}
     body+='<p>先看「試著做」和「還要查什麼」，再選資料。想用自己的 AI？按「複製給 AI」，貼到對話中。若讀不到網址，可自行下載試算表交給 AI。</p>'
     for item in rows:
         stage,theme,code,content=[item[k] for k in ('stage','topic','code','content')]
@@ -39,6 +41,9 @@ def generate(cards,site,page,link,dump):
         if code in exercises:
             item['map_exercises']=exercises[code]
             body+=panel(exercises[code])
+        if code in extra:
+            item['supplement']=extra[code]
+            body+=supplement_panel(extra[code])
         for heading,key in [('試著做','task'),('建議方法','method'),('還要查什麼','gap')]:
             body+='<p class="'+key+'"><strong>'+heading+'</strong>　'+e(item[key])+'</p>'
         if 'practice' in item:
@@ -63,6 +68,8 @@ def generate(cards,site,page,link,dump):
             body+='<p>延伸閱讀　'+link(ref['url'],ref['title'])+'</p>'
         dump(path,item)
         prompt=f"請協助我教{stage}「{code} {content}」。{item['task']}{item.get('practice','')}\n請先讀 {site+path} ，核對原始來源、地區、年份、單位和欄位。{item['gap']} 若有合適數據，列出算法並用 Python 製圖或提供符合需求的 charts 網址。請區分已執行和建議步驟，列出引用來源。讀不到請告訴我要提供哪些資料，勿猜數字、網址或因果。"
+        if code in extra:
+            prompt+='\n延伸讀圖僅供部分探究。'+extra[code]['title']+' '+extra[code]['url']+' '+extra[code]['note']
         body+=f'<button data-copy="ask-{slug}">複製給 AI</button>　'+link(path,'AI 資料入口')+f'<details><summary>查看提問內容</summary><pre id="ask-{slug}">'+e(prompt)+'</pre></details>'
         body+=f'<p>'+link(item['official'],'課綱原文 · 第 '+str(item['page'])+' 頁')+'　'+link('participate.html?type=suggest&code='+code,'推薦這一條的資料')+'</p></details>'
     body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=6"></script>'

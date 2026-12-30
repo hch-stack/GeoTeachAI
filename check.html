@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>核對組卷網址｜GeoTeachAI</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="workshop/ui.css">
+<style>
+main{max-width:780px;margin-bottom:50px}form,#result{background:white;padding:clamp(16px,4vw,28px);border-radius:16px;border:1px solid #d7e1d6;margin:16px 0}
+textarea{height:5.8em;resize:vertical;padding:11px;border:1px solid #94ac9e;border-radius:8px;font:inherit;color:inherit;display:block;margin:8px 0 16px}
+label{font-weight:700}label span,details,footer,.note{font-size:14px;font-weight:400}
+.actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+#open{display:inline-block;background:#245b41;color:white;border-radius:9px;padding:10px 15px;text-decoration:none}
+#result{overflow-wrap:anywhere}#rows>div{padding:10px 0;border-top:1px solid #e4ebe3;display:grid;grid-template-columns:6em 1fr;gap:6px}
+#rows span{display:block}#rows .warn,#issues{color:#903c1e}#issues{padding-left:1.4em}
+#issues:empty{display:none}.note{color:#496956;margin:8px 0}header nav a{display:block!important}
+</style></head>
+<body><header><a href="./"><img src="logo.svg" alt="">GeoTeachAI</a><nav><a href="exam.html">跨主題組卷</a></nav></header>
+<main><div class="head"><h1>核對組卷網址</h1>輸入要考的內容，就能產生教師網址。已有 AI 的組卷網址，也能一起核對。</div>
+<form id="checker" autocomplete="off">
+<label for="need"><i>1</i>我想怎麼出題？</label>
+<textarea id="need" maxlength="500" required placeholder="國一，盆地一題，限臺北盆地、埔里盆地，黑白甲乙卷，題點不重複"></textarea>
+<label for="answer"><i>2</i>AI 給我的網址 <span>可留白</span></label>
+<textarea id="answer" maxlength="6000" spellcheck="false" placeholder="貼上本站 exam.html 或 inquiry.html 網址"></textarea>
+<div class="actions"><button class="green" id="submit" disabled>產生或核對網址</button><button type="button" id="example">試填範例</button></div>
+<p id="notice" class="note" role="status">正在讀取題庫…</p>
+<details><summary>怎麼寫比較準？</summary>
+<p>請寫年級、每個主題的題數和卷別。每卷各主題最多 6 題。限定地名時，請緊接該主題寫「限」及完整名稱。多個地名用頓號分開。</p>
+<p>例：國二，臺灣山脈和臺灣河川各兩題，黑白甲乙卷，題點不重複。</p>
+<p>例：高一，氣候圖一題限東京，彩色單卷。</p>
+<p>跨主題組卷可核對年級與題數。未寫卷別會預設甲乙卷，未寫色彩會預設黑白。兩卷題點不重複仍可能有相同答案。檢查過程只在本機進行，不會連到貼入的網址。</p>
+<p>跨圖層探究為固定題組，只核對主題、卷別與色彩，不保證年級。例：國二，想做世界港口貨櫃量結合緯度的跨圖層讀圖練習，黑白甲乙卷。</p>
+<a href="inquiry.html?topic=tw">查看跨圖層探究</a> · <a href="workshop/assign.html">查閱主題與題點名稱</a></details>
+</form>
+<section id="result" hidden tabindex="-1"><h2 id="summary"></h2><ul id="issues"></ul><div id="rows"></div>
+<p class="note" id="hint"></p>
+<div class="actions"><a id="open" hidden>開啟教師組卷</a><button type="button" id="copy" hidden>複製網址</button></div>
+<textarea id="manual" readonly aria-label="教師組卷網址" hidden></textarea>
+</section>
+<footer>教師網址含解答線索。請只將學生卷 PDF 提供給學生。　<a href="workshop/assign.html">組卷速查</a></footer>
+</main><script defer src="workshop/links.js?v=8"></script><script defer src="workshop/check8.js?v=8"></script></body></html>
