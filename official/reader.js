@@ -1,11 +1,8 @@
 // Keep the full instructions and all 68+ links in the initial response.
 {
-  const form=document.querySelector('form')
   const instructions=document.querySelector('h2')
   const list=document.querySelector('ul')
-  const quick=form.nextElementSibling.nextElementSibling
-  const example=quick.querySelector('a')
-  if(example)form.after(example)
+  const quick=document.querySelector('#ai-quick')
   const box=document.createElement('details')
   const summary=document.createElement('summary')
   summary.textContent='AI 取用說明與 Python 下載'

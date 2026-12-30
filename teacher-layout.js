@@ -109,12 +109,6 @@ function home(){
     maps.textContent='數值與製圖連結'
     tools.querySelector('p').append(' · ',maps,' · ',link('gis/index.html','下載地理圖層'),' · ',link('rank/index.html','查統計排名'))
   }
-  const way=one('.way[href="studio.html"]')
-  if(way){
-    way.href=new URL('charts.html',root)
-    way.querySelector('h3').textContent='用中文畫地圖'
-    way.querySelector('small').textContent='說明地區、年份和指標'
-  }
   const samples=one('#home .row a[href="charts.html"]')
   if(samples)samples.hash='catalog'
   shortcuts.append(link('curriculum.html?maps=1','依課綱找底圖'))
@@ -128,31 +122,8 @@ function simplify(){
   }
   if(path==='charts.html' && head){
     document.body.classList.add('map-center')
-    const ask=element('section','map-ask')
-    const heading=head.querySelector('h1')
-    heading.textContent='想畫什麼地圖？'
-    const form=element('form','')
-    form.action=new URL('./#map',root)
-    form.method='get'
-    const query=element('input','')
-    query.id='question'
-    query.name='探究'
-    query.required=true
-    query.maxLength=350
-    query.setAttribute('aria-label','請寫明地區、年份和想比較的資料')
-    query.placeholder='例如 2023 年全球各國人口'
-    const draw=element('button','','用瀏覽器畫圖')
-    form.append(query,draw)
-    const hint=element('small','','寫下地區、年份和指標，請勿填入個資。 ')
-    const example=element('button','map-try','試填人口老化範例')
-    example.type='button'
-    example.onclick=()=>{
-      query.value='比較2018到2025年臺灣各鄉鎮高齡人口比例變化，加上河川'
-      query.focus()
-    }
-    hint.append(example)
-    ask.append(heading,form,hint)
-    const title=element('h2','','從現成資料找圖')
+    const title=head.querySelector('h1')
+    title.textContent='從現成資料找圖'
     title.id='catalog'
     const filters=head.querySelector('.filters')
     const examples=head.querySelector('.actions')
@@ -160,7 +131,7 @@ function simplify(){
     const tools=element('div','gt-ways')
     for(const [url,label] of [['official/start.html','依指標與年份查原表'],['core.html','核心資料庫'],['compare.html','跨年比較'],['spatial/explore.html','空間分析'],['atlas.html','界線與圖磚']])tools.append(link(url,label))
     other.append(tools)
-    head.replaceChildren(ask,title,filters,other)
+    head.replaceChildren(title,filters,other)
     if(location.search||location.hash==='#catalog')title.scrollIntoView()
   }
   if(path==='curriculum.html' && head){
@@ -274,11 +245,11 @@ if(path==='curriculum.html')batches('.lesson',one('#matches'))
 window.addEventListener('hashchange',reveal)
 reveal()
 
-const mode=path==='charts.html'?0:['stats.html','studio.html'].includes(path)?1:
-  one('#studio') && new URLSearchParams(location.search).has('custom')?3:null
-if(mode!==null){
-  const target=one(mode===0?'.page-head':mode===1?'main h1':'#studio h1')
-  if(mode===3)one('#studio .trail')?.remove()
+const custom=one('#studio') && new URLSearchParams(location.search).has('custom')
+const picker=['stats.html','studio.html'].includes(path)
+if(path==='charts.html'||picker||custom){
+  const target=one(custom?'#studio h1':picker?'main h1':'.page-head')
+  if(custom)one('#studio .trail')?.remove()
   one('.gt-nav .links a[href$="charts.html"]')?.setAttribute('aria-current','page')
-  import('./map-navigation.js').then(m=>m.modeBar(target,mode))
+  import('./map-navigation.js').then(m=>m.modeBar(target,custom?'./?custom=1#map':picker?'studio.html':null))
 }

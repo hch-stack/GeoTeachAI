@@ -1,18 +1,10 @@
-.map-modes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:#f0f4ee;padding:5px;border:1px solid #dfe7db;border-radius:16px;max-width:780px;margin:0 auto 24px}
+.map-modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:#f0f4ee;padding:5px;border:1px solid #dfe7db;border-radius:16px;max-width:780px;margin:0 auto 24px}
 .map-modes svg{width:20px;height:20px;flex:none}
 body .map-modes :is(a,span){display:flex;justify-content:center;align-items:center;gap:8px;min-height:46px;border-radius:11px;font:600 16px/1.4 system-ui,sans-serif;letter-spacing:0;text-decoration:none;color:#345642}
 body .map-modes span[aria-current]{color:white;background:#214638}
 body .map-modes a:hover,body .map-modes a:focus-visible{color:#173625;background:#fff;text-decoration:none}
 .map-center .page-head{margin-bottom:18px;padding:0;background:transparent}
-.map-center .map-ask{padding:clamp(20px,3vw,36px);background:#e3efe5;border-radius:18px}
-.map-center .map-ask h1{margin:0 0 16px;font-size:clamp(25px,2.3vw,32px)}
-.map-ask form{display:flex;align-items:stretch;gap:10px}
-.map-center .map-ask input{min-width:0;flex:1;border:1px solid #b4c9b9;border-radius:10px;color:#173625;background:white;padding:14px;font:inherit;margin:0}
-.map-center .map-ask button{margin:0;background:#214638;white-space:nowrap;border-radius:10px}
-.map-center .map-ask small{display:block;margin-top:12px;color:#40594b;font-size:15px}
 .map-center #catalog{margin:28px 0 14px;scroll-margin-top:16px;font-size:23px}
-.map-center .map-ask .map-try{padding:4px 0;background:transparent;color:#225a3e;text-decoration:underline;text-underline-offset:4px;font-size:15px;min-height:32px}
-.map-center .map-ask .map-try:hover{color:#784513}
 .map-center .gt-fold summary{font-size:16px}
 .map-picker>h1{font-size:clamp(25px,2.3vw,32px);margin:0 0 8px}
 .map-picker>.panel{margin-top:18px}
@@ -26,10 +18,5 @@ body .map-modes a:hover,body .map-modes a:focus-visible{color:#173625;background
 @media(max-width:620px){
  .map-modes{margin-bottom:18px;gap:2px;padding:4px}
  body .map-modes :is(a,span){flex-direction:column;gap:4px;min-height:62px;font-size:clamp(13px,3.6vw,15px)}
- .map-center .map-ask form{flex-direction:column}
- .map-center .map-ask button{min-height:46px}
- .map-center .map-ask .map-try{display:block}
- .map-center .map-ask input{width:100%;padding:12px}
 }
 @media print{.map-modes{display:none}}
-.map-center .map-ask #question{min-height:48px;height:52px}

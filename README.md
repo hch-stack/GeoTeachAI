@@ -16,15 +16,13 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 | --- | --- |
 | 找一份資料 | [搜尋地名、主題或資料卡編號](https://hch-stack.github.io/GeoTeachAI/directory.html)，先看年份、單位和涵蓋範圍 |
 | 準備下一個單元 | [依課綱找資料](https://hch-stack.github.io/GeoTeachAI/curriculum.html)，選學段和主題，再展開學習內容 |
-| 直接畫圖 | [用中文畫地圖](https://hch-stack.github.io/GeoTeachAI/charts.html)，寫下地區、年份和指標 |
+| 直接畫圖 | [統計地圖](https://hch-stack.github.io/GeoTeachAI/studio.html)，選擇資料與圖層 |
 | 自己選底圖和圖層 | 打開[地理製圖工坊](https://hch-stack.github.io/GeoTeachAI/studio.html)，或[使用自己的 Excel、CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1#map) |
 | 請 AI 協助 | 到[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)整理問題，複製到自己的 AI 對話 |
 
 ## 第一次用，試著比較臺灣各地的人口老化
 
-在「用中文畫地圖」輸入這句話，按「用瀏覽器畫圖」。
-
-> 比較 2018 到 2025 年臺灣各鄉鎮高齡人口比例的變化，加上河川和臺鐵車站。
+開啟下方範例，比較 2018 到 2025 年臺灣各鄉鎮高齡人口比例的變化，加上河川和臺鐵車站。
 
 [直接開啟這張地圖](https://hch-stack.github.io/GeoTeachAI/?探究=比較2018到2025年臺灣各鄉鎮高齡人口比例變化加上河川和臺鐵車站#map)
 
@@ -32,7 +30,7 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 
 瀏覽器會執行 Python，第一次載入需要一點時間。完成後可核對數值，下載彩色版或黑白印刷版。也可以[從現成圖表挑選](https://hch-stack.github.io/GeoTeachAI/charts.html#catalog)，或下載[空白底圖](https://hch-stack.github.io/GeoTeachAI/blank.html)。
 
-在「製圖」頁可切換中文製圖、統計地圖、空白底圖及自備資料。想自行挑選指標與疊加圖層，請選「統計地圖」。如需核對年份及原表，可開啟[官方指標入口](https://hch-stack.github.io/GeoTeachAI/official/start.html)。
+在「製圖」頁可切換統計地圖、空白底圖及自備資料。想自行挑選指標與疊加圖層，請選「統計地圖」。如需核對年份及原表，可開啟[官方指標入口](https://hch-stack.github.io/GeoTeachAI/official/start.html)。
 
 <details>
 <summary>更多範例與工具</summary>
