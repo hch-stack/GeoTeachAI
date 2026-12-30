@@ -16,11 +16,13 @@
 
 **新增官方原表驗證**　[按主題選資料](https://hch-stack.github.io/GeoTeachAI/official/index.html) · [給 AI 的精簡索引](https://hch-stack.github.io/GeoTeachAI/official/finder.json) · [自動查核操作說明](official/README.md)
 
-147 份官方下載原表可重建 204 份年度統計表，涵蓋臺灣鄉鎮農業、年底人口、縣市刑案與所得，以及全球人口、土地、農業、能源和排放指標。同一來源衍生的表格不重複計為獨立觀測。
+[自動查證與 Python 製圖](https://hch-stack.github.io/GeoTeachAI/official/flow.md) · [下載 Python 工具包](https://hch-stack.github.io/GeoTeachAI/official/flow.zip)
+
+199 份官方下載原表可重建 256 份年度統計表，涵蓋臺灣鄉鎮農業、年底人口、縣市刑案與所得，以及全球人口、土地、農業、能源和排放指標。同一來源衍生的表格不重複計為獨立觀測。
 
 在「快速找圖」輸入一句話，按「依這句話製圖」。例如[畫 2025 年臺灣縣市刑案發生率加河流](https://hch-stack.github.io/GeoTeachAI/studio.html?需求=畫2025年臺灣縣市刑案發生率加河流)。工坊會比對已收錄的指標、地區、年份和圖層。無法唯一配對時，請改從清單選擇。
 
-想找其他指標，請把[官方資料轉 CSV 指引](https://hch-stack.github.io/GeoTeachAI/official/index.html)交給 AI。清單內 59 項指標、204 份年度表可直接製圖，或下載 CSV 自行疊圖。相同指標可跨年相減，不同指標可並列同年共同地區。查核範圍及限制列在每份資料旁。
+想找其他指標，請把[官方資料轉 CSV 指引](https://hch-stack.github.io/GeoTeachAI/official/index.html)交給 AI。清單內 59 項指標、256 份年度表可直接製圖，或下載 CSV 自行疊圖。相同指標可跨年相減，不同指標可並列同年共同地區。查核範圍及限制列在每份資料旁。
 
 [試畫臺中市各區高齡人口與臺鐵車站](https://hch-stack.github.io/GeoTeachAI/studio.html?製圖=2025年臺中市高齡人口比例&圖層=臺鐵車站) · [中文製圖目錄](https://hch-stack.github.io/GeoTeachAI/studio/zh.html) · [用自己的 Excel、CSV 疊圖](https://hch-stack.github.io/GeoTeachAI/?custom=1#map)
 

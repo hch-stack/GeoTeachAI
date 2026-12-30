@@ -29,12 +29,10 @@ class StaticEvidence(unittest.TestCase):
                 self.assertEqual(len(actual),len(rows))
                 for line,r in zip(actual,rows):
                     values=list(r.values()) if isinstance(r,dict) else r
-                    cells=unescape(line[8:-10]) if '&' not in line else None
-                    expected='</td><td>'.join('缺值' if v is None or v=='' else str(v) for v in values)
-                    if cells is None:
-                        found=[unescape(x) for x in re.findall(r'<td>(.*?)</td>',line)]
-                        cells='</td><td>'.join(found)
-                    if c['group']=='world':cells=cells.split('</td><td>',1)[1]
+                    self.assertTrue(line.startswith('<tr><td>') and line.endswith('</tr>'))
+                    cells=[unescape(x) for x in line[8:-5].split('<td>')]
+                    expected=['缺值' if v is None or v=='' else str(v) for v in values]
+                    if c['group']=='world':cells=cells[1:]
                     self.assertEqual(cells,expected,c['id'])
 
     def test_discovery(self):

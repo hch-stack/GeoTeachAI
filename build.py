@@ -515,3 +515,5 @@ import studio_catalog
 studio_catalog.publish()
 import official_guide
 official_guide.publish()
+import flow_pack
+flow_pack.publish()

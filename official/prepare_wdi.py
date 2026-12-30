@@ -76,7 +76,7 @@ def build(cache, output):
         meta = json.loads(cached(cache/series, 'https://api.worldbank.org/v2/indicator/'+code+'?format=json'))[1]
         info, = [m for m in meta if m['id']==code and m['source']['id']=='2']
         agency = '世界銀行 WDI／'+owner
-        for year in ('2019','2020','2021','2022'):
+        for year in ('2018','2019','2020','2021','2022','2023'):
             key = series+year
             url = f'https://api.worldbank.org/v2/country/all/indicator/{code}?date={year}&format=json&per_page=400'
             raw = cached(cache/key, url)
@@ -103,7 +103,7 @@ def build(cache, output):
                 license_evidence=terms,limit=limit,raw_sha256=digest(raw),values_sha256=digest(vals),
                 csv_sha256=digest(data),scope='world',series=series)
     # Arithmetic consistency only. These indicators share upstream sources.
-    for year in ('2019','2020','2021','2022'):
+    for year in ('2018','2019','2020','2021','2022','2023'):
         tests = [
             ('SP.URB.TOTL SP.RUR.TOTL SP.POP.TOTL',lambda u,r,p: abs(u+r-p)<=1),
             ('SP.URB.TOTL.IN.ZS SP.RUR.TOTL.ZS',lambda u,r: abs(u+r-100)<=Decimal('0.001')),

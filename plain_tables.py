@@ -31,7 +31,8 @@ def page(name,title,body):
     body='\n'.join(line.rstrip() for line in body.split('\n'))
     path.write_text('<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+'｜GeoTeachAI</title><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="plain.css"><main><nav><a href="../">GeoTeachAI</a>　<a href="index.html">全部資料表</a>　<a href="../comparedata/index.html">跨年與跨區比較</a></nav><h1>'+escape(title)+'</h1>'+body+'</main></html>',encoding='utf8')
 def table(headers,rows):
-    return '<div class="scroll" tabindex="0"><table><thead><tr>'+''.join('<th scope="col">'+escape(str(h))+'</th>' for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+('缺值' if v is None or v=='' else escape(str(v)))+'</td>' for v in row)+'</tr>\n' for row in rows)+'</tbody></table></div>'
+    # HTML permits omitting </td> before the next cell or the end of a row.
+    return '<div class="scroll" tabindex="0"><table><thead><tr>'+''.join('<th scope="col">'+escape(str(h))+'</th>' for h in headers)+'</tr></thead><tbody>'+''.join('<tr>'+''.join('<td>'+('缺值' if v is None or v=='' else escape(str(v))) for v in row)+'</tr>\n' for row in rows)+'</tbody></table></div>'
 def content(c,d):
     if isinstance(d,list):
         fields=list(d[0])
