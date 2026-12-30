@@ -27,6 +27,7 @@ class StudioCatalogTests(unittest.TestCase):
         maps, stats=read('studio/maps'),read('api/stat-all')
         stats.update({r['slug']:r for rows in read('studio/extra').values() for r in rows})
         self.assertEqual(set(maps),set(stats))
+        a=read('local-layers')['areas']
         for slug,r in maps.items():
             cfg=stats[slug]
             self.assertEqual(r['url'].split('?')[0],SITE+'studio.html')
@@ -38,12 +39,11 @@ class StudioCatalogTests(unittest.TestCase):
             elif cfg.get('geo')=='world':
                 self.assertEqual(set(r['layers']),{'rivers','latitude','cities'})
             elif cfg.get('county'):
-                a=read('local-layers')['areas']
                 self.assertEqual(set(r['layers']),{k for n,v in a.items() if n.startswith(cfg['county']) for k in v})
             elif cfg['kind']=='contour':
                 self.assertEqual(r['layers'],[])
             else:
-                self.assertEqual(set(r['layers']),{'rivers','latitude','rail','streams','places'})
+                self.assertEqual(set(r['layers']),{'rivers','latitude','rail','streams','places','weather'})
             for key in ('overlay','data','boundary'):
                 if r[key]:
                     self.assertTrue((OUT.parent/r[key].removeprefix(SITE)).is_file(),slug)

@@ -14,7 +14,7 @@ STATUS = {'source':'來源線索，須另行取值查證','csv':'可下載試算
           'live':'須連線取值，工坊未配對底圖','map':'工坊可直接製圖'}
 RULES = ('只使用列出的製圖網址，依年份、地區、單位及指標核對。缺值不可補零，不能以相近指標取代。'
          '可在網址後加 &layers= 及該圖支援的英文圖層代碼，以半形逗號分隔。'
-         'rivers 選錄河段、latitude 選錄緯線（臺灣僅北緯 23.5°）、cities 選錄城市（僅供定位，非城市統計）。全臺另有 places 選錄城鎮、rail 臺鐵車站（未列觀測日，不含路線）、streams 補充河段（非完整河網）。不加圖層時省略整個 layers 參數。')
+         'rivers 選錄河段、latitude 選錄緯線（臺灣僅北緯 23.5°）、cities 選錄城市（僅供定位，非城市統計）。全臺另有 places 選錄城鎮、rail 臺鐵車站（未列觀測日，不含路線）、streams 補充河段（非完整河網）、weather 氣象署測站（位置，不含觀測值）。不加圖層時省略整個 layers 參數。')
 STYLE = '''body{font:17px/1.75 system-ui,sans-serif;color:#203b34;background:#faf9f4;margin:auto;max-width:50rem;padding:1rem 5%;overflow-wrap:anywhere}a{color:#095c49;text-underline-offset:.2em}nav{padding:.7em 0}h1{font-size:1.7em;line-height:1.4}h2{font-size:1.2em}section{padding:.75em 1em;border-radius:1em;background:white;margin:1em 0}li{margin:.6em 0}small{display:block;color:#465850}'''
 
 def read(path):
@@ -37,13 +37,13 @@ LOCAL=read('local-layers')['areas']
 def layers(r):
     if r.get('county'):
         covered={k for n,v in LOCAL.items() if n.startswith(r['county']) for k in v}
-        return [k for k in ['rivers','latitude','rail','streams','places'] if k in covered]
+        return [k for k in ['rivers','latitude','rail','streams','places','weather'] if k in covered]
     if r['kind']=='contour':
         return []
     if r.get('geo')=='world':
         return ['rivers','latitude','cities']
     if r.get('geo') in ('town','county'):
-        return ['rivers','latitude','rail','streams','places']
+        return ['rivers','latitude','rail','streams','places','weather']
     raise ValueError(r)
 
 def extend(cards, themes, maps, groups):

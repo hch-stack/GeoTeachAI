@@ -35,7 +35,7 @@ class TaiwanReference(unittest.TestCase):
             r=read('api/stat-all')[slug]
             args=[read('api/C08'),read('geo/'+r['geo']),r['credit']]
             _,_,original=json.loads(render(r,*args))
-            svg,note,table=json.loads(render(dict(r,layers=['streams','latitude','rail','rivers','places']),*args,read('overlay-tw')))
+            svg,note,table=json.loads(render(dict(r,layers=['streams','latitude','rail','rivers','places','weather']),*args,read('overlay-tw')))
             self.assertEqual(table,original)
             self.assertEqual(len(fromstring(svg).findall('.//{*}g[@id="tra-stations"]/{*}rect')),246)
             self.assertEqual(svg.count('<title>城鎮 '),15)
@@ -45,6 +45,7 @@ class TaiwanReference(unittest.TestCase):
             if r['kind']=='shade':
                 mono=print_svg(svg)
                 self.assertEqual(mono.count('<title>臺鐵 '),246)
+                self.assertEqual(mono.count('<title>氣象署 '),620)
                 self.assertIn('國營臺灣鐵路股份有限公司 33425',mono)
                 self.assertIn('經濟部水利署 RIVERLIN',mono)
 
@@ -52,6 +53,6 @@ class TaiwanReference(unittest.TestCase):
         r=read('api/stat-all')['C08-2025-rate-shade-county']
         args=[read('api/C08'),read('geo/county'),r['credit']]
         overlay=read('overlay-tw')
-        for key in ('rail','streams','places'):
+        for key in ('rail','streams','places','weather'):
             with self.assertRaises(ValueError):render(dict(r,layers=[key]),*args,dict(overlay,**{key:[]}))
             with self.assertRaises(ValueError):render(dict(r,layers=[key]),*args,read('overlay-world'))

@@ -1,0 +1,68 @@
+{
+  "taiwan": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/taiwan.csv",
+    "rows": 22,
+    "title": "刑案發生率（按機關別）",
+    "year": "2025",
+    "unit": "件／十萬人口",
+    "kind": "強度",
+    "agency": "內政部統計處",
+    "source": "https://data.gov.tw/dataset/103351",
+    "download": "https://statis.moi.gov.tw/micst/webMain.aspx?sys=220&kind=21&type=1&funid=c0620104&cycle=41&outmode=12&utf=1&compmode=0&outkind=3&fld0=1&codspc0=0,2,3,2,6,1,9,1,12,1,15,17,&rdm=NIirnBpa&ym=11400&ymt=11400",
+    "fields": [
+      "刑案發生及破獲率",
+      "刑案發生率_件_10萬人口"
+    ],
+    "credit": "內政部統計處，刑案發生率─按機關別分，資料集 103351 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "年度值，按機關別列示。不等於居民受害機率，不能以此直接評斷治安。勿加總月份或把機關總計當縣市。",
+    "raw_sha256": "36d16ef55f5acb231b0508a0e254637905504dfb6bcf54037e03a84b6150db1d",
+    "values_sha256": "fc0337f32a3bcffbe17f0d0341f3e314614512914b00289c330704cdb0a6a4c3",
+    "csv_sha256": "e8731187afdc64d3b2fae8cd31ef6fb4d334ef36c341e4ab471a50b34675b063"
+  },
+  "income": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/income.csv",
+    "rows": 22,
+    "title": "綜所稅申報每戶平均總所得",
+    "year": "2023",
+    "unit": "千元／納稅單位",
+    "kind": "強度",
+    "agency": "財政部財政資訊中心",
+    "source": "https://data.gov.tw/dataset/17963",
+    "download": "https://www.fia.gov.tw/WEB/fia/ias/ias112/112_8-1.csv",
+    "fields": [
+      "縣市別",
+      "平均數"
+    ],
+    "credit": "財政部財政資訊中心，112 年度綜稅總所得各縣市申報統計分析表，資料集 17963 GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "政府資料開放授權條款第 1 版",
+    "terms": "https://data.gov.tw/license",
+    "limit": "按納稅單位計算。未含政府移轉、免稅或分離課稅所得等，不是個人薪資或家庭可支配所得。",
+    "raw_sha256": "07b2ba331bf49cb691c1265c8a75873e943151b2764578c3a00397667622bff2",
+    "values_sha256": "3242e8079216c41e442b8fdb1786e88ac5831fe3c38493772caf1664f7fdf602",
+    "csv_sha256": "8f072abcae42f0c1e6847d961eb02cf774072f911f94215abe2f3712b3090fb5"
+  },
+  "world": {
+    "csv": "https://hch-stack.github.io/GeoTeachAI/official/world.csv",
+    "rows": 206,
+    "title": "可耕地占土地面積",
+    "year": "2022",
+    "unit": "%",
+    "kind": "百分比",
+    "agency": "世界銀行 WDI／FAO",
+    "source": "https://data.worldbank.org/indicator/AG.LND.ARBL.ZS",
+    "download": "https://api.worldbank.org/v2/country/all/indicator/AG.LND.ARBL.ZS?date=2022&format=json&per_page=400",
+    "fields": [
+      "countryiso3code",
+      "value"
+    ],
+    "credit": "The World Bank: World Development Indicators, AG.LND.ARBL.ZS, Arable land (% of land area), FAO electronic files and website, Food and Agriculture Organization of the United Nations (FAO). GeoTeachAI 節錄並整理為製圖欄位。",
+    "license": "CC BY 4.0 及世界銀行附加條款",
+    "terms": "https://data.worldbank.org/summary-terms-of-use",
+    "limit": "各經濟體按可耕地占土地面積計算，排除永久作物用地。非作物產量，並非主權國家清單。只列出有數值且可配對本站底圖者。",
+    "raw_sha256": "bb02ccf2c0989db73751aae230f673ab777095178bd8dabc5349f13b254401cc",
+    "values_sha256": "c3d6ce75082c2e059326cc279b844a7354d1945c953791cb518cd038a54d57eb",
+    "csv_sha256": "ded138545390353cbcfe6e31d0d5815a0ffcadba9107f2bbeacd8c6691926d76"
+  }
+}

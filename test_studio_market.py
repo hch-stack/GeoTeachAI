@@ -38,7 +38,8 @@ class MarketMaps(unittest.TestCase):
                     self.assertEqual(len([x for x in fromstring(s).findall('.//{*}circle') if x.find('{*}title') is not None]),11)
                     if 'rail' in layers:
                         self.assertLess(s.rindex('<circle cx='),s.index('<g id="tra-stations">'))
-                    if size in (0,4):self.assertTrue(fromstring(print_svg(s)).tag.endswith('svg'))
+                    if 'weather' in layers:self.assertEqual(s.count('<title>氣象署 '),620)
+                    if size in (0,4,len(cfg['layers'])):self.assertTrue(fromstring(print_svg(s)).tag.endswith('svg'))
 
     def test_fail_closed(self):
         cfg=self.cfg['C45'][0]

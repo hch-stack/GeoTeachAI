@@ -123,13 +123,14 @@ def overlay_paths(cfg,shapes,overlay):
     """Use the projected metres of the basemap, including cartography's reversed y axis."""
     layers=cfg['layers']
     world=cfg.get('geo')=='world'
-    allowed={'rivers','latitude','cities'} if world else {'rivers','latitude','rail','streams','places'}
+    allowed={'rivers','latitude','cities'} if world else {'rivers','latitude','rail','streams','places','weather'}
     if (cfg.get('geo') not in ('world','county','town') or not shapes or cfg['kind']=='contour'
             or not isinstance(layers,list) or any(k not in allowed for k in layers)
             or len(set(layers))!=len(layers) or not overlay or overlay.get('epsg')!=(8857 if world else 3826)):
         raise ValueError('圖層與底圖不相容。')
     # Fail closed if a cached map pack or a changed station feed is paired with this renderer.
-    for layer,digest in [('places','1ec1d180974863d2f6b827d0795aec31829e1ed3394a0f2567e0c0bf49b1bd4e'),
+    for layer,digest in [('weather','0d0db179b0a55bb31f6773f64b46bf1e728a81df7e6d26fc557850cc3c1cb8d7'),
+                         ('places','1ec1d180974863d2f6b827d0795aec31829e1ed3394a0f2567e0c0bf49b1bd4e'),
                          ('rail','42d7031dab2e54fe9d90eae75e05e1966bf16297fb34ee6cf8341bde0de2f9b0'),
                          ('streams','85a48d1999c6b2dd69cab6b29584435c55a8bfae926803ae5abec363ccd3005e')]:
         if layer in layers:
@@ -199,8 +200,21 @@ def overlay_paths(cfg,shapes,overlay):
             body+=(f'<rect x="{a-1.5:.2f}" y="{b-1.5:.2f}" width="3" height="3" fill="#351334" stroke="white" stroke-width=".6">'
                    f'<title>臺鐵 {html.escape(code)} {html.escape(name)}</title></rect>')
         body+='</g>'
-        labels.append('方點為臺鐵車站（原表未列觀測日，密集處重疊）')
+        labels.append('方點為臺鐵站（原表未列觀測日）')
         sources.append('國營臺灣鐵路股份有限公司 33425')
+    if 'weather' in layers:
+        body+='<g id="cwa-sites">'
+        scale_marker=3.8 if local else 2.1
+        for code,name,x,y in overlay['weather']:
+            a,b=xy(x,y)
+            if not (x0<=x<=x1 and y0<=y<=y1):raise ValueError('氣象站不在這張圖內。')
+            r=scale_marker
+            path=f'M{a},{b-r:.2f}l{r},{r*1.8:.2f}h{-2*r} Z'
+            body+=(f'<path d="{path}" fill="#811e0e" stroke="white" stroke-width=".7">'
+                   f'<title>氣象署 {html.escape(code)} {html.escape(name)}</title></path>')
+        body+='</g>'
+        labels.append('三角為氣象署測站')
+        sources.append('中央氣象署 48901（2026 年 9–11 月）')
     if sources:sources.append('政府資料開放授權條款第 1 版')
     if 'places' in layers:
         body+='<g id="town-places">'
@@ -229,16 +243,19 @@ def compose_layers(body,h,cfg,shapes,overlay):
     paths,legend,source=overlay_paths(cfg,shapes,overlay)
     # Lines stay behind the symbols, station squares stay visible over them.
     under,marker,over=paths.partition('<g id="tra-stations">')
+    if not marker:under,marker,over=paths.partition('<g id="cwa-sites">')
     if not marker:under,marker,over=paths.partition('<g id="town-places">')
     i=body.find('<circle cx=')
     if i<0:i=len(body)
     body=body[:i]+under+body[i:]+marker+over+text(24,h-25,legend,14,part='legend')
     h+=26
     if source:
-        body+=text(24,h-25,source,14)
+        body+=text(24,h-25,source,12 if len(source)>72 else 14)
         h+=26
     note=' · '.join(s for s in [legend,source] if s)+'。參考圖層供定位，不代表統計年份的變化或因果關係。'
+    if 'weather' in cfg['layers']:note+='氣象署逐季降水量檔站址，測站可能重疊，非即時站況或觀測值。'
     if cfg.get('geo')=='town' and len(shapes)<368:
+        if 'streams' in cfg['layers']:note+='局部圖選錄水利署具名河段，較全臺圖詳細，並非完整河網。'
         note+='僅顯示簡化行政界內的選錄地物，邊界附近可能有偏差。'
         return body,h,note
     if 'rail' in cfg['layers']:note+='臺鐵 T3903 共 246 個站點，非路線、月臺或出入口。'

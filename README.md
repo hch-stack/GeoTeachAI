@@ -14,6 +14,10 @@
 
 ## 用中文指定地圖與圖層
 
+在「快速找圖」輸入一句話，按「依這句話製圖」。例如[畫 2025 年臺灣縣市刑案發生率加河流](https://hch-stack.github.io/GeoTeachAI/studio.html?需求=畫2025年臺灣縣市刑案發生率加河流)。工坊會比對已收錄的指標、地區、年份和圖層。無法唯一配對時，請改從清單選擇。
+
+想找其他指標，請把[官方資料轉 CSV 指引](https://hch-stack.github.io/GeoTeachAI/official/)交給 AI。下載後用工坊開啟，只有與三份存檔逐筆吻合時才會標示相符。另可在刑案發生率及平均總所得範例中選擇與前一年相減。
+
 [試畫臺中市各區高齡人口與臺鐵車站](https://hch-stack.github.io/GeoTeachAI/studio.html?製圖=2025年臺中市高齡人口比例&圖層=臺鐵車站) · [中文製圖目錄](https://hch-stack.github.io/GeoTeachAI/studio/zh.html) · [用自己的 Excel、CSV 疊圖](https://hch-stack.github.io/GeoTeachAI/?custom=1#map)
 
 鄉鎮統計地圖可在「只看這個區域」選縣市或完整鄉鎮市區名稱，再選取當地有資料的圖層。複製製圖連結即可分享本站地圖。自備資料只在瀏覽器處理，請勿放入學生個資，分享時請下載圖檔。

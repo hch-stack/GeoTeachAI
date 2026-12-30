@@ -1,3 +1,4 @@
+import {inspect,match,difference,share} from './official-csv.js'
 const $=id=>document.getElementById(id),args=new URLSearchParams(location.search)
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const own=args.size===1&&args.get('custom')==='1',id=args.get('id')
@@ -16,7 +17,7 @@ async function request(url,json=true){
 }
 async function init(){
  const src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'
- const code=await request('chart.py',false)+(own?'\n'+await request('stat_plot.py?v=12',false):'')
+ const code=await request('chart.py',false)+(own?'\n'+await request('stat_plot.py?v=13',false):'')
  if(!window.loadPyodide)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src+'pyodide.js';s.onload=resolve;s.onerror=reject;document.head.append(s)})
  const py=await window.loadPyodide({indexURL:src});py.runPython(code);return py
 }
@@ -61,7 +62,7 @@ async function run(){
    const layers=[...$('ownChecks').querySelectorAll('input:checked')].map(c=>c.value)
    Object.assign(r.params,{scale:plan.scale,region:plan.group||null,mode,unit,layers})
    if(layers.length){
-    overlay=await request(plan.scale==='world'?'overlay-world.json':'overlay-tw.json')
+    overlay=await request(plan.scale==='world'?'overlay-world.json':'overlay-tw.json?v=13')
     if(plan.county)overlay.local=localAreas
    }
    geo=await request('geo/'+plan.scale+'.json')
@@ -220,8 +221,8 @@ function previewScale(){
  if(!table||!select||$('type').value!=='map')return
  const plan=mapPlan(table.slice(1).map(a=>a[select.value]))
  if(!plan.error){
-  const layers=plan.scale==='world'?(plan.byRegion?['rivers','latitude']:['rivers','latitude','cities']):['rivers','streams','latitude','places','rail']
-  const labels={rivers:'主要河段',streams:'補充河段',latitude:'參考緯線',rail:'臺鐵車站',places:'城鎮',cities:'城市'}
+  const layers=plan.scale==='world'?(plan.byRegion?['rivers','latitude']:['rivers','latitude','cities']):['rivers','weather','streams','latitude','places','rail']
+  const labels={rivers:'主要河段',weather:'氣象署測站',streams:'補充河段',latitude:'參考緯線',rail:'臺鐵車站',places:'城鎮',cities:'城市'}
   for(const k of layers){
    if(plan.county&&!Object.entries(localAreas).some(([name,row])=>name.startsWith(plan.county)&&row[k]))continue
    const label=document.createElement('label'),box=document.createElement('input')
@@ -279,7 +280,56 @@ function sheet(files){
  }
  return out
 }
+function resetAudit(){
+ $('audit').hidden=true
+ $('compare').replaceChildren()
+ for(const k of ['author','type','measure','unit'])$(k).disabled=false
+}
+async function standard(data,py,token){
+ const refs=await request('official/sources.json')
+ const key=Object.keys(refs).find(k=>refs[k].title===data.title&&refs[k].year===data.year)
+ let note='來源為檔案自述，尚未查證。'
+ if(key){
+  const csvText=await request('official/'+key+'.csv',false)
+  py.globals.set('reference_text',csvText)
+  match(data,inspect(JSON.parse(py.runPython('json.dumps(list(csv.reader(io.StringIO(reference_text.strip()))))'))))
+  note='逐筆符合本站保存的官方節錄，非即時查證。'+refs[key].limit
+ }
+ if(token!==serial)return
+ const menu=$('compare')
+ menu.add(new Option('使用原值','raw'))
+ if(['income','taiwan'].includes(key))menu.add(new Option('與前一年相減（同單位）','diff'))
+ if(data.mode==='amount'&&data.unit==='人'&&data.year==='2025'&&/戶籍/.test(data.title)&&/年底|年末/.test(data.title))
+  menu.add(new Option('確認為年底戶籍人口子群，計算占比','share'))
+ $('compareLabel').hidden=menu.options.length===1
+ $('audit').hidden=false
+ $('evidence').textContent=note+' '+data.agency+' '+data.year+' 年 · '+data.url
+ $('type').value='map';$('scale').value='auto'
+ for(const k of ['author','type','measure','unit'])$(k).disabled=true
+ menu.onchange=async()=>{
+  clear();const v=serial
+  table=null;$('fields').replaceChildren();$('formula').textContent=''
+  let {title,mode,unit}=data,values=[...data.values],credit=data.agency+' '+data.year+(key?'':'（待查證）')
+  try{
+   if(menu.value==='diff'){
+    const prior=String(Number(data.year)-1)
+    values=difference(data,await request('studio-tw/'+(key==='income'?'TWIG':'TWCR')+prior+'.json'))
+    title+='年差';credit+=' − '+prior
+   }else if(menu.value==='share'){
+    values=share(data,await request('api/C08.json'))
+    title+='占比';mode='percent';unit='%';credit+='／內政部 C08'
+   }
+   if(v!==serial)return
+   $('formula').textContent=menu.value==='diff'?credit+'，各縣市原值相減，單位仍為'+unit+'。':menu.value==='share'?'子群人數 ÷ 同區 2025 年底戶籍人口 × 100。請確認統計口徑相同。':''
+   $('measure').value=mode;$('unit').value=unit;$('unitLabel').hidden=mode==='percent';$('author').value=credit
+   table=[['地區',title],...values];fields()
+   $('fields').querySelectorAll('select').forEach((s,i)=>{s.value=i;s.disabled=true})
+  }catch(e){if(v===serial)status(e.message,true)}
+ }
+ await menu.onchange()
+}
 async function read(file,demo=false){
+ resetAudit()
  clear();const token=serial;table=null;$('fields').replaceChildren();$('author').value=demo?'教學虛構示例':''
  try{
  status('正在辨識欄位…')
@@ -299,10 +349,13 @@ async function read(file,demo=false){
  if(token!==serial)return
  const h=rows[0].map(x=>x.trim())
  if(rows.length<3||rows.length>501||h.length<2||h.length>30||new Set(h).size!==h.length||h.some(x=>!x)||rows.some(a=>a.length!==h.length))throw Error()
- table=rows;table[0]=h
+ rows[0]=h
+ const data=inspect(rows)
+ if(data){await standard(data,py,token);return}
+ table=rows
  if(!demo)$('type').value=($('type').value==='map'||(h.some(x=>/比例|占比|%|％/.test(x))&&h.some(x=>/ISO|縣市|鄉鎮|行政區|大洲/i.test(x))))?'map':h.some(x=>/男/.test(x))&&h.some(x=>/女/.test(x))?'pyramid':/年|year/i.test(h[0])?'line':'bar'
  fields()
- }catch(e){if(token===serial)status('無法讀取。請用 UTF-8 CSV 或無公式的 .xlsx，至少兩筆、欄名不重複，勿合併儲存格。',true)}
+ }catch(e){if(token===serial)status(e.message?.startsWith('製圖 CSV')?e.message:'無法讀取。請用 UTF-8 CSV 或無公式的 .xlsx，至少兩筆、欄名不重複，勿合併儲存格。',true)}
 }
 async function start(){
  if(!args.size)return
@@ -322,7 +375,7 @@ async function start(){
   if(($('file').files.length||![...Object.values(demos),...Object.values(examples)].includes($('rows').value))&&!confirm('要用範例取代目前的資料嗎？'))return
   $('file').value='';$('scale').value='auto';$('rows').value=demos[key];read(null,true)
  }
- request('local-layers.json').then(d=>{localAreas=d.areas;previewScale()}).catch(()=>status('局部圖層載入失敗，仍可使用統計底圖。'))
+ request('local-layers.json?v=13').then(d=>{localAreas=d.areas;previewScale()}).catch(()=>status('局部圖層載入失敗，仍可使用統計底圖。'))
  $('measure').onchange=()=>{
   clear();$('unitLabel').hidden=$('measure').value==='percent'
   const l=$('fields').querySelectorAll('label')[1]
@@ -332,7 +385,7 @@ async function start(){
  $('unit').oninput=clear
  $('scale').onchange=()=>{clear();previewScale();status('範圍已變更，請檢查地區欄位。')}
  $('file').onchange=()=>{if($('file').files.length){$('rows').value='';read($('file').files[0])}}
- $('rows').oninput=()=>{clear();table=null;$('detected').textContent='';$('file').value='';$('fields').replaceChildren();$('author').value='';status('請按辨識欄位。')}
+ $('rows').oninput=()=>{resetAudit();clear();table=null;$('detected').textContent='';$('file').value='';$('fields').replaceChildren();$('author').value='';status('請按辨識欄位。')}
  $('read').onclick=()=>read(null)
  $('author').oninput=()=>{clear();status('請重新製圖。')}
  $('type').onchange=()=>{if([...Object.values(examples),...Object.values(demos)].includes($('rows').value)&&$('author').value==='教學虛構示例'){$('rows').value=examples[$('type').value];read(null,true)}else fields()}

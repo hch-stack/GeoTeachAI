@@ -1,4 +1,4 @@
-import {namesFor,chineseRequest} from './map-request.js'
+import {namesFor,chineseRequest,blankRequest} from './map-request.js?v=13'
 let localAreas,zh,lookupZH,bySlug
 const el=id=>document.getElementById(id)
 const hints={
@@ -24,7 +24,7 @@ async function python(){
  const script=document.createElement('script')
  script.src=base+'pyodide.js'
  if(!window.loadPyodide)await new Promise((ok,no)=>{script.onload=ok;script.onerror=no;document.head.append(script)})
- const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py',true),load('stat_plot.py?v=12',true)])
+ const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py',true),load('stat_plot.py?v=13',true)])
  py.runPython(code+'\n'+extra)
  return py
 }
@@ -36,7 +36,7 @@ function choose(id,options,current){
  select.disabled=options.size<2
  return select.value
 }
-const layerWords={主要河川:'rivers',臺鐵站點:'rail',城鎮:'places',選錄城鎮:'places',河川:'rivers',河流:'rivers',主要河段:'rivers',補充河段:'streams',緯線:'latitude',參考緯線:'latitude',城市:'cities',選錄城市:'cities',臺鐵車站:'rail',臺鐵站:'rail'}
+const layerWords={氣象署測站:'weather',測站:'weather',氣象站:'weather',主要河川:'rivers',臺鐵站點:'rail',城鎮:'places',選錄城鎮:'places',河川:'rivers',河流:'rivers',主要河段:'rivers',補充河段:'streams',緯線:'latitude',參考緯線:'latitude',城市:'cities',選錄城市:'cities',臺鐵車站:'rail',臺鐵站:'rail'}
 function layerCode(s){
  const word=s.trim().replaceAll('台','臺')
  return Object.hasOwn(layerWords,word)?layerWords[word]:word
@@ -59,7 +59,7 @@ function allowed(r,focus=''){
  }
  if(r.engine)return r.layers
  if(r.kind==='contour')return []
- return r.geo==='world'?['rivers','latitude','cities']:['rivers','latitude','rail','streams','places']
+ return r.geo==='world'?['rivers','latitude','cities']:['rivers','latitude','rail','streams','places','weather']
 }
 function configure(entry,updateURL=true,requested=null,locationName=''){
  version++
@@ -87,7 +87,7 @@ function configure(entry,updateURL=true,requested=null,locationName=''){
   c.disabled=c.parentNode.hidden=!available.includes(c.value)
   c.checked=layers.includes(c.value)
  }
- el('support').textContent=available.length?(r.engine==='points'?'限本圖可見範圍內的選錄地物。':r.geo==='world'?'緯線選錄赤道、南北緯 23.5°、45°、65°。城市為選錄參考點。':'緯線為北緯 23.5°。選錄河段非完整河網。城鎮點位只供定位。臺鐵站點未列觀測日期，不能視為當年路網。'):(r.geo==='town'?'這個範圍沒有可用的選錄圖層，不代表當地沒有這些地物。':'這張圖僅支援原始底圖。')
+ el('support').textContent=available.length?(r.engine==='points'?'限本圖可見範圍內的選錄地物。':r.geo==='world'?'緯線選錄赤道、南北緯 23.5°、45°、65°。城市為選錄參考點。':'緯線為北緯 23.5°。選錄河段非完整河網。城鎮點位只供定位。測站為 2026 年 9 至 11 月資料中的位置。臺鐵站點未列觀測日期，不能視為當年路網。'):(r.geo==='town'?'這個範圍沒有可用的選錄圖層，不代表當地沒有這些地物。':'這張圖僅支援原始底圖。')
  selected={...r,layers,focus,url:location.origin+location.pathname+'?map='+encodeURIComponent(slug)+(focus?'&範圍='+encodeURIComponent(focus):'')+(layers.length?'&layers='+layers.join(','):'')}
  if(invalid||(entry&&!choicesFocus.has(locationName))){
   el('moreMaps').removeAttribute('href');el('source').removeAttribute('href')
@@ -112,13 +112,13 @@ async function draw(){
    runtime??=python().catch(e=>{runtime=null;throw e}),
    load(r.engine?r.dataPath:r.box?'spatial/relief.json':'api/'+r.id+'.json'),
    r.geo?load('geo/'+r.geo+'.json'):[],!r.engine&&r.region?load('geo/continents.json'):null,
-   r.layers.length?load('overlay-'+(r.geo==='world'?'world':'tw')+'.json?v=12'):null])
+   r.layers.length?load('overlay-'+(r.geo==='world'?'world':'tw')+'.json?v=13'):null])
   if(ticket!==version)return
   if(overlay&&r.geo==='town')overlay.local=localAreas
   const shapes=groups?geo.filter(g=>groups[g[0]]===r.region):geo
   if(r.engine){
    if(!['regions','points','local','surface','market'].includes(r.engine))throw Error('未知的製圖模式')
-   const src=await load('studio_'+r.engine+'.py?v=12',true)
+   const src=await load('studio_'+r.engine+'.py?v=13',true)
    if(ticket!==version)return
    py.globals.set('addon_src',src)
    py.globals.set('payload',JSON.stringify([r,data,geo,overlay]))
@@ -149,7 +149,7 @@ el('zoom').onclick=()=>{el('zoom').textContent=el('result').classList.toggle('la
 el('copy').onclick=async()=>{
  const original=selected.url,u=new URL(original)
  const readable=v=>v.replace(/[?#&%+\s]/g,c=>encodeURIComponent(c))
- const names={rivers:'河川',streams:'補充河段',latitude:'緯線',cities:'城市',places:'城鎮',rail:'臺鐵車站'}
+ const names={rivers:'河川',weather:'氣象署測站',streams:'補充河段',latitude:'緯線',cities:'城市',places:'城鎮',rail:'臺鐵車站'}
  const url=u.origin+u.pathname+'?製圖='+readable(bySlug.get(u.searchParams.get('map')))+(selected.focus?'&範圍='+readable(selected.focus):'')+(selected.layers.length?'&圖層='+selected.layers.map(k=>names[k]).join('、'):'')
  try{await navigator.clipboard.writeText(url);if(selected.url===original)el('copy').textContent='已複製連結'}
  catch{el('status').textContent=url}
@@ -165,7 +165,7 @@ async function worldChart(key){
 }
 try{
  ;[catalog,index]=await Promise.all([load('api/stat-all.json'),load('api/stat-maps.json')])
- const [extras,localPack,zhIndex]=await Promise.all([load('studio/extra.json?v=12'),load('local-layers.json'),load('studio/zh.json')])
+ const [extras,localPack,zhIndex]=await Promise.all([load('studio/extra.json?v=13'),load('local-layers.json?v=13'),load('studio/zh.json')])
  localAreas=localPack.areas;zh=zhIndex;lookupZH=namesFor(zh);bySlug=new Map(Object.entries(zh).map(([k,v])=>[v,k]))
  for(const rows of Object.values(extras))for(const r of rows)catalog[r.slug]=r
  for(const [k,label] of Object.entries({terrain:'地形分層設色圖',cover:'土地覆蓋類別圖',point:'位置圖 · 找樣點或車站',extent:'範圍圖 · 看資料涵蓋區域',route:'剖面路線圖 · 找取樣位置',proportional:'比例符號圖 · 看總量'})){
@@ -216,6 +216,11 @@ try{
    }catch{result.textContent='無法確認這組網址。請檢查網站、圖號與適用圖層，或從下方選擇資料。'}
   }
  }
+ const incoming=new URLSearchParams(location.search)
+ if(incoming.size===1&&incoming.has('需求')&&!location.hash){
+  const blank=blankRequest(incoming.get('需求'))
+  if(blank)location.replace(blank)
+ }
  const {args,key,layers,valid,focus}=parseMap(location)
  if(!valid&&args.has('製圖')&&args.has('圖層')&&args.size===2&&!location.hash){
   const areas={'世界':'world','全球':'world','東亞':'east','東南亞':'sea','南亞':'south','臺灣本島':'tw','非洲':'africa','歐洲':'europe','南美洲':'sa','北美洲':'na','澳洲與紐西蘭':'oceania'}
@@ -233,8 +238,24 @@ try{
  function parseMap(url){
  const args=new URLSearchParams(url.search)
  for(const tag of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(tag)
+ if(args.size===1&&args.has('需求')){
+  args.set('製圖',args.get('需求'));args.delete('需求')
+ }
  const chinese=args.has('製圖')
- const ok=!chinese||chineseRequest(args,zh,lookupZH)
+ let ok=!chinese||chineseRequest(args,zh,lookupZH,catalog)
+ // Only substitute a single exact township. Never assign a county value to a town.
+ if(!ok&&chinese&&args.size===1){
+  const text=args.get('製圖').replaceAll('台','臺')
+  const towns=Object.keys(localAreas).filter(n=>text.includes(n))
+  if(towns.length===1){
+   const temp=new URLSearchParams([['製圖',text.replace(towns[0],'臺灣鄉鎮')]])
+   if(chineseRequest(temp,zh,lookupZH,catalog)&&catalog[temp.get('map')]?.geo==='town'&&!baseCounty(catalog[temp.get('map')])){
+    args.delete('製圖')
+    for(const [k,v] of temp)args.set(k,v)
+    args.set('範圍',towns[0]);ok=true
+   }
+  }
+ }
  const key=args.get('map'),focus=(args.get('範圍')||'').trim().replaceAll('台','臺')
  const layers=args.has('layers')?args.get('layers').split(/[,，、]/).map(layerCode):[]
  const valid=ok&&args.size===1+Number(args.has('layers'))+Number(!!focus)&&args.getAll('map').length===1&&args.has('範圍')===!!focus&&Object.hasOwn(catalog,key)&&!url.hash

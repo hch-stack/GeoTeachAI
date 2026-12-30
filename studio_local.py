@@ -12,7 +12,7 @@ def configurations():
     result=official()
     for card, entries in result.items():
         for item in entries:
-            item.update(id=card,geo='county',layers=['rivers','latitude','rail','streams','places'],metric=item['title'].split('縣市')[-1],
+            item.update(id=card,geo='county',layers=['rivers','latitude','rail','streams','places','weather'],metric=item['title'].split('縣市')[-1],
                         column=2,namecol=0,yearcol=1,filtercol=None,
                         signature=local_signature(json.loads(Path('studio-tw/'+card+'.json').read_text())))
     def add(k,year,credit,specs,yearcol=None,namecol=0,filtercol=None):
@@ -22,7 +22,7 @@ def configurations():
         for label,column,unit,*filterval in specs:
             result.setdefault(k,[]).append(dict(id=k,area=area,metric=label,title=year+' '+area+'｜'+label,
                 geo='town' if city else 'county',kind='shade' if k=='C22' else 'proportional',
-                year=year,unit=unit,limit=cards[k]['limit'],layers=['rivers','streams','places','rail'] if city else ['rivers','latitude','rail','streams','places'],
+                year=year,unit=unit,limit=cards[k]['limit'],layers=['rivers','streams','places','rail','weather'] if city else ['rivers','latitude','rail','streams','places','weather'],
                 credit=credit+' · 政府資料開放授權條款第 1 版 · GeoTeachAI 節錄',
                 source='https://hch-stack.github.io/GeoTeachAI/data/'+k+'.html',
                 column=column,namecol=namecol,yearcol=yearcol,filtercol=filtercol,

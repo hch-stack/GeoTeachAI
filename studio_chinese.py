@@ -43,7 +43,7 @@ def publish(maps,catalog,stats):
         from html import escape
         topics[topic].append('<li>'+link(url,label)+'<small>'+escape(row['year']+' · '+row['unit'])+' · '+link(ROOT+key+'.html','查來源與限制')+'<br>圖層 '+('、'.join(LABELS[c] for c in row['layers']) or '無')+'</small></li>')
     dump('zh.json',index)
-    helptext='複製完整中文圖名，使用 studio.html?製圖=圖名，依該圖清單加 &amp;圖層=河川、臺鐵車站。鄉鎮尺度可加 &amp;範圍=臺中市豐原區。局部沒有選錄地物時不出圖。純底圖可用 studio.html?製圖=非洲空白地圖&amp;圖層=海岸線、赤道。年份、單位與限制請先查來源。'
+    helptext='可用 https://hch-stack.github.io/GeoTeachAI/studio.html?需求=畫2025年臺灣縣市刑案發生率加河流 。找不到時查 https://hch-stack.github.io/GeoTeachAI/official/ 轉官方 CSV。或複製完整中文圖名，使用 studio.html?製圖=圖名，依該圖清單加 &amp;圖層=河川、臺鐵車站。鄉鎮尺度可加 &amp;範圍=臺中市豐原區。局部沒有選錄地物時不出圖。純底圖可用 studio.html?製圖=非洲空白地圖&amp;圖層=海岸線、赤道。年份、單位與限制請先查來源。'
     nav=''
     for i,(topic,items) in enumerate(sorted(topics.items()),1):
         base='zh-'+str(i)+'-'

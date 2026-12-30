@@ -17,14 +17,31 @@ class LocalLayers(unittest.TestCase):
         self.assertEqual(set(self.pack['areas']),{r[1] for r in self.geo})
         for key,name in [('overlay','overlay-tw.json'),('town','geo/town.json')]:
             self.assertEqual(hashlib.sha256(Path(name).read_bytes()).hexdigest(),self.pack[key])
-        for key in ('rail','places'):
+        for key in ('rail','places','weather'):
             items=[tuple(v) for row in self.pack['areas'].values() for v in row.get(key,[])]
             self.assertCountEqual(items,[tuple(r) for r in self.overlay[key]])
         for _,name,_,parts in self.geo:
             rings=[r for r in parts if all(-50000<=x<=370000 and -2930000<=y<=-2400000 for x,y in r)]
-            for key in ('rail','places'):
+            for key in ('rail','places','weather'):
                 for row in self.pack['areas'][name].get(key,[]):
                     self.assertTrue(sum(scope['inside'](*row[-2:],ring) for ring in rings)%2,name)
+
+    def test_weather_and_local_rivers(self):
+        areas=self.pack['areas']
+        weather=self.overlay['weather']
+        self.assertEqual(len({p[0] for p in weather}),620)
+        self.assertEqual(self.overlay['weather_sha256'],read('spatial/weather31')['sha256'])
+        self.assertEqual(self.overlay['weather_source'],'https://data.gov.tw/dataset/48901')
+        self.assertEqual(sum('weather' in a for a in areas.values()),324)
+        self.assertEqual(sum('streams' in a for a in areas.values()),310)
+        self.assertEqual(sum(bool(a) for a in areas.values()),356)
+        cfg=dict(read('api/stat-all')['C08-2025-rate-shade-county'],layers=['latitude','rivers','rail','places','streams','weather'])
+        args=[read('api/C08'),read('geo/county'),cfg['credit']]
+        svg,note,_=json.loads(render(cfg,*args,self.overlay))
+        self.assertEqual(svg.count('<title>氣象署 '),620)
+        self.assertIn('中央氣象署 48901',svg)
+        self.assertIn('非即時',note)
+        with self.assertRaises(ValueError):render(cfg,*args,dict(self.overlay,weather=weather[:-1]))
 
     def test_every_county(self):
         cfgs=read('api/stat-all')
@@ -37,6 +54,8 @@ class LocalLayers(unittest.TestCase):
             fromstring(svg)
             count=sum(len(v.get('rail',[])) for n,v in self.pack['areas'].items() if n.startswith(county))
             self.assertEqual(svg.count('<title>臺鐵 '),count)
+            cwa=sum(len(v.get('weather',[])) for n,v in self.pack['areas'].items() if n.startswith(county))
+            self.assertEqual(svg.count('<title>氣象署 '),cwa)
 
     def test_one_town_and_wrong_area(self):
         cfg=dict(read('api/stat-all')['C08-2025-rate-shade-臺中市'],focus='臺中市豐原區',layers=['rail'])

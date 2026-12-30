@@ -1,4 +1,4 @@
-"""Maintainer only. Run after geo/town.json or overlay-tw.json updates, using Shapely 2."""
+"""Maintainer only. Run after geo/town.json or overlay-tw.json updates, using Shapely 2 and pyproj."""
 from pathlib import Path
 from hashlib import sha256
 import json
@@ -16,7 +16,25 @@ def prepare():
     town=Path('geo/town.json')
     data=json.loads(file.read_text())
     out={}
-    streams=[seg for branch in data['streams'].values() for seg in branch]
+    # Local maps use named WRA segments, not just the 25 groups legible at island scale.
+    # Remove the main river selections, merge only contiguous segments with the same name.
+    from overlay_prepare import project
+    from shapely.ops import linemerge
+    from collections import defaultdict
+    source=Path('spatial/streams.json')
+    assert sha256(source.read_bytes()).hexdigest()==json.loads(Path('spatial/atlas.json').read_text())['streams']['sha256']
+    omit={p['sourceKey'] for p in json.loads(Path('workshop/nature-sources.json').read_text())['tw_rivers'].values()}
+    xy=project(3826)
+    grouped=defaultdict(list)
+    for title,pts in json.loads(source.read_text()):
+        if title and title not in omit:
+            grouped[title].append(LineString([xy(x,y) for x,y in pts]))
+    streams=[]
+    for segments in grouped.values():
+        merged=linemerge(segments)
+        for part in getattr(merged,'geoms',[merged]):
+            if part.length>40:streams.append(list(part.simplify(100).coords))
+    print('local stream labels',len(grouped))
     trees={key:STRtree([LineString(r) for r in paths if len(r)>1]) for key,paths in
            [('streams',streams),('rivers',data['rivers']),('latitude',data['latitude'])]}
     for code,name,_,rings in json.loads(town.read_text()):
@@ -28,11 +46,11 @@ def prepare():
         row={}
         for k,tree in trees.items():
             row[k]=[s for i in sorted(tree.query(region)) for s in lines(tree.geometries[i].intersection(region))]
-        for k in ['rail','places']:
+        for k in ['rail','places','weather']:
             row[k]=[r for r in data[k] if region.covers(Point(*r[-2:]))]
         out[name]={k:v for k,v in row.items() if v}
     assert len(out)==368
-    for k in ['rail','places']:
+    for k in ['rail','places','weather']:
         ids=[r[0] for row in out.values() for r in row.get(k,[])]
         assert len(ids)==len(set(ids)),k
         print(k,len(ids),'of',len(data[k]))

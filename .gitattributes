@@ -1,2 +1,3 @@
 # Preserve exact bytes for SHA-256 checks on all platforms.
 library/**/*.csv -text whitespace=cr-at-eol
+official/*.csv -text whitespace=cr-at-eol

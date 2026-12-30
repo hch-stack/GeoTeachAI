@@ -20,7 +20,7 @@ def configurations():
                '未單列的縣市並非零交易。來源地不等於生產地，交易量不等於消費量。')
         result[k]=[dict(id=k,geo='county',area='臺灣縣市（已列來源地）',year='2025',
             title='2025 年臺北市'+name+'交易量｜按來源地（公斤）',metric=name+'交易量',kind='proportional',
-            unit='公斤',layers=['rivers','latitude','rail','streams','places'],limit=limit,
+            unit='公斤',layers=['rivers','latitude','rail','streams','places','weather'],limit=limit,
             credit='臺北市政府主計處 · '+source+' · 政府資料開放授權條款第 1 版 · GeoTeachAI 節錄',
             source=cards[k]['url'],signature=market_digest(k,rows))]
     return result

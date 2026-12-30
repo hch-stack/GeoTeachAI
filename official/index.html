@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>官方資料轉製圖 CSV｜GeoTeachAI</title>
+<style>body{max-width:46rem;margin:4vh auto;padding:1rem;font:17px/1.8 system-ui;color:#183e37;background:#faf9f3;overflow-wrap:anywhere}a{color:#086354}article,blockquote{background:white;border:1px solid #cadbd2;padding:1rem;margin:1em 0;border-radius:14px}h1,h2{line-height:1.4}button{background:#205842;color:white;padding:.7rem;border:0;border-radius:8px;font:inherit}</style>
+<a href="../">地理教學AI</a>　／　<a href="../studio.html">地理製圖工坊</a>
+<h1>從官方資料到一張地圖</h1>
+<p>先試試看。下載一份 CSV，開啟<a href="../?custom=1#map">自備資料製圖</a>，選取檔案。確認年份和單位，再勾選圖層製圖。檔案留在你的瀏覽器。</p>
+<article><strong>2025 年臺灣刑案發生率</strong>　<a download href="taiwan.csv">下載 22 縣市</a> · <a href="https://data.gov.tw/dataset/103351">內政部統計處</a><br>按機關別，每十萬人口件數，不能解讀為個人受害機率。</article>
+<article><strong>2023 年平均總所得</strong>　<a download href="income.csv">下載 22 縣市</a> · <a href="https://data.gov.tw/dataset/17963">財政部財政資訊中心</a><br>每個綜所稅申報單位的平均值，以千元計，無法代表所有家庭。</article>
+<article><strong>2022 年可耕地占土地面積</strong>　<a download href="world.csv">下載 206 個經濟體</a> · <a href="https://data.worldbank.org/indicator/AG.LND.ARBL.ZS">世界銀行 WDI／FAO</a><br>AG.LND.ARBL.ZS，百分比。GeoTeachAI 節錄並整理欄名，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。缺值留灰。</article>
+<h2>換個主題，請自己的 AI 找資料</h2>
+<blockquote id="prompt">請依我的需求查 https://hch-stack.github.io/GeoTeachAI/studio/zh.html 的年份、指標、地區與圖層，符合才給 https://hch-stack.github.io/GeoTeachAI/studio.html?需求=完整中文句子 ，將等號後改成實際需求並做網址編碼。<br>
+若缺資料，從 https://hch-stack.github.io/GeoTeachAI/official/sources.json 或本站資料卡找政府、國際組織原表。逐項確認來源網址、授權、年份、地區、單位、分母、缺值及總計。下載原表後核對筆數與各區數值，附查核紀錄，轉載同一上游不可算獨立來源。無法讀原表就說明，勿猜數值、換年份或改用近似指標。<br>
+請交付 UTF-8 CSV 和 https://hch-stack.github.io/GeoTeachAI/?custom=1#map 。第一行固定為<br>地區,數值,指標,年份,單位,類型,來源,網址<br>每區一列，共 2 至 500 列。用臺灣縣市、含縣市的鄉鎮市區全名或國家 ISO 三碼。後六欄整份相同，年份用西元四碼，類型用百分比（單位 %，數值 0 至 100）、強度或總量，網址用官方 HTTPS。略過缺值並說明，不填零。沒有附件功能請貼完整 CSV 純文字。<br>我的製圖需求是：</blockquote>
+<button onclick="navigator.clipboard.writeText(document.querySelector('#prompt').innerText).then(()=>this.textContent='已複製，貼到 AI 後補上需求',()=>this.textContent='請選取上方文字複製')">複製給我的 AI</button>
+<p><a href="sources.json">官方原表、授權與查核紀錄</a> · <a href="convert.py">Python 轉檔程式</a> · <a href="README.md">使用方式與完整署名</a></p>
+<p>臺灣兩份資料依政府資料開放授權條款第 1 版節錄。公開分享請保留來源、年份及處理說明。網址只放公開製圖條件，勿填個資。</p></html>
