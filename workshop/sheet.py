@@ -60,6 +60,7 @@ def sheet(data,q):
     def dot(x,y,r,c):return f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="{c}"/>'
     label={'blank':'空白卷','quiz':'填代號卷','key':'教師解答卷'}[mode]
     prefix=('甲卷' if version=='A' else '乙卷')+'  /  ' if q['pair'] else ''
+    prefix=data.get('examForm',prefix)
     title=data['title']+('' if topic else '縣市定位' if tw else '主要城市定位')+('（局部）' if q['crop'] else '')
     out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif" stroke-linejoin="round" stroke-linecap="round">',
          rect(0,0,W,H,'white'),text(36,38,'GeoTeachAI    /    地理教學 AI     ·     填圖練習',15,700,c=accent),
@@ -77,6 +78,8 @@ def sheet(data,q):
         layers['coast']=('海岸線',edge,1.1,'none')
     if topic=='plates':layers['plates']=('板塊界線','#a64326' if color else '#111',2.2,'7 3')
     if topic=='rivers':layers['rivers']=('選錄河段',riv,2,'none')
+    if topic=='water':layers['water']=('河段、湖岸與運河',riv,2,'none')
+    if 'drift' in q['layers']:layers['drift']=('局部流線','#6798ac' if color else '#888',1,'none')
     bands=[('high','1,000 至未滿 2,500 m','#ead7a6' if color else '#ccc'),('higher','2,500 m 以上','#bd8157' if color else '#888')]
     if topic=='relief':
         for k,_,shade in bands:out.append(path(data['paths'][k],'none',0,shade))
@@ -148,10 +151,10 @@ def sheet(data,q):
     if topic and quiz and not key:header=data['task']
     out.append(text(X,Y+15,header,20,700))
     note='請依代號核對答案。' if key else '請自行在圖上標出地點。' if not quiz else '依代號在下方填答。' if side else '請在圖上填答。' if inline else '請另紙作答。'
-    out.append(text(X,Y+47,note,15))
+    out.append(text(X,Y+47,data.get('instruction',note) if quiz else note,15))
     leg=[v for k,v in layers.items() if k in q['layers']] if q['legend'] else []
     if q['legend'] and topic=='relief':leg.extend((label,shade,11,'none') for _,label,shade in bands)
-    if q['legend'] and topic=='flow':leg.append(('↑ 局部平均流向',riv,2.8,'none'))
+    if q['legend'] and topic=='flow':leg.append(('↑ 風向示意' if data.get('wind') else '↑ 局部平均流向',riv,2.8,'none'))
     ly=H-104-len(leg)*23
     if side:
         h=min(68,(ly-Y-94)/len(chosen))
@@ -159,7 +162,9 @@ def sheet(data,q):
             y=Y+75+h*i
             size=min(17,int(h*.7))
             out.extend([rect(X,y-14,27,min(24,h-2),fog),text(X+13,y+2 if h<23 else y+4,codes[i] if quiz else i+1,min(15,size),700,'middle',accent),rect(X+34,y+min(h*.34,11),W-X-73,.9,edge)])
-            if key:out.append(text(X+40,y+2,pts[k][0],size,700))
+            if key:out.append(text(X+40,y+2,pts[k][0],min(size,163//len(pts[k][0])),700))
+            if quiz and k in data.get('cues',{}):
+                out.append(text(X+36,y+27,data['cues'][k],13,400,c=edge))
     if leg:out.append(text(X,ly,'圖例',16,700))
     for j,(caption,c,sw,dash) in enumerate(leg):
         y=ly+22+j*23

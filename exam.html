@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>跨主題組卷｜GeoTeachAI 空白地圖工坊</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="workshop/ui.css">
+<style>
+#options label{justify-content:space-between;margin:6px 0}#options select{width:94px}
+#preview{display:block;width:100%;max-height:66vh;object-fit:contain}#preview:not([src]){display:none}
+.bar{padding:14px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;background:#f7faf7}
+.bar select{width:auto}#message{padding:10px 16px;overflow-wrap:anywhere}
+aside select{width:100%}#refs,#levelNote{font-size:14px;color:#456253;margin-top:8px}
+#link{width:100%}button:disabled{opacity:.45}article{min-width:0}
+@media(max-width:820px){.layout{display:flex;flex-direction:column}article,aside{width:100%;position:static}.bar{padding:10px}#preview{max-height:none}}
+</style>
+<header><a href="./"><img src="logo.svg" alt="">GeoTeachAI</a><a href="blank.html">單一主題填圖</a></header>
+<main><div class="head"><h1>跨主題組卷</h1>選好年級和題數，預覽後分開下載學生卷與解答。</div>
+<div class="layout"><aside><fieldset style="border:none;padding:0;margin:0;min-width:0" id="settings" disabled>
+<section><h2><i>1</i>年級與課綱主題</h2>
+<select id="grade" aria-label="年級"></select><select id="course" aria-label="課綱主題" style="margin-top:8px"></select>
+<details><summary>對照課綱學習內容</summary><div id="refs"></div>僅練習定位和判讀，年級為教學建議。<a href="curriculum.html">查閱課綱</a></details></section>
+<section><h2><i>2</i>每卷題數</h2><div id="options"></div>
+<label><input id="pair" type="checkbox">同時製作甲、乙卷</label></section>
+<section><h2><i>3</i>作答提示</h2><select id="level" aria-label="難度"><option value="easy">入門 · 較多提示</option><option value="normal">標準 · 基本提示</option><option value="hard">挑戰 · 減少提示</option></select><div id="levelNote"></div></section>
+</fieldset><details><summary>處理過程與資料來源</summary>依各主題題數抽題，優先減少重複。相容圖層合併，題點太近或超過六題時分頁。甲乙卷各主題題數相同，難度仍請老師核對。<p><a href="workshop/exam.txt">查看資料依據與限制</a></p><a href="workshop/banks.json">查看題點</a></details></aside>
+<article><div class="bar"><select id="form" aria-label="卷別"><option value="A">甲卷</option><option value="B">乙卷</option></select>
+<select id="mode" aria-label="預覽"><option value="quiz">填代號卷</option><option value="blank">空白卷</option><option value="key">教師解答</option></select>
+<select id="style" aria-label="色彩"><option value="bw">黑白印刷</option><option value="color">彩色</option></select>
+<button id="shuffle">重新抽題</button></div><div id="message" role="status">正在載入瀏覽器 Python…</div>
+<img id="preview" alt="試卷預覽">
+<div class="bar"><select id="page" aria-label="預覽頁次"></select><button id="student" class="green">學生卷 PDF</button><button id="teacher">解答 PDF</button><button id="empty">空白卷 PDF</button><button id="copy">複製教師網址</button></div>
+<input id="link" hidden readonly aria-label="教師網址"><div style="padding:12px;font-size:14px">下載整份 A4 試卷，甲乙卷依序排列。教師網址可查看答案，請只發學生卷給學生。</div></article></div>
+<p><a href="workshop/exam.txt">交給 AI 組卷</a>　·　<a href="exam.html">重設考卷</a>　·　HgeoH</p></main>
+<script src="workshop/exam.js" defer></script></html>

@@ -1,7 +1,12 @@
 GeoTeachAI 空白地圖工坊 v1｜空白底圖、地名定位、甲乙卷專用。統計數字請回原有製圖索引。
 老師只需點開完整教師網址，瀏覽器執行 Python。AI 請先確認範圍及圖層，再提供一條完整連結。未看到圖檔請勿宣稱已製圖。教師網址含答案資訊，請提醒老師下載學生專用檔，勿將網址發給學生。
 
-自然地理｜每次選一個主題，建議省略 layers，必備圖層會自動保留。指定題目用 places=代碼,代碼。以下是黑白隨機甲乙卷。
+跨主題考卷、依課綱命題優先用 exam.html，詳見 https://hch-stack.github.io/GeoTeachAI/workshop/exam.txt
+國小五年級臺灣自然環境入門 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&course=island&level=easy&pair=1
+國一山脈、河川、平原各兩題 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&course=taiwan&level=normal&topics=tw_ranges:2,tw_rivers:2,plain:2&pair=1&seed=43
+高中全球自然地理綜合 https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&course=earth&level=hard&pair=1
+
+以下為 blank.html 單圖模式。自然地理｜每次選一個主題，建議省略 layers，必備圖層會自動保留。指定題目用 places=代碼,代碼。以下是黑白隨機甲乙卷。
 region=tw_ranges 臺灣五大山脈，寫出山峰所屬山脈。點為代表山峰，非山脈範圍。 必備 relief，可用 coast,relief,borders,tropic
 https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&draw=random&n=3&seed=42&pair=1
 snow=雪山山脈 central=中央山脈 jade=玉山山脈 ali=阿里山山脈 coast=海岸山脈

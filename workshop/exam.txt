@@ -1,0 +1,41 @@
+GeoTeachAI 跨主題填圖考卷｜免費 AI 可直接複製、改寫下列網址
+https://hch-stack.github.io/GeoTeachAI/exam.html?grade=7&course=taiwan&level=normal&topics=tw_ranges:2,tw_rivers:2,plain:2&pair=1&seed=43
+https://hch-stack.github.io/GeoTeachAI/exam.html?grade=10&course=ocean&level=hard&topics=wind:3,currents:4&pair=1
+https://hch-stack.github.io/GeoTeachAI/exam.html?grade=5&course=island&level=easy&pair=1
+
+1 先看年級和課綱。選一個相容的 course，依教師要求分配 topics。若只給年級和主題，用對應預設，說明假設。無法配對時請確認年級、建議分卷或說明缺題，不可杜撰。
+2 回覆課綱關聯、配題、難度、完整可點擊的教師連結。明確提醒學生只能拿學生 PDF。由瀏覽器執行 Python，未實際開啟前不可宣稱已製圖。單圖精修請改讀 https://hch-stack.github.io/GeoTeachAI/workshop/guide.txt
+3 課綱索引（含原文、年級及可用主題）https://hch-stack.github.io/GeoTeachAI/workshop/courses.json
+題庫含答案、經緯度、來源鍵 https://hch-stack.github.io/GeoTeachAI/workshop/banks.json
+
+課綱關聯與可用代碼。課綱按學習階段，年級是本站建議。填圖僅練習部分先備知識，區域課綱延伸不代表逐題達成整條學習內容。
+grade=5 或 6 國小
+island Ab-Ⅲ-1 臺灣自然環境 tw_ranges tw_rivers plain basin
+grade=7、8 或 9 國中
+terrain 地Ab-Ⅳ-2 臺灣地形 tw_ranges plain basin hill shore
+taiwan 地Ab-Ⅳ-2、地Ac-Ⅳ-3 地形與水系 tw_ranges tw_rivers plain basin hill shore
+atlas 世界區域延伸 landforms river lake strait canal climate wind currents
+grade=10、11 或 12 高中
+local 地Ca-Ⅴ-1 臺灣自然環境 tw_ranges tw_rivers plain basin hill shore
+world 地Bb-Ⅴ-2、3 地形辨識延伸 landforms river lake strait canal plates
+weather 地Ba-Ⅴ-3、4 氣候與自然景觀 climate
+ocean 地Ba-Ⅴ-2 大氣環流與洋流 wind currents
+earth 地Ba-Ⅴ-2 至 4、地Bb-Ⅴ-2 至 3 綜合 landforms river lake strait canal plates climate wind currents
+
+topics=代碼:每卷題數,代碼:每卷題數　省略採課程預設。代碼不可重複，每項至少 1 題。以下數字為單卷上限。
+tw_ranges 山脈5 tw_rivers 臺灣河川6 plain 平原3 basin 盆地3 hill 丘陵2 shore 海岸地標3
+landforms 世界地形6 river 世界河川6 lake 湖泊5 strait 海峽5 canal 運河2 plates 板塊6 climate 氣候與典型植被6 wind 行星風系與亞洲季風6 currents 洋流6
+level=easy 入門附行政界、參考緯線、分類提示。normal 標準移除行政界。hard 挑戰移除參考緯線與分類提示。保留判讀所需資料。預設國小入門、國中標準、高中挑戰。
+style=bw 黑白或 color 彩色。pair=1 甲乙卷，0 單卷。seed=1 至 10 位數字，預設 43。同設定重現同題。每主題優先減少重複，若超過半數必然有共用題點。氣候或風系各抽三題可平衡各類型。相容圖層同圖，太近、超過六題或不同底圖自動分頁。甲乙卷題量結構一致，實際難度仍需教師審閱。
+
+來源與限制
+課綱原文依 https://hch-stack.github.io/GeoTeachAI/curriculum.json 及其 source。底圖、山峰、河川、地形區、板塊、洋流依 https://hch-stack.github.io/GeoTeachAI/workshop/sources.txt
+臺灣新增地形以區內聚落附近教學點或 GeoNames TW 代表點（編號見題庫，CC BY 4.0）定位，非地貌邊界。海峽為人工選取的海域代表點。湖泊取面內點，河川與運河取 Natural Earth 選錄線段中點，非完整流域或精確航道。公眾領域資料
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_lakes.geojson
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_rivers_lake_centerlines.geojson
+氣候為 NASA POWER 2001–2025 既有六處樣點，雨量為一月、七月平均每日降水，四捨五入到 0.1 毫米。0.0 不等於絕無降雨。地點、全年資料及區域背景共同判讀，僅兩個月不足以分類。答題採教學常見三大類，典型植被不等於現況，並非全球連續植被圖。
+https://hch-stack.github.io/GeoTeachAI/spatial/climate.geojson
+風向依理想三圈環流及南亞七月、南海一月盛行風示意，非實測。風名按來向，箭頭指去向。參考 https://www.noaa.gov/jetstream/global/global-atmospheric-circulations
+洋流灰線由 NOAA GDP 年平均速度場每四格取樣，雙線性內插，雙向各至多 28 步，每步約 0.4 度，遇缺值或低於 0.1 m/s 停止。僅作大尺度局部流線示意，線密度不代表流量，不能推論季節變化或漂流物路徑。方向看黑色箭頭，精確格點依 observations.json。CC BY 4.0，完整致謝見 sources.txt。
+https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B0:4:1439%5D%5B0:4:631%5D,V%5B0:4:1439%5D%5B0:4:631%5D
+重建時將兩個 Natural Earth 檔案和 NOAA 格網依序存為 lakes.json、rivers_lake_centerlines.json、ocean.json，執行 python workshop/exam_prepare.py 暫存目錄，核對變更再發布。
