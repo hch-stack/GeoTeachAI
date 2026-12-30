@@ -35,3 +35,8 @@ def render():
 
 if __name__=='__main__':
     (root/'assign.html').write_text(render())
+
+def compact():
+    banks={**read('banks'),**read('practice')}
+    topics='plain basin hill shore lake river canal strait monthly'.split()
+    return '限定題點可直接用下列代碼。monthly 是 103 個城市的氣候圖，與 climate 的 6 個氣候植被題不同。'+'。'.join(k+' '+' '.join(d['name']+'='+i for i,d in banks[k]['items'].items()) for k in topics)+'。'

@@ -107,7 +107,9 @@ class TestExam(unittest.TestCase):
             self.assertTrue(section['paths']['500'])
 
     def test_balanced(self):
-        from workshop.publish import render
+        from workshop.publish import render,compact
+        for file in ("index.html","workshop/exam.txt"):
+            self.assertIn(compact(),Path(file).read_text())
         self.assertEqual(render(),Path('workshop/assign.html').read_text())
         for c in courses:
             for seed in range(9):
