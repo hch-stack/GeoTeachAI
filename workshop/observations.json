@@ -1,0 +1,92 @@
+{
+ "kuroshio": {
+  "name": "黑潮",
+  "lon": 121.875,
+  "lat": 23.625,
+  "u": 0.34553062915802,
+  "v": 0.8529755473136902,
+  "n": 473.32680075529674,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(121.875)%5D%5B(23.625)%5D,V%5B(121.875)%5D%5B(23.625)%5D,N%5B(121.875)%5D%5B(23.625)%5D"
+ },
+ "gulf": {
+  "name": "墨西哥灣流",
+  "lon": -74.625,
+  "lat": 35.125,
+  "u": 0.8661835789680481,
+  "v": 1.0641804933547974,
+  "n": 366.69298888372685,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-74.625)%5D%5B(35.125)%5D,V%5B(-74.625)%5D%5B(35.125)%5D,N%5B(-74.625)%5D%5B(35.125)%5D"
+ },
+ "peru": {
+  "name": "秘魯涼流",
+  "lon": -78.375,
+  "lat": -11.625,
+  "u": -0.20833458006381989,
+  "v": 0.17205528914928436,
+  "n": 63.98028712294193,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-78.375)%5D%5B(-11.625)%5D,V%5B(-78.375)%5D%5B(-11.625)%5D,N%5B(-78.375)%5D%5B(-11.625)%5D"
+ },
+ "agulhas": {
+  "name": "厄加勒斯暖流",
+  "lon": 21.375,
+  "lat": -37.375,
+  "u": -0.8472577333450317,
+  "v": -0.811546802520752,
+  "n": 188.43945262080408,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(21.375)%5D%5B(-37.375)%5D,V%5B(21.375)%5D%5B(-37.375)%5D,N%5B(21.375)%5D%5B(-37.375)%5D"
+ },
+ "east_aus": {
+  "name": "東澳暖流",
+  "lon": 153.875,
+  "lat": -28.625,
+  "u": 0.06419391930103302,
+  "v": -1.0551471710205078,
+  "n": 91.99155710711551,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(153.875)%5D%5B(-28.625)%5D,V%5B(153.875)%5D%5B(-28.625)%5D,N%5B(153.875)%5D%5B(-28.625)%5D"
+ },
+ "california": {
+  "name": "加利福尼亞涼流",
+  "lon": -124.625,
+  "lat": 37.625,
+  "u": -0.06637738645076752,
+  "v": -0.13765455782413483,
+  "n": 505.4760992598596,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-124.625)%5D%5B(37.625)%5D,V%5B(-124.625)%5D%5B(37.625)%5D,N%5B(-124.625)%5D%5B(37.625)%5D"
+ },
+ "brazil": {
+  "name": "巴西暖流",
+  "lon": -41.125,
+  "lat": -22.625,
+  "u": -0.2115655392408371,
+  "v": -0.5053412914276123,
+  "n": 100.90423392026165,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-41.125)%5D%5B(-22.625)%5D,V%5B(-41.125)%5D%5B(-22.625)%5D,N%5B(-41.125)%5D%5B(-22.625)%5D"
+ },
+ "benguela": {
+  "name": "本吉拉涼流",
+  "lon": 12.375,
+  "lat": -21.375,
+  "u": -0.23272457718849182,
+  "v": 0.2752993702888489,
+  "n": 18.78028328484365,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(12.375)%5D%5B(-21.375)%5D,V%5B(12.375)%5D%5B(-21.375)%5D,N%5B(12.375)%5D%5B(-21.375)%5D"
+ },
+ "north_eq": {
+  "name": "北太平洋北赤道洋流",
+  "lon": -131.625,
+  "lat": 14.125,
+  "u": -0.23560936748981476,
+  "v": 0.0025723250582814217,
+  "n": 433.8563748685067,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-131.625)%5D%5B(14.125)%5D,V%5B(-131.625)%5D%5B(14.125)%5D,N%5B(-131.625)%5D%5B(14.125)%5D"
+ },
+ "acc": {
+  "name": "南極繞極流",
+  "lon": -145.875,
+  "lat": -54.375,
+  "u": 0.3990442454814911,
+  "v": -0.08394831418991089,
+  "n": 101.54085369262923,
+  "url": "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.json?U%5B(-145.875)%5D%5B(-54.375)%5D,V%5B(-145.875)%5D%5B(-54.375)%5D,N%5B(-145.875)%5D%5B(-54.375)%5D"
+ }
+}

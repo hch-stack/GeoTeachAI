@@ -1,0 +1,26 @@
+GeoTeachAI 空白地圖工坊｜自然地理題點查核
+https://hch-stack.github.io/GeoTeachAI/workshop/nature-sources.json
+每筆為教學名稱、經度與緯度（度）、原資料識別。代號指向黑點。中文名稱和出題關聯由本站編選。各題均可自行指定、抽題或換卷。請分開下載教師解答，勿直接把教師網址交給學生。
+
+臺灣本島｜內政部地政司村里界合併簡化，2025-10-31，TWD97 TM2 121。水利署 RIVERLIN 選錄 11 條同名河段，非完整流域。依區位選題，頭前溪取新竹、濁水溪取臺灣中部。線段只供教學定位，不適合量長。兩者依政府資料開放授權條款第 1 版。
+https://data.gov.tw/dataset/130549
+https://data.gov.tw/dataset/25780
+山脈以大霸尖山、北大武山、玉山、大塔山、都蘭山依序定位雪山、中央、玉山、阿里山、海岸山脈。峰位取自 GeoNames TW，依編號選取與投影轉換。並非每一座都是最高峰。
+https://download.geonames.org/export/dump/TW.zip
+https://creativecommons.org/licenses/by/4.0/
+
+世界｜Natural Earth 5.1.2 公眾領域，等距圓柱投影。地形區使用標註區域內遠離邊線的一點，沒有把標註範圍當作地形界線。高程為 NOAA ETOPO 2022 地表，臺灣 60 角秒，全球取樣間距 15 角分，顯示 1,000 和 2,500 公尺以上兩級。粗網格會漏掉狹窄山脊，不能回推峰高。
+https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_geography_regions_polys.geojson
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+板塊｜Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen，PB2002 模型 241 段轉繪，依 PlateA、PlateB 判讀兩側板塊，答案順序可互換。以此模型區分印度與澳洲板塊。不可據此判定斷層位置、活動性或地震原因。
+https://github.com/fraxen/tectonicplates
+https://opendatacommons.org/licenses/by/1-0/
+
+洋流｜NOAA GDP 漂流浮標多年年平均格網。教學選區約 3° × 3° 內挑選流速較大的有效格點，逐點查回原值。以向東 U、向北 V（m/s）計算自正北順時針的局部流向 atan2(U,V)。等長箭頭只示方向，非路徑、流速、當日或季節海況。洋流名是依海域及方向判讀的常見名稱，原表未提供名稱。N 保留原值，不視為獨立浮標數。資料來源與逐點查詢網址如下。
+https://hch-stack.github.io/GeoTeachAI/workshop/observations.json
+https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.json
+This study used data collected and made freely available by the NOAA Global Drifter Program (https://www.aoml.noaa.gov/phod/gdp/) accessed from https://erddap.aoml.noaa.gov/gdp/erddap/index.html
+https://creativecommons.org/licenses/by/4.0/
+
+維護者可將 GeoNames TW.zip、Natural Earth 上述檔案（存為 land50.json）放在同一暫存目錄，安裝 numpy、shapely、pyproj，從專案根目錄執行 python workshop/nature_prepare.py 暫存目錄。更新後逐筆核對差異，原始大型檔案不入庫。

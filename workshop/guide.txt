@@ -1,6 +1,25 @@
 GeoTeachAI 空白地圖工坊 v1｜空白底圖、地名定位、甲乙卷專用。統計數字請回原有製圖索引。
 老師只需點開完整教師網址，瀏覽器執行 Python。AI 請先確認範圍及圖層，再提供一條完整連結。未看到圖檔請勿宣稱已製圖。教師網址含答案資訊，請提醒老師下載學生專用檔，勿將網址發給學生。
 
+自然地理｜每次選一個主題，建議省略 layers，必備圖層會自動保留。指定題目用 places=代碼,代碼。以下是黑白隨機甲乙卷。
+region=tw_ranges 臺灣五大山脈，寫出山峰所屬山脈。點為代表山峰，非山脈範圍。 必備 relief，可用 coast,relief,borders,tropic
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&draw=random&n=3&seed=42&pair=1
+snow=雪山山脈 central=中央山脈 jade=玉山山脈 ali=阿里山山脈 coast=海岸山脈
+region=tw_rivers 臺灣主要河川，寫出河川名稱。黑點在選錄河段，非源頭。 必備 rivers，可用 coast,rivers,borders,tropic
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_rivers&draw=random&n=5&seed=42&pair=1
+tamsui=淡水河 dajia=大甲溪 zhuoshui=濁水溪 zengwen=曾文溪 gaoping=高屏溪 hualien=花蓮溪 beinan=卑南溪 xiuguluan=秀姑巒溪 lanyang=蘭陽溪 touqian=頭前溪 daan=大安溪
+region=landforms 世界地形區，寫出地形區名稱。點為區內示例，非精確分界。 必備 relief，可用 coast,relief,borders,rivers,equator,grid
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=landforms&draw=random&n=5&seed=42&pair=1
+andes=安地斯山脈 rockies=洛磯山脈 himalaya=喜馬拉雅山脈 alps=阿爾卑斯山脈 ural=烏拉山脈 divide=大分水嶺 china=華北平原 plains=北美大平原 congo=剛果盆地 amazon=亞馬孫盆地 west=澳洲西部高原 tibet=青藏高原 ethiopia=衣索比亞高原 atlas=阿特拉斯山脈
+region=plates 世界板塊界線，寫出兩側板塊。依 PB2002 模型，非斷層圖。 必備 plates，可用 coast,plates,borders,rivers,equator,grid
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=plates&draw=random&n=5&seed=42&pair=1
+af_sa=非洲／南美洲 au_an=澳洲／南極洲 pa_an=太平洋／南極洲 eu_in=歐亞／印度 na_eu=北美洲／歐亞 na_pa=北美洲／太平洋 nz_pa=納斯卡／太平洋 nz_sa=納斯卡／南美洲 so_af=索馬利亞／非洲 ca_na=加勒比海／北美洲
+region=currents 世界主要洋流，寫出洋流名稱。箭頭為局部年平均，非流速。 必備 flow，可用 coast,flow,borders,rivers,equator,grid
+https://hch-stack.github.io/GeoTeachAI/blank.html?region=currents&draw=random&n=5&seed=42&pair=1
+kuroshio=黑潮 gulf=墨西哥灣流 peru=秘魯涼流 agulhas=厄加勒斯暖流 east_aus=東澳暖流 california=加利福尼亞涼流 brazil=巴西暖流 benguela=本吉拉涼流 north_eq=北太平洋北赤道洋流 acc=南極繞極流
+自然題庫 https://hch-stack.github.io/GeoTeachAI/workshop/nature.json
+來源與限制 https://hch-stack.github.io/GeoTeachAI/workshop/sources.txt
+
 可直接使用
 臺灣本島 19 縣市隨機各 10 題甲乙卷，兩卷僅重複 1 題
 https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw&draw=random&n=10&seed=42&pair=1

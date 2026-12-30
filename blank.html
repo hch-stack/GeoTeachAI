@@ -3,14 +3,15 @@
 <link rel="icon" href="logo.svg"><link rel="stylesheet" href="workshop/ui.css">
 <header><a href="./"><img src="logo.svg" alt="">GeoTeachAI <small>地理教學 AI</small></a><nav><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖工具</a><a href="handoff.html">交給我的 AI</a></nav></header>
 <main>
-<div class="row head"><div><h1>空白地圖工坊</h1>選好範圍和地點，製作自己的填圖練習。</div><div class="buttons" id="actions"><button id="copy">複製教師製圖網址</button><button class="green" id="download">↓　下載與列印</button></div></div>
+<div class="row head"><div><h1>空白地圖工坊</h1>選地名或自然地理主題，製作填圖練習。</div><div class="buttons" id="actions"><button id="copy">複製教師製圖網址</button><button class="green" id="download">↓　下載與列印</button></div></div>
 <div id="status" role="status">載入地圖中…</div>
 <div class="layout">
 <aside>
-<section><h2><i>1</i>選擇範圍</h2><select id="region" aria-label="地圖範圍"></select>
+<section><h2><i>1</i>範圍與主題</h2><select id="region" aria-label="地圖範圍"></select>
+<div id="topicNote"><a href="blank.html?region=tw_ranges">試試自然地理填圖 →</a></div>
 <div class="row"><button class="plain" id="crop">⛶　框選地圖範圍</button><button id="resetBox" hidden>完整範圍</button></div></section>
 <section><h2><i>2</i>選擇圖層</h2><div class="grid" id="layers"></div></section>
-<section><h2><i>3</i>選擇練習地點</h2>
+<section><h2><i>3</i>選擇題目</h2>
 <div class="tabs"><button data-draw="fixed">自行指定</button><button data-draw="random">隨機出題</button></div>
 <div id="random" class="row"><label>抽 <select id="n"></select> 題</label><button id="shuffle">↻　重新抽題</button></div>
 <label class="pair"><input type="checkbox" id="pair">同時製作甲、乙卷</label>
@@ -41,4 +42,4 @@
 <noscript>請開啟 JavaScript。製圖示例　<a href="blank.html?region=tw&amp;draw=random&amp;n=10&amp;pair=1&amp;seed=42">臺灣本島隨機十題甲乙卷</a>。</noscript>
 </main>
 <dialog id="modal"><form method="dialog"><button>關閉</button></form><h2 id="dialogTitle"></h2><div id="content"></div></dialog>
-<script src="workshop/ui.js" defer></script></html>
+<script src="workshop/ui.js?v=2" defer></script></html>

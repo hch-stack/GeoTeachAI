@@ -1,6 +1,6 @@
 'use strict'
 const $=id=>document.getElementById(id), $$=s=>[...document.querySelectorAll(s)]
-const layers={coast:'海岸線',borders:'國界',rivers:'主要河段',equator:'赤道',tropic:'北回歸線',grid:'經緯線 10°'}
+const layers={relief:'高程分帶',plates:'板塊界線',flow:'平均流向',coast:'海岸線',borders:'國界',rivers:'主要河段',equator:'赤道',tropic:'北回歸線',grid:'經緯線 10°'}
 const fixed={draw:['fixed','random'],mode:['blank','quiz','key'],style:['bw','color'],layout:['side','inline','map'],labels:['abc','han','num','circle','custom'],form:['A','B'],paper:['A4','A3']}
 let regions,meta,q,py,pack,active,output,historyEdits=[],crop=false,editing=false,drag,oldURL
 const say=s=>$('status').textContent=s
@@ -31,8 +31,9 @@ function parse(search){
  s.box=args.has('box')?get('box').split(',').map(Number):[0,0,m.w,m.h]
  valid(s.box.length===4&&s.box.every(Number.isFinite))
  s.crop=s.box.join()!==[0,0,m.w,m.h].join()
- s.layers=get('layers',m.layers.filter(a=>a!=='grid'&&!(region==='tw'&&a==='rivers')).join(',')).split(',')
+ s.layers=get('layers',m.layers.filter(a=>!m.base?a!=='grid'&&!(region==='tw'&&a==='rivers'):a==='coast'||a===m.required).join(',')).split(',')
  valid(new Set(s.layers).size===s.layers.length&&s.layers.every(x=>m.layers.includes(x)),'此範圍沒有指定的圖層。')
+ valid(!m.required||s.layers.includes(m.required),'請保留出題所需的主題圖層，或省略 layers。')
  const preferred=region==='tw'?['10002','10005','10008','10015','10013']:[]
  const available=[...new Set([...preferred,...Object.keys(m.points)])].filter(k=>inside(s.box,m.points[k]))
  const places=get('places',available.slice(0,s.draw==='fixed'?5:undefined).join(',')).split(',')
@@ -65,6 +66,7 @@ function boxes(id,items,checked,onchange){
  for(const [k,val] of Object.entries(items)){
   const l=document.createElement('label'),b=document.createElement('input')
   b.type='checkbox';b.value=k;b.checked=checked.includes(k)
+  b.disabled=id==='layers'&&k===meta.required
   b.onchange=()=>onchange(b.checked?[...checked,k]:checked.filter(x=>x!==k))
   l.append(b,val);wrap.append(l)
  }
@@ -80,10 +82,10 @@ function sync(){
  $('n').replaceChildren(...q.pool.map((_,i)=>new Option(i+1,i+1)));$('n').value=q.n
  for(const k of ['draw','form','mode'])for(const el of $$('[data-'+k+']'))el.setAttribute('aria-pressed',q[k]===el.dataset[k])
  $('selectTitle').textContent=(rnd?'候選地點':'增減練習地點')+'（'+q.pool.length+'）'
- boxes('layers',Object.fromEntries(meta.layers.map(k=>[k,k==='borders'&&q.region==='tw'?'縣市界':layers[k]])),q.layers,v=>{q.layers=v;update()})
+ boxes('layers',Object.fromEntries(meta.layers.map(k=>[k,k==='borders'&&(meta.base||q.region)==='tw'?'縣市界':layers[k]])),q.layers,v=>{q.layers=v;update()})
  boxes('places',Object.fromEntries(Object.entries(meta.points).filter(([,p])=>inside(q.box,p)).map(([k,p])=>[k,p[0]])),q.pool,changePool)
  $('resetBox').hidden=!q.crop
- document.body.classList.toggle('portrait',q.region==='tw')
+ document.body.classList.toggle('portrait',(meta.base||q.region)==='tw')
 }
 function changePool(v){
  q.pool=v;q.n=q.draw==='fixed'?v.length:Math.min(v.length,q.n||5)
@@ -144,7 +146,7 @@ function editor(show,select=false){
  if(select||show)$('canvas').scrollIntoView({block:'center'})
 }
 function point(e){
- const r=$('canvas').getBoundingClientRect(),tw=q.region==='tw'
+ const r=$('canvas').getBoundingClientRect(),tw=(meta.base||q.region)==='tw'
  return [num((e.clientX-r.left)/r.width*(tw?792:1120)),num((e.clientY-r.top)/r.height*(tw?1120:792))]
 }
 function cropTo(box){
@@ -179,7 +181,7 @@ cv.onpointerdown=e=>{
 }
 cv.onpointermove=e=>{
  if(!drag)return
- const [u,v]=point(e),[x,y]=drag,r=$('rubber'),tw=q.region==='tw'
+ const [u,v]=point(e),[x,y]=drag,r=$('rubber'),tw=(meta.base||q.region)==='tw'
  const sx=100/(tw?792:1120),sy=100/(tw?1120:792)
  r.hidden=false;Object.assign(r.style,{left:Math.min(x,u)*sx+'%',top:Math.min(y,v)*sy+'%',width:Math.abs(u-x)*sx+'%',height:Math.abs(v-y)*sy+'%'})
 }
@@ -271,7 +273,7 @@ function actions(){
  $('copy').onclick=()=>clipboard(share())
  $('recommend').onclick=()=>{
   const area=document.createElement('textarea')
-  area.value='請依照 GeoTeachAI 空白地圖工坊 https://hch-stack.github.io/GeoTeachAI/workshop/guide.txt 的規則，為'+meta.title+'推薦 '+q.n+' 個適合練習的地點，說明教學理由，提供可開啟的教師製圖網址。只從以下地點選取：'+Object.keys(meta.points).filter(k=>inside(q.box,meta.points[k])).map(k=>meta.points[k][0]).join('、')+'。'+(q.pair?'請產生甲乙卷。':'')+'\n我的教學目標：'
+  area.value='請依照 GeoTeachAI 空白地圖工坊 https://hch-stack.github.io/GeoTeachAI/workshop/guide.txt 的規則，為'+meta.title+'（region='+q.region+'）推薦 '+q.n+' 個適合練習的地點，說明教學理由，提供可開啟的教師製圖網址。只從以下項目選取：'+Object.keys(meta.points).filter(k=>inside(q.box,meta.points[k])).map(k=>k+'='+meta.points[k][0]).join('、')+'。'+(q.pair?'請產生甲乙卷。':'')+'\n我的教學目標：'
   const box=popup('交給我的 AI');para(box,'補上教學目標，複製給你使用的 AI。開啟回傳的教師網址後，核對地點再下載。')
   box.append(area);button(box,'複製給我的 AI',()=>{const v=area.value;$('modal').close();clipboard(v)},'green')
  }
@@ -316,13 +318,34 @@ async function python(){
 }
 async function start(){
  lock(true)
- regions=JSON.parse(await get('regions.json'))
- $('region').replaceChildren(...Object.entries(regions).map(([k,d])=>new Option(d.title,k)))
+ const [legacy,nature]=await Promise.all([get('regions.json'),get('nature.json').catch(()=>'{}')])
+ regions={}
+ $('region').replaceChildren()
+ for(const [title,json] of [['地名定位',legacy],['自然地理',nature]]){
+  const group=document.createElement('optgroup');group.label=title
+  const items=JSON.parse(json)
+  Object.assign(regions,items)
+  for(const [k,d] of Object.entries(items))group.append(new Option(d.title,k))
+  $('region').append(group)
+ }
  $('region').onchange=()=>location.search='?region='+$('region').value
  q=parse(location.search);meta=regions[q.region]
- $('source').innerHTML=q.region==='tw'?'本島 19 縣市，未含離島。代號為境內代表點。<a href="https://data.gov.tw/dataset/130549">內政部地政司</a> 2025-10-31 村里界合併簡化，政府資料開放授權條款第 1 版。北回歸線以 23.5°N 近似。<a href="https://data.gov.tw/dataset/25780">水利署</a>選錄 11 條河川同名河段，非完整河網。':'<a href="https://www.naturalearthdata.com/">Natural Earth</a> v5.1.2 公眾領域，1:50m，等距圓柱投影。僅含選定城市與主要河段，國界依資料集表達，僅供教學。'
+ $('source').innerHTML=(meta.base||q.region)==='tw'?'本島 19 縣市，未含離島。代號為境內代表點。<a href="https://data.gov.tw/dataset/130549">內政部地政司</a> 2025-10-31 村里界合併簡化，政府資料開放授權條款第 1 版。北回歸線以 23.5°N 近似。<a href="https://data.gov.tw/dataset/25780">水利署</a>選錄 11 條河川同名河段，非完整河網。':'<a href="https://www.naturalearthdata.com/">Natural Earth</a> v5.1.2 公眾領域，1:50m，等距圓柱投影。僅含選定城市與主要河段，國界依資料集表達，僅供教學。'
+ if(meta.base){
+  $('topicNote').textContent=meta.task+'。'+meta.hint
+  $('source').textContent=meta.credit+'。'+meta.hint+(meta.base==='tw'?' 臺灣本島，內政部地政司村里界合併簡化。':' Natural Earth 世界底圖，等距圓柱投影。')
+  $('source').insertAdjacentHTML('beforeend',' <a href="workshop/sources.txt">查核題點與資料來源</a>')
+ }
  actions();update();say('首次載入瀏覽器 Python，請稍候。可以先選地點。')
- const [engine,program,data]=await Promise.all([python(),get('sheet.py'),get(q.region+'.json')])
+ const extra=meta.required==='flow'?'observations':q.region
+ const [engine,program,raw,addon]=await Promise.all([python(),get('sheet.py'),get((meta.base||q.region)+'.json'),meta.base?get(extra+'.json'):null])
+ let data=raw
+ if(meta.base){
+  const base=JSON.parse(raw),layer=JSON.parse(addon)
+  if(meta.required==='flow')base.flow=layer
+  else Object.assign(base.paths,layer)
+  data=JSON.stringify({...base,...meta})
+ }
  py=engine;py.globals.set('pack_json',data)
  py.runPython(program+'\nregion_data=json.loads(pack_json)')
  active=q.region;update()

@@ -20,6 +20,8 @@
 2. 換看[高齡人口占比分層設色圖](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)，請學生對照圖例，看看哪些區落在最高一級。
 3. 打開 [29 區數值表](https://hch-stack.github.io/GeoTeachAI/answers/C49.txt)，確認同一級裡哪一區的數值最高。要放進簡報或學習單，可在製圖頁按「下載 SVG 地圖」。
 
+**自然地理填圖**　[臺灣五大山脈甲乙卷](https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw_ranges&draw=random&n=3&seed=42&pair=1) 可切換主要河川、世界地形區、板塊界線及洋流。[題點查核](workshop/sources.txt) · [AI 製圖網址](workshop/guide.txt)
+
 **地名填圖與甲乙卷**　[空白地圖工坊](https://hch-stack.github.io/GeoTeachAI/blank.html) 支援指定地點與隨機抽題。[直接試做臺灣本島各抽 10 題](https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw&draw=random&n=10&pair=1&seed=42)。檢查代號與題序後按「下載與列印」，發給學生請選「學生專用 PDF」。教師網址可重現解答，請勿公開給考生。[AI 製圖規則](workshop/guide.txt) · [圖資與限制](workshop/README.md)
 
 **製作學習單或考卷**　製圖後按「學生練習版」，勾選要保留的圖名、地名、數值與圖例，再選黑白或彩色。預設只勾圖例。可下載 SVG，或按「列印練習版或另存 PDF」。地名開關只控制原圖已有的標示，圖名可能包含地名，圖例會保留級距。請先確認預覽。詳見[永久性製圖規範](CONTRIBUTING.md#永久性製圖規範)。

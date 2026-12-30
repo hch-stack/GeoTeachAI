@@ -25,7 +25,9 @@ def symbols(kind,n,custom):
     return list(presets[kind][:n])
 
 def sheet(data,q):
-    tw=q['region']=='tw'
+    topic=data.get('required')
+    tw=data.get('base',q['region'])=='tw'
+    require(not topic or topic in q['layers'],'缺少主題圖層。')
     X,Y=(523,167) if tw else (838,138)
     W,H=(792,1120) if tw else (1120,792)
     x0,y0,x1,y1=q['box']
@@ -58,7 +60,7 @@ def sheet(data,q):
     def dot(x,y,r,c):return f'<circle cx="{x:.2f}" cy="{y:.2f}" r="{r}" fill="{c}"/>'
     label={'blank':'空白卷','quiz':'填代號卷','key':'教師解答卷'}[mode]
     prefix=('甲卷' if version=='A' else '乙卷')+'  /  ' if q['pair'] else ''
-    title=data['title']+('縣市' if tw else '主要城市')+'定位'+('（局部）' if q['crop'] else '')
+    title=data['title']+('' if topic else '縣市定位' if tw else '主要城市定位')+('（局部）' if q['crop'] else '')
     out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif" stroke-linejoin="round" stroke-linecap="round">',
          rect(0,0,W,H,'white'),text(36,38,'GeoTeachAI    /    地理教學 AI     ·     填圖練習',15,700,c=accent),
          text(W-36,41,prefix+label,19,700,'end',accent),text(W-36,84,'教師用  ·  請分開列印' if key else '班級 ______   姓名 __________',16,400,'end'),
@@ -71,10 +73,28 @@ def sheet(data,q):
             'coast':('海岸線',ink,1.85,'none'),'rivers':('主要河段',riv,1.4,'none'),
             'tropic':('北回歸線 ≈ 23.5°N',accent,1.6,'10 5'),'equator':('赤道 0°',accent,1.6,'10 5')}
     if color and 'coast' in q['layers']:out.append(path(data['paths']['land'],'none',0,sea))
+    if topic in ('plates','flow','rivers'):
+        layers['coast']=('海岸線',edge,1.1,'none')
+    if topic=='plates':layers['plates']=('板塊界線','#a64326' if color else '#111',2.2,'7 3')
+    if topic=='rivers':layers['rivers']=('選錄河段',riv,2,'none')
+    bands=[('high','1,000 至未滿 2,500 m','#ead7a6' if color else '#ccc'),('higher','2,500 m 以上','#bd8157' if color else '#888')]
+    if topic=='relief':
+        for k,_,shade in bands:out.append(path(data['paths'][k],'none',0,shade))
     for k,(_,c,sw,dash) in layers.items():
         if k in q['layers']:
             ds='none' if dash=='none' else ' '.join(str(float(z)/scale) for z in dash.split())
             out.append(path(data['paths'][k],c,sw/scale,dash=ds))
+    arrows=[]
+    if topic=='flow':
+        for k,o in data['flow'].items():
+            x,y=pts[k][1:]
+            if not (x0<=x<=x1 and y0<=y<=y1):continue
+            # Compass bearing of the local velocity, equal length regardless of speed.
+            bearing=math.degrees(math.atan2(o['u'],o['v']))
+            arrows.append(pos(x,y))
+            out.append(f'<g transform="translate({x} {y}) scale({1/scale}) rotate({bearing})">'+
+                       path('M0 12V-12M-6 -4L0 -12L6 -4','white',5)+
+                       path('M0 12V-12M-6 -4L0 -12L6 -4',riv,2.8)+'</g>')
     out.append('</g></svg>')
     out.append(text(42,129,'北 ↑',14,700))
     # Independent teaching annotations never replace authoritative point coordinates.
@@ -96,15 +116,21 @@ def sheet(data,q):
     width=72 if inline else 0
     for j,(x,y) in enumerate(points):
         def valid(u,v):
+            if topic=='flow':
+                # Keep the pointer across the arrow, never along its shaft.
+                o=data['flow'][chosen[j]]
+                dx,dy=u-x,v-y
+                if abs(dx*o['u']-dy*o['v'])>.49*math.hypot(dx,dy)*math.hypot(o['u'],o['v']):return False
             return (49<=u<=X-36-width and 132<=v<=H-76
+                    and all(math.hypot(max(u-a,0,a-u-width),v-b)>29 for a,b in arrows)
                     and all(abs(v-b)>31 or u>a+width+31 or a>u+width+31 for a,b in placed)
                     and all(i==j or abs(v-b)>22 or u>a+22 or a>u+width+22 for i,(a,b) in enumerate(points)))
         if str(j) in q['moves']:
             location=q['moves'][str(j)]
             require(valid(*location),'標籤重疊或超出範圍，請復原或另選位置。')
         else:
-            tries=[(x,y)] if tw and not inline and chosen[j] not in ('10017','10018','10020','63000') else []
-            for radius in [34,48,64,83,109,138,168]:
+            tries=[(x,y)] if tw and not topic and not inline and chosen[j] not in ('10017','10018','10020','63000') else []
+            for radius in ([42,54,68,90,114,150,182] if topic=='flow' else [34,48,64,83,109,138,168]):
                 for i in range(16):
                     z=i*math.pi/8
                     tries.append((x+math.cos(z)*radius-(width if math.cos(z)<-.1 else 0),y+math.sin(z)*radius))
@@ -119,10 +145,13 @@ def sheet(data,q):
             if inline:out.extend([rect(u+15,v-13,width-3,26,'white'),rect(u+18,v+10,width-10,1,ink)])
     out.append(rect(X-16,132,1,H-205,'#999'))
     header='解答對照' if key else '自由定位' if not quiz else '寫出地名' if side or inline else '讀圖練習'
+    if topic and quiz and not key:header=data['task']
     out.append(text(X,Y+15,header,20,700))
-    note='請依代號核對地名。' if key else '請自行在圖上標出地點。' if not quiz else '依代號在下方填答。' if side else '請在圖上填答。' if inline else '請另紙作答。'
+    note='請依代號核對答案。' if key else '請自行在圖上標出地點。' if not quiz else '依代號在下方填答。' if side else '請在圖上填答。' if inline else '請另紙作答。'
     out.append(text(X,Y+47,note,15))
     leg=[v for k,v in layers.items() if k in q['layers']] if q['legend'] else []
+    if q['legend'] and topic=='relief':leg.extend((label,shade,11,'none') for _,label,shade in bands)
+    if q['legend'] and topic=='flow':leg.append(('↑ 局部平均流向',riv,2.8,'none'))
     ly=H-104-len(leg)*23
     if side:
         h=min(68,(ly-Y-94)/len(chosen))
@@ -135,9 +164,10 @@ def sheet(data,q):
     for j,(caption,c,sw,dash) in enumerate(leg):
         y=ly+22+j*23
         out.extend([path(f'M{X},{y}h36',c,sw,dash=dash),text(X+45,y+5,caption,14)])
-    out.append(text(X,H-64,'代號指縣市範圍，非政府位置。' if tw else '邊界依底圖，河段經簡化。',13))
+    out.append(text(X,H-64,data['hint'] if topic else '代號指縣市範圍，非政府位置。' if tw else '邊界依底圖，河段經簡化。',13))
     credit='內政部地政司 · 2025-10-31 村里界合併簡化 · 本島 · 政府資料開放授權條款第 1 版 · TWD97 TM2 121' if tw else 'Natural Earth 1:50m · v5.1.2 · 公眾領域 · 等距圓柱投影 · 教學示意，不供量距'
-    if tw and 'rivers' in q['layers']:
+    if topic:out.append(text(35,H-56,data['credit'],11))
+    elif tw and 'rivers' in q['layers']:
         out.append(text(35,H-56,'經濟部水利署 RIVERLIN · 選錄 11 條河川同名河段，非完整河系 · 政府資料開放授權條款第 1 版',11))
     out.extend([rect(35,H-49,W-70,1,edge),text(35,H-22,credit,12),text(W-35,H-22,'HgeoH  /  GeoTeachAI',12,700,'end'),'</svg>'])
     return dict(svg=''.join(out),placed=placed,transform=[dx,dy,scale],overlap=len(set(a)&set(b)),order=chosen)
