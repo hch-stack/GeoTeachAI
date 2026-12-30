@@ -291,6 +291,13 @@ try{
    lookup.oninput()
    el('status').textContent='請先從搜尋結果選一張圖，確認年份與圖層。'
   }else el('status').textContent='連結不在目錄內，未製圖。請重新選擇資料。'
+  if(q && /氣象站|測站/.test(q)){
+   const guide=document.createElement('a')
+   guide.href='geo/coordinates.html'
+   guide.textContent='查測站與界線座標'
+   el('status').textContent='未找到完全相符的測站地圖，尚未製圖。'
+   el('status').append(guide)
+  }
   el('dataset').selectedIndex=-1;el('source').removeAttribute('href');el('moreMaps').removeAttribute('href');for(const c of checks)c.disabled=true
   el('draw').disabled=el('copy').disabled=true
  }else if(!el("draw").disabled)draw()

@@ -1,0 +1,26 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>測站、界線與圖層座標｜GeoTeachAI</title>
+<style>body{margin:2rem auto;padding:0 5%;max-width:44rem;font:1rem/1.75 system-ui;color:#214638}a{color:#11624c}h1{font-size:1.6rem}h2{font-size:1.15rem}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#edf5ef;padding:1em}</style>
+<a href="../">GeoTeachAI 首頁</a>
+<h1>測站、界線與圖層座標</h1>
+<p>使用本站繪圖工具請保留原值。將本站 SVG 方向的公尺座標轉入 GIS 時，對各點、各線與各環使用 <b>(x, -y)</b> 一次。不可取絕對值。經緯度、一般 GeoJSON 及已縮放的 districts.json 不適用。</p>
+<h2>臺北站示範</h2>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/overlay-tw.json">臺灣測站與圖層原檔</a>的 weather 欄依序為站號、站名、X、繪圖 Y。臺北站 466920 儲存 [301954, -2770047]，還原為 EPSG:3826 的 [301954, 2770047] 公尺，約為東經 121.51485、北緯 25.03765，位於臺北市中正區。整公尺座標換算會有些微誤差。<a href="https://data.gov.tw/dataset/48901">氣象署資料來源</a></p>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/geo/town.json">鄉鎮市區界線</a>及<a href="https://hch-stack.github.io/GeoTeachAI/geo/county.json">縣市界線</a>依序為代碼、名稱、代表點與環陣列。所有環都要處理，使用奇偶填色保留孔洞。測站與界線可同時保留原始方向，使用 Matplotlib 時最後只反轉顯示軸一次。已轉回標準投影則不反轉顯示軸。</p>
+<h2>用 Python 讀取臺北站並換算</h2>
+<pre>import json
+from urllib.request import urlopen
+from pyproj import Transformer
+
+base = "https://hch-stack.github.io/GeoTeachAI/"
+with urlopen(base + "overlay-tw.json") as response:
+    layer = json.load(response)
+assert layer["coordinates"]["encoding"] == "svg_y_down"
+_, name, x, y = next(row for row in layer["weather"]
+                     if row[0] == "466920")
+to_wgs84 = Transformer.from_crs(layer["epsg"], 4326, always_xy=True)
+print(name, to_wgs84.transform(x, -y))</pre>
+<p><a href="https://hch-stack.github.io/GeoTeachAI/geo/world.json">世界界線</a>和<a href="https://hch-stack.github.io/GeoTeachAI/overlay-world.json">世界圖層</a>還原方向後使用 EPSG:8857。<a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json">機器可讀座標規格</a></p>
+<p>以上為取用說明。若製圖目錄沒有完全相符的站點與範圍，勿自行拼接未經驗證的製圖網址。</p>
+</html>

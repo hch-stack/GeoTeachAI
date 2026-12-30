@@ -36,3 +36,12 @@ class CoordinateContract(unittest.TestCase):
             for pick in (max,min):
                 name,rate = pick(values,key=lambda r:r[1])
                 self.assertIn(f'{name}{rate:.2%}',html)
+
+    def test_station_page(self):
+        from test_teacher_design import Entry, ROOT
+        self.assertIn(ROOT+'geo/coordinates.html',Entry('index.html',2048).links)
+        html=Path('geo/coordinates.html').read_text()
+        spec=read('geo/coordinates.json')['example']
+        for key in ('stored','EPSG:3826'):
+            self.assertIn(str(spec[key]),html)
+        self.assertIn(ROOT+'overlay-tw.json',Entry('geo/coordinates.html',2048).links)
