@@ -308,7 +308,7 @@ function actions(){
  $('resetBox').onclick=()=>cropTo([0,0,meta.w,meta.h])
 }
 async function get(file){
- const r=await fetch('workshop/'+file)
+ const r=await fetch('workshop/'+file+'?v=6',{cache:'no-cache'})
  if(!r.ok)throw Error('資料讀取失敗，請重新整理。')
  return r.text()
 }
@@ -331,6 +331,7 @@ async function start(){
  }
  $('region').onchange=()=>location.search='?region='+$('region').value
  q=parse(location.search);meta=regions[q.region]
+ window.showLessons?.('blank',[q.region])
  $('source').innerHTML=(meta.base||q.region)==='tw'?'本島 19 縣市，未含離島。代號為境內代表點。<a href="https://data.gov.tw/dataset/130549">內政部地政司</a> 2025-10-31 村里界合併簡化，政府資料開放授權條款第 1 版。北回歸線以 23.5°N 近似。<a href="https://data.gov.tw/dataset/25780">水利署</a>選錄 11 條河川同名河段，非完整河網。':'<a href="https://www.naturalearthdata.com/">Natural Earth</a> v5.1.2 公眾領域，1:50m，等距圓柱投影。僅含選定城市與主要河段，國界依資料集表達，僅供教學。'
  if(meta.base){
   $('topicNote').textContent=meta.task+'。'+meta.hint

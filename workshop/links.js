@@ -4,15 +4,20 @@ function examArgs(search,courses,banks){
  const args=new URLSearchParams(search.replaceAll('&amp;','&'))
  for(const k of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid','gclid'])args.delete(k)
  for(const k of [...args.keys()]){
-  if(!'grade course level style pair seed topics pool balance'.split(' ').includes(k)||args.getAll(k).length!==1)
+  if(!'grade course level style pair seed topics pool balance disjoint total'.split(' ').includes(k)||args.getAll(k).length!==1)
    throw Error('網址有重複或不支援的設定，請核對 '+k)
   args.set(k,args.get(k).trim().replaceAll('台','臺'))
  }
  const grades=['小五','小六','國一','國二','國三','高一','高二','高三']
  const grade=args.get('grade')??'7'
  if(grades.includes(grade))args.set('grade',grades.indexOf(grade)+5)
+ if(!/^(?:[5-9]|1[0-2])$/.test(args.get('grade')??'7'))throw Error('請選擇小五至高三（5 至 12 年級）。')
+ for(const [key,values] of Object.entries({pair:['0','1'],disjoint:['0','1'],level:['easy','normal','hard'],style:['bw','color']})){
+  if(args.has(key)&&!values.includes(args.get(key)))throw Error('請核對 '+key+'，可用 '+values.join('、')+'。')
+ }
+ if(args.get('disjoint')==='1'&&args.get('pair')==='0')throw Error('單卷不能指定甲乙卷題點不重複。')
  const aliases={山脈:'tw_ranges',臺灣山脈:'tw_ranges',臺灣河川:'tw_rivers',世界地形:'landforms',地形區:'landforms',板塊:'plates',洋流:'currents',風系:'wind',氣候圖:'monthly',剖面:'profile',氣候帶:'zones',典型植被:'potential'}
- const topics=new Map()
+ const topics=new Map(),sizes=new Map()
  for(const key of ['topics','pool']){
   if(!args.has(key))continue
   const seen=new Set()
@@ -36,12 +41,20 @@ function examArgs(search,courses,banks){
     return matches[0]
    }):[]
    if(new Set(ids).size!==ids.length||ids.length<topics.get(k))throw Error(title+'題點重複或不足，請檢查勾選範圍和題數。')
+   sizes.set(k,ids.length)
    return k+':'+ids.join('.')
   })
   args.set(key,entries.join(','))
  }
  if(args.has('pool')&&!topics.size)throw Error('限定題庫時請一併指定 topics 與題數。')
- const c=courses.find(c=>c.grades.includes(+(args.get('grade')??7))&&(!args.has('course')||args.get('course')===c.id)&&[...topics.keys()].every(k=>c.topics.includes(k)))
+ if(args.has('total')&&(!topics.size||args.get('total')!==String([...topics.values()].reduce((a,n)=>a+n,0))))throw Error('每卷總題數與各主題不符，請檢查網址是否完整。')
+ for(const [k,n] of topics){
+  const available=sizes.get(k)??Object.keys(banks[k].items).length
+  if(args.get('disjoint')==='1'&&available<2*n)throw Error(banks[k].title+'每卷 '+n+' 題，兩卷不重複需要 '+2*n+' 個題點，目前只有 '+available+' 個。')
+ }
+ // Saved course links can carry inactive selections for later use.
+ if(!args.has('course')&&[...sizes.keys()].some(k=>!topics.has(k)))throw Error('限定題庫包含未指定題數的主題，請核對 topics 和 pool。')
+ const c=courses.find(c=>c.grades.includes(+(args.get('grade')??7))&&(!args.has('course')||args.get('course')===c.id)&&[...topics.keys(),...sizes.keys()].every(k=>c.topics.includes(k)))
  if(!c)throw Error('這個年級和課程無法合併指定主題，請查看組卷速查。')
  if(!args.has('balance'))args.set('balance',args.has('course')?'0':'1')
  if(!['0','1'].includes(args.get('balance')))throw Error('請確認甲乙卷配題設定。')

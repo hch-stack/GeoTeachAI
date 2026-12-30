@@ -8,11 +8,13 @@ def generate(cards,site,page,link,dump):
     source=json.loads(Path('curriculum.json').read_text())
     rows=source['items']
     assert len(rows)==len({i['code'] for i in rows})==280
+    from workshop.matching import publish,panel
+    exercises=publish(rows)
     levels=list(dict.fromkeys(i['stage'] for i in rows))
     note='學習內容依國家教育研究院《十二年國民基本教育課程綱要 社會領域》。主題、配對及提醒由 GeoTeachAI 整理。資料可能只支援部分探究，請核對年代與地區。'
     body='<h1>依課綱找資料</h1><p>選學段與主題，點開學習內容就能看原始來源。也可以直接輸入關鍵字或課綱代碼。</p>'
     body+='<section class="panel"><div class="grid"><label>學段<select id="stage"><option value="">全部學段</option>'+''.join('<option>'+e(s)+'</option>' for s in levels)+'</select></label>'
-    body+='<label>主題<select id="theme"><option value="">全部主題</option></select></label><label>學習內容或代碼<input type="search" id="keyword" placeholder="例如人口、颱風、地Ad-IV-2"></label></div><p><label><input type="checkbox" id="downloadable" style="width:auto;display:inline"> 只看有試算表的條目</label>　<button id="reset">清除條件</button></p><div role="status" id="matches">共 280 條</div></section>'
+    body+='<label>主題<select id="theme"><option value="">全部主題</option></select></label><label>學習內容或代碼<input type="search" id="keyword" placeholder="例如人口、颱風、地Ad-IV-2"></label></div><p><label><input type="checkbox" id="downloadable" style="width:auto;display:inline"> 只看有試算表的條目</label>　<label><input type="checkbox" id="mapped" style="width:auto;display:inline"> 只看有空白圖或填圖練習</label>　<button id="reset">清除條件</button></p><div role="status" id="matches">共 280 條</div></section>'
     body+='<p>國小涵蓋中、高年級社會領域，部分條目尚無地理資料。國中與普高列地理學習內容。</p>'
     reverse={}
     Path('api/lessons').mkdir(exist_ok=True)
@@ -34,6 +36,9 @@ def generate(cards,site,page,link,dump):
         lookup['items'].append({k:item[k] for k in ('code','alias','stage','content','status','url')})
         label=f'{downloadable} 份試算表' if downloadable else item['status']
         body+=f'<details class="lesson" id="{e(code)}" data-stage="{e(stage)}" data-theme="{e(theme)}" data-csv="{downloadable}"><summary><small>{e(stage)} · {e(theme)} · {e(code)}</small><br><strong>{e(content)}</strong>　<small>{label}</small></summary>'
+        if code in exercises:
+            item['map_exercises']=exercises[code]
+            body+=panel(exercises[code])
         for heading,key in [('試著做','task'),('建議方法','method'),('還要查什麼','gap')]:
             body+='<p class="'+key+'"><strong>'+heading+'</strong>　'+e(item[key])+'</p>'
         if 'practice' in item:
@@ -60,7 +65,7 @@ def generate(cards,site,page,link,dump):
         prompt=f"請協助我教{stage}「{code} {content}」。{item['task']}{item.get('practice','')}\n請先讀 {site+path} ，核對原始來源、地區、年份、單位和欄位。{item['gap']} 若有合適數據，列出算法並用 Python 製圖或提供符合需求的 charts 網址。請區分已執行和建議步驟，列出引用來源。讀不到請告訴我要提供哪些資料，勿猜數字、網址或因果。"
         body+=f'<button data-copy="ask-{slug}">複製給 AI</button>　'+link(path,'AI 資料入口')+f'<details><summary>查看提問內容</summary><pre id="ask-{slug}">'+e(prompt)+'</pre></details>'
         body+=f'<p>'+link(item['official'],'課綱原文 · 第 '+str(item['page'])+' 頁')+'　'+link('participate.html?type=suggest&code='+code,'推薦這一條的資料')+'</p></details>'
-    body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js"></script>'
+    body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=6"></script>'
     dump('api/lessons.json',lookup)
     source['note']=note
     dump('api/curriculum.json',source)

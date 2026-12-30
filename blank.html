@@ -8,7 +8,7 @@
 <div class="layout">
 <aside>
 <section><h2><i>1</i>範圍與主題</h2><select id="region" aria-label="地圖範圍"></select>
-<div id="topicNote"><a href="blank.html?region=tw_ranges">試試自然地理填圖 →</a></div>
+<details><summary>對照課綱學習內容</summary><div id="alignment"></div></details><div id="topicNote"><a href="blank.html?region=tw_ranges">試試自然地理填圖 →</a></div>
 <div class="row"><button class="plain" id="crop">⛶　框選地圖範圍</button><button id="resetBox" hidden>完整範圍</button></div></section>
 <section><h2><i>2</i>選擇圖層</h2><div class="grid" id="layers"></div></section>
 <section><h2><i>3</i>選擇題目</h2>
@@ -42,4 +42,4 @@
 <noscript>請開啟 JavaScript。製圖示例　<a href="blank.html?region=tw&amp;draw=random&amp;n=10&amp;pair=1&amp;seed=42">臺灣本島隨機十題甲乙卷</a>。</noscript>
 </main>
 <dialog id="modal"><form method="dialog"><button>關閉</button></form><h2 id="dialogTitle"></h2><div id="content"></div></dialog>
-<script src="workshop/ui.js?v=4" defer></script></html>
+<script defer src="workshop/align.js?v=6"></script><script src="workshop/ui.js?v=6" defer></script></html>

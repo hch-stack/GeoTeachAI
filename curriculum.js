@@ -1,8 +1,9 @@
 const el = id => document.getElementById(id)
+const mapped = el('mapped')
 const stage = el('stage'), theme = el('theme'), keyword = el('keyword'), downloadable = el('downloadable')
 const normalize = s => s.normalize('NFKC').replaceAll('台','臺').toLowerCase().replace(/[\s-]/g,'')
 const lessons = Array.from(document.querySelectorAll('.lesson'),node=>({
-  node, text:normalize(node.querySelector('summary').textContent+' '+node.querySelector('.task').textContent+' '+(node.querySelector('.practice')?.textContent||'')+' '+(node.querySelector('ul')?.textContent||''))
+  node, text:normalize(Array.from(node.querySelectorAll('.map-exercises a'),a=>a.textContent).join(' ')+' '+node.querySelector('summary').textContent+' '+node.querySelector('.task').textContent+' '+(node.querySelector('.practice')?.textContent||'')+' '+(node.querySelector('ul')?.textContent||''))
 }))
 function themes(){
   const topics = new Set(lessons.filter(({node})=>!stage.value||node.dataset.stage===stage.value).map(({node})=>node.dataset.theme))
@@ -13,7 +14,7 @@ function find(update=true){
   const words=keyword.value.trim().split(/\s+/).map(normalize)
   let count=0
   for(const {node,text} of lessons){
-    node.hidden=!!((stage.value&&node.dataset.stage!==stage.value)||(theme.value&&node.dataset.theme!==theme.value)||(downloadable.checked&&node.dataset.csv==='0')||!words.every(w=>text.includes(w)))
+    node.hidden=!!((stage.value&&node.dataset.stage!==stage.value)||(theme.value&&node.dataset.theme!==theme.value)||(downloadable.checked&&node.dataset.csv==='0')||(mapped.checked&&!node.querySelector('.map-exercises'))||!words.every(w=>text.includes(w)))
     if(!node.hidden) count++
   }
   el('matches').textContent=count?'符合 '+count+' 條學習內容':'沒有符合的條目。請換個詞或清除條件。'
@@ -21,6 +22,7 @@ function find(update=true){
   if(update){
     const params=new URLSearchParams()
     for(const f of [stage,theme,keyword])if(f.value)params.set(f.id,f.value)
+    if(mapped.checked)params.set('maps','1')
     if(downloadable.checked)params.set('csv','1')
     history.replaceState(null,'',location.pathname+(params.size?'?'+params:''))
   }
@@ -30,11 +32,12 @@ stage.value=params.get('stage')||''
 themes()
 theme.value=params.get('theme')||''
 keyword.value=params.get('keyword')||''
+mapped.checked=params.get('maps')==='1'
 downloadable.checked=params.get('csv')==='1'
 stage.onchange=()=>{themes();find()}
-theme.onchange=keyword.oninput=downloadable.onchange=()=>find()
+mapped.onchange=theme.onchange=keyword.oninput=downloadable.onchange=()=>find()
 el('reset').onclick=()=>{
-  stage.value=keyword.value='';downloadable.checked=false
+  stage.value=keyword.value='';mapped.checked=downloadable.checked=false
   for(const {node} of lessons)node.open=false
   themes();find()
 }
@@ -62,10 +65,10 @@ for (const {node} of lessons) {
 fetch('workshop/recommendations.json').then(r=>r.json()).then(rows=>{
  for(const [code,{grade,course,topics}] of Object.entries(rows)){
   const lesson=document.getElementById(code)
-  if(!lesson)continue
+  if(!lesson||code==='地Aa-Ⅳ-1')continue
   const a=document.createElement('a')
   a.href='exam.html?'+new URLSearchParams({grade,course,topics,pair:1})
-  a.textContent='依這條課綱組卷 · 可勾選已教題點'
+  a.textContent='建議配題 · 請核對已教範圍'
   lesson.querySelector('summary').after(a)
  }
 }).catch(()=>{})

@@ -6,7 +6,7 @@ const presets={readmap:'profile:1,landforms:2',chart:'monthly:1,zones:1,potentia
 let courses,banks,py,seed,cfg,pages,url,revision=0
 function check(ok){if(!ok)throw Error('請核對年級、課綱主題、題數與網址參數。')}
 async function get(file){
- const r=await fetch('workshop/'+file)
+ const r=await fetch('workshop/'+file+'?v=6',{cache:'no-cache'})
  if(!r.ok)throw Error('無法載入資料，請重新整理。')
  return r.text()
 }
@@ -59,7 +59,8 @@ function preparePools(spec){
    else pools[k]=ids
    head.textContent=banks[k].title+'　'+ids.length+' / '+all.length
    for(const o of sel.options)o.disabled=+o.value>ids.length
-   sel.value=Math.min(+sel.value,ids.length)
+   if(ids.length===0)sel.value=0
+   if(!initial&&ids.length<+sel.value)$('feedback').textContent=banks[k].title+'候選不足，請調低題數或增加勾選。'
    if(!initial)update()
   }
   box.append(head)
@@ -116,7 +117,8 @@ function library(){
  }
  $('prompt').onclick=async()=>{
   if($('student').disabled)return feedback('請先完成有效的題目設定。')
-  const text='請使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 為 '+cfg.grade+' 年級組卷，只用下列已教範圍。請核對課綱及題數，保留題點限制，回覆可點擊的教師組卷網址。\n'+share()+'\n'+Object.entries(cfg.counts).map(([k,n])=>banks[k].title+' '+n+' 題，'+(pools[k]?.map(id=>banks[k].items[id].name).join('、')||'全選')).join('\n')
+  const form=cfg.pair?'甲乙卷'+(cfg.disjoint==='1'?'，兩卷各主題題點完全不重複':''):'單卷'
+  const text='請使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 為 '+cfg.grade+' 年級製作'+form+'，每卷 '+Object.values(cfg.counts).reduce((sum,n)=>sum+n,0)+' 題。保留網址中的年級、難度、色彩、題數、卷別及限定範圍。若不符合請說明，勿自行更換條件。請回覆一個可點擊的教師組卷網址。\n'+share()+'\n'+Object.entries(cfg.counts).map(([k,n])=>banks[k].title+' '+n+' 題，'+(pools[k]?.map(id=>banks[k].items[id].name+'（'+id+'）').join('、')||'全選')).join('\n')
   $('hand').value=text;$('hand').hidden=false
   try{await navigator.clipboard.writeText(text);feedback('已複製，請貼給自己的 AI。')}catch{$('hand').select();feedback('請手動複製文字。')}
  }
@@ -127,7 +129,7 @@ function topics(spec,allowed=null){
  $('refs').replaceChildren(...course.related.map(r=>{
   const p=document.createElement('p');p.textContent=r.code+'　'+r.content
   const hit=recommendations[r.code]
-  if(hit&&courses.find(c=>c.id===hit.course).grades.includes(+$('grade').value)){
+  if(r.code!=='地Aa-Ⅳ-1'&&hit&&courses.find(c=>c.id===hit.course).grades.includes(+$('grade').value)){
    const btn=document.createElement('button');btn.textContent='套用建議配題'
    btn.onclick=()=>{if(!Object.keys(pools).length||confirm('改用建議配題並重設已教範圍？')){gradeChanged(hit.course);topics(hit.topics);update()}}
    p.append(document.createElement('br'),btn)
@@ -153,7 +155,7 @@ function topics(spec,allowed=null){
 }
 function share(){
  const {counts,pools:choices,...opts}=cfg
- const params=new URLSearchParams({...opts,pair:cfg.pair?'1':'0',topics:Object.entries(counts).map(([k,n])=>k+':'+n).join(',')})
+ const params=new URLSearchParams({...opts,total:Object.values(counts).reduce((sum,n)=>sum+n,0),pair:cfg.pair?'1':'0',topics:Object.entries(counts).map(([k,n])=>k+':'+n).join(',')})
  if(Object.keys(choices).length)params.set('pool',poolSpec())
  return location.origin+location.pathname+'?'+params
 }
@@ -175,11 +177,19 @@ async function update(){
  try{
   const counts={}
   for(const s of document.querySelectorAll('[data-topic]'))if(+s.value)counts[s.dataset.topic]=+s.value
-  cfg={balance:$('balance').checked?'1':'0',grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts,pools}
+  $('balance').disabled=$('disjoint').disabled=!$('pair').checked
+  $('pairNote').hidden=!$('pair').checked
+  window.showLessons?.("exam",Object.keys(counts),+$("grade").value)
+  cfg={disjoint:$('pair').checked&&$('disjoint').checked?'1':'0',balance:$('balance').checked?'1':'0',grade:+$('grade').value,course:$('course').value,level:$('level').value,style:$('style').value,pair:$('pair').checked,seed,counts,pools}
   $('levelNote').textContent={easy:'保留行政界與緯線，附題型提示。',normal:'保留參考緯線和基本題型提示。',hard:'移除參考緯線與分類提示，保留必要判讀資料。'}[cfg.level]
   $('form').hidden=!cfg.pair
   if(!cfg.pair)$('form').value='A'
   if(!Object.keys(counts).length)throw Error('請選擇至少一個主題的題數。')
+  for(const [k,n] of Object.entries(counts)){
+   const available=(pools[k]??Object.keys(banks[k].items)).length
+   const needed=cfg.disjoint==='1'?2*n:n
+   if(needed>available)throw Error(banks[k].title+'每卷 '+n+' 題，'+(cfg.disjoint==='1'?'兩卷不重複':'')+'需至少 '+needed+' 個題點，目前只有 '+available+' 個。請增加勾選或減少題數。')
+  }
   report('正在組卷…')
   const files=new Set()
   for(const g of Object.keys(counts).map(k=>banks[k].group)){
@@ -194,11 +204,24 @@ async function update(){
   if(token!==revision)return
   py.globals.set('settings_json',JSON.stringify(cfg))
   pages=JSON.parse(py.runPython('cfg=json.loads(settings_json)\npages=plan(cfg,courses,banks,maps)\njson.dumps(pages)'))
+  // Verify the actual planned rows before enabling download or sharing.
+  const rows=pages.flatMap(([g,items])=>items)
+  check(rows.every(([k])=>Object.hasOwn(counts,k)))
+  let shared=0
+  for(const [k,n] of Object.entries(counts)){
+   const selected=rows.filter(([topic])=>topic===k)
+   check(selected.length===n)
+   const [a,b]=[1,2].map(i=>new Set(selected.map(r=>r[i])))
+   const allowed=pools[k]??Object.keys(banks[k].items)
+   check(a.size===n&&b.size===n&&[...a,...b].every(id=>allowed.includes(id)))
+   shared+=[...a].filter(id=>b.has(id)).length
+  }
+  if(cfg.disjoint==='1'&&shared)throw Error('兩卷有重複題點，已停止製卷。')
   select('page',pages.map(([g],i)=>[i,(i+1)+' / '+pages.length+'　'+names[g]]),0)
   preview()
   const total=Object.values(counts).reduce((a,b)=>a+b,0)
-  const shared=Object.entries(counts).reduce((a,[k,n])=>a+Math.max(0,2*n-(pools[k]??Object.keys(banks[k].items)).length),0)
-  report('每卷 '+total+' 題，共 '+pages.length+' 頁'+(cfg.pair?'　甲乙卷共用 '+shared+' 個題點'+(shared?'，若要完全不同，請將各主題候選數增至題數的兩倍。':''):''))
+  const label=$('grade').selectedOptions[0].text
+  report(label+' · '+(cfg.pair?'甲乙卷':'單卷')+' · 每卷 '+total+' 題，共 '+pages.length+' 頁'+(cfg.pair?'　甲乙卷共用 '+shared+' 個題點'+(shared?'，若要完全不同，請將各主題候選數增至題數的兩倍。':''):''))
   history.replaceState(null,'',share());lock(false)
  }catch(e){if(token===revision)fail(e)}
 }
@@ -239,6 +262,7 @@ async function start(){
  const grade=args.get('grade')??'7'
  seed=args.get('seed')??'43'
  check(/^\d{1,10}$/.test(seed))
+ $('disjoint').checked=args.get('disjoint')==='1'
  $('balance').checked=args.get('balance')==='1'
  select('grade',[5,6,7,8,9,10,11,12].map(n=>[n,n<7?'國小'+n+'年級':n<10?'國中'+n+'年級':'高中'+(n-9)+'年級']),grade)
  gradeChanged(args.get('course'));topics(args.get('topics'),args.get('pool'));library()
