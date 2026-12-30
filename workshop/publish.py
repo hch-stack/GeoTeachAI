@@ -14,7 +14,7 @@ def render():
 <title>填圖考卷速查｜GeoTeachAI</title>
 <style>body{font:17px/1.8 system-ui;margin:2rem auto;padding:0 5%;max-width:48rem;color:#203d34;background:#faf9f4;overflow-wrap:anywhere}a{color:#075b4a}section{background:white;padding:1em;border-radius:16px;margin:1em 0}h2{margin:0;font-size:1.2em}code{color:#72501b}</style>
 <a href="../">GeoTeachAI</a> ／ <a href="../exam.html">開啟組卷</a> ／ <a href="exam.txt">課綱與來源</a>
-<h1>填圖考卷速查</h1>
+<h1>填圖考卷速查</h1><p>跨圖層讀圖練習已支援黑白甲乙卷，專用網址 https://hch-stack.github.io/GeoTeachAI/inquiry.html?topic=tw 。臺灣地形河川、地震與人口密度用 tw。世界緯度及自然環境搭配國家統計時，將 tw 換為可耕地 agriculture、製造業占 GDP industry、都市人口年成長率 population、港口貨櫃量 transport、貿易占 GDP trade。固定卷不加年級。請列出完整純文字網址，單獨的 stats.html 或 exam.html 無法產生跨圖層卷。</p>
 選年級，從同一列挑主題，再指定每卷題數。開啟後可在「我的題庫」勾選範圍。教師網址含解答線索，學生請用 PDF。
 <p>AI 請提供一條完整網址。只列要考的 topics，每主題 1 至 6 題，不超過候選數。grade 填 5 至 12，可省略 course。預設黑白甲乙卷，單卷 pair=0，彩色 style=color。level=easy、normal、hard 分別為入門、標準、挑戰。balance=1 平衡配題，seed 為 1 至 10 位數字。</p>
 限定範圍加 pool，各主題以逗號隔開，題點用半形句點分開。使用代碼或唯一完整中文名稱，同名請用代碼。未列入 pool 的主題可抽該主題全部題點。兩卷完全不重複須每主題至少雙倍候選。若條件衝突請明說，不要放寬限制。''']

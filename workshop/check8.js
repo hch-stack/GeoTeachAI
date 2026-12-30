@@ -15,13 +15,20 @@ const layers8={
  population:['世界都市人口年成長率','都市人口年成長率','世界人口·都市人口年成長率','人口']
 }
 const aliases8={
- tw_ranges:['山脈','臺灣山脈'],tw_rivers:['臺灣河川','臺灣河流'],landforms:['世界地形','地形區'],
+ lake:['世界湖泊'],tw_ranges:['臺灣五大山脈','山脈','臺灣山脈'],tw_rivers:['臺灣河川','臺灣河流'],landforms:['世界地形','地形區'],
  plates:['板塊','板塊界線'],currents:['洋流','世界洋流'],climate:['氣候與植被'],wind:['風系'],
  monthly:['氣候圖'],profile:['剖面','地形剖面','等高線剖面'],zones:['氣候帶'],potential:['典型植被','植被推論'],
  river:['世界河流'],shore:['海岸地標'],plain:['臺灣平原'],basin:['臺灣盆地'],hill:['臺灣丘陵']
 }
 function request8(raw,courses,banks){
  let rest=norm8(raw)
+  .replace(/指定氣候圖/g,'氣候圖')
+  .replace(/([一二兩三四五六七八九十0-9]+)張氣候圖/g,'氣候圖$1張')
+  .replace(/每卷只考([^,。]+?)([一二兩三四五六七八九十0-9]+)題/g,(_,name,n)=>{
+   const kinds=Object.values(banks).filter(b=>Object.values(b.items).some(d=>d.name===name))
+   if(kinds.length!==1)throw Error('請標明主題並核對限定地名。')
+   return kinds[0].title+n+'題限'+name
+  })
  if(!rest||rest.length>500)throw Error('請輸入 1 至 500 字的組卷需求。')
  const options=new URLSearchParams(),counts=new Map(),pools=new Map()
  const subjects=Object.entries(banks).flatMap(([k,b])=>[b.title,...aliases8[k]||[]].map(label=>[norm8(label),k])).sort((a,b)=>b[0].length-a[0].length)
@@ -43,13 +50,13 @@ function request8(raw,courses,banks){
    if(!found.length||found[1]?.[1]===found[0][1])throw Error(banks[k].title+'的地名找不到或有重名。請用完整名稱，或到組卷頁勾選。')
    ids.push(found[0][0])
    rest=rest.slice(found[0][1].length)
-  }while(take(/^、/))
+   }while(take(/^、/)||(/^[和與及]/.test(rest)&&Object.values(banks[k].items).some(d=>rest.slice(1).startsWith(norm8(k==='climate'?d.source:d.name)))&&take(/^[和與及]/)))
   pools.set(k,ids)
  }
  const controls=[
-  [/^(?:甲乙卷|甲、乙卷|兩卷|兩份考卷|雙卷|AB卷)/,'pair','1'],
+  [/^(?:甲乙卷|甲乙(?=不重複)|甲、乙卷|兩卷|兩份考卷|雙卷|AB卷)/,'pair','1'],
   [/^(?:單卷|一卷|只要甲卷|只出甲卷)/,'pair','0'],
-  [/^(?:題點|地名)?(?:完全|絕對)?(?:不可重複|不得重複|不重複|不能重複)/,'disjoint','1'],
+  [/^(?:題點|地名)?(?:完全|絕對)?(?:完全不同|不可重複|不得重複|不重複|不能重複)/,'disjoint','1'],
   [/^(?:可重複|允許重複)/,'disjoint','0'],
   [/^黑白(?:印刷)?/,'style','bw'],[/^彩色/,'style','color'],
   [/^(?:入門|簡單|基礎)(?:級)?/,'level','easy'],[/^(?:標準|中等|普通)(?:級)?/,'level','normal'],[/^(?:挑戰|困難|進階)(?:級)?/,'level','hard']
@@ -82,7 +89,7 @@ function request8(raw,courses,banks){
   }while(take(/^(?:和|與|及|、)/))
   const each=take(/^各/)
   if(keys.length>1&&!each)throw Error('多個主題請寫「各幾題」，或分開寫每個主題的題數。')
-  const amount=take(/^(?:考|抽|出|選)?(\d+|[一二兩三四五六七八九十])(?:題|張)/)
+  const amount=take(/^(?:每卷)?(?:考|抽|出|選)?(\d+|[一二兩三四五六七八九十])(?:題|張)/)
   if(!amount)throw Error('請在主題後寫每卷題數，例如「盆地一題」。')
   for(const k of keys){
    if(counts.has(k))throw Error('同一個主題請合併填寫，並標明每卷題數。')

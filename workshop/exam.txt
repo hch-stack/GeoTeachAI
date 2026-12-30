@@ -1,3 +1,4 @@
+跨圖層讀圖練習已支援黑白甲乙卷，專用網址 https://hch-stack.github.io/GeoTeachAI/inquiry.html?topic=tw 。臺灣地形河川、地震與人口密度用 tw。世界緯度及自然環境搭配國家統計時，將 tw 換為可耕地 agriculture、製造業占 GDP industry、都市人口年成長率 population、港口貨櫃量 transport、貿易占 GDP trade。固定卷不加年級。請列出完整純文字網址，單獨的 stats.html 或 exam.html 無法產生跨圖層卷。
 指定地名可直接用中文 only=完整名稱,完整名稱，列全主題，不與 pool 混用。課綱、年級與地名 https://hch-stack.github.io/GeoTeachAI/workshop/v7.html
 填圖考卷第六版 https://hch-stack.github.io/GeoTeachAI/workshop/v6.html 核對每卷總數 total，甲乙卷題點不得重複用 pair=1&disjoint=1。
 填圖組卷優先讀 https://hch-stack.github.io/GeoTeachAI/workshop/assign.html 可省略 course，由 grade 和 topics 自動配對。pool 可用唯一完整中文題名或代碼。
