@@ -23,7 +23,9 @@ document.head.append(css)
 for(const heading of document.querySelectorAll('h1')){
   let tip = tips[path]
   if(path.startsWith('topics/')) tip='挑一張資料卡，確認地區與年份。有「可下載 · 可畫圖」標示的資料可直接試算。'
-  if(heading.closest('#studio')) tip='確認資料和圖表設定，再用瀏覽器執行 Python。第一次載入可能需要一點時間。'
+  if(heading.closest('#studio')) tip=new URLSearchParams(location.search).has('custom')
+    ? '選擇資料與欄位後，再按「用 Python 製圖」。'
+    : '地圖或圖表會自動繪製。第一次載入需要一點時間，完成後可下載。'
   if(!tip) continue
   const box=document.createElement('aside')
   box.className='gt-next'

@@ -60,7 +60,23 @@ function navigation(){
     section.append(element('b','',title),...items.map(pair=>link(...pair)))
     panel.append(section)
   }
-  nav.append(brand,links,menu,link(old?.href || 'handoff.html','交給我的 AI','cta'))
+  const cta=link(old?.href || 'handoff.html','交給我的 AI','cta')
+  nav.append(brand,links,menu,cta)
+  // Use the route that passed the chart validator, never forward uploads or arbitrary URL text.
+  const studio=one('#studio')
+  if(studio){
+    const sync=()=>{
+      const params=new URLSearchParams(studio.dataset.chartQuery)
+      const card=params.get('id')
+      if(!card)return
+      const dest=new URL('handoff.html',root)
+      dest.searchParams.set('table',card)
+      dest.searchParams.set('plot',params.toString())
+      cta.href=dest.href
+    }
+    new MutationObserver(sync).observe(studio,{attributes:true,attributeFilter:['data-chart-query']})
+    sync()
+  }
   header.classList.add('top','gt-nav')
   header.replaceChildren(nav)
   document.addEventListener('click',e=>{if(!menu.contains(e.target)||e.target.closest('a')) menu.open=false})

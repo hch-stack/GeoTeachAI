@@ -6,7 +6,10 @@
   el('helpBundle').onclick = () => { el('bundle').open = true }
   const pick = el('mapPick')
   const choice = el('tableRoute')
-  const tableId = new URLSearchParams(location.search).get('table')
+  const params=new URLSearchParams(location.search)
+  const tableId=params.get('table')
+  const level=params.get('stage')
+  if(['國小','國中','高中'].includes(level))form.elements.stage.value=level
   if (tableId && /^[a-zA-Z0-9_-]+$/.test(tableId)) pick.value = 'api/tables/'+tableId+'.json'
   const mapChoices = el('mapChoices')
   const isMap = r => ['map','symbol','points','coordinates'].includes(r.params.chart)
@@ -82,6 +85,13 @@
       if (!data.route) {
         choice.add(new Option('先讀完整表格，不指定圖表',''))
         data.routes.forEach((r,i) => choice.add(new Option(r.title+' · '+({map:'分層設色圖',symbol:'比例符號圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',climate:'氣候圖',points:'點位圖',radius:'範圍計數',coordinates:'位置圖'}[r.params.chart] || r.params.chart),i)))
+        if(version===1 && tableId===data.card){
+          const plot=params.get('plot')
+          const maps=data.routes.filter(isMap)
+          const selected=plot ? data.routes.find(r=>new URL(r.url).searchParams.toString()===plot)
+            : level && maps.length===1 ? maps[0] : null
+          if(selected)choice.value=String(data.routes.indexOf(selected))
+        }
         offerMaps(data)
         el('chartChoice').hidden = false
       }
@@ -89,6 +99,9 @@
       el('shortAsk').nextElementSibling.disabled = false
       el('packetStatus').textContent = (data.title || data.route.title) + ' · 已附 ' + data.count + ' 筆。第一筆：' + data.rows[0].join(' ／ ')
       showRoute()
+      if(version===1 && params.has('plot') && !data.route && !choice.value)
+        el('routeHint').textContent='已帶入原表，但找不到完全相同的製圖條件。請重新選圖，並確認年份及範圍。'
+      if(choice.value || data.route)el('firstTip').textContent='已帶入資料和圖表。可以修改問題，確認教學對象後複製給 AI。'
       el('original').href = 'data/' + data.card + '.html'
       el('direct').hidden = false
       el('copyRequest').disabled = false

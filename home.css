@@ -173,3 +173,6 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
 #home .shelves .moreplots{border:none;padding:0;margin-top:8px}
 #home .shelves .gt-fold>summary{padding:10px 0}
 #home .shelves .gt-fold .shortcuts{margin-top:14px}
+#studio #paired:not(:empty){display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:12px 0;font-size:15px}
+#studio #paired details{width:100%;order:1}
+#studio #pairDownloads a,#studio #paired>a{padding:6px 0;overflow-wrap:anywhere}

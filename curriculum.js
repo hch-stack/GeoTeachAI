@@ -10,11 +10,18 @@ function themes(){
   theme.replaceChildren(new Option('全部主題',''))
   for(const name of topics)theme.add(new Option(name,name))
 }
+// Expand a concept, but retain place, year and all other search conditions.
+function matchesLesson(text,word){
+  if(text.includes(word))return true
+  const age=/人口老齡化|人口老化|人口高齡化|高齡化|老化/
+  if(!age.test(word)||!/(高齡|老化|老齡)/.test(text))return false
+  return word.split(age).every(part=>text.includes(part))
+}
 function find(update=true){
   const words=keyword.value.trim().split(/\s+/).map(normalize)
   let count=0
   for(const {node,text} of lessons){
-    node.hidden=!!((stage.value&&node.dataset.stage!==stage.value)||(theme.value&&node.dataset.theme!==theme.value)||(downloadable.checked&&node.dataset.csv==='0')||(mapped.checked&&!node.querySelector('.map-exercises'))||!words.every(w=>text.includes(w)))
+    node.hidden=!!((stage.value&&node.dataset.stage!==stage.value)||(theme.value&&node.dataset.theme!==theme.value)||(downloadable.checked&&node.dataset.csv==='0')||(mapped.checked&&!node.querySelector('.map-exercises'))||!words.every(w=>matchesLesson(text,w)))
     if(!node.hidden) count++
   }
   el('matches').textContent=count?'符合 '+count+' 條學習內容':'沒有符合的條目。請換個詞或清除條件。'
@@ -54,7 +61,8 @@ for (const {node} of lessons) {
     const id = card?.getAttribute('href').match(/^data\/([A-Za-z0-9_-]+)\.html$/)?.[1]
     if (!id || !item.querySelector('a[href="samples/'+id+'.csv"]')) continue
     const link = document.createElement('a')
-    link.href='handoff.html?table='+id
+    const level=node.dataset.stage.startsWith('普高')?'高中':node.dataset.stage.match(/^(國小|國中|高中)/)?.[0]
+    link.href='handoff.html?table='+id+(level?'&stage='+encodeURIComponent(level):'')
     link.textContent='用這份資料提問與製圖'
     link.className='lesson-start'
     item.append('　',link)

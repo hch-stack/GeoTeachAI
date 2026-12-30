@@ -7,6 +7,7 @@ const charts={coordinates:'經緯網與定位圖',map:'分層設色圖',symbol:'
 function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
 function clear(){
  serial++
+ $('go').textContent='用 Python 製圖'
  if(!$('save').hidden)URL.revokeObjectURL($('save').href)
  $('save').hidden=$('output').hidden=true;$('values').replaceChildren();$('go').disabled=false
 }
@@ -40,7 +41,7 @@ function showRows(rows){
  box.className='table';box.append(title,el);$('values').append(box)
 }
 async function run(){
- clear();const token=serial;$('go').disabled=true
+ clear();const token=serial;$('go').disabled=true;$('go').textContent='製圖中…'
  try{
  status('啟動瀏覽器內的 Python，首次載入需要一些時間…')
  const py=await python()
@@ -115,13 +116,14 @@ async function run(){
  const [svg,note,items]=JSON.parse(py.runPython(mine?'teacher_map(*json.loads(payload))':'render(*json.loads(payload))'))
  if(token!==serial)return
  $('output').src=$('save').href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
- $('output').alt=r.title;$('save').download=r.params.id+'-'+r.params.chart+'.svg'
+ $('output').alt=r.title;$('save').download=mine && !$('audit').hidden && args.has('官方') ?
+   ['官方','比較'].map(key=>new URLSearchParams(location.search).get(key)).filter(Boolean).join('-對照-').replace(/[^a-zA-Z0-9一-鿿-]+/g,'-').slice(0,72)+'.svg' : r.params.id+'-'+r.params.chart+'.svg'
  window.attachPrint?.($('save'),py,svg)
  $('output').hidden=$('save').hidden=false;status(origin+note);showRows(items)
  }catch(e){
  if(token!==serial)return
  console.warn(e);status(e.name==='Error'?e.message:own&&$('type').value==='map'?'請確認地區與範圍相符、沒有重複或空值。百分比請填 0 至 100，總量不得為負。若只在疊圖時失敗，請檢查選錄地物是否涵蓋此區。':own?'請確認值為有限數字、沒有空白，折線圖第一欄須遞增，長條圖不接受負值或重複名稱。':'無法完成製圖。請查看資料來源及版本，未核實不會出圖。',true)
- }finally{if(token===serial)$('go').disabled=false}
+ }finally{if(token===serial){$('go').disabled=false;$('go').textContent=$('output').hidden?'用 Python 製圖':'重新製圖'}}
 }
 $('go').onclick=run
 const names={chart:'圖表',country:'地區',top:'顯示筆數',scale:'尺度',county:'縣市',method:'分級方式',metric:'指標',year:'資料年度',center:'中心事件',km:'半徑（公里）',place:'樣點'}
@@ -149,6 +151,7 @@ function yearControls(r){
  }
 }
 function settings(r){
+ $('studio').dataset.chartQuery=new URL(r.url).searchParams.toString()
  current=r;clear();$('options').replaceChildren()
  let subset=all
  for(const key of Object.keys(names)){
@@ -280,9 +283,15 @@ function sheet(files){
  }
  return out
 }
+function clearPair(){
+ const csv=$('pairCSV')
+ if(csv)URL.revokeObjectURL(csv.href)
+ $('paired').replaceChildren()
+ $('pairDownloads')?.remove()
+}
 function resetAudit(){
  $('audit').hidden=true
- $('paired').replaceChildren()
+ clearPair()
  $('compare').replaceChildren()
  for(const k of ['author','type','measure','unit'])$(k).disabled=false
 }
@@ -312,6 +321,25 @@ function pairTable(a,b,result,names){
  detail.style.overflowX='auto'
  detail.append(summary,rows)
  box.append(detail)
+ // Serialize only paired rows, including codes. Protect spreadsheet text cells.
+ const quote=value=>'"'+String(value).replace(/^([=+@-])(?![0-9.]+$)/,"'$1").replaceAll('"','""')+'"'
+ const csv=[['地區代碼','地區',label(a),label(b)],...result.pairs.map(([k,x,y])=>[k,names[k]||k,x,y])]
+ const save=document.createElement('a')
+ save.id='pairCSV'
+ save.href=URL.createObjectURL(new Blob(['\uFEFF',csv.map(row=>row.map(quote).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}))
+ save.download=('共同地區-'+a.year+'-'+a.title+'-'+b.year+'-'+b.title).replace(/[^a-zA-Z0-9一-鿿-]+/g,'-').slice(0,72)+'.csv'
+ save.textContent='下載共同地區 CSV（'+result.pairs.length+' 筆）'
+ const downloads=document.createElement('div')
+ downloads.id='pairDownloads'
+ downloads.className='actions'
+ downloads.append(save)
+ box.after(downloads)
+ for(const source of [a,b]){
+   const anchor=document.createElement('a')
+   anchor.href=source.url;anchor.target='_blank';anchor.rel='noopener noreferrer'
+   anchor.textContent=source.year+' '+source.title+' 原始來源'
+   if(anchor.protocol==='https:')downloads.append(anchor)
+ }
 }
 async function standard(data,py,token,preset=null){
  const refs=preset?.refs||await request('official/sources.json?v=10')
@@ -348,7 +376,7 @@ async function standard(data,py,token,preset=null){
  for(const k of ['author','type','measure','unit'])$(k).disabled=true
  menu.onchange=async()=>{
   clear();const v=serial
-  $('paired').replaceChildren()
+  clearPair()
   table=null;$('fields').replaceChildren();$('formula').textContent=''
   let {title,mode,unit}=data,values=[...data.values],credit=data.agency+' '+data.year+(key?'':'（待查證）')
   try{
@@ -364,6 +392,7 @@ async function standard(data,py,token,preset=null){
      mode='intensity'
     }
     $('formula').textContent=(result.delta?data.year+' 年減 '+b.year+' 年，單位為'+unit:'地圖只畫第一項。兩項只並列，無法據此推論因果')+'。共同地區 '+values.length+' 筆。'+(result.excluded.length?'排除未配對地區 '+result.excluded.join('、')+'。':'')+b.agency+' '+b.year+' 年 · '+b.url+' '+refs[other].limit
+    $('notice').after($('paired'))
     pairTable(data,b,result,names)
     if(!result.delta&&preset&&data.mode!=='amount'&&b.mode!=='amount'){
      await loadQuestion(py)
@@ -380,7 +409,7 @@ async function standard(data,py,token,preset=null){
      swap.hash='map'
      const link=document.createElement('a')
      link.href=swap.href;link.textContent='改看另一張圖（相同地區）'
-     $('paired').append(link)
+     $('paired').prepend(link)
     }
    }else if(menu.value==='share'){
     values=share(data,await request('api/C08.json'))

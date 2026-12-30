@@ -72,7 +72,13 @@ function searchDirectory(q,topic,kind,original,norm){
  archive.innerHTML='<summary>展開原始目錄的全部資料卡（不套用篩選）</summary>'
  catalog.before(places,list,archive)
  archive.append(catalog)
- list.className='listing'
+ list.className='listing search-results'
+ // One keyboard stop per result, including taps on its code and availability badge.
+ list.addEventListener('click',event=>{
+   if(event.target.closest('a, button') || window.getSelection()?.toString())return
+   const row=event.target.closest('li')
+   if(row && row.querySelectorAll('a').length===1)row.querySelector('a').click()
+ })
  places.className='find-places'
  let towns=[]
  const params=new URLSearchParams(location.search)

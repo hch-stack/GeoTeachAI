@@ -1,5 +1,7 @@
 # 共同維護
 
+介面改版請遵守[教師介面永久性設計規範](docs/teacher-design.md)，並分別驗收教師操作及外部 AI 讀取。
+
 **教師**可在 [Issues](https://github.com/hch-stack/GeoTeachAI/issues) 提出問題。請提供資料編號、教學用途、原始機關網址、遇到的問題及日期。請勿附上學生作品、可辨識個人的位置、帳密或授權不明的附件。
 
 **編輯者**請在分支內修改對應的 sources 檔案，保留既有編號。每筆只放 id、title、links 三欄。新編號不得重複。使用公開 HTTPS 網址，移除識別個人的參數、金鑰與限時簽章。同步更新 catalog.csv、index.json 的筆數及說明文件。
