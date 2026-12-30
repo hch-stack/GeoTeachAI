@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rule": "僅限下列繪圖檔。EPSG 指還原後的投影。儲存值為 SVG 公尺座標 [X, -Y]，向右為東、向下為南。標準 GIS 請先將 Y 乘 -1 一次，絕不可取絕對值。若沿用本站 SVG 製圖，維持原值。",
+  "encoding": "svg_y_down",
+  "unit": "metre",
+  "to_projected_xy": [1, -1],
+  "groups": [
+    {"epsg": 3826, "files": ["geo/county.json", "geo/town.json", "overlay-tw.json", "local-layers.json"], "direct": ["county", "town"]},
+    {"epsg": 8857, "files": ["geo/world.json", "overlay-world.json"], "direct": ["world"]}
+  ],
+  "fields": "界線的代表點與所有環、圖層的線頂點及測站、城市、車站等座標對都適用。地名、代碼、屬性數值不變。",
+  "example": {"station":"466920", "name":"臺北", "stored":[301954,-2770047], "EPSG:3826":[301954,2770047], "lon_lat_approx":[121.51485,25.03765]},
+  "python": "from pyproj import Transformer\nlon, lat = Transformer.from_crs(epsg, 4326, always_xy=True).transform(x, -y)",
+  "exceptions": "不套用於經緯度、GeoJSON、其他 EPSG 原始資料、districts.json 或已縮放的 SVG 圖面。不得只翻轉底圖或單一圖層。"
+}

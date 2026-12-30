@@ -45,6 +45,14 @@ def page(slug, title, sources, maps, fields, rows, notes):
         body += '<p>'+RULE+'</p>'
     else:
         body += '<p>未核對原表請註明本站整理值。比例用分層設色，人數用分級符號。點子圖見表後。</p>'
+        from fractions import Fraction
+        def extreme(col, select):
+            values = [(r[0][3:], Fraction(int(r[3]),int(r[2])) if col == 0 else int(r[col])) for r in rows]
+            v = select(x for _,x in values)
+            return '、'.join(name for name,x in values if x==v) + (f'{float(v):.2%}' if col==0 else str(v))
+        body += f'<p>全區核對（{len(rows)} 筆，依未四捨五入值），'
+        body += '；'.join(label+'最高'+extreme(col,max)+'、最低'+extreme(col,min)
+                         for col,label in [(0,'高齡占比'),(3,'高齡人數'),(2,'總人口')])+'</p>'
     later = ''
     for label,url in maps:
         item = f'<p><b>{e(label)}</b><br>\n{link(url)}\n</p>'

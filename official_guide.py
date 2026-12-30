@@ -67,7 +67,7 @@ def publish():
            '依 label、years 找分組 JSON，按年份讀 map、csv、source、limit、download。若無法執行程式，直接回傳符合需求的 map 網址。',
            '同指標新年減舊年，百分比差額用百分點。同年不同指標僅並列共同地區，地圖顯示第一項。只接受 same_indicator 或 same_year 允許的配對。',
            '查無精確配對再查 studio/zh.html 與資料卡原站。讀不到原表或授權不明就說明限制。查閱本站節錄不等於即時或獨立查證。']
-    opts=dict(question=BASE+'?探究=完整中文問題#map',usage='問題須做網址編碼。僅可使用公開製圖需求。若可執行 Python 可直接將問題當作 flow.zip 的單一參數。',start=BASE+'official/start.html',offline=BASE+'official/offline.zip',workflow=BASE+"official/flow.zip",instructions=BASE+"official/flow.md",rules=rules,selector=BASE+'official/choose.py',built_in=BASE+'studio/zh.html',
+    opts=dict(coordinates=BASE+'geo/coordinates.json',question=BASE+'?探究=完整中文問題#map',usage='問題須做網址編碼。僅可使用公開製圖需求。若可執行 Python 可直接將問題當作 flow.zip 的單一參數。',start=BASE+'official/start.html',offline=BASE+'official/offline.zip',workflow=BASE+"official/flow.zip",instructions=BASE+"official/flow.md",rules=rules,selector=BASE+'official/choose.py',built_in=BASE+'studio/zh.html',
               map_index=BASE+'studio/maps.json',source_index=BASE+'studio/catalog.json',
               official=BASE+'official/sources.json',convert=BASE+'official/convert.py',upload=BASE+'?custom=1#map',
               names=BASE+'geo/world-tw.json',finder=BASE+'official/finder.json')

@@ -11,6 +11,7 @@ def read(name):
     return json.loads(Path(name).read_text())
 
 def save(name, data):
+    data={"epsg":data["epsg"],"coordinates":{'encoding': 'svg_y_down', 'to_projected_xy': [1, -1], 'unit': 'm', 'guide': 'https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json'},**data}
     Path('overlay-'+name+'.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':'))+'\n')
 
 def project(crs):

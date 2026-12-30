@@ -25,6 +25,7 @@
     "spatial_lab": "https://hch-stack.github.io/GeoTeachAI/spatial/lab.html",
     "independent_observations": "https://hch-stack.github.io/GeoTeachAI/review/independent.json",
     "light": "https://hch-stack.github.io/GeoTeachAI/lite/index.json",
+    "coordinate_guide": "https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json",
     "core": "https://hch-stack.github.io/GeoTeachAI/core/guide.json",
     "stat_maps": "https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json",
     "tables_html": "https://hch-stack.github.io/GeoTeachAI/tables/index.html",

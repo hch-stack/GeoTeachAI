@@ -1,6 +1,6 @@
 只取一張表和指定區界
 1. 卡號代入 https://hch-stack.github.io/GeoTeachAI/lite/C49.txt，讀欄名、期間和限制。完整數值表 https://hch-stack.github.io/GeoTeachAI/api/C49.json，每列欄位依卡片順序。不可把缺列補零。
-2. 選下列地區索引，找到全名，依連結讀取所有片段。若只要首點，須明說僅取第一片。座標為繪圖用，非經緯度。
+2. 選下列地區索引，找到全名，依連結讀取所有片段。若只要首點，須明說僅取第一片。座標為繪圖用，非經緯度。county、town、world 與配套圖層還原投影時用 (x,-y)，不可用 abs。districts 不適用。詳見 https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json
 臺中 https://hch-stack.github.io/GeoTeachAI/direct/districts.txt
 縣市 https://hch-stack.github.io/GeoTeachAI/direct/county.txt
 鄉鎮 https://hch-stack.github.io/GeoTeachAI/direct/town.txt

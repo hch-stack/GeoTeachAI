@@ -216,6 +216,7 @@ import stat_catalog, digest
 stat_links=stat_catalog.publish(R,site,dump)
 import core_index, plain_tables
 core_index.publish()
+extra['coordinate_guide']=site+'geo/coordinates.json'
 extra['core']=site+'core/guide.json'
 extra['stat_maps']=site+'api/stat-maps.json'
 extra["tables_html"]=site+"tables/index.html"
