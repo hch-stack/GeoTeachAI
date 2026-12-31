@@ -51,12 +51,17 @@ def quality():
             check_file(row['csv'].removeprefix(SITE), row['sha256']['csv'], row['count'])
             coverage[row['id']] = 'C'
     verified = load('api/verified.json')
+    audit = load('guide/wdi-check.json')
+    current = (audit['differences'] == audit['versions_changed'] == 0
+               and audit['values'] == sum(v['checks'] for v in verified.values())
+               and audit['tables'] == len({url for v in verified.values() for url in v['original']})
+               and audit['files'] == {f:digest(f) for f in ('guide/wdi-snapshots.json','api/verified.json')})
     for key, proof in load('guide/wdi-snapshots.json').items():
         record = verified.get(key)
-        if (coverage.get(key) == 'C' and record and record['checks'] > 0
+        if (current and coverage.get(key) == 'C' and record and record['checks'] > 0
                 and proof == [digest(f'samples/{key}.csv'), record['version'], record['checks']]):
             coverage[key] = 'B'
-            evidence[key] = {'version': record['version'], 'checks': record['checks'],
+            evidence[key] = {'date': audit['checked_at'][:10], 'version': record['version'], 'checks': record['checks'],
                              'source': SITE+'api/verified.json'}
     for proof in load('guide/checks.json'):
         key = proof['id']
@@ -68,7 +73,7 @@ def quality():
                              'checks': proof['expected_numbers'], 'source': SITE+'guide/checks.json'}
     if coverage.keys() != load('answers/cards.json').keys():
         raise ValueError('查證清單與全庫不一致')
-    return dict(legend=LEGEND, note='version 是原表版本日期，非查證日。沒有 date 代表未留查證日期。B 不表示獨立雙來源。',
+    return dict(legend=LEGEND, wdi_audit=SITE+'guide/wdi-check.json', note='version 是原表版本日期，非查證日。沒有 date 代表未留查證日期。B 不表示獨立雙來源。',
                 counts=Counter(coverage.values()), cards=coverage, evidence=evidence)
 
 
@@ -100,7 +105,7 @@ def publish():
         doc.append('<p>'+' · '.join(f'<a href="{escape(url)}">{escape(label)}</a>' for label,url in links)+'</p>')
     doc.insert(6, '<section id="quality"><h2>查證標示</h2>'+''.join(
         f'<p>{k}　{v}（{audit["counts"][k]:,} 張）</p>' for k,v in LEGEND.items())+
-        '<p>'+audit['note']+' <a href="checks.json">臺灣比對範圍</a> · <a href="../api/verified.json">世界銀行比對範圍</a></p></section>')
+        '<p>'+audit['note']+' <a href="checks.json">臺灣比對範圍</a> · <a href="../api/verified.json">世界銀行比對範圍</a> · <a href="wdi-check.json">巡檢紀錄</a></p></section>')
     P('guide/topics.html').write_text('\n'.join(doc)+'\n</main></html>\n')
     used = {k for t in terms for k in t['layers']}
     save('guide/topics.json', dict(instructions='同義詞可搜尋，related 僅供延伸。依 resources 讀數值、期間、來源及製圖網址。沒有數值須回原站，不得代填。課綱關聯只表示共用卡片，讀 url 查 gap。',

@@ -48,9 +48,10 @@ class TeachingGuide(unittest.TestCase):
                 self.assertEqual(q['cards'][k],'E')
         for k, grade in q['cards'].items():
             self.assertEqual(grade == 'B', k in q['evidence'])
+        self.assertTrue(load('api/verified.json').keys() <= q['evidence'].keys())
         for k, proof in q['evidence'].items():
             if 'version' in proof:
-                self.assertNotIn('date',proof)
+                self.assertEqual(proof['date'], load('guide/wdi-check.json')['checked_at'][:10])
                 self.assertEqual(load('guide/wdi-snapshots.json')[k][0],digest('samples/'+k+'.csv'))
         for check in load('guide/checks.json'):
             self.assertEqual(check['local_sha256'],digest(check['file']))

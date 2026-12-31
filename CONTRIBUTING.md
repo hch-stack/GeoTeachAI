@@ -69,5 +69,5 @@
 - 維護者在 [concepts.json](concepts.json) 編輯詞彙。aliases 只放可互換的說法，related 放相關概念。註明不適用範圍、可採用的方法，必要時只附原站入口。測站中文名稱以站號核對，保留原名。請依 [授權說明](NOTICE.md) 提交有權授權的內容。
 - 修改巡檢程式時先跑 data、taiwan，排程和手動執行會再跑 links。數值來源逾時可再試一次，限流及資料差異須留下待查紀錄。
 - 每週一臺灣時間 06:17 的 taiwan 工作核對 114 年底人口密度表、114 年香蕉縣市資料及臺北市 2018–2025 年雨量。執行 `python monitor.py --scope taiwan` 或下載 review-taiwan 的 taiwan.json。失敗時分辨原站無法連線、欄位變更或值不同，禁止自動改寫原值。
-- 查證按檔案版本認定。原表比對須留存來源、比對範圍、日期、缺值及檔案摘要於 guide/checks.json。世界銀行版本綁定 guide/wdi-snapshots.json，禁止僅因重建就更新。原表有異動須另人複核，核對後才可更新。獨立查證另須證明觀測獨立、口徑一致。
+- 查證按檔案版本認定。原表比對須留存來源、比對範圍、日期、缺值及檔案摘要於 guide/checks.json。世界銀行版本綁定 guide/wdi-snapshots.json，成功執行 data 後由維護者核對檢查筆數、版本及紀錄網址，更新 guide/wdi-check.json。禁止僅因重建就更新。原表有異動須另人複核，核對後才可更新。獨立查證另須證明觀測獨立、口徑一致。
 - 修改後執行 `python build.py` 及 `python -m unittest discover`。同一份資料生成教師及 AI 閱讀格式，不得為了縮小容量刪除既有分享網址。以 `python audit_storage.py` 檢查已提交版本，單一倉庫 700 MB 為上限，500 MB 為分階段最佳化目標。

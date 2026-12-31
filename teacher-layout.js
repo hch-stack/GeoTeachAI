@@ -245,7 +245,12 @@ function cardGuide(){
     verification.textContent=q.legend[q.cards[key]]
     if(proof){
       verification.href=proof.source
-      verification.append(proof.date?' · '+proof.date+' · '+proof.scope:' · 原表版本 '+proof.version+'（查證日未記錄）')
+      verification.append(proof.date?' · 查證日 '+proof.date:' · 查證日未記錄')
+      if(proof.scope)verification.append(' · '+proof.scope)
+      if(proof.version){
+        verification.append(' · 原表版本 '+proof.version+' · '+proof.checks+' 個數值')
+        box.append(link(q.wdi_audit,'世界銀行巡檢紀錄'))
+      }
     }
   }).catch(()=>{})
   const report=article.querySelector('a[href*="forms.gle"],a[href*="participate.html"]')

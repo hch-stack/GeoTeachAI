@@ -145,7 +145,7 @@ function searchDirectory(q,topic,kind,original,norm){
    const note=document.createElement('span')
    note.className='data-check'
    note.textContent=text[grade]||'查證狀態未載入'
-   if(proof)note.append(proof.date?' · '+proof.date:' · 原表版本 '+proof.version+'（查證日未記錄）')
+   if(proof)note.append(proof.date?' · 查證日 '+proof.date:' · 查證日未記錄')
    if(proof?.scope)note.append(' · '+proof.scope)
    item.querySelector('a').append(note)
    return item

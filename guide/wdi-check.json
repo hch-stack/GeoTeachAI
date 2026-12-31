@@ -1,0 +1,12 @@
+{
+  "checked_at": "2026-12-31T01:22:44Z",
+  "url": "https://github.com/hch-stack/GeoTeachAI/actions/runs/52878003637/job/163699507910",
+  "tables": 74,
+  "values": 19514,
+  "versions_changed": 0,
+  "differences": 0,
+  "files": {
+    "guide/wdi-snapshots.json": "1e9e7bca2c0ea471cad87ef049bcd7c3b310d2856c051d1d60ef2f04741b341e",
+    "api/verified.json": "b6352bf2aa8d647221d8061cae427cc7c9029c882e9bfbb38bd290e52e8c4f8f"
+  }
+}
