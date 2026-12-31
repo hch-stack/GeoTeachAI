@@ -138,6 +138,12 @@ print(len(areas), sum(int(row["births"]) for row in stats.values()))
 
 **座標規則**　[GIS 入口](gis/start.txt)的 GeoJSON 採 OGC:CRS84，座標順序為 `[經度, 緯度]`，不翻轉 Y。行政區代碼以字串保留前導零。量距或計算面積須選用合適的投影或測地方法。舊版 SVG 繪圖檔另有 `[X, -Y]` 編碼，僅對[座標規格](geo/coordinates.json)列出的檔案套用還原規則。
 
+### 空白底圖與等高線
+
+從[短目錄](outlines/start.txt)取得地區 ID，或依[課綱代碼](outlines/courses.json)讀取 `maps`。查詢 [outlines/index.json](outlines/index.json) 的 `cards[id]` 可分別取得可編輯頁面、Python 預繪 SVG、來源與適用限制。有 `geojson` 欄位時可直接抓取原始幾何。標示採行政區代碼，分享連結可重複帶入 `mark`，不需執行 JavaScript 即可另取底圖與圖資。
+
+[臺灣鄉鎮標示範例](https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town&mark=63000010:甲&mark=66000010:乙&mark=64000010:丙) · [玉山等高線](outlines/geo/yushan.geojson) · [資料來源與重建流程](outlines/README.md)
+
 ### AI Agent 與製圖
 
 1. 從[統一入口](https://hch-stack.github.io/GeoTeachAI/)或[精簡文字目錄](answers/index.txt)定位卡號。若讀取遭截斷，改用[分層目錄](https://hch-stack.github.io/GeoTeachAI/read.html)，核對預期筆數與頁數。

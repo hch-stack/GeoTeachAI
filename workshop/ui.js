@@ -205,7 +205,7 @@ async function raster(svg,format){
  const img=new Image(),url=drawURL(svg)
  try{
   img.src=url;await img.decode()
-  const canvas=document.createElement('canvas'),factor=q.paper==='A3'?3.5:3
+  const canvas=document.createElement('canvas'),factor=q?.paper==='A3'?3.5:3
   canvas.width=img.naturalWidth*factor;canvas.height=img.naturalHeight*factor
   canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height)
   const blob=await new Promise(ok=>canvas.toBlob(ok,format,.97))
@@ -377,9 +377,11 @@ async function start(){
   else Object.assign(base.paths,layer)
   data=JSON.stringify({...base,...meta})
  }
+ const frame=regions[meta.base||q.region].bounds
+ if(frame)data=JSON.stringify({...JSON.parse(data),bounds:frame})
  py=engine;py.globals.set('pack_json',data)
  py.runPython(program+'\nregion_data=json.loads(pack_json)')
  active=q.region;update()
 }
-start().catch(e=>{say(e.message+' ');const a=document.createElement('a');a.href='blank.html';a.textContent='回到預設地圖';$('status').append(a)})
+if(!document.documentElement.classList.contains('atlas-view'))start().catch(e=>{say(e.message+' ');const a=document.createElement('a');a.href='blank.html';a.textContent='回到預設地圖';$('status').append(a)})
 import('../map-navigation.js')

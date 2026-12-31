@@ -4,7 +4,71 @@
 <header><a href="./"><img src="logo.svg" alt="">GeoTeachAI <small>地理教學 AI</small></a><nav><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖工具</a><a href="handoff.html">交給我的 AI</a></nav></header>
 <style>
 body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool option[value=move]{display:none!important}
-</style><main>
+</style><link rel="stylesheet" href="workshop/atlas.css">
+<script>
+{
+ const args=new URLSearchParams(location.search)
+ if(args.has('base')||args.has('course')||![...args.keys()].some(k=>!k.startsWith('utm_')&&!['fbclid','gclid'].includes(k)))document.documentElement.classList.add('atlas-view')
+}
+</script>
+<main id="atlas">
+<div class="row head"><h1>空白底圖</h1><a href="outlines/start.txt">AI 圖資索引 ↗</a></div>
+<div class="atlas-layout">
+<aside>
+<section>
+<h2><i>1</i>找一張圖</h2>
+<div class="tabs"><button id="byPlace" aria-pressed="true">依地區</button><button id="byCourse" aria-pressed="false">依課綱</button></div>
+<div id="byPlacePanel">
+<input type="search" id="atlasSearch" autocomplete="off" placeholder="搜尋地名，例如日本、南竿、玉山" aria-label="搜尋地名或圖名">
+<div id="hits" hidden></div>
+<div id="selectors">
+<select id="atlasGroup" aria-label="範圍類別"></select>
+<select id="atlasCounty" aria-label="所屬縣市" hidden></select>
+<select id="atlasPlace" aria-label="選擇地圖"></select>
+</div>
+<div class="aQuick"><button data-quick="tw-town">全臺鄉鎮</button><button data-quick="sea">東南亞</button><button data-quick="yushan">玉山等高線</button></div>
+</div>
+<div id="byCoursePanel" hidden>
+<select id="atlasStage" aria-label="選擇學段"></select>
+<input type="search" id="atlasQuery" aria-label="課綱主題或代碼" placeholder="輸入地形、經緯度或課綱代碼">
+<select id="atlasLesson" aria-label="選擇學習內容"></select>
+<p id="lessonText"></p><div id="lessonMaps"></div>
+<a href="curriculum.html?maps=1">查看課綱與資料來源 →</a>
+</div>
+</section>
+<section>
+<h2><i>2</i>調整圖面</h2>
+<div class="grid"><label><input type="checkbox" id="aGrid" checked>經緯線與度數</label>
+<label><input type="checkbox" id="aTitle" checked>圖名</label>
+<label hidden><input type="checkbox" id="aLegend" checked>圖例</label>
+<label hidden><input type="checkbox" id="aHeight" checked>高度數值</label></div>
+<div class="tabs"><button id="aBw" aria-pressed="true">黑白印刷</button><button id="aColor" aria-pressed="false">彩色</button></div>
+</section>
+<details id="annotate"><summary>加上甲、乙、丙或自訂文字</summary>
+<p id="pinHelp">輸入文字，再點選圖上位置。多區底圖會自動標到該區內。標示會一起存入分享網址。</p>
+<div class="row"><input id="pinText" aria-label="標示內容" value="甲" maxlength="8"><button id="pinUndo">復原</button><button id="pinClear">清除</button></div>
+<div id="pinList"></div>
+</details>
+<details id="aboutMap"><summary>處理過程與原始圖資</summary><p id="aSource"></p>
+<p id="aMethod"></p><a id="aGeo" download>下載 GeoJSON</a>　<a href="gis/index.html">查看圖資來源</a>
+</details>
+</aside>
+<article>
+<div class="row aToolbar"><strong id="aName">地圖預覽</strong><div class="buttons"><button id="aLink">複製網址</button><button id="aAI">複製給 AI</button></div></div>
+<div id="atlasStatus" role="status"></div>
+<div class="aStage"><div id="aPaper"></div></div>
+<div class="row aExport">
+<button id="aLarge">放大預覽</button><div class="buttons">
+<button id="aSvg">SVG</button><button id="aPng">PNG</button><button class="green" id="aPrint">列印 / PDF</button>
+</div></div>
+<p id="aNote"></p>
+</article>
+</div>
+<footer>更多工具　<a id="aLegacy" href="blank.html?region=sea">框選範圍、河川與其他圖層</a>　·　<a href="studio.html">加入統計資料</a>　·　<a href="outlines/index.json">全部底圖 JSON</a></footer>
+<noscript>無須執行程式即可下載 <a href="outlines/svg/tw-town.svg">全臺鄉鎮圖</a>、<a href="outlines/svg/yushan.svg">玉山等高線圖</a>。</noscript>
+</main>
+<main id="legacy">
+<a class="back-atlas" href="blank.html">← 依地區或課綱選圖</a>
 <div class="row head"><div><h1>空白底圖</h1><a href="studio.html">加入統計資料 →</a></div><div class="buttons" id="actions"><button id="copy">複製教師製圖網址</button><button class="green" id="download">↓　下載與列印</button></div></div>
 <div id="status" role="status">載入地圖中…</div>
 <div class="layout">
@@ -44,4 +108,4 @@ body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool optio
 <noscript>請開啟 JavaScript 使用瀏覽器製圖。</noscript>
 </main>
 <dialog id="modal"><form method="dialog"><button>關閉</button></form><h2 id="dialogTitle"></h2><div id="content"></div></dialog>
-<script defer src="workshop/align.js?v=9"></script><script src="workshop/ui.js?v=9" defer></script></html>
+<script defer src="workshop/align.js?v=9"></script><script src="workshop/ui.js?v=10" defer></script><script defer src="workshop/atlas.js"></script></html>

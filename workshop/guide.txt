@@ -1,3 +1,4 @@
+空白底圖、標示與圖資 https://hch-stack.github.io/GeoTeachAI/outlines/start.txt
 地理製圖工坊｜底圖與圖層
 統計地圖及資料查證 https://hch-stack.github.io/GeoTeachAI/studio/
 純地圖直接回傳 https://hch-stack.github.io/GeoTeachAI/blank.html?region=tw&mode=blank&layers=coast,borders,rivers

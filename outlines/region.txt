@@ -1,0 +1,15 @@
+tw 臺灣本島
+sea 東南亞
+east 東亞
+south 南亞
+europe 歐洲
+africa 非洲
+na 北美洲
+sa 南美洲
+oceania 澳洲與紐西蘭
+world 世界
+tw_ranges 臺灣本島高程分帶
+tw_rivers 臺灣本島主要河段
+landforms 世界高程分帶
+plates 世界板塊界線
+currents 世界主要洋流

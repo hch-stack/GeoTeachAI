@@ -1,0 +1,31 @@
+GeoTeachAI 空白底圖｜找現成圖、加標示、取用原始圖資。無需執行 JavaScript 即可讀取 SVG 與 GeoJSON。
+全臺 368 鄉鎮市區 https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town
+空白圖 https://hch-stack.github.io/GeoTeachAI/outlines/svg/tw-town.svg
+界線 https://hch-stack.github.io/GeoTeachAI/gis/town.geojson
+臺北市松山區標甲、臺中市中區標乙、高雄市鹽埕區標丙的範例
+https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town&mark=63000010:甲&mark=66000010:乙&mark=64000010:丙
+使用者沒指定位置時，先問清楚或明示示例選點，勿自行當成指定答案。不要預設加題目。
+
+玉山周邊半徑 10 公里 https://hch-stack.github.io/GeoTeachAI/blank.html?base=yushan
+等高線圖 https://hch-stack.github.io/GeoTeachAI/outlines/svg/yushan.svg
+等高線 https://hch-stack.github.io/GeoTeachAI/outlines/geo/yushan.geojson
+中心取 GeoNames 1665181（東經 120.95727°、北緯 23.47°）。Mapzen Skadi 1 角秒高程格網，等高距 100 公尺，每 500 公尺加粗。MultiLineString 的 properties.elev_m 為公尺。僅供地形判讀。其他地點、半徑及等高距須另行取得高程格網計算，勿拼造網址。
+
+先依問題選一份短目錄，逐行讀 ID 和名稱。請照錄 ID，保留大小寫及前導零。
+國家與地區 https://hch-stack.github.io/GeoTeachAI/outlines/country.txt
+世界與區域 https://hch-stack.github.io/GeoTeachAI/outlines/region.txt
+臺灣縣市內鄉鎮界 https://hch-stack.github.io/GeoTeachAI/outlines/county.txt
+單一鄉鎮市區 https://hch-stack.github.io/GeoTeachAI/outlines/town.txt
+全臺縣市界 tw-county https://hch-stack.github.io/GeoTeachAI/gis/county.geojson
+課綱代碼 → maps、url、svg https://hch-stack.github.io/GeoTeachAI/outlines/courses.json
+完整目錄 cards[ID] → page、svg、geojson（若提供）、credit、note https://hch-stack.github.io/GeoTeachAI/outlines/index.json
+
+換掉以下 {ID} 即可使用，如 JPN、county-66000、town-09007010。
+可調整及下載 https://hch-stack.github.io/GeoTeachAI/blank.html?base={ID}
+Python 預繪圖 https://hch-stack.github.io/GeoTeachAI/outlines/svg/{ID}.svg
+單國、單一縣市、單一鄉鎮及玉山 https://hch-stack.github.io/GeoTeachAI/outlines/geo/{ID}.geojson
+區域圖請用 SVG。全臺圖請用上列 gis 路徑。GeoJSON 為 WGS84 [經度,緯度]，不得拿 SVG 圖面座標做量測。核實來源、年份、範圍、授權，交付圖及出處。無法讀取請說明。
+
+網址可加 &grid=0 隱藏經緯線與度數、&title=0 隱藏圖名、&height=0 隱藏玉山高度值、&legend=0 隱藏區域圖例、&style=color 彩色，預設黑白。
+tw-town 及 county-xxxxx 使用鄉鎮 8 碼，tw-county 使用縣市 5 碼。刪除清單 ID 前綴 town- 或 county- 取得代碼。請核對 properties.code 和名稱，再逐一附加 &mark=代碼:文字，限圖內、每區一次、最多 40 個、各 1 至 8 字。可用 URLSearchParams.append 編碼。
+標示指向區內代表點，不代表行政中心。全臺圖保留金門、馬祖、澎湖。圖面限東經 117.9° 至 122.3°、北緯 21.7° 至 26.6°，部分遠離島嶼請查未裁切的原始 GeoJSON。Natural Earth 國界依原始圖資，僅供定位。

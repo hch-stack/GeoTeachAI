@@ -60,3 +60,5 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 完整表格和單一圖表的範圍可能不同。只使用 routes 中指標、範圍、年份、圖種皆吻合的 url。製圖用 Python，無法執行時明說並提供網址。讀不到網址請教師從資料卡按「帶入這份表格，交給我的 AI」，選好圖表後複製或下載完整提問檔。
 
 巴西 R3901 需另讀官方 API。若兩個官方入口都無法連線，可讀 https://hch-stack.github.io/GeoTeachAI/api/R3901-summary.json ，只加總五組小計並標明未查原始 27 筆。前五州須排除聯邦區，不能從小計排名。可引用既有 Python 圖，不能當作本次實際出圖。
+
+[空白圖與向量圖層](https://hch-stack.github.io/GeoTeachAI/outlines/start.txt) · [課綱與現成圖](https://hch-stack.github.io/GeoTeachAI/outlines/courses.json)。依索引選定範圍及代碼，標示由使用者指定，不預設題目。

@@ -41,6 +41,8 @@ def generate(cards,site,page,link,dump):
     from workshop.routing import supplements,supplement_panel
     extra=map_supplements(site,supplements())
     exercises=publish(rows)
+    from workshop import atlas_courses
+    atlas=atlas_courses.publish(rows,exercises,site)
     levels=list(dict.fromkeys(i['stage'] for i in rows))
     note='學習內容依國家教育研究院《十二年國民基本教育課程綱要 社會領域》。主題、配對及提醒由 GeoTeachAI 整理。資料可能只支援部分探究，請核對年代與地區。'
     body='<h1>依課綱找資料</h1><a href="studio.html">到地理製圖工坊選底圖與圖層</a><p>選學段與主題，點開學習內容就能看原始來源。也可以直接輸入關鍵字或課綱代碼。</p>'
@@ -68,6 +70,8 @@ def generate(cards,site,page,link,dump):
         label=f'{downloadable} 份試算表' if downloadable else item['status']
         body+=f'<details class="lesson" id="{e(code)}" data-stage="{e(stage)}" data-theme="{e(theme)}" data-csv="{downloadable}"><summary><small>{e(stage)} · {e(theme)} · {e(code)}</small><br><strong>{e(content)}</strong>　<small>{label}</small></summary>'
         outlines=[m for m in exercises.get(code,[]) if m['kind']=='blank']
+        if code in atlas:
+            body+='<p class="map-exercises">'+link(atlas[code]['url'],'開啟現成底圖 · '+str(len(atlas[code]['maps']))+' 張')+'</p>'
         if outlines:
             item['map_exercises']=outlines
             body+='<details class="map-exercises"><summary>可用的空白底圖（'+str(len(outlines))+'）</summary>'

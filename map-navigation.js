@@ -26,7 +26,7 @@ export function modeBar(target,selected){
   target.before(bar)
 }
 if(location.pathname.endsWith('/blank.html')){
-  modeBar(document.querySelector('.row.head'),'blank.html')
+  modeBar(document.querySelector(document.documentElement.classList.contains('atlas-view')?'#atlas .head':'#legacy .head'),'blank.html')
   const jump=document.querySelector('.row.head a[href="studio.html"]')
   if(jump)jump.remove()
   const charts=document.querySelector('header a[href="charts.html"]')

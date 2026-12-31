@@ -1,7 +1,7 @@
 <link rel="stylesheet" href="home.css">
 <header class="top" role="navigation"><div class="wrap">
 <a class="mark" href="./"><img src="logo.svg" alt="">GeoTeachAI<span>地理教學 AI</span></a>
-<div class="links"><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a><a href="https://hch-stack.github.io/GeoTeachAI/maps/">數值、來源與製圖網址</a><a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">測站、界線與河川 WGS84</a><a href="https://hch-stack.github.io/GeoTeachAI/rank/index.html">查排名與缺值</a><a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.html">舊圖座標</a><a href="https://hch-stack.github.io/GeoTeachAI/guide/topics.html">教學用語與查證</a></div>
+<div class="links"><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a><a href="https://hch-stack.github.io/GeoTeachAI/maps/">數值、來源與製圖網址</a><a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">測站、界線與河川 WGS84</a><a href="https://hch-stack.github.io/GeoTeachAI/rank/index.html">查排名與缺值</a><a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.html">舊圖座標</a><a href="https://hch-stack.github.io/GeoTeachAI/guide/topics.html">教學用語與查證</a><a href="https://hch-stack.github.io/GeoTeachAI/outlines/start.txt">空白圖、行政區與等高線</a></div>
 <details class="menu"><summary aria-label="更多選單"><span>更多</span><svg aria-hidden="true" class="i"><use href="#hub0"/></svg></summary>
 <div>
 <a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a>

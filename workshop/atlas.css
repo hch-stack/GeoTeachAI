@@ -1,0 +1,66 @@
+html:not(.atlas-view) #atlas,.atlas-view #legacy{display:none}
+.back-atlas{display:inline-block;margin-top:20px}
+#atlas{width:min(94%,1200px);padding-top:18px}
+#atlas .head{display:flex;gap:10px;margin:16px 0}
+#atlas .map-modes{margin-bottom:8px}
+#atlas h1{font-size:26px}
+#atlas a{font-size:14px}
+.atlas-layout{display:grid;grid-template-columns:330px minmax(0,1fr);gap:22px;align-items:start}
+#atlas .tabs{margin:10px 0 0;display:flex}
+#atlas select,#atlas input[type=search]{display:block;width:100%;margin-top:11px;cursor:pointer;min-width:0}
+#atlas input[type=search],#pinText{cursor:text}
+#atlas aside{padding:0 20px;min-width:0}
+#atlas .grid{gap:14px 5px;margin-bottom:18px;grid-template-columns:1.3fr 1fr}
+#atlas :is(input,select,button,summary):focus-visible{outline:3px solid #ab6300;outline-offset:2px}
+#atlas article{min-width:0}
+#atlas .aToolbar,#atlas .aExport{padding:12px 18px;flex-wrap:wrap}
+.aToolbar button,#aLarge{font-size:14px;min-height:36px;padding:6px 12px}
+.aToolbar strong{font-size:18px}
+.aStage{padding:15px;background:radial-gradient(#cfddd3 .75px,transparent .9px) 0 0/13px 13px,#eaf0ea;display:grid;place-items:center;min-height:300px}
+#aPaper{width:100%;max-width:calc(clamp(380px,100vh - 352px,810px)*var(--ratio,1));background:white;box-shadow:0 2px 12px #17301a18;line-height:0}
+#aPaper>svg{width:100%;height:auto;user-select:none}
+#atlas:has(#annotate[open]) #aPaper{cursor:crosshair}
+#atlasStatus:not(:empty){padding:9px 16px;font-size:14px;background:#fff4d7;color:#56482a}
+#atlas p{margin:8px 0;line-height:1.65}
+#atlas #aNote:not(:empty){margin:0 18px 14px;font-size:13px}
+#aNote:empty,#atlasStatus:empty{display:none}
+#pinText{width:6em;flex:1;min-width:0}
+#pinList{font-size:13px;margin-top:8px;overflow-wrap:anywhere}
+#hits,#lessonMaps{max-height:230px;overflow:auto;margin:10px 0}
+#hits button,#lessonMaps button{border:0;text-align:left;width:100%;display:block;padding:8px 12px;font-weight:500}
+#hits button:hover,#lessonMaps button:hover,#lessonMaps button[aria-pressed=true]{color:#194830;background:#e5f1e7}
+#lessonMaps button[aria-pressed=true]:after{content:"✓";float:right}
+.aQuick{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}
+#atlas .aQuick button{background:#edf4ee;padding:5px 9px;color:#24513f;min-height:32px;font-size:13px;border:0}
+#atlas .aQuick button:hover{background:#dbeade}
+@media(max-width:840px){
+ .atlas-layout{grid-template-columns:minmax(0,1fr);gap:14px}
+ #atlas{width:94%;max-width:650px;padding-top:12px}
+ #atlas .head{margin:10px 2px}
+ #atlas h1{font-size:22px}
+ #atlas article{position:static}
+ #atlas aside{display:contents}
+ #atlas aside>section,#atlas aside>details{border:1px solid #d7e1d6;background:white;padding:14px;border-radius:15px;min-width:0}
+ #atlas article{grid-row:2}
+ #atlas .aExport,#atlas .aToolbar{padding:10px;gap:7px}
+ .aToolbar strong{font-size:16px}
+ #atlas .buttons{flex-wrap:nowrap;gap:5px}
+ #atlas .buttons button{white-space:nowrap}
+ #atlas .aToolbar .buttons button{padding:6px 8px;font-size:13px}
+ #atlas .aExport button{padding:6px 9px;font-size:14px}
+ #atlas .aStage{padding:9px;min-height:180px}
+ #atlas h2{font-size:16px}
+ #selectors{display:flex;flex-wrap:wrap;gap:8px}
+ #selectors select{width:calc(50% - 4px)}
+ #selectors:has(#atlasCounty:not([hidden])) #atlasGroup{width:100%}
+ #selectors:has(#atlasCounty:not([hidden])) #atlasPlace,#selectors #atlasCounty{margin-top:0}
+ #atlas .grid{margin-bottom:10px}
+ #atlas .tabs{margin-top:7px}
+ #atlas aside>details{padding:12px 16px}
+}
+@media print{
+ .atlas-view body{background:white;margin:0}
+ .atlas-view header,#atlas .map-modes,#atlas .head,#atlas footer,#atlas aside,#atlas article>*:not(.aStage),.atlas-view dialog{display:none!important}
+ #atlas,#atlas article,#atlas .aStage,#atlas .atlas-layout,#aPaper{display:block;padding:0;margin:0;width:100%;max-width:none;box-shadow:none;background:white;border:none;position:static;min-height:0}
+ #aPaper>svg{width:100%;height:93vh;max-height:93vh}
+}

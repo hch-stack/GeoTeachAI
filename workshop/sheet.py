@@ -71,7 +71,7 @@ def sheet(data,q):
          text(W-36,41,prefix+label,19,700,'end',accent),text(W-36,84,'教師用  ·  請分開列印' if key else '班級 ______   姓名 __________',16,400,'end'),
          rect(36,105,W-72,2,ink)]
     if plain:out=[out[0],out[1]]
-    if q['title']:out.append(text(36,83,title,27,700))
+    if q['title']:out.append('<g id="map-title">'+text(36,83,title,27,700)+'</g>')
     dx,dy=pos(0,0)
     out.append(f'<defs><pattern id="mesh" width="6" height="6" patternUnits="userSpaceOnUse">{dot(2,2,1,ink)}</pattern></defs>')
     out.append(f'<svg x="{left}" y="{top}" width="{scale*(x1-x0)}" height="{scale*(y1-y0)}" overflow="hidden"><g transform="scale({scale}) translate({-x0} {-y0})">')
@@ -94,7 +94,8 @@ def sheet(data,q):
     for k,(_,c,sw,dash) in layers.items():
         if k in q['layers']:
             ds='none' if dash=='none' else ' '.join(str(float(z)/scale) for z in dash.split())
-            out.append(path(data['paths'][k],c,sw/scale,dash=ds))
+            line=path(data['paths'][k],c,sw/scale,dash=ds)
+            out.append('<g class="graticule">'+line+'</g>' if k=='grid' else line)
     arrows=[]
     if topic=='flow':
         for k,o in data['flow'].items():
@@ -107,6 +108,23 @@ def sheet(data,q):
                        path('M0 12V-12M-6 -4L0 -12L6 -4','white',5)+
                        path('M0 12V-12M-6 -4L0 -12L6 -4',riv,2.8)+'</g>')
     out.append('</g></svg>')
+    if 'grid' in q['layers'] and data.get('bounds') and not tw:
+        w,s,e,n=data['bounds']
+        out.append('<g class="graticule" stroke="white" stroke-width="3" paint-order="stroke">')
+        for lon in range(-180,180,10):
+            px=(lon-w)*data['w']/(e-w)
+            if w<lon<e and x0<=px<=x1:
+                x,y=pos(px,y1)
+                # Alternate margins on dense grids.
+                if 10*data['w']*scale/(e-w)<38 and lon%20:
+                    y=pos(px,y0)[1]-22
+                out.append(text(x,y+16,str(abs(lon))+'°'+('W' if lon<0 else 'E' if lon else ''),12,500,'middle'))
+        for lat in range(-90,90,10):
+            py=(n-lat)*data['h']/(n-s)
+            if s<lat<n and y0<=py<=y1:
+                x,y=pos(x0,py)
+                out.append(text(x-4,y+4,str(abs(lat))+'°'+('S' if lat<0 else 'N' if lat else ''),12,500,'end'))
+        out.append('</g>')
     if outline!='world':out.append(text(42,129,'北 ↑',14,700))
     # Independent teaching annotations never replace authoritative point coordinates.
     for shape,x,y,x2,y2,val in q['notes']:
@@ -177,10 +195,12 @@ def sheet(data,q):
             if key:out.append(text(X+40,y+2,pts[k][0],min(size,163//len(pts[k][0])),700))
             if quiz and k in data.get('cues',{}):
                 out.append(text(X+36,y+27,data['cues'][k],13,400,c=edge))
+    out.append('<g id="map-legend">')
     if leg:out.append(text(X,ly,'圖例',16,700))
     for j,(caption,c,sw,dash) in enumerate(leg):
         y=ly+22+j*23
-        out.extend([path(f'M{X},{y}h36',c,sw,dash=dash),text(X+45,y+5,caption,14)])
+        out.append(('<g class="graticule">' if caption.startswith('經緯線') else '<g>')+path(f'M{X},{y}h36',c,sw,dash=dash)+text(X+45,y+5,caption,14)+'</g>')
+    out.append('</g>')
     if not plain:out.append(text(X,H-64,data['hint'] if topic else '代號指縣市範圍，非政府位置。' if tw else '邊界依底圖，河段經簡化。',13))
     credit='內政部地政司 · 2025-10-31 村里界合併簡化 · 本島 · 政府資料開放授權條款第 1 版 · TWD97 TM2 121' if tw else 'Natural Earth 1:50m · v5.1.2 · 公眾領域 · 等距圓柱投影 · 教學示意，不供量距'
     if outline:credit='示意輪廓供教學定位，黑點為區內代表位置，請勿用於量距或界址認定。'
