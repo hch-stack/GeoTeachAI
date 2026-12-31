@@ -1,4 +1,5 @@
 GeoTeachAI 空白底圖｜找現成圖、加標示、取用原始圖資。無需執行 JavaScript 即可讀取 SVG 與 GeoJSON。
+先比對現成地圖。指定半徑、等高距、經緯度範圍與多圖層請讀 https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt
 全臺 368 鄉鎮市區 https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town
 空白圖 https://hch-stack.github.io/GeoTeachAI/outlines/svg/tw-town.svg
 界線 https://hch-stack.github.io/GeoTeachAI/gis/town.geojson
@@ -9,7 +10,7 @@ https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town&mark=63000010:甲
 玉山周邊半徑 10 公里 https://hch-stack.github.io/GeoTeachAI/blank.html?base=yushan
 等高線圖 https://hch-stack.github.io/GeoTeachAI/outlines/svg/yushan.svg
 等高線 https://hch-stack.github.io/GeoTeachAI/outlines/geo/yushan.geojson
-中心取 GeoNames 1665181（東經 120.95727°、北緯 23.47°）。Mapzen Skadi 1 角秒高程格網，等高距 100 公尺，每 500 公尺加粗。MultiLineString 的 properties.elev_m 為公尺。僅供地形判讀。其他地點、半徑及等高距須另行取得高程格網計算，勿拼造網址。
+中心取 GeoNames 1665181（東經 120.95727°、北緯 23.47°）。Mapzen Skadi 1 角秒高程格網，等高距 100 公尺，每 500 公尺加粗。MultiLineString 的 properties.elev_m 為公尺。僅供地形判讀。要改半徑、等高距或加入其他圖層請改用自訂疊圖。
 
 先依問題選一份短目錄，逐行讀 ID 和名稱。請照錄 ID，保留大小寫及前導零。
 國家與地區 https://hch-stack.github.io/GeoTeachAI/outlines/country.txt

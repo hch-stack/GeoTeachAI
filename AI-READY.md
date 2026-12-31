@@ -4,7 +4,7 @@
 
 GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
 
-每次新增、修訂或重新發布可製圖資料，均須通過以下八項檢查。優先保留知識正確性，缺證據時停止製圖，保留查證路徑。全站維持免費，追蹤檔案合計不得超過 700 MB，大型影像只提供合法服務入口。
+每次新增、修訂或重新發布可製圖資料，均須通過以下八項檢查。優先保留知識正確性，缺證據時停止製圖，保留查證路徑。全站維持免費，追蹤檔案合計不得超過 900 MB，大型影像只提供合法服務入口。
 
 **舊版 SVG 界線與疊圖座標**　[座標規格及 Python 範例](https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json)。臺灣縣市與鄉鎮（3826）、世界（8857）的繪圖界線和配套圖層儲存為 SVG 方向。用本站繪圖保留原值。轉 GIS 時將每個座標對還原為 `(x, -y)` 一次，再轉經緯度。不可取絕對值。GeoJSON、經緯度及已縮放的 districts.json 不適用。
 
@@ -63,7 +63,7 @@ python geoteach.py C49 1
 1. 從 [統一入口](https://hch-stack.github.io/GeoTeachAI/read.html) 開啟 [核心短目錄](https://hch-stack.github.io/GeoTeachAI/core/guide.json)，再選地區或主題。若知道卡號，可直接查 [搜尋索引](https://hch-stack.github.io/GeoTeachAI/core/search.json) 的第二欄批次。
 2. 各卡提供本站 JSON、CSV、來源、使用限制、SHA-256、資料筆數和相符的圖表網址。只有下載並核對數值後才能報告計算結果。標題、來源頁或製圖網址不算讀過原值。
 3. 若工具無法下載原檔，傳回 page 或 charts 的完整網址。教師瀏覽器會在讀取受阻或檔案版本不符時改試主站同版備份，再次核對摘要。備份不構成第二原始來源。固定版本與最新官方值有差異時應保留日期與差異，不自動覆寫。
-4. 新增批次須依 [維護流程](docs/core.md) 重建，檢查欄位、權利、時間與缺值，跑完整渲染測試。統計與空間資料均在主倉庫維護，全倉預算 700 MB。
+4. 新增批次須依 [維護流程](docs/core.md) 重建，檢查欄位、權利、時間與缺值，跑完整渲染測試。統計與空間資料均在主倉庫維護，全倉預算 900 MB。
 
 ### 跨期與跨區域取用
 

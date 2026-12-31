@@ -64,3 +64,17 @@ html:not(.atlas-view) #atlas,.atlas-view #legacy{display:none}
  #atlas,#atlas article,#atlas .aStage,#atlas .atlas-layout,#aPaper{display:block;padding:0;margin:0;width:100%;max-width:none;box-shadow:none;background:white;border:none;position:static;min-height:0}
  #aPaper>svg{width:100%;height:93vh;max-height:93vh}
 }
+#atlas .tabs button{padding-inline:4px;white-space:nowrap}
+#composeForm{font-size:14px}
+#composeForm>label{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;margin:12px 0}
+#composeForm input[type=search]{margin:0}
+#composeForm input[type=number]{width:104px;min-height:36px;background:white;border:1px solid #b9cbbc;border-radius:8px;padding:6px;font:inherit}
+#composeForm fieldset{padding:5px 0;border:0;margin:0}
+#layerChecks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#layerChecks label{display:flex;align-items:center;gap:6px}
+#atlas #composeForm p{font-size:13px;color:#4b6357}
+#composeForm>button{width:100%;margin:6px 0 9px}
+#formError:not(:empty){color:#8b3019;padding:5px}
+#atlas #aMethod{overflow-wrap:anywhere}
+#atlas .aStage:has(#aPaper:empty){min-height:74px}
+#atlas #aPaper:empty{display:none}

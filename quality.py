@@ -45,6 +45,6 @@ def check():
             assert d['sources']==cards[d['id']]['links']
     files=subprocess.check_output(['git','ls-files','-z']).decode().split('\0')
     size=sum(Path(f).stat().st_size for f in files if f)
-    assert size<=700_000_000,size
+    assert size<=900_000_000,size
     print(len(cards),'cards',size,'bytes')
 if __name__=='__main__':check()

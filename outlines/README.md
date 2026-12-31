@@ -29,3 +29,15 @@ python -m unittest test_outline_atlas
 ```
 
 玉山建置會比對兩個壓縮檔的 SHA-256、接縫與研究區缺值。來源異動請先複核。課綱配對以既有空白底圖對照和 [手動選圖](../workshop/atlas_courses.py) 為準，僅表示可用的空間背景。新增或異動時同步檢查課綱內容、範圍、尺度及引文。
+
+## 自訂範圍與疊圖
+
+[AI 取圖規則與範例](compose.txt) · [中心點及出處](centers.json)
+
+`workshop/compose.js` 將限定句型轉成經過檢查的參數，或直接讀取外部 AI 提供的參數。預繪圖不需執行 Python。自訂圖使用瀏覽器 Web Worker，從 jsDelivr 載入 Pyodide 0.27.7 與必要套件。執行固定的 [Python 程式](../workshop/compose.py)，不接受網址提供的程式碼。關閉網頁即結束運算。圖資保留在使用者裝置，圖磚提供者可從請求推知研究範圍，分享網址也會包含範圍與標示，請避免輸入個資。
+
+- 圓形由 WGS84 測地正解每 0.5° 取一點建立 720 邊形。行政區由既有 WGS84 面合併，保留離島。國界含原圖資海岸輪廓，顯示範圍過大時可改用經緯度方框。
+- 依實際範圍和圖層讀取 GeoJSON，檢查 GIS 來源索引列出的 SHA-256，使用 Shapely 裁切。臺灣河川同時讀取主要及補充河段，合併完全相同的線段。原始圖徵裁切後可能分段，不能用段數計算河川數量。
+- 選取等高線時才下載 Mapzen Terrain Tiles 的 Terrarium 圖磚，從最高第 12 層向下選擇不超過 20 幅的層級，以像素中心換算經緯度，由 ContourPy 線性內插。僅保留正高程，等高距不得解讀為垂直精度。格網過粗、圖磚遺失、無效像素或線條過密時停止。若部分圖層無相交圖徵，明列缺漏。若全無有效圖層，不會輸出空圖。
+- GeoJSON 的 `metadata` 包含參數、來源、圖磚網址與雜湊、未命中圖層。第一筆為範圍面，其他圖徵的 `properties.layer` 為所屬圖層，等高線以 `elev_m` 表示公尺。輸出 SVG 使用圖面座標，不能取代 GeoJSON。空間重疊本身不足以支持因果推論。
+- 使用 `python -m unittest test_compose` 複核短句解析、網址、來源索引及圖資雜湊。使用 `python -m workshop.verify_compose` 額外檢查半徑及裁切，需要 Shapely 2、PyProj。中心點清單由 `python build.py` 生成。

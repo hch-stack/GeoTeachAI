@@ -1,0 +1,42 @@
+GeoTeachAI｜按需求取圖。先比對地名、尺度、時間、圖層和用途。能直接用的現成圖優先。可建議相關圖層，但不要自行變更範圍、補數值或加入考題。
+① 現成底圖、課綱、行政區代號 https://hch-stack.github.io/GeoTeachAI/outlines/start.txt
+② 統計值、年份、來源與預設圖表 https://hch-stack.github.io/GeoTeachAI/answers/index.txt
+③ 需要不同範圍或疊圖時，依下列範例回傳完整網址。提供連結不等於已經製圖。請交代資料限制。
+
+玉山半徑 10 公里、等高距 100 公尺，已有預繪圖 https://hch-stack.github.io/GeoTeachAI/blank.html?base=yushan
+玉山半徑 5 公里、等高距 50 公尺，疊加河川、氣象站 https://hch-stack.github.io/GeoTeachAI/blank.html?center=玉山&radius=5&interval=50&layers=等高線,河川,氣象站
+臺中市鄉鎮界、河川及臺鐵車站 https://hch-stack.github.io/GeoTeachAI/blank.html?area=臺中市&layers=鄉鎮界,河川,臺鐵車站
+東京周邊 100 公里 https://hch-stack.github.io/GeoTeachAI/blank.html?center=東京&radius=100&layers=國界,河川,城市,板塊界線
+阿爾卑斯山區局部地形 https://hch-stack.github.io/GeoTeachAI/blank.html?bbox=7.5,45.8,8.2,46.3&interval=200&layers=等高線,國界
+
+把自然語言轉成下列三種範圍之一。保留英文參數名。地名及圖層可用中文，連結中的參數值可做百分比編碼。
+center=經度,緯度 或精確地名，加 radius=1 至 500 公里。WGS84 測地半徑。中心點清單 https://hch-stack.github.io/GeoTeachAI/outlines/centers.txt
+area=國家代碼、縣市或完整鄉鎮名。依界線實際裁切，含離島。臺灣請用 area=臺灣（內政部含遠離島嶼），聚焦臺澎金馬請用 bbox=117.9,21.7,122.3,26.6。TWN 僅為 Natural Earth 世界圖層單元。區域 ID 請查 https://hch-stack.github.io/GeoTeachAI/outlines/index.json
+bbox=西,南,東,北（WGS84 十進位度）。三種範圍均限南北緯 85° 內、不跨日界線、經度跨度不超過 180°。跨界請分圖。
+layers=以逗號分隔的清單。支援 等高線、河川、板塊界線、國界、縣市界、鄉鎮界、城市、臺鐵車站、氣象站。
+選等高線時須加 interval=10 至 2000 的整數（公尺）。只繪正高程。範圍太大或線太密會停止，請與使用者確認後才改等高距。可加 style=color 或 grid=0 或 title=0 或 height=0 或 legend=0。預設黑白。自訂圖不接受行政區 mark。
+也可單獨使用有固定句型的中文短句 https://hch-stack.github.io/GeoTeachAI/blank.html?request=玉山周邊5公里，等高距50公尺，疊加河川與氣象站
+用阿拉伯數字。超出句型請由外部 AI 轉成範圍及圖層參數。地名不明、距離或等高距未指定且無現成圖可用時先追問。不要捏造地名座標。
+
+如何推薦
+地形判讀 → 等高線搭配河川，先看稜線與谷地。圖資精度不同，河段未必貼合每一條谷線。不要以此判定水流方向、洪水風險或精確峰高。
+聚落或交通 → 行政區搭配城市或臺鐵車站。點位不等於人口、完整交通網或服務範圍。臺鐵、氣象站、縣市、鄉鎮只涵蓋臺灣。
+區域構造 → 國界搭配板塊界線。PB2002 全球模型僅供區域尺度判讀，不是活動斷層或地震預測。
+統計地圖 → 回到統計索引找同尺度、同年份的原表及製圖連結。不要用定位圖替代統計資料。
+來源 https://hch-stack.github.io/GeoTeachAI/gis/index.json 與 https://hch-stack.github.io/GeoTeachAI/spatial/layers.json
+行政區依內政部地政司 2025-10-31 村里界合併簡化，世界國界依 Natural Earth。指定臺灣及其行政區或全幅位於東經 117°–123°、北緯 21°–27° 內時河川採水利署選錄河段、城市採臺灣選錄城鎮。其他範圍採全球概略河段及選錄城市。缺漏不能當成不存在。
+圖由瀏覽器按需執行 Python，需連網至 jsDelivr、本站與 Mapzen Terrarium 公開高程服務。可下載 SVG、PNG、列印 PDF，或在「處理過程與原始圖資」下載含實際來源及裁切結果的 GeoJSON。座標順序為經度、緯度。分享網址可重做設定，外部資料可能更新，若需精確重現請同時保存下載檔。
+圖面等距圓柱投影依中緯度縮放。地形資料每次至多 20 幅，格距隨範圍變動，格距不等於精度，不供導航。高程來源與署名 https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+
+Mapzen Terrain Tiles attribution for applicable regions
+ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and funded under National Science Foundation awards 1043681, 1559691, and 1542736.
+Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017.
+Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM) Österreich.
+Canada terrain data contains information licensed under the Open Government Licence – Canada.
+Europe terrain data produced using Copernicus data and information funded by the European Union - EU-DEM layers.
+Global ETOPO1 terrain data U.S. National Oceanic and Atmospheric Administration.
+Mexico terrain data source INEGI, Continental relief, 2016.
+New Zealand terrain data Copyright 2011 Crown copyright (c) Land Information New Zealand and the New Zealand Government (All rights reserved).
+Norway terrain data © Kartverket.
+United Kingdom terrain data © Environment Agency copyright and/or database right 2015. All rights reserved.
+United States 3DEP (formerly NED) and global GMTED2010 and SRTM terrain data courtesy of the U.S. Geological Survey.

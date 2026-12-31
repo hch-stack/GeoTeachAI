@@ -14,7 +14,7 @@ def audit():
         sizes[name.split('/',1)[0] if '/' in name else '.']+=int(n)
         paths[(oid,int(n))].append(name)
     repeats=[dict(files=v,extra_bytes=n*(len(v)-1)) for (_,n),v in paths.items() if len(v)>1]
-    return dict(bytes=sum(sizes.values()),budget=700_000_000,duplicate_bytes=sum(r['extra_bytes'] for r in repeats),
+    return dict(bytes=sum(sizes.values()),budget=900_000_000,duplicate_bytes=sum(r['extra_bytes'] for r in repeats),
                 duplicates=repeats,directories=dict(sizes.most_common()))
 
 if __name__=='__main__':print(json.dumps(audit(),ensure_ascii=False,indent=2))

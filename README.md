@@ -144,6 +144,8 @@ print(len(areas), sum(int(row["births"]) for row in stats.values()))
 
 [臺灣鄉鎮標示範例](https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town&mark=63000010:甲&mark=66000010:乙&mark=64000010:丙) · [玉山等高線](outlines/geo/yushan.geojson) · [資料來源與重建流程](outlines/README.md)
 
+[自訂範圍與疊圖](outlines/compose.txt)用 `center` 搭配 `radius`、`bbox` 或 `area` 指定範圍。以 `layers` 選取圖層，等高線另需 `interval`。瀏覽器的 Web Worker 以 Pyodide、Shapely、PyProj 及 ContourPy 處理幾何與高程。來源與版本寫入下載的 GeoJSON，高程圖磚按需下載。參見[限制與複核流程](outlines/README.md)。
+
 ### AI Agent 與製圖
 
 1. 從[統一入口](https://hch-stack.github.io/GeoTeachAI/)或[精簡文字目錄](answers/index.txt)定位卡號。若讀取遭截斷，改用[分層目錄](https://hch-stack.github.io/GeoTeachAI/read.html)，核對預期筆數與頁數。
@@ -185,7 +187,7 @@ python3 verify.py
 git status --short
 ```
 
-[資料送審工作流程](.github/workflows/quality.yml)會重新建置並檢查 Git 差異。提交 Pull Request 時須包含來源及對應生成檔，附原始網址、授權、異動原因、數值差異與複測結果，由另一位維護者覆核。保留既有卡號及公開網址。單一倉庫的追蹤檔案上限為 **700 MB**，以 `python3 audit_storage.py` 盤點已提交版本。
+[資料送審工作流程](.github/workflows/quality.yml)會重新建置並檢查 Git 差異。提交 Pull Request 時須包含來源及對應生成檔，附原始網址、授權、異動原因、數值差異與複測結果，由另一位維護者覆核。保留既有卡號及公開網址。單一倉庫的追蹤檔案上限為 **900 MB**，以 `python3 audit_storage.py` 盤點已提交版本。
 
 ### 原站巡檢
 

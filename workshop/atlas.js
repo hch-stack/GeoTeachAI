@@ -1,4 +1,4 @@
-/* Read-only Python SVG files are the common input for preview, print and download. */
+/* Prebuilt and on-demand Python maps share the same preview and export path. */
 if(document.documentElement.classList.contains('atlas-view')) (async()=>{
  const el=id=>document.getElementById(id)
  const root=el('aPaper'), status=el('atlasStatus')
@@ -27,10 +27,12 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
   if(selected!==undefined)b.setAttribute('aria-pressed',selected)
   parent.append(b)
  }
- function byCourse(on){
+ function byCourse(on,custom=false){
+  el('byCustom').setAttribute('aria-pressed',custom)
+  el('composeForm').hidden=!custom
   el('byCourse').setAttribute('aria-pressed',on)
-  el('byPlace').setAttribute('aria-pressed',!on)
-  el('byPlacePanel').hidden=on
+  el('byPlace').setAttribute('aria-pressed',!on&&!custom)
+  el('byPlacePanel').hidden=on||custom
   el('byCoursePanel').hidden=!on
  }
  function selectors(key){
@@ -62,7 +64,8 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
  }
  function locationFor(k){
   const l=new URL('blank.html',location.href)
-  l.searchParams.set('base',k)
+  if(current.params)l.search=current.params
+  else l.searchParams.set('base',k)
   if(!el('byCoursePanel').hidden&&courses[course]?.maps.includes(k))l.searchParams.set('course',course)
   for(const [key,id] of Object.entries(flags))if(!el(id).checked&&!el(id).parentElement.hidden)l.searchParams.set(key,'0')
   if(color)l.searchParams.set('style','color')
@@ -117,7 +120,9 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
   for(const [id,selector] of [['aGrid','.graticule'],['aTitle','#map-title'],['aLegend','#map-legend'],['aHeight','#heights']]){
    if(!el(id).checked)svg.querySelectorAll(selector).forEach(n=>n.remove())
   }
-  if(color){
+  if(color&&current.params){
+   for(const g of svg.querySelectorAll('[data-ink]'))g.setAttribute('color',g.dataset.ink)
+  }else if(color){
    for(const p of svg.querySelectorAll('path[data-code]')){p.setAttribute('fill','#d8ece1');p.setAttribute('stroke','#215947')}
    for(const p of svg.querySelectorAll('path[data-height]'))p.setAttribute('stroke',Number(p.dataset.height)>=3000?'#9a4619':Number(p.dataset.height)>=2000?'#8a6a34':'#286948')
    for(const p of svg.querySelectorAll('path:not([data-code],[data-height])')){
@@ -144,17 +149,24 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
   root.replaceChildren();ready(false);source=null
   warn('載入地圖中…')
   try{
-   check(Object.hasOwn(cards,k),'找不到指定底圖。請選擇收錄的地區。')
-   current=cards[k];selectors(k);lessonChoices(k)
+   if(typeof k==='object')current=k
+   else{
+    check(Object.hasOwn(cards,k),'找不到指定底圖。請選擇收錄的地區。')
+    current=cards[k];selectors(k);lessonChoices(k)
+   }
    el('aName').textContent=current.title
    el('aSource').textContent=current.credit
-   el('aMethod').textContent=k==='yushan'?'以玉山定位點 120.95727°E、23.47°N 為中心，裁切半徑 10 公里。1 角秒格網，等高距 100 公尺。':'使用 Python 預先繪製。標準 GeoJSON 依經度、緯度排列。行政區標示採區內代表點，非政府所在地。'
+   el('aMethod').textContent=current.method|| (k==='yushan'?'以玉山定位點 120.95727°E、23.47°N 為中心，裁切半徑 10 公里。1 角秒格網，等高距 100 公尺。':'使用 Python 預先繪製。標準 GeoJSON 依經度、緯度排列。行政區標示採區內代表點，非政府所在地。')
    el('aNote').textContent=current.note
-   el('aGeo').hidden=!current.geojson
+   el('aGeo').hidden=!current.geojson&&!current.geo
+   if(current.geo){
+    el('aGeo').href=URL.createObjectURL(new Blob([current.geo],{type:'application/geo+json'}))
+    el('aGeo').download=current.title+'.geojson'
+   }
    if(current.geojson)el('aGeo').href=current.geojson.split('/GeoTeachAI/')[1]
-   el('aLegacy').href=current.editor||'blank.html?region='+({country:'world',town:'town_'+k.slice(5,10),taiwan:'tw',terrain:'tw'}[current.kind]||'sea')+'&mode=blank'
+   el('aLegacy').href=current.editor||'blank.html?region='+({country:'world',town:'town_'+current.id.slice(5,10),taiwan:'tw',terrain:'tw'}[current.kind]||'sea')+'&mode=blank'
    el('aLegacy').textContent=current.editor?'編輯這張圖的範圍與圖層':'其他區域的框選與疊圖工具'
-   const raw=await (await read(local(current.svg))).text()
+   const raw=current.raw||await (await read(local(current.svg))).text()
    if(version!==loadId)return
    const doc=new DOMParser().parseFromString(raw,'image/svg+xml')
    check(doc.documentElement.localName==='svg'&&!doc.querySelector('parsererror,script,foreignObject'),'地圖格式錯誤。')
@@ -163,7 +175,7 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
    marks=[]
    el('aGrid').parentElement.hidden=!current.grid
    el('aLegend').parentElement.hidden=!source.querySelector('#map-legend')
-   el('aHeight').parentElement.hidden=k!=='yushan'
+   el('aHeight').parentElement.hidden=!source.querySelector('#heights text')
    if(initial){
     for(const [flag,id] of Object.entries(flags)){
      check(['0','1',null].includes(args.get(flag)),'圖面設定只接受 0 或 1。')
@@ -212,8 +224,27 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
   el('atlasCounty').onchange=e=>openMap(groups.town.find(k=>k.slice(5,10)===e.target.value))
   el('atlasPlace').onchange=e=>openMap(e.target.value)
   choose(el('atlasStage'),[['','所有學段'],...Array.from(new Set(Object.values(courses).map(c=>c.stage)),s=>[s,s])])
-  el('byCourse').onclick=()=>{byCourse(true);selectCourse(course)}
-  el('byPlace').onclick=()=>{byCourse(false);if(current)render()}
+  const composer=MapComposer.controls(cards)
+  const dynamic=MapComposer.fields.some(k=>args.has(k))
+  el('byCustom').onclick=()=>{
+   byCourse(false,true)
+   composer.suggestions().catch(()=>warn('無法讀取地名清單。'))
+   if(!current?.params&&!dynamic){
+    ++loadId;source=null;root.replaceChildren();ready(false)
+    el('aName').textContent='自訂疊圖'
+    el('aNote').textContent=el('aMethod').textContent=el('aSource').textContent=el('pinList').textContent=''
+    el('aGeo').hidden=true
+    warn('選擇範圍和圖層，再按「用 Python 製圖」。')
+   }
+  }
+  el('byCourse').onclick=()=>{
+   if(dynamic){location.assign('blank.html?course='+encodeURIComponent('地Bb-Ⅴ-3'));return}
+   byCourse(true);selectCourse(course)
+  }
+  el('byPlace').onclick=()=>{
+   if(dynamic){location.assign('blank.html');return}
+   byCourse(false);if(source)render();else openMap(current?.id||'tw-town')
+  }
   el('atlasStage').onchange=el('atlasQuery').oninput=()=>selectCourse()
   el('atlasLesson').onchange=e=>selectCourse(e.target.value)
   for(const id of Object.values(flags))el(id).onchange=render
@@ -237,7 +268,7 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
   el('aAI').onclick=async()=>{
    const request=['請依下列圖資協助我製圖。我的需求是＿＿＿。',current.title,
     '目前圖面與標示 '+location.href,
-    '未加標示的底圖 '+current.svg,
+    current.params?'疊圖規則 https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt\n來源 '+current.links.join('\n'):'未加標示的底圖 '+current.svg,
     current.geojson?'WGS84 經度、緯度 '+current.geojson:'',
     current.credit,current.note,el('aMethod').textContent,
     '請先核對資料與範圍。需要重繪時請使用 Python，無法執行時請提供可用的製圖連結。無法查證時請明說。',
@@ -259,6 +290,40 @@ if(document.documentElement.classList.contains('atlas-view')) (async()=>{
    const name=current.title
    try{const [, ,bytes]=await raster(serialize(),'image/png');save(bytes,name+'.png','image/png')}
    catch{warn('無法產生 PNG，請改下載 SVG。')}
+  }
+  if(dynamic){
+   el('byCustom').click()
+   for(const k of args.keys()){
+    check([...MapComposer.fields,'style','pin',...Object.keys(flags)].includes(k)||k.startsWith('utm_')||['fbclid','gclid'].includes(k),'無法搭配的參數：'+k)
+    check(k==='pin'||args.getAll(k).length===1,'參數重複：'+k)
+   }
+   const parsed=await composer.parse(args)
+   if(parsed.stock){
+    const staticURL=new URL(location.href)
+    staticURL.searchParams.delete('request')
+    staticURL.searchParams.set('base',parsed.stock)
+    location.replace(staticURL)
+    return
+   }
+   composer.fill(parsed.q)
+   el('aName').textContent=parsed.q.name
+   warn('正在載入 Python 與空間分析工具…')
+   const form=el('composeForm')
+   const inputs=[...form.querySelectorAll('input,button,select')]
+   inputs.forEach(item=>item.disabled=true)
+   try{
+    const result=await MapComposer.run(parsed,warn)
+    await openMap(result,true)
+   }finally{inputs.forEach(item=>item.disabled=false)}
+   form.oninput=()=>{
+    if(!source)return
+    source=null;root.replaceChildren();ready(false)
+    el('aName').textContent='設定已修改'
+    el('aNote').textContent=el('aMethod').textContent=el('aSource').textContent=el('pinList').textContent=''
+    el('aGeo').hidden=true
+    warn('請按「用 Python 製圖」更新地圖與圖資。重新製圖會清除原有標示。')
+   }
+   return
   }
   course=args.get('course')
   if(course){

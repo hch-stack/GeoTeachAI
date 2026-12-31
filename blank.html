@@ -4,11 +4,11 @@
 <header><a href="./"><img src="logo.svg" alt="">GeoTeachAI <small>地理教學 AI</small></a><nav><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖工具</a><a href="handoff.html">交給我的 AI</a></nav></header>
 <style>
 body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool option[value=move]{display:none!important}
-</style><link rel="stylesheet" href="workshop/atlas.css">
+</style><link rel="stylesheet" href="workshop/atlas.css?v=2">
 <script>
 {
  const args=new URLSearchParams(location.search)
- if(args.has('base')||args.has('course')||![...args.keys()].some(k=>!k.startsWith('utm_')&&!['fbclid','gclid'].includes(k)))document.documentElement.classList.add('atlas-view')
+ if(['request','center','area','bbox','radius','interval'].some(k=>args.has(k))||args.has('base')||args.has('course')||![...args.keys()].some(k=>!k.startsWith('utm_')&&!['fbclid','gclid'].includes(k)))document.documentElement.classList.add('atlas-view')
 }
 </script>
 <main id="atlas">
@@ -17,7 +17,7 @@ body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool optio
 <aside>
 <section>
 <h2><i>1</i>找一張圖</h2>
-<div class="tabs"><button id="byPlace" aria-pressed="true">依地區</button><button id="byCourse" aria-pressed="false">依課綱</button></div>
+<div class="tabs"><button id="byPlace" aria-pressed="true">依地區</button><button id="byCourse" aria-pressed="false">依課綱</button><button id="byCustom" aria-pressed="false">自訂疊圖</button></div>
 <div id="byPlacePanel">
 <input type="search" id="atlasSearch" autocomplete="off" placeholder="搜尋地名，例如日本、南竿、玉山" aria-label="搜尋地名或圖名">
 <div id="hits" hidden></div>
@@ -35,6 +35,18 @@ body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool optio
 <p id="lessonText"></p><div id="lessonMaps"></div>
 <a href="curriculum.html?maps=1">查看課綱與資料來源 →</a>
 </div>
+<form id="composeForm" hidden>
+<select id="scopeKind" aria-label="自訂範圍"><option value="center">中心點與半徑</option><option value="area">國家或行政區</option><option value="bbox">經緯度方框</option></select>
+<label><span id="valueHint"></span><input id="scopeValue" type="search" required maxlength="80" autocomplete="off"></label>
+<datalist id="centerList"></datalist><datalist id="areaList"></datalist>
+<label id="radiusBox">半徑（公里）<input type="number" id="scopeRadius" min="1" max="500" step="any"></label>
+<fieldset><legend>選擇圖層</legend><div id="layerChecks"></div></fieldset>
+<label id="intervalBox">等高距（公尺）<input type="number" id="scopeInterval" min="10" max="2000"></label>
+<p>臺鐵、氣象站及縣市、鄉鎮界限臺灣。高程分區按需下載，首次製圖需連網。</p>
+<button type="submit" class="green">用 Python 製圖</button>
+<div id="formError" role="status"></div>
+<a href="outlines/compose.txt">查看支援範圍與 AI 範例 ↗</a>
+</form>
 </section>
 <section>
 <h2><i>2</i>調整圖面</h2>
@@ -108,4 +120,4 @@ body:not(.archive) .old,body:not(.archive) #modes,body:not(.archive) #tool optio
 <noscript>請開啟 JavaScript 使用瀏覽器製圖。</noscript>
 </main>
 <dialog id="modal"><form method="dialog"><button>關閉</button></form><h2 id="dialogTitle"></h2><div id="content"></div></dialog>
-<script defer src="workshop/align.js?v=9"></script><script src="workshop/ui.js?v=10" defer></script><script defer src="workshop/atlas.js"></script></html>
+<script defer src="workshop/align.js?v=9"></script><script src="workshop/ui.js?v=10" defer></script><script defer src="workshop/compose.js"></script><script defer src="workshop/atlas.js?v=2"></script></html>

@@ -2,7 +2,7 @@
 
 # GeoTeachAI · Geography for teachers and AI
 
-**Find the source, check the numbers and make a map you can explain.** Created by **HgeoH** for geography classrooms. The site is free and primarily in Traditional Chinese. Python runs in the browser without a paid AI account. The site and both data collections share a single repository with a 700 MB budget for tracked files.
+**Find the source, check the numbers and make a map you can explain.** Created by **HgeoH** for geography classrooms. The site is free and primarily in Traditional Chinese. Python runs in the browser without a paid AI account. The site and both data collections share a single repository with a 900 MB budget for tracked files.
 
 [Open the site](https://hch-stack.github.io/GeoTeachAI/) · [Browse data](https://hch-stack.github.io/GeoTeachAI/directory.html) · [Taiwan curriculum](https://hch-stack.github.io/GeoTeachAI/curriculum.html) · [Map studio](https://hch-stack.github.io/GeoTeachAI/stats.html) · [繁體中文](README.md)
 
