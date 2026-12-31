@@ -8,6 +8,7 @@ from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 from crosscheck import contrast,load
 from monitor_taiwan import check_taiwan
+from monitor_retry import retry_read, describe
 
 def read(name):
     return json.loads(Path('api/'+name+'.json').read_text(encoding='utf-8'))
@@ -81,9 +82,10 @@ def check_data():
         for j,u in enumerate(d['original']):
             versions[u].add(d['version'])
             lookup[u].extend((k,r[1],r[2],r[j+3]) for r in rows)
+    get_series=retry_read(load)
     def series(u):
         try:
-            m,data=load(u)
+            m,data=get_series(u)
             if m['pages']!=1 or m['sourceid']!='2' or not data or any('/indicator/'+r['indicator']['id']+'?' not in u for r in data):
                 raise ValueError()
             obs={(r['countryiso3code'],r['date']):r['value'] for r in data}
@@ -92,12 +94,12 @@ def check_data():
             state='版本更新' if versions[u]!={m['lastupdated']} else '版本一致'
             return [[state,ids,u,'','',','.join(sorted(versions[u])),m['lastupdated']],*diff]
         except Exception as e:
-            return [['資料讀取失敗','WDI',u,'','','',type(e).__name__]]
+            return [['資料讀取失敗',','.join(sorted({r[0] for r in lookup[u]})),u,'','','',describe(e)]]
     with ThreadPoolExecutor(3) as pool:
         out=[r for batch in pool.map(series,sorted(lookup)) for r in batch]
     old=read('comparison')
     try:
-        new=contrast()
+        new=retry_read(contrast)()
         for key in ('IBGE','WDI','version'):
             state=('版本更新' if key=='version' else '數值改變') if new[key]!=old[key] else '一致'
             out.append([state,'R3901',old['links'][int(key!='IBGE')],'BRA',key,old[key],new[key]])

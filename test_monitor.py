@@ -42,3 +42,27 @@ class Checks(unittest.TestCase):
         from quality import public
         for url in ['https://a:b@example.org','https://example.org/?token=abc','http://example.org']:
             with self.assertRaises(ValueError):public(url)
+
+class ReadRetries(unittest.TestCase):
+    @patch('monitor_retry.sleep')
+    def test_retry_only_transient(self, pause):
+        from urllib.error import URLError
+        from unittest.mock import Mock
+        read = Mock(side_effect=[URLError(TimeoutError()), 42])
+        self.assertEqual(m.retry_read(read)(), 42)
+        pause.assert_called_once_with(4)
+        self.assertEqual(m.describe(URLError(TimeoutError())), 'TimeoutError')
+        for exc in [ValueError(), HTTPError('https://example.org/',429,'',{},None),
+                    HTTPError('https://example.org/',403,'',{},None)]:
+            call = Mock(side_effect=exc)
+            with self.assertRaises(type(exc)):
+                m.retry_read(call)()
+            self.assertEqual(call.call_count, 1)
+
+    @patch('monitor_retry.sleep')
+    def test_stop_after_two_attempts(self, pause):
+        from unittest.mock import Mock
+        read = Mock(side_effect=TimeoutError())
+        with self.assertRaises(TimeoutError):
+            m.retry_read(read)()
+        self.assertEqual(read.call_count, 2)

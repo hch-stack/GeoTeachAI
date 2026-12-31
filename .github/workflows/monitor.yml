@@ -8,20 +8,22 @@ on:
     paths:
       - '.github/workflows/monitor.yml'
       - 'monitor.py'
+      - 'monitor_retry.py'
       - 'monitor_taiwan.py'
       - 'weather31.py'
       - 'crosscheck.py'
 permissions:
   contents: read
-concurrency:
-  group: source-audit
-  cancel-in-progress: false
 jobs:
   audit:
     strategy:
       fail-fast: false
       matrix:
-        scope: [data, links, taiwan]
+        # Keep the full external URL sweep weekly or on demand.
+        scope: ${{ fromJSON(github.event_name == 'push' && '["data","taiwan"]' || '["data","links","taiwan"]') }}
+    concurrency:
+      group: source-audit-${{ matrix.scope }}
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:

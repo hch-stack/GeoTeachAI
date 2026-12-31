@@ -1,4 +1,5 @@
 """每週下載三份臺灣公開原表，逐欄核對已收錄期間。只寫巡檢報告。"""
+from monitor_retry import retry_read, describe
 import csv
 import hashlib
 import io
@@ -27,6 +28,7 @@ class SourceError(ValueError):
     """可在報告直接列出的檢核訊息。"""
 
 
+@retry_read
 def download(url):
     origin = urlsplit(url)
     if origin.scheme != 'https' or origin.netloc not in ('opdadm.moi.gov.tw', 'agr.afa.gov.tw', 'data.taipei'):
@@ -202,7 +204,7 @@ def check_taiwan(out):
                   '站內數值', len(expected) - missing, '缺值', missing, '差異', len(changes))
         except Exception as exc:
             # 單一原站無法讀取時，其餘來源仍繼續檢查。
-            error = f'HTTP {exc.code}' if hasattr(exc, 'code') else type(exc).__name__
+            error = describe(exc)
             if isinstance(exc, SourceError):
                 error = str(exc)
             entry.update(status='資料讀取失敗', error=error)
