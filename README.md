@@ -1,70 +1,10 @@
 <img src="logo.svg" width="52" alt="GeoTeachAI">
 
-# GeoTeachAI｜地理教學 AI
+# GeoTeachAI｜地理資料、空間圖層與 Python 製圖
 
-我把備課時常用的地理資料，依教學主題和臺灣十二年國教課綱整理在一起。你可以查原始來源、下載試算表，或直接用瀏覽器畫地圖。全站免費，不必註冊，也不必訂閱 AI。
+GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源的靜態資料集。Python 在建置階段產生索引、資料表與製圖設定，GitHub Pages 透過 HTTPS 發布。GIS 軟體、資料處理程式及 AI Agent 可直接讀取 CSV、JSON、GeoJSON 和純文字，無須執行前端 JavaScript。
 
-**[開啟 GeoTeachAI](https://hch-stack.github.io/GeoTeachAI/)**　·　開發者 [HgeoH](https://github.com/hch-stack)　·　[English](README_EN.md)
-
-[下載地理圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.html) · [測站與鄉鎮 CSV](https://hch-stack.github.io/GeoTeachAI/gis/stations.csv) · [查統計排名](https://hch-stack.github.io/GeoTeachAI/rank/index.html)
-
-GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
-
-[查教學用語、課綱與查證範圍](https://hch-stack.github.io/GeoTeachAI/guide/topics.html) · [參加教師試用](docs/teacher-trial.md) · [授權與署名](NOTICE.md)（程式 MIT，自寫教學文字及詞彙 CC BY 4.0，署名 HgeoH。第三方內容依原條款，Logo 保留權利。）
-
-## 今天想做什麼？
-
-| 我想… | 從這裡開始 |
-| --- | --- |
-| 找一份資料 | [搜尋地名、主題或資料卡編號](https://hch-stack.github.io/GeoTeachAI/directory.html)，先看年份、單位和涵蓋範圍 |
-| 準備下一個單元 | [依課綱找資料](https://hch-stack.github.io/GeoTeachAI/curriculum.html)，選學段和主題，再展開學習內容 |
-| 直接畫圖 | [統計地圖](https://hch-stack.github.io/GeoTeachAI/studio.html)，選擇資料與圖層 |
-| 自己選底圖和圖層 | 打開[地理製圖工坊](https://hch-stack.github.io/GeoTeachAI/studio.html)，或[使用自己的 Excel、CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1#map) |
-| 請 AI 協助 | 到[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)整理問題，複製到自己的 AI 對話 |
-
-搜尋「少子化」可以找到出生登記與生育率資料。請先看卡片標示。**有數值**代表可下載，**已對照原表**只適用於列出的版本與欄位，**僅來源**須到原站查詢。測站張數含不同時期，同一測站可能有兩張卡。
-
-## 第一次用，試著比較臺灣各地的人口老化
-
-開啟下方範例，比較 2018 到 2025 年臺灣各鄉鎮高齡人口比例的變化，加上河川和臺鐵車站。
-
-[直接開啟這張地圖](https://hch-stack.github.io/GeoTeachAI/?探究=比較2018到2025年臺灣各鄉鎮高齡人口比例變化加上河川和臺鐵車站#map)
-
-先看圖例。這裡比較的是兩個年底戶籍人口中，65 歲以上人口占比相差多少**個百分點**。如果某地從 20% 升到 25%，就增加了 5 個百分點。想知道有哪些地方高齡人口最多，則要改看人數。河川和車站可以協助定位，光靠這張圖無法判斷人口老化的原因。
-
-瀏覽器會執行 Python，第一次載入需要一點時間。完成後可核對數值，下載彩色版或黑白印刷版。也可以[從現成圖表挑選](https://hch-stack.github.io/GeoTeachAI/charts.html#catalog)，或下載[空白底圖](https://hch-stack.github.io/GeoTeachAI/blank.html)。
-
-在「製圖」頁可切換統計地圖、空白底圖及自備資料。想自行挑選指標與疊加圖層，請選「統計地圖」。如需核對年份及原表，可開啟[官方指標入口](https://hch-stack.github.io/GeoTeachAI/official/start.html)。
-
-<details>
-<summary>更多範例與工具</summary>
-
-- **臺灣人口**　[操作影片](docs/media/taichung.mp4) · [臺中市原值](samples/C49.csv) · [黑白印刷版](C49-bw.svg) · [臺灣各縣市資料卡](https://hch-stack.github.io/GeoTeachAI/data/C08.html)
-- **區域比較**　[臺灣農業](https://hch-stack.github.io/GeoTeachAI/agriculture.html) · [世界指標跨年比較](https://hch-stack.github.io/GeoTeachAI/compare.html) · [各國資料](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)
-- **選擇畫法**　[統計地圖](https://hch-stack.github.io/GeoTeachAI/stats.html) · [自選範圍做空間分析](https://hch-stack.github.io/GeoTeachAI/spatial/explore.html) · [製圖工坊說明](docs/studio.md)
-
-</details>
-
-## 怎麼讓自己的 AI 使用資料？
-
-**已選好資料**　打開有試算表的資料卡，例如[臺中市各區高齡人口比例](https://hch-stack.github.io/GeoTeachAI/data/C49.html)，按「用這份資料提問與製圖」，確認問題與教學對象後複製給 AI。若卡片只列來源，請先到原站查詢。
-
-**想讓 AI 自己找**　把下面兩行一起貼給能讀取網頁的 AI，換成你的教學問題。
-
-> https://hch-stack.github.io/GeoTeachAI/
->
-> 我想和高中生比較 2023 年各國的上網率與人均 GDP（當期美元）。請列出資料來源、年份與單位，只比較兩項都有資料的地區。請用 Python 製圖，或提供本站能直接開啟的製圖連結。無法查證的部分請明說。
-
-各平台讀取網頁和執行 Python 的能力不同。AI 打不開網址時，改用資料卡複製數值，或直接在本站製圖。若年份、地區或指標不符，請勿以相近的資料代替。
-
-## 資料從哪裡來？
-
-- [原始來源](https://hch-stack.github.io/GeoTeachAI/external.html)收錄政府機關、國際組織和研究機構。原始圖資與資料表各有授權條件，引用時請保留出處。
-- [地理資料卡](https://hch-stack.github.io/GeoTeachAI/directory.html)整理教學用途、相關課綱和來源。[地圖服務](https://hch-stack.github.io/GeoTeachAI/atlas.html)另列行政區界線、衛星影像與歷史地圖。
-- [核心資料庫](https://hch-stack.github.io/GeoTeachAI/core.html)提供整理好的常用數值。[官方統計表](https://hch-stack.github.io/GeoTeachAI/official/index.html)可依指標與年份查找。下載同一機關的原表重算，可以核對轉檔與計算，仍需獨立來源才能進一步交叉查證。
-
-<details>
-<summary>AI-Ready 入口與開發文件</summary>
+[網站](https://hch-stack.github.io/GeoTeachAI/) · [全庫索引](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [GIS 圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.json) · [查證紀錄](https://hch-stack.github.io/GeoTeachAI/guide/quality.json) · [協作規範](CONTRIBUTING.md) · [授權](NOTICE.md) · [English](README_EN.md)
 
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
@@ -72,22 +12,191 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 | 11 | 7,717 | 6,571 | 280 | 200 | 8,312 |
 <!-- /counts -->
 
-對外分享請用[首頁](https://hch-stack.github.io/GeoTeachAI/)。靜態 HTML 保留連結與資料，瀏覽器另外整理教師看到的版面，不需要執行 JavaScript 才能取得索引。
+資料卡 ID 是站內資源識別碼。同一份原表可能依年份、區域或指標衍生多張卡。卡片數、獨立來源數與觀測筆數各有不同的統計口徑。
 
-| 用途 | 入口 |
+## 1. 資料來源與處理方式
+
+| 資料類別 | 原始提供者與來源 | 站內處理與限制 |
+| --- | --- | --- |
+| 臺灣人口與遷徙 | 內政部戶政司 [出生死亡月報](https://data.gov.tw/dataset/131138)、[遷徙月報](https://data.gov.tw/dataset/77144)、[村里單一年齡人口](https://data.gov.tw/dataset/77132) | [鄉鎮年表](library/data/annual/README.md)依登記年彙總。流量與年底人口存量分開處理。 |
+| 臺灣農業 | 農糧署[農情調查作物統計](https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp) | [原表查詢參數](api/crop-audit.json)保留作物、年度與地區。比較前核對種植面積、收穫面積、收量及單位。 |
+| 世界人口、經濟與環境 | 世界銀行 [World Development Indicators](https://databank.worldbank.org/source/world-development-indicators) | [世界指標與經濟體資料](library/data/README.md)依指標代碼、經濟體及年份整理。區域彙總另列，避免與成員重複加總。 |
+| 測站氣溫與地形 | NOAA NCEI [GHCNm v4](https://www.ncei.noaa.gov/pub/data/ghcn/v4/)、[ETOPO 2022](https://doi.org/10.25921/fd45-gt74) | [測站資料](library/spatial/README.md)記錄基準期及有效年份。[高程剖面](library/spatial/nature/README.md)為沿線格點取樣。 |
+| 行政區界線與參考圖層 | 內政部地政司[村里界](https://data.gov.tw/dataset/130549)、[Natural Earth](https://www.naturalearthdata.com/) 等 | [圖層清單](gis/index.json)提供來源、座標、欄位、限制與檔案摘要。臺灣鄉鎮界由村里界合併簡化，不適用於地籍測量。 |
+
+[外部來源目錄](https://hch-stack.github.io/GeoTeachAI/external.html)與[地圖服務目錄](https://hch-stack.github.io/GeoTeachAI/atlas.html)另列 API、WMTS、衛星影像及歷史地圖。僅提供服務網址的資源仍受原站存取條件與授權限制。
+
+## 2. 儲存與發布架構
+
+單一 Git 倉庫同時管理來源紀錄、資料快照、建置程式與發布檔。不同讀取格式共用同一個資料卡 ID。站內 `api/` 提供預先產生的檔案，篩選、空間連結與運算由用戶端執行。
+
+```text
+library/data/ + library/spatial/ → core_build.py → core/ ──┐
+sources/ + catalog.csv + samples/ ──────────────────────────┤
+concepts.json + 查證紀錄 + 圖層與製圖設定 ──────────────────┘
+                              ↓
+                           build.py
+                              ├─ answers/        全庫卡號、純文字與分頁
+                              ├─ api/ + tables/  統計表、欄位、來源與製圖設定
+                              ├─ guide/          主題關聯、課綱與查證索引
+                              ├─ gis/            標準座標圖層與中繼資料
+                              └─ official/       原表查證索引及製圖工具
+```
+
+### 索引範圍與欄位
+
+| 入口 | 讀取方式 |
 | --- | --- |
-| 依問題找資料 | [讀取指引](START.md) · [文字索引](answers/index.txt) · [分層閱讀頁](https://hch-stack.github.io/GeoTeachAI/read.html) |
-| 查資料卡與數值 | [資料卡 JSON](answers/cards.json) · [數值表](https://hch-stack.github.io/GeoTeachAI/tables/index.html) · [核心資料目錄](core/guide.json) |
-| 查證與製圖 | [指標索引](official/finder.json) · [官方資料處理](official/README.md) · [Python 工具](official/flow.md) · [統計地圖目錄](api/stat-maps.json) |
-| 製圖連結 | [中文需求](https://hch-stack.github.io/GeoTeachAI/studio/zh.html) · [依資料卡找圖](https://hch-stack.github.io/GeoTeachAI/studio/index.html) · [疊圖組合](https://hch-stack.github.io/GeoTeachAI/studio/mix.html) · [Python 下載](https://hch-stack.github.io/GeoTeachAI/official/flow.zip) |
-| 延伸使用 | [安裝地理資料 Skill](skills/README.md) · [免費 AI 取用指引](docs/free-access.md) · [技術文件](docs/access.md) · [品質說明](docs/core.md) |
+| [answers/cards.json](answers/cards.json) | **全庫**。以卡號取得 `url`、`rows`、`pages`、`group`。多頁資料須逐頁讀取。`rows: 0` 表示索引未提供資料列，不能當成觀測值零。 |
+| [api/cards.json](api/cards.json) | **原目錄**。`access` 為 `csv`、`source` 或 `live`，分別表示固定快照、來源指引或須連線查詢。 |
+| [core/index.json](core/index.json) | **核心資料庫**。按 `batches[].url` 讀取分組，或在 [core/search.json](core/search.json) 依 `format` 解析欄位，再讀 `core/{batch}.json`。卡片提供 CSV、JSON、摘要與可用圖表。 |
+| [guide/topics.json](guide/topics.json) | 教學詞彙、同義詞、相關主題及課綱代碼。`related` 只供探索，不能據此替換統計指標。 |
+| [guide/quality.json](guide/quality.json) | 以 `cards[id]` 查狀態，依 `legend` 解碼，再讀 `evidence[id]` 的查證日期、範圍或版本。 |
 
-本站使用 GitHub Pages，維持單一倉庫與 700 MB 容量預算。修改資料或版面後，請依[自動檢查流程](.github/workflows/quality.yml)重新產生並核對檔案，保留原有網址。
+### 查證狀態
 
-</details>
+| 代碼 | 證據範圍 |
+| --- | --- |
+| A | 兩個獨立來源已核對同一組數值。此為預留等級，實際覆蓋以索引為準。 |
+| B | 已對照原表，限紀錄所列的版本與欄位。 |
+| C | 已檢查檔案及列數，數值待核對。 |
+| D | 僅有來源，須回原站取得數值。 |
+| E | 須即時查詢，尚未核對。 |
 
-## 一起維護
+`period` 是觀測期間，`version` 是原表版本，`date` 是查證日。SHA-256 可確認檔案內容是否符合快照。從同一機關的 API 與下載檔重算只能驗證處理流程，不能視為獨立觀測。
 
-看到錯字、失效連結或值得收錄的資料，歡迎[填寫回報表單](https://forms.gle/mjpzQpvxg2ZSvfqYA)。請附上網址或資料卡編號、問題和可供核對的來源，勿附學生個資。
+## 3. 程式取用
 
-[共同維護流程](CONTRIBUTING.md) · [資料審查規範](AI-READY.md) · [GitHub Issues](https://github.com/hch-stack/GeoTeachAI/issues)
+發布根網址為 `https://hch-stack.github.io/GeoTeachAI/`。讀取本站靜態檔案無須 API 金鑰。需要重現分析時，記錄 Git commit、資料卡 ID、原表版本、觀測期間、檔案摘要與界線版本。Pages 網址會隨發布更新。
+
+### 依卡號讀取資料
+
+```sh
+base=https://hch-stack.github.io/GeoTeachAI
+curl -fsSL "$base/answers/C49.txt"
+curl -fsSL "$base/api/tables/C49.json" -o C49.json
+```
+
+[C49](api/tables/C49.json) 的 `fields` 定義 `rows` 各欄順序，`source`、`terms`、`limit` 記錄來源、授權及限制。該表從 C08 擷取臺中市 29 區，兩表不可重複加總。比例須以同區高齡人口除以年底戶籍總人口。C49 未附行政區代碼。若要以代碼連結圖層，須先核對同一年度的區名與代碼對照表。
+
+### 用 Python 將鄉鎮年表連結至行政區界線
+
+以下範例僅使用 Python 標準函式庫。從核心索引定位 `TWA2025`，驗證統計表與界線的 SHA-256，再檢查代碼唯一性、年度及雙向涵蓋範圍。
+
+```python
+import csv
+import hashlib
+import io
+import json
+from pathlib import Path
+from urllib.request import urlopen
+
+BASE = "https://hch-stack.github.io/GeoTeachAI/"
+
+def fetch(url, digest=None):
+    with urlopen(url, timeout=60) as response:
+        data = response.read()
+    if digest and hashlib.sha256(data).hexdigest() != digest:
+        raise ValueError(f"檔案摘要不符：{url}")
+    return data
+
+def unique(rows, key):
+    result = {}
+    for row in rows:
+        code = key(row)
+        if not isinstance(code, str) or not code or code in result:
+            raise ValueError(f"行政區代碼無效或重複：{code!r}")
+        result[code] = row
+    return result
+
+index = json.loads(fetch(BASE + "core/search.json"))
+batch = next(row[1] for row in index if row[0] == "TWA2025")
+cards = json.loads(fetch(BASE + f"core/{batch}.json"))
+card = next(c for c in cards if c["id"] == "TWA2025")
+raw = fetch(card["csv"], card["sha256"]["csv"])
+rows = csv.DictReader(io.StringIO(raw.decode("utf-8-sig")))
+stats = unique(rows, lambda r: r["code"])
+
+layer = json.loads(fetch(BASE + "gis/index.json"))["layers"]["town"]
+geo = json.loads(fetch(layer["url"], layer["sha256"]))
+areas = unique(geo["features"], lambda f: f["properties"]["code"])
+if stats.keys() != areas.keys() or len(stats) != card["count"]:
+    raise ValueError("統計表與界線涵蓋範圍不一致")
+
+for code, row in stats.items():
+    if row["period"] != "2025":
+        raise ValueError(f"年度不符：{code}")
+    areas[code]["properties"]["births_2025"] = int(row["births"])
+
+Path("births-2025.geojson").write_text(
+    json.dumps(geo, ensure_ascii=False), encoding="utf-8"
+)
+print(len(areas), sum(int(row["births"]) for row in stats.values()))
+```
+
+此版本預期輸出 `368 107812`，分別為配對行政區數與全年出生登記人數合計。輸出圖層可由 QGIS 直接載入。散布衍生圖層時須一併保留統計表及界線的來源與署名。
+
+**座標規則**　[GIS 入口](gis/start.txt)的 GeoJSON 採 OGC:CRS84，座標順序為 `[經度, 緯度]`，不翻轉 Y。行政區代碼以字串保留前導零。量距或計算面積須選用合適的投影或測地方法。舊版 SVG 繪圖檔另有 `[X, -Y]` 編碼，僅對[座標規格](geo/coordinates.json)列出的檔案套用還原規則。
+
+### AI Agent 與製圖
+
+1. 從[統一入口](https://hch-stack.github.io/GeoTeachAI/)或[精簡文字目錄](answers/index.txt)定位卡號。若讀取遭截斷，改用[分層目錄](https://hch-stack.github.io/GeoTeachAI/read.html)，核對預期筆數與頁數。
+2. 確認指標、年份、空間尺度、單位、分母及缺值。透過 [api/stat-maps.json](api/stat-maps.json) 的 `cards[id].links` 讀取該卡設定，依條件選取既有 `url`。沒有相符設定時回報缺口。
+3. 無法執行 Python 的用戶端可直接回傳[瀏覽器製圖連結](https://hch-stack.github.io/GeoTeachAI/stats.html?map=C49-2025-rate-shade-%E8%87%BA%E4%B8%AD%E5%B8%82)。瀏覽器透過 Pyodide 運算，首次載入依賴外部 CDN。提供連結不代表已完成運算或查證。
+
+本機批次處理可使用 [official/finder.json](official/finder.json) 所列的指標與年份。在倉庫根目錄執行下列兩種模式之一。
+
+```sh
+# 連線取得官方原表、核對並製圖
+python3 official/flow.zip '2023年全球總人口' --compare '2018年全球總人口'
+
+# 使用固定快照，僅核對封裝內容
+python3 official/offline.zip '2023年全球總人口' --compare '2018年全球總人口'
+```
+
+檢查輸出目錄的 `report.json`、`values.csv`、`map.svg` 與 `print.svg`。離線模式固定回報 `verified=false`。連線比對失敗時保留錯誤，不得以離線結果宣稱已查證。[工具規格](official/flow.md) · [AI 取用規範](AI-READY.md) · [Skill 安裝](skills/README.md)
+
+## 4. 資料維護與發布
+
+建置與測試需要 Git、Python 3.11 以上及 Node.js。以下指令由倉庫根目錄執行。請先更新來源檔，避免直接修改生成檔後於下次建置被覆寫。
+
+| 異動範圍 | 應修改的來源與重建步驟 |
+| --- | --- |
+| 原目錄卡片 | 依 [index.json](index.json) 的 `topics[].file` 更新 `sources/`，同步 [catalog.csv](catalog.csv) 的卡號、標題與首個來源網址。快照放在 `samples/`，保留每列來源及授權欄位。 |
+| 核心統計與空間資料 | 依 [library/data](library/data/README.md) 或 [library/spatial](library/spatial/README.md) 各子目錄的規格重建資料，再執行 `python3 core_build.py`。 |
+| 詞彙與地名 | 更新 [concepts.json](concepts.json) 或 [place-names.json](place-names.json)。同義詞與相關概念分開維護，測站以站號核對。 |
+| 原表比對 | 更新 [臺灣查證紀錄](guide/checks.json)或[世界銀行查證紀錄](guide/wdi-check.json)前，覆核原始回應、比對範圍與檔案摘要。重新建置不會自動核准新數值。 |
+
+修改後重建發布檔並執行檢查。若更動官方製圖工具、索引、底圖或封裝資料，須在 `build.py` 之後另執行 `python3 flow_pack.py` 同步離線包。
+
+```sh
+python3 build.py
+python3 -m unittest discover
+node workshop/test-links.cjs
+node workshop/test-check8.cjs
+python3 quality.py
+python3 verify.py
+git status --short
+```
+
+[資料送審工作流程](.github/workflows/quality.yml)會重新建置並檢查 Git 差異。提交 Pull Request 時須包含來源及對應生成檔，附原始網址、授權、異動原因、數值差異與複測結果，由另一位維護者覆核。保留既有卡號及公開網址。單一倉庫的追蹤檔案上限為 **700 MB**，以 `python3 audit_storage.py` 盤點已提交版本。
+
+### 原站巡檢
+
+[GitHub Actions](.github/workflows/monitor.yml) 排定每週一臺灣時間 06:17 執行，也可手動觸發。網路巡檢與離線建置分開執行。各項檢查只產生報告，不自動覆寫資料。
+
+```sh
+python3 monitor.py --scope data   --output-dir reports/data
+python3 monitor.py --scope taiwan --output-dir reports/taiwan
+python3 monitor.py --scope links  --output-dir reports/links
+```
+
+- `data` 核對世界銀行既有觀測值、版本與巴西人口案例。
+- `taiwan` 核對戶政人口密度、香蕉縣市統計與臺北市雨量的指定期間，另輸出 `taiwan.json`。
+- `links` 檢查來源及圖資服務的連線狀態。HTTP 成功不代表內容正確，連線失敗也不能據此判定數值改變。
+
+巡檢發現差異時，先檢視 `results.csv`，區分連線失敗、版本修訂、缺值與數值變動，再決定是否更新快照。[維護流程](CONTRIBUTING.md) · [GitHub Issues](https://github.com/hch-stack/GeoTeachAI/issues) · [資料回報](https://forms.gle/mjpzQpvxg2ZSvfqYA)
+
+## 5. 授權
+
+原創程式碼採 [MIT](LICENSE)。HgeoH 自寫的教學文字及詞彙整理採 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hant)。第三方資料、圖資、課綱與軟體各依原授權，Logo 保留權利。詳見[授權與署名](NOTICE.md)。
