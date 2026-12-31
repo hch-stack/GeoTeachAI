@@ -279,3 +279,15 @@ article :is(#card-source,#card-plots,#card-values){scroll-margin-top:20px}
 .listing li[hidden],.gt-filter ~ details[hidden],.gt-filter ~ h2[hidden]{display:none!important}
 .gt-fold>summary{min-height:44px}
 .gt-fold pre{white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* Keep the evidence scope next to the title, including narrow screens. */
+.data-check{display:block;font-size:.82rem;font-weight:400;color:#52675b;line-height:1.55;margin-top:3px}
+.topic-note:not(:empty){padding:14px 18px;margin:12px 0;border-left:3px solid #518269;background:#edf4ed;border-radius:0 12px 12px 0;font-size:15px}
+.topic-note a{display:inline-block;margin:4px 12px 4px 0}
+.topic-note details{background:transparent;padding:0;border:0;margin:8px 0 0}
+.topic-note summary{font-weight:600;color:#28523e}
+@media(max-width:600px){
+ .teacher .listing.search-results li{display:grid;grid-template-columns:1fr auto;gap:4px 8px;padding:14px 6px}
+ .teacher .listing.search-results li a{grid-area:2/1/3/3;overflow-wrap:anywhere}
+ .teacher .listing.search-results .tag{justify-self:end}
+}

@@ -10,6 +10,8 @@
 
 GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
 
+[查教學用語、課綱與查證範圍](https://hch-stack.github.io/GeoTeachAI/guide/topics.html) · [參加教師試用](docs/teacher-trial.md) · [授權與署名](NOTICE.md)（程式 MIT，自寫教學文字及詞彙 CC BY 4.0，署名 HgeoH。第三方內容依原條款，Logo 保留權利。）
+
 ## 今天想做什麼？
 
 | 我想… | 從這裡開始 |
@@ -19,6 +21,8 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 | 直接畫圖 | [統計地圖](https://hch-stack.github.io/GeoTeachAI/studio.html)，選擇資料與圖層 |
 | 自己選底圖和圖層 | 打開[地理製圖工坊](https://hch-stack.github.io/GeoTeachAI/studio.html)，或[使用自己的 Excel、CSV](https://hch-stack.github.io/GeoTeachAI/?custom=1#map) |
 | 請 AI 協助 | 到[交給我的 AI](https://hch-stack.github.io/GeoTeachAI/handoff.html)整理問題，複製到自己的 AI 對話 |
+
+搜尋「少子化」可以找到出生登記與生育率資料。請先看卡片標示。**有數值**代表可下載，**已對照原表**只適用於列出的版本與欄位，**僅來源**須到原站查詢。測站張數含不同時期，同一測站可能有兩張卡。
 
 ## 第一次用，試著比較臺灣各地的人口老化
 

@@ -7,6 +7,7 @@ from urllib.parse import urlsplit, quote
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 from crosscheck import contrast,load
+from monitor_taiwan import check_taiwan
 
 def read(name):
     return json.loads(Path('api/'+name+'.json').read_text(encoding='utf-8'))
@@ -107,19 +108,24 @@ def check_data():
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('--scope',choices=['links','data','all'],default='all')
+    parser.add_argument('--scope',choices=['links','data','taiwan','all'],default='all')
+    parser.add_argument('--output-dir',type=Path,default=Path('reports'))
     args=parser.parse_args()
+    out=args.output_dir
+    out.mkdir(parents=True,exist_ok=True)
     report=[]
-    if args.scope!='links':report.extend(check_data())
-    if args.scope!='data':report.extend(check_links(sources()))
+    if args.scope in ('taiwan','all'):report.extend(check_taiwan(out))
+    if args.scope in ('data','all'):report.extend(check_data())
+    if args.scope in ('links','all'):report.extend(check_links(sources()))
     counts=Counter(row[0] for row in report)
-    out=Path('reports');out.mkdir(exist_ok=True)
     with (out/'results.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['判定','編號','網址','地區','年或項目','原值','現值或狀態'])
         w.writerows(report)
     pending=[r for r in report if r[0] not in ('一致','版本一致','可連線')]
     summary='## GeoTeachAI 來源檢查\n\n'+'　'.join(f'{k} {n}' for k,n in counts.items())+'\n\n'
     summary+='版本更新不一定改動既有數值。連線失敗請回原站複核。明細見 results.csv。\n\n'
+    if args.scope in ('taiwan','all'):
+        summary+='臺灣原表的檢查時間、來源、SHA-256 和比對筆數見 taiwan.json。\n\n'
     summary+='\n'.join(f'- {r[0]} · {r[1][:60]} · {r[3]} {r[4]} · {r[5]} → {r[6]}' for r in pending[:25])
     print(summary)
     if os.getenv('GITHUB_STEP_SUMMARY'):

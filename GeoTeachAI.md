@@ -18,6 +18,8 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 
 [AI 製圖入口](https://hch-stack.github.io/GeoTeachAI/api/ready.json) · [永久資料規範](https://github.com/hch-stack/GeoTeachAI/blob/main/AI-READY.md) · [Python 程式](https://hch-stack.github.io/GeoTeachAI/geoteach.py)
 
+依[教學用語與課綱](https://hch-stack.github.io/GeoTeachAI/guide/topics.json)找相關資料，讀[查證範圍](https://hch-stack.github.io/GeoTeachAI/guide/quality.json)確認證據。相關詞不一定是同一指標，原表版本日期也不代表查證日期。
+
 先讀入口的 topics，再選相符的 packet。查核年期與單位，依 routes 的 number 用 Python 出圖。無法執行時原樣提供對應的 url。
 
 [2025 臺灣八種作物地圖](https://hch-stack.github.io/GeoTeachAI/crops.html) · [含界線資料包目錄](https://hch-stack.github.io/GeoTeachAI/api/crops.json) · [報表差異](https://hch-stack.github.io/GeoTeachAI/api/crop-audit.json)

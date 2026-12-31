@@ -295,7 +295,7 @@ def stat_render(cfg,rows,shapes,credit,overlay=None):
             shapes,values=focus_towns(cfg,shapes,values)
             title=cfg['focus']+' ｜ '+title.replace('臺灣 368 鄉鎮市區｜','').replace('臺灣鄉鎮市區','')
         if kind=='shade':
-            body,h,note=cartography(shapes,values,'quantile',unit=cfg['unit'])
+            body,h,note=cartography(shapes,values,'quantile',unit=cfg['unit'],insets=not cfg.get('layers'))
             table=[[name,fmt(v)+cfg['unit']] for name,v in values.items()]
         else:
             body,h,note,table=totals(shapes,values,kind,cfg['unit'])
@@ -329,11 +329,16 @@ def teacher_map(entry,rows,shapes,overlay):
         if cfg['mode']=='amount' and v<0:raise ValueError()
         values[key]=v
     if len(values)<2 or not unit or len(unit)>12:raise ValueError()
-    body,h,note=cartography(shapes,values,'quantile',cfg['mode']=='amount',world,unit)
+    body,h,note=cartography(shapes,values,'quantile',cfg['mode']=='amount',world,unit,insets=not cfg['layers'])
     if cfg['layers']:
         body,h,extra=compose_layers(body,h,dict(cfg,geo=cfg['scale'],kind='shade'),shapes,overlay)
         note+=extra
     title=rows[0][1]+'（'+unit+'）'
+    missing=len(keys-values.keys())
+    if missing:
+        message=f'缺資料 {missing} 區，不計為零。'
+        note+=message+'彩色版以灰色表示，黑白版以斜線表示。'
+        body+=text(971,670,message,15,'end',part='legend')
     if cfg['mode']=='amount':note+='圓面積表示總量，代表點不是實際位置。'
     body=text(24,37,title,20,part='title')+body+text(22,h-16,entry['credit']+' · GeoTeachAI',15)
-    return json.dumps([svg(body,h),note+' 灰色為未提供資料。',list(values.items())])
+    return json.dumps([svg(body,h),note,list(values.items())])

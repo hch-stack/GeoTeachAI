@@ -59,3 +59,5 @@ Check dates, units, denominators, boundary versions and licenses. Missing values
 Start with the [reader index](https://hch-stack.github.io/GeoTeachAI/read/index.json). For browser maps, open the card's `links` in the [map catalog](https://hch-stack.github.io/GeoTeachAI/api/stat-maps.json), check the year, area, unit and map type, and return the matching `url` unchanged.
 
 [Report a correction](https://forms.gle/mjpzQpvxg2ZSvfqYA) or [open an issue](https://github.com/hch-stack/GeoTeachAI/issues) with a card ID and source URL. Exclude personal information. See the [contribution guide](CONTRIBUTING.md), [data rules](AI-READY.md) and [technical guide](docs/access.md) in Chinese.
+
+[Licensing and attribution](NOTICE.md) · Original code under [MIT](LICENSE). Original teaching text and vocabulary compilation by HgeoH under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party licenses remain in force. Logo rights reserved.

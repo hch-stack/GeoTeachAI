@@ -216,6 +216,8 @@ import stat_catalog, digest
 stat_links=stat_catalog.publish(R,site,dump)
 import core_index, plain_tables
 core_index.publish()
+extra['teaching_topics']=site+'guide/topics.json'
+extra['verification_scope']=site+'guide/quality.json'
 extra['gis']=site+'gis/start.txt'
 extra['rank']=site+'rank/index.json'
 extra['coordinate_guide']=site+'geo/coordinates.json'
@@ -524,3 +526,6 @@ flow_pack.publish()
 import gis_catalog, rank_audit
 gis_catalog.publish()
 rank_audit.main()
+
+import teaching_guide
+teaching_guide.publish()

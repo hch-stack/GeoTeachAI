@@ -25,7 +25,7 @@ def offline():
     root=Path('official')
     with zipfile.ZipFile(root/'flow.zip') as live, zipfile.ZipFile(root/'offline.zip','w') as out:
         def add(name,data):
-            out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED)
+            out.writestr(zipfile.ZipInfo(name),data,compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
         for name in live.namelist():
             data=live.read(name)
             if name=='__main__.py':data=data.replace(b'main()',b'main(offline=True)')

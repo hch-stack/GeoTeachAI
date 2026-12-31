@@ -176,3 +176,44 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
 #studio #paired:not(:empty){display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:12px 0;font-size:15px}
 #studio #paired details{width:100%;order:1}
 #studio #pairDownloads a,#studio #paired>a{padding:6px 0;overflow-wrap:anywhere}
+
+/* Keep the full drawing above its notes and data table. */
+main#studio{padding-top:16px}
+#studio .trail{margin:0 0 8px}
+#studio:not([hidden])>h1#title{padding:0;background:none;margin-bottom:16px;font-size:clamp(21px,2vw,28px)}
+#studio>.gt-next{display:none}
+#studio .map-work{display:grid;grid-template-columns:minmax(300px,30%) minmax(0,1fr);gap:18px;align-items:start}
+#studio .map-work>.panel{padding:16px;margin:0}
+#mapSettings>summary{font-size:18px;line-height:1.6}
+#mapSettings[open]>summary{margin-bottom:14px}
+#mapSettings #ownLayers{margin:0 0 12px;padding:10px;border:1px solid #c9d9cd;border-radius:10px}
+#mapSettings #ownChecks{display:grid;grid-template-columns:1fr 1fr}
+#mapSettings #ownChecks label{align-items:center;gap:6px;margin:0!important;min-height:42px}
+#mapSettings #ownChecks input{margin:0;width:18px!important;height:18px;accent-color:#214638}
+#studio.official-map .own-input,#studio.official-map #level,#studio.official-map #detected,#studio #local:has(#audit:not([hidden])) label:has(#sampleScale){display:none}
+#studio #mapPreview{display:flex;flex-direction:column;overflow-wrap:anywhere;min-width:0;scroll-margin-top:10px}
+#mapPreview .plot{order:-2}
+#mapPreview #output{scroll-margin-top:12px}
+#mapPreview .plot:not(.enlarged) #output{min-width:0;width:100%;height:auto;display:block;max-height:max(360px,calc(100vh - 240px));object-fit:contain}
+#mapPreview .plot:has(#output:not([hidden]))+.actions{order:-1}
+#studio #notice{margin:10px 0;font-size:15px;line-height:1.65;color:#3b5f4b}
+#studio #notice.error{color:#883715}
+#studio #comparisonSummary{background:#edf5ef;border-radius:8px;padding:10px}
+#studio #comparisonSummary:empty{display:none}
+#studio #mapPreview .actions{gap:8px}
+#studio #mapPreview .actions :is(button,.btn){font-size:15px;padding:9px 12px;width:auto}
+#studio #mapPreview .gt-print{margin:0}
+#studio #mapPreview details{padding:9px 0}
+#studio #mapPreview details[open] summary{margin-bottom:10px}
+@media(max-width:800px){
+ #studio .map-work{grid-template-columns:minmax(0,1fr);gap:10px}
+ #studio .map-work>.panel{padding:10px}
+ #studio .map-work:has(#output:not([hidden])) #mapPreview{display:contents}
+ #studio #mapPreview .plot:has(#output:not([hidden])){order:-4}
+ #studio #mapPreview .chart-zoom{order:-3;justify-self:start;margin:0}
+ #studio #mapSettings{order:-2}
+ #studio #mapSettings>summary{font-size:16px}
+ #studio #mapPreview .actions{justify-content:flex-start}
+ #studio #mapPreview .gt-print{gap:6px}
+ #studio #mapPreview .actions :is(button,.btn){font-size:14px;padding:8px 10px}
+}

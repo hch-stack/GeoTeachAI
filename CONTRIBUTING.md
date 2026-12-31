@@ -62,3 +62,11 @@
 2. 瀏覽器製圖完成時呼叫 `attachPrint`。以 SVG 的 `data-part` 標記圖名 `title`、地名或類別 `place`、數值 `value`、圖例文字與圖例符號 `legend`。混合標示請拆為獨立元素。圖例級距屬於圖例。保留來源、授權和必要的判讀限制。
 3. 學生練習版須能分別切換四項標示、選擇彩色或黑白、下載 SVG 並列印。從匯出檔移除隱藏項目與滑鼠提示。檔名不得帶題目或答案。不能修改教師原圖。
 4. 新增製圖入口時同步更新 test_print_svg.py。用電腦、手機寬度測試，檢查預覽、下載與 A4 列印，逐項核對勾選結果、圖例與圖面。黑白轉換或標示辨識失敗時不得回傳完整原圖充當練習版。
+
+## 教學詞彙與查證紀錄
+
+- 教師可以直接[回報用語](https://forms.gle/mjpzQpvxg2ZSvfqYA)，寫下搜尋詞、期待查到的內容和目前結果。也可參加[教師試用](docs/teacher-trial.md)。
+- 維護者在 [concepts.json](concepts.json) 編輯詞彙。aliases 只放可互換的說法，related 放相關概念。註明不適用範圍、可採用的方法，必要時只附原站入口。測站中文名稱以站號核對，保留原名。請依 [授權說明](NOTICE.md) 提交有權授權的內容。
+- 每週一臺灣時間 06:17 的 taiwan 工作核對 114 年底人口密度表、114 年香蕉縣市資料及臺北市 2018–2025 年雨量。執行 `python monitor.py --scope taiwan` 或下載 review-taiwan 的 taiwan.json。失敗時分辨原站無法連線、欄位變更或值不同，禁止自動改寫原值。
+- 查證按檔案版本認定。原表比對須留存來源、比對範圍、日期、缺值及檔案摘要於 guide/checks.json。世界銀行版本綁定 guide/wdi-snapshots.json，禁止僅因重建就更新。原表有異動須另人複核，核對後才可更新。獨立查證另須證明觀測獨立、口徑一致。
+- 修改後執行 `python build.py` 及 `python -m unittest discover`。同一份資料生成教師及 AI 閱讀格式，不得為了縮小容量刪除既有分享網址。以 `python audit_storage.py` 檢查已提交版本，單一倉庫 700 MB 為上限，500 MB 為分階段最佳化目標。

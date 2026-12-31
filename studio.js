@@ -3,10 +3,23 @@ const $=id=>document.getElementById(id),args=new URLSearchParams(location.search
 for(const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'])args.delete(key)
 const own=args.has('探究')||args.has('官方')||args.size===1&&args.get('custom')==='1',id=args.get('id')
 let continents={},runtime,all,current,table,serial=0
+const compact=matchMedia('(max-width: 800px)')
+const official=args.has('官方')||args.has('探究')
+function fitSettings(){
+ $('mapSettings').open=!compact.matches||(own&&!official&&$('output').hidden)
+}
+compact.addEventListener('change',fitSettings)
+function runtimeFailure(e){
+ if(!e.runtime)return false
+ $('alternatives').hidden=false
+ status(e.message,true)
+ return true
+}
 const charts={coordinates:'經緯網與定位圖',map:'分層設色圖',symbol:'比例符號圖',climate:'氣候圖',radius:'範圍計數',points:'震央分布圖',bar:'長條圖',line:'折線圖',scatter:'散布圖',pyramid:'人口金字塔'}
 function status(s,error=false){$('notice').textContent=s;$('notice').classList.toggle('error',error)}
 function clear(){
  serial++
+ $('alternatives').hidden=true
  $('go').textContent='用 Python 製圖'
  if(!$('save').hidden)URL.revokeObjectURL($('save').href)
  $('save').hidden=$('output').hidden=true;$('values').replaceChildren();$('go').disabled=false
@@ -18,12 +31,12 @@ async function request(url,json=true){
 }
 async function init(){
  const src='https://cdn.jsdelivr.net/pyodide/v0.27.7/full/'
- const code=await request('chart.py?v=14',false)+(own?'\n'+await request('stat_plot.py?v=13',false):'')
+ const code=await request('chart.py?v=16',false)+(own?'\n'+await request('stat_plot.py?v=16',false):'')
  if(!window.loadPyodide)await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src+'pyodide.js';s.onload=resolve;s.onerror=reject;document.head.append(s)})
  const py=await window.loadPyodide({indexURL:src});py.runPython(code);return py
 }
 async function python(){
- try{return await(runtime??=init())}catch(e){runtime=null;console.error(e);throw Error('無法啟動 Python，請確認網路允許 jsDelivr 後再試。')}
+ try{return await(runtime??=init())}catch(e){runtime=null;console.error(e);throw Object.assign(Error('無法載入瀏覽器製圖工具 Pyodide。請確認網路允許 cdn.jsdelivr.net，再重新整理。'),{runtime:true})}
 }
 function showRows(rows){
  if(!rows)return
@@ -87,7 +100,8 @@ async function run(){
    if(plan.byRegion)origin+='每洲使用輸入比例，不平均各國數值。'
    if(plan.scale==='world')origin+='洲別依 Natural Earth，跨洲國家整體歸類，未分洲島嶼僅配對全球各國圖。'
    rows[0][1]=plan.label+' ｜ '+rows[0][1].replace(/[（(][%％][）)]$/,'')
-   if(rows[0][1].length>30)throw Error('請縮短欄名。')
+   r.title=rows[0][1]+'（'+unit+'）'
+   if(rows[0][1].length>($('audit').hidden?30:44))throw Error('請縮短欄名。')
   }
  }else{
   status('正在核對圖表與資料範圍…')
@@ -116,12 +130,15 @@ async function run(){
  const [svg,note,items]=JSON.parse(py.runPython(mine?'teacher_map(*json.loads(payload))':'render(*json.loads(payload))'))
  if(token!==serial)return
  $('output').src=$('save').href=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
- $('output').alt=r.title;$('save').download=mine && !$('audit').hidden && args.has('官方') ?
-   ['官方','比較'].map(key=>new URLSearchParams(location.search).get(key)).filter(Boolean).join('-對照-').replace(/[^a-zA-Z0-9一-鿿-]+/g,'-').slice(0,72)+'.svg' : r.params.id+'-'+r.params.chart+'.svg'
+ $('output').alt=r.title
+ $('save').download=mine&&!$('audit').hidden ? r.title.replace(/[^a-zA-Z0-9一-鿿%‰]+/g,'-').replace(/-$/,'')+'.svg' : r.params.id+'-'+r.params.chart+'.svg'
  window.attachPrint?.($('save'),py,svg)
  $('output').hidden=$('save').hidden=false;status(origin+note);showRows(items)
+ if(compact.matches)$('mapSettings').open=false
+ if($('output').getBoundingClientRect().top<0)$('output').scrollIntoView({block:'start'})
  }catch(e){
  if(token!==serial)return
+ if(runtimeFailure(e))return
  console.warn(e);status(e.name==='Error'?e.message:own&&$('type').value==='map'?'請確認地區與範圍相符、沒有重複或空值。百分比請填 0 至 100，總量不得為負。若只在疊圖時失敗，請檢查選錄地物是否涵蓋此區。':own?'請確認值為有限數字、沒有空白，折線圖第一欄須遞增，長條圖不接受負值或重複名稱。':'無法完成製圖。請查看資料來源及版本，未核實不會出圖。',true)
  }finally{if(token===serial){$('go').disabled=false;$('go').textContent=$('output').hidden?'用 Python 製圖':'重新製圖'}}
 }
@@ -290,7 +307,7 @@ function clearPair(){
  $('pairDownloads')?.remove()
 }
 function resetAudit(){
- $('audit').hidden=true
+ $('audit').hidden=$('provenance').hidden=true
  clearPair()
  $('compare').replaceChildren()
  for(const k of ['author','type','measure','unit'])$(k).disabled=false
@@ -370,14 +387,14 @@ async function standard(data,py,token,preset=null){
   menu.value=choice
  }
  $('compareLabel').hidden=menu.options.length===1
- $('audit').hidden=false
+ $('audit').hidden=$('provenance').hidden=false
  $('evidence').textContent=note+' '+data.agency+' '+data.year+' 年 · '+data.url
  $('type').value='map';$('scale').value='auto'
  for(const k of ['author','type','measure','unit'])$(k).disabled=true
- menu.onchange=async()=>{
+ async function prepare(){
   clear();const v=serial
   clearPair()
-  table=null;$('fields').replaceChildren();$('formula').textContent=''
+  table=null;$('fields').replaceChildren();$('formula').textContent=$('comparisonSummary').textContent=''
   let {title,mode,unit}=data,values=[...data.values],credit=data.agency+' '+data.year+(key?'':'（待查證）')
   try{
    const other=choices.get(menu.value)
@@ -387,12 +404,12 @@ async function standard(data,py,token,preset=null){
     if(v!==serial)return
     values=result.values
     if(result.delta){
-     title+='差額';credit+=' − '+b.year
+     title+='差額（'+data.year+' 年減 '+b.year+' 年）';credit+=' − '+b.year
      if(mode==='percent')unit='百分點'
      mode='intensity'
     }
     $('formula').textContent=(result.delta?data.year+' 年減 '+b.year+' 年，單位為'+unit:'地圖只畫第一項。兩項只並列，無法據此推論因果')+'。共同地區 '+values.length+' 筆。'+(result.excluded.length?'排除未配對地區 '+result.excluded.join('、')+'。':'')+b.agency+' '+b.year+' 年 · '+b.url+' '+refs[other].limit
-    $('notice').after($('paired'))
+    $('comparisonSummary').textContent=(result.delta?data.year+' 年減 '+b.year+' 年（'+unit+'）':'地圖顯示第一項，兩項數值可下載比對')+'。共同地區 '+values.length+' 筆，未配對 '+result.excluded.length+' 筆。'
     pairTable(data,b,result,names)
     if(!result.delta&&preset&&data.mode!=='amount'&&b.mode!=='amount'){
      await loadQuestion(py)
@@ -427,6 +444,9 @@ async function standard(data,py,token,preset=null){
     link.hash='map'
     if(other)link.searchParams.set('比較',officialName(refs[other]))
     history.replaceState(null,'',link)
+    if(!other||refs[other].year===data.year)title=data.year+' 年 '+title
+    $('title').textContent=title+'（'+unit+'）'
+    document.title=$('title').textContent+'｜GeoTeachAI'
    }
    $('measure').value=mode;$('unit').value=unit;$('unitLabel').hidden=mode==='percent';$('author').value=credit
    table=[['地區',title],...values];fields()
@@ -434,7 +454,8 @@ async function standard(data,py,token,preset=null){
    return true
   }catch(e){if(v===serial)status(e.message,true)}
  }
- return menu.onchange()
+ menu.onchange=async()=>{if(await prepare()&&preset)await run()}
+ return prepare()
 }
 const officialName=r=>r.year+'年'+({world:'全球',county:'臺灣縣市',town:'臺灣鄉鎮市區'}[r.scope])+r.title
 let questionModule
@@ -465,10 +486,9 @@ async function officialMap(){
    if(requested.some(k=>!checks.some(c=>c.value===k)))throw Error('製圖 CSV｜圖層無法套用。')
    for(const c of checks)c.checked=requested.includes(c.value)
    await run()
-   if(!$('output').hidden&&scrollY<50)$('go').scrollIntoView({block:'start'})
   }
  }catch(e){
-  if(token===serial)status(e.message?.startsWith('製圖 CSV')?e.message:'無法核對官方製圖條件，請從官方資料清單重新選擇。',true)
+  if(token===serial&&!runtimeFailure(e))status(e.message?.startsWith('製圖 CSV')?e.message:'無法核對官方製圖條件，請從官方資料清單重新選擇。',true)
  }
 }
 async function read(file,demo=false){
@@ -499,20 +519,28 @@ async function read(file,demo=false){
  table=rows
  if(!demo)$('type').value=($('type').value==='map'||(h.some(x=>/比例|占比|%|％/.test(x))&&h.some(x=>/ISO|縣市|鄉鎮|行政區|大洲/i.test(x))))?'map':h.some(x=>/男/.test(x))&&h.some(x=>/女/.test(x))?'pyramid':/年|year/i.test(h[0])?'line':'bar'
  fields()
- }catch(e){if(token===serial)status(e.message?.startsWith('製圖 CSV')?e.message:'無法讀取。請用 UTF-8 CSV 或無公式的 .xlsx，至少兩筆、欄名不重複，勿合併儲存格。',true)}
+ }catch(e){if(token===serial&&!runtimeFailure(e))status(e.message?.startsWith('製圖 CSV')?e.message:'無法讀取。請用 UTF-8 CSV 或無公式的 .xlsx，至少兩筆、欄名不重複，勿合併儲存格。',true)}
 }
 async function start(){
  if(!args.size)return
  $('studio').hidden=false;$('home').hidden=true
+ fitSettings()
+ if(official){
+  $('studio').classList.add('official-map')
+  $('sampleScale').replaceChildren()
+  $('studio').querySelector('.trail').href='official/'
+  $('studio').querySelector('.trail').textContent='← 選擇官方統計與年份'
+ }
  if(own){
  $('title').textContent='用自己的資料畫圖';
  $('share').hidden=$('details').hidden=true;$('local').hidden=false
- $('process').textContent='Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
+ $('csv').hidden=true
+ $('process').textContent=official?'官方資料來自本站保存的 CSV 節錄，製圖前會核對檔案版本。':'Excel 與 CSV 在瀏覽器內讀取。日期請改為數字年份或月份，Excel 格式化欄位會讀取原值。'
  for(const type of Object.keys(examples))$('type').add(new Option(type==='map'?'統計地圖（分層設色或比例符號）':charts[type],type))
  const initial=own&&(args.has('探究')||args.has('官方')||location.hash==='#map')?'map':'line'
- $('type').value=initial;$('rows').value=examples[initial]
+ $('type').value=initial;$('rows').value=official?'':examples[initial]
  const locations=request('geo/continents.json').then(data=>{continents=data;previewScale()}).catch(()=>{continents=null;previewScale()})
- $('sampleScale').onchange=()=>{
+ if(!official)$('sampleScale').onchange=()=>{
   const key=$('sampleScale').value
   $('sampleScale').value=''
   if(!key)return
@@ -556,7 +584,7 @@ async function start(){
    args.delete('探究');args.set('官方',result.labels[0])
    if(result.labels[1])args.set('比較',result.labels[1])
    if(result.layers.length)args.set('圖層',result.layers.join(','))
-  }catch(e){return status('未能讀取問題或目錄，請重新載入，或從官方資料清單選擇。',true)}
+  }catch(e){if(runtimeFailure(e))return;return status('未能讀取問題或目錄，請重新載入，或從官方資料清單選擇。',true)}
  }
  if(args.has('官方')){await locations;return officialMap()}
  $('paste').open=true

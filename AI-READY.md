@@ -27,6 +27,8 @@ GeoTeachAI 負責提供可信任的地理資料、正確的地理分析方法及
 
 ## 教師和 AI 使用
 
+依[教學用語與課綱](https://hch-stack.github.io/GeoTeachAI/guide/topics.json)找相關資料，讀[查證範圍](https://hch-stack.github.io/GeoTeachAI/guide/quality.json)確認證據。相關詞不一定是同一指標，原表版本日期也不代表查證日期。
+
 教師先貼 https://hch-stack.github.io/GeoTeachAI/read.html 和問題。原製圖文字備援為 https://hch-stack.github.io/GeoTeachAI/ready.txt 。程式用 https://hch-stack.github.io/GeoTeachAI/api/ready.json 。也可以在資料卡複製單份網址，或下載 JSON。先找到 topics 的主題頁，再開啟 items 的 packet。看 routes 中的 title、params 和 number。題意不明時先確認必要條件。
 
 例如要畫臺中市 2025 年底各區高齡人口比例，下載並審閱 [geoteach.py](geoteach.py)，用 Python 3.9 以上執行下列指令。第一行列出選項，第二行產生 C49-1.svg。無須安裝套件或申請金鑰。

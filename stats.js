@@ -1,6 +1,20 @@
 import {namesFor,chineseRequest,blankRequest} from './map-request.js?v=14'
 let localAreas,zh,lookupZH,bySlug
 const el=id=>document.getElementById(id)
+const compact=matchMedia('(max-width: 800px)')
+const settings=document.createElement('details')
+const settingsTitle=document.createElement('summary')
+settingsTitle.textContent='製圖設定'
+settings.id='mapOptions'
+settings.open=!compact.matches
+const filters=el('kind').closest('.filters')
+filters.before(settings)
+settings.append(settingsTitle,filters,el('focusLabel'),el('extras'),el('legend'))
+const previewPane=document.createElement('div')
+previewPane.className='map-preview'
+el('status').before(previewPane)
+previewPane.append(el('done'),el('status'))
+compact.addEventListener('change',()=>{settings.open=!compact.matches||el('done').hidden})
 const hints={
  terrain:'顏色呈現高程分級，零公尺不能當作精確海岸。',cover:'類別格數僅限樣區。',
  point:'僅供樣點或設施定位，不代表周邊地區。',
@@ -24,7 +38,7 @@ async function python(){
  const script=document.createElement('script')
  script.src=base+'pyodide.js'
  if(!window.loadPyodide)await new Promise((ok,no)=>{script.onload=ok;script.onerror=no;document.head.append(script)})
- const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py?v=14',true),load('stat_plot.py?v=13',true)])
+ const [py,code,extra]=await Promise.all([window.loadPyodide({indexURL:base}),load('chart.py?v=16',true),load('stat_plot.py?v=16',true)])
  py.runPython(code+'\n'+extra)
  return py
 }
@@ -109,7 +123,7 @@ async function draw(){
  el('status').textContent='瀏覽器正在用 Python 製圖，首次載入需要一些時間…'
  try{
   const [py,data,geo,groups,overlay]=await Promise.all([
-   runtime??=python().catch(e=>{runtime=null;throw e}),
+   runtime??=python().catch(e=>{runtime=null;throw Object.assign(Error('Pyodide'),{runtime:true,cause:e})}),
    load(r.engine?r.dataPath:r.box?'spatial/relief.json':'api/'+r.id+'.json'),
    r.geo?load('geo/'+r.geo+'.json'):[],!r.engine&&r.region?load('geo/continents.json'):null,
    r.layers.length?load('overlay-'+(r.geo==='world'?'world':'tw')+'.json?v=13'):null])
@@ -139,9 +153,21 @@ scope["render"](*json.loads(payload))`:'stat_render(*json.loads(payload))'))
   el('note').textContent=note
   el('status').textContent='已完成 · '+table.length+(r.engine==='surface'?' 個圖例類別':r.box?' 個等值線高度':' 筆資料')+'。'+note
   el('done').hidden=false
+  if(compact.matches)settings.open=false
+  if(el('preview').getBoundingClientRect().top<0)el('preview').scrollIntoView({block:'start'})
  }catch(e){
   console.warn(e)
-  if(ticket===version)el('status').textContent=r.focus?'這個區域可能沒有對應數值或資料未載入，已停止製圖。請核對資料表或改選完整範圍。':'資料或 Python 無法載入或配對，已停止製圖。請查來源或重新連線。'
+  if(ticket!==version)return
+  if(e.runtime){
+   el('status').textContent='無法載入瀏覽器製圖工具 Pyodide。請確認網路允許 cdn.jsdelivr.net 再試。也可以先'
+   for(const [href,label] of [[r.source,'查閱資料來源'],['official/','下載官方 CSV'],['C49.svg','查看臺中市範例圖']]){
+    const link=document.createElement('a')
+    link.href=href;link.textContent=label
+    el('status').append(' ',link)
+   }
+   return
+  }
+  el('status').textContent=r.focus?'這個區域可能沒有對應數值或資料未載入，已停止製圖。請核對資料表或改選完整範圍。':'資料或 Python 無法載入或配對，已停止製圖。請查來源或重新連線。'
  }finally{if(ticket===version)el('draw').disabled=false}
 }
 el('draw').onclick=draw
@@ -285,6 +311,7 @@ try{
  el('kind').value=r.kind
  configure(r,valid||(!args.size&&!location.hash),valid?layers:[],valid?focus:'')
  if(!valid&&(args.size||location.hash)){
+  settings.open=true
   const q=!location.hash&&args.size===1&&(args.get('q')||args.get('製圖'))?.trim()
   if(q&&q.length<=160){
    lookup.value=q

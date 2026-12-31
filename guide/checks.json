@@ -1,0 +1,67 @@
+[
+  {
+    "id": "T36114",
+    "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download",
+    "checked_at": "2026-12-31T01:11:38+00:00",
+    "sha256": "8706fcc4c70a6315d26b3e18aa4ac04fe1691ff844d53265881e494761ea6bd0",
+    "expected_numbers": 1104,
+    "expected_nulls": 0,
+    "differences": 0,
+    "status": "一致",
+    "file": "samples/T36114.csv",
+    "local_sha256": "e399eb875b6716ebfaaec9f3dbdf8764f2663078899cb0dc8aa9ad7f7e4b149b",
+    "scope": "368 區年末人口、面積、密度，排除東沙、南沙無人口值。"
+  },
+  {
+    "id": "FARM601C",
+    "url": "https://agr.afa.gov.tw/afa/pgcropcity.jsp?accountingyear=114&item=03&crop=601&isPrint=&city=00",
+    "checked_at": "2026-12-31T01:11:39+00:00",
+    "sha256": "69c7e28ec3be8816f158a39cd298c35eca593c9f5760c6dd988b02974805460d",
+    "expected_numbers": 42,
+    "expected_nulls": 0,
+    "differences": 0,
+    "status": "一致",
+    "file": "samples/FARM601C.csv",
+    "local_sha256": "b7b1c0adc097594bd26ab2273aa1ce549c08f45f0841261e6f33ca3f08f43161",
+    "scope": "2025 年香蕉 21 縣市種植面積與收量，原表合計和逐列加總差 1 公斤，不據此推算合計。"
+  },
+  {
+    "id": "160487",
+    "url": "https://data.taipei/api/dataset/2de42464-c956-4442-8771-12e8a0ec7742/resource/2950f91d-e01c-43e2-a349-56ff4e0a2323/download",
+    "checked_at": "2026-12-31T01:11:41+00:00",
+    "sha256": "bb126776d6f9f128b7c0b9b1eea09664ef402207056a39991161362958b6319f",
+    "expected_numbers": 96950,
+    "expected_nulls": 1,
+    "differences": 0,
+    "status": "一致",
+    "file": "spatial/weather31-taipei.json",
+    "local_sha256": "264bd1e5c0b021ed6690c824c71bf83d595830941a03e90a2d39857a9fb042d4",
+    "scope": "臺北市水利處雨量日值，2018–2025 年。僅限此觀測檔。"
+  },
+  {
+    "id": "C08",
+    "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download",
+    "checked_at": "2026-12-31",
+    "sha256": "5b905b135eb8f6179f62c7cc76d7f6d28c4c960caec3e3074c245a2945d70249",
+    "expected_numbers": 736,
+    "expected_nulls": 0,
+    "differences": 0,
+    "status": "一致",
+    "file": "samples/C08.csv",
+    "local_sha256": "08e11b92523a44e1b3ccedc19fd98f79490fb1e3f84802c54dbd382553c95a9f",
+    "scope": "2025 年 12 月村里單一年齡加總，368 區總人口與 65 歲以上人口。"
+  },
+  {
+    "id": "C49",
+    "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download",
+    "checked_at": "2026-12-31",
+    "sha256": "5b905b135eb8f6179f62c7cc76d7f6d28c4c960caec3e3074c245a2945d70249",
+    "expected_numbers": 58,
+    "expected_nulls": 0,
+    "differences": 0,
+    "status": "一致",
+    "file": "samples/C49.csv",
+    "local_sha256": "f20df0d3026aec122fed88bb330d598ca41e54435aba6590066225aa716e39a3",
+    "scope": "內政部同一村里表加總後，核對 C08 臺中市 29 區子集。"
+  }
+]

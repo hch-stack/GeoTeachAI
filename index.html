@@ -1,7 +1,7 @@
 <!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="author" content="HgeoH"><meta name="viewport" content="width=device-width, initial-scale=1"><title>GeoTeachAI 全球地理資料庫｜地理教學 AI</title><meta name="description" content="查找地理資料、核對原始來源，免費使用瀏覽器 Python 畫圖。"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="canonical" href="https://hch-stack.github.io/GeoTeachAI/"><link rel="stylesheet" href="style.css"><link rel="alternate" type="text/html" title="AI 查證與製圖" href="https://hch-stack.github.io/GeoTeachAI/official/start.html"><link rel="alternate" type="application/json" title="AI 官方統計製圖" href="https://hch-stack.github.io/GeoTeachAI/official/finder.json"><link rel="stylesheet" href="home.css">
 <header class="top" role="navigation"><div class="wrap">
 <a class="mark" href="./"><img src="logo.svg" alt="">GeoTeachAI<span>地理教學 AI</span></a>
-<div class="links"><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a><a href="https://hch-stack.github.io/GeoTeachAI/maps/">數值、來源與製圖網址</a><a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">測站、界線與河川 WGS84</a><a href="https://hch-stack.github.io/GeoTeachAI/rank/index.html">查排名與缺值</a><a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.html">舊圖座標</a></div>
+<div class="links"><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a><a href="https://hch-stack.github.io/GeoTeachAI/maps/">數值、來源與製圖網址</a><a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">測站、界線與河川 WGS84</a><a href="https://hch-stack.github.io/GeoTeachAI/rank/index.html">查排名與缺值</a><a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.html">舊圖座標</a><a href="https://hch-stack.github.io/GeoTeachAI/guide/topics.html">教學用語與查證</a></div>
 <details class="menu"><summary aria-label="更多選單"><span>更多</span><svg aria-hidden="true" class="i"><use href="#hub0"/></svg></summary>
 <div>
 <a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a>
@@ -9738,23 +9738,30 @@ W3709 未滿五歲兒童發育遲緩率%</pre></details></details>
 </div></main>
 <main id="studio" hidden>
 <a class="trail" href="charts.html">← 可製圖資料</a><h1 id="title">準備製圖</h1>
-<div class="panel"><div id="options" class="choice"></div>
-<div id="local" hidden><label>選擇 Excel（.xlsx）或 CSV 檔<input id="file" type="file" accept=".xlsx,.csv"></label><p class="muted">使用第一張工作表，第一列為欄名。最多 500 列、30 欄，檔案上限 2 MB。請將公式先貼成值。檔案只在本機處理，請勿放個資。</p>
-<p><a href="official/">依年份選官方資料、比較或下載 CSV</a></p>
-<div id="audit" hidden style="overflow-wrap:anywhere"><p id="evidence"></p><label id="compareLabel">數值處理<select id="compare"></select></label><p id="formula"></p><div id="paired"></div></div>
-<details id="paste"><summary>或貼上資料，試用範例</summary><textarea id="rows" aria-label="自備 CSV"></textarea><button id="read">辨識欄位</button></details>
-<label>圖表類型<select id="type"></select></label><label id="level" hidden>地圖範圍<select id="scale"><option value="auto">自動辨識範圍</option><option value="world">全球（各國 ISO 三碼）</option><option value="continent">大洲（同洲各國或各洲統計）</option><option value="county">臺灣縣市（完整名稱）</option><option value="town">臺灣鄉鎮市區（含縣市）</option></select></label><div id="mapHelp" hidden><label>數值類型<select id="measure"><option value="percent">百分比 · 分層設色圖</option><option value="intensity">密度、平均值 · 分層設色圖</option><option value="amount">總量 · 比例符號圖</option></select></label>
-<label id="unitLabel" hidden>單位<input id="unit" maxlength="12" placeholder="例如 人、公噸"></label>
+<div class="map-work">
+<details class="panel" id="mapSettings" open><summary>製圖設定</summary>
+<div id="options" class="choice"></div>
+<div id="local" hidden><div class="own-input"><label>選擇 Excel（.xlsx）或 CSV 檔<input id="file" type="file" accept=".xlsx,.csv"></label><p class="muted">使用第一張工作表，第一列為欄名。最多 500 列、30 欄，檔案上限 2 MB。請將公式先貼成值。檔案只在本機處理，請勿放個資。</p>
+<p><a href="official/">依年份選官方資料、比較或下載 CSV</a></p></div>
+<div id="audit" hidden style="overflow-wrap:anywhere"><label id="compareLabel">數值處理<select id="compare"></select></label><p id="comparisonSummary"></p></div>
+<details class="own-input" id="paste"><summary>或貼上資料，試用範例</summary><textarea id="rows" aria-label="自備 CSV"></textarea><button id="read">辨識欄位</button></details>
+<label class="own-input">圖表類型<select id="type"></select></label><label id="level" hidden>地圖範圍<select id="scale"><option value="auto">自動辨識範圍</option><option value="world">全球（各國 ISO 三碼）</option><option value="continent">大洲（同洲各國或各洲統計）</option><option value="county">臺灣縣市（完整名稱）</option><option value="town">臺灣鄉鎮市區（含縣市）</option></select></label><div id="mapHelp" hidden><label class="own-input">數值類型<select id="measure"><option value="percent">百分比 · 分層設色圖</option><option value="intensity">密度、平均值 · 分層設色圖</option><option value="amount">總量 · 比例符號圖</option></select></label>
+<label class="own-input" id="unitLabel" hidden>單位<input id="unit" maxlength="12" placeholder="例如 人、公噸"></label>
 <fieldset id="ownLayers" hidden style="min-width:0"><legend>加上參考圖層</legend><div id="ownChecks"></div><small>只列出可用的選錄地物。車站沒有觀測日期，僅供定位。檔案留在瀏覽器中。</small></fieldset>
-<p id="detected" aria-live="polite"></p><label>試用統計地圖範例<select id="sampleScale"><option value="">選擇範例（虛構百分比）</option><option value="world">全球各國</option><option value="asia">亞洲各國</option><option value="continent">各洲比較</option><option value="county">臺灣縣市</option><option value="town">臺灣鄉鎮市區</option></select></label></div><div id="fields" class="choice"></div>
-<label>資料來源與期間<input id="author" maxlength="42"></label><small id="explain"></small></div>
+<p id="detected" aria-live="polite"></p><label class="own-input">試用統計地圖範例<select id="sampleScale"><option value="">選擇範例（虛構百分比）</option><option value="world">全球各國</option><option value="asia">亞洲各國</option><option value="continent">各洲比較</option><option value="county">臺灣縣市</option><option value="town">臺灣鄉鎮市區</option></select></label></div><div id="fields" class="choice own-input"></div>
+<label class="own-input">資料來源與期間<input id="author" maxlength="42"></label><small class="own-input" id="explain"></small></div>
 <div id="fallback" hidden><label>系統先查 IBGE，連線失敗改查同機構的 SIDRA。若兩者都無法連線，可選取另存的 <a href="https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N3%5Ball%5D" target="_blank" rel="noopener">IBGE JSON</a> 或 <a id="sidra" href="https://apisidra.ibge.gov.br/values/t/4714/n3/all/v/93/p/2022" target="_blank" rel="noopener">SIDRA JSON</a><input type="file" id="br" accept=".json"></label><p>沒有檔案？可<a href="R3901.svg">查看已核對版本的前五州圖</a>或<a href="api/R3901-summary.json">複核五組小計</a>。這兩份是既有成果，未即時更新。</p></div>
 <div class="actions"><button id="go">用 Python 製圖</button><button id="share" class="alt">複製製圖連結</button><a id="details">查看來源與資料</a></div>
+</details>
+<div class="panel" id="mapPreview">
 <div role="status" id="notice" class="box">正在準備…</div>
+<div id="alternatives" hidden><p>可以先查閱資料，或使用已製作的範例圖。</p><div class="actions"><a href="official/">查官方統計與 CSV</a><a href="C49.svg">看臺中市範例圖</a><a href="official/offline.zip">下載離線製圖工具</a></div></div>
 <div class="plot"><img class="result" id="output" hidden alt="製圖結果"></div>
-<div class="actions"><a id="save" hidden class="btn" download>下載圖表 SVG</a><a id="csv" hidden>下載資料 CSV</a></div>
-<details><summary>處理過程</summary><p id="process"></p><p>首次載入會從 jsDelivr 取得 Python。完成後下載的是向量圖。手機可在圖表上左右滑動。<a href="chart.py">查看 Python 程式</a></p></details>
-<div id="values"></div></div></main><script src="print.js"></script><script type="module" src="studio.js?v=10q2"></script>
+<div class="actions"><a id="save" hidden class="btn" download>下載彩色 SVG</a><a id="csv" hidden>下載資料 CSV</a></div>
+<div id="paired"></div>
+<details id="provenance" hidden><summary>資料來源、比較方式與限制</summary><p id="evidence"></p><p id="formula"></p></details>
+<details><summary>處理過程</summary><p id="process"></p><p>首次載入會從 jsDelivr 取得 Python。完成後下載的是向量圖。手機放大後可左右滑動。<a href="chart.py">查看 Python 程式</a></p></details>
+<div id="values"></div></div></div></main><script src="print.js"></script><script type="module" src="studio.js?v=16"></script>
 
 <footer class="bottom"><div class="wrap">
 <a class="mark" href="./"><img src="logo.svg" alt="">GeoTeachAI</a>

@@ -101,7 +101,55 @@ function searchDirectory(q,topic,kind,original,norm){
    el,label,id:el.querySelector('small').textContent,topic:el.dataset.topic,
    kind:el.dataset.kind,chart:el.dataset.kind!=='source'
  }))
- let found=[],shown=0
+ let found=[],shown=0,topics,quality
+ const context=document.createElement('aside')
+ context.className='topic-note'
+ list.before(context)
+ kind.add(new Option('測站氣溫','stations'))
+ function appendLink(parent,href,label){
+   const a=document.createElement('a')
+   a.href=href
+   a.textContent=label
+   parent.append(a)
+ }
+ function guidance(term,lesson){
+   context.replaceChildren()
+   if(lesson){
+     appendLink(context,'curriculum.html?keyword='+encodeURIComponent(lesson.code),lesson.stage+' · '+lesson.topic+'｜看課綱與資料限制')
+   }
+   if(!term)return
+   context.append(term.note)
+   for(const [label,url] of term.links)appendLink(context,url,label+' ↗')
+   for(const key of term.layers){
+     const layer=topics.layers[key]
+     appendLink(context,layer.url,layer.title+'（圖層）')
+   }
+   const info=document.createElement('details')
+   const title=document.createElement('summary')
+   title.textContent='怎麼分析？看相關主題與課綱'
+   info.append(title,term.method)
+   for(const key of term.layers)info.append(' '+topics.layers[key].limit)
+   const related=document.createElement('div')
+   for(const word of term.related)appendLink(related,'?q='+encodeURIComponent(word),word)
+   info.append(related)
+   if(term.lessons.length){
+     info.append('共用資料卡的課綱（請確認適用範圍）')
+     for(const code of term.lessons)appendLink(info,'curriculum.html?keyword='+encodeURIComponent(code),code)
+   }
+   context.append(info)
+ }
+ function describe(r){
+   const item=card(r)
+   const grade=quality?.cards[r.id],proof=quality?.evidence[r.id]
+   const text={B:'已對照原表（限核對範圍）',C:'僅檢查檔案與列數',D:'僅來源，未核對數值',E:'須連線查詢'}
+   const note=document.createElement('span')
+   note.className='data-check'
+   note.textContent=text[grade]||'查證狀態未載入'
+   if(proof)note.append(proof.date?' · '+proof.date:' · 原表版本 '+proof.version+'（查證日未記錄）')
+   if(proof?.scope)note.append(' · '+proof.scope)
+   item.querySelector('a').append(note)
+   return item
+ }
  function card(r){
    if(r.el)return r.el.cloneNode(true)
    const item=document.createElement('li'),id=document.createElement('small')
@@ -115,7 +163,7 @@ function searchDirectory(q,topic,kind,original,norm){
    return item
  }
  function next(){
-   const batch=found.slice(shown,shown+20).map(card)
+   const batch=found.slice(shown,shown+20).map(describe)
    list.append(...batch)
    shown+=batch.length
    more.hidden=shown>=found.length
@@ -123,17 +171,27 @@ function searchDirectory(q,topic,kind,original,norm){
  }
  function update(){
    const phrase=norm(q.value.trim())
-   const words=phrase.replace(/(臺灣|臺中市?|各縣市|縣市|各區|各行政區|世界|全球|各國|稻米|稻穀|水稻|高齡人口|人口老化|產量|比例|占比|地圖|氣溫|均溫|人口|[12]\d{3}年?)/g,' $1 ').split(/\s+/).filter(Boolean)
+   const lesson=topics?.lessonsByCode.get(phrase)
+   const pair=topics?.aliases.find(([name])=>name===phrase||
+     (phrase.includes(name)&&/^(?:(?:臺灣|各縣市|世界|全球|地圖|20[0-9]{2}年?)\s*)+$/.test(phrase.replace(name,'').trim())))
+   const term=pair?.[1]
+   const matches=new Set(lesson?.cards||term?.cards)
+   const remainder=pair?phrase.replace(pair[0],'').trim():phrase
+   const words=remainder.replace(/(臺灣|臺中市?|各縣市|縣市|各區|各行政區|世界|全球|各國|稻米|稻穀|水稻|高齡人口|人口老化|產量|比例|占比|地圖|氣溫|均溫|人口|[12]\d{3}年?)/g,' $1 ').split(/\s+/).filter(Boolean)
    const synonyms={'全球':'世界','各行政區':'各區','各縣市':'縣市','人口老齡化':'人口老化','水稻':'稻米','占比':'比例','高齡人口':'高齡','人口老化':'高齡','氣溫':'均溫'}
    const expand=x=>x.replace(/全球|各行政區|各縣市|人口老齡化|水稻|占比|高齡人口|人口老化|氣溫/g,m=>synonyms[m])
    const query=words.map(w=>expand(w.replace(/^([12]\d{3})年$/,'$1')))
    found=records.filter(r=>{
      if(topic.value&&topic.value!==r.topic)return false
-     if(kind.value&&(kind.value==='chart'?!r.chart:r.kind!==kind.value))return false
-     if(!phrase||r.label.includes(phrase))return true
-     const text=r.expanded??=expand(r.label)
-     return query.every(w=>text.includes(w)||(terms[w]&&text.includes(terms[w]))||(w==='地圖'&&query.length>1&&r.map))
+     if(kind.value&&(kind.value==='stations'?!r.station:kind.value==='chart'?!r.chart:r.kind!==kind.value))return false
+     if(lesson)return matches.has(r.id)
+     if(!phrase)return true
+     if(!term&&r.label.includes(phrase))return true
+     if(term&&!matches.has(r.id)&&![term.term,...term.aliases].some(w=>norm(w).length<=3&&/^[a-z]+$/.test(norm(w))?false:r.label.includes(norm(w))))return false
+     const text=(r.expanded??=expand(r.label))+(matches.has(r.id)&&term?.region?' '+term.region:'')
+     return query.every(w=>text.includes(w)||(terms[w]&&text.includes(terms[w]))||(w==='地圖'&&(term||query.length>1)&&r.map))
    })
+   guidance(term,lesson)
    places.replaceChildren()
    if(phrase&&!kind.value&&!topic.value){
      const place=phrase.replace(/高齡人口|人口老化|高齡|老化|遷移|人口|出生|死亡|扶養比|比例|占比|20(?:1[89]|2[0-5])年?|\s/g,'')
@@ -152,11 +210,16 @@ function searchDirectory(q,topic,kind,original,norm){
    const rank=r=>{
      if(!phrase&&!topic.value&&!kind.value&&starters.includes(r.id))return starters.indexOf(r.id)-6
      if(r.id.toLowerCase()===phrase)return 0
-     if(r.kind==='source')return 4
+     if(r.kind==='source')return matches.has(r.id)?4:5
+     if(matches.has(r.id))return 0.5
      return r.label.includes(phrase)?1:r.chart?2:3
    }
    found.sort((a,b)=>rank(a)-rank(b))
-   count.textContent=found.length?'找到 '+found.length.toLocaleString('zh-TW')+' 張資料卡':places.childElementCount?'找到鄉鎮歷年資料':'找不到資料，試試較短的關鍵字或清除條件。'
+   count.textContent=found.length?'找到 '+found.length.toLocaleString('zh-TW')+' 張資料卡':places.childElementCount?'找到鄉鎮歷年資料':lesson&&!lesson.cards.length?'已找到課綱，這條學習內容尚無對應資料卡':term||lesson?'目前條件下沒有相符的資料卡':'找不到資料，試試較短的關鍵字或清除條件。'
+   if(!found.length&&!term&&!lesson&&!places.childElementCount){
+     appendLink(context,'guide/topics.html','瀏覽教學用語與來源')
+     appendLink(context,'curriculum.html','改依課綱找')
+   }
    reset.disabled=!(q.value||topic.value||kind.value)
    shown=0
    list.replaceChildren()
@@ -176,7 +239,19 @@ function searchDirectory(q,topic,kind,original,norm){
  reset.onclick=()=>{q.value=kind.value=topic.value='';change();q.focus()}
  more.onclick=()=>{const last=shown;next();list.children[last]?.querySelector('a').focus()}
  update()
- fetch('find-core.json').then(r=>r.json()).then(({groups,rows,maps,towns:local})=>{
+ const optional=path=>fetch(path).then(r=>r.json()).catch(()=>null)
+ optional('guide/quality.json').then(data=>{quality=data;update()})
+ optional('guide/topics.json').then(data=>{
+   if(!data)return
+   data.aliases=data.terms.flatMap(t=>[t.term,...t.aliases].map(w=>[norm(w),t])).sort((a,b)=>b[0].length-a[0].length)
+   data.lessonsByCode=new Map()
+   for(const [code,lesson] of Object.entries(data.lessons)){
+     for(const name of [code,lesson.alias])data.lessonsByCode.set(norm(name),{code,...lesson})
+   }
+   topics=data
+   update()
+ })
+ Promise.all([fetch('find-core.json').then(r=>r.json()),optional('place-names.json')]).then(([{groups,rows,maps,towns:local},names])=>{
    towns=local||[]
    const core=document.createElement('optgroup')
    core.label='核心資料庫'
@@ -187,11 +262,15 @@ function searchDirectory(q,topic,kind,original,norm){
    for(const r of records)r.map=mapIds.has(r.id)
    for(const [id,g,t,title,extra,chart,alias] of rows){
      const period=g==='climate'||g.startsWith('weather')?'1991–2020':''
-     const display=[alias,title,period].filter(Boolean).join(' · ')
-     records.push({id,title:display,label:norm([id,display,t,groups[g],extra].join(' ')),kind:'csv',
+     const station=['climate','baseline'].includes(g)
+     const place=station&&names?[names.regions[t],names.stations[id]].filter(Boolean).join('・'):''
+     const display=[place,alias,title,period].filter(Boolean).join(' · ')
+     records.push({id,station,title:display,label:norm([id,display,t,groups[g],extra].join(' ')),kind:'csv',
        chart,map:chart&&['ages','annual','taiwan','world'].includes(g),topic:'core-'+g})
    }
-   status.textContent='含教學主題與核心資料。標示「來源連結」的資料需到原站查詢。'
+   const total=type=>records.filter(r=>r.kind===type).length.toLocaleString('zh-TW')
+   status.textContent='全庫有數值 '+total('csv')+' 張（含測站氣溫 '+records.filter(r=>r.station).length.toLocaleString('zh-TW')+' 張） · 僅來源 '+total('source')+' 張 · 即時查詢 '+total('live')+' 張　'
+   appendLink(status,'guide/topics.html#quality','查證說明')
    update()
  }).catch(()=>{status.textContent='核心資料庫暫時無法載入，目前只顯示教學主題資料。'})
 }

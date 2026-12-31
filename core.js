@@ -55,6 +55,13 @@ function browse(idx,rows){
  $('theme').onchange=$('query').oninput=filter
  $('more').onclick=more
  themes()
+ get('place-names.json').then(names=>{
+  for(const row of rows){
+   const [id,,g,t,title]=row
+   if(['climate','baseline'].includes(g))row[4]=[names.regions[t],names.stations[id],title].filter(Boolean).join(' · ')
+  }
+  filter()
+ }).catch(()=>{})
 }
 async function copy(value){
  try{await navigator.clipboard.writeText(value);$('feedback').textContent='已複製，可以貼上。'}
@@ -178,6 +185,13 @@ async function openCard(c,batch){
  }
  $('table').append(table)
  $('credit').textContent=[c.license,data.credit||c.credit,data.method,data.definition,data.limitations,c.group==='world'?'空白代表缺值。不同年份的資料覆蓋與設色分級會改變。':''].filter(Boolean).join(' · ')
+ get('guide/quality.json').then(q=>{
+  if(!q.cards[c.id])return
+  const a=document.createElement('a')
+  a.href='guide/topics.html#quality'
+  a.textContent=q.legend[q.cards[c.id]]
+  $('credit').prepend(a,' · ')
+ }).catch(()=>{})
  if(c.economies){const a=document.createElement('a');a.href=c.economies;a.textContent='經濟體代碼與名稱';$('credit').append(' ',a)}
  shareRows(c,table)
  $('details').hidden=false

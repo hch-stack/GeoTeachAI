@@ -236,6 +236,18 @@ function cardGuide(){
   if(!head)return
   box.append(element('b','','使用前先確認'),note,routes)
   head.after(box)
+  const key=path.split('/').pop().replace(/\.html$/,'')
+  const verification=link('guide/topics.html#quality','查看查證說明')
+  box.prepend(verification)
+  fetch(new URL('guide/quality.json',root)).then(r=>r.json()).then(q=>{
+    const proof=q.evidence[key]
+    if(!q.cards[key])return
+    verification.textContent=q.legend[q.cards[key]]
+    if(proof){
+      verification.href=proof.source
+      verification.append(proof.date?' · '+proof.date+' · '+proof.scope:' · 原表版本 '+proof.version+'（查證日未記錄）')
+    }
+  }).catch(()=>{})
   const report=article.querySelector('a[href*="forms.gle"],a[href*="participate.html"]')
   if(report?.parentElement.matches('article > p') && report.parentElement.childElementCount===1)article.append(report.parentElement)
 }

@@ -20,3 +20,35 @@ body .map-modes a:hover,body .map-modes a:focus-visible{color:#173625;background
  body .map-modes :is(a,span){flex-direction:column;gap:4px;min-height:62px;font-size:clamp(13px,3.6vw,15px)}
 }
 @media print{.map-modes{display:none}}
+
+/* Leave the route and the available map choices unchanged across screen sizes. */
+main.map-picker{display:grid;grid-template-columns:minmax(310px,31%) minmax(0,1fr);column-gap:18px;align-items:start;padding-top:14px}
+.map-picker>*{grid-column:1/-1;min-width:0}
+.map-picker>.map-modes{width:100%;margin-bottom:12px}
+.map-picker>.panel{grid-column:1;margin-top:0;padding:16px}
+.map-picker>.map-preview{grid-column:2}
+.map-picker>.map-preview #done{display:flex;flex-direction:column;gap:10px;margin:0}
+.map-picker #result{order:-1}
+.map-picker #result:not(.large) #preview{display:block;object-fit:contain;max-height:max(340px,calc(100vh - 296px))}
+.map-picker #mapOptions{padding:0 0 12px}
+.map-picker #mapOptions>summary{font-size:18px}
+.map-picker #mapOptions[open]>summary{margin-bottom:12px}
+.map-picker #mapOptions .filters{grid-template-columns:minmax(0,1fr);gap:0}
+.map-picker #mapOptions #extras{margin:8px 0;padding:10px}
+.map-picker #mapOptions #extras label{margin:0 10px 0 0}
+.map-picker #legend,.map-picker #support,.map-picker #status{font-size:15px}
+.map-picker .actions :is(button,.btn){font-size:15px;padding:8px 12px}
+.map-picker .gt-print{margin:0}
+@media(max-width:800px){
+ main.map-picker{grid-template-columns:minmax(0,1fr)}
+ .map-picker>.map-preview{grid-column:1}
+ .map-picker:has(#done:not([hidden])) :is(.map-preview,#done){display:contents}
+ .map-picker:has(#done:not([hidden]))>.panel{order:1;margin:10px 0}
+ .map-picker #done>:not(#result),.map-picker #status{order:2}
+ .map-picker>.gt-fold{order:3}
+ .map-picker #result{order:0}
+ .map-picker #result:not(.large) #preview{max-height:none}
+ .map-picker>.panel{padding:12px}
+ .map-picker .actions{gap:6px}
+ .map-picker .actions :is(button,.btn){font-size:14px;padding:8px 9px}
+}

@@ -280,7 +280,7 @@ def population(k,rows,opts):
   out[name]=(t+t0,a+a0)
  assert out
  return out
-def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
+def cartography(shapes,values,method,symbol=False,world=False,unit='%',insets=False):
  assert values and method in ('fixed','quantile','signed')
  if not world:assert set(values)<={n for _,n,*_ in shapes}
  nums=sorted(values[c if world else n] for c,n,*_ in shapes if (c if world else n) in values)
@@ -301,17 +301,36 @@ def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
    trimmed|=len(local)!=len(rings)
    visible.append((c,n,p,local))
   shapes=visible
- pts=[p for f in shapes for r in f[3] for p in r]
+ # Keep the classification and original geography intact. Only the final drawing
+ # transform differs by island group, and only for unlayered nationwide shading.
+ islands=('連江縣','金門縣','澎湖縣')
+ insets=insets and not symbol and not world and len({s[1][:3] for s in shapes})==22
+ frames={}
+ if insets:
+  for i,county in enumerate(islands):
+   ix,iy=zip(*(p for s in shapes if s[1].startswith(county) for ring in s[3] for p in ring))
+   factor=min(200/(max(ix)-min(ix)),111/(max(iy)-min(iy)))
+   frames[county]=(factor,847-(min(ix)+max(ix))*factor/2,159+i*162-(min(iy)+max(iy))*factor/2)
+ pts=[p for f in shapes if f[1][:3] not in frames for r in f[3] for p in r]
  xs,ys=zip(*pts);x0,y0=min(xs),min(ys)
  scale=min(930/(max(xs)-x0),505/(max(ys)-y0))
  dx=500-(min(xs)+max(xs))/2*scale;dy=338-(min(ys)+max(ys))/2*scale
  def xy(p):return round(dx+p[0]*scale,2),round(dy+p[1]*scale,2)
  body='';circles=[]
+ if insets:
+  body+=text(847,78,'離島附圖（各圖比例尺不同）',17,'middle')
+  for i,county in enumerate(islands):
+   body+=f'<rect x="731" y="{92+i*162}" width="232" height="156" fill="white" stroke="#819997"/>'
+   body+=text(847,238+i*162,county,16,'middle',part='place')
  for c,n,p,rings in shapes:
   key=c if world else n
   if world:n=WORLD_TW.get(c,n)
   v=values.get(key)
-  path=''.join('M'+' '.join('%g,%g'%xy(pt) for pt in ring)+'Z' for ring in rings)
+  project=xy
+  if n[:3] in frames:
+   factor,ox,oy=frames[n[:3]]
+   def project(point):return round(ox+point[0]*factor,2),round(oy+point[1]*factor,2)
+  path=''.join('M'+' '.join('%g,%g'%project(pt) for pt in ring)+'Z' for ring in rings)
   fill='#d7dddd' if v is None else '#e8f2ee' if symbol else colors[sum(v>=a for a in cuts)]
   tip=html.escape((key+' '+n if world else key)+' '+('缺資料' if v is None else fmt(v)+(' 人' if symbol and unit=='%' else unit)))
   body+=f'<path d="{path}" stroke="#52787b" stroke-width=".55" fill="{fill}" fill-rule="evenodd"><title>{tip}</title></path>'
@@ -339,6 +358,7 @@ def cartography(shapes,values,method,symbol=False,world=False,unit='%'):
    body+=text(26,207+i*34,name,15,part='place')+text(224,207+i*34,fmt(value)+'%',16,'end',part='value')
  body+=text(26,670,info+' · 教學示意，不供量距',15)
  note=f'配對 {len(nums)} 筆。'
+ if insets:note+='連江、金門、澎湖以附圖顯示，位置已移動，各圖比例尺不同。'
  if trimmed:note+='為保持主圖可讀性，省略部分遠離島圖形，仍保留各行政區統計。'
  if world and set(values)-{i[0] for i in shapes}:note+='統計表有值但未配對的代碼為 '+ '、'.join(sorted(set(values)-{i[0] for i in shapes}))+'。灰色不代表零。'
  if method=='signed':note+='橙色為負、藍色為正，米白為零。固定以 100 人分級，呈現登記數之差，未校正人口規模。'
