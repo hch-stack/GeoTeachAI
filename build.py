@@ -251,6 +251,7 @@ extra['lessons']=site+'api/lessons.json'
 extra['curriculum']=site+'api/curriculum.json'
 extra['direct_maps']=site+'shelf/find.html'
 extra['quick_topics']=site+'quick/index.json'
+extra['chart_selection']=site+'quick/start.txt'
 extra['nature_transects']=site+'nature46/index.json'
 extra['paired_climate']=site+'atlas45/index.json'
 extra['lesson_html']=site+'lessons/'
@@ -472,13 +473,13 @@ plot_links=(P('plot-links.part').read_text()
             .replace('@@QUICK_MAPS@@',quick_maps.publish())
             .replace('@@BRIDGES@@',digest.route_help()+digest.city_counts())
             .replace('@@DIGEST@@',digest.home()))
-home='<link rel="alternate" type="text/html" title="AI 查證與製圖" href="https://hch-stack.github.io/GeoTeachAI/official/start.html"><link rel="alternate" type="application/json" title="AI 官方統計製圖" href="https://hch-stack.github.io/GeoTeachAI/official/finder.json">'
+home='<link rel="alternate" type="text/plain" title="AI 全庫選圖" href="https://hch-stack.github.io/GeoTeachAI/quick/start.txt"><link rel="alternate" type="text/html" title="AI 查證與製圖" href="https://hch-stack.github.io/GeoTeachAI/official/start.html"><link rel="alternate" type="application/json" title="AI 官方統計製圖" href="https://hch-stack.github.io/GeoTeachAI/official/finder.json">'
 home+= (P('home.part').read_text().replace('@@AGE_MAPS@@',age_maps())
         .replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}')
         .replace('@@SIDRA@@',D['R3901']['links'][1]))
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
-msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
+msg=[f'GeoTeachAI · 原目錄 {len(D):,} 張，另含核心資料。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
 msg.insert(1,'Python 製圖優先讀 '+extra['ready'])
 msg.insert(1,'2025 臺灣作物含界線 '+extra['crops'])
 msg.insert(1,'臺灣農業與農情查詢 '+extra['agriculture'])
@@ -486,7 +487,7 @@ msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="studio/">地理製圖工坊 · AI 速查</a></p><p><a href="core/guide.json">核心資料庫短目錄</a></p><p><a class="btn" href="read.html">從問題找資料</a>　<a href="read/index.json">分層目錄</a></p><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="investigate/start.txt">跨資料查證</a>　<a href="investigate/index.json">合併檔目錄</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="quick/start.txt">全庫選圖指引</a> · <a href="quick/catalog.html">依主題查原值與來源</a></p><p><a href="studio/">地理製圖工坊 · AI 速查</a></p><p><a href="core/guide.json">核心資料庫短目錄</a></p><p><a class="btn" href="read.html">從問題找資料</a>　<a href="read/index.json">分層目錄</a></p><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="investigate/start.txt">跨資料查證</a>　<a href="investigate/index.json">合併檔目錄</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
@@ -515,13 +516,14 @@ page('ai.html','AI 與程式入口',body+'</div>')
 msg.insert(1,'統計地圖：依卡號開啟 links，核對範圍與單位後直接提供 url '+site+'api/stat-maps.json')
 msg.insert(1,'世界指標、各國、鄉鎮、測站、地形剖面 '+site+'core/guide.json')
 msg.insert(1,'完整靜態表 '+site+'tables/index.html 主題數值 '+site+'tables/summary.json 跨年與跨區 '+site+'comparedata/index.html')
-msg.insert(1,'跨主題先讀合併表，再循主題連結讀卡號和原值 '+site+'read.html')
-msg.insert(1,'鄉鎮高齡變化、測站降水可直接讀 read.html 內文。分區 '+site+'quickdata/index.json')
+msg.insert(1,'跨主題合併表 '+site+'read.html')
+msg.insert(1,'鄉鎮高齡與測站降水 '+site+'quickdata/index.json')
 msg.insert(1,'按問題查數值、出處與製圖網址 '+site+'answers/index.txt')
 msg.insert(1,'依提問選資料 '+site+'explore/ 常用說法 '+site+'explore/topics.json')
-msg.insert(1,'全庫輕量版，查資料列與預設圖表 '+digest.START)
-msg.insert(1,'地圖優先查各指標靜態頁，同頁讀原值、來源與完整網址 '+quick_maps.START)
+msg.insert(1,'全庫輕量版 '+digest.START)
+msg.insert(1,'統計地圖與數值 '+quick_maps.START)
 urls.extend(site+p.as_posix() for p in sorted(P('maps').glob('*.html')))
+msg.insert(1,'全庫選圖與查證 '+site+'quick/start.txt')
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())
 urls.extend(site+p.as_posix() for p in sorted(P('quickdata').glob('*.html')))

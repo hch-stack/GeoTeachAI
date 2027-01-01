@@ -84,7 +84,10 @@ def publish():
             terms[k].append(t)
     candidates=load('review/second.json')
     charts=defaultdict(list)
+    import selection50
+    registry={}
     for entry in load('api/charts.json'):
+        registry[entry['url']]=entry['params']
         charts[entry['params']['id']].append(dict(title=entry['title'],url=entry['url']))
     maps=load('studio/maps.json')
     stats=load('api/stat-all.json')
@@ -184,6 +187,7 @@ def publish():
                 record['candidate']={k:candidate[k] for k in ('provider','url','scope','origin_status','independent_verified')}
         # Rendering options come last so small readers see scope and evidence first.
         record['settings']=settings
+        selection50.publish(group,record,registry)
         save('shelf/item/'+key+'.json',record)
     save('shelf/cards.json',directory)
     labels=dict(core['groups'])
@@ -207,10 +211,11 @@ def publish():
                 charts=sum(map(len,charts.values())),studio=len(maps),stats=len(stats),quality=quality['counts'])
     save('shelf/index.json',dict(policy=POLICY,caution=CAUTION,start=ROOT+'start.txt',counts=counts,
          note='各製圖工具設定重疊，不能相加為成圖數。空白圖及專題圖分列。',cards=ROOT+'cards.json',
-         quick=SITE+'quick/index.json',transects=SITE+'nature46/index.json',direct=ROOT+'routes.txt',alternatives=ROOT+'alternatives.json',ready=dict(farm=SITE+'farm42/index.json',nature=SITE+'nature42/index.html',regions=SITE+'boundary42/index.json',tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
+         quick=SITE+'quick/index.json',selection=SITE+'quick/start.txt',transects=SITE+'nature46/index.json',direct=ROOT+'routes.txt',alternatives=ROOT+'alternatives.json',ready=dict(farm=SITE+'farm42/index.json',nature=SITE+'nature42/index.html',regions=SITE+'boundary42/index.json',tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
          settings=dict(studio=SITE+'studio/maps.json',statistics=SITE+'api/stat-all.json',charts=SITE+'api/charts.json',core=SITE+'core/index.json'),
          sources=SITE+'official/sources.json',quality=SITE+'guide/quality.json',topics=SITE+'guide/topics.json',groups=subjects))
     text=f"""GeoTeachAI｜找圖、找資料、查證。{POLICY}
+全庫選圖與原值 {SITE}quick/start.txt
 缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 {ROOT}alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 {ROOT}routes.txt
 農業、氣候、世界統計按主題查原值及製圖 {SITE}quick/index.json

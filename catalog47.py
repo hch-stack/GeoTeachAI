@@ -1,5 +1,6 @@
 """Full-catalog quick paths, built only from the published shelf records."""
 from collections import defaultdict, Counter
+from pathlib import Path
 from html import escape
 from teaching_guide import SITE, load, save
 from find43 import link, section
@@ -14,6 +15,7 @@ STATIONS={'climate','baseline'}
 def plot_label(group,key):
     if key=='line':
         return '高程剖面' if group=='nature' else '逐月均溫'
+    if key=='climate' and group in ('weather','weatherplus'):return '月降水與平均日高低溫'
     if key in LABEL:
         return LABEL[key]
     return WDI['WB-'+key]['zh']
@@ -22,7 +24,8 @@ def brief(key,meta,title):
     c=load('shelf/item/'+key+'.json')
     grade=c['quality']['code']
     item=dict(id=key,title=title,status=c['status'],period=c['period'],quality=grade,
-              source=c['sources'][0],settings=meta['url'])
+              source=c['sources'][0],settings=meta['url'],menu=c['browser']['menu'],
+              chart=c['browser']['chart'],default_url=c['browser']['default_url'])
     if c['csv']:
         item.update(csv=c['csv'],values=SITE+'digest/'+key+'.html')
     if key.startswith(('CL','FARM')):
@@ -38,18 +41,29 @@ def brief(key,meta,title):
     return item
 
 def show(row,legend):
-    links=[link(row['source'],'來源'),link(row['settings'],'查證與設定')]
+    links=[link(row['source'],'原始來源')]
     for key,label in [('values','讀數值'),('csv','CSV'),('quick','專題速查'),('details','資料卡')]:
         if key in row:
             links.append(link(row[key],label))
+
     plots=row.get('plots',{})
     if plots:
         actions=' '.join(link(url,label) for label,url in plots.items())
         if len(plots)>2:
             actions=f'<details><summary>選擇圖表（{len(plots)}）</summary><div>{actions}</div></details>'
         links.append(actions)
-    desc=' · '.join(filter(None,[row['id'],row['period'],row['status'],legend[row['quality']]]))
+    links.append('<details><summary>查證與 AI 選圖</summary>'+link(row['settings'],'查證紀錄')+' '+link(row['menu'],'製圖選單 JSON')+'</details>')
+    desc=' · '.join(filter(None,[row['id'],row['period'],row['chart'] if plots else row['status'],legend[row['quality']]]))
     return '<article><h2>'+escape(row['title'])+'</h2><small>'+escape(desc)+'</small><div>'+' '.join(links)+'</div></article>'
+
+def mini(slug,rows):
+    # A complete page of labels and actionable URLs, independent of scripts.
+    root=Path('quick/short')
+    root.mkdir(exist_ok=True)
+    dest=root/(slug+'.json')
+    save(dest,[dict(id=r['id'],title=r.get('title_zh') or r['title'],menu=r['menu']) for r in rows])
+    if dest.stat().st_size>4096:raise ValueError('精簡目錄須再分頁 '+slug)
+    return SITE+str(dest)
 
 def publish(cards,page):
     groups=load('shelf/index.json')['groups']
@@ -89,7 +103,7 @@ def publish(cards,page):
                 body=[show(r,legend) for r in rows]
                 body.append(link(ROOT+chunk+'.json','本頁 JSON'))
                 url=page(chunk,title+' · '+str(n+1)+'–'+str(n+len(rows)),POLICY,body,slug)
-                chunks.append(dict(label=label,html=url,index=ROOT+chunk+'.json',count=len(rows)))
+                chunks.append(dict(label=label,mini=mini(chunk,rows),html=url,index=ROOT+chunk+'.json',count=len(rows)))
             segments=[]
             # Keep station directories short enough for small-context readers.
             body=[]
@@ -113,7 +127,7 @@ def publish(cards,page):
         menu[group.startswith('original-')].append(link(index[group]['html'],title+f' · {size:,}'))
     counts=Counter(load('guide/quality.json')['cards'].values())
     note=f"共 {len(cards):,} 張，有 CSV {len(cards)-counts['D']-counts['E']:,} 張、僅來源 {counts['D']:,} 張、需連線 {counts['E']} 張。"
-    guide='先選 groups 的 index，再選分頁 index。若 segmented 為真，先選測站區段再讀其 index。世界指標依 topic 開 url 查年份。其餘讀 values、source、settings，僅用相符的 plots。settings 含全部來源與查證範圍。'
-    save('quick/catalog.json',dict(guide=guide+POLICY,legend=legend,groups=index))
+    guide='優先讀 mini 精簡清單，按每卡 menu 讀製圖建議與限制，依 labels 選同鍵 routes。未列出指定條件則回報缺口。先選 groups 的 index，再選分頁 index。若 segmented 為真，先選測站區段再讀其 index。世界指標依 topic 開 url 查年份。其餘讀 values、source、settings，僅用相符的 plots。settings 含全部來源與查證範圍。'
+    save('quick/catalog.json',dict(start=ROOT+'start.txt',guide=guide+POLICY,legend=legend,groups=index))
     page('catalog','跨主題速查',note,[section('核心資料',menu[False]),section('其他主題',menu[True]),
          link(SITE+'directory.html','改用關鍵字搜尋'),link(ROOT+'catalog.json',' 全庫 JSON')])

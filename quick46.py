@@ -1,6 +1,7 @@
 """Small script-free paths to existing tables. Copy only registered chart URLs."""
 import csv
 import wdi47
+import catalog47
 from collections import defaultdict
 from decimal import Decimal
 from html import escape as esc
@@ -88,7 +89,7 @@ def farm(keys,stock):
             body.append('<article><strong>各縣市原值</strong><p>'+ '<br>'.join(esc(r['行政區']+'　'+
                         '　'.join(r[col]+' '+col.split('_')[1] for col in cols)) for r in rows)+'</p></article>')
         url=page(key,title,card['period']+'，只比較表列的 '+str(len(rows))+' 筆。'+('鄉鎮圖涵蓋全臺表列地區。' if key.endswith('T') else '')+card['limit'],body,'farm')
-        items.append(dict(id=key,title=title,url=url,settings=SITE+'shelf/item/'+key+'.json'))
+        items.append(dict(id=key,title=title,url=url,settings=SITE+'shelf/item/'+key+'.json',menu=BASE+'draw/'+key+'.json'))
     page('farm','臺灣農作物｜縣市與鄉鎮','2025 年全年作。選作物和尺度，看種植面積、收量及表列最高地區。無資料不補零。',[
         section(name,[link(d['url'],d['title'].split('｜')[0].removeprefix('2025 ')) for d in items if d['id'].endswith(suffix)])
         for name,suffix in [('縣市','C'),('鄉鎮市區','T')]])
@@ -118,7 +119,7 @@ def climate(keys,stock):
         title='、'.join(names)+'｜'+c['title']
         body.append(section(proof(c),refs(c)))
         path=page(key,title,'NASA POWER 2001–2025 年。'+c['limit']+' 氣候圖將每日量乘以該月份的平均日數，換算估計月總量（2 月按 28.24 天）。NASA 查詢網址未固定期間，核對回傳的起訖年再比較。',body,'cities')
-        items.append(dict(id=key,title=title,url=path,settings=SITE+'shelf/item/'+key+'.json'))
+        items.append(dict(id=key,title=title,url=path,settings=SITE+'shelf/item/'+key+'.json',menu=BASE+'draw/'+key+'.json'))
     groups={
         '臺灣與東亞':[36,1,2,3,4,35],
         '東南亞、南亞、中亞與西亞':[5,6,7,8,9,48,49,50,51,10],
@@ -213,7 +214,7 @@ def world(keys):
                        [link(item['url'],item['title_zh'])]) for item in batch],slug)
             part=slug+'-'+str(n)+'.json'
             save(OUT/part,batch)
-            parts.append(dict(label=label,index=BASE+part,count=len(batch)))
+            parts.append(dict(label=label,mini=catalog47.mini(slug+'-'+str(n),batch),index=BASE+part,count=len(batch)))
             batches.append(link(pageurl,label))
         save(OUT/(slug+'-parts.json'),parts)
         url=page(slug,topic,'依世界銀行指標代碼排序。',[section('選取指標範圍',batches),link(BASE+slug+'.json','全部指標 JSON')],'world')
@@ -258,10 +259,11 @@ def publish():
         data=fn(keys) if fn is world else fn(keys,stock)
         save(OUT/(slug+'.json'),data)
         result[slug]=dict(index=BASE+slug+'.json',html=BASE+slug+'.html',count=sum(d.get('count',1) for d in data))
-    import catalog47
     catalog47.publish(cards,page)
+    import selection50
+    selection50.start()
     result['catalog']=dict(index=BASE+'catalog.json',html=BASE+'catalog.html',count=len(cards))
-    save(OUT/'index.json',dict(guide='catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結。世界指標另讀 menu 的 limit 與 routes，依年或經濟體選原網址。或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
+    save(OUT/'index.json',dict(start=BASE+'start.txt',guide='全庫每卡都有 menu。先讀查證範圍與限制，依 labels 選同鍵 routes 的完整網址。過長改讀 parts，查無指定條件勿替代。分頁先讀 mini 精簡清單。catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結。世界指標另讀 menu 的 limit 與 routes，依年或經濟體選原網址。或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
     page('index','查數值與製圖','從原表查證，再選適合的地圖或圖表。',[section('依主題查詢',[
         link(BASE+'catalog.html','跨主題速查'),link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
 

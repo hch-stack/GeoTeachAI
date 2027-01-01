@@ -8,7 +8,7 @@ GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源
 
 [網站](https://hch-stack.github.io/GeoTeachAI/) · [全庫索引](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [GIS 圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.json) · [查證紀錄](https://hch-stack.github.io/GeoTeachAI/guide/quality.json) · [協作規範](CONTRIBUTING.md) · [授權](NOTICE.md) · [English](README_EN.md)
 
-[HTML 圖表速查](shelf/find.html) · [跨主題速查](https://hch-stack.github.io/GeoTeachAI/quick/catalog.html) · [分層 JSON 索引](quick/index.json) · [世界銀行指標中英對照](wdi-zh.tsv) · [自然地理樣線與剖面](nature46/index.json) · [統一館藏與推薦規格](docs/library.md) · [短文字入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [機器索引](shelf/index.json) · [教師館藏](https://hch-stack.github.io/GeoTeachAI/shelf/index.html)
+[全庫選圖指引](https://hch-stack.github.io/GeoTeachAI/quick/start.txt) · [HTML 圖表速查](shelf/find.html) · [跨主題速查](https://hch-stack.github.io/GeoTeachAI/quick/catalog.html) · [分層 JSON 索引](quick/index.json) · [世界銀行指標中英對照](wdi-zh.tsv) · [自然地理樣線與剖面](nature46/index.json) · [統一館藏與推薦規格](docs/library.md) · [短文字入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [機器索引](shelf/index.json) · [教師館藏](https://hch-stack.github.io/GeoTeachAI/shelf/index.html)
 
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
@@ -57,6 +57,7 @@ concepts.json + 查證紀錄 + 圖層與製圖設定 ─────────
 | [guide/topics.json](guide/topics.json) | 教學詞彙、同義詞、相關主題及課綱代碼。`related` 只供探索，不能據此替換統計指標。 |
 | [guide/quality.json](guide/quality.json) | 以 `cards[id]` 查狀態，依 `legend` 解碼，再讀 `evidence[id]` 的查證日期、範圍或版本。 |
 | [guide/wdi48.json](guide/wdi48.json) | WDI 原表逐格比對，含原檔雜湊、年份、數值與空白數。查證範圍限本站摘錄。 |
+| [全庫製圖選單](quick/catalog.json) · [年度人口範例](quick/draw/TWA2025.json) | 優先走 `mini → menu`。按 `labels`、`types` 和適用範圍選同鍵 `routes`，另見[取用與測試規則](docs/library.md#全庫選圖與短版目錄)。 |
 | [世界指標選圖](quick/world.html) · [範例 JSON](quick/draw/WB-SP.POP.TOTL.json) | 每個指標的 `browser.menu` 指向已登錄的 `routes`。依資料尺度、年份或經濟體選取完整網址。[選圖規則](docs/library.md#世界指標製圖) |
 | [每月原表巡檢](docs/monitor49.md) · [跨機構比對](docs/cross49.md) · [能源異常](docs/energy49.md) | 巡檢輸出差異與更新候選，實際改值需複核。第二來源保留取樣範圍與上游關係。 |
 

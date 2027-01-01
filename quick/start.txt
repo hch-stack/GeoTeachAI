@@ -1,0 +1,58 @@
+GeoTeachAI｜先按需求選入口，再讀數值、核對原站、單位、期間及地區。原表未讀須明說。
+依問題按主題找卡，先選 mini 精簡清單，讀 menu 的 labels 與同鍵 routes，只給符合地區、期間及指標的完整網址。缺項明說。若截斷，改用 parts 的 index。
+總量看符號，比例用分層設色，趨勢看折線。能執行 Python 就用原值與相符界線，否則給本站網址。D 僅來源，E 須連線。
+先選主題 https://hch-stack.github.io/GeoTeachAI/quick/catalog.html
+分層 JSON https://hch-stack.github.io/GeoTeachAI/quick/catalog.json
+臺灣鄉鎮人口、年齡、出生死亡、遷移，先選年再選縣市 https://hch-stack.github.io/GeoTeachAI/shelf/find.html
+世界各國同年分布 https://hch-stack.github.io/GeoTeachAI/quick/world.html
+指標中文關鍵字 https://hch-stack.github.io/GeoTeachAI/quick/terms.json
+臺灣農業縣市與鄉鎮，區分面積及產量 https://hch-stack.github.io/GeoTeachAI/quick/farm.html
+城市氣溫與降水，區分格點與測站 https://hch-stack.github.io/GeoTeachAI/quick/cities.html
+臺灣與各國空白底圖 https://hch-stack.github.io/GeoTeachAI/shelf/blank.html
+地形剖面與板塊 https://hch-stack.github.io/GeoTeachAI/shelf/physical.html
+地理圖層與標準座標 https://hch-stack.github.io/GeoTeachAI/gis/index.html
+資料不足或只有來源 https://hch-stack.github.io/GeoTeachAI/official/start.html
+常用資料卡，請按題意選擇，勿套用示例年份。
+2025 年底臺灣鄉鎮市區年齡結構、高齡人口占比與扶養比 https://hch-stack.github.io/GeoTeachAI/quick/draw/AGE2025.json
+2025 年臺灣鄉鎮市區全年出生、死亡、自然增減與戶籍遷入、遷出、淨遷移 https://hch-stack.github.io/GeoTeachAI/quick/draw/TWA2025.json
+12 月戶籍人口與 65 歲以上人數 https://hch-stack.github.io/GeoTeachAI/quick/draw/C08.json
+臺中市各區高齡人口比例 https://hch-stack.github.io/GeoTeachAI/quick/draw/C49.json
+總人口數 https://hch-stack.github.io/GeoTeachAI/quick/draw/WB-SP.POP.TOTL.json
+總生育率（每名女性平均生育子女數） https://hch-stack.github.io/GeoTeachAI/quick/draw/WB-SP.DYN.TFRT.IN.json
+森林覆蓋率（占陸地面積，%） https://hch-stack.github.io/GeoTeachAI/quick/draw/WB-AG.LND.FRST.ZS.json
+長期平均年降水量（毫米／年） https://hch-stack.github.io/GeoTeachAI/quick/draw/WB-AG.LND.PRCP.MM.json
+日本（JPN）｜人口、土地利用、電力與經濟 https://hch-stack.github.io/GeoTeachAI/quick/draw/REGJPN.json
+2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量 https://hch-stack.github.io/GeoTeachAI/quick/draw/FARMRICET.json
+2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量 https://hch-stack.github.io/GeoTeachAI/quick/draw/FARMRICEC.json
+印度河平原與喀喇崑崙山脈｜南北向高程剖面 https://hch-stack.github.io/GeoTeachAI/quick/draw/NAT001.json
+全球顯著地震｜震源深度與規模 https://hch-stack.github.io/GeoTeachAI/quick/draw/EQ01.json
+指定題意的製圖範例。讀選單查資料，題意不符請改選。
+2025 年底臺灣鄉鎮市區年齡結構、高齡人口占比與扶養比 · 高齡占比 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct
+2025 年臺灣鄉鎮市區全年出生、死亡、自然增減與戶籍遷入、遷出、淨遷移 · 出生登記人數 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births
+臺中市各區高齡人口比例 · 臺中市｜2025 年底高齡人口比例 https://hch-stack.github.io/GeoTeachAI/?id=C49&year=2025&chart=map
+總人口數 · 2024 年 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.TOTL&plot=amount.2024
+總生育率（每名女性平均生育子女數） · 2024 年 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.DYN.TFRT.IN&plot=2024
+完整分組。依各頁標題選 index，測站按地區分段，世界統計先選 topic。
+自然地理剖面 https://hch-stack.github.io/GeoTeachAI/quick/cat-nature.json
+世界測站氣溫 https://hch-stack.github.io/GeoTeachAI/quick/cat-climate.json
+臺灣鄉鎮 https://hch-stack.github.io/GeoTeachAI/quick/cat-taiwan.json
+各國與地區 https://hch-stack.github.io/GeoTeachAI/quick/cat-profiles.json
+世界指標 https://hch-stack.github.io/GeoTeachAI/quick/world.json
+歷史測站氣溫 1961–1990 https://hch-stack.github.io/GeoTeachAI/quick/cat-baseline.json
+世界區域統計 https://hch-stack.github.io/GeoTeachAI/quick/cat-regions.json
+臺灣鄉鎮全年統計 https://hch-stack.github.io/GeoTeachAI/quick/cat-annual.json
+臺灣鄉鎮年齡結構 https://hch-stack.github.io/GeoTeachAI/quick/cat-ages.json
+世界降水與氣溫 https://hch-stack.github.io/GeoTeachAI/quick/cat-weather.json
+亞洲降水與氣溫增補 https://hch-stack.github.io/GeoTeachAI/quick/cat-weatherplus.json
+河川、地質、農業與文化算例 https://hch-stack.github.io/GeoTeachAI/quick/cat-cases.json
+臺灣地方 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-taiwan.json
+氣候與大氣 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-climate.json
+地形、地質與災害 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-land.json
+海洋與水文 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-water.json
+生物與環境 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-ecology.json
+人口與聚落 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-people.json
+農業與能源 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-livelihood.json
+產業與經貿 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-economy.json
+文化、歷史與社會 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-culture.json
+地圖與空間資料 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-maps.json
+其他地理主題 https://hch-stack.github.io/GeoTeachAI/quick/cat-original-other.json

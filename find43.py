@@ -51,10 +51,13 @@ def publish(cards, counties, outlines, stock):
     from direct45 import metrics
     metrics(years,counties,page,section,link)
     page('find', '圖表速查', '依問題查原值與出處，核對年份、範圍、單位與分母。請保留完整製圖網址。未核對原表要註明，缺值不當零，替代圖請說明差異。', [
+        section('先選資料，再選圖', [link(SITE+'quick/catalog.html','全庫按主題找'),link(SITE+'quick/world.html','各國統計'),
+            link(SITE+'quick/start.txt','AI 選圖指引'),link(SITE+'quick/catalog.json','分層 JSON')]),
+        '<p>比較地區總量看符號大小，占比看分層設色，時間變化看折線。只有來源就先查原站。請依各卡選圖說明，選用符合條件的完整連結。</p>',
         section('臺灣鄉鎮市區｜高齡、扶養比、人口、出生與死亡登記、遷移',
                 [link(ROOT+'local-'+y+'.html', y) for y in years]),
         '<p>先選年份，再選指標看各縣市最高、最低的鄉鎮，或選縣市看全部數值。請直接使用「只畫」連結，保留完整網址。出生登記數不能當出生率。</p>',
-        section('世界人口與經濟', [link(SITE+'quick/world.html','選指標與年份｜世界銀行全部主題'),link(ROOT+'world.html','各國分布圖｜人口密度、人均 GDP 等'),
+        section('世界人口與經濟', [link(SITE+'quick/methods.html','依圖表類型找指標'),link(ROOT+'world.html','各國分布圖｜人口密度、人均 GDP 等'),
             link(ROOT+'countries.html','單一國家歷年趨勢｜高齡、都市化等'),
             link(SITE+'comparedata/population.html','各國人口比較'),link(SITE+'digest/WB-SP.POP.TOTL.html','各國逐年總人口與來源')]),
         section('空白地圖與地形', [link(ROOT+'blank.html','各國、臺灣鄉鎮無字底圖'),
@@ -66,7 +69,7 @@ def publish(cards, counties, outlines, stock):
             link(ROOT+'regional.html','非洲氣候、澳洲與臺灣降雨、尼羅河')]),
         section('臺灣農業', [link(SITE+'quick/farm.html','10 種作物｜各縣市與鄉鎮最高值、原表及製圖'),link(ROOT+'farm.html','香蕉、鳳梨、落花生、茶葉原表與圖'),
             link(ROOT+'crops.html','稻米等作物縣市分布圖')]),
-        section('其他主題', [link(SITE+'quick/catalog.html','全庫速查｜數值、來源與製圖'),link(SITE+'lessons/','課綱、資料及教學活動'),link(SITE+'stock41/index.html','現成圖表'),link(SITE+'official/start.html','官方原表查證'),
+        section('其他主題', [link(SITE+'lessons/','課綱、資料及教學活動'),link(SITE+'stock41/index.html','現成圖表'),link(SITE+'official/start.html','官方原表查證'),
              link(SITE+'maps/','統計地圖'),link(SITE+'digest/','全部主題與資料列'),link(SITE+'outlines/start.txt','空白圖圖資')])
     ])
     for y in years:

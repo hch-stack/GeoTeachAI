@@ -94,3 +94,19 @@
 - [每月重查](monitor49.md)使用同源原表，分開列出已審差異與較晚年份，維護者複核後才改版。[跨機構取樣](cross49.md)僅適用於列出的年份、地區與定義。
 
 更新後執行 `python -m unittest test_draw49 test_quick46 test_wdi48 test_cross49 test_energy49 test_monitor49`。變更資料期間或允許選項前，應重新審查路由總數與分級限制。
+
+## 全庫選圖與短版目錄
+
+人員及外部工具共用[首頁](https://hch-stack.github.io/GeoTeachAI/)。不能執行網頁程式的讀取端，可從首頁前 1,024 位元組的文字替代連結進入[精簡指引](../quick/start.txt)。只支援 HTML 時使用[圖表速查](../shelf/find.html)，經[跨主題速查](../quick/catalog.html)選卡。下列 JSON 入口均為靜態檔，無須金鑰。
+
+1. 讀取 [catalog.json](../quick/catalog.json) 的 groups，依主題選 index。測站標記 segmented 時，先選地區段落。世界指標按 topic 選 parts，其餘直接讀分頁清單。
+2. 各分頁的 mini 是不超過 4,096 位元組的標題、卡號及選單連結。需要完整欄位可改讀同頁的 index。不要把標題關鍵字視為同義指標。
+3. 選 menu，先確認 period、unit、check、proof 及 limit。讀取 values 或 csv 的實值，按 source、sources 或 source_by_slot 回查原站。來源未讀、版本不同或未能確認時請註明。只有 C 級檔案檢查時，不能宣稱數字已通過官方比對。
+4. 依 labels 查指標，再看 types 配對 methods 的圖表和選用理由。世界指標每卡採同一種建議圖表，直接讀 chart、limit 及 labels。須同時符合題意、尺度、期間與單位，才能交付同鍵 routes 的完整網址。超過 16 項的選單可改讀 parts，每頁最多 12 組。選單鍵只在該卡當版有效，不能由序號或中文名稱推測網址。
+5. 瀏覽器可直接執行已登錄設定。若對話環境能執行 Python，亦可讀原值搭配[標準 GIS 圖資](../gis/index.html)自行製圖。回覆時分清實際成圖與製圖連結，並標明使用的來源、查證範圍與缺漏。
+
+同一份[全年人口資料](../quick/draw/TWA2025.json)的出生登記與遷移使用不同原表。出生登記人數適合分級符號圖，淨遷移適合正負分層設色圖。只畫單一縣市時另循 county_links 取對應縣市連結。[臺中市高齡卡](../quick/draw/C49.json)的全區分布、前五區及散布圖也不可互換。[稻作](../quick/draw/FARMRICET.json)是圓面積與總量成正比的比例符號圖。
+
+default_url 為空時要查 routes 與限制。多指標卡可能需要先選設定。僅來源、僅連線、僅資料表及暫緩製圖的卡不提供直接製圖建議。另附的 ready 節錄圖只能用於其標示範圍。原有工坊疊圖、縣市子範圍及各版下載仍保留於原入口，不能與選單數量相加。
+
+執行 `python build.py` 從原有登錄清單重建。selection50.py 依實際繪圖方式分派推薦，catalog47.py、quick46.py 產生分頁。新增類型或變更資料應執行 `python -m unittest test_selection50 test_quick46 test_catalog47 test_draw49`。查核全部選單、來源、圖表型別、分頁完整性以及缺資料時的處理。測試只代表已登錄連結與表格的對應，外部 AI 跨站讀取能力須另行實測。

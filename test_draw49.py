@@ -10,7 +10,7 @@ from teaching_guide import load,SITE
 class WorldBrowser(unittest.TestCase):
     def test_all_menus(self):
         routes=0
-        for file in wb.DIR.glob('*.json'):
+        for file in wb.DIR.glob('WB-*.json'):
             k=file.stem
             menu=load(file)
             raw=Path('library/data/world/'+k+'.json').read_bytes()

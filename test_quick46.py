@@ -24,7 +24,7 @@ class Quick46(unittest.TestCase):
         for d in load('quick/index.json')['subjects'].values():
             self.assertIn(d['html'],menu)
         visited=set()
-        queue=[u for u in menu if u.startswith(SITE+'quick/')]
+        queue=[u for u in menu if u.startswith(SITE+'quick/') and u.endswith('.html')]
         while queue:
             url=queue.pop()
             if url in visited:continue
