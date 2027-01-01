@@ -16,7 +16,7 @@ Demographic and Health Surveys (DHS) Program, note: The DHS Program, Demographic
 Maternal mortality ratios are generally of unknown reliability, as are many other cause-specific mortality indicators. The ratios cannot be assumed to provide an exact estimate of maternal mortality.
 
 Maternal mortality ratios collected directly from Demographic and Health Surveys are presented in the survey year, but reference time of these maternal mortality ratios is for the seven years preceding the survey.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SH.STA.MMRT.NE.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022
 荷屬阿魯巴	ABW	0	0	0	0	0	0	缺值	缺值	缺值

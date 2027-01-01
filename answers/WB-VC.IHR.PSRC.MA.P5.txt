@@ -10,7 +10,7 @@ UNODC Research - Data Portal – Intentional Homicide, UN Office on Drugs and Cr
 Statistics reported to the United Nations in the context of its various surveys on crime levels and criminal justice trends are incidents of victimization that have been reported to the authorities in any given country. That means that this data is subject to the problems of accuracy of all official crime data. The survey results provide an overview of trends and interrelationships between various parts of the criminal justice system to promote informed decision-making in administration, nationally and internationally.
 
 The degree to which different societies apportion the level of culpability to acts resulting in death is also subject to variation. Consequently, the comparison between countries and regions of "intentional homicide", or unlawful death purposefully inflicted on a person by another person, is also a comparison of the extent to which different countries deem that a killing be classified as such, as well as the capacity of their legal systems to record it. Caution should therefore be applied when evaluating and comparing homicide data.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-VC.IHR.PSRC.MA.P5.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 荷屬阿魯巴	ABW	缺值	16.2650112499661	缺值	11.076895810718	8.37266742718396	缺值	缺值	缺值	缺值	缺值	缺值	缺值

@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Secondary school pupil-teacher ratio is the average number of pupils per teacher in secondary school.
 Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, publisher: UNESCO Institute for Statistics (UIS)
 The comparability of pupil-teacher ratios across countries is affected by the definition of teachers and by differences in class size by grade and in the number of hours taught, as well as the different practices countries employ such as part-time teachers, school shifts, and multi-grade classes. Moreover, the underlying enrollment levels are subject to a variety of reporting errors.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SE.SEC.ENRL.TC.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018
 荷屬阿魯巴	ABW	缺值	缺值	15.25432	14.1753	13.80075	缺值	缺值

@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-IC.FRM.CORR.ZS ｜ 企業與貿易｜Informal payments to public officials (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.CORR.ZS.json
-WB-IC.FRM.DURS ｜ 企業與貿易｜Time required to obtain an operating license (days) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.DURS.json
+WB-IC.FRM.DURS ｜ 企業與貿易｜Time required to obtain an operating license (days) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.DURS.json
 WB-IC.FRM.FEMM.ZS ｜ 企業與貿易｜Firms with female top manager (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.FEMM.ZS.json
 WB-IC.FRM.FEMO.ZS ｜ 企業與貿易｜Firms with female participation in ownership (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.FEMO.ZS.json
 WB-IC.FRM.FREG.ZS ｜ 企業與貿易｜Firms formally registered when operations started (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.FREG.ZS.json
 WB-IC.FRM.OUTG.ZS ｜ 企業與貿易｜Value lost due to electrical outages (% of sales for affected firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.OUTG.ZS.json
 WB-IC.GOV.DURS.ZS ｜ 企業與貿易｜Time spent dealing with the requirements of government regulations (% of senior management time) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.GOV.DURS.ZS.json
 WB-IC.TAX.GIFT.ZS ｜ 企業與貿易｜Firms expected to give gifts in meetings with tax officials (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.TAX.GIFT.ZS.json
-WB-IE.PPI.ENGY.CD ｜ 企業與貿易｜Investment in energy with private participation (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IE.PPI.ENGY.CD.json
-WB-IE.PPN.ENGY.CD ｜ 企業與貿易｜Public private partnerships investment in energy (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IE.PPN.ENGY.CD.json
-WB-IP.IDS.NRCT ｜ 基礎設施｜Industrial design applications, nonresident, by count ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.IDS.NRCT.json
-WB-IP.IDS.RSCT ｜ 基礎設施｜Industrial design applications, resident, by count ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.IDS.RSCT.json
-WB-IP.JRN.ARTC.SC ｜ 基礎設施｜Scientific and technical journal articles ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.JRN.ARTC.SC.json
-WB-IP.PAT.NRES ｜ 基礎設施｜Patent applications, nonresidents ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.PAT.NRES.json
-WB-IP.PAT.RESD ｜ 基礎設施｜Patent applications, residents ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.PAT.RESD.json
-WB-IP.TMK.NRCT ｜ 基礎設施｜Trademark applications, nonresident, by count ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.TMK.NRCT.json
-WB-IP.TMK.RSCT ｜ 基礎設施｜Trademark applications, resident, by count ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.TMK.RSCT.json
-WB-IQ.CPA.BREG.XQ ｜ 公共部門｜CPIA business regulatory environment rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.BREG.XQ.json
-WB-IQ.CPA.DEBT.XQ ｜ 公共部門｜CPIA debt policy rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.DEBT.XQ.json
-WB-IQ.CPA.ECON.XQ ｜ 公共部門｜CPIA economic management cluster average (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.ECON.XQ.json
+WB-IE.PPI.ENGY.CD ｜ 企業與貿易｜Investment in energy with private participation (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IE.PPI.ENGY.CD.json
+WB-IE.PPN.ENGY.CD ｜ 企業與貿易｜Public private partnerships investment in energy (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IE.PPN.ENGY.CD.json
+WB-IP.IDS.NRCT ｜ 基礎設施｜Industrial design applications, nonresident, by count ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.IDS.NRCT.json
+WB-IP.IDS.RSCT ｜ 基礎設施｜Industrial design applications, resident, by count ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.IDS.RSCT.json
+WB-IP.JRN.ARTC.SC ｜ 基礎設施｜Scientific and technical journal articles ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.JRN.ARTC.SC.json
+WB-IP.PAT.NRES ｜ 基礎設施｜Patent applications, nonresidents ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.PAT.NRES.json
+WB-IP.PAT.RESD ｜ 基礎設施｜Patent applications, residents ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.PAT.RESD.json
+WB-IP.TMK.NRCT ｜ 基礎設施｜Trademark applications, nonresident, by count ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.TMK.NRCT.json
+WB-IP.TMK.RSCT ｜ 基礎設施｜Trademark applications, resident, by count ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IP.TMK.RSCT.json
+WB-IQ.CPA.BREG.XQ ｜ 公共部門｜CPIA business regulatory environment rating (1=low to 6=high) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.BREG.XQ.json
+WB-IQ.CPA.DEBT.XQ ｜ 公共部門｜CPIA debt policy rating (1=low to 6=high) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.DEBT.XQ.json
+WB-IQ.CPA.ECON.XQ ｜ 公共部門｜CPIA economic management cluster average (1=low to 6=high) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.ECON.XQ.json

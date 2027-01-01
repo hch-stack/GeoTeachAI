@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 108 筆。本頁代碼 AFG 至 MMR。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD.txt
+第 1/2 頁，本頁 107 筆。本頁代碼 AFG 至 MLT。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD--2.txt
 服務業每位就業者附加價值（2015 年不變美元） ｜ 經濟與債務｜Services, value added per worker (constant 2015 US$) · WB-NV.SRV.EMPL.KD
 1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 180 筆
@@ -11,7 +11,7 @@ Services industries correspond to ISIC (Rev. 4) divisions 45-99 and includes who
 World Development Indicators database, World Bank (WB);
 ILOSTAT database, International Labour Organization (ILO)
 For comparability of individual sectors labor productivity is estimated according to national accounts conventions. However, there are still significant limitations on the availability of reliable data. Information on consistent series of output is not easily available, especially in low- and middle-income countries, because the definition, coverage, and methodology are not always consistent across countries. For more details, see Agriculture, forestry, and fishing, value added (constant 2015 US$) [NV.AGR.TOTL.KD], Industry (including construction), value added (constant 2015 US$) [NV.IND.TOTL.KD], and Services, value added (constant 2015 US$) [NV.SRV.TOTL.KD].
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.SRV.EMPL.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿富汗	AFG	缺值	缺值	2576.588739958128	3617.610978692	3870.9821188999376	3471.6931875340993	3386.2200445062895	3432.5352339682227	2818.155961055182	2930.15071218144	2886.51561817157	2795.5335620607157	缺值
@@ -121,4 +121,3 @@ For comparability of individual sectors labor productivity is estimated accordin
 北馬其頓	MKD	15118.299159884284	15646.355995869366	15773.724162760422	16719.580470744444	16798.608812337632	17260.021296133935	16956.130377134607	15969.482855912704	17240.072882293418	17031.81308927265	17503.131476624854	17701.20124295266	18200.33084571265
 馬利	MLI	4000.850675484211	3745.928483595559	3558.9944909943574	3447.795541070635	3151.261443955252	3387.762056345553	3074.9588728739523	4600.904794882442	4276.827830980209	3836.492893296415	3927.224791315243	4018.356311448939	4079.0472530067677
 馬爾他	MLT	缺值	44785.31600969708	46064.21896135162	50374.990934893736	54807.05875008139	58182.54458425075	57501.02261432361	54058.326230618004	59926.570591925956	58545.17066559602	61613.812203613845	62411.529798439275	64492.5038792431
-緬甸	MMR	缺值	缺值	缺值	2096.157723212685	3037.4763772152105	3400.5026192678315	3775.218141041311	3344.4715709506195	3169.6931908646584	3193.2441566476755	3132.1391795306354	3053.636145561668	2937.6338385549348

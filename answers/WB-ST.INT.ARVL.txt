@@ -12,7 +12,7 @@ Tourism can be either domestic or international. The data refers to internationa
 The data are from the World Tourism Organization (WTO), a United Nations agency. The data on inbound and outbound tourists refer to the number of arrivals and departures, not to the number of people traveling. Thus a person who makes several trips to a country during a given period is counted each time as a new arrival. The data on inbound tourism show the arrivals of nonresident tourists (overnight visitors) at national borders. When data on international tourists are unavailable or incomplete, the data show the arrivals of international visitors, which include tourists, same-day visitors, cruise passengers, and crew members.
 
 Sources and collection methods for arrivals differ across countries. In some cases data are from border statistics (police, immigration, and the like) and supplemented by border surveys. In other cases data are from tourism accommodation establishments. For some countries number of arrivals is limited to arrivals by air and for others to arrivals staying in hotels. Some countries include arrivals of nationals residing abroad while others do not. Caution should thus be used in comparing arrivals across countries.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-ST.INT.ARVL.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020
 荷屬阿魯巴	ABW	912000	1211000	1286000	1394000	1832000	1897000	1951000	缺值

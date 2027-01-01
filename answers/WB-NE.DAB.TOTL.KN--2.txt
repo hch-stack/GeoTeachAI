@@ -10,7 +10,7 @@ Gross national expenditure is the sum of household final consumption expenditure
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.DAB.TOTL.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 薩爾瓦多	SLV	14862458402	20532054500	21818047000	24208101200	24813453050.393852	27720250182	29499995553.48452	29989075447.1774	28095145058.54974	32107811693.494873	32371946721.526173	33022879745.24027	34153343932.70542	36838121012.47978

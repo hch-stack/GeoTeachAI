@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 33 筆。本頁代碼 STP 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN.txt
+第 2/2 頁，本頁 34 筆。本頁代碼 SSD 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN.txt
 固定資本形成毛額（當年本幣） ｜ 經濟與債務｜Gross fixed capital formation (current LCU) · WB-NE.GDI.FTOT.CN
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 181 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -10,9 +10,10 @@ Gross fixed capital formation includes acquisitions less disposals of fixed asse
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.FTOT.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+南蘇丹	SSD	缺值	缺值	缺值	缺值	3463118900	2486769300	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 聖多美普林西比	STP	缺值	缺值	缺值	缺值	899551000	833857000	1089769000	1077608000	1194317000	1098663000	1037946999.9999999	962056000	1286125000	1845099000
 蘇利南	SUR	缺值	缺值	缺值	缺值	4502000000	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 斯洛伐克	SVK	3199068000	5309621000	8511441999.999999	13623719000	15016619000	19547724000	19269161000	20499103000	18657522000	19968913000	23025700000	26111195000	26586288000	28077732000

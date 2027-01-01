@@ -7,7 +7,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-ST.INT.TRNX.CD.html
 International tourism expenditures for passenger transport items are expenditures of international outbound visitors in other countries for all services provided during international transportation by nonresident carriers. Also included are passenger services performed within an economy by nonresident carriers. Excluded are passenger services provided to nonresidents by resident carriers within the resident economies; these are included in travel items. In addition to the services covered by passenger fares--including fares that are a part of package tours but excluding cruise fares, which are included in travel--passenger services include such items as charges for excess baggage, vehicles, or other personal accompanying effects and expenditures for food, drink, or other items for which passengers make expenditures while on board carriers. Data are in current U.S. dollars.
 Yearbook of Tourism Statistics, Compendium of Tourism Statistics and data files, UN Tourism
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-ST.INT.TRNX.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020
 荷屬阿魯巴	ABW	6000000	17000000	24000000	18000000	15000000	13000000	10000000	4000000

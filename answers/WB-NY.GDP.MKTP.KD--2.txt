@@ -62,7 +62,7 @@ Rebasing of national accounts can alter the measured growth rate of an economy a
 
 
 To obtain comparable series of constant price data for computing aggregates, the World Bank rescales GDP and value added by industrial origin to a common reference year. Because rescaling changes the implicit weights used in forming regional and income group aggregates, aggregate growth rates are not comparable with those from earlier editions with different base years. Rescaling may result in a discrepancy between the rescaled GDP and the sum of the rescaled components. To avoid distortions in the growth rates, the discrepancy is left unallocated. As a result, the weighted average of the growth rates of the components generally does not equal the GDP growth rate.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.MKTP.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 冰島	ISL	9505724857.038214	9631144119.036863	12224638524.715706	15036829617.434067	15752089366.467884	17700486957.190662	20363166153.465233	20594942209.870472	19226227454.8966	20222255993.239162	22013401666.771843	23159630057.727425	22950972184.219448	23200155967.867245

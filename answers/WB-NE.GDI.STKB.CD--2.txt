@@ -10,7 +10,7 @@ Changes in inventories is the value of entries into inventories less the value o
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.STKB.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 尼日	NER	61337347.817448944	53891785.68700926	5457556.272984526	48845123.77094339	60453409.21920392	-24228208.01492328	66229605.87859217	-10163659.442940015	44585865.14798948	-122249323.71865633	121423362.03922223	29065082.787263956	215113402.26472738	126226851.57765976

@@ -13,7 +13,7 @@ The OECD PPP Programme, Organisation for Economic Co-operation and Development (
 Global PPP estimates provided by ICP are produced by the ICP Global Office and regional implementing agencies, based on data supplied by the national implementing agencies in the participating economies, and in accordance with the methodology recommended by the ICP Technical Advisory Group and approved by the ICP Governing Board. As such, these results are not produced by participating economies as part of their national official statistics.
 
 PPPs are not recommended to be used as: a precise measure to establish strict rankings of countries; a means of constructing national growth rates; a measure to generate output and productivity comparisons by industry; an indicator of the undervaluation or overvaluation of currencies; and as an equilibrium exchange rate.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-PA.NUS.PPP.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 馬紹爾群島	MHL	0.836403169044484	0.871660891157022	0.909565842321716	0.881310478413904	0.891188317524241	0.91253253634229	0.928503481734597	0.875481425661518	0.922454940074902	0.932999594999854	0.868723631908151	0.90256274115102	0.934487076940973	0.94237399835337

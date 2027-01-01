@@ -19,7 +19,7 @@ change in pension entitlements) that is not spent on final consumption. Gross sa
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GNS.ICTR.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 尼日	NER	65810210930.63082	97808499603.10806	214110305498.51318	467146114663.68353	943545223499.9354	1383764250005.1638	1902696071306.3586	2104475545786.5825	1557016960191.7583	1553784699977.5728	1836515570048.1267	1787020059925.5054	2089826650064.5532	缺值

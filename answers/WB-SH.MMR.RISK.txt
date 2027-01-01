@@ -11,7 +11,7 @@ UN Children's Fund (UNICEF), note: Trends in Maternal Mortality;
 UN Population Fund (UNFPA), note: Trends in Maternal Mortality;
 World Bank Group (WBG), note: Trends in Maternal Mortality
 The methodology differs from that used for previous estimates, so data should not be compared historically. Maternal mortality ratios are generally of unknown reliability, as are many other cause-specific mortality indicators. The probability cannot be assumed to provide an exact estimate of risk of maternal death.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SH.MMR.RISK.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	9	10	10	14	19	25	31	33	32	31	37	40

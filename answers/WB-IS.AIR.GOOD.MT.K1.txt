@@ -9,7 +9,7 @@ Air freight is the volume of freight, express, and diplomatic bags carried on ea
 Civil Aviation Statistics of the World, International Civil Aviation Organization (ICAO), uri: https://data.icao.int/newdataplus/#:~:text=ICAO%20data%20is%20comprised%20of,information%20about%20commercial%20air%20carriers;
 ICAO Staff estimates, International Civil Aviation Organization (ICAO), uri: https://data.icao.int/newdataplus/#:~:text=ICAO%20data%20is%20comprised%20of,information%20about%20commercial%20air%20carriers
 While ICAO aviation data provide a globally standardized and comprehensive view of air transport activity, several limitations affect their accuracy and comparability. Data quality depends on the completeness and consistency of country reporting, which can vary due to differences in national statistical capacity, regulatory environments, and adherence to ICAO definitions. Some countries may not report all relevant data, leading ICAO to estimate missing values using historical submissions and published schedules, which can introduce uncertainty. Changes in airline registration, mergers, or operational practices may also affect the attribution of traffic statistics. Additionally, the aggregation of scheduled and non-scheduled services, as well as the treatment of transit and transfer passengers, may differ across countries, impacting cross-country comparability.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IS.AIR.GOOD.MT.K1.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	9.3999996185	12.8999996185	7.813	缺值	108.019487128	33.102038592	29.5593487980126	20.0142059549175	19.878902393	12.020124731	2.444208	0.794172

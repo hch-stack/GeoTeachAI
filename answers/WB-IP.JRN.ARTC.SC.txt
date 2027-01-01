@@ -10,7 +10,7 @@ Science and Engineering Indicators, National Science Foundation (NSF), uri: http
 Because the bibliometric database is constantly updated, the National Center for Science and Engineering Statistics (NCSES) does not recommend comparing bibliometric data across different editions of the Science and Engineering Indicators publication. For each edition of Indicators, NCSES uses a fixed snapshot of the database. This means that although trends are comparable, the exact number of articles, citations, and other data will vary across editions. For more information about comparing fixed versus dynamic journal data sets, see Schneider et al. (2019). Data before 2003 is sourced from earlier editions of the Science and Engineering Indicators report and may not be strictly comparable with 2003-2022 data.
 
 The Scopus database is constructed from articles and conference proceedings with an English-language title and abstract; therefore, the database contains an unmeasurable bias because not all science and engineering (S&E) articles and conference proceedings meet the English language requirement (Elsevier 2020). (Source: https://ncses.nsf.gov/pubs/nsb202333/technical-appendix)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IP.JRN.ARTC.SC.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	4	9.15	27.68	21.19	88.54	138.21	140.25	168.21	157.05	168.85

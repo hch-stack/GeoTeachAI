@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Industrial design applications are applications to register an industrial design with a national or regional Intellectual Property (IP) offices and designations received by relevant offices through the Hague System.  A resident application refers to an application filed with the IP office of, or acting for, the state or jurisdiction in which the first named applicant in the application is resident. Design count is used to render application data for industrial applications across offices comparable, as some offices follow a single-class/single-design filing system while others have a multiple class/design filing system.
 Statistics Database, World Intellectual Property Organization (WIPO), uri: www.wipo.int/ipstats/, note: The International Bureau of WIPO assumes no responsibility with respect to the transformation of these data.
 Data are based on information supplied to World Intellectual Property Organization (WIPO) by IP offices in annual surveys, supplemented by data in national IP office reports. Data may be missing for some offices or periods.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IP.IDS.RSCT.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 安哥拉	AGO	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	46	缺值	缺值

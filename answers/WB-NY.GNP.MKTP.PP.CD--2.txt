@@ -16,7 +16,7 @@ The OECD PPP Programme, Organisation for Economic Co-operation and Development (
 Staff estimates, World Bank (WB);
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 World Economic Outlook database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GNP.MKTP.PP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 韓國	KOR	366923881554.456	625518917493.3883	898455762447.0526	1252868517546.456	1643600271106.3303	2036146853070.1692	2356598322355.614	2427242486630.215	2502426460819.7964	2707684033603.0117	2907489358714.002	3009535038122.9326	3214777067085.4556	3328390744443.6445

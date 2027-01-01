@@ -10,7 +10,7 @@ Final consumption expenditure is expenditure on goods and services by resident i
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.TOTL.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 茅利塔尼亞	MRT	2554299807.642071	2150172044.623032	2780785700.2834516	3189937961.4984593	4025981698.2677016	4852688127.919145	5425882189.775965	5643056799.218956	5638067117.178678	6074287792.382694	6453213285.326279	6701695377.997839	6942770917.72966	7273591802.127455

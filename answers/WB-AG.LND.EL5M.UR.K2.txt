@@ -7,7 +7,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-AG.LND.EL5M.UR.K2.html
 Urban land area below 5m is the total urban land area in square kilometers where the elevation is 5 meters or less.
 Low Elevation Coastal Zone (LECZ) Urban-Rural Population and Land Area Estimates, Version 3, Center For International Earth Science Information Network (CIESIN) - Columbia University, uri: https://www.earthdata.nasa.gov/data/catalog/sedac-ciesin-sedac-lecz-urplaev3-3.00, publisher: NASA Socioeconomic Data and Applications Center (SEDAC), date published: 2021
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-AG.LND.EL5M.UR.K2.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	2000	2015
 荷屬阿魯巴	ABW	6.1584995822	7.01444219565	7.53031525528

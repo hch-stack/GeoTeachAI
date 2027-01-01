@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 Adjusted net national income is GNI minus consumption of fixed capital and natural resources depletion. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time.  This indicator is expressed in United States dollars.
 Staff estimates, World Bank (WB);
 The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.ADJ.NNTY.PC.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
 索馬利亞	SOM	93.83333409876064	缺值	缺值	缺值	缺值	284.3309780062234	305.64895948554556	330.3661430372577	332.6728523486242	356.3946312864973

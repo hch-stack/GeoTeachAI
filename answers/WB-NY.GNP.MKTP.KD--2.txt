@@ -10,7 +10,7 @@ Gross national income is the total income earned by all residents within an econ
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GNP.MKTP.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 茅利塔尼亞	MRT	2275349561.46402	2894655331.7341733	3130003257.1000633	4490456151.886618	5693792500.811333	6001696609.236228	8161051437.848526	8813432555.882807	9428674805.081188	9207979873.329191	8873290291.116251	9955914274.66347	10788922145.972042	12039571169.980864

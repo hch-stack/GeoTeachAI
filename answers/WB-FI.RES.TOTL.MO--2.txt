@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-FI.RES.TOTL.MO.html
 Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This item is expressed in terms of the number of months of imports of goods and services they could pay for [X/(Imports/12)].
 International Financial Statistics database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-FI.RES.TOTL.MO.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 蒙古	MNG	缺值	3.439979017510341	3.067522082604533	2.4543066188737144	6.106577971575734	2.5124177884718306	4.206950386324103	4.670201972724543	6.104466120838857	4.46213256512366	2.8982235761862563	3.633902487781935	3.334850335627295	4.151283018658851

@@ -19,7 +19,7 @@ For most countries central government finance data have been consolidated into o
 
 
 Data on government revenue and expense are collected by the IMF through questionnaires to member countries and by the Organisation for Economic Co-operation and Development (OECD). Despite IMF efforts to standardize data collection, statistics are often incomplete, untimely, and not comparable across countries.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-GC.REV.XGRT.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 南非	ZAF	76173000000	137185000000	242957000000	472663000000	779768860472.7109	1310643773933.2898	1521233398699.45	1625550573814.9802	1547219229345.88	1863865269797.2712	1999384989621.72	2105826748997.77	2161496449927.0415

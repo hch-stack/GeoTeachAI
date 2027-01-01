@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-EG.USE.COMM.GD.PP.KD.html
 Energy use per PPP GDP is the kilogram of oil equivalent of energy use per constant PPP GDP. Energy use refers to use of primary energy before transformation to other end-use fuels, which is equal to indigenous production plus imports and stock changes, minus exports and fuels supplied to ships and aircraft engaged in international transport. PPP GDP is gross domestic product converted to 2021 constant international dollars using purchasing power parity rates. An international dollar has the same purchasing power over GDP as a U.S. dollar has in the United States.
 IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-EG.USE.COMM.GD.PP.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 安哥拉	AGO	60.49174526653039	77.38841228975151	65.43529227574362	46.74496979579346	46.32526738762299	47.70608673271429	42.21040957847345	45.73091768155072	47.5567578819815	49.39647917113363	50.00215543953771	52.20923271475204	48.4581637884513

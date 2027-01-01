@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SE.ENR.SECO.FM.ZS.html
 Gender parity index for gross enrollment ratio in secondary education is the ratio of girls to boys enrolled at secondary level in public and private schools.
 Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, publisher: UNESCO Institute for Statistics (UIS)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SE.ENR.SECO.FM.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
 荷屬阿魯巴	ABW	缺值	缺值	1.03342998027802	1.00364005565643	1.05181002616882	缺值	缺值	缺值	缺值	缺值

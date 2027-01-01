@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 105 筆。本頁代碼 ABW 至 LKA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.txt
+第 1/2 頁，本頁 104 筆。本頁代碼 ABW 至 LCA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD--2.txt
 製造業附加價值（2015 年不變美元） ｜ 經濟與債務｜Manufacturing, value added (constant 2015 US$) · WB-NV.IND.MANF.KD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 193 筆
@@ -12,7 +12,7 @@ Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
 Ideally, industrial output should be measured through regular censuses and surveys of firms. But in most developing countries such surveys are infrequent, so earlier survey results must be extrapolated using an appropriate indicator. The choice of sampling unit, which may be the enterprise (where responses may be based on financial records) or the establishment (where production units may be recorded separately), also affects the quality of the data. Moreover, much industrial production is organized in unincorporated or owner-operated ventures that are not captured by surveys aimed at the formal sector. Even in large industries, where regular surveys are more likely, evasion of excise and other taxes and nondisclosure of income lower the estimates of value added. Such problems become more acute as countries move from state control of industry to private enterprise, because new firms and growing numbers of established firms fail to report. In accordance with the System of National Accounts, output should include all such unreported activity as well as the value of illegal activities and other unrecorded, informal, or small-scale operations. Data on these activities need to be collected using techniques other than conventional surveys of firms.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.IND.MANF.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	缺值	缺值	缺值	缺值	106228491.62011173	126237305.20745367	122485362.50881796	107351883.78958376	117264602.86438002	125259858.99555752	123719012.06174691	缺值	缺值
@@ -119,4 +119,3 @@ Ideally, industrial output should be measured through regular censuses and surve
 黎巴嫩	LBN	缺值	2067680233.695756	2433128910.1093607	3029669764.3310776	4073311453.969416	4018582380.762852	3621606602.817259	3109134095.4248896	2431920914.3663216	2265218929.9132233	缺值	缺值	缺值	缺值
 利比亞	LBY	缺值	缺值	缺值	缺值	2765706774.3795404	2017289188.4651864	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 聖露西亞	LCA	42945546.8574514	41359150.10799136	37700786.357091434	42473462.38300935	44403005.75953923	52533333.33333333	57454787.61699064	57309413.24694025	57298776.09791217	59677951.7638589	62039398.84809216	62213138.9488841	62801727.86177107	64468214.54283659
-斯里蘭卡	LKA	3684623508.552137	5635214584.812765	7940676126.489011	9014041086.102999	11782671768.333677	13765023835.27806	15482720690.712425	15796753080.925863	15391725004.443024	16530730215.863668	14436408078.551285	13979057652.614902	15048723720.966211	15986400543.854658

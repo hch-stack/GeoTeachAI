@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 136 筆。本頁代碼 ABW 至 PLW。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD.txt
+第 1/2 頁，本頁 135 筆。本頁代碼 ABW 至 PHL。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD--2.txt
 資本帳淨額（國際收支，當年美元） ｜ 經濟與債務｜Net capital account (BoP, current US$) · WB-BN.TRF.KOGT.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 189 筆
@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-BN.TRF.KOGT.CD.html
 Net capital account records acquisitions and disposals of nonproduced nonfinancial assets, such as land sold to embassies and sales of leases and licenses, as well as capital transfers, including government debt forgiveness. The use of the term capital account in this context is designed to be consistent with the System of National Accounts, which distinguishes between capital transactions and financial transactions. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.
 Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-BN.TRF.KOGT.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	-5.82076609134676E-11	9484006.70391061	15982266.1029155	3519553.07262569	缺值	-98787.4179115253	1524499.2914026	12202749.0702629	16356291.8906507	-8748902.59963765	-823914.096343302	8797502.76988449	27867243.4248102
@@ -147,4 +147,3 @@ Balance of Payments Statistics Yearbook and data files, International Monetary F
 巴拿馬	PAN	缺值	8500000	1700000	15800000	42500000	26900000	22650278.04	22118534.93	11094357	4313800	8864160.41	9166148.65	2646955.3	2310486.99
 秘魯	PER	50000000	65461170	16459000	6269000	7264164.85	5882077	11480514	8171396	4532421	12548909	6829949	8840361	11655223	227894787
 菲律賓	PHL	缺值	缺值	122000000	79273500.0000001	88493000.0000001	84274409.39	64861889.5874196	126951662.0055	63222186.9520898	79869692.9820897	23403354.0899999	74458106.51	63067282.27	88736088.19
-帛琉	PLW	缺值	缺值	缺值	50971681.4639728	29814073	21345131.25	82619000	34854000	26765000	21133000	20482000	12735000	55339000	54686000

@@ -11,7 +11,7 @@ Due to changes in input data and methods, the revisions of the data are not comp
 
 
 The current estimates for 2020 and 2021 are likely underestimated in countries where high-quality vital registration data was lacking at the time of GHE2021 production. This is because the modeled estimates cannot fully account for deaths from the four major NCDs indirectly attributed to the COVID-19 pandemic. Therefore, the data for 2020 and 2021 should be interpreted with caution.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SH.DYN.NCOM.FE.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021
 阿富汗	AFG	40	39.9	36.1	34.1	34.3	34.2	34.3	33.5

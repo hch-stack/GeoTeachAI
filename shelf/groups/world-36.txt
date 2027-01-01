@@ -3,7 +3,7 @@ WB-SE.TER.CUAT.MS.ZS ｜ 教育｜Educational attainment, at least Master's or e
 WB-SE.TER.CUAT.ST.FE.ZS ｜ 教育｜Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.ST.FE.ZS.json
 WB-SE.TER.CUAT.ST.MA.ZS ｜ 教育｜Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.ST.MA.ZS.json
 WB-SE.TER.CUAT.ST.ZS ｜ 教育｜Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.ST.ZS.json
-WB-SE.TER.ENRL.TC.ZS ｜ 教育｜Pupil-teacher ratio, tertiary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRL.TC.ZS.json
+WB-SE.TER.ENRL.TC.ZS ｜ 教育｜Pupil-teacher ratio, tertiary ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRL.TC.ZS.json
 WB-SE.TER.ENRR ｜ 教育｜School enrollment, tertiary (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRR.json
 WB-SE.TER.ENRR.FE ｜ 教育｜School enrollment, tertiary, female (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRR.FE.json
 WB-SE.TER.ENRR.MA ｜ 教育｜School enrollment, tertiary, male (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRR.MA.json

@@ -121,7 +121,8 @@ def publish():
             alternatives[k].append({f:entry[f] for f in ['title','use','limit','url']})
     compare=related41.links()
     assert compare.keys()<=cards.keys()
-    import wdi47, check_wdi48
+    import wdi47, check_wdi48, wdi49
+    comparisons=load("guide/cross49.json")["cards"]
     rules=check_wdi48.recommendations()
     geo={r[0] for r in load('geo/world.json') if not r[0].startswith('_')}
     if set(rules)!={k for k in wdi47.LABELS if not cards[k]['charts']}:
@@ -135,7 +136,7 @@ def publish():
         sources=c.get('links') or c.get('sources') or [c['source']]
         settings=dict(plots=c.get('charts',{}) if 'group' in c else {},charts=charts[key],maps=overlays[key])
         ready=static.get(key,[])
-        has_plot=any(settings.values())
+        has_plot=any(settings.values()) or key in wdi49.EXTRA
         status={'D':'僅來源','E':'需連線'}.get(grade,'現成圖' if ready else '可製圖' if has_plot else '有數據')
         if key=='R3901':
             status='現成前五州圖，完整資料需連線'
@@ -159,6 +160,7 @@ def publish():
                 assessment=check_wdi48.assess(load('library/data/world/'+key+'.json'),rules[key],geo)
                 assessment['coverage_fields']=['year','non_null','mapped','distinct_mapped']
                 record['chart_review']=assessment
+            wdi49.publish(c,record,comparisons)
             if 'note' in z:
                 record['reading_note']=z['note']
         if key=='G-WB5104':

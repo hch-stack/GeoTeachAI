@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 40 筆。本頁代碼 SGP 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.CN.txt
+第 2/2 頁，本頁 41 筆。本頁代碼 SEN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.CN.txt
 一般政府最終消費支出（當年本幣） ｜ 經濟與債務｜General government final consumption expenditure (current LCU) · WB-NE.CON.GOVT.CN
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 187 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -10,9 +10,10 @@ Final consumption expenditure is expenditure on goods and services by resident i
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.GOVT.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+塞內加爾	SEN	343859918580	388865064000	516151737600	722596318200	1129730880200	1929852000000	2275657000000	2471302000000	2389057000000	2601443000000	3115620000000	3569250000000	4008683000000	4197643944000
 新加坡	SGP	6707300000	10269700000	17398300000	21053500000	31689500000	43152800000	50676300000	52707800000	59073700000	62419400000	64722700000	67556000000	76956900000	80940900000
 索羅門群島	SLB	缺值	缺值	缺值	1461916500	2284825500	3060528600	3447158100	3656037100	3169611100	3115455800	3164992500	3510274800	3507149900	缺值
 獅子山	SLE	7674000	57869000	190675000	737580800	1142161900	2328857700	3301330100	4131749700.0000005	5099693000	6039149900	6686177900	7518401800	8850668400	10057522200

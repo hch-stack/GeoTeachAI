@@ -18,7 +18,7 @@ Because the indicator relies on information from donors, it is not necessarily c
 The nominal values may overstate the real value of aid to recipients. Changes in international prices and exchange rates can reduce the purchasing power of aid. Tying aid, still prevalent though declining in importance, also tends to reduce its purchasing power. Tying requires recipients to purchase goods and services from the donor country or from a specified group of countries. Such arrangements prevent a recipient from misappropriating or mismanaging aid receipts, but they may also be motivated by a desire to benefit donor country suppliers.
 
 The aggregates refer to World Bank classifications of economies and therefore may differ from those of the OECD.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DT.ODA.ODAT.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 新加坡	SGP	-1740000.0095367401	16659999.847412098	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

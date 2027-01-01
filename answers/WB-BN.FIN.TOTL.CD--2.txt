@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-BN.FIN.TOTL.CD.html
 The net financial account shows net acquisition and disposal of financial assets and liabilities. It measures how net lending to or borrowing from nonresidents is financed, and is conceptually equal to the sum of the balances on the current and capital accounts. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.
 Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-BN.FIN.TOTL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 茅利塔尼亞	MRT	-60787257.0060415	16159566.4068019	缺值	缺值	缺值	-1062763040.27356	-793661931.302536	981635482.115551	-327288110.854709	-523300441.133667	-1210595842.674	-490012816.029292	-795077250.968083	缺值

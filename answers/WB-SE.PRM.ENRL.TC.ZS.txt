@@ -10,7 +10,7 @@ World Bank WDI · CC BY 4.0
 Primary school pupil-teacher ratio is the average number of pupils per teacher at this level, based on headcounts of both pupils and teachers.
 Stat Bulk Data Download Service, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://uis.unesco.org/bdds, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11
 The comparability of pupil-teacher ratios across countries is affected by differences in the definition of teachers, class sizes across grades, teaching hours, and practices such as the employment of part-time teachers, multiple school shifts, and multigrade classes. The pupil-teacher ratio should not be interpreted as the average class size. In addition, underlying enrollment data may be subject to reporting errors.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SE.PRM.ENRL.TC.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	缺值	19.0596694946289	18.077600479126	16.82253074646	15.57235772	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

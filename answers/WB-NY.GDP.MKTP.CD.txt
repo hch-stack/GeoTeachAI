@@ -32,7 +32,7 @@ While GDP estimates based on the production approach are generally more reliable
 
 
 Among the difficulties faced by compilers of national accounts is the extent of unreported economic activity in the informal or secondary economy. In developing countries a large share of agricultural output is either not exchanged (because it is consumed within the household) or not exchanged for money.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.MKTP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	764804469.273743	1320670391.0614524	1873452513.9664805	2360017318.435754	2453597206.7039104	2962906703.9106145	3276187709.4972067	3347561731.8435755	2461055865.9217877	2889307262.5698323	3326670391.0614524	3746575418.9944134	4119391710.0972404	4358268324.94338

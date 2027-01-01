@@ -1,0 +1,2508 @@
+{
+  "id": "WB-EG.ELC.RNWX.KH",
+  "decision": "暫緩製圖",
+  "upstream_cause_confirmed": false,
+  "wdi": {
+    "url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
+    "sha256": "f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb",
+    "member_date": "2026-12-18",
+    "sources": {
+      "EG.ELC.HYRO.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25",
+      "EG.ELC.RNEW.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25",
+      "EG.ELC.RNWX.KH": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25",
+      "EG.ELC.RNWX.ZS": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25"
+    },
+    "matching_notes": {
+      "WDIcountry-series.csv": {
+        "EG.ELC.RNWX.KH": [],
+        "EG.ELC.RNWX.ZS": [],
+        "EG.ELC.RNEW.ZS": [
+          {
+            "CountryCode": "AGO",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ARG",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ARM",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "BEL",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "BEN",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "BFA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: UN Energy Statistics (2014)"
+          },
+          {
+            "CountryCode": "BOL",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "CHE",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "CIV",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "CMR",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "COD",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "COG",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "COL",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "CZE",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "DEU",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "DZA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ESP",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ETH",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "FRA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "GAB",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "GBR",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "GEO",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "GNQ",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: UN Energy Statistics (2014)"
+          },
+          {
+            "CountryCode": "GRC",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "IND",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "IRL",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "IRQ",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ITA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "JAM",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "KGZ",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "KHM",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "KOR",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "LAO",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: UN Energy Statistics (2014)"
+          },
+          {
+            "CountryCode": "LBN",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "LTU",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "LUX",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "MKD",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "MNG",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "MOZ",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "MYS",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "NAM",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "NGA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "NOR",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "NPL",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "PAK",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "POL",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "PRY",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "RUS",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "SDN",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "SUR",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: UN Energy Statistics (2014)"
+          },
+          {
+            "CountryCode": "SVK",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "TGO",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "TJK",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "TKM",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "TUN",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "TZA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "UGA",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: UN Energy Statistics (2014)"
+          },
+          {
+            "CountryCode": "UKR",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "UZB",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "VEN",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "VNM",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ZAF",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ZMB",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          },
+          {
+            "CountryCode": "ZWE",
+            "SeriesCode": "EG.ELC.RNEW.ZS",
+            "DESCRIPTION": "Sources: World Energy Statistics and Balances, IEA (2014)"
+          }
+        ],
+        "EG.ELC.HYRO.ZS": []
+      },
+      "WDIseries-time.csv": {
+        "EG.ELC.RNWX.KH": [],
+        "EG.ELC.RNWX.ZS": [],
+        "EG.ELC.RNEW.ZS": [],
+        "EG.ELC.HYRO.ZS": []
+      },
+      "WDIfootnote.csv": {
+        "EG.ELC.RNWX.KH": [],
+        "EG.ELC.RNWX.ZS": [],
+        "EG.ELC.RNEW.ZS": [],
+        "EG.ELC.HYRO.ZS": []
+      }
+    },
+    "tolerance_pp": "1E-12",
+    "archive_including_aggregates": {
+      "negative_cells": 628,
+      "codes": 101,
+      "max_error_pp": "2.21E-14"
+    }
+  },
+  "eurostat": {
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_bal_peh?unit=GWH&nrg_bal=GEP&time=1990&time=1995&time=2000&time=2005&time=2010&time=2015&time=2018&time=2019&time=2020&time=2021",
+    "sha256": "2a4163051a2fe669fc33ecc1fe42aa404561d295dc232350ff4d92a65ad06ab0",
+    "updated": "2026-12-17T23:00:00+0100",
+    "labels": {
+      "TOTAL": "Total",
+      "RA000": "Renewables and biofuels",
+      "RA100": "Hydro",
+      "RA130": "Pumped hydro power"
+    },
+    "amount_and_shares_match": 15,
+    "counts": {
+      "outside": 99,
+      "exact": 16,
+      "different": 10,
+      "missing": 4
+    }
+  },
+  "local": {
+    "years": [
+      "1990",
+      "1995",
+      "2000",
+      "2005",
+      "2010",
+      "2015",
+      "2018",
+      "2019",
+      "2020",
+      "2021"
+    ],
+    "economies": 209,
+    "nonempty": 1937,
+    "negative_economies": 64,
+    "negative_cells": 129,
+    "by_year": {
+      "1990": 17,
+      "1995": 18,
+      "2000": 15,
+      "2005": 20,
+      "2010": 12,
+      "2015": 11,
+      "2018": 10,
+      "2019": 5,
+      "2020": 8,
+      "2021": 13
+    },
+    "max_error_pp": "1.98E-14"
+  },
+  "cases": [
+    {
+      "economy": "AGO",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-11710000",
+        "EG.ELC.RNWX.ZS": "-0.8103806228373702",
+        "EG.ELC.RNEW.ZS": "62.3038062283737",
+        "EG.ELC.HYRO.ZS": "63.11418685121107"
+      },
+      "error_pp": "2E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "AGO",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-21700000",
+        "EG.ELC.RNWX.ZS": "-0.8229048160788776",
+        "EG.ELC.RNEW.ZS": "83.43951459992415",
+        "EG.ELC.HYRO.ZS": "84.26241941600303"
+      },
+      "error_pp": "2.4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "AGO",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-17410000",
+        "EG.ELC.RNWX.ZS": "-0.31950816663608",
+        "EG.ELC.RNEW.ZS": "67.6379152138007",
+        "EG.ELC.HYRO.ZS": "67.95742338043678"
+      },
+      "error_pp": "0E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "AGO",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-196590000",
+        "EG.ELC.RNWX.ZS": "-2.0233635240839853",
+        "EG.ELC.RNEW.ZS": "52.30969534787978",
+        "EG.ELC.HYRO.ZS": "54.33305887196377"
+      },
+      "error_pp": "4.7E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-4692000000",
+        "EG.ELC.RNWX.ZS": "-9.197475202885483",
+        "EG.ELC.RNEW.ZS": "35.25110753910691",
+        "EG.ELC.HYRO.ZS": "44.4485827419924"
+      },
+      "error_pp": "7E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-6795000000",
+        "EG.ELC.RNWX.ZS": "-10.114466887959393",
+        "EG.ELC.RNEW.ZS": "40.1140203331299",
+        "EG.ELC.HYRO.ZS": "50.22848722108929"
+      },
+      "error_pp": "3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-6655690000",
+        "EG.ELC.RNWX.ZS": "-7.478807560060228",
+        "EG.ELC.RNEW.ZS": "33.03178865990966",
+        "EG.ELC.HYRO.ZS": "40.510596219969884"
+      },
+      "error_pp": "4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-7171090000",
+        "EG.ELC.RNWX.ZS": "-6.7799544289914815",
+        "EG.ELC.RNEW.ZS": "33.72057029942611",
+        "EG.ELC.HYRO.ZS": "40.500524728417595"
+      },
+      "error_pp": "3.5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-6297520000",
+        "EG.ELC.RNWX.ZS": "-4.997436813077808",
+        "EG.ELC.RNEW.ZS": "28.633480141253028",
+        "EG.ELC.HYRO.ZS": "33.630916954330836"
+      },
+      "error_pp": "0E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-5531080000",
+        "EG.ELC.RNWX.ZS": "-3.802814771016246",
+        "EG.ELC.RNEW.ZS": "24.420524314698824",
+        "EG.ELC.HYRO.ZS": "28.22333908571507"
+      },
+      "error_pp": "0E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARG",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-3952390000",
+        "EG.ELC.RNWX.ZS": "-2.692363760217984",
+        "EG.ELC.RNEW.ZS": "25.037881471389646",
+        "EG.ELC.HYRO.ZS": "27.730245231607633"
+      },
+      "error_pp": "3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ARM",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-100000",
+        "EG.ELC.RNWX.ZS": "-0.001583029919265474",
+        "EG.ELC.RNEW.ZS": "28.06553743865759",
+        "EG.ELC.HYRO.ZS": "28.067120468576856"
+      },
+      "error_pp": "5.26E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "BEL",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-342000000",
+        "EG.ELC.RNWX.ZS": "-0.4822131043526077",
+        "EG.ELC.RNEW.ZS": "0.7825388096950214",
+        "EG.ELC.HYRO.ZS": "1.264751914047629"
+      },
+      "error_pp": "1E-16",
+      "eurostat": {
+        "geo": "BE",
+        "GWh": {
+          "TOTAL": "70923.000",
+          "RA000": "555.000",
+          "RA100": "266.000",
+          "RA130": "631.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-342.000",
+        "max_share_error_pp": "1.18903599679E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "BEL",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-562000000",
+        "EG.ELC.RNWX.ZS": "-0.7552951295559617",
+        "EG.ELC.RNEW.ZS": "0.8977529297924953",
+        "EG.ELC.HYRO.ZS": "1.653048059348457"
+      },
+      "error_pp": "0E-16",
+      "eurostat": {
+        "geo": "BE",
+        "GWh": {
+          "TOTAL": "74408.000",
+          "RA000": "668.000",
+          "RA100": "338.000",
+          "RA130": "892.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-562.000",
+        "max_share_error_pp": "1.55144608107E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "BEN",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-370000",
+        "EG.ELC.RNWX.ZS": "-0.44047619047619047",
+        "EG.ELC.RNEW.ZS": "1.9404761904761905",
+        "EG.ELC.HYRO.ZS": "2.380952380952381"
+      },
+      "error_pp": "3E-17",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "BEN",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-250000",
+        "EG.ELC.RNWX.ZS": "-0.23364485981308408",
+        "EG.ELC.RNEW.ZS": "0.7009345794392523",
+        "EG.ELC.HYRO.ZS": "0.9345794392523363"
+      },
+      "error_pp": "8E-17",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "BFA",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-530000",
+        "EG.ELC.RNWX.ZS": "-0.10251450676982592",
+        "EG.ELC.RNEW.ZS": "19.433268858800773",
+        "EG.ELC.HYRO.ZS": "19.535783365570598"
+      },
+      "error_pp": "9.2E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "BFA",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-260000",
+        "EG.ELC.RNWX.ZS": "-0.030588235294117645",
+        "EG.ELC.RNEW.ZS": "13.851764705882353",
+        "EG.ELC.HYRO.ZS": "13.882352941176471"
+      },
+      "error_pp": "3.55E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "BOL",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-13970000",
+        "EG.ELC.RNWX.ZS": "-0.3600515463917526",
+        "EG.ELC.RNEW.ZS": "49.768814432989686",
+        "EG.ELC.HYRO.ZS": "50.128865979381445"
+      },
+      "error_pp": "6.4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "CHE",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-745000000",
+        "EG.ELC.RNWX.ZS": "-1.3262363370954533",
+        "EG.ELC.RNEW.ZS": "53.82561327304447",
+        "EG.ELC.HYRO.ZS": "55.15184961013993"
+      },
+      "error_pp": "6.7E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "CHE",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-203000000",
+        "EG.ELC.RNWX.ZS": "-0.3220586368828532",
+        "EG.ELC.RNEW.ZS": "56.71563650209417",
+        "EG.ELC.HYRO.ZS": "57.03769513897703"
+      },
+      "error_pp": "6.8E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "CIV",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-3800000",
+        "EG.ELC.RNWX.ZS": "-0.06688963210702341",
+        "EG.ELC.RNEW.ZS": "25.227952825206827",
+        "EG.ELC.HYRO.ZS": "25.294842457313855"
+      },
+      "error_pp": "4.59E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "CMR",
+      "year": "2019",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-119600000",
+        "EG.ELC.RNWX.ZS": "-1.5931796989476488",
+        "EG.ELC.RNEW.ZS": "68.06180897828693",
+        "EG.ELC.HYRO.ZS": "69.65498867723458"
+      },
+      "error_pp": "1.2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "CMR",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-329430000",
+        "EG.ELC.RNWX.ZS": "-4.243044822256569",
+        "EG.ELC.RNEW.ZS": "65.8110510046368",
+        "EG.ELC.HYRO.ZS": "70.05409582689336"
+      },
+      "error_pp": "9E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COD",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-190290000",
+        "EG.ELC.RNWX.ZS": "-2.577058504875406",
+        "EG.ELC.RNEW.ZS": "97.32814192849403",
+        "EG.ELC.HYRO.ZS": "99.90520043336944"
+      },
+      "error_pp": "4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COD",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-325880000",
+        "EG.ELC.RNWX.ZS": "-4.113607674829589",
+        "EG.ELC.RNEW.ZS": "94.80080787679879",
+        "EG.ELC.HYRO.ZS": "98.91441555162838"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COD",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-147970000",
+        "EG.ELC.RNWX.ZS": "-1.6523729759910664",
+        "EG.ELC.RNEW.ZS": "97.91211613623673",
+        "EG.ELC.HYRO.ZS": "99.5644891122278"
+      },
+      "error_pp": "3.6E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COD",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-528080000",
+        "EG.ELC.RNWX.ZS": "-4.2239641657334825",
+        "EG.ELC.RNEW.ZS": "95.37609982402816",
+        "EG.ELC.HYRO.ZS": "99.60006398976164"
+      },
+      "error_pp": "2.5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COD",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1210180000",
+        "EG.ELC.RNWX.ZS": "-9.18054923380367",
+        "EG.ELC.RNEW.ZS": "90.43255955090275",
+        "EG.ELC.HYRO.ZS": "99.61310878470641"
+      },
+      "error_pp": "1E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COG",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-212460000",
+        "EG.ELC.RNWX.ZS": "-71.05685618729098",
+        "EG.ELC.RNEW.ZS": "28.608695652173914",
+        "EG.ELC.HYRO.ZS": "99.66555183946488"
+      },
+      "error_pp": "1.4E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COG",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-16620000",
+        "EG.ELC.RNWX.ZS": "-0.6343511450381679",
+        "EG.ELC.RNEW.ZS": "41.12137404580153",
+        "EG.ELC.HYRO.ZS": "41.75572519083969"
+      },
+      "error_pp": "7.9E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COL",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-97470000",
+        "EG.ELC.RNWX.ZS": "-0.22598594978090006",
+        "EG.ELC.RNEW.ZS": "74.13816048781618",
+        "EG.ELC.HYRO.ZS": "74.36414643759709"
+      },
+      "error_pp": "9.94E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COL",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-2320880000",
+        "EG.ELC.RNWX.ZS": "-2.952923812916688",
+        "EG.ELC.RNEW.ZS": "58.84156954552394",
+        "EG.ELC.HYRO.ZS": "61.79449335844064"
+      },
+      "error_pp": "1.2E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "COL",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1370420000",
+        "EG.ELC.RNWX.ZS": "-1.7138176406588046",
+        "EG.ELC.RNEW.ZS": "73.2358465790428",
+        "EG.ELC.HYRO.ZS": "74.94966421970162"
+      },
+      "error_pp": "1.54E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "CZE",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-288000000",
+        "EG.ELC.RNWX.ZS": "-0.4603654150481945",
+        "EG.ELC.RNEW.ZS": "1.855848079413034",
+        "EG.ELC.HYRO.ZS": "2.3162134944612287"
+      },
+      "error_pp": "2E-16",
+      "eurostat": {
+        "geo": "CZ",
+        "GWh": {
+          "TOTAL": "62559.000",
+          "RA000": "1161.000",
+          "RA100": "1161.000",
+          "RA130": "288.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-288.000",
+        "max_share_error_pp": "9.9798590131E-17",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "DEU",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-698000000",
+        "EG.ELC.RNWX.ZS": "-0.12690562984645876",
+        "EG.ELC.RNEW.ZS": "3.4713598720034904",
+        "EG.ELC.HYRO.ZS": "3.5982655018499496"
+      },
+      "error_pp": "4.4E-16",
+      "eurostat": {
+        "geo": "DE",
+        "GWh": {
+          "TOTAL": "550015.000",
+          "RA000": "19093.000",
+          "RA100": "17426.000",
+          "RA130": "2365.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-698.000",
+        "max_share_error_pp": "4.13886893994E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "DEU",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-318000000",
+        "EG.ELC.RNWX.ZS": "-0.05918657544241035",
+        "EG.ELC.RNEW.ZS": "4.826497718152783",
+        "EG.ELC.HYRO.ZS": "4.885684293595194"
+      },
+      "error_pp": "6.5E-16",
+      "eurostat": {
+        "geo": "DE",
+        "GWh": {
+          "TOTAL": "537284.000",
+          "RA000": "25932.000",
+          "RA100": "21780.000",
+          "RA130": "4470.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-318.000",
+        "max_share_error_pp": "3.96617059134E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "DZA",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1120000",
+        "EG.ELC.RNWX.ZS": "-0.002448943892946167",
+        "EG.ELC.RNEW.ZS": "0.378011982332619",
+        "EG.ELC.HYRO.ZS": "0.3804609262255652"
+      },
+      "error_pp": "3.3E-17",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ESP",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-152000000",
+        "EG.ELC.RNWX.ZS": "-0.10005068356996637",
+        "EG.ELC.RNEW.ZS": "17.1349960177195",
+        "EG.ELC.HYRO.ZS": "17.23504670128947"
+      },
+      "error_pp": "3.63E-15",
+      "eurostat": {
+        "geo": "ES",
+        "GWh": {
+          "TOTAL": "151923.000",
+          "RA000": "26035.000",
+          "RA100": "25470.000",
+          "RA130": "714.000"
+        },
+        "status": "different",
+        "residual_GWh": "-149.000",
+        "max_share_error_pp": "0.00197468454414671577048900",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "ESP",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-193000000",
+        "EG.ELC.RNWX.ZS": "-0.11550661320246575",
+        "EG.ELC.RNEW.ZS": "14.588545095457539",
+        "EG.ELC.HYRO.ZS": "14.704051708660003"
+      },
+      "error_pp": "1.75E-15",
+      "eurostat": {
+        "geo": "ES",
+        "GWh": {
+          "TOTAL": "167090.000",
+          "RA000": "24381.000",
+          "RA100": "23080.000",
+          "RA130": "1489.000"
+        },
+        "status": "different",
+        "residual_GWh": "-188.000",
+        "max_share_error_pp": "0.00299239930576221491411814",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "ETH",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-110540000",
+        "EG.ELC.RNWX.ZS": "-1.05830540928674",
+        "EG.ELC.RNEW.ZS": "91.56017233125897",
+        "EG.ELC.HYRO.ZS": "92.61847774054571"
+      },
+      "error_pp": "0E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ETH",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-395900000",
+        "EG.ELC.RNWX.ZS": "-2.7185332692439745",
+        "EG.ELC.RNEW.ZS": "91.04648767424295",
+        "EG.ELC.HYRO.ZS": "93.76502094348692"
+      },
+      "error_pp": "4.5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "FRA",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1639000000",
+        "EG.ELC.RNWX.ZS": "-0.389541557833493",
+        "EG.ELC.RNEW.ZS": "13.257009490173525",
+        "EG.ELC.HYRO.ZS": "13.646551048007016"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "geo": "FR",
+        "GWh": {
+          "TOTAL": "420752.272",
+          "RA000": "54627.559",
+          "RA100": "52714.614",
+          "RA130": "4703.713"
+        },
+        "status": "different",
+        "residual_GWh": "-2790.768",
+        "max_share_error_pp": "0.27370253372291313022024513",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "FRA",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-738000000",
+        "EG.ELC.RNWX.ZS": "-0.14930989693975405",
+        "EG.ELC.RNEW.ZS": "15.265621902021955",
+        "EG.ELC.HYRO.ZS": "15.414931798961709"
+      },
+      "error_pp": "5E-17",
+      "eurostat": {
+        "geo": "FR",
+        "GWh": {
+          "TOTAL": "494273.951",
+          "RA000": "73666.782",
+          "RA100": "71331.895",
+          "RA130": "4860.169"
+        },
+        "status": "different",
+        "residual_GWh": "-2525.282",
+        "max_share_error_pp": "0.36158298778024534534737195",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "GAB",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-7900000",
+        "EG.ELC.RNWX.ZS": "-0.5022250476795932",
+        "EG.ELC.RNEW.ZS": "51.11888111888112",
+        "EG.ELC.HYRO.ZS": "51.621106166560715"
+      },
+      "error_pp": "1.8E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GAB",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-290560000",
+        "EG.ELC.RNWX.ZS": "-12.016542597187758",
+        "EG.ELC.RNEW.ZS": "38.06617038875103",
+        "EG.ELC.HYRO.ZS": "50.08271298593879"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GAB",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-315250000",
+        "EG.ELC.RNWX.ZS": "-11.23885918003565",
+        "EG.ELC.RNEW.ZS": "35.071301247771835",
+        "EG.ELC.HYRO.ZS": "46.31016042780748"
+      },
+      "error_pp": "5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GAB",
+      "year": "2019",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-351250000",
+        "EG.ELC.RNWX.ZS": "-12.020876112251882",
+        "EG.ELC.RNEW.ZS": "33.66700889801506",
+        "EG.ELC.HYRO.ZS": "45.687885010266946"
+      },
+      "error_pp": "4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GAB",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-362710000",
+        "EG.ELC.RNWX.ZS": "-12.35809199318569",
+        "EG.ELC.RNEW.ZS": "33.53628620102215",
+        "EG.ELC.HYRO.ZS": "45.89437819420784"
+      },
+      "error_pp": "0E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GAB",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-326710000",
+        "EG.ELC.RNWX.ZS": "-10.941393168117884",
+        "EG.ELC.RNEW.ZS": "32.96349631614199",
+        "EG.ELC.HYRO.ZS": "43.90488948425988"
+      },
+      "error_pp": "6E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GBR",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1378000000",
+        "EG.ELC.RNWX.ZS": "-0.4309792110390728",
+        "EG.ELC.RNEW.ZS": "1.8174312012685427",
+        "EG.ELC.HYRO.ZS": "2.2484104123076154"
+      },
+      "error_pp": "1E-16",
+      "eurostat": {
+        "geo": "UK",
+        "GWh": {
+          "TOTAL": "319737.000",
+          "RA000": "7793.000",
+          "RA100": "7189.000",
+          "RA130": null
+        },
+        "status": "missing"
+      }
+    },
+    {
+      "economy": "GEO",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-205600000",
+        "EG.ELC.RNWX.ZS": "-2.8292280170634374",
+        "EG.ELC.RNEW.ZS": "82.98334938764278",
+        "EG.ELC.HYRO.ZS": "85.8125774047062"
+      },
+      "error_pp": "1.74E-14",
+      "eurostat": {
+        "geo": "GE",
+        "GWh": {
+          "TOTAL": null,
+          "RA000": null,
+          "RA100": null,
+          "RA130": null
+        },
+        "status": "missing"
+      }
+    },
+    {
+      "economy": "GEO",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-240000",
+        "EG.ELC.RNWX.ZS": "-0.002215452783162559",
+        "EG.ELC.RNEW.ZS": "78.03710883411797",
+        "EG.ELC.HYRO.ZS": "78.03932428690113"
+      },
+      "error_pp": "2.559E-15",
+      "eurostat": {
+        "geo": "GE",
+        "GWh": {
+          "TOTAL": "10832.764",
+          "RA000": "8453.764",
+          "RA100": "8453.764",
+          "RA130": "0.000"
+        },
+        "status": "different",
+        "residual_GWh": "0.000",
+        "max_share_error_pp": "0.00173702276583177025918778",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-32000000",
+        "EG.ELC.RNWX.ZS": "-17.67955801104972",
+        "EG.ELC.RNEW.ZS": "3.867403314917127",
+        "EG.ELC.HYRO.ZS": "21.54696132596685"
+      },
+      "error_pp": "3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-7000000",
+        "EG.ELC.RNWX.ZS": "-2.536231884057971",
+        "EG.ELC.RNEW.ZS": "2.536231884057971",
+        "EG.ELC.HYRO.ZS": "5.072463768115942"
+      },
+      "error_pp": "0E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-340000000",
+        "EG.ELC.RNWX.ZS": "-26.17397998460354",
+        "EG.ELC.RNEW.ZS": "9.776751347190146",
+        "EG.ELC.HYRO.ZS": "35.95073133179369"
+      },
+      "error_pp": "4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-315570000",
+        "EG.ELC.RNWX.ZS": "-23.306499261447563",
+        "EG.ELC.RNEW.ZS": "9.411373707533235",
+        "EG.ELC.HYRO.ZS": "32.7178729689808"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2019",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-320590000",
+        "EG.ELC.RNWX.ZS": "-22.882940756602427",
+        "EG.ELC.RNEW.ZS": "9.094218415417558",
+        "EG.ELC.HYRO.ZS": "31.977159172019988"
+      },
+      "error_pp": "3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-361610000",
+        "EG.ELC.RNWX.ZS": "-25.68252840909091",
+        "EG.ELC.RNEW.ZS": "9.047585227272727",
+        "EG.ELC.HYRO.ZS": "34.73011363636363"
+      },
+      "error_pp": "7E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GNQ",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-342770000",
+        "EG.ELC.RNWX.ZS": "-23.770457697642165",
+        "EG.ELC.RNEW.ZS": "8.823162274618586",
+        "EG.ELC.HYRO.ZS": "32.593619972260754"
+      },
+      "error_pp": "3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "GRC",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-226000000",
+        "EG.ELC.RNWX.ZS": "-0.645658943519127",
+        "EG.ELC.RNEW.ZS": "5.05956632288661",
+        "EG.ELC.HYRO.ZS": "5.705225266405737"
+      },
+      "error_pp": "0E-15",
+      "eurostat": {
+        "geo": "EL",
+        "GWh": {
+          "TOTAL": "35003.000",
+          "RA000": "1771.000",
+          "RA100": "1769.000",
+          "RA130": "228.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-226.000",
+        "max_share_error_pp": "3.48855812359E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "GRC",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-218000000",
+        "EG.ELC.RNWX.ZS": "-0.5246438197920678",
+        "EG.ELC.RNEW.ZS": "8.577204466692336",
+        "EG.ELC.HYRO.ZS": "9.101848286484406"
+      },
+      "error_pp": "2.2E-15",
+      "eurostat": {
+        "geo": "EL",
+        "GWh": {
+          "TOTAL": "41552.000",
+          "RA000": "3564.000",
+          "RA100": "3529.000",
+          "RA130": "253.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-218.000",
+        "max_share_error_pp": "1.312283403928E-15",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "IND",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-6352740000",
+        "EG.ELC.RNWX.ZS": "-0.8967717436875442",
+        "EG.ELC.RNEW.ZS": "14.365911397640602",
+        "EG.ELC.HYRO.ZS": "15.262683141328145"
+      },
+      "error_pp": "1.2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "IRL",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-286000000",
+        "EG.ELC.RNWX.ZS": "-1.9703754736479502",
+        "EG.ELC.RNEW.ZS": "4.80192903892525",
+        "EG.ELC.HYRO.ZS": "6.7723045125732"
+      },
+      "error_pp": "2E-16",
+      "eurostat": {
+        "geo": "IE",
+        "GWh": {
+          "TOTAL": "14515.000",
+          "RA000": "697.000",
+          "RA100": "697.000",
+          "RA130": "286.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-286.000",
+        "max_share_error_pp": "2.58353427489E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "IRL",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-239000000",
+        "EG.ELC.RNWX.ZS": "-1.338260820874629",
+        "EG.ELC.RNEW.ZS": "4.081975474550647",
+        "EG.ELC.HYRO.ZS": "5.420236295425275"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "geo": "IE",
+        "GWh": {
+          "TOTAL": "17859.266",
+          "RA000": "729.266",
+          "RA100": "713.000",
+          "RA130": "255.000"
+        },
+        "status": "different",
+        "residual_GWh": "-238.734",
+        "max_share_error_pp": "0.001428625035528602065616806",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "IRQ",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1036000000",
+        "EG.ELC.RNWX.ZS": "-3.4078947368421058",
+        "EG.ELC.RNEW.ZS": "16.328947368421055",
+        "EG.ELC.HYRO.ZS": "19.736842105263158"
+      },
+      "error_pp": "2.8E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ITA",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-174000000",
+        "EG.ELC.RNWX.ZS": "-0.08033240997229917",
+        "EG.ELC.RNEW.ZS": "16.114958448753463",
+        "EG.ELC.HYRO.ZS": "16.195290858725762"
+      },
+      "error_pp": "1.7E-16",
+      "eurostat": {
+        "geo": "IT",
+        "GWh": {
+          "TOTAL": "216600.000",
+          "RA000": "34905.000",
+          "RA100": "31626.000",
+          "RA130": "3453.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-174.000",
+        "max_share_error_pp": "3.9612188366E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "ITA",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-449000000",
+        "EG.ELC.RNWX.ZS": "-0.18592979390365608",
+        "EG.ELC.RNEW.ZS": "17.167655669616423",
+        "EG.ELC.HYRO.ZS": "17.353585463520076"
+      },
+      "error_pp": "3.08E-15",
+      "eurostat": {
+        "geo": "IT",
+        "GWh": {
+          "TOTAL": "241489.000",
+          "RA000": "41458.000",
+          "RA100": "37782.000",
+          "RA130": "4125.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-449.000",
+        "max_share_error_pp": "1.54809121741E-15",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "JAM",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1770000",
+        "EG.ELC.RNWX.ZS": "-0.026793823796548592",
+        "EG.ELC.RNEW.ZS": "1.7140478353012412",
+        "EG.ELC.HYRO.ZS": "1.7408416590977898"
+      },
+      "error_pp": "8E-18",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "KGZ",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-7300000",
+        "EG.ELC.RNWX.ZS": "-0.056024558710667687",
+        "EG.ELC.RNEW.ZS": "85.13200306983883",
+        "EG.ELC.HYRO.ZS": "85.1880276285495"
+      },
+      "error_pp": "2.313E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "KHM",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-91050000",
+        "EG.ELC.RNWX.ZS": "-1.0671589310829817",
+        "EG.ELC.RNEW.ZS": "57.19585091420535",
+        "EG.ELC.HYRO.ZS": "58.26300984528833"
+      },
+      "error_pp": "1.7E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "KOR",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-2466000000",
+        "EG.ELC.RNWX.ZS": "-1.316780136163396",
+        "EG.ELC.RNEW.ZS": "1.6083299959951942",
+        "EG.ELC.HYRO.ZS": "2.9251101321585904"
+      },
+      "error_pp": "2E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "LAO",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1086790000",
+        "EG.ELC.RNWX.ZS": "-3.158263346023074",
+        "EG.ELC.RNEW.ZS": "61.72796489494638",
+        "EG.ELC.HYRO.ZS": "64.88622824096946"
+      },
+      "error_pp": "6E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "LAO",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-2097420000",
+        "EG.ELC.RNWX.ZS": "-5.247485614210658",
+        "EG.ELC.RNEW.ZS": "66.08851638729047",
+        "EG.ELC.HYRO.ZS": "71.33600200150113"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "LAO",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-4489800000",
+        "EG.ELC.RNWX.ZS": "-9.995769975733019",
+        "EG.ELC.RNEW.ZS": "63.28828728543758",
+        "EG.ELC.HYRO.ZS": "73.2840572611706"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "LBN",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-400000",
+        "EG.ELC.RNWX.ZS": "-0.004033884630899556",
+        "EG.ELC.RNEW.ZS": "4.473578055667607",
+        "EG.ELC.HYRO.ZS": "4.477611940298507"
+      },
+      "error_pp": "4.44E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "LBN",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-53350000",
+        "EG.ELC.RNWX.ZS": "-0.5195247833284643",
+        "EG.ELC.RNEW.ZS": "5.089590028240335",
+        "EG.ELC.HYRO.ZS": "5.6091148115688"
+      },
+      "error_pp": "7E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "LTU",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-379000000",
+        "EG.ELC.RNWX.ZS": "-2.726814878768257",
+        "EG.ELC.RNEW.ZS": "2.683646305489604",
+        "EG.ELC.HYRO.ZS": "5.41046118425786"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "geo": "LT",
+        "GWh": {
+          "TOTAL": "13899.000",
+          "RA000": "373.000",
+          "RA100": "373.000",
+          "RA130": "379.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-379.000",
+        "max_share_error_pp": "4.31397942298E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "LUX",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-740000000",
+        "EG.ELC.RNWX.ZS": "-53.74001452432825",
+        "EG.ELC.RNEW.ZS": "6.027596223674655",
+        "EG.ELC.HYRO.ZS": "59.76761074800291"
+      },
+      "error_pp": "5E-15",
+      "eurostat": {
+        "geo": "LU",
+        "GWh": {
+          "TOTAL": "1377.000",
+          "RA000": "82.505",
+          "RA100": "70.000",
+          "RA130": "753.000"
+        },
+        "status": "different",
+        "residual_GWh": "-740.495",
+        "max_share_error_pp": "0.035947712418300606390704430",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "LUX",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-724000000",
+        "EG.ELC.RNWX.ZS": "-58.86178861788618",
+        "EG.ELC.RNEW.ZS": "8.699186991869919",
+        "EG.ELC.HYRO.ZS": "67.5609756097561"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "geo": "LU",
+        "GWh": {
+          "TOTAL": "1230.000",
+          "RA000": "107.493",
+          "RA100": "88.000",
+          "RA130": "743.000"
+        },
+        "status": "different",
+        "residual_GWh": "-723.507",
+        "max_share_error_pp": "0.040081300813007829268292683",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "MKD",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-220000",
+        "EG.ELC.RNWX.ZS": "-0.00316911552866609",
+        "EG.ELC.RNEW.ZS": "21.489196197061368",
+        "EG.ELC.HYRO.ZS": "21.49236531259003"
+      },
+      "error_pp": "4.09E-15",
+      "eurostat": {
+        "geo": "MK",
+        "GWh": {
+          "TOTAL": "6941.780",
+          "RA000": "1491.780",
+          "RA100": "1491.780",
+          "RA130": "0.000"
+        },
+        "status": "different",
+        "residual_GWh": "0.000",
+        "max_share_error_pp": "0.00248807649208394005572058",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "MNG",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-40000",
+        "EG.ELC.RNWX.ZS": "-0.0013577732518669382",
+        "EG.ELC.RNEW.ZS": "0.13441955193482688",
+        "EG.ELC.HYRO.ZS": "0.1357773251866938"
+      },
+      "error_pp": "1.82E-17",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "MOZ",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-808050000",
+        "EG.ELC.RNWX.ZS": "-8.326978565539983",
+        "EG.ELC.RNEW.ZS": "91.13715993404782",
+        "EG.ELC.HYRO.ZS": "99.46413849958779"
+      },
+      "error_pp": "1.3E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "MYS",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-504090000",
+        "EG.ELC.RNWX.ZS": "-0.28007022729419345",
+        "EG.ELC.RNEW.ZS": "16.99951107579992",
+        "EG.ELC.HYRO.ZS": "17.279581303094112"
+      },
+      "error_pp": "1.45E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NAM",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-90700000",
+        "EG.ELC.RNWX.ZS": "-6.44633972992182",
+        "EG.ELC.RNEW.ZS": "92.77185501066099",
+        "EG.ELC.HYRO.ZS": "99.2181947405828"
+      },
+      "error_pp": "1E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NAM",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-68470000",
+        "EG.ELC.RNWX.ZS": "-4.119735258724428",
+        "EG.ELC.RNEW.ZS": "95.51925391095067",
+        "EG.ELC.HYRO.ZS": "99.63898916967509"
+      },
+      "error_pp": "8E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NAM",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-32660000",
+        "EG.ELC.RNWX.ZS": "-2.1070967741935487",
+        "EG.ELC.RNEW.ZS": "94.79612903225807",
+        "EG.ELC.HYRO.ZS": "96.90322580645162"
+      },
+      "error_pp": "1.3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NGA",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-304550000",
+        "EG.ELC.RNWX.ZS": "-0.7692210547585371",
+        "EG.ELC.RNEW.ZS": "20.174403919983835",
+        "EG.ELC.HYRO.ZS": "20.943624974742374"
+      },
+      "error_pp": "1.9E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NGA",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-170390000",
+        "EG.ELC.RNWX.ZS": "-0.40190112274742895",
+        "EG.ELC.RNEW.ZS": "21.977568638550807",
+        "EG.ELC.HYRO.ZS": "22.379469761298235"
+      },
+      "error_pp": "9.5E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NOR",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-24000000",
+        "EG.ELC.RNWX.ZS": "-0.019696671262556628",
+        "EG.ELC.RNEW.ZS": "99.59785962838947",
+        "EG.ELC.HYRO.ZS": "99.61755629965202"
+      },
+      "error_pp": "6.628E-15",
+      "eurostat": {
+        "geo": "NO",
+        "GWh": {
+          "TOTAL": "121848.000",
+          "RA000": "121358.000",
+          "RA100": "121145.000",
+          "RA130": "237.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-24.000",
+        "max_share_error_pp": "5.47436149957E-15",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "NOR",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-658000000",
+        "EG.ELC.RNWX.ZS": "-0.5340952442795802",
+        "EG.ELC.RNEW.ZS": "98.8879779868343",
+        "EG.ELC.HYRO.ZS": "99.4220732311139"
+      },
+      "error_pp": "1.98E-14",
+      "eurostat": {
+        "geo": "NO",
+        "GWh": {
+          "TOTAL": "123199.000",
+          "RA000": "121829.000",
+          "RA100": "121530.000",
+          "RA130": "957.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-658.000",
+        "max_share_error_pp": "1.108856403055E-14",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "NPL",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-108530000",
+        "EG.ELC.RNWX.ZS": "-3.3831047381546138",
+        "EG.ELC.RNEW.ZS": "96.3675187032419",
+        "EG.ELC.HYRO.ZS": "99.75062344139651"
+      },
+      "error_pp": "3.8E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NPL",
+      "year": "2019",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-345220000",
+        "EG.ELC.RNWX.ZS": "-5.628892874612751",
+        "EG.ELC.RNEW.ZS": "93.32757215066036",
+        "EG.ELC.HYRO.ZS": "98.9564650252731"
+      },
+      "error_pp": "1.1E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "NPL",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1455900000",
+        "EG.ELC.RNWX.ZS": "-15.080795525170915",
+        "EG.ELC.RNEW.ZS": "83.97659001450177",
+        "EG.ELC.HYRO.ZS": "99.05738553967267"
+      },
+      "error_pp": "1.5E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "PAK",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1415350000",
+        "EG.ELC.RNWX.ZS": "-1.511657712888101",
+        "EG.ELC.RNEW.ZS": "31.450351920879214",
+        "EG.ELC.HYRO.ZS": "32.962009633767316"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "PAK",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-246800000",
+        "EG.ELC.RNWX.ZS": "-0.2614849974571961",
+        "EG.ELC.RNEW.ZS": "33.44232073232752",
+        "EG.ELC.HYRO.ZS": "33.703805729784705"
+      },
+      "error_pp": "1.11E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "POL",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1841000000",
+        "EG.ELC.RNWX.ZS": "-1.3505879936322087",
+        "EG.ELC.RNEW.ZS": "1.0798835016983221",
+        "EG.ELC.HYRO.ZS": "2.4304714953305306"
+      },
+      "error_pp": "2E-16",
+      "eurostat": {
+        "geo": "PL",
+        "GWh": {
+          "TOTAL": "136311.000",
+          "RA000": "1494.600",
+          "RA100": "1439.600",
+          "RA130": "1873.400"
+        },
+        "status": "different",
+        "residual_GWh": "-1818.400",
+        "max_share_error_pp": "0.016579733110314033547549354",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "POL",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1896000000",
+        "EG.ELC.RNWX.ZS": "-1.3639699005798311",
+        "EG.ELC.RNEW.ZS": "1.406414111621081",
+        "EG.ELC.HYRO.ZS": "2.7703840122009122"
+      },
+      "error_pp": "1E-16",
+      "eurostat": {
+        "geo": "PL",
+        "GWh": {
+          "TOTAL": "139006.000",
+          "RA000": "1955.000",
+          "RA100": "1887.000",
+          "RA130": "1964.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-1896.000",
+        "max_share_error_pp": "1.04412759161E-16",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "PRY",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-10600000",
+        "EG.ELC.RNWX.ZS": "-0.019816047259403273",
+        "EG.ELC.RNEW.ZS": "99.9801839527406",
+        "EG.ELC.HYRO.ZS": "100"
+      },
+      "error_pp": "3.273E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "PRY",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-7510000",
+        "EG.ELC.RNWX.ZS": "-0.014677715670562483",
+        "EG.ELC.RNEW.ZS": "99.98532228432944",
+        "EG.ELC.HYRO.ZS": "100"
+      },
+      "error_pp": "2.483E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "RUS",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-942000000",
+        "EG.ELC.RNWX.ZS": "-0.10953144494300761",
+        "EG.ELC.RNEW.ZS": "20.402847817568517",
+        "EG.ELC.HYRO.ZS": "20.512379262511526"
+      },
+      "error_pp": "1.39E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "SDN",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-753860000",
+        "EG.ELC.RNWX.ZS": "-4.519273424854625",
+        "EG.ELC.RNEW.ZS": "61.11827828067862",
+        "EG.ELC.HYRO.ZS": "65.63755170553324"
+      },
+      "error_pp": "5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "SUR",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-159790000",
+        "EG.ELC.RNWX.ZS": "-10.52635046113307",
+        "EG.ELC.RNEW.ZS": "42.174571805006586",
+        "EG.ELC.HYRO.ZS": "52.70092226613966"
+      },
+      "error_pp": "4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "SUR",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-144570000",
+        "EG.ELC.RNWX.ZS": "-8.385730858468678",
+        "EG.ELC.RNEW.ZS": "61.79988399071926",
+        "EG.ELC.HYRO.ZS": "70.18561484918794"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "SUR",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-281530000",
+        "EG.ELC.RNWX.ZS": "-13.868472906403943",
+        "EG.ELC.RNEW.ZS": "34.111822660098525",
+        "EG.ELC.HYRO.ZS": "47.98029556650246"
+      },
+      "error_pp": "8E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "SUR",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-125070000",
+        "EG.ELC.RNWX.ZS": "-6.056658595641647",
+        "EG.ELC.RNEW.ZS": "41.93365617433414",
+        "EG.ELC.HYRO.ZS": "47.99031476997579"
+      },
+      "error_pp": "3E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "SVK",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-635000000",
+        "EG.ELC.RNWX.ZS": "-2.4299709168835144",
+        "EG.ELC.RNEW.ZS": "7.194244604316546",
+        "EG.ELC.HYRO.ZS": "9.62421552120006"
+      },
+      "error_pp": "4E-16",
+      "eurostat": {
+        "geo": "SK",
+        "GWh": {
+          "TOTAL": "26132.000",
+          "RA000": "1880.000",
+          "RA100": "1880.000",
+          "RA130": "635.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-635.000",
+        "max_share_error_pp": "1.227613653758E-15",
+        "shares_match": true
+      }
+    },
+    {
+      "economy": "SVK",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-346000000",
+        "EG.ELC.RNWX.ZS": "-1.292298498543363",
+        "EG.ELC.RNEW.ZS": "18.22663778292373",
+        "EG.ELC.HYRO.ZS": "19.518936281467095"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "geo": "SK",
+        "GWh": {
+          "TOTAL": "26774.334",
+          "RA000": "4880.000",
+          "RA100": "4880.000",
+          "RA130": "346.000"
+        },
+        "status": "exact",
+        "residual_GWh": "-346.000",
+        "max_share_error_pp": "0.00024349157360969425906168",
+        "shares_match": false
+      }
+    },
+    {
+      "economy": "TGO",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-10000000",
+        "EG.ELC.RNWX.ZS": "-5.714285714285714",
+        "EG.ELC.RNEW.ZS": "51.42857142857142",
+        "EG.ELC.HYRO.ZS": "57.14285714285714"
+      },
+      "error_pp": "6E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "TGO",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-90690000",
+        "EG.ELC.RNWX.ZS": "-15.293423271500844",
+        "EG.ELC.RNEW.ZS": "18.433389544688026",
+        "EG.ELC.HYRO.ZS": "33.726812816188875"
+      },
+      "error_pp": "5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "TJK",
+      "year": "2015",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-100000000",
+        "EG.ELC.RNWX.ZS": "-0.5826826710173639",
+        "EG.ELC.RNEW.ZS": "98.4733714019345",
+        "EG.ELC.HYRO.ZS": "99.05605407295187"
+      },
+      "error_pp": "6.1E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "TKM",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1850000",
+        "EG.ELC.RNWX.ZS": "-0.0065140845070422535",
+        "EG.ELC.RNEW.ZS": "0.011091549295774647",
+        "EG.ELC.HYRO.ZS": "0.017605633802816902"
+      },
+      "error_pp": "1.5E-18",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "TUN",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-85930000",
+        "EG.ELC.RNWX.ZS": "-0.6786983650580523",
+        "EG.ELC.RNEW.ZS": "0.4665508253692442",
+        "EG.ELC.HYRO.ZS": "1.1452491904272963"
+      },
+      "error_pp": "2E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "TZA",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-255910000",
+        "EG.ELC.RNWX.ZS": "-10.224131042748702",
+        "EG.ELC.RNEW.ZS": "75.07351178585697",
+        "EG.ELC.HYRO.ZS": "85.29764282860567"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "UGA",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-52160000",
+        "EG.ELC.RNWX.ZS": "-1.9050401753104456",
+        "EG.ELC.RNEW.ZS": "52.331628926223516",
+        "EG.ELC.HYRO.ZS": "54.23666910153396"
+      },
+      "error_pp": "1.6E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "UKR",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-209000000",
+        "EG.ELC.RNWX.ZS": "-0.06993826024394734",
+        "EG.ELC.RNEW.ZS": "3.518329512941924",
+        "EG.ELC.HYRO.ZS": "3.5882677731858723"
+      },
+      "error_pp": "9.6E-16",
+      "eurostat": {
+        "geo": "UA",
+        "GWh": {
+          "TOTAL": "298835.000",
+          "RA000": "10723.000",
+          "RA100": "10723.000",
+          "RA130": null
+        },
+        "status": "missing"
+      }
+    },
+    {
+      "economy": "UKR",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-197000000",
+        "EG.ELC.RNWX.ZS": "-0.10153697079652403",
+        "EG.ELC.RNEW.ZS": "5.129936397653826",
+        "EG.ELC.HYRO.ZS": "5.23147336845035"
+      },
+      "error_pp": "3E-17",
+      "eurostat": {
+        "geo": "UA",
+        "GWh": {
+          "TOTAL": "194018.000",
+          "RA000": "10150.000",
+          "RA100": "10150.000",
+          "RA130": null
+        },
+        "status": "missing"
+      }
+    },
+    {
+      "economy": "UZB",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-297000000",
+        "EG.ELC.RNWX.ZS": "-0.623098709745096",
+        "EG.ELC.RNEW.ZS": "18.105528165320468",
+        "EG.ELC.HYRO.ZS": "18.72862687506556"
+      },
+      "error_pp": "4E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "UZB",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-92000000",
+        "EG.ELC.RNWX.ZS": "-0.177008177008177",
+        "EG.ELC.RNEW.ZS": "15.584415584415584",
+        "EG.ELC.HYRO.ZS": "15.761423761423762"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "VEN",
+      "year": "2018",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-7050550000",
+        "EG.ELC.RNWX.ZS": "-7.663558004804296",
+        "EG.ELC.RNEW.ZS": "63.29327942087586",
+        "EG.ELC.HYRO.ZS": "70.95683742568015"
+      },
+      "error_pp": "6E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "VEN",
+      "year": "2019",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-13050340000",
+        "EG.ELC.RNWX.ZS": "-17.29644404978065",
+        "EG.ELC.RNEW.ZS": "65.92180355462486",
+        "EG.ELC.HYRO.ZS": "83.2182476044055"
+      },
+      "error_pp": "1E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "VEN",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-4576180000",
+        "EG.ELC.RNWX.ZS": "-6.1721831080898815",
+        "EG.ELC.RNEW.ZS": "84.45121523562892",
+        "EG.ELC.HYRO.ZS": "90.6233983437188"
+      },
+      "error_pp": "1.5E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "VEN",
+      "year": "2021",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-5231180000",
+        "EG.ELC.RNWX.ZS": "-6.827612310423138",
+        "EG.ELC.RNEW.ZS": "81.72207575243415",
+        "EG.ELC.HYRO.ZS": "88.54968806285729"
+      },
+      "error_pp": "2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "VNM",
+      "year": "2000",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-484010000",
+        "EG.ELC.RNWX.ZS": "-1.822258198110011",
+        "EG.ELC.RNEW.ZS": "52.961070742818414",
+        "EG.ELC.HYRO.ZS": "54.783328940928435"
+      },
+      "error_pp": "1.0E-14",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ZAF",
+      "year": "1990",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1841000000",
+        "EG.ELC.RNWX.ZS": "-1.1009053616064488",
+        "EG.ELC.RNEW.ZS": "0.6039730663891979",
+        "EG.ELC.HYRO.ZS": "1.7048784279956466"
+      },
+      "error_pp": "1E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ZAF",
+      "year": "1995",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-1274000000",
+        "EG.ELC.RNWX.ZS": "-0.6825426589161823",
+        "EG.ELC.RNEW.ZS": "0.28341057030350114",
+        "EG.ELC.HYRO.ZS": "0.9659532292196833"
+      },
+      "error_pp": "1.4E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ZAF",
+      "year": "2010",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-27440000",
+        "EG.ELC.RNWX.ZS": "-0.010570067141497913",
+        "EG.ELC.RNEW.ZS": "1.9412714126679018",
+        "EG.ELC.HYRO.ZS": "1.9518414798094"
+      },
+      "error_pp": "2.87E-16",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ZMB",
+      "year": "2005",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-129020000",
+        "EG.ELC.RNWX.ZS": "-1.4375487465181058",
+        "EG.ELC.RNEW.ZS": "97.53738161559889",
+        "EG.ELC.HYRO.ZS": "98.974930362117"
+      },
+      "error_pp": "4.2E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    },
+    {
+      "economy": "ZWE",
+      "year": "2020",
+      "wdi": {
+        "EG.ELC.RNWX.KH": "-45780000",
+        "EG.ELC.RNWX.ZS": "-0.654561052330569",
+        "EG.ELC.RNEW.ZS": "57.99571060909351",
+        "EG.ELC.HYRO.ZS": "58.65027166142408"
+      },
+      "error_pp": "1E-15",
+      "eurostat": {
+        "status": "outside"
+      }
+    }
+  ]
+}

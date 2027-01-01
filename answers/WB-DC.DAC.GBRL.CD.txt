@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 134 筆。本頁代碼 AFG 至 SRB。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD.txt
+第 1/2 頁，本頁 133 筆。本頁代碼 AFG 至 SOM。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD--2.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜英國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, United Kingdom (current US$) · WB-DC.DAC.GBRL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 170 筆
@@ -15,7 +15,7 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.GBRL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	2390000.10490417	10899999.6185303	12649999.6185303	219919998.168945	234830001.831055	458254486.08398396	331731445.3125	369796844.482422	289280792.236328	258890472.412109	434556610.107422	142851348.876953
@@ -151,4 +151,3 @@ Aid to unspecified economies is included in regional totals and, when possible, 
 獅子山	SLE	3950000.04768372	14810000.4196167	68319999.6948242	60590000.1525879	84790000.9155273	332631011.96289104	124998771.66748	97388366.69921881	95021636.9628906	68841522.2167969	41151760.101318404	40077148.4375
 薩爾瓦多	SLV	159999.99642372102	439999.997615814	4980000.01907349	19999.9995529652	-48819999.6948242	726942.002773285	443715.989589691	1107246.04129791	905367.970466614	963141.977787018	74037.9989147186	缺值
 索馬利亞	SOM	2980000.01907349	4179999.8283386203	1090000.0333786	10670000.076293899	62330001.8310547	186139663.696289	258458587.646484	224440261.84082	298136138.91601604	138509368.89648402	122980941.772461	121248878.47900401
-塞爾維亞	SRB	缺值	缺值	28290000.915527303	93000000	5400000.09536743	5825387.0010376	5189063.07220459	4354111.1946106	3541235.92376709	4082221.03118896	1256047.0104217501	2514301.06163025

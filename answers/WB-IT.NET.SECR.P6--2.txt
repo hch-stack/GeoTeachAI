@@ -12,7 +12,7 @@ World Bank population estimates, World Bank (WB)
 Netcraft only visits sites on the standard HTTPS port, 443. Whilst it is possible to run an HTTPS server on a different port (using a URL like https://example.com:7000) this behaviour is quite rare on public websites. For example, usual ports are often used for administrative interfaces and other services not intended for the general public.
 
 Netcraft tries to visit every public secure website. Note that the survey does not include secure mail servers (SMTP) or intranet sites. So the final number of certificates for each certificate authority will be lower than the total number of server certificates sold by that authority.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IT.NET.SECR.P6.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2010	2015	2018	2019	2020	2021	2022	2023	2024
 波蘭	POL	155.009645190624	955.8417889007259	16227.071935957447	20606.063798754	25438.677112342262	31394.37685685452	34772.62853538	37340.960521191046	41131.85306704875

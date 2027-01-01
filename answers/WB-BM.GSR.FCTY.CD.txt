@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-BM.GSR.FCTY.CD.html
 Primary income payments refer to employee compensation paid to nonresident workers and investment income (payments on direct investment, portfolio investment, other investments).This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.
 Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-BM.GSR.FCTY.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	22569832.4022346	24581005.5865921	77016759.7765363	520907143.474231	186145251.396648	173742174.502339	278044925.594192	248040850.247764	145614004.494493	161534663.741421	226050468.509885	458560960.935597	404449122.734378	336097222.896106

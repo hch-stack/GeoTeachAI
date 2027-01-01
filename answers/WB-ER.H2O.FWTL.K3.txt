@@ -62,7 +62,7 @@ Caution should also be used in comparing data on annual freshwater withdrawals, 
 
 
 The data are based on surveys and estimates provided by governments to the Joint Monitoring Programme of the World Health Organization (WHO) and the United Nations Children's Fund (UNICEF). The coverage rates are based on information from service users on actual household use rather than on information from service providers, which may include nonfunctioning systems.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-ER.H2O.FWTL.K3.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022
 阿富汗	AFG	24.52134545	21.86984685	20.282	20.282	20.282	20.282	20.282	20.282	20.282	20.282	20.282

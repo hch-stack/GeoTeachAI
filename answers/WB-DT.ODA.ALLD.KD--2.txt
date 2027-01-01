@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 44 筆。本頁代碼 SEN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD.txt
+第 2/2 頁，本頁 45 筆。本頁代碼 SDN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD.txt
 收到的官方發展援助與官方援助淨額（2023年不變美元） ｜ 經濟與債務｜Net official development assistance and official aid received (constant 2023 US$) · WB-DT.ODA.ALLD.KD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 180 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -11,9 +11,10 @@ Development Assistance Committee, Organisation for Economic Co-operation and Dev
 Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
 Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
 International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DT.ODA.ALLD.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+蘇丹	SDN	1426061157.22656	317999298.095703	369330688.47656304	2429567138.67188	2281238769.53125	1120642822.26563	1071638427.73438	1723943603.51563	2557666748.04688	3935605468.75	1618107788.08594	1390063232.42188
 塞內加爾	SEN	1270574462.89063	817844665.527344	686516845.703125	854051513.671875	854087890.625	1024329833.98438	1093001220.70313	1598674804.6875	1737720214.84375	1415842773.4375	1525840087.89063	1859611206.05469
 新加坡	SGP	5813564.77737427	13393185.615539601	-610000.014305115	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 索羅門群島	SLB	68369163.5131836	60385868.0725098	131873641.967773	275809967.04101604	336962707.519531	216549423.21777302	207490081.78710902	251358795.16601598	233175247.19238302	253854156.49414098	256446685.791016	243661376.953125

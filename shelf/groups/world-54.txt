@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-SP.REG.BRTH.MA.ZS ｜ 人口與健康｜Completeness of birth registration, male (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.REG.BRTH.MA.ZS.json
 WB-SP.REG.BRTH.ZS ｜ 人口與健康｜Completeness of birth registration (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.REG.BRTH.ZS.json
-WB-SP.RUR.TOTL ｜ 環境與資源｜Rural population ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.RUR.TOTL.json
+WB-SP.RUR.TOTL ｜ 環境與資源｜Rural population ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.RUR.TOTL.json
 WB-SP.RUR.TOTL.ZG ｜ 環境與資源｜Rural population growth (annual %) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.RUR.TOTL.ZG.json
 WB-SP.RUR.TOTL.ZS ｜ 環境與資源｜Rural population (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.RUR.TOTL.ZS.json
 WB-SP.URB.GROW ｜ 環境與資源｜Urban population growth (annual %) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.URB.GROW.json
-WB-SP.URB.TOTL ｜ 環境與資源｜Urban population ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.URB.TOTL.json
+WB-SP.URB.TOTL ｜ 環境與資源｜Urban population ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.URB.TOTL.json
 WB-SP.URB.TOTL.IN.ZS ｜ 環境與資源｜Urban population (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.URB.TOTL.IN.ZS.json
 WB-SP.UWT.TFRT ｜ 人口與健康｜Unmet need for contraception (% of married women ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.UWT.TFRT.json
-WB-ST.INT.ARVL ｜ 企業與貿易｜International tourism, number of arrivals ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.ARVL.json
-WB-ST.INT.DPRT ｜ 企業與貿易｜International tourism, number of departures ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.DPRT.json
-WB-ST.INT.RCPT.CD ｜ 企業與貿易｜International tourism, receipts (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.RCPT.CD.json
+WB-ST.INT.ARVL ｜ 企業與貿易｜International tourism, number of arrivals ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.ARVL.json
+WB-ST.INT.DPRT ｜ 企業與貿易｜International tourism, number of departures ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.DPRT.json
+WB-ST.INT.RCPT.CD ｜ 企業與貿易｜International tourism, receipts (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.RCPT.CD.json
 WB-ST.INT.RCPT.XP.ZS ｜ 企業與貿易｜International tourism, receipts (% of total exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.RCPT.XP.ZS.json
-WB-ST.INT.TRNR.CD ｜ 企業與貿易｜International tourism, receipts for passenger transport items (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TRNR.CD.json
-WB-ST.INT.TRNX.CD ｜ 企業與貿易｜International tourism, expenditures for passenger transport items (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TRNX.CD.json
-WB-ST.INT.TVLR.CD ｜ 企業與貿易｜International tourism, receipts for travel items (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TVLR.CD.json
-WB-ST.INT.TVLX.CD ｜ 企業與貿易｜International tourism, expenditures for travel items (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TVLX.CD.json
-WB-ST.INT.XPND.CD ｜ 企業與貿易｜International tourism, expenditures (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.XPND.CD.json
+WB-ST.INT.TRNR.CD ｜ 企業與貿易｜International tourism, receipts for passenger transport items (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TRNR.CD.json
+WB-ST.INT.TRNX.CD ｜ 企業與貿易｜International tourism, expenditures for passenger transport items (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TRNX.CD.json
+WB-ST.INT.TVLR.CD ｜ 企業與貿易｜International tourism, receipts for travel items (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TVLR.CD.json
+WB-ST.INT.TVLX.CD ｜ 企業與貿易｜International tourism, expenditures for travel items (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.TVLX.CD.json
+WB-ST.INT.XPND.CD ｜ 企業與貿易｜International tourism, expenditures (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.XPND.CD.json
 WB-ST.INT.XPND.MP.ZS ｜ 企業與貿易｜International tourism, expenditures (% of total imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ST.INT.XPND.MP.ZS.json
 WB-TG.VAL.TOTL.GD.ZS ｜ 企業與貿易｜Merchandise trade (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TG.VAL.TOTL.GD.ZS.json

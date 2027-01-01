@@ -1,0 +1,41 @@
+name: GeoTeachAI 世界銀行 WDI 更新候選
+on:
+  schedule:
+    - cron: '37 22 1 * *'  # 每月 2 日臺灣時間 06:37
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wdi49
+  cancel-in-progress: false
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest test_monitor49
+      - name: 下載及核對世界銀行原表
+        id: audit
+        run: python3 monitor49.py --out "$RUNNER_TEMP/wdi49"
+      - name: 顯示結果
+        if: always()
+        run: |
+          if test -f "$RUNNER_TEMP/wdi49/summary.md"; then
+            cat "$RUNNER_TEMP/wdi49/summary.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          if test "${{ steps.audit.outcome }}" = failure; then
+            echo "::warning::WDI 有差異或檢查未完成，請查看摘要及報告。"
+          fi
+      - uses: actions/upload-artifact@v6
+        if: always()
+        with:
+          name: wdi49-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/wdi49/
+          retention-days: 14
+          if-no-files-found: error

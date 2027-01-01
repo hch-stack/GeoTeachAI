@@ -10,7 +10,7 @@ State of the World's Children, UN Children's Fund (UNICEF);
 Childinfo, UN Children's Fund (UNICEF);
 Demographic and Health Surveys, Demographic and Health Surveys (DHS) Program
 The indicator does not assess the severity of the diarrhea.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SH.STA.ORTH.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2010
 阿爾巴尼亞	ALB	23.5	缺值

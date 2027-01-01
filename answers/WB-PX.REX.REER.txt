@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Real effective exchange rate is the nominal effective exchange rate (a measure of the value of a currency against a weighted average of several foreign currencies) divided by a price deflator or index of costs. This indicator is an index series where 2010=100.
 International Financial Statistics database, International Monetary Fund (IMF)
 Because of conceptual and data limitations, changes in real effective exchange rates should be interpreted with caution.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-PX.REX.REER.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 亞美尼亞	ARM	缺值	58.6600432781813	83.4189312936938	80.5259964782669	100	98.7186325754146	92.5736073544184	93.8428555605463	93.2606759274427	91.3418432876793	108.010109032566	116.9070570529	129.64659849724	132.650330820353

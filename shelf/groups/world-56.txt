@@ -7,7 +7,7 @@ WB-TM.VAL.INSF.ZS.WT ｜ 企業與貿易｜Insurance and financial services (% o
 WB-TM.VAL.MANF.ZS.UN ｜ 企業與貿易｜Manufactures imports (% of merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MANF.ZS.UN.json
 WB-TM.VAL.MMTL.ZS.UN ｜ 企業與貿易｜Ores and metals imports (% of merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MMTL.ZS.UN.json
 WB-TM.VAL.MRCH.AL.ZS ｜ 企業與貿易｜Merchandise imports from economies in the Arab World (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.AL.ZS.json
-WB-TM.VAL.MRCH.CD.WT ｜ 企業與貿易｜Merchandise imports (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.CD.WT.json
+WB-TM.VAL.MRCH.CD.WT ｜ 企業與貿易｜Merchandise imports (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.CD.WT.json
 WB-TM.VAL.MRCH.HI.ZS ｜ 企業與貿易｜Merchandise imports from high-income economies (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.HI.ZS.json
 WB-TM.VAL.MRCH.OR.ZS ｜ 企業與貿易｜Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.OR.ZS.json
 WB-TM.VAL.MRCH.R1.ZS ｜ 企業與貿易｜Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.R1.ZS.json
@@ -17,5 +17,5 @@ WB-TM.VAL.MRCH.R4.ZS ｜ 企業與貿易｜Merchandise imports from low- and mid
 WB-TM.VAL.MRCH.R5.ZS ｜ 企業與貿易｜Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.R5.ZS.json
 WB-TM.VAL.MRCH.R6.ZS ｜ 企業與貿易｜Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.R6.ZS.json
 WB-TM.VAL.MRCH.RS.ZS ｜ 企業與貿易｜Merchandise imports by the reporting economy, residual (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.RS.ZS.json
-WB-TM.VAL.MRCH.WL.CD ｜ 企業與貿易｜Merchandise imports by the reporting economy (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.WL.CD.json
+WB-TM.VAL.MRCH.WL.CD ｜ 企業與貿易｜Merchandise imports by the reporting economy (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.WL.CD.json
 WB-TM.VAL.MRCH.WR.ZS ｜ 企業與貿易｜Merchandise imports from low- and middle-income economies within region (% of total merchandise imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.WR.ZS.json

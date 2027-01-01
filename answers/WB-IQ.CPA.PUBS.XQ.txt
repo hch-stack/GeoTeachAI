@@ -10,7 +10,7 @@ The Country Policy and Institutional Assessment (CPIA) measures the extent to wh
 The Public Sector Management and Institutions cluster includes property rights and rule-based governance, quality of budgetary and financial management, efficiency of revenue mobilization, quality of public administration, and transparency, accountability, and corruption in the public sector.
 CPIA database, World Bank Group (WBG), uri: https://datacatalog.worldbank.org/int/search/dataset/0038988
 The scores depend on the level of performance each year assessed against the criteria, rather than on changes in performance compared to the previous year. The ratings depend on actual policies and performance, rather than on promises or intentions. In some cases, measures such as the passage of specific legislation can represent an important action that deserves consideration. However, the way such actions should be factored into the ratings is carefully assessed, because in the end, it is the implementation of legislation that determines the extent of its impact.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IQ.CPA.PUBS.XQ.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿富汗	AFG	缺值	2.4	2.5	2.6	2.6	2.6	缺值	1.7	1.6	1.7	1.7

@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 44 筆。本頁代碼 PRY 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.IR.ZS.txt
+第 2/2 頁，本頁 45 筆。本頁代碼 POL 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.IR.ZS.txt
 廣義貨幣與總準備資產之比 ｜ 金融｜Broad money to total reserves ratio · WB-FM.LBL.BMNY.IR.ZS
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 156 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -8,9 +8,10 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-FM.LBL.BMNY.IR.ZS.html
 Broad money is the sum of all liquid financial instruments held by money-holding sectors that are widely accepted in an economy as a medium of exchange, plus those that can be converted into a medium of exchange at short notice at, or close to, their full nominal value.  Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This indicator is expressed as a ratio (a÷b).
 International Financial Statistics database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-FM.LBL.BMNY.IR.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+波蘭	POL	4.402920575841149	2.9466071558622	2.5316827110633726	3.1017263966935626	2.780395803588091	3.2286063677840784	3.4225740708123316	3.175240572624059	3.0301471818702144	3.095496364496036	2.811724883639579	2.783297508879775	2.788646434578751	缺值
 巴拉圭	PRY	1.7574147447031816	2.203347345684888	2.5643950013854964	1.7287872245304687	1.9497543331338756	2.554704337409607	2.2503243557986523	2.263688673026532	2.0860161408800098	2.151055730081702	2.2053316813280928	2.211422692081062	2.4438305653208166	缺值
 巴勒斯坦自治區	PSE	缺值	缺值	缺值	缺值	11.471234622169552	15.26402253205588	21.217723178517613	19.065038620063447	20.506254932641486	17.735254380636583	17.232043378459135	12.474094825695285	13.3109872790378	缺值
 卡達	QAT	3.9256674911183747	6.035564186564087	6.7913963087225255	4.761722430731603	2.3322697846681857	3.8445143259982553	5.103953473098054	3.997943557756046	4.022310625913275	3.9602071737815985	4.14199114668111	3.852088309105507	3.6547370444489493	3.656942243631799

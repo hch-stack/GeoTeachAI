@@ -11,7 +11,7 @@ Gross capital formation includes acquisitions less disposals of produced assets 
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.TOTL.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	736000000	854940000	1400840000	1242180000	1142336000	1313721000	1354905000	1054230000	1047720000	1169740000	1232690000	1550038030.45117	1763563860.8396

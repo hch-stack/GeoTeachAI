@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Asylum-seekers are individuals who have sought international protection and whose claims for refugee status have not yet been determined. This includes those who are in various stages of the asylum process, such as initial application, appeal, or awaiting final decision. In specific contexts, asylum-seekers may also include those who are seeking protection under complementary forms of protection, and those enjoying temporary protection, but whose claims are still under consideration.
 Refugee Population Statistics Database, UN High Commissioner for Refugees (UNHCR), uri: https://www.unhcr.org/refugee-statistics/download
 Variability in national asylum procedures and processing times can lead to inconsistencies in data reporting, affecting the accuracy of cross-country comparisons. Unregistered asylum claims or informal border crossings may result in incomplete data, underestimating the true scope of the need for protection. Additionally, the changing status of individuals, such as those asylum-seekers that are recognized as refugees, complicates the tracking and categorization of data.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SM.POP.ASYS.EO.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	缺值	缺值	缺值	缺值	缺值	缺值	0	7	缺值	缺值	5

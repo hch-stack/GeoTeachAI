@@ -11,7 +11,7 @@ Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
 In the services industries, including most of government, value added in constant prices is often imputed from labor inputs, such as real wages or number of employees. In the absence of well defined measures of output, measuring the growth of services remains difficult.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.SRV.TOTL.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 聖露西亞	LCA	775111875.2102928	891438964.7052985	1046747708.9674295	1176436288.846512	1292534272.1058853	1337462962.9629629	1466654815.2662873	1459685655.3077686	1070297836.9226382	1182535598.2826986	1444284931.3432107	1510600406.7517061	1574253467.135888	1563467362.6418552

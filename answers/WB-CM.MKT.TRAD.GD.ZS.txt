@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 The value of shares traded is the total number of shares traded, both domestic and foreign, multiplied by their respective matching prices. Figures are single counted (only one side of the transaction is considered). Companies admitted to listing and admitted to trading are included in the data. Data are end of year values.
 World Federation of Exchanges database, World Federation of Exchanges (WFE)
 Data cover measures of size (market capitalization, number of listed domestic companies) and liquidity (value of shares traded as a percentage of gross domestic product, value of shares traded as a percentage of market capitalization). The comparability of such data across countries may be limited by conceptual and statistical weaknesses, such as inaccurate reporting and differences in accounting standards. Only EOB trades are included in the total value of shares traded.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-CM.MKT.TRAD.GD.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿拉伯聯合大公國	ARE	缺值	缺值	缺值	缺值	9.006953628087883	15.079159661387711	5.772167339338961	6.741076925781919	10.502033859584353	28.325653237363586	28.6412569988511	21.318517548220157	20.745713035414074	24.519039903233992

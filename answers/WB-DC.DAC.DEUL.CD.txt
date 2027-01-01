@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 132 筆。本頁代碼 AFG 至 SAU。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD.txt
+第 1/2 頁，本頁 131 筆。本頁代碼 AFG 至 RWA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD--2.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜德國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Germany (current US$) · WB-DC.DAC.DEUL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 174 筆
@@ -15,7 +15,7 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.DEUL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	8069999.694824221	15609999.6566772	10630000.1144409	99230003.3569336	469760009.765625	362066711.425781	438053497.314453	409226440.42968804	373128356.933594	619121398.925781	407058502.19726604	275219177.246094
@@ -149,4 +149,3 @@ Aid to unspecified economies is included in regional totals and, when possible, 
 羅馬尼亞	ROU	67769996.6430664	20299999.237060502	24700000.762939498	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 俄羅斯	RUS	254000000	987359985.351563	63509998.3215332	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 盧安達	RWA	31819999.6948242	52060001.373291	13770000.4577637	18500000	48310001.373291	33431072.2351074	45578323.3642578	44525573.7304688	59883823.3947754	100789329.52880901	62490272.5219727	77196525.5737305
-沙烏地阿拉伯	SAU	879999.995231628	1879999.99523163	1070000.05245209	1230000.01907349	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

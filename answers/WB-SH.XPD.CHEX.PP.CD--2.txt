@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH.XPD.CHEX.PP.CD.html
 Current expenditures on health per capita expressed in international dollars at purchasing power parity.
 Global Health Expenditure Database, updated December 12th, 2025, World Health Organization (WHO), uri: http://apps.who.int/nha/database
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SH.XPD.CHEX.PP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 薩爾瓦多	SLV	346.873439553581	486.864252417821	556.326826558333	694.855934432273	766.010657011516	859.415342428711	840.737911267358	1094.6610441134	1164.50916634463	1175.52067026246

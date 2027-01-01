@@ -11,7 +11,7 @@ Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
 In establishing classifications systems compilers must define both the types of activities to be described and the units whose activities are to be reported. There are many possibilities, and the choices affect how the statistics can be interpreted and how useful they are in analyzing economic behavior. The ISIC emphasizes commonalities in the production process and is explicitly not intended to measure outputs (for which there is a newly developed Central Product Classification). Nevertheless, the ISIC views an activity as defined by "a process resulting in a homogeneous set of products."
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.IND.MANF.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 斯里蘭卡	LKA	1076585134.7978032	1836058493.6585367	2498429664.8192134	4762298507.462687	10822270510.70186	13765023835.27806	14198461803.579231	14382904436.588104	13734861368.250217	15909316030.640778	14569885278.196638	15111243608.916092	17424402779.88425	18626408645.68837

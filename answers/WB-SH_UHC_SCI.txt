@@ -7,7 +7,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-SH_UHC_SCI.html
 A composite index representing coverage of essential health services based on 14 tracer indicators in the areas of reproductive, maternal, newborn and child health, infectious diseases, noncommunicable diseases and service capacity and access. It is presented on a scale of 0 to 100 index points.
 Universal Health Coverage Dataset, World Health Organization (WHO), uri: https://www.who.int/data/gho/data/indicators/indicator-details/GHO/uhc-index-of-service-coverage
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SH_UHC_SCI.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	30	35	38	38	42	42	42	42	42	42

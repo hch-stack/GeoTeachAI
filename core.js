@@ -107,13 +107,25 @@ async function python(){
  return py
 }
 // Share the displayed data, even when the receiving AI cannot follow links.
-function shareRows(c,table){
+function filterWorld(header,rows,places,terms){
+ const years=terms.filter(t=>/^\d{4}$/.test(t))
+ const names=terms.filter(t=>t&&!years.includes(t))
+ const cols=header.split('\t')
+ const select=line=>line.split('\t').filter((_,i)=>!i||!years.length||years.includes(cols[i])).join('\t')
+ if(years.some(y=>!cols.includes(y)))return [header,[]]
+ return [select(header),rows.filter(row=>{
+  const code=row.split('\t',1)[0]
+  return !names.length||names.includes(code.toLowerCase())||names.includes(places[code])
+ }).map(select)]
+}
+function shareRows(c,table,places){
  const [header,...rows]=Array.from(table.rows,r=>Array.from(r.cells,v=>v.textContent).join('\t'))
  const filter=document.createElement('input')
  filter.type='search'
  filter.placeholder='選填地名、代碼或年份'
  const label=document.createElement('label')
  label.append('只複製含有這些字的列（空格分開，可選多地）',filter)
+ if(c.group==='world')filter.placeholder='例如 日本 韓國 2023 或 JPN KOR'
  const status=document.createElement('p')
  status.setAttribute('role','status')
  const box=document.createElement('details')
@@ -122,10 +134,11 @@ function shareRows(c,table){
  box.append(summary,label,status)
  $('feedback').before(box)
  const norm=s=>s.toLowerCase().replaceAll('台','臺')
- let matches
+ let matches,columns=header
  function select(){
   const terms=norm(filter.value).trim().split(/\s+/)
-  matches=rows.filter(line=>terms.some(term=>norm(line).includes(term)))
+  if(c.group==='world'){[columns,matches]=filterWorld(header,rows,places,terms)}
+  else matches=rows.filter(line=>terms.some(term=>norm(line).includes(term)))
   const large=matches.join('\n').length>12000
   status.textContent='符合 '+matches.length+' / '+rows.length+' 筆。'+(large?'請縮小範圍，或下載 CSV 交給 AI。':'按「複製給 AI」即可帶入數值與來源。')
   return matches.length>0&&!large
@@ -143,7 +156,7 @@ function shareRows(c,table){
   copy(['GeoTeachAI '+c.title,$('meta').textContent,c.limit,$('credit').textContent,
    ...new Set([c.source,...(c.sources||[]),c.page,c.html,c.json,c.paired_json]),
    '以下為 '+matches.length+' / '+rows.length+' 筆。'+(matches.length<rows.length?'僅為部分資料，不能推論全體排名。':''),
-   header,...matches,chart&&'本站製圖（整張資料卡，未依關鍵字篩選） '+chart,
+   columns,...matches,chart&&!filter.value.trim()&&'本站製圖 '+chart,
    '請依上列數值回答，列出計算、單位與來源。缺值不可當零，未讀原站請勿聲稱已獨立查證。'].filter(Boolean).join('\n'))
  }
 }
@@ -192,16 +205,25 @@ function mapPreview(svg){
  $('map-tools').hidden=false
  legend.hidden=legend.childElementCount<2
 }
-async function openCard(c,batch,translations){
+async function openCard(c,batch,translations,places){
  const requested=args.get('plot')
  const county=(args.get('county')||'').replace(/^台/,'臺')
  const local=c&&['annual','ages'].includes(c.group)
  if(args.has('county')&&(!local||!requested||!/^[一-龥]{2}[縣市]$/.test(county)))throw Error('請指定有效縣市、年份與指標。')
+ if(c?.group==='world'&&!Object.keys(c.charts).length){
+  const menu=await get('quick/draw/'+c.id+'.json')
+  if(menu.id!==c.id||menu.sha256!==c.sha256.json||
+    Object.entries(menu.routes).some(([key,url])=>url!==c.page+'&plot='+key))
+   throw Error('選項與資料版本不一致，請重新載入。')
+  c={...c,charts:menu.routes,indicators:menu.labels,preferred:menu.default,
+     render49:menu.kind,limit:menu.chart+' · '+menu.limit,title:menu.title,english:c.title.split('｜').at(-1)}
+ }
+ if(c?.id==='WB-EG.ELC.RNWX.ZS')c={...c,limit:'原表有負值，請核對水力及抽蓄口徑，勿排名。'}
  if(!c||args.size!==(args.has('plot')?2:1)+(county?1:0)||args.has('plot')&&!Object.hasOwn(c.charts,requested))throw Error('不支援這個製圖連結，請重新選擇。')
  const data=await packet(c,batch)
  if(c.group==='world'){
   const z=translations[c.id]
-  if(z&&c.title.endsWith('｜'+z.en)){
+  if(z&&!c.render49&&c.title.endsWith('｜'+z.en)){
    c={...c,title:z.zh,english:z.en,unit:'',limit:[z.note,c.limit].filter(Boolean).join(' ')}
   }
  }
@@ -254,13 +276,14 @@ async function openCard(c,batch,translations){
   $('credit').prepend(a,' · ')
  }).catch(()=>{})
  if(c.economies){const a=document.createElement('a');a.href=c.economies;a.textContent='經濟體代碼與名稱';$('credit').append(' ',a)}
- shareRows(c,table)
+ shareRows(c,table,places)
  $('details').hidden=false
  const options=Object.keys(c.charts)
  if(!options.length){$('details').open=true;return}
+ if(['base','local'].includes(c.render49))$('metric').closest('label').firstChild.textContent='選擇經濟體'
  $('controls').hidden=false
  for(const key of options)$('metric').add(new Option(c.indicators?.[key]||names[key]||(key==='line'?'折線圖':key+' 年'),key))
- $('metric').value=requested||(c.group==='world'?options.at(-1):options[0])
+ $('metric').value=requested||c.preferred||(c.group==='world'?options.at(-1):options[0])
  if(local){
   const label=document.createElement('label'),area=document.createElement('select')
   label.textContent='製圖範圍'
@@ -293,7 +316,7 @@ async function openCard(c,batch,translations){
   $('draw').disabled=true
   $('message').textContent='正在瀏覽器執行 Python，首次載入需要一些時間…'
   try{
-   const path={world:'world',taiwan:'town',annual:'town',ages:'town'}[c.group]
+   const path=['score','signed','local','base'].includes(c.render49)?null:{world:'world',taiwan:'town',annual:'town',ages:'town'}[c.group]
    const [py,geo]=await Promise.all([runtime??=python().catch(e=>{runtime=null;throw e}),path?get('geo/'+path+'.json','text'):''])
    if(version!==ticket)return
    py.globals.set('payload',JSON.stringify([c,data,metric,geo]))
@@ -327,6 +350,7 @@ try{
   const row=rows.find(r=>r[0]===args.get('id'))
   if(!row)throw Error('資料卡不存在，請回到核心資料庫重新選擇。')
   const cards=await get('core/'+row[1]+'.json')
-  await openCard(cards.find(c=>c.id===row[0]),row[1],dict)
+  const places=Object.fromEntries(rows.filter(r=>r[0].startsWith('REG')&&r[0].length===6).map(r=>[r[0].slice(3),r[4].split('（')[0]]))
+  await openCard(cards.find(c=>c.id===row[0]),row[1],dict,places)
  }
 }catch(e){$('message').textContent='已停止取用。'+e.message}

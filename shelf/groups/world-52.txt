@@ -14,8 +14,8 @@ WB-SP.POP.6064.FE.5Y ｜ 人口與健康｜Population ages 60-64, female (% of f
 WB-SP.POP.6064.MA.5Y ｜ 人口與健康｜Population ages 60-64, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.6064.MA.5Y.json
 WB-SP.POP.6569.FE.5Y ｜ 人口與健康｜Population ages 65-69, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.6569.FE.5Y.json
 WB-SP.POP.6569.MA.5Y ｜ 人口與健康｜Population ages 65-69, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.6569.MA.5Y.json
-WB-SP.POP.65UP.FE.IN ｜ 人口與健康｜Population ages 65 and above, female ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.FE.IN.json
+WB-SP.POP.65UP.FE.IN ｜ 人口與健康｜Population ages 65 and above, female ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.FE.IN.json
 WB-SP.POP.65UP.FE.ZS ｜ 人口與健康｜Population ages 65 and above, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.FE.ZS.json
-WB-SP.POP.65UP.MA.IN ｜ 人口與健康｜Population ages 65 and above, male ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.MA.IN.json
+WB-SP.POP.65UP.MA.IN ｜ 人口與健康｜Population ages 65 and above, male ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.MA.IN.json
 WB-SP.POP.65UP.MA.ZS ｜ 人口與健康｜Population ages 65 and above, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.MA.ZS.json
-WB-SP.POP.65UP.TO ｜ 人口與健康｜Population ages 65 and above, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.TO.json
+WB-SP.POP.65UP.TO ｜ 人口與健康｜Population ages 65 and above, total ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.TO.json

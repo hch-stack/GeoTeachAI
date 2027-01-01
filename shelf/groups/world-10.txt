@@ -4,18 +4,18 @@ WB-EG.ELC.RNEW.ZS ｜ 環境與資源｜Renewable electricity output (% of total
 WB-EG.ELC.RNWX.KH ｜ 環境與資源｜Electricity production from renewable sources, excluding hydroelectric (kWh) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.ELC.RNWX.KH.json
 WB-EG.ELC.RNWX.ZS ｜ 環境與資源｜Electricity production from renewable sources, excluding hydroelectric (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.ELC.RNWX.ZS.json
 WB-EG.FEC.RNEW.ZS ｜ 環境與資源｜Renewable energy consumption (% of total final energy consumption) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.FEC.RNEW.ZS.json
-WB-EG.GDP.PUSE.KO.PP ｜ 環境與資源｜GDP per unit of energy use (PPP $ per kg of oil equivalent) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.GDP.PUSE.KO.PP.json
-WB-EG.GDP.PUSE.KO.PP.KD ｜ 環境與資源｜GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.GDP.PUSE.KO.PP.KD.json
+WB-EG.GDP.PUSE.KO.PP ｜ 環境與資源｜GDP per unit of energy use (PPP $ per kg of oil equivalent) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.GDP.PUSE.KO.PP.json
+WB-EG.GDP.PUSE.KO.PP.KD ｜ 環境與資源｜GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.GDP.PUSE.KO.PP.KD.json
 WB-EG.IMP.CONS.ZS ｜ 環境與資源｜Energy imports, net (% of energy use) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.IMP.CONS.ZS.json
 WB-EG.USE.COMM.CL.ZS ｜ 環境與資源｜Alternative and nuclear energy (% of total energy use) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.COMM.CL.ZS.json
 WB-EG.USE.COMM.FO.ZS ｜ 環境與資源｜Fossil fuel energy consumption (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.COMM.FO.ZS.json
-WB-EG.USE.COMM.GD.PP.KD ｜ 環境與資源｜Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.COMM.GD.PP.KD.json
+WB-EG.USE.COMM.GD.PP.KD ｜ 環境與資源｜Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.COMM.GD.PP.KD.json
 WB-EG.USE.CRNW.ZS ｜ 環境與資源｜Combustible renewables and waste (% of total energy) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.CRNW.ZS.json
 WB-EG.USE.ELEC.KH.PC ｜ 環境與資源｜Electric power consumption (kWh per capita) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.ELEC.KH.PC.json
-WB-EG.USE.PCAP.KG.OE ｜ 環境與資源｜Energy use (kg of oil equivalent per capita) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.PCAP.KG.OE.json
-WB-EN.ATM.PM25.MC.M3 ｜ 環境與資源｜PM2.5 air pollution, mean annual exposure (micrograms per cubic meter) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.ATM.PM25.MC.M3.json
+WB-EG.USE.PCAP.KG.OE ｜ 環境與資源｜Energy use (kg of oil equivalent per capita) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.USE.PCAP.KG.OE.json
+WB-EN.ATM.PM25.MC.M3 ｜ 環境與資源｜PM2.5 air pollution, mean annual exposure (micrograms per cubic meter) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.ATM.PM25.MC.M3.json
 WB-EN.ATM.PM25.MC.T1.ZS ｜ 環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.ATM.PM25.MC.T1.ZS.json
 WB-EN.ATM.PM25.MC.T2.ZS ｜ 環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.ATM.PM25.MC.T2.ZS.json
 WB-EN.ATM.PM25.MC.T3.ZS ｜ 環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.ATM.PM25.MC.T3.ZS.json
 WB-EN.ATM.PM25.MC.ZS ｜ 環境與資源｜PM2.5 air pollution, population exposed to levels exceeding WHO guideline value (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.ATM.PM25.MC.ZS.json
-WB-EN.BIR.THRD.NO ｜ 環境與資源｜Bird species, threatened ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.BIR.THRD.NO.json
+WB-EN.BIR.THRD.NO ｜ 環境與資源｜Bird species, threatened ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.BIR.THRD.NO.json

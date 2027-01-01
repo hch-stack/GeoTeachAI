@@ -1,19 +1,19 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-GOV_WGI_CC_EST ｜ 制度｜Control of Corruption - Governance estimate (approx. -2.5 to +2.5) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_CC_EST.json
-WB-GOV_WGI_CC_SC ｜ 制度｜Control of Corruption - Governance score (0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_CC_SC.json
-WB-GOV_WGI_GE_EST ｜ 制度｜Government Effectiveness - Governance estimate (approx. -2.5 to +2.5) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_GE_EST.json
-WB-GOV_WGI_GE_SC ｜ 制度｜Government Effectiveness - Governance score (0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_GE_SC.json
-WB-GOV_WGI_PV_EST ｜ 制度｜Political Stability - Governance estimate (approx. -2.5 to +2.5) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_PV_EST.json
-WB-GOV_WGI_PV_SC ｜ 制度｜Political Stability - Governance score (0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_PV_SC.json
-WB-GOV_WGI_RL_EST ｜ 制度｜Rule of Law - Governance estimate (approx. -2.5 to +2.5) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RL_EST.json
-WB-GOV_WGI_RL_SC ｜ 制度｜Rule of Law - Governance score (0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RL_SC.json
-WB-GOV_WGI_RQ_EST ｜ 制度｜Regulatory Quality - Governance estimate (approx. -2.5 to +2.5) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RQ_EST.json
-WB-GOV_WGI_RQ_SC ｜ 制度｜Regulatory Quality - Governance score (0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RQ_SC.json
-WB-GOV_WGI_VA_EST ｜ 制度｜Voice and Accountability - Governance estimate (approx. -2.5 to +2.5) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_VA_EST.json
-WB-GOV_WGI_VA_SC ｜ 制度｜Voice and Accountability - Governance score (0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_VA_SC.json
-WB-IC.BUS.NDNS.ZS ｜ 企業與貿易｜New business density (new registrations per 1,000 people ages 15-64) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.BUS.NDNS.ZS.json
-WB-IC.BUS.NREG ｜ 企業與貿易｜New businesses registered (number) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.BUS.NREG.json
-WB-IC.ELC.DURS ｜ 企業與貿易｜Time to obtain an electrical connection (days) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.ELC.DURS.json
+WB-GOV_WGI_CC_EST ｜ 制度｜Control of Corruption - Governance estimate (approx. -2.5 to +2.5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_CC_EST.json
+WB-GOV_WGI_CC_SC ｜ 制度｜Control of Corruption - Governance score (0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_CC_SC.json
+WB-GOV_WGI_GE_EST ｜ 制度｜Government Effectiveness - Governance estimate (approx. -2.5 to +2.5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_GE_EST.json
+WB-GOV_WGI_GE_SC ｜ 制度｜Government Effectiveness - Governance score (0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_GE_SC.json
+WB-GOV_WGI_PV_EST ｜ 制度｜Political Stability - Governance estimate (approx. -2.5 to +2.5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_PV_EST.json
+WB-GOV_WGI_PV_SC ｜ 制度｜Political Stability - Governance score (0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_PV_SC.json
+WB-GOV_WGI_RL_EST ｜ 制度｜Rule of Law - Governance estimate (approx. -2.5 to +2.5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RL_EST.json
+WB-GOV_WGI_RL_SC ｜ 制度｜Rule of Law - Governance score (0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RL_SC.json
+WB-GOV_WGI_RQ_EST ｜ 制度｜Regulatory Quality - Governance estimate (approx. -2.5 to +2.5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RQ_EST.json
+WB-GOV_WGI_RQ_SC ｜ 制度｜Regulatory Quality - Governance score (0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_RQ_SC.json
+WB-GOV_WGI_VA_EST ｜ 制度｜Voice and Accountability - Governance estimate (approx. -2.5 to +2.5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_VA_EST.json
+WB-GOV_WGI_VA_SC ｜ 制度｜Voice and Accountability - Governance score (0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GOV_WGI_VA_SC.json
+WB-IC.BUS.NDNS.ZS ｜ 企業與貿易｜New business density (new registrations per 1,000 people ages 15-64) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.BUS.NDNS.ZS.json
+WB-IC.BUS.NREG ｜ 企業與貿易｜New businesses registered (number) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.BUS.NREG.json
+WB-IC.ELC.DURS ｜ 企業與貿易｜Time to obtain an electrical connection (days) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.ELC.DURS.json
 WB-IC.ELC.OUTG.ZS ｜ 企業與貿易｜Firms experiencing electrical outages (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.ELC.OUTG.ZS.json
 WB-IC.FRM.BKWC.ZS ｜ 企業與貿易｜Firms using banks to finance working capital (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.BKWC.ZS.json
 WB-IC.FRM.BNKS.ZS ｜ 企業與貿易｜Firms using banks to finance investment (% of firms) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IC.FRM.BNKS.ZS.json

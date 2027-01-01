@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 30 筆。本頁代碼 SVN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN.txt
+第 2/2 頁，本頁 31 筆。本頁代碼 SVK 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN.txt
 一般政府最終消費支出（不變價格本幣） ｜ 經濟與債務｜General government final consumption expenditure (constant LCU) · WB-NE.CON.GOVT.KN
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 176 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -10,9 +10,10 @@ Final consumption expenditure is expenditure on goods and services by resident i
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.GOVT.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+斯洛伐克	SVK	缺值	12188194000	12308901000	14024394000	17637765000	18706494000	19307911000	20221116000	20035183000	20777176000	20174519000	19667974000	20448790000	20674916000
 斯洛維尼亞	SVN	5257298000	5670161000	6838294000	7922688000	8912592000	8643655000	9126984000	9304284000	9683710000	10283457000	10256132000	10492999000	11260961000	11615983000
 瑞典	SWE	996061269000	1062494000000	1099465000000	1126153000000	1207962000000	1294022000000	1354709000000	1354772000000	1333634000000	1379437000000	1388810000000	1403015000000	1417437000000	1434032000000
 史瓦帝尼	SWZ	缺值	缺值	缺值	缺值	缺值	13828000000	14742000000	14479000000	16549000000	14990000000	14247000000	14573000000	15794000000	15772000000

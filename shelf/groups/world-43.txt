@@ -1,19 +1,19 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-SH.XPD.OOPC.PC.CD ｜ 人口與健康｜Out-of-pocket expenditure per capita (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.OOPC.PC.CD.json
-WB-SH.XPD.OOPC.PP.CD ｜ 人口與健康｜Out-of-pocket expenditure per capita, PPP (current international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.OOPC.PP.CD.json
+WB-SH.XPD.OOPC.PC.CD ｜ 人口與健康｜Out-of-pocket expenditure per capita (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.OOPC.PC.CD.json
+WB-SH.XPD.OOPC.PP.CD ｜ 人口與健康｜Out-of-pocket expenditure per capita, PPP (current international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.OOPC.PP.CD.json
 WB-SH.XPD.PVTD.CH.ZS ｜ 人口與健康｜Domestic private health expenditure (% of current health expenditure) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.PVTD.CH.ZS.json
-WB-SH.XPD.PVTD.PC.CD ｜ 人口與健康｜Domestic private health expenditure per capita (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.PVTD.PC.CD.json
-WB-SH.XPD.PVTD.PP.CD ｜ 人口與健康｜Domestic private health expenditure per capita, PPP (current international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.PVTD.PP.CD.json
+WB-SH.XPD.PVTD.PC.CD ｜ 人口與健康｜Domestic private health expenditure per capita (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.PVTD.PC.CD.json
+WB-SH.XPD.PVTD.PP.CD ｜ 人口與健康｜Domestic private health expenditure per capita, PPP (current international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.XPD.PVTD.PP.CD.json
 WB-SH_UHC_FH40 ｜ 人口與健康｜Proportion of population facing financial hardship due to out-of-pocket health expenditure (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_FH40.json
 WB-SH_UHC_FH40_FURTHER ｜ 人口與健康｜Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_FH40_FURTHER.json
 WB-SH_UHC_FH40_IMPOV ｜ 人口與健康｜Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_FH40_IMPOV.json
 WB-SH_UHC_FH40_LARGE ｜ 人口與健康｜Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_FH40_LARGE.json
 WB-SH_UHC_FH40_PUSHED ｜ 人口與健康｜Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_FH40_PUSHED.json
-WB-SH_UHC_SCI ｜ 人口與健康｜UHC service coverage index ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI.json
-WB-SH_UHC_SCI_CAPACITY ｜ 人口與健康｜UHC service coverage sub-index on service capacity and access ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_CAPACITY.json
-WB-SH_UHC_SCI_ID ｜ 人口與健康｜UHC service coverage sub-index on infectious diseases ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_ID.json
-WB-SH_UHC_SCI_NCD ｜ 人口與健康｜UHC service coverage sub-index on non-communicable diseases ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_NCD.json
-WB-SH_UHC_SCI_RMNCH ｜ 人口與健康｜UHC service coverage sub-index on reproductive, maternal, newborn and child health ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_RMNCH.json
+WB-SH_UHC_SCI ｜ 人口與健康｜UHC service coverage index ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI.json
+WB-SH_UHC_SCI_CAPACITY ｜ 人口與健康｜UHC service coverage sub-index on service capacity and access ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_CAPACITY.json
+WB-SH_UHC_SCI_ID ｜ 人口與健康｜UHC service coverage sub-index on infectious diseases ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_ID.json
+WB-SH_UHC_SCI_NCD ｜ 人口與健康｜UHC service coverage sub-index on non-communicable diseases ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_NCD.json
+WB-SH_UHC_SCI_RMNCH ｜ 人口與健康｜UHC service coverage sub-index on reproductive, maternal, newborn and child health ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH_UHC_SCI_RMNCH.json
 WB-SI.DST.02ND.20 ｜ 貧窮｜Income share held by second 20% ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.02ND.20.json
 WB-SI.DST.03RD.20 ｜ 貧窮｜Income share held by third 20% ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.03RD.20.json
 WB-SI.DST.04TH.20 ｜ 貧窮｜Income share held by fourth 20% ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.04TH.20.json

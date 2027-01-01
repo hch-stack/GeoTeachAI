@@ -11,7 +11,7 @@ Final consumption expenditure is expenditure on goods and services by resident i
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.TOTL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	930167597.7653631	1326530726.2569833	1787459217.877095	2128377094.9720669	2320270949.72067	2608025698.3240223	2741842458.1005588	2256893854.7486033	2444519553.0726256	2642335195.5307264	2833178770.9497204	2958631160.483386	3117474832.9534974

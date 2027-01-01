@@ -1,13 +1,13 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-TM.VAL.MRCH.XD.WD ｜ 貿易｜Import value index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.XD.WD.json
+WB-TM.VAL.MRCH.XD.WD ｜ 貿易｜Import value index (2015 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.MRCH.XD.WD.json
 WB-TM.VAL.OTHR.ZS.WT ｜ 企業與貿易｜Computer, communications and other services (% of commercial service imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.OTHR.ZS.WT.json
-WB-TM.VAL.SERV.CD.WT ｜ 企業與貿易｜Commercial service imports (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.SERV.CD.WT.json
+WB-TM.VAL.SERV.CD.WT ｜ 企業與貿易｜Commercial service imports (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.SERV.CD.WT.json
 WB-TM.VAL.TRAN.ZS.WT ｜ 企業與貿易｜Transport services (% of commercial service imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.TRAN.ZS.WT.json
 WB-TM.VAL.TRVL.ZS.WT ｜ 企業與貿易｜Travel services (% of commercial service imports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.VAL.TRVL.ZS.WT.json
-WB-TT.PRI.MRCH.XD.WD ｜ 貿易｜Net barter terms of trade index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TT.PRI.MRCH.XD.WD.json
+WB-TT.PRI.MRCH.XD.WD ｜ 貿易｜Net barter terms of trade index (2015 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TT.PRI.MRCH.XD.WD.json
 WB-TX.MNF.TECH.ZS.UN ｜ 基礎設施｜Medium and high-tech exports (% manufactured exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.MNF.TECH.ZS.UN.json
-WB-TX.QTY.MRCH.XD.WD ｜ 貿易｜Export volume index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.QTY.MRCH.XD.WD.json
-WB-TX.UVI.MRCH.XD.WD ｜ 企業與貿易｜Export unit value index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.UVI.MRCH.XD.WD.json
+WB-TX.QTY.MRCH.XD.WD ｜ 貿易｜Export volume index (2015 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.QTY.MRCH.XD.WD.json
+WB-TX.UVI.MRCH.XD.WD ｜ 企業與貿易｜Export unit value index (2015 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.UVI.MRCH.XD.WD.json
 WB-TX.VAL.AGRI.ZS.UN ｜ 企業與貿易｜Agricultural raw materials exports (% of merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.AGRI.ZS.UN.json
 WB-TX.VAL.FOOD.ZS.UN ｜ 企業與貿易｜Food exports (% of merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.FOOD.ZS.UN.json
 WB-TX.VAL.FUEL.ZS.UN ｜ 企業與貿易｜Fuel exports (% of merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.FUEL.ZS.UN.json
@@ -16,6 +16,6 @@ WB-TX.VAL.INSF.ZS.WT ｜ 企業與貿易｜Insurance and financial services (% o
 WB-TX.VAL.MANF.ZS.UN ｜ 企業與貿易｜Manufactures exports (% of merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MANF.ZS.UN.json
 WB-TX.VAL.MMTL.ZS.UN ｜ 企業與貿易｜Ores and metals exports (% of merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MMTL.ZS.UN.json
 WB-TX.VAL.MRCH.AL.ZS ｜ 企業與貿易｜Merchandise exports to economies in the Arab World (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.AL.ZS.json
-WB-TX.VAL.MRCH.CD.WT ｜ 企業與貿易｜Merchandise exports (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.CD.WT.json
+WB-TX.VAL.MRCH.CD.WT ｜ 企業與貿易｜Merchandise exports (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.CD.WT.json
 WB-TX.VAL.MRCH.HI.ZS ｜ 企業與貿易｜Merchandise exports to high-income economies (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.HI.ZS.json
 WB-TX.VAL.MRCH.OR.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.OR.ZS.json

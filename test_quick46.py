@@ -53,7 +53,9 @@ class Quick46(unittest.TestCase):
                 plots=data['settings']['plots']
                 self.assertIn(data['csv'],doc.urls)
                 self.assertIn(data['sources'][0],doc.urls)
-                self.assertEqual(set(plots.values()),{u for u in doc.urls if 'core.html?' in u})
+                menu=load(item["menu"][len(SITE):])
+                self.assertTrue(set(plots.values())<=set(menu["routes"].values()))
+                self.assertEqual(set(menu["routes"].values()),{u for u in doc.urls if 'core.html?' in u})
                 rows=table(data)
                 for year in list(rows[0])[1:]:
                     present={r['economy'] for r in rows if r[year]!=''}
@@ -61,7 +63,7 @@ class Quick46(unittest.TestCase):
                     if year in plots:
                         label+=f'，{len(present & shapes)} 個可配對底圖'
                     self.assertIn(label,doc.visible)
-                if not plots:self.assertIn('沒有預設地圖',doc.visible)
+                if not menu['routes']:self.assertIn('暫不推薦製圖',doc.visible)
         self.assertEqual(ids,{k for k in load('shelf/cards.json') if k.startswith('WB-')})
 
     def test_agriculture_climate(self):

@@ -4,7 +4,7 @@ WB-SL.EMP.WORK.ZS ｜ 勞動與社會保障｜Wage and salaried workers, total (
 WB-SL.FAM.WORK.FE.ZS ｜ 勞動與社會保障｜Contributing family workers, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.FAM.WORK.FE.ZS.json
 WB-SL.FAM.WORK.MA.ZS ｜ 勞動與社會保障｜Contributing family workers, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.FAM.WORK.MA.ZS.json
 WB-SL.FAM.WORK.ZS ｜ 勞動與社會保障｜Contributing family workers, total (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.FAM.WORK.ZS.json
-WB-SL.GDP.PCAP.EM.KD ｜ 勞動與社會保障｜GDP per person employed (constant 2021 PPP $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.GDP.PCAP.EM.KD.json
+WB-SL.GDP.PCAP.EM.KD ｜ 勞動與社會保障｜GDP per person employed (constant 2021 PPP $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.GDP.PCAP.EM.KD.json
 WB-SL.IND.EMPL.FE.ZS ｜ 勞動與社會保障｜Employment in industry, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.IND.EMPL.FE.ZS.json
 WB-SL.IND.EMPL.MA.ZS ｜ 勞動與社會保障｜Employment in industry, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.IND.EMPL.MA.ZS.json
 WB-SL.IND.EMPL.ZS ｜ 勞動與社會保障｜Employment in industry (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.IND.EMPL.ZS.json

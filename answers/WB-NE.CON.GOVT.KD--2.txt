@@ -31,7 +31,7 @@ Measures of growth in consumption and capital formation are subject to two kinds
 
 
 To obtain government consumption in constant prices, countries may deflate current values by applying a wage (price) index or extrapolate from the change in government employment. Neither technique captures improvements in productivity or changes in the quality of government services.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.GOVT.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 馬利	MLI	811723966.0713211	545576497.3923945	1283596865.4002619	1430854921.3279219	1987698449.9065175	2242912318.0170903	2405376719.4747725	2511239434.3203773	2769067051.5771494	2992075437.4789963	3170565751.202965	3381366093.88064	3627049033.1587462	3873688367.413546

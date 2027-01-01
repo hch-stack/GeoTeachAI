@@ -16,7 +16,7 @@ The OECD PPP Programme, Organisation for Economic Co-operation and Development (
 Staff estimates, World Bank (WB);
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 World Economic Outlook database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.PCAP.PP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	21732.85831538411	26254.74280258847	30245.706972875458	35098.79766885406	33729.51190940062	35972.85966193048	39287.05971261233	38554.7167010189	28733.602324005868	35207.1980701149	41863.34454650285	47521.89913300922	51816.56234102408	54296.12976357793

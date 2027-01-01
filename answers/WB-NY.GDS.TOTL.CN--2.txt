@@ -10,7 +10,7 @@ Gross domestic savings are calculated as GDP less final consumption expenditure 
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDS.TOTL.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 塞內加爾	SEN	63680583500	248045612800	393811781000.0005	538836300900	605559321500	1363680000000	1833662000000	2188265000000	2001769000000	2654548000000	2391382000000	2633327000000	3109851000000	3933455428300

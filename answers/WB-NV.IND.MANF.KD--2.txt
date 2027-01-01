@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 88 筆。本頁代碼 LSO 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.txt
+第 2/2 頁，本頁 89 筆。本頁代碼 LKA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.txt
 製造業附加價值（2015 年不變美元） ｜ 經濟與債務｜Manufacturing, value added (constant 2015 US$) · WB-NV.IND.MANF.KD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 193 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -11,9 +11,10 @@ Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
 Ideally, industrial output should be measured through regular censuses and surveys of firms. But in most developing countries such surveys are infrequent, so earlier survey results must be extrapolated using an appropriate indicator. The choice of sampling unit, which may be the enterprise (where responses may be based on financial records) or the establishment (where production units may be recorded separately), also affects the quality of the data. Moreover, much industrial production is organized in unincorporated or owner-operated ventures that are not captured by surveys aimed at the formal sector. Even in large industries, where regular surveys are more likely, evasion of excise and other taxes and nondisclosure of income lower the estimates of value added. Such problems become more acute as countries move from state control of industry to private enterprise, because new firms and growing numbers of established firms fail to report. In accordance with the System of National Accounts, output should include all such unreported activity as well as the value of illegal activities and other unrecorded, informal, or small-scale operations. Data on these activities need to be collected using techniques other than conventional surveys of firms.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.IND.MANF.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+斯里蘭卡	LKA	3684623508.552137	5635214584.812765	7940676126.489011	9014041086.102999	11782671768.333677	13765023835.27806	15482720690.712425	15796753080.925863	15391725004.443024	16530730215.863668	14436408078.551285	13979057652.614902	15048723720.966211	15986400543.854658
 賴索托	LSO	102778188.58214378	145897014.87261677	208182342.93819785	362723133.7936634	391387847.9144402	357092071.42824113	433498505.30058295	430236212.86894566	390995062.7567492	419789360.1623375	410215446.77883077	353344479.03750557	387857833.44464743	缺值
 立陶宛	LTU	缺值	2185368253.5211034	3063294400.1240025	5052749334.333893	5410610644.385292	7161677149.328902	8186720299.571786	8615606232.065233	8837492778.766705	9849510213.937405	10626540488.92206	10628993411.92779	10867102073.594856	10360130140.397242
 盧森堡	LUX	缺值	2283328553.926116	2902301144.550932	3240147711.775849	2501710249.2900815	3291652915.82617	2947359338.0781116	3352441363.0405517	3263842221.7705584	3339545287.4976063	3043323849.878846	3677704138.21504	3930706156.818479	3803628347.579101

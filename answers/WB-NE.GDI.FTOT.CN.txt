@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 148 筆。本頁代碼 AFG 至 SSD。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN.txt
+第 1/2 頁，本頁 147 筆。本頁代碼 AFG 至 SRB。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN--2.txt
 固定資本形成毛額（當年本幣） ｜ 經濟與債務｜Gross fixed capital formation (current LCU) · WB-NE.GDI.FTOT.CN
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 181 筆
@@ -11,7 +11,7 @@ Gross fixed capital formation includes acquisitions less disposals of fixed asse
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.FTOT.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿富汗	AFG	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	175840000000	162486000000	213930000000	205927000000	214961960000	缺值
@@ -161,4 +161,3 @@ Staff estimates, World Bank (WB)
 聖馬利諾	SMR	缺值	缺值	缺值	缺值	缺值	221329200	285122300	338951200	256439700.00000003	274793500	309509200	316532900	缺值	缺值
 索馬利亞	SOM	136639468.236932	缺值	缺值	缺值	缺值	721851545.6	1255873817	1392000000	1381000000	1705000000	2413000000	2576000000	2678000000	2960000000
 塞爾維亞	SRB	缺值	6748100000	53728200000	363960700000	593735500000	755014400000	1054939100000.0001	1262927600000	1236389500000	1515858300000	1783798500000	2060914100000	2319693500000	2411074500000
-南蘇丹	SSD	缺值	缺值	缺值	缺值	3463118900	2486769300	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

@@ -72,7 +72,9 @@ class Digest:
             assert not charts,k
         if k=='C08':
             top+='<p>'+link(base+'maps/','單一縣市鄉鎮人口圖請按縣市選擇')+'</p>'
-        if rows and not charts:top+='<b>可查數值，沒有預設圖。請勿推測網址。</b>'
+        import wdi49
+        if k in wdi49.EXTRA:top+=link(base+"quick/"+k+".html","選擇瀏覽器 Python 圖表與年份")
+        elif rows and not charts:top+='<b>可查數值，沒有預設圖。請勿推測網址。</b>'
         if g in ('ages','annual','profiles','regions','world','taiwan'):
             top+='<p>'+HELP+'</p>'
         if g in ('ages','annual'):

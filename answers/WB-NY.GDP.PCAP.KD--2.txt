@@ -11,7 +11,7 @@ Gross domestic product is the total income earned through the production of good
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.PCAP.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 韓國	KOR	9672.57845182894	13924.304400034747	17763.13534172973	22123.761306685057	26623.048712292744	30171.790654522236	32852.88874889417	33496.31138156434	33215.929892810826	34820.72983009148	35900.78481394277	36404.79591528469	37175.56789367194	37647.38997884014

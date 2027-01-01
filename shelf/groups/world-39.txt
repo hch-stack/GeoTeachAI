@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-SH.HIV.ARTC.ZS ｜ 人口與健康｜Antiretroviral therapy coverage (% of people living with HIV) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.ARTC.ZS.json
-WB-SH.HIV.INCD ｜ 人口與健康｜Adults (ages 15-49) newly infected with HIV ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.json
-WB-SH.HIV.INCD.14 ｜ 人口與健康｜Children (ages 0-14) newly infected with HIV ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.14.json
-WB-SH.HIV.INCD.TL ｜ 人口與健康｜Adults (ages 15+) and children (ages 0-14) newly infected with HIV ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.TL.json
-WB-SH.HIV.INCD.TL.P3 ｜ 人口與健康｜Incidence of HIV, all (per 1,000 uninfected population) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.TL.P3.json
-WB-SH.HIV.INCD.YG ｜ 人口與健康｜Young people (ages 15-24) newly infected with HIV ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.YG.json
-WB-SH.HIV.INCD.YG.P3 ｜ 人口與健康｜Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.YG.P3.json
-WB-SH.HIV.INCD.ZS ｜ 人口與健康｜Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.ZS.json
-WB-SH.HIV.PMTC.ZS ｜ 人口與健康｜Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.PMTC.ZS.json
+WB-SH.HIV.INCD ｜ 人口與健康｜Adults (ages 15-49) newly infected with HIV ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.json
+WB-SH.HIV.INCD.14 ｜ 人口與健康｜Children (ages 0-14) newly infected with HIV ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.14.json
+WB-SH.HIV.INCD.TL ｜ 人口與健康｜Adults (ages 15+) and children (ages 0-14) newly infected with HIV ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.TL.json
+WB-SH.HIV.INCD.TL.P3 ｜ 人口與健康｜Incidence of HIV, all (per 1,000 uninfected population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.TL.P3.json
+WB-SH.HIV.INCD.YG ｜ 人口與健康｜Young people (ages 15-24) newly infected with HIV ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.YG.json
+WB-SH.HIV.INCD.YG.P3 ｜ 人口與健康｜Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.YG.P3.json
+WB-SH.HIV.INCD.ZS ｜ 人口與健康｜Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.INCD.ZS.json
+WB-SH.HIV.PMTC.ZS ｜ 人口與健康｜Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.PMTC.ZS.json
 WB-SH.IMM.HEPB ｜ 人口與健康｜Immunization, HepB3 (% of one-year-old children) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.IMM.HEPB.json
 WB-SH.IMM.IDPT ｜ 人口與健康｜Immunization, DPT (% of children ages 12-23 months) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.IMM.IDPT.json
 WB-SH.IMM.MEAS ｜ 人口與健康｜Immunization, measles (% of children ages 12-23 months) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.IMM.MEAS.json
-WB-SH.MED.BEDS.ZS ｜ 人口與健康｜Hospital beds (per 1,000 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MED.BEDS.ZS.json
-WB-SH.MED.NUMW.P3 ｜ 人口與健康｜Nurses and midwives (per 1,000 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MED.NUMW.P3.json
-WB-SH.MED.PHYS.ZS ｜ 人口與健康｜Physicians (per 1,000 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MED.PHYS.ZS.json
-WB-SH.MLR.INCD.P3 ｜ 人口與健康｜Incidence of malaria (per 1,000 population at risk) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MLR.INCD.P3.json
-WB-SH.MMR.DTHS ｜ 人口與健康｜Number of maternal deaths ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MMR.DTHS.json
-WB-SH.MMR.RISK ｜ 人口與健康｜Lifetime risk of maternal death (1 in: rate varies by country) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MMR.RISK.json
+WB-SH.MED.BEDS.ZS ｜ 人口與健康｜Hospital beds (per 1,000 people) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MED.BEDS.ZS.json
+WB-SH.MED.NUMW.P3 ｜ 人口與健康｜Nurses and midwives (per 1,000 people) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MED.NUMW.P3.json
+WB-SH.MED.PHYS.ZS ｜ 人口與健康｜Physicians (per 1,000 people) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MED.PHYS.ZS.json
+WB-SH.MLR.INCD.P3 ｜ 人口與健康｜Incidence of malaria (per 1,000 population at risk) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MLR.INCD.P3.json
+WB-SH.MMR.DTHS ｜ 人口與健康｜Number of maternal deaths ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MMR.DTHS.json
+WB-SH.MMR.RISK ｜ 人口與健康｜Lifetime risk of maternal death (1 in: rate varies by country) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MMR.RISK.json
 WB-SH.MMR.RISK.ZS ｜ 人口與健康｜Lifetime risk of maternal death (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.MMR.RISK.ZS.json
 WB-SH.PRG.ANEM ｜ 人口與健康｜Prevalence of anemia among pregnant women (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.PRG.ANEM.json

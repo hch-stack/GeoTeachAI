@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 137 筆。本頁代碼 AFG 至 TJK。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUTL.CD.txt
+第 1/2 頁，本頁 136 筆。本頁代碼 AFG 至 THA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUTL.CD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUTL.CD--2.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜奧地利（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Austria (current US$) · WB-DC.DAC.AUTL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 156 筆
@@ -15,7 +15,7 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.AUTL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	1490000.0095367401	819999.992847443	5849999.90463257	7679999.82833862	2410000.08583069	574431.002140045	4028592.1096801804	3369860.88752747	3365880.0125122103	3816477.06031799	9406804.08477783	3385799.88479614
@@ -154,4 +154,3 @@ Aid to unspecified economies is included in regional totals and, when possible, 
 查德	TCD	9999.99977648258	缺值	缺值	缺值	39999.9991059303	83526.998758316	603914.0224456791	缺值	11675.0001907349	25732.9996675253	缺值	缺值
 多哥	TGO	239999.994635582	1009999.99046326	779999.971389771	610000.014305115	720000.028610229	67856.9972515106	94751.0004043579	91670.997440815	67080.9969305992	25732.9996675253	26809.999719262098	68764.0011310577
 泰國	THA	1799999.95231628	2730000.01907349	409999.99642372096	1059999.9427795399	870000.004768372	899408.996105194	1306274.05643463	821878.015995026	584224.998950958	841013.014316559	1013514.99557495	1365139.96124268
-塔吉克	TJK	缺值	180000.00715255702	159999.99642372102	140000.000596046	129999.995231628	211012.00580596898	147027.000784874	108429.998159409	-936348.021030426	370427.01244354196	193266.004323959	190854.996442795

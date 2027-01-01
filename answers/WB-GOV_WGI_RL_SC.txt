@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 169 筆。本頁代碼 ABW 至 SOM。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_SC.txt
+第 1/2 頁，本頁 168 筆。本頁代碼 ABW 至 SMR。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_SC.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_SC--2.txt
 法治治理分數（0 至 100） ｜ 制度｜Rule of Law - Governance score (0-100) · WB-GOV_WGI_RL_SC
 2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 207 筆
@@ -16,7 +16,7 @@ The Worldwide Governance Indicators: Revised Methodology for Measuring Governanc
 The WGI are perception-based measures which draw on 35 distinct underlying data sources, namely expert assessments and household/firm surveys. Data sources based on expert assessments have both strengths and limitations relative to surveys. A key strength is that they are well suited to cross-country comparison, since their methodologies are explicitly designed for this purpose. Expert assessments can also provide more detailed technical judgments on specific public institutions or governance functions that typical household or firm survey respondents may not be well placed to assess. In addition, they may be less affected by respondent reticence, which can arise in household and firm surveys when questions concern sensitive topics such as corruption or other dimensions of governance. At the same time, expert assessments reflect the views of a narrower group of respondents than household or firm surveys. There is also a risk that ratings from one expert assessment may partly reflect information or judgments from other expert assessments, reducing the independence of the underlying signals. To help address this concern, the WGI exclude expert assessments that are explicitly based on other existing data sources.
 
 Regarding the usage of the published WGI data, the six composite WGI measures are useful for broad cross-country comparisons and for assessing general trends over time. However, they are not designed to guide the formulation of specific governance reforms in particular country contexts. Such reforms, and evaluation of their progress, need to be informed by much more detailed and country-specific diagnostic data that can identify the relevant constraints on governance in particular country circumstances. The WGI are complementary to a large number of other efforts to construct more detailed measures of governance, often just for a single country. Users are also encouraged to consult the disaggregated individual indicators underlying the composite WGI scores to gain more insights into the particular areas of strengths and weaknesses identified by the data.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-GOV_WGI_RL_SC.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	71.8137933	82.1161455	80.0792626	80.0772672	80.0761599	80.0594547	78.8382224	78.857559	78.8283275	78.8269648	78.8272218
@@ -187,4 +187,3 @@ Regarding the usage of the published WGI data, the six composite WGI measures ar
 獅子山	SLE	39.2450904	43.1171107	45.2260179	46.1186574	46.9536166	46.4223128	47.1510547	46.1560372	45.6761572	44.4766359	44.4121486	44.7448839
 薩爾瓦多	SLV	42.9625873	49.8127723	44.9172297	46.2133864	45.2721572	46.6096714	47.9097515	45.3033875	43.1191046	47.1590826	47.3724053	46.9957535
 聖馬利諾	SMR	71.8849344	81.1859729	81.1194769	86.2388715	85.6974685	85.6948535	83.1573089	83.1285915	79.0066596	82.0023765	77.6606067	82.4435255
-索馬利亞	SOM	18.7784005	19.4544911	19.0435408	22.3303784	20.5504216	21.0482706	22.5355841	22.737659	21.936186	23.0871769	21.8809179	22.9242976

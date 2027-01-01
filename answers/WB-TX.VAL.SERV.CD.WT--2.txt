@@ -29,7 +29,7 @@ Efforts are being made to improve the coverage, quality, and consistency of thes
 
 
 Still, difficulties in capturing all the dimensions of international trade in services mean that the record is likely to remain incomplete. Cross-border intrafirm service transactions, which are usually not captured in the balance of payments, have increased in recent years. An example is transnational corporations' use of mainframe computers around the clock for data processing, exploiting time zone differences between their home country and the host countries of their affiliates. Another important dimension of service trade not captured by conventional balance of payments statistics is establishment trade - sales in the host country by foreign affiliates. By contrast, cross-border intrafirm transactions in merchandise may be reported as exports or imports in the balance of payments.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-TX.VAL.SERV.CD.WT.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 馬爾地夫	MDV	100800000	230117527.11442	345428993.817774	316734505.4029689	1804216249.33538	2897968823.197917	3236624931.421757	3372568680.5562787	1519566931.8041985	3689639038.013244	4685609677.847635	4447536901.496	5019757628.235168	5786404812.161689

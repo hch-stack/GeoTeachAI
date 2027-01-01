@@ -42,7 +42,7 @@ Estimates of changes in inventories are rarely complete but usually include the 
 
 
 Measures of growth in consumption and capital formation are subject to two kinds of inaccuracy. The first stems from the difficulty of measuring expenditures at current price levels. The second arises in deflating current price data to measure volume growth, where results depend on the relevance and reliability of the price indexes and weights used. Measuring price changes is more difficult for investment goods than for consumption goods because of the one-time nature of many investments and because the rate of technological progress in capital goods makes capturing change in quality difficult. (An example is computers - prices have fallen as quality has improved.) Several countries estimate capital formation from the supply side, identifying capital goods entering an economy directly from detailed production and international trade statistics. This means that the price indexes used in deflating production and international trade, reflecting delivered or offered prices, will determine the deflator for capital formation expenditures on the demand side.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.TOTL.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	缺值	缺值	缺值	缺值	638176536.3128492	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-IT.NET.USER.FE.ZS ｜ 基礎設施｜Individuals using the Internet, female (% of female population) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.USER.FE.ZS.json
-WB-IT.NET.USER.MA.ZS ｜ 基礎設施｜Individuals using the Internet, male (% of male population) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.USER.MA.ZS.json
+WB-IT.NET.USER.FE.ZS ｜ 基礎設施｜Individuals using the Internet, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.USER.FE.ZS.json
+WB-IT.NET.USER.MA.ZS ｜ 基礎設施｜Individuals using the Internet, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.USER.MA.ZS.json
 WB-IT.NET.USER.ZS ｜ 基礎設施｜Individuals using the Internet (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.USER.ZS.json
-WB-LP.EXP.DURS.MD ｜ 企業與貿易｜Lead time to export, median case (days) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-LP.EXP.DURS.MD.json
-WB-LP.IMP.DURS.MD ｜ 企業與貿易｜Lead time to import, median case (days) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-LP.IMP.DURS.MD.json
-WB-MS.MIL.TOTL.P1 ｜ 公共部門｜Armed forces personnel, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-MS.MIL.TOTL.P1.json
+WB-LP.EXP.DURS.MD ｜ 企業與貿易｜Lead time to export, median case (days) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-LP.EXP.DURS.MD.json
+WB-LP.IMP.DURS.MD ｜ 企業與貿易｜Lead time to import, median case (days) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-LP.IMP.DURS.MD.json
+WB-MS.MIL.TOTL.P1 ｜ 公共部門｜Armed forces personnel, total ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-MS.MIL.TOTL.P1.json
 WB-MS.MIL.TOTL.TF.ZS ｜ 公共部門｜Armed forces personnel (% of total labor force) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-MS.MIL.TOTL.TF.ZS.json
-WB-NE.CON.GOVT.CD ｜ 經濟與債務｜General government final consumption expenditure (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.CD.json
-WB-NE.CON.GOVT.CN ｜ 經濟與債務｜General government final consumption expenditure (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.CN.json
-WB-NE.CON.GOVT.KD ｜ 經濟與債務｜General government final consumption expenditure (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.KD.json
+WB-NE.CON.GOVT.CD ｜ 經濟與債務｜General government final consumption expenditure (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.CD.json
+WB-NE.CON.GOVT.CN ｜ 經濟與債務｜General government final consumption expenditure (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.CN.json
+WB-NE.CON.GOVT.KD ｜ 經濟與債務｜General government final consumption expenditure (constant 2015 US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.KD.json
 WB-NE.CON.GOVT.KD.ZG ｜ 經濟與債務｜General government final consumption expenditure (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.KD.ZG.json
-WB-NE.CON.GOVT.KN ｜ 經濟與債務｜General government final consumption expenditure (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.KN.json
+WB-NE.CON.GOVT.KN ｜ 經濟與債務｜General government final consumption expenditure (constant LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.KN.json
 WB-NE.CON.GOVT.ZS ｜ 經濟與債務｜General government final consumption expenditure (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.GOVT.ZS.json
-WB-NE.CON.PCAP.PP.CD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (current international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PCAP.PP.CD.json
-WB-NE.CON.PCAP.PP.KD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PCAP.PP.KD.json
-WB-NE.CON.PRVT.PP.CD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (current international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PRVT.PP.CD.json
-WB-NE.CON.PRVT.PP.KD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PRVT.PP.KD.json
+WB-NE.CON.PCAP.PP.CD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (current international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PCAP.PP.CD.json
+WB-NE.CON.PCAP.PP.KD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PCAP.PP.KD.json
+WB-NE.CON.PRVT.PP.CD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (current international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PRVT.PP.CD.json
+WB-NE.CON.PRVT.PP.KD ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PRVT.PP.KD.json
 WB-NE.CON.PRVT.ZS ｜ 經濟與債務｜Households and NPISHs final consumption expenditure (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.PRVT.ZS.json
-WB-NE.CON.TOTL.CD ｜ 經濟與債務｜Final consumption expenditure (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.TOTL.CD.json
-WB-NE.CON.TOTL.CN ｜ 經濟與債務｜Final consumption expenditure (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.TOTL.CN.json
+WB-NE.CON.TOTL.CD ｜ 經濟與債務｜Final consumption expenditure (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.TOTL.CD.json
+WB-NE.CON.TOTL.CN ｜ 經濟與債務｜Final consumption expenditure (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.CON.TOTL.CN.json

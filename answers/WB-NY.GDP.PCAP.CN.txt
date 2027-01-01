@@ -11,7 +11,7 @@ Gross domestic product is the total income earned through the production of good
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.PCAP.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	21815.69008652973	29622.204122548712	37019.031218262906	43267.58846725047	43126.72087040201	49150.21407521361	53847.06357659676	54871.52825471828	40569.22099330491	48020.984215413184	55491.007361848846	62466.77036857646	68264.99001142479	71215.48497556848

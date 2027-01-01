@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Female population between the ages 0 to 14. Population is based on the de facto definition of population, which counts all residents regardless of legal status or citizenship.
 World Population Prospects, United Nations (UN), publisher: UN Population Division;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SP.POP.0014.FE.IN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	7847	10367	10507	10443	10391	10047	9986	9921	9718	9454	9231	9044	8921	8873

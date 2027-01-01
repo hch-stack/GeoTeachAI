@@ -14,7 +14,7 @@ The OECD PPP Programme, Organisation for Economic Co-operation and Development (
 Global PPP estimates provided by ICP are produced by the ICP Global Office and regional implementing agencies, based on data supplied by the national implementing agencies in the participating economies, and in accordance with the methodology recommended by the ICP Technical Advisory Group and approved by the ICP Governing Board. As such, these results are not produced by participating economies as part of their national official statistics.
 
 PPPs are not recommended to be used as: a precise measure to establish strict rankings of countries; a means of constructing national growth rates; a measure to generate output and productivity comparisons by industry; an indicator of the undervaluation or overvaluation of currencies; and as an equilibrium exchange rate.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-PA.NUS.PRVT.PP.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	1.33250929068028	1.4483451718239	1.47724681074554	1.52148463999115	1.61955971599788	1.55508330771884	1.55188751220703	1.60569787025452	1.55517828464508	1.51344382762909	缺值	缺值	缺值	缺值

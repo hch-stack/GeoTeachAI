@@ -11,7 +11,7 @@ The price level index (PLI) is the ratio of a purchasing power parity (PPP) conv
 World Development Indicators, World Bank (WB), uri: https://databank.worldbank.org/source/world-development-indicators, publisher: World Development Indicators
 Global PPP estimates underlying this indicator are produced by the ICP Global Office and regional implementing agencies, based on data supplied by the national implementing agencies in the participating economies, and in accordance with the methodology recommended by the ICP Technical Advisory Group and approved by the ICP Governing Board. As such, these results are not produced by participating economies as part of their national official statistics.
 Price level index are not recommended to use as a precise measure to establish strict rankings of countries.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-PA.NUS.GDP.PLI.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	51.58498159819425	57.98034234556536	62.89736940969106	68.86799189133407	71.43044410419608	76.33037910191285	76.57014457873129	79.50903983089496	78.87757690259218	76.1985246029648	74.05180619896817	73.43485364451006	73.59976078146089	73.27444388840615

@@ -20,7 +20,7 @@ The test score harmonization exercise draws on test scores that come from differ
 
 
 One objective of the HCI is to call attention to these data shortcomings and to galvanize action to remedy them. Improving data will take time. In the interim, and recognizing these limitations, the HCI should be interpreted with caution. The HCI provides rough estimates of how current education and health will shape the productivity of future workers and not a finely graduated measure of small differences between countries.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IQ.SPI.OVRL.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2018	2019	2020	2021	2022	2023	2024
 阿富汗	AFG	52.3483333333333	51.9295833333333	55.56	59.1775	58.9883333333333	56.7495833333333	54.38625

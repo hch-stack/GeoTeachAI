@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-NY.GNS.ICTR.CN ｜ 經濟與債務｜Gross savings (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GNS.ICTR.CN.json
+WB-NY.GNS.ICTR.CN ｜ 經濟與債務｜Gross savings (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GNS.ICTR.CN.json
 WB-NY.GNS.ICTR.GN.ZS ｜ 經濟與債務｜Gross savings (% of GNI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GNS.ICTR.GN.ZS.json
 WB-NY.GNS.ICTR.ZS ｜ 經濟與債務｜Gross savings (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GNS.ICTR.ZS.json
-WB-NY.TAX.NIND.CD ｜ 經濟與債務｜Taxes less subsidies on products (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TAX.NIND.CD.json
-WB-NY.TAX.NIND.CN ｜ 經濟與債務｜Taxes less subsidies on products (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TAX.NIND.CN.json
-WB-NY.TAX.NIND.KN ｜ 經濟與債務｜Taxes less subsidies on products (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TAX.NIND.KN.json
-WB-NY.TTF.GNFS.KN ｜ 經濟與債務｜Terms of trade adjustment (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TTF.GNFS.KN.json
-WB-PA.NUS.ATLS ｜ 金融｜DEC alternative conversion factor (LCU per US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.ATLS.json
-WB-PA.NUS.FCRF ｜ 金融｜Official exchange rate (LCU per US$, period average) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.FCRF.json
-WB-PA.NUS.GDP.PLI ｜ 經濟與債務｜Price level index (GDP) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.GDP.PLI.json
-WB-PA.NUS.PPP ｜ 經濟與債務｜PPP conversion factor, GDP (LCU per international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.PPP.json
-WB-PA.NUS.PRVT.PLI ｜ 經濟與債務｜Price level index (Households and NPISHs Final consumption expenditure) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.PRVT.PLI.json
-WB-PA.NUS.PRVT.PP ｜ 經濟與債務｜PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.PRVT.PP.json
-WB-PX.REX.REER ｜ 金融｜Real effective exchange rate index (2010 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PX.REX.REER.json
+WB-NY.TAX.NIND.CD ｜ 經濟與債務｜Taxes less subsidies on products (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TAX.NIND.CD.json
+WB-NY.TAX.NIND.CN ｜ 經濟與債務｜Taxes less subsidies on products (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TAX.NIND.CN.json
+WB-NY.TAX.NIND.KN ｜ 經濟與債務｜Taxes less subsidies on products (constant LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TAX.NIND.KN.json
+WB-NY.TTF.GNFS.KN ｜ 經濟與債務｜Terms of trade adjustment (constant LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.TTF.GNFS.KN.json
+WB-PA.NUS.ATLS ｜ 金融｜DEC alternative conversion factor (LCU per US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.ATLS.json
+WB-PA.NUS.FCRF ｜ 金融｜Official exchange rate (LCU per US$, period average) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.FCRF.json
+WB-PA.NUS.GDP.PLI ｜ 經濟與債務｜Price level index (GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.GDP.PLI.json
+WB-PA.NUS.PPP ｜ 經濟與債務｜PPP conversion factor, GDP (LCU per international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.PPP.json
+WB-PA.NUS.PRVT.PLI ｜ 經濟與債務｜Price level index (Households and NPISHs Final consumption expenditure) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.PRVT.PLI.json
+WB-PA.NUS.PRVT.PP ｜ 經濟與債務｜PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PA.NUS.PRVT.PP.json
+WB-PX.REX.REER ｜ 金融｜Real effective exchange rate index (2010 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-PX.REX.REER.json
 WB-SE.ADT.1524.LT.FE.ZS ｜ 教育｜Literacy rate, youth female (% of females ages 15-24) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.1524.LT.FE.ZS.json
-WB-SE.ADT.1524.LT.FM.ZS ｜ 教育｜Literacy rate, youth (ages 15-24), gender parity index (GPI) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.1524.LT.FM.ZS.json
+WB-SE.ADT.1524.LT.FM.ZS ｜ 教育｜Literacy rate, youth (ages 15-24), gender parity index (GPI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.1524.LT.FM.ZS.json
 WB-SE.ADT.1524.LT.MA.ZS ｜ 教育｜Literacy rate, youth male (% of males ages 15-24) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.1524.LT.MA.ZS.json
-WB-SE.ADT.1524.LT.ZS ｜ 教育｜Literacy rate, youth total (% of people ages 15-24) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.1524.LT.ZS.json
+WB-SE.ADT.1524.LT.ZS ｜ 教育｜Literacy rate, youth total (% of people ages 15-24) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.1524.LT.ZS.json
 WB-SE.ADT.LITR.FE.ZS ｜ 教育｜Literacy rate, adult female (% of females ages 15 and above) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.LITR.FE.ZS.json
 WB-SE.ADT.LITR.MA.ZS ｜ 教育｜Literacy rate, adult male (% of males ages 15 and above) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.LITR.MA.ZS.json

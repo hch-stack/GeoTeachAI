@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 Automated teller machines (ATMs) are electromechanical devices which enable customers of financial institutions to perform financial transactions such as cash withdrawals, balance inquiries, deposits, transfer of funds, and obtaining account information, using an electronic card.
 Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/?sk=E5DCAB7E-A5CA-4892-A6EA-598B5463A34C
 Population-based ratios of the number of branches and ATMs assume a uniform distribution of bank outlets within a country's area and across its population, while in most countries bank branches and ATMs are concentrated in urban centers of the country and are accessible only to some individuals.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-FB.ATM.TOTL.P5.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 瑞典	SWE	37.7342753403292	42.8465230129685	40.557363112109	31.9310404249122	29.6747069977644	28.3427609606293	26.861261583919	24.5929053628482	23.5001696278715	缺值

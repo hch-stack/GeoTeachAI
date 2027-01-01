@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 42 筆。本頁代碼 SDN 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD.txt
+第 2/2 頁，本頁 43 筆。本頁代碼 SAU 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜德國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Germany (current US$) · WB-DC.DAC.DEUL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 174 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -14,9 +14,10 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.DEUL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+沙烏地阿拉伯	SAU	879999.995231628	1879999.99523163	1070000.05245209	1230000.01907349	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 蘇丹	SDN	47729999.5422363	17129999.1607666	12020000.4577637	44889999.3896484	39180000.3051758	16825437.5457764	60771507.2631836	77142288.2080078	179722808.83789098	167500396.72851598	109011535.644531	94661911.0107422
 塞內加爾	SEN	80419998.1689453	16959999.084472697	16750000	34310001.373291	23059999.4659424	19078653.3355713	47301681.5185547	43529979.705810495	171375366.210938	118824920.65429701	50360282.8979492	140258880.61523402
 新加坡	SGP	819999.992847443	-2470000.02861023	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

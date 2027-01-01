@@ -11,7 +11,7 @@ Services industries correspond to ISIC (Rev. 4) divisions 45-99 and includes who
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.SRV.TOTL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	1070223463.6871508	1481706703.9106145	1782782122.9050279	1927166480.4469273	2344816759.776536	2612074301.6759777	2608594469.273743	1901017988.8268156	2267273296.0893855	2628724301.6759777	2857878994.413408	缺值	缺值

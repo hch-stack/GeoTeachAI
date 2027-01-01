@@ -10,7 +10,7 @@ Taxes  less subsidies on products are taxes payable per unit of a good or servic
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.TAX.NIND.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 拉脫維亞	LVA	缺值	645865658.8705077	835541135.5735805	1882416925.9489732	2651087189.8749523	3301655174.5351543	4552525311.386663	4445495969.003915	4394542419.377444	4982654291.996044	4794861106.688735	5154447553.99813	5617411758.590624	6349949279.66901

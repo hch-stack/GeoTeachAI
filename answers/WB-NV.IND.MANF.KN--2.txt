@@ -10,7 +10,7 @@ Manufacturing includes industries classified in ISIC (Rev. 3) major division C a
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.IND.MANF.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 盧安達	RWA	缺值	缺值	324850666900	523872168000	708926437100	805957435100	1039466211300	1156387156200	1179770023300	1271439380400	1390185588500	1525676491000	1618228851800	1785572533300

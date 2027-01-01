@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Market capitalization (also known as market value) is the share price times the number of shares outstanding (including their several classes) for listed domestic companies. Investment funds, unit trusts, and companies whose only business goal is to hold shares of other listed companies are excluded. Data are end of year values converted to U.S. dollars using corresponding year-end foreign exchange rates.
 World Federation of Exchanges database, World Federation of Exchanges (WFE)
 Data cover measures of size (market capitalization, number of listed domestic companies) and liquidity (value of shares traded as a percentage of gross domestic product, value of shares traded as a percentage of market capitalization). The comparability of such data across countries may be limited by conceptual and statistical weaknesses, such as inaccurate reporting and differences in accounting standards.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-CM.MKT.LCAP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿拉伯聯合大公國	ARE	缺值	缺值	缺值	131490760000.00002	195874110000	231377490000	246818780000	294831940000	555061490000	873562240000	994169590000	1054162330000	1111437180000

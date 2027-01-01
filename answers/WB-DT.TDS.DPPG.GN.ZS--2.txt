@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-DT.TDS.DPPG.GN.ZS.html
 Public and publicly guaranteed debt service to gross national income. Public and publicly guaranteed debt service is the sum of principal repayments and interest actually paid in currency, goods, or services on long-term obligations of public debtors and long-term private obligations guaranteed by a public entity. GNI (formerly GNP) is the sum of value added by all resident producers plus any product taxes (less subsidies) not included in the valuation of output plus net receipts of primary income (compensation of employees and property income) from abroad.
 International Debt Statistics, World Bank (WB), uri: https://www.worldbank.org/en/programs/debt-statistics
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DT.TDS.DPPG.GN.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 塔吉克	TJK	缺值	缺值	2.518053378404589	1.7203103061771408	0.8603937307519728	1.2870392236187906	2.2269692271563795	2.122048204332361	1.73501017703564	2.0466063907031833	1.892301620030905	1.744643334242628	1.4583021319468672	2.042696032796493

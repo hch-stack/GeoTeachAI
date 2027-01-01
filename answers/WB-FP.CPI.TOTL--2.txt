@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 Index of the prices of consumption goods and services, as compared to a certain reference period (2010=100).
 International Financial Statistics database, International Monetary Fund (IMF)
 Consumer price indexes should be interpreted with caution. The definition of a household, the basket of goods, and the geographic (urban or rural) and income group coverage of consumer price surveys can vary widely by country. In addition, weights are derived from household expenditure surveys, which, for budgetary reasons, tend to be conducted infrequently in developing countries, impairing comparability over time. Although useful for measuring consumer price inflation within a country, consumer price indexes are of less value in comparing countries.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-FP.CPI.TOTL.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 模里西斯	MUS	29.8297690062078	42.0052176203119	56.8934453545594	72.862162746776	99.9999999999999	119.752547307132	129.389161086851	129.914034934497	133.2668573508	138.635551188743	153.571800582241	164.403192624939	170.329141935069	176.586341028866

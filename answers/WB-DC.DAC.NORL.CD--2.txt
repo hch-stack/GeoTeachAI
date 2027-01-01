@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 9 筆。本頁代碼 VCT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD.txt
+第 2/2 頁，本頁 10 筆。本頁代碼 UZB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜挪威（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Norway (current US$) · WB-DC.DAC.NORL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 146 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -14,9 +14,10 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.NORL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+烏茲別克	UZB	缺值	缺值	119999.997317791	529999.971389771	250000	135655.000805855	1843.9999548718301	17952.0007222891	缺值	缺值	16676.999628543897	缺值
 聖文森及格瑞那丁	VCT	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	151311.993598938	缺值	缺值
 委內瑞拉	VEN	缺值	缺值	340000.00357627904	409999.99642372096	59999.9986588955	缺值	3846206.9034576397	5522928.23791504	6533376.2168884305	8612091.06445313	7174318.79043579	10526982.3074341
 越南	VNM	59999.9986588955	6849999.90463257	6170000.07629395	15449999.8092651	20180000.3051758	9608278.27453613	4470568.18008423	5033616.065979	4752704.14352417	3674099.92218018	4415341.85409546	3583532.0949554397

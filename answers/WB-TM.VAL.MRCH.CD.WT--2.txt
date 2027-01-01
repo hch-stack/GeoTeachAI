@@ -29,7 +29,7 @@ Countries may report trade according to the general or special system of trade. 
 
 
 Data on imports of goods are derived from the same sources as data on exports. In principle, world exports and imports should be identical. Similarly, exports from an economy should equal the sum of imports by the rest of the world from that economy. But differences in timing and definitions result in discrepancies in reported values at all levels.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-TM.VAL.MRCH.CD.WT.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 巴拉圭	PRY	1352000000	3144000000	2260000000	3715000000	10033000000	10291000000	13334000000	12544000000	10217000000	13560000000	15853000000	16105000000	17210000000	19131000000

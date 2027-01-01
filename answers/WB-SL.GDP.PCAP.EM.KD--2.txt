@@ -14,7 +14,7 @@ Eurostat (ESTAT);
 Organisation for Economic Co-operation and Development (OECD);
 World Development Indicators database, World Bank (WB)
 For comparability of individual sectors labor productivity is estimated according to national accounts conventions. However, there are still significant limitations on the availability of reliable data. Information on consistent series of output in both national currencies and purchasing power parity dollars is not easily available, especially in developing countries, because the definition, coverage, and methodology are not always consistent across countries. For example, countries employ different methodologies for estimating the missing values for the nonmarket service sectors and use different definitions of the informal sector.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SL.GDP.PCAP.EM.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 蒙特內哥羅	MNE	缺值	53973.31947596608	60953.721410618855	62180.21244477687	60127.47743969223	63588.84443128881	65081.094507324946	61958.34289318398	72396.23980393705	66420.16286633065	65582.26460411113	67917.46496907013	70635.60165557885

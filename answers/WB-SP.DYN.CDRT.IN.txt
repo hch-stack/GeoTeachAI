@@ -11,7 +11,7 @@ Statistical databases and publications from national statistical offices, Nation
 Demographic Statistics, Eurostat (ESTAT);
 Population and Vital Statistics Report (various years), United Nations (UN), publisher: UN Statistical Division
 Vital registers are the preferred source for these data, but in many developing countries systems for registering births and deaths are absent or incomplete because of deficiencies in the coverage of events or geographic areas. Many developing countries carry out special household surveys that ask respondents about recent births and deaths. Estimates derived in this way are subject to sampling errors and recall errors.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SP.DYN.CDRT.IN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 荷屬阿魯巴	ABW	6.677	6.315	5.85	4.937	6.078	6.367	6.703	6.145	6.842	8.951	8.191	7.582	7.778

@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 146 筆。本頁代碼 AFG 至 SVK。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN.txt
+第 1/2 頁，本頁 145 筆。本頁代碼 AFG 至 STP。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN--2.txt
 一般政府最終消費支出（不變價格本幣） ｜ 經濟與債務｜General government final consumption expenditure (constant LCU) · WB-NE.CON.GOVT.KN
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 176 筆
@@ -11,7 +11,7 @@ Final consumption expenditure is expenditure on goods and services by resident i
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.GOVT.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿富汗	AFG	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	299314000000	223213000000	220619000000	222160000000	240293630000	缺值
@@ -159,4 +159,3 @@ Staff estimates, World Bank (WB)
 索馬利亞	SOM	缺值	缺值	缺值	缺值	缺值	381200000	587200000	611000000	680000000	765000000	857000000	879500000	1020500000	1114500000
 塞爾維亞	SRB	缺值	638835155123.679	875837535839.181	978418956499.509	1120945444217.86	1060184226954.07	1106526923019.65	1147983525465.53	1184698324223.1802	1233980400000	1250115100000	1220003202893.6	1277444001555.52	1328623526254.72
 聖多美普林西比	STP	缺值	缺值	缺值	缺值	655813000	811858000	671339000	658622000	722292000	736738000	643607000	525931000.00000006	477877000	465698000
-斯洛伐克	SVK	缺值	12188194000	12308901000	14024394000	17637765000	18706494000	19307911000	20221116000	20035183000	20777176000	20174519000	19667974000	20448790000	20674916000

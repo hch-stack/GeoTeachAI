@@ -1,6 +1,6 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-SP.POP.0014.MA.ZS ｜ 人口與健康｜Population ages 0-14, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.MA.ZS.json
-WB-SP.POP.0014.TO ｜ 人口與健康｜Population ages 0-14, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.TO.json
+WB-SP.POP.0014.TO ｜ 人口與健康｜Population ages 0-14, total ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.TO.json
 WB-SP.POP.0014.TO.ZS ｜ 人口與健康｜Population ages 0-14 (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.TO.ZS.json
 WB-SP.POP.0509.FE.5Y ｜ 人口與健康｜Population ages 05-09, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0509.FE.5Y.json
 WB-SP.POP.0509.MA.5Y ｜ 人口與健康｜Population ages 05-09, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0509.MA.5Y.json
@@ -8,11 +8,11 @@ WB-SP.POP.1014.FE.5Y ｜ 人口與健康｜Population ages 10-14, female (% of f
 WB-SP.POP.1014.MA.5Y ｜ 人口與健康｜Population ages 10-14, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1014.MA.5Y.json
 WB-SP.POP.1519.FE.5Y ｜ 人口與健康｜Population ages 15-19, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1519.FE.5Y.json
 WB-SP.POP.1519.MA.5Y ｜ 人口與健康｜Population ages 15-19, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1519.MA.5Y.json
-WB-SP.POP.1564.FE.IN ｜ 人口與健康｜Population ages 15-64, female ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.FE.IN.json
+WB-SP.POP.1564.FE.IN ｜ 人口與健康｜Population ages 15-64, female ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.FE.IN.json
 WB-SP.POP.1564.FE.ZS ｜ 人口與健康｜Population ages 15-64, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.FE.ZS.json
-WB-SP.POP.1564.MA.IN ｜ 人口與健康｜Population ages 15-64, male ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.MA.IN.json
+WB-SP.POP.1564.MA.IN ｜ 人口與健康｜Population ages 15-64, male ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.MA.IN.json
 WB-SP.POP.1564.MA.ZS ｜ 人口與健康｜Population ages 15-64, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.MA.ZS.json
-WB-SP.POP.1564.TO ｜ 人口與健康｜Population ages 15-64, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.TO.json
+WB-SP.POP.1564.TO ｜ 人口與健康｜Population ages 15-64, total ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.TO.json
 WB-SP.POP.1564.TO.ZS ｜ 人口與健康｜Population ages 15-64 (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.1564.TO.ZS.json
 WB-SP.POP.2024.FE.5Y ｜ 人口與健康｜Population ages 20-24, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.2024.FE.5Y.json
 WB-SP.POP.2024.MA.5Y ｜ 人口與健康｜Population ages 20-24, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.2024.MA.5Y.json

@@ -10,7 +10,7 @@ Exports of goods includes changes in the economic ownership of goods from reside
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.EXP.GNFS.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 塞爾維亞	SRB	缺值	129943478383.522	373487475942.006	1145233450600.73	1468633299728.8599	2141436915262.68	2792893024404.6997	2995430363623.2803	2858082097385.9497	3441917300000	4028121200000	4138027356682.43	4352807287586.08	4599926158719.61

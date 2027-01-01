@@ -106,7 +106,9 @@ def publish():
                 head.extend(str(d[f]) for f in ['definition','credit','method','limitations'] if d.get(f))
             if c.get('paired_id'):head.append('同站另一期 '+dest(c['paired_id']))
             if not c['charts']:
-                head.append('此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。')
+                import wdi49
+                if k in wdi49.EXTRA:head.append('瀏覽器 Python 製圖與限制 '+base+'quick/'+k+'.html')
+                else:head.append('此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。')
                 if k=='WB-SP.POP.TOTL':head.append('2010–2024 各國人口折線圖 '+dest('population'))
             for field,url in c['charts'].items():
                 head.append('Python '+c.get('indicators',{}).get(field,LABELS.get(field,field))+' '+url)

@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-EN.FSH.THRD.NO ｜ 環境與資源｜Fish species, threatened ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.FSH.THRD.NO.json
-WB-EN.GHG.ALL.LU.MT.CE.AR5 ｜ 環境與資源｜Total greenhouse gas emissions including LULUCF (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.ALL.LU.MT.CE.AR5.json
-WB-EN.GHG.ALL.MT.CE.AR5 ｜ 環境與資源｜Total greenhouse gas emissions excluding LULUCF (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.ALL.MT.CE.AR5.json
-WB-EN.GHG.CH4.AG.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Agriculture (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.AG.MT.CE.AR5.json
-WB-EN.GHG.CH4.BU.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Building (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.BU.MT.CE.AR5.json
-WB-EN.GHG.CH4.FE.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.FE.MT.CE.AR5.json
-WB-EN.GHG.CH4.IC.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.IC.MT.CE.AR5.json
-WB-EN.GHG.CH4.IP.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Industrial Processes (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.IP.MT.CE.AR5.json
-WB-EN.GHG.CH4.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.MT.CE.AR5.json
-WB-EN.GHG.CH4.PI.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.PI.MT.CE.AR5.json
-WB-EN.GHG.CH4.TR.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Transport (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.TR.MT.CE.AR5.json
-WB-EN.GHG.CH4.WA.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Waste (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.WA.MT.CE.AR5.json
+WB-EN.FSH.THRD.NO ｜ 環境與資源｜Fish species, threatened ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.FSH.THRD.NO.json
+WB-EN.GHG.ALL.LU.MT.CE.AR5 ｜ 環境與資源｜Total greenhouse gas emissions including LULUCF (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.ALL.LU.MT.CE.AR5.json
+WB-EN.GHG.ALL.MT.CE.AR5 ｜ 環境與資源｜Total greenhouse gas emissions excluding LULUCF (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.ALL.MT.CE.AR5.json
+WB-EN.GHG.CH4.AG.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Agriculture (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.AG.MT.CE.AR5.json
+WB-EN.GHG.CH4.BU.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Building (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.BU.MT.CE.AR5.json
+WB-EN.GHG.CH4.FE.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.FE.MT.CE.AR5.json
+WB-EN.GHG.CH4.IC.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.IC.MT.CE.AR5.json
+WB-EN.GHG.CH4.IP.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Industrial Processes (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.IP.MT.CE.AR5.json
+WB-EN.GHG.CH4.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.MT.CE.AR5.json
+WB-EN.GHG.CH4.PI.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.PI.MT.CE.AR5.json
+WB-EN.GHG.CH4.TR.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Transport (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.TR.MT.CE.AR5.json
+WB-EN.GHG.CH4.WA.MT.CE.AR5 ｜ 環境與資源｜Methane (CH4) emissions from Waste (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.WA.MT.CE.AR5.json
 WB-EN.GHG.CH4.ZG.AR5 ｜ 環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (% change from 1990) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CH4.ZG.AR5.json
-WB-EN.GHG.CO2.AG.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.AG.MT.CE.AR5.json
-WB-EN.GHG.CO2.BU.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.BU.MT.CE.AR5.json
-WB-EN.GHG.CO2.FE.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.FE.MT.CE.AR5.json
-WB-EN.GHG.CO2.IC.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.IC.MT.CE.AR5.json
-WB-EN.GHG.CO2.IP.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.IP.MT.CE.AR5.json
-WB-EN.GHG.CO2.LU.DF.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.LU.DF.MT.CE.AR5.json
-WB-EN.GHG.CO2.LU.FL.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.LU.FL.MT.CE.AR5.json
+WB-EN.GHG.CO2.AG.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.AG.MT.CE.AR5.json
+WB-EN.GHG.CO2.BU.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.BU.MT.CE.AR5.json
+WB-EN.GHG.CO2.FE.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.FE.MT.CE.AR5.json
+WB-EN.GHG.CO2.IC.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.IC.MT.CE.AR5.json
+WB-EN.GHG.CO2.IP.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.IP.MT.CE.AR5.json
+WB-EN.GHG.CO2.LU.DF.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.LU.DF.MT.CE.AR5.json
+WB-EN.GHG.CO2.LU.FL.MT.CE.AR5 ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.GHG.CO2.LU.FL.MT.CE.AR5.json

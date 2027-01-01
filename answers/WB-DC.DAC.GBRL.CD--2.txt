@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 36 筆。本頁代碼 SSD 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD.txt
+第 2/2 頁，本頁 37 筆。本頁代碼 SRB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜英國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, United Kingdom (current US$) · WB-DC.DAC.GBRL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 170 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -14,9 +14,10 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.GBRL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+塞爾維亞	SRB	缺值	缺值	28290000.915527303	93000000	5400000.09536743	5825387.0010376	5189063.07220459	4354111.1946106	3541235.92376709	4082221.03118896	1256047.0104217501	2514301.06163025
 南蘇丹	SSD	缺值	缺值	缺值	缺值	缺值	317789520.263672	201831619.262695	264673583.984375	199776077.27050802	132289611.816406	93824920.6542969	68643524.1699219
 聖多美普林西比	STP	缺值	缺值	缺值	缺值	缺值	缺值	195344.001054764	70064.9991631508	-543.000001925975	-178.999995114282	75043.0002808571	19043.0004149675
 蘇利南	SUR	缺值	缺值	缺值	缺值	缺值	48691.0007894039	52328.001707792304	81816.0027265549	49722.9993343353	6620.00011652708	缺值	缺值

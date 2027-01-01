@@ -14,7 +14,7 @@ The OECD PPP Programme, Organisation for Economic Co-operation and Development (
 Staff estimates, World Bank (WB), note: This information is for households and NPISHs Final consumption expenditure per capita.;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD), note: This information is for households and NPISHs Final consumption expenditure per capita.;
 World Economic Outlook database, International Monetary Fund (IMF), note: This information is for households and NPISHs Final consumption expenditure per capita.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.CON.PCAP.PP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 馬達加斯加	MDG	649.2282964228448	888.5810948840542	906.0893040262806	991.6769037060544	1054.6167821199044	1136.1866324456525	1182.9255028323403	1214.3271170113426	1195.4105414234327	1230.2366554288783	1318.4028483011389	1378.6520263878715	1418.4679043756707	1491.8059686797174

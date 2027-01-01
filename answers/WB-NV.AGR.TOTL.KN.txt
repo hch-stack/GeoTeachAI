@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 146 筆。本頁代碼 ABW 至 PRT。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KN.txt
+第 1/2 頁，本頁 145 筆。本頁代碼 ABW 至 POL。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KN.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KN--2.txt
 農林漁業附加價值（不變價格本幣） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (constant LCU) · WB-NV.AGR.TOTL.KN
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 197 筆
@@ -11,7 +11,7 @@ Agriculture, forestry, and fishing corresponds to ISIC (Rev. 4) divisions 01-03 
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.AGR.TOTL.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	缺值	缺值	缺值	缺值	728200	755300	652300	607800	1310100	1638100	2047100	缺值	缺值
@@ -159,4 +159,3 @@ Staff estimates, World Bank (WB)
 帛琉	PLW	缺值	缺值	9729900	11869500	10379300	8935900	10129100	9558300	8589100	8266100	8261900.000000001	8299500	8124151.06201172	8006778.80096436
 巴布亞紐幾內亞	PNG	2026402200	2699850300	3053800000	缺值	8216644700.000001	9251656400	10164748800	10394362700	10588100100	10702643300	11035261100	11141297300	11373608100	12156247200
 波蘭	POL	缺值	52574673302.4137	36611903547.2883	43991958971.4305	48413243351.3358	44943000000	41866749287.774506	40994357214.447	47165148928.8976	41885201296.2904	42301495273.8692	48397418241.2651	47936734467.6519	49159176062.8734
-葡萄牙	PRT	缺值	4421115000	4144697000	4127372000.0000005	4095142000	4134868999.9999995	4189903000.0000005	4362796000	4303903000	4510390000	4157153000.0000005	4073110000	4170979999.9999995	4148660000

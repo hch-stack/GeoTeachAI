@@ -10,7 +10,7 @@ World Bank WDI · CC BY 4.0
 Merchandise imports by the reporting economy are the total merchandise imports by the reporting economy from the rest of the world, as reported in the IMF's Direction of trade database. Data are in current U.S. dollars.
 Staff estimates, World Bank (WB);
 Direction of Trade database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-TM.VAL.MRCH.WL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 荷屬阿魯巴	ABW	缺值	514184281.293946	761621530	1001371626	1005756748	1162628167	1255635269	1313080772	937894203	1164868794	1469374716	1532723549

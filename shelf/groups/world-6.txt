@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-DC.ODA.TOTL.KD ｜ 經濟與債務｜Net ODA provided, total (constant 2023 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.ODA.TOTL.KD.json
-WB-DT.DOD.DECT.CD ｜ 經濟與債務｜External debt stocks, total (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DECT.CD.json
+WB-DC.ODA.TOTL.KD ｜ 經濟與債務｜Net ODA provided, total (constant 2023 US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.ODA.TOTL.KD.json
+WB-DT.DOD.DECT.CD ｜ 經濟與債務｜External debt stocks, total (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DECT.CD.json
 WB-DT.DOD.DECT.GN.ZS ｜ 經濟與債務｜External debt stocks (% of GNI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DECT.GN.ZS.json
-WB-DT.DOD.DIMF.CD ｜ 經濟與債務｜Use of IMF credit (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DIMF.CD.json
-WB-DT.DOD.DLXF.CD ｜ 經濟與債務｜External debt stocks, long-term (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DLXF.CD.json
-WB-DT.DOD.DPNG.CD ｜ 經濟與債務｜External debt stocks, private nonguaranteed (PNG) (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DPNG.CD.json
-WB-DT.DOD.DPPG.CD ｜ 經濟與債務｜External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DPPG.CD.json
-WB-DT.DOD.DSTC.CD ｜ 經濟與債務｜External debt stocks, short-term (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DSTC.CD.json
+WB-DT.DOD.DIMF.CD ｜ 經濟與債務｜Use of IMF credit (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DIMF.CD.json
+WB-DT.DOD.DLXF.CD ｜ 經濟與債務｜External debt stocks, long-term (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DLXF.CD.json
+WB-DT.DOD.DPNG.CD ｜ 經濟與債務｜External debt stocks, private nonguaranteed (PNG) (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DPNG.CD.json
+WB-DT.DOD.DPPG.CD ｜ 經濟與債務｜External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DPPG.CD.json
+WB-DT.DOD.DSTC.CD ｜ 經濟與債務｜External debt stocks, short-term (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DSTC.CD.json
 WB-DT.DOD.DSTC.IR.ZS ｜ 經濟與債務｜Short-term debt (% of total reserves) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DSTC.IR.ZS.json
 WB-DT.DOD.DSTC.XP.ZS ｜ 經濟與債務｜Short-term debt (% of exports of goods, services and primary income) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DSTC.XP.ZS.json
 WB-DT.DOD.DSTC.ZS ｜ 經濟與債務｜Short-term debt (% of total external debt) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.DSTC.ZS.json
-WB-DT.DOD.MIBR.CD ｜ 經濟與債務｜PPG, IBRD (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.MIBR.CD.json
-WB-DT.DOD.MIDA.CD ｜ 經濟與債務｜PPG, IDA (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.MIDA.CD.json
-WB-DT.DOD.MWBG.CD ｜ 經濟與債務｜IBRD loans and IDA credits (DOD, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.MWBG.CD.json
-WB-DT.NFL.BLAT.CD ｜ 經濟與債務｜Net financial flows, bilateral (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.BLAT.CD.json
-WB-DT.NFL.BOND.CD ｜ 經濟與債務｜Portfolio investment, bonds (PPG + PNG) (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.BOND.CD.json
-WB-DT.NFL.CERF.CD ｜ 經濟與債務｜Net official flows from UN agencies, CERF (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.CERF.CD.json
-WB-DT.NFL.DPNG.CD ｜ 經濟與債務｜Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.DPNG.CD.json
-WB-DT.NFL.FAOG.CD ｜ 經濟與債務｜Net official flows from UN agencies, FAO (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.FAOG.CD.json
-WB-DT.NFL.IAEA.CD ｜ 經濟與債務｜Net official flows from UN agencies, IAEA (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IAEA.CD.json
+WB-DT.DOD.MIBR.CD ｜ 經濟與債務｜PPG, IBRD (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.MIBR.CD.json
+WB-DT.DOD.MIDA.CD ｜ 經濟與債務｜PPG, IDA (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.MIDA.CD.json
+WB-DT.DOD.MWBG.CD ｜ 經濟與債務｜IBRD loans and IDA credits (DOD, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.DOD.MWBG.CD.json
+WB-DT.NFL.BLAT.CD ｜ 經濟與債務｜Net financial flows, bilateral (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.BLAT.CD.json
+WB-DT.NFL.BOND.CD ｜ 經濟與債務｜Portfolio investment, bonds (PPG + PNG) (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.BOND.CD.json
+WB-DT.NFL.CERF.CD ｜ 經濟與債務｜Net official flows from UN agencies, CERF (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.CERF.CD.json
+WB-DT.NFL.DPNG.CD ｜ 經濟與債務｜Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.DPNG.CD.json
+WB-DT.NFL.FAOG.CD ｜ 經濟與債務｜Net official flows from UN agencies, FAO (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.FAOG.CD.json
+WB-DT.NFL.IAEA.CD ｜ 經濟與債務｜Net official flows from UN agencies, IAEA (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IAEA.CD.json

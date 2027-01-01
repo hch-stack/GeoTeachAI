@@ -12,10 +12,10 @@ WB-SE.PRM.REPT.ZS ｜ 教育｜Repeaters, primary, total (% of total enrollment)
 WB-SE.PRM.TCAQ.FE.ZS ｜ 教育｜Trained teachers in primary education, female (% of female teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TCAQ.FE.ZS.json
 WB-SE.PRM.TCAQ.MA.ZS ｜ 教育｜Trained teachers in primary education, male (% of male teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TCAQ.MA.ZS.json
 WB-SE.PRM.TCAQ.ZS ｜ 教育｜Trained teachers in primary education (% of total teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TCAQ.ZS.json
-WB-SE.PRM.TCHR ｜ 教育｜Primary education, teachers ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TCHR.json
+WB-SE.PRM.TCHR ｜ 教育｜Primary education, teachers ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TCHR.json
 WB-SE.PRM.TCHR.FE.ZS ｜ 教育｜Primary education, teachers (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TCHR.FE.ZS.json
 WB-SE.PRM.TENR ｜ 教育｜Adjusted net enrollment rate, primary (% of primary school age children) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TENR.json
 WB-SE.PRM.TENR.FE ｜ 教育｜Adjusted net enrollment rate, primary, female (% of primary school age children) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TENR.FE.json
 WB-SE.PRM.TENR.MA ｜ 教育｜Adjusted net enrollment rate, primary, male (% of primary school age children) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.TENR.MA.json
-WB-SE.PRM.UNER ｜ 教育｜Children out of school, primary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.json
-WB-SE.PRM.UNER.FE ｜ 教育｜Children out of school, primary, female ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.FE.json
+WB-SE.PRM.UNER ｜ 教育｜Children out of school, primary ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.json
+WB-SE.PRM.UNER.FE ｜ 教育｜Children out of school, primary, female ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.FE.json

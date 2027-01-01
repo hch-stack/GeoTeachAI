@@ -11,7 +11,7 @@ Gross fixed capital formation includes acquisitions less disposals of fixed asse
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.FTOT.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 安哥拉	AGO	缺值	缺值	缺值	16695596811.086842	24557323819.51877	29811444506.232277	21766662881.897717	22718626473.46264	17162927511.498503	16083142123.14277	16909011484.495737	16660403559.298532	17100696663.88954	缺值

@@ -11,7 +11,7 @@ Gross national expenditure is the sum of household final consumption expenditure
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.DAB.TOTL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	1341340782.122905	1804150837.9888268	2570051396.6480446	2822332402.234637	2958447486.0335193	3341948044.6927376	3498772625.698324	2845849162.0111732	3029837988.8268156	3295821229.0502796	3521832402.2346363	3824574194.2549896	4102706040.126458

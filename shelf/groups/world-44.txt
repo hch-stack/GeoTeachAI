@@ -4,7 +4,7 @@ WB-SI.DST.FRST.10 ｜ 貧窮｜Income share held by lowest 10% ｜ 可製圖 ｜
 WB-SI.DST.FRST.20 ｜ 貧窮｜Income share held by lowest 20% ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.FRST.20.json
 WB-SI.POV.DDAY ｜ 貧窮｜Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.DDAY.json
 WB-SI.POV.GAPS ｜ 貧窮｜Poverty gap at $3.00 a day (2021 PPP) (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.GAPS.json
-WB-SI.POV.GINI ｜ 貧窮｜Gini index ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.GINI.json
+WB-SI.POV.GINI ｜ 貧窮｜Gini index ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.GINI.json
 WB-SI.POV.LMIC ｜ 貧窮｜Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.LMIC.json
 WB-SI.POV.LMIC.GP ｜ 貧窮｜Poverty gap at $4.20 a day (2021 PPP) (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.LMIC.GP.json
 WB-SI.POV.MPWB ｜ 貧窮｜Multidimensional poverty headcount ratio (World Bank) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.MPWB.json
@@ -12,7 +12,7 @@ WB-SI.POV.NAHC ｜ 貧窮｜Poverty headcount ratio at national poverty lines (%
 WB-SI.POV.SOPO ｜ 貧窮｜Poverty headcount ratio at societal poverty line (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.SOPO.json
 WB-SI.POV.UMIC ｜ 貧窮｜Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.UMIC.json
 WB-SI.POV.UMIC.GP ｜ 貧窮｜Poverty gap at $8.30 a day (2021 PPP) (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.UMIC.GP.json
-WB-SI.SPR.PGAP ｜ 貧窮｜Prosperity gap (average shortfall from a prosperity standard of $28/day) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.SPR.PGAP.json
+WB-SI.SPR.PGAP ｜ 貧窮｜Prosperity gap (average shortfall from a prosperity standard of $28/day) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.SPR.PGAP.json
 WB-SL.AGR.EMPL.FE.ZS ｜ 勞動與社會保障｜Employment in agriculture, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.AGR.EMPL.FE.ZS.json
 WB-SL.AGR.EMPL.MA.ZS ｜ 勞動與社會保障｜Employment in agriculture, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.AGR.EMPL.MA.ZS.json
 WB-SL.AGR.EMPL.ZS ｜ 勞動與社會保障｜Employment in agriculture (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.AGR.EMPL.ZS.json

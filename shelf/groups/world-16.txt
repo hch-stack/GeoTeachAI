@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-GC.LBL.TOTL.GD.ZS ｜ 公共部門｜Net incurrence of liabilities, total (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.LBL.TOTL.GD.ZS.json
-WB-GC.NFN.TOTL.CN ｜ 公共部門｜Net investment in nonfinancial assets (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.NFN.TOTL.CN.json
+WB-GC.NFN.TOTL.CN ｜ 公共部門｜Net investment in nonfinancial assets (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.NFN.TOTL.CN.json
 WB-GC.NFN.TOTL.GD.ZS ｜ 公共部門｜Net investment in nonfinancial assets (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.NFN.TOTL.GD.ZS.json
-WB-GC.NLD.TOTL.CN ｜ 公共部門｜Net lending (+) / net borrowing (-) (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.NLD.TOTL.CN.json
+WB-GC.NLD.TOTL.CN ｜ 公共部門｜Net lending (+) / net borrowing (-) (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.NLD.TOTL.CN.json
 WB-GC.NLD.TOTL.GD.ZS ｜ 公共部門｜Net lending (+) / net borrowing (-) (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.NLD.TOTL.GD.ZS.json
-WB-GC.REV.GOTR.CN ｜ 公共部門｜Grants and other revenue (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.GOTR.CN.json
+WB-GC.REV.GOTR.CN ｜ 公共部門｜Grants and other revenue (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.GOTR.CN.json
 WB-GC.REV.GOTR.ZS ｜ 公共部門｜Grants and other revenue (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.GOTR.ZS.json
-WB-GC.REV.SOCL.CN ｜ 公共部門｜Social contributions (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.SOCL.CN.json
+WB-GC.REV.SOCL.CN ｜ 公共部門｜Social contributions (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.SOCL.CN.json
 WB-GC.REV.SOCL.ZS ｜ 公共部門｜Social contributions (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.SOCL.ZS.json
-WB-GC.REV.XGRT.CN ｜ 公共部門｜Revenue, excluding grants (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.XGRT.CN.json
+WB-GC.REV.XGRT.CN ｜ 公共部門｜Revenue, excluding grants (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.XGRT.CN.json
 WB-GC.REV.XGRT.GD.ZS ｜ 公共部門｜Revenue, excluding grants (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.REV.XGRT.GD.ZS.json
-WB-GC.TAX.EXPT.CN ｜ 公共部門｜Taxes on exports (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.EXPT.CN.json
+WB-GC.TAX.EXPT.CN ｜ 公共部門｜Taxes on exports (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.EXPT.CN.json
 WB-GC.TAX.EXPT.ZS ｜ 公共部門｜Taxes on exports (% of tax revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.EXPT.ZS.json
-WB-GC.TAX.GSRV.CN ｜ 公共部門｜Taxes on goods and services (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.GSRV.CN.json
+WB-GC.TAX.GSRV.CN ｜ 公共部門｜Taxes on goods and services (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.GSRV.CN.json
 WB-GC.TAX.GSRV.RV.ZS ｜ 公共部門｜Taxes on goods and services (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.GSRV.RV.ZS.json
-WB-GC.TAX.IMPT.CN ｜ 公共部門｜Customs and other import duties (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.IMPT.CN.json
+WB-GC.TAX.IMPT.CN ｜ 公共部門｜Customs and other import duties (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.IMPT.CN.json
 WB-GC.TAX.IMPT.ZS ｜ 公共部門｜Customs and other import duties (% of tax revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.IMPT.ZS.json
-WB-GC.TAX.INTT.CN ｜ 公共部門｜Taxes on international trade (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.INTT.CN.json
+WB-GC.TAX.INTT.CN ｜ 公共部門｜Taxes on international trade (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.INTT.CN.json
 WB-GC.TAX.INTT.RV.ZS ｜ 公共部門｜Taxes on international trade (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.INTT.RV.ZS.json
-WB-GC.TAX.OTHR.CN ｜ 公共部門｜Other taxes (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.OTHR.CN.json
+WB-GC.TAX.OTHR.CN ｜ 公共部門｜Other taxes (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.OTHR.CN.json

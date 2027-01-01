@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-GC.TAX.OTHR.RV.ZS ｜ 公共部門｜Other taxes (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.OTHR.RV.ZS.json
-WB-GC.TAX.TOTL.CN ｜ 公共部門｜Tax revenue (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.TOTL.CN.json
+WB-GC.TAX.TOTL.CN ｜ 公共部門｜Tax revenue (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.TOTL.CN.json
 WB-GC.TAX.TOTL.GD.ZS ｜ 公共部門｜Tax revenue (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.TOTL.GD.ZS.json
-WB-GC.TAX.YPKG.CN ｜ 公共部門｜Taxes on income, profits and capital gains (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.YPKG.CN.json
+WB-GC.TAX.YPKG.CN ｜ 公共部門｜Taxes on income, profits and capital gains (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.YPKG.CN.json
 WB-GC.TAX.YPKG.RV.ZS ｜ 公共部門｜Taxes on income, profits and capital gains (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.YPKG.RV.ZS.json
 WB-GC.TAX.YPKG.ZS ｜ 公共部門｜Taxes on income, profits and capital gains (% of total taxes) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.TAX.YPKG.ZS.json
-WB-GC.XPN.COMP.CN ｜ 公共部門｜Compensation of employees (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.COMP.CN.json
+WB-GC.XPN.COMP.CN ｜ 公共部門｜Compensation of employees (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.COMP.CN.json
 WB-GC.XPN.COMP.ZS ｜ 公共部門｜Compensation of employees (% of expense) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.COMP.ZS.json
-WB-GC.XPN.GSRV.CN ｜ 公共部門｜Goods and services expense (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.GSRV.CN.json
+WB-GC.XPN.GSRV.CN ｜ 公共部門｜Goods and services expense (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.GSRV.CN.json
 WB-GC.XPN.GSRV.ZS ｜ 公共部門｜Goods and services expense (% of expense) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.GSRV.ZS.json
-WB-GC.XPN.INTP.CN ｜ 公共部門｜Interest payments (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.INTP.CN.json
+WB-GC.XPN.INTP.CN ｜ 公共部門｜Interest payments (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.INTP.CN.json
 WB-GC.XPN.INTP.RV.ZS ｜ 公共部門｜Interest payments (% of revenue) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.INTP.RV.ZS.json
 WB-GC.XPN.INTP.ZS ｜ 公共部門｜Interest payments (% of expense) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.INTP.ZS.json
-WB-GC.XPN.OTHR.CN ｜ 公共部門｜Other expense (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.OTHR.CN.json
+WB-GC.XPN.OTHR.CN ｜ 公共部門｜Other expense (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.OTHR.CN.json
 WB-GC.XPN.OTHR.ZS ｜ 公共部門｜Other expense (% of expense) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.OTHR.ZS.json
-WB-GC.XPN.TOTL.CN ｜ 公共部門｜Expense (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.TOTL.CN.json
+WB-GC.XPN.TOTL.CN ｜ 公共部門｜Expense (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.TOTL.CN.json
 WB-GC.XPN.TOTL.GD.ZS ｜ 公共部門｜Expense (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.TOTL.GD.ZS.json
-WB-GC.XPN.TRFT.CN ｜ 公共部門｜Subsidies and other transfers (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.TRFT.CN.json
+WB-GC.XPN.TRFT.CN ｜ 公共部門｜Subsidies and other transfers (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.TRFT.CN.json
 WB-GC.XPN.TRFT.ZS ｜ 公共部門｜Subsidies and other transfers (% of expense) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.XPN.TRFT.ZS.json
 WB-GF.XPD.BUDG.ZS ｜ 公共部門｜Primary government expenditures as a proportion of original approved budget (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GF.XPD.BUDG.ZS.json

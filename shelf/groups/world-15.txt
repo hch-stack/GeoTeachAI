@@ -1,9 +1,9 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-FM.AST.PRVT.ZG.M3 ｜ 金融｜Claims on private sector (annual growth as % of broad money) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FM.AST.PRVT.ZG.M3.json
-WB-FM.LBL.BMNY.CN ｜ 金融｜Broad money (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FM.LBL.BMNY.CN.json
+WB-FM.LBL.BMNY.CN ｜ 金融｜Broad money (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FM.LBL.BMNY.CN.json
 WB-FM.LBL.BMNY.GD.ZS ｜ 金融｜Broad money (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FM.LBL.BMNY.GD.ZS.json
-WB-FM.LBL.BMNY.IR.ZS ｜ 金融｜Broad money to total reserves ratio ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FM.LBL.BMNY.IR.ZS.json
-WB-FP.CPI.TOTL ｜ 金融｜Consumer price index (2010 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FP.CPI.TOTL.json
+WB-FM.LBL.BMNY.IR.ZS ｜ 金融｜Broad money to total reserves ratio ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FM.LBL.BMNY.IR.ZS.json
+WB-FP.CPI.TOTL ｜ 金融｜Consumer price index (2010 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FP.CPI.TOTL.json
 WB-FP.WPI.TOTL ｜ 金融｜Wholesale price index (2010 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FP.WPI.TOTL.json
 WB-FR.INR.DPST ｜ 金融｜Deposit interest rate (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FR.INR.DPST.json
 WB-FR.INR.LEND ｜ 金融｜Lending interest rate (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FR.INR.LEND.json
@@ -14,8 +14,8 @@ WB-FS.AST.DOMO.GD.ZS ｜ 金融｜Claims on other sectors of the domestic econom
 WB-FS.AST.DOMS.GD.ZS ｜ 金融｜Domestic credit provided by financial sector (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FS.AST.DOMS.GD.ZS.json
 WB-FS.AST.PRVT.GD.ZS ｜ 金融｜Domestic credit to private sector (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-FS.AST.PRVT.GD.ZS.json
 WB-GB.XPD.RSDV.GD.ZS ｜ 基礎設施｜Research and development expenditure (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GB.XPD.RSDV.GD.ZS.json
-WB-GC.AST.TOTL.CN ｜ 公共部門｜Net acquisition of financial assets (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.AST.TOTL.CN.json
+WB-GC.AST.TOTL.CN ｜ 公共部門｜Net acquisition of financial assets (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.AST.TOTL.CN.json
 WB-GC.AST.TOTL.GD.ZS ｜ 公共部門｜Net acquisition of financial assets (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.AST.TOTL.GD.ZS.json
-WB-GC.DOD.TOTL.CN ｜ 公共部門｜Central government debt, total (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.DOD.TOTL.CN.json
+WB-GC.DOD.TOTL.CN ｜ 公共部門｜Central government debt, total (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.DOD.TOTL.CN.json
 WB-GC.DOD.TOTL.GD.ZS ｜ 公共部門｜Central government debt, total (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.DOD.TOTL.GD.ZS.json
-WB-GC.LBL.TOTL.CN ｜ 公共部門｜Net incurrence of liabilities, total (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.LBL.TOTL.CN.json
+WB-GC.LBL.TOTL.CN ｜ 公共部門｜Net incurrence of liabilities, total (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-GC.LBL.TOTL.CN.json

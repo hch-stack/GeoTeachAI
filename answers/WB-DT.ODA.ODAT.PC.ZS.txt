@@ -18,7 +18,7 @@ Data on ODA is for aid-receiving countries. The data cover loans and grants from
 Because the indicator relies on information from donors, it is not necessarily consistent with information recorded by recipients in the balance of payments, which often excludes all or some technical assistance - particularly payments to expatriates made directly by the donor. Similarly, grant commodity aid may not always be recorded in trade data or in the balance of payments. Moreover, DAC statistics exclude aid for military and antiterrorism purposes.
 
 The aggregates refer to World Bank classifications of economies and therefore may differ from those of the OECD.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DT.ODA.ODAT.PC.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 荷屬阿魯巴	ABW	477.7460765578745	323.2880049753838	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

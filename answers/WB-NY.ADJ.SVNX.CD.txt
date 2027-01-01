@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Adjusted net savings are equal to net national savings plus education expenditure and minus energy depletion, mineral depletion, net forest depletion, and carbon dioxide. This series excludes particulate emissions damage. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time.  This indicator is expressed in United States dollars.
 Staff estimates, World Bank (WB);
 The Changing Wealth of Nations: Measuring Sustainable Development in the New Millennium, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.ADJ.SVNX.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
 荷屬阿魯巴	ABW	缺值	315776289.453189	311071383.999853	-205527532.713694	-26363449.4405688	232877793.785539	124243843.184399	274028225.479338	-68089535.2150478	214238562.698475

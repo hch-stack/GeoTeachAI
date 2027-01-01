@@ -9,7 +9,7 @@ Goods transported by railway are the volume of goods transported by railway, mea
 Railisa Database (UIC), International Union of Railways (UIC), uri: https://uic-stats.uic.org/select/;
 OECD Statistics, Organisation for Economic Co-operation and Development (OECD)
 Data for transport sectors are not always internationally comparable. Unlike for demographic statistics, national income accounts, and international trade data, the collection of infrastructure data has not been "internationalized."  The data from UIC is based on voluntary reporting by railway companies, and can show drastic increases or decreases for some of the years due to lack of reporting by some of the companies in that country.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IS.RRS.GOOD.MT.K6.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021
 阿爾巴尼亞	ALB	53	28	26	66	23.124	20.4	43	26.039	25.1151187

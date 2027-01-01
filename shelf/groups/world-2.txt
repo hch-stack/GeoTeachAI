@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-AG.LND.TOTL.UR.K2 ｜ 環境與資源｜Urban land area (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.UR.K2.json
-WB-AG.PRD.CREL.MT ｜ 環境與資源｜Cereal production (metric tons) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.CREL.MT.json
-WB-AG.PRD.CROP.XD ｜ 環境與資源｜Crop production index (2014-2016 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.CROP.XD.json
-WB-AG.PRD.FOOD.XD ｜ 環境與資源｜Food production index (2014-2016 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.FOOD.XD.json
-WB-AG.PRD.LVSK.XD ｜ 環境與資源｜Livestock production index (2014-2016 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.LVSK.XD.json
-WB-AG.SRF.TOTL.K2 ｜ 環境與資源｜Surface area (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.SRF.TOTL.K2.json
+WB-AG.LND.TOTL.UR.K2 ｜ 環境與資源｜Urban land area (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.UR.K2.json
+WB-AG.PRD.CREL.MT ｜ 環境與資源｜Cereal production (metric tons) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.CREL.MT.json
+WB-AG.PRD.CROP.XD ｜ 環境與資源｜Crop production index (2014-2016 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.CROP.XD.json
+WB-AG.PRD.FOOD.XD ｜ 環境與資源｜Food production index (2014-2016 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.FOOD.XD.json
+WB-AG.PRD.LVSK.XD ｜ 環境與資源｜Livestock production index (2014-2016 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.LVSK.XD.json
+WB-AG.SRF.TOTL.K2 ｜ 環境與資源｜Surface area (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.SRF.TOTL.K2.json
 WB-AG.YLD.CREL.KG ｜ 環境與資源｜Cereal yield (kg per hectare) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.YLD.CREL.KG.json
 WB-BG.GSR.NFSV.GD.ZS ｜ 經濟與債務｜Trade in services (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BG.GSR.NFSV.GD.ZS.json
 WB-BM.GSR.CMCP.ZS ｜ 經濟與債務｜Communications, computer, etc. (% of service imports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.CMCP.ZS.json
-WB-BM.GSR.FCTY.CD ｜ 經濟與債務｜Primary income payments (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.FCTY.CD.json
+WB-BM.GSR.FCTY.CD ｜ 經濟與債務｜Primary income payments (BoP, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.FCTY.CD.json
 WB-BM.GSR.INSF.ZS ｜ 經濟與債務｜Insurance and financial services (% of service imports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.INSF.ZS.json
-WB-BM.GSR.ROYL.CD ｜ 經濟與債務｜Charges for the use of intellectual property, payments (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.ROYL.CD.json
+WB-BM.GSR.ROYL.CD ｜ 經濟與債務｜Charges for the use of intellectual property, payments (BoP, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.ROYL.CD.json
 WB-BM.GSR.TRAN.ZS ｜ 經濟與債務｜Transport services (% of service imports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.TRAN.ZS.json
 WB-BM.GSR.TRVL.ZS ｜ 經濟與債務｜Travel services (% of service imports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.GSR.TRVL.ZS.json
-WB-BM.KLT.DINV.CD.WD ｜ 經濟與債務｜Foreign direct investment, net outflows (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.KLT.DINV.CD.WD.json
+WB-BM.KLT.DINV.CD.WD ｜ 經濟與債務｜Foreign direct investment, net outflows (BoP, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.KLT.DINV.CD.WD.json
 WB-BM.KLT.DINV.WD.GD.ZS ｜ 經濟與債務｜Foreign direct investment, net outflows (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.KLT.DINV.WD.GD.ZS.json
-WB-BM.TRF.PRVT.CD ｜ 經濟與債務｜Secondary income, other sectors, payments (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.TRF.PRVT.CD.json
-WB-BM.TRF.PWKR.CD.DT ｜ 經濟與債務｜Personal remittances, paid (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.TRF.PWKR.CD.DT.json
+WB-BM.TRF.PRVT.CD ｜ 經濟與債務｜Secondary income, other sectors, payments (BoP, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.TRF.PRVT.CD.json
+WB-BM.TRF.PWKR.CD.DT ｜ 經濟與債務｜Personal remittances, paid (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BM.TRF.PWKR.CD.DT.json
 WB-BN.CAB.XOKA.GD.ZS ｜ 經濟與債務｜Current account balance (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BN.CAB.XOKA.GD.ZS.json
-WB-BN.FIN.TOTL.CD ｜ 經濟與債務｜Net financial account (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BN.FIN.TOTL.CD.json
+WB-BN.FIN.TOTL.CD ｜ 經濟與債務｜Net financial account (BoP, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BN.FIN.TOTL.CD.json

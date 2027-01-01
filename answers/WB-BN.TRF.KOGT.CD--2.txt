@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 53 筆。本頁代碼 PNG 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD.txt
+第 2/2 頁，本頁 54 筆。本頁代碼 PLW 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD.txt
 資本帳淨額（國際收支，當年美元） ｜ 經濟與債務｜Net capital account (BoP, current US$) · WB-BN.TRF.KOGT.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 189 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -8,9 +8,10 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-BN.TRF.KOGT.CD.html
 Net capital account records acquisitions and disposals of nonproduced nonfinancial assets, such as land sold to embassies and sales of leases and licenses, as well as capital transfers, including government debt forgiveness. The use of the term capital account in this context is designed to be consistent with the System of National Accounts, which distinguishes between capital transactions and financial transactions. This indicator is expressed in current prices, meaning no adjustment has been made to account for price changes over time. This indicator is expressed in United States dollars.
 Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-BN.TRF.KOGT.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+帛琉	PLW	缺值	缺值	缺值	50971681.4639728	29814073	21345131.25	82619000	34854000	26765000	21133000	20482000	12735000	55339000	54686000
 巴布亞紐幾內亞	PNG	1.86264514923095E-09	缺值	缺值	32534954.0666501	36876367.7142716	531227.728680159	8467049.63000227	6374934.2093291	5504260.37234754	5831100	8953360.28941664	4440125.40345256	4250488.46720449	6054780.6076631
 波蘭	POL	缺值	285000000	34000000	2292000000	8069000000	12382000000	9323000000	9911000000	10655000000	5476000000	1139000000	1315000000	2682000000	8951000000
 葡萄牙	PRT	缺值	缺值	1590260022.60352	2782338478.0047	3332309198.70129	2554684737.46545	2463472070.13735	2217447595.56274	2394819969.6524	4275915827.2006	2420374584.15855	缺值	缺值	缺值

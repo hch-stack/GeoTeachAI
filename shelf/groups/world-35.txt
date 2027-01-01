@@ -5,8 +5,8 @@ WB-SE.SEC.TCAQ.UP.FE.ZS ｜ 教育｜Trained teachers in upper secondary educati
 WB-SE.SEC.TCAQ.UP.MA.ZS ｜ 教育｜Trained teachers in upper secondary education, male (% of male teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCAQ.UP.MA.ZS.json
 WB-SE.SEC.TCAQ.UP.ZS ｜ 教育｜Trained teachers in upper secondary education (% of total teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCAQ.UP.ZS.json
 WB-SE.SEC.TCAQ.ZS ｜ 教育｜Trained teachers in secondary education (% of total teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCAQ.ZS.json
-WB-SE.SEC.TCHR ｜ 教育｜Secondary education, teachers ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCHR.json
-WB-SE.SEC.TCHR.FE ｜ 教育｜Secondary education, teachers, female ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCHR.FE.json
+WB-SE.SEC.TCHR ｜ 教育｜Secondary education, teachers ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCHR.json
+WB-SE.SEC.TCHR.FE ｜ 教育｜Secondary education, teachers, female ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCHR.FE.json
 WB-SE.SEC.TCHR.FE.ZS ｜ 教育｜Secondary education, teachers (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCHR.FE.ZS.json
 WB-SE.SEC.UNER.LO.FE.ZS ｜ 教育｜Adolescents out of school, female (% of female lower secondary school age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.UNER.LO.FE.ZS.json
 WB-SE.SEC.UNER.LO.MA.ZS ｜ 教育｜Adolescents out of school, male (% of male lower secondary school age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.UNER.LO.MA.ZS.json

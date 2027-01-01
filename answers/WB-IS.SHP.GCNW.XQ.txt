@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 The Liner Shipping Connectivity Index captures how well countries are connected to global shipping networks. It is computed by the United Nations Conference on Trade and Development (UNCTAD) based on five components of the maritime transport sector: number of ships, their container-carrying capacity, maximum vessel size, number of services, and number of companies that deploy container ships in a country's ports. For each component a country's value is divided by the maximum value of each component in 2004, the five components are averaged for each country, and the average is divided by the maximum average for 2004 and multiplied by 100. The index generates a value of 100 for the country with the highest average index in 2004. . The underlying data come from Containerisation International Online.
 Review of Maritime Transport 2010., UN Conference on Trade and Development (UNCTAD)
 Data on trade facilitation are drawn from research by private and international agencies. Most data are perception-based evaluations by business executives and professionals. Because of different backgrounds, values, and personalities, those surveyed may evaluate the same situation differently. Caution should thus be used when interpreting perception- based indicators. Nevertheless, they convey much needed information on trade facilitation.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-IS.SHP.GCNW.XQ.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2010	2015	2018	2019	2020	2021
 荷屬阿魯巴	ABW	8.4257379908	7.552258475	8.3066805683	8.3820318527	9.5437176077	6.5930880184

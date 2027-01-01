@@ -375,7 +375,7 @@ function searchDirectory(q,topic,kind,original,norm){
    topics=data
    update()
  })
- Promise.all([fetch('find-core.json').then(r=>r.json()),optional('place-names.json')]).then(([{groups,rows,maps,towns:local},names])=>{
+ Promise.all([fetch('find-core.json').then(r=>r.json()),optional('place-names.json')]).then(([{groups,rows,maps,nonmaps=[],towns:local},names])=>{
    towns=local||[]
    const core=document.createElement('optgroup')
    core.label='核心資料庫'
@@ -390,7 +390,7 @@ function searchDirectory(q,topic,kind,original,norm){
      const place=station&&names?[names.regions[t],names.stations[id]].filter(Boolean).join('・'):''
      const display=[place,alias,title,period].filter(Boolean).join(' · ')
      records.push({id,station,title:display,label:norm([id,display,t,groups[g],extra].join(' ')),kind:'csv',
-       chart,map:chart&&['ages','annual','taiwan','world'].includes(g),topic:'core-'+g})
+       chart,map:chart&&!nonmaps.includes(id)&&['ages','annual','taiwan','world'].includes(g),topic:'core-'+g})
    }
    const total=type=>records.filter(r=>r.kind===type).length.toLocaleString('zh-TW')
    status.textContent='全庫有數值 '+total('csv')+' 張（含測站氣溫 '+records.filter(r=>r.station).length.toLocaleString('zh-TW')+' 張） · 僅來源 '+total('source')+' 張 · 即時查詢 '+total('live')+' 張　'

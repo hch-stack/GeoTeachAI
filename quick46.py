@@ -14,7 +14,7 @@ BASE = SITE+'quick/'
 OUT = Path('quick')
 FIND = SITE+'shelf/find.html'
 COMMON = {
-    **WORLD, 'NY.GDP.PCAP.KD':'人均 GDP（2015 年不變美元）',
+    **WORLD, 'SP.POP.TOTL':'總人口數','SM.POP.NETM':'淨遷移人數','FP.CPI.TOTL':'消費者物價指數', 'NY.GDP.PCAP.KD':'人均 GDP（2015 年不變美元）',
     'NY.GDP.MKTP.KD.ZG':'實質 GDP 年成長率','SL.UEM.TOTL.ZS':'失業率（國際勞工組織模型估計）',
     'AG.LND.AGRI.ZS':'農業用地占土地面積比率','AG.YLD.CREL.KG':'穀物單位面積產量',
     'EG.ELC.ACCS.ZS':'可使用電力的人口比例','EG.FEC.RNEW.ZS':'再生能源占最終能源消費比率',
@@ -148,6 +148,9 @@ def world(keys):
         c=info(key)
         assert d['id']==key and d['source'] in c['sources']
         plots=c['settings']['plots']
+        menu=load('quick/draw/'+key+'.json')
+        routes=menu['routes']
+        kind=menu['kind']
         assert set(plots)<=set(d['fields'][1:])
         names={r[0] for r in d['rows']}
         assert len(names)==len(d['rows'])
@@ -160,31 +163,41 @@ def world(keys):
             if year in plots:
                 assert matched>=30 and parse_qs(urlsplit(plots[year]).query)=={'id':[key],'plot':[year]}
                 label+='，'+str(matched)+' 個可配對底圖'
-            number.append(section(label,[link(plots[year],'畫 '+year+' 年分布圖')] if year in plots else ['僅提供表格']))
+            route=routes.get(year) or routes.get(kind+'.'+year)
+            if route and kind in ('amount','relative','rain'):
+                label+='，'+str(matched)+' 個可配對底圖'
+            option=link(route,('長期平均' if kind=='rain' else year+' 年')+' · '+menu['chart']) if route else '原表'
+            number.append(section(label,[option]))
         alias=COMMON.get(d['code'])
         title=d['title'].split('｜',1)[-1]
         z=wdi47.LABELS[key]
         if z['en']!=title:
             raise ValueError('指標原名有異動，需重核譯名 '+key)
         note='世界銀行 WDI · '+d['code']+'。'+z.get('note','')+proof(c).rstrip('。')+'。僅計本表有值的經濟體。'
-        if plots:
+        if plots or kind in ('relative','rain'):
             note+='灰色區域表示缺值或無法配對。跨年請用同一組地區和級距，勿直接比顏色。'
         body=[section('先核對指標與單位',[link(d['source'],'世界銀行原站'),*refs(c)])]
         body.append('<p lang="en">'+esc(title)+'</p><p>相關詞｜'+esc(z['keywords'])+'</p>')
         if not plots:
             review=c['chart_review']
             methods[review['chart']].append(key)
-            body.append('<article><h2>圖表建議｜'+esc(review['chart'])+'</h2><p>'+esc(review['limit'])+
-                        '</p><p>沒有預設地圖。請下載 CSV 另行分析，不可自行拼接製圖網址。</p></article>')
+        action=link(menu['default_url'],'畫'+menu['chart']+' · '+menu['labels'].get(menu['default'],menu['default'])) if menu['default_url'] else '暫不推薦製圖，請查原表'
+        body.append('<article><h2>'+action+'</h2><p>'+esc(menu['limit'])+'</p>'+link(menu['menu'],'製圖選項 JSON')+'</article>')
+        if kind in ('base','local') and routes:
+            body.append('<details><summary>選其他經濟體</summary>'+' · '.join(link(u,menu['labels'][s]) for s,u in routes.items())+'</details>')
+        if 'comparison' in menu:
+            body.append(section('第二來源 · '+menu['comparison']['lineage'],[link(menu['comparison']['source'],'限定範圍比對紀錄 · '+key)]))
+        if 'anomaly' in menu:
+            body.append(link(menu['anomaly'],'負發電量查核紀錄'))
         proof_record=c['quality']['proof']
         if proof_record:
             body.append('<details><summary>查看原表核對方式</summary><p>比對指標、經濟體代碼、年份、數值與空白位置。原表檔案日期 '+
-                        esc(proof_record['member_date'])+'。僅涵蓋本站摘錄，未另查獨立來源。</p>'+
+                        esc(proof_record['member_date'])+'。僅涵蓋本站摘錄，同源核對。</p>'+
                         link(proof_record['original'],'世界銀行整批原表（大型 ZIP）')+' · '+link(proof_record['source'],'核對紀錄 JSON')+'</details>')
         path=page(key,z["zh"],note,body+number,'world')
         if alias:
             common.append(link(path,alias))
-        by_topic[d['topic']].append(dict(id=key,title=title,title_zh=z["zh"],keywords=z["keywords"],url=path,settings=SITE+'shelf/item/'+key+'.json',maps=len(plots)))
+        by_topic[d['topic']].append(dict(id=key,title=title,title_zh=z["zh"],keywords=z["keywords"],url=path,settings=SITE+'shelf/item/'+key+'.json',maps=len(routes) if kind in ('legacy','relative','amount','rain') else 0,chart=menu['chart'],menu=menu['menu'],default_url=menu['default_url']))
     topics=[]
     links=[]
     for idx,(topic,items) in enumerate(sorted(by_topic.items())):
@@ -196,7 +209,7 @@ def world(keys):
             batch=items[n:n+16]
             label=batch[0]['title_zh'].split('（')[0]+' 等｜'+batch[0]['id'][3:]+' 至 '+batch[-1]['id'][3:]
             pageurl=page(slug+'-'+str(n),topic+'｜'+label,'點選指標查英文原名、原始來源、可用年份與製圖設定。',[
-                section(item['id'][3:]+' · '+(str(item['maps'])+' 年可製圖' if item['maps'] else '原值表'),
+                section(item['id'][3:]+' · '+item['chart'],
                        [link(item['url'],item['title_zh'])]) for item in batch],slug)
             part=slug+'-'+str(n)+'.json'
             save(OUT/part,batch)
@@ -217,15 +230,15 @@ def world(keys):
         for i in range(0,len(keys),24):
             batch=keys[i:i+24]
             url=page(f'method-{n}-{i}',method+' · '+str(i+1)+'–'+str(i+len(batch)),
-                     '建議供下載後自行處理。請點選指標確認年度、限制與原表。',
+                     '點選指標確認適用範圍、原表及可用的製圖選項。',
                      [section('選擇指標',[link(BASE+k+'.html',wdi47.LABELS[k]['zh']) for k in batch])],'methods')
             parts.append(link(url,str(i+1)+'–'+str(i+len(batch))+' · '+batch[0][3:]+' 至 '+batch[-1][3:]))
         method_links.append(section(method+' · '+str(len(keys)),parts))
-    page('methods','沒有預設圖時怎麼選？','以下為評估建議。請先確認單位與涵蓋範圍，再使用 CSV 自行製圖。',method_links,'world')
-    save(OUT/'methods.json',dict(guide='依 id 讀 '+SITE+'shelf/item/{id}.json 的 chart_review。建議不等於可執行連結，default_url 為空。',methods=methods))
+    page('methods','按圖表找指標','總量用分級符號，比例看分布，淨額保留正負，本幣只看同一地區。下列為新增圖表與暫緩項目，原有分層設色圖請回世界統計查詢。',method_links,'world')
+    save(OUT/'methods.json',dict(guide='讀 '+BASE+'draw/{id}.json，確認查證範圍、圖表與限制。只給 routes 內符合指定年份或經濟體的完整網址。沒有對應設定就回報缺口，勿用預設圖替代。',methods=methods))
     words=['少子化','人口老化','人口密度','都市化','貧富差距','人均GDP','糧食安全','森林覆蓋率','降雨量']
-    page('world','世界統計｜選指標與年份','先看有值的經濟體數及底圖配對數，再決定是否適合比較。空白不等於零。',[
-        section('找指標',[link(SITE+'directory.html?topic=core-world','用中文、英文或代碼搜尋'),link(BASE+'methods.html','沒有預設圖時怎麼選？'),link(BASE+'zh.json','中英對照 JSON')]),
+    page('world','世界統計｜選指標與年份','先查來源與單位，再按年份或經濟體選圖。只用指標頁列出的完整網址，找不到相符選項請明說。缺值不補零。',[
+        section('找指標',[link(SITE+'directory.html?topic=core-world','用中文、英文或代碼搜尋'),link(BASE+'methods.html','按圖表找指標'),link(BASE+'zh.json','中英對照 JSON')]),
         section('教學關鍵字',[link(SITE+'directory.html?topic=core-world&q='+word,word) for word in words]),
         '<p>中文為本站教學譯名。相關詞供搜尋，請以指標定義及單位判讀。</p>',section('常用指標',common),section('全部主題｜按指標代碼查',links)])
     return topics
@@ -248,7 +261,7 @@ def publish():
     import catalog47
     catalog47.publish(cards,page)
     result['catalog']=dict(index=BASE+'catalog.json',html=BASE+'catalog.html',count=len(cards))
-    save(OUT/'index.json',dict(guide='catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
+    save(OUT/'index.json',dict(guide='catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結。世界指標另讀 menu 的 limit 與 routes，依年或經濟體選原網址。或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
     page('index','查數值與製圖','從原表查證，再選適合的地圖或圖表。',[section('依主題查詢',[
         link(BASE+'catalog.html','跨主題速查'),link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
 

@@ -10,7 +10,7 @@ Gross national expenditure is the sum of household final consumption expenditure
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.DAB.TOTL.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 盧安達	RWA	253165390188	425710844800	973925809200	1925637373200	4095269196200	7233699797300	8701228973900	9917628147000	10586193644200	13486617802200	16623044304700	20525036511300	22875067030500	26559454572800

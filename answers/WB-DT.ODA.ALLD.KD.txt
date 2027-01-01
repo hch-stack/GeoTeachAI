@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 136 筆。本頁代碼 ABW 至 SDN。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD.txt
+第 1/2 頁，本頁 135 筆。本頁代碼 ABW 至 SAU。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD--2.txt
 收到的官方發展援助與官方援助淨額（2023年不變美元） ｜ 經濟與債務｜Net official development assistance and official aid received (constant 2023 US$) · WB-DT.ODA.ALLD.KD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 180 筆
@@ -12,7 +12,7 @@ Development Assistance Committee, Organisation for Economic Co-operation and Dev
 Geographical Distribution of Financial Flows to Developing Countries, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
 Development Co-operation Report, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/;
 International Development Statistics database, Organisation for Economic Co-operation and Development (OECD), uri: https://stats.oecd.org/
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DT.ODA.ALLD.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 荷屬阿魯巴	ABW	55299160.0036621	37128562.9272461	21180000.3051758	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
@@ -150,4 +150,3 @@ International Development Statistics database, Organisation for Economic Co-oper
 俄羅斯	RUS	402380004.88281304	2519379882.8125	2513030029.29688	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 盧安達	RWA	476874328.613281	988261657.714844	529364318.847656	708001708.984375	985647338.867188	1257183471.67969	1227163818.35938	1292727416.99219	1754529296.875	1349166015.625	1125847778.32031	1387333129.88281
 沙烏地阿拉伯	SAU	18856508.2550049	16143283.843994102	23061107.635498002	25124120.7122803	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
-蘇丹	SDN	1426061157.22656	317999298.095703	369330688.47656304	2429567138.67188	2281238769.53125	1120642822.26563	1071638427.73438	1723943603.51563	2557666748.04688	3935605468.75	1618107788.08594	1390063232.42188

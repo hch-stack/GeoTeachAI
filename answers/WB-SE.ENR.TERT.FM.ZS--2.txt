@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 Gender parity index for gross enrollment ratio in tertiary education is the ratio of women to men enrolled at tertiary level in public and private schools.
 Data API, UN Educational, Scientific and Cultural Organization (UNESCO), uri: https://databrowser.uis.unesco.org/resources, note: The data are obtained through the UIS API.  Detailed documentation is available at: https://api.uis.unesco.org/api/public/documentation/, publisher: UNESCO Institute for Statistics (UIS), date accessed: 2026-11-19, date published: 2026-11
 The gross enrolment ratio is a general measure of participation in tertiary education. However, it does not account for variations in the duration of programs between countries or across different levels of education and fields of study. While it is somewhat standardized by measuring it relative to a 5-year age group for all countries, it may still underestimate participation, particularly in countries with underdeveloped tertiary education systems or where offerings are limited to initial tertiary programs, which are typically shorter than 5 years in duration.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SE.ENR.TERT.FM.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 巴勒斯坦自治區	PSE	缺值	缺值	0.899240016937256	0.997479975223541	1.22721004486084	1.33204996585846	1.32561004161835	1.35127997398377	1.35536003112793	1.36415994167328	1.35879004001617	1.37992000579834	1.38928997516632	缺值

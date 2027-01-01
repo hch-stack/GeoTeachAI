@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-SE.XPD.TOTL.GD.ZS ｜ 教育｜Government expenditure on education, total (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.TOTL.GD.ZS.json
 WB-SG.GEN.PARL.ZS ｜ 性別｜Proportion of seats held by women in national parliaments (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SG.GEN.PARL.ZS.json
-WB-SH.ALC.PCAP.FE.LI ｜ 人口與健康｜Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ALC.PCAP.FE.LI.json
-WB-SH.ALC.PCAP.LI ｜ 人口與健康｜Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ALC.PCAP.LI.json
-WB-SH.ALC.PCAP.MA.LI ｜ 人口與健康｜Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ALC.PCAP.MA.LI.json
-WB-SH.ANM.ALLW.ZS ｜ 人口與健康｜Prevalence of anemia among women of reproductive age (% of women ages 15-49) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ANM.ALLW.ZS.json
+WB-SH.ALC.PCAP.FE.LI ｜ 人口與健康｜Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ALC.PCAP.FE.LI.json
+WB-SH.ALC.PCAP.LI ｜ 人口與健康｜Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ALC.PCAP.LI.json
+WB-SH.ALC.PCAP.MA.LI ｜ 人口與健康｜Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ALC.PCAP.MA.LI.json
+WB-SH.ANM.ALLW.ZS ｜ 人口與健康｜Prevalence of anemia among women of reproductive age (% of women ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ANM.ALLW.ZS.json
 WB-SH.ANM.CHLD.ZS ｜ 人口與健康｜Prevalence of anemia among children (% of children ages 6-59 months) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ANM.CHLD.ZS.json
-WB-SH.ANM.NPRG.ZS ｜ 人口與健康｜Prevalence of anemia among non-pregnant women (% of women ages 15-49) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ANM.NPRG.ZS.json
-WB-SH.DTH.0509 ｜ 人口與健康｜Number of deaths ages 5-9 years ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.0509.json
-WB-SH.DTH.1014 ｜ 人口與健康｜Number of deaths ages 10-14 years ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.1014.json
-WB-SH.DTH.1519 ｜ 人口與健康｜Number of deaths ages 15-19 years ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.1519.json
-WB-SH.DTH.2024 ｜ 人口與健康｜Number of deaths ages 20-24 years ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.2024.json
+WB-SH.ANM.NPRG.ZS ｜ 人口與健康｜Prevalence of anemia among non-pregnant women (% of women ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.ANM.NPRG.ZS.json
+WB-SH.DTH.0509 ｜ 人口與健康｜Number of deaths ages 5-9 years ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.0509.json
+WB-SH.DTH.1014 ｜ 人口與健康｜Number of deaths ages 10-14 years ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.1014.json
+WB-SH.DTH.1519 ｜ 人口與健康｜Number of deaths ages 15-19 years ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.1519.json
+WB-SH.DTH.2024 ｜ 人口與健康｜Number of deaths ages 20-24 years ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.2024.json
 WB-SH.DTH.COMM.ZS ｜ 人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.COMM.ZS.json
-WB-SH.DTH.IMRT ｜ 人口與健康｜Number of infant deaths ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.IMRT.json
+WB-SH.DTH.IMRT ｜ 人口與健康｜Number of infant deaths ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.IMRT.json
 WB-SH.DTH.INJR.ZS ｜ 人口與健康｜Cause of death, by injury (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.INJR.ZS.json
-WB-SH.DTH.MORT ｜ 人口與健康｜Number of under-five deaths ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.MORT.json
+WB-SH.DTH.MORT ｜ 人口與健康｜Number of under-five deaths ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.MORT.json
 WB-SH.DTH.NCOM.ZS ｜ 人口與健康｜Cause of death, by non-communicable diseases (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.NCOM.ZS.json
-WB-SH.DTH.NMRT ｜ 人口與健康｜Number of neonatal deaths ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.NMRT.json
-WB-SH.DYN.0509 ｜ 人口與健康｜Probability of dying among children ages 5-9 years (per 1,000) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.0509.json
-WB-SH.DYN.1014 ｜ 人口與健康｜Probability of dying among adolescents ages 10-14 years (per 1,000) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.1014.json
+WB-SH.DTH.NMRT ｜ 人口與健康｜Number of neonatal deaths ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DTH.NMRT.json
+WB-SH.DYN.0509 ｜ 人口與健康｜Probability of dying among children ages 5-9 years (per 1,000) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.0509.json
+WB-SH.DYN.1014 ｜ 人口與健康｜Probability of dying among adolescents ages 10-14 years (per 1,000) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.1014.json

@@ -19,7 +19,7 @@ change in pension entitlements) that is not spent on final consumption. Gross sa
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GNS.ICTR.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 馬來西亞	MYS	13375849161.236656	30065128218.34053	33686815789.47369	52843275116.20653	85345397130.22113	85582327194.40874	93745514738.38953	89637073451.07356	80385640291.76068	97221216183.32227	109220191658.94888	95387081758.35884	99453618276.4398	105068801254.69168

@@ -11,7 +11,7 @@ Agriculture, forestry, and fishing corresponds to ISIC (Rev. 4) divisions 01-03 
 World Development Indicators database, World Bank (WB);
 ILOSTAT database, International Labour Organization (ILO)
 For comparability of individual sectors labor productivity is estimated according to national accounts conventions. However, there are still significant limitations on the availability of reliable data. Information on consistent series of output is not easily available, especially in low- and middle-income countries, because the definition, coverage, and methodology are not always consistent across countries. For more details, see Agriculture, forestry, and fishing, value added (constant 2015 US$) [NV.AGR.TOTL.KD], Industry (including construction), value added (constant 2015 US$) [NV.IND.TOTL.KD], and Services, value added (constant 2015 US$) [NV.SRV.TOTL.KD].
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.AGR.EMPL.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 阿富汗	AFG	缺值	缺值	963.0241217731243	1175.4161601231426	1159.5342628337644	1192.5153885098875	1395.3873500616905	1439.6634052029565	1184.1288064146247	1170.1614823532966	1169.546205842091	1153.1595837865889	缺值

@@ -11,7 +11,7 @@ The GDP implicit deflator is the ratio of GDP in current local currency to GDP i
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.DEFL.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	50.86759761487058	64.53419374557198	76.05540286425425	85.90724586835728	97.92654386005086	103.3570320061679	105.68613903241135	106.6773660885734	103.11187779998782	105.41735968431007	109.73404686613151	112.84637854791922	115.90734358168393	118.62751048423634

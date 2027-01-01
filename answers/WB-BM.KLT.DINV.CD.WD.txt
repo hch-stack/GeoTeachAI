@@ -16,7 +16,7 @@ FDI data do not give a complete picture of international investment in an econom
 The volume of global private financial flows reported by the World Bank generally differs from that reported by other sources because of differences in sources, classification of economies, and method used to adjust and disaggregate reported information. In addition, particularly for debt financing, differences may also reflect how some installments of the transactions and certain offshore issuances are treated.
 
 Data on equity flows are shown for all countries for which data are available.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-BM.KLT.DINV.CD.WD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	486891270	1675978	2625698.32402234	-8863534.7694951	2737430.16759776	10319084.5667812	30454350.7288959	59757863.331002	20043217.0606932	-4855705.24615563	123456004.482073	55177798.8901507	48504396.0019639	36452827.580026

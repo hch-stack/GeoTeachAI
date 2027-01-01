@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
-WB-DT.NFL.IFAD.CD ｜ 經濟與債務｜Net official flows from UN agencies, IFAD (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IFAD.CD.json
-WB-DT.NFL.ILOG.CD ｜ 經濟與債務｜Net official flows from UN agencies, ILO (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.ILOG.CD.json
-WB-DT.NFL.IMFN.CD ｜ 經濟與債務｜Net financial flows, IMF nonconcessional (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IMFN.CD.json
-WB-DT.NFL.MIBR.CD ｜ 經濟與債務｜Net financial flows, IBRD (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MIBR.CD.json
-WB-DT.NFL.MIDA.CD ｜ 經濟與債務｜Net financial flows, IDA (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MIDA.CD.json
-WB-DT.NFL.MLAT.CD ｜ 經濟與債務｜Net financial flows, multilateral (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MLAT.CD.json
-WB-DT.NFL.MOTH.CD ｜ 經濟與債務｜Net financial flows, others (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MOTH.CD.json
-WB-DT.NFL.PBND.CD ｜ 經濟與債務｜PPG, bonds (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PBND.CD.json
-WB-DT.NFL.PCBK.CD ｜ 經濟與債務｜PPG, commercial banks (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PCBK.CD.json
-WB-DT.NFL.PCBO.CD ｜ 經濟與債務｜Commercial banks and other lending (PPG + PNG) (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PCBO.CD.json
-WB-DT.NFL.PNGB.CD ｜ 經濟與債務｜PNG, bonds (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PNGB.CD.json
-WB-DT.NFL.PNGC.CD ｜ 經濟與債務｜PNG, commercial banks and other creditors (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PNGC.CD.json
-WB-DT.NFL.PROP.CD ｜ 經濟與債務｜PPG, other private creditors (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PROP.CD.json
-WB-DT.NFL.RDBC.CD ｜ 經濟與債務｜Net financial flows, RDB concessional (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.RDBC.CD.json
-WB-DT.NFL.RDBN.CD ｜ 經濟與債務｜Net financial flows, RDB nonconcessional (NFL, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.RDBN.CD.json
-WB-DT.NFL.SDGF.CD ｜ 經濟與債務｜Net official flows from UN agencies, SDGFUND (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.SDGF.CD.json
-WB-DT.NFL.SPRP.CD ｜ 經濟與債務｜Net official flows from UN agencies, SPRP (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.SPRP.CD.json
-WB-DT.NFL.UNAI.CD ｜ 經濟與債務｜Net official flows from UN agencies, UNAIDS (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.UNAI.CD.json
-WB-DT.NFL.UNCF.CD ｜ 經濟與債務｜Net official flows from UN agencies, UNICEF (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.UNCF.CD.json
-WB-DT.NFL.UNCR.CD ｜ 經濟與債務｜Net official flows from UN agencies, UNHCR (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.UNCR.CD.json
+WB-DT.NFL.IFAD.CD ｜ 經濟與債務｜Net official flows from UN agencies, IFAD (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IFAD.CD.json
+WB-DT.NFL.ILOG.CD ｜ 經濟與債務｜Net official flows from UN agencies, ILO (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.ILOG.CD.json
+WB-DT.NFL.IMFN.CD ｜ 經濟與債務｜Net financial flows, IMF nonconcessional (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IMFN.CD.json
+WB-DT.NFL.MIBR.CD ｜ 經濟與債務｜Net financial flows, IBRD (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MIBR.CD.json
+WB-DT.NFL.MIDA.CD ｜ 經濟與債務｜Net financial flows, IDA (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MIDA.CD.json
+WB-DT.NFL.MLAT.CD ｜ 經濟與債務｜Net financial flows, multilateral (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MLAT.CD.json
+WB-DT.NFL.MOTH.CD ｜ 經濟與債務｜Net financial flows, others (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.MOTH.CD.json
+WB-DT.NFL.PBND.CD ｜ 經濟與債務｜PPG, bonds (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PBND.CD.json
+WB-DT.NFL.PCBK.CD ｜ 經濟與債務｜PPG, commercial banks (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PCBK.CD.json
+WB-DT.NFL.PCBO.CD ｜ 經濟與債務｜Commercial banks and other lending (PPG + PNG) (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PCBO.CD.json
+WB-DT.NFL.PNGB.CD ｜ 經濟與債務｜PNG, bonds (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PNGB.CD.json
+WB-DT.NFL.PNGC.CD ｜ 經濟與債務｜PNG, commercial banks and other creditors (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PNGC.CD.json
+WB-DT.NFL.PROP.CD ｜ 經濟與債務｜PPG, other private creditors (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.PROP.CD.json
+WB-DT.NFL.RDBC.CD ｜ 經濟與債務｜Net financial flows, RDB concessional (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.RDBC.CD.json
+WB-DT.NFL.RDBN.CD ｜ 經濟與債務｜Net financial flows, RDB nonconcessional (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.RDBN.CD.json
+WB-DT.NFL.SDGF.CD ｜ 經濟與債務｜Net official flows from UN agencies, SDGFUND (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.SDGF.CD.json
+WB-DT.NFL.SPRP.CD ｜ 經濟與債務｜Net official flows from UN agencies, SPRP (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.SPRP.CD.json
+WB-DT.NFL.UNAI.CD ｜ 經濟與債務｜Net official flows from UN agencies, UNAIDS (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.UNAI.CD.json
+WB-DT.NFL.UNCF.CD ｜ 經濟與債務｜Net official flows from UN agencies, UNICEF (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.UNCF.CD.json
+WB-DT.NFL.UNCR.CD ｜ 經濟與債務｜Net official flows from UN agencies, UNHCR (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.UNCR.CD.json

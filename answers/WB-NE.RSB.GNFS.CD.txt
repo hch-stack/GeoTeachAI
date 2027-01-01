@@ -11,7 +11,7 @@ The balance of international trade in goods and services is the difference betwe
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.RSB.GNFS.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	缺值	-20670391.06145251	69301675.97765362	-210034078.2122905	-368733519.55307263	4457541.899441341	-65761117.31843575	-151212290.50279355	-384793296.08938545	-140530726.25698325	30854748.603351954	224743016.75977653	295023315.1961454	255568416.3867487

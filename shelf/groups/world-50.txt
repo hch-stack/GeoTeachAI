@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-SN.ITK.SVFI.ZS ｜ 人口與健康｜Prevalence of severe food insecurity in the population (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SN.ITK.SVFI.ZS.json
 WB-SN.ITK.VITA.ZS ｜ 人口與健康｜Vitamin A supplementation coverage rate (% of children ages 6-59 months) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SN.ITK.VITA.ZS.json
-WB-SP.ADO.TFRT ｜ 人口與健康｜Adolescent fertility rate (births per 1,000 women ages 15-19) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.ADO.TFRT.json
-WB-SP.DYN.AMRT.FE ｜ 人口與健康｜Mortality rate, adult, female (per 1,000 female adults) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.AMRT.FE.json
-WB-SP.DYN.AMRT.MA ｜ 人口與健康｜Mortality rate, adult, male (per 1,000 male adults) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.AMRT.MA.json
-WB-SP.DYN.CBRT.IN ｜ 人口與健康｜Birth rate, crude (per 1,000 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.CBRT.IN.json
-WB-SP.DYN.CDRT.IN ｜ 人口與健康｜Death rate, crude (per 1,000 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.CDRT.IN.json
+WB-SP.ADO.TFRT ｜ 人口與健康｜Adolescent fertility rate (births per 1,000 women ages 15-19) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.ADO.TFRT.json
+WB-SP.DYN.AMRT.FE ｜ 人口與健康｜Mortality rate, adult, female (per 1,000 female adults) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.AMRT.FE.json
+WB-SP.DYN.AMRT.MA ｜ 人口與健康｜Mortality rate, adult, male (per 1,000 male adults) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.AMRT.MA.json
+WB-SP.DYN.CBRT.IN ｜ 人口與健康｜Birth rate, crude (per 1,000 people) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.CBRT.IN.json
+WB-SP.DYN.CDRT.IN ｜ 人口與健康｜Death rate, crude (per 1,000 people) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.CDRT.IN.json
 WB-SP.DYN.CONM.ZS ｜ 人口與健康｜Contraceptive prevalence, any modern method (% of married women ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.CONM.ZS.json
 WB-SP.DYN.CONU.ZS ｜ 人口與健康｜Contraceptive prevalence, any method (% of married women ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.CONU.ZS.json
-WB-SP.DYN.IMRT.FE.IN ｜ 人口與健康｜Mortality rate, infant, female (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.IMRT.FE.IN.json
-WB-SP.DYN.IMRT.IN ｜ 人口與健康｜Mortality rate, infant (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.IMRT.IN.json
-WB-SP.DYN.IMRT.MA.IN ｜ 人口與健康｜Mortality rate, infant, male (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.IMRT.MA.IN.json
+WB-SP.DYN.IMRT.FE.IN ｜ 人口與健康｜Mortality rate, infant, female (per 1,000 live births) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.IMRT.FE.IN.json
+WB-SP.DYN.IMRT.IN ｜ 人口與健康｜Mortality rate, infant (per 1,000 live births) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.IMRT.IN.json
+WB-SP.DYN.IMRT.MA.IN ｜ 人口與健康｜Mortality rate, infant, male (per 1,000 live births) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.IMRT.MA.IN.json
 WB-SP.DYN.TFRT.IN ｜ 人口與健康｜Fertility rate, total (births per woman) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.TFRT.IN.json
 WB-SP.DYN.TO65.FE.ZS ｜ 人口與健康｜Survival to age 65, female (% of cohort) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.TO65.FE.ZS.json
 WB-SP.DYN.TO65.MA.ZS ｜ 人口與健康｜Survival to age 65, male (% of cohort) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.TO65.MA.ZS.json
 WB-SP.POP.0004.FE.5Y ｜ 人口與健康｜Population ages 00-04, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0004.FE.5Y.json
 WB-SP.POP.0004.MA.5Y ｜ 人口與健康｜Population ages 00-04, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0004.MA.5Y.json
-WB-SP.POP.0014.FE.IN ｜ 人口與健康｜Population ages 0-14, female ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.FE.IN.json
+WB-SP.POP.0014.FE.IN ｜ 人口與健康｜Population ages 0-14, female ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.FE.IN.json
 WB-SP.POP.0014.FE.ZS ｜ 人口與健康｜Population ages 0-14, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.FE.ZS.json
-WB-SP.POP.0014.MA.IN ｜ 人口與健康｜Population ages 0-14, male ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.MA.IN.json
+WB-SP.POP.0014.MA.IN ｜ 人口與健康｜Population ages 0-14, male ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.MA.IN.json

@@ -10,7 +10,7 @@ Gross national income is the total income earned by all residents within an econ
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GNP.MKTP.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 秘魯	PER	138077798760.416	180139875191.82703	197634724568.98444	237434606465.4666	363192649226.13306	467780703836.24786	518121276658.26337	535615997329.2201	485462352774.849	542245275722.49316	547015283402.34625	563773209345.2137	598280157502.5619	638498636501.0675

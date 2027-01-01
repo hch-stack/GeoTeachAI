@@ -25,7 +25,7 @@ The FAO has revised the time series for fertilizer consumption and irrigation fo
 
 
 The data are collected by the Food and Agriculture Organization of the United Nations (FAO) through annual questionnaires. The FAO tries to impose standard definitions and reporting methods, but complete consistency across countries and over time is not possible. The secondary sources cover official country data from websites of national ministries, national publications and related country data reported by various international organizations.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-AG.CON.FERT.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 北馬其頓	MKD	缺值	61.43069306930693	71.89189189189189	62.02232142857143	67.11111111111111	66.2415458937198	60.84688995215311	61.252983293556085	82.81009615384616	50.48441247002398	44.65625	54.26442307692308	72.35539215686275

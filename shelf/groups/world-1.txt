@@ -1,21 +1,21 @@
 世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 WB-AG.CON.FERT.PT.ZS ｜ 環境與資源｜Fertilizer consumption (% of fertilizer production) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.CON.FERT.PT.ZS.json
-WB-AG.CON.FERT.ZS ｜ 環境與資源｜Fertilizer consumption (kilograms per hectare of arable land) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.CON.FERT.ZS.json
-WB-AG.LND.AGRI.K2 ｜ 環境與資源｜Agricultural land (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.AGRI.K2.json
+WB-AG.CON.FERT.ZS ｜ 環境與資源｜Fertilizer consumption (kilograms per hectare of arable land) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.CON.FERT.ZS.json
+WB-AG.LND.AGRI.K2 ｜ 環境與資源｜Agricultural land (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.AGRI.K2.json
 WB-AG.LND.AGRI.ZS ｜ 環境與資源｜Agricultural land (% of land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.AGRI.ZS.json
-WB-AG.LND.ARBL.HA ｜ 環境與資源｜Arable land (hectares) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.ARBL.HA.json
-WB-AG.LND.ARBL.HA.PC ｜ 環境與資源｜Arable land (hectares per person) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.ARBL.HA.PC.json
+WB-AG.LND.ARBL.HA ｜ 環境與資源｜Arable land (hectares) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.ARBL.HA.json
+WB-AG.LND.ARBL.HA.PC ｜ 環境與資源｜Arable land (hectares per person) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.ARBL.HA.PC.json
 WB-AG.LND.ARBL.ZS ｜ 環境與資源｜Arable land (% of land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.ARBL.ZS.json
-WB-AG.LND.CREL.HA ｜ 環境與資源｜Land under cereal production (hectares) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.CREL.HA.json
+WB-AG.LND.CREL.HA ｜ 環境與資源｜Land under cereal production (hectares) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.CREL.HA.json
 WB-AG.LND.CROP.ZS ｜ 環境與資源｜Permanent cropland (% of land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.CROP.ZS.json
-WB-AG.LND.EL5M.RU.K2 ｜ 環境與資源｜Rural land area where elevation is below 5 meters (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.RU.K2.json
+WB-AG.LND.EL5M.RU.K2 ｜ 環境與資源｜Rural land area where elevation is below 5 meters (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.RU.K2.json
 WB-AG.LND.EL5M.RU.ZS ｜ 環境與資源｜Rural land area where elevation is below 5 meters (% of total land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.RU.ZS.json
-WB-AG.LND.EL5M.UR.K2 ｜ 環境與資源｜Urban land area where elevation is below 5 meters (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.UR.K2.json
+WB-AG.LND.EL5M.UR.K2 ｜ 環境與資源｜Urban land area where elevation is below 5 meters (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.UR.K2.json
 WB-AG.LND.EL5M.UR.ZS ｜ 環境與資源｜Urban land area where elevation is below 5 meters (% of total land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.UR.ZS.json
 WB-AG.LND.EL5M.ZS ｜ 環境與資源｜Land area where elevation is below 5 meters (% of total land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.EL5M.ZS.json
-WB-AG.LND.FRST.K2 ｜ 環境與資源｜Forest area (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.FRST.K2.json
+WB-AG.LND.FRST.K2 ｜ 環境與資源｜Forest area (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.FRST.K2.json
 WB-AG.LND.FRST.ZS ｜ 環境與資源｜Forest area (% of land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.FRST.ZS.json
 WB-AG.LND.IRIG.AG.ZS ｜ 環境與資源｜Agricultural irrigated land (% of total agricultural land) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.IRIG.AG.ZS.json
-WB-AG.LND.PRCP.MM ｜ 環境與資源｜Average precipitation in depth (mm per year) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.PRCP.MM.json
-WB-AG.LND.TOTL.K2 ｜ 環境與資源｜Land area (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.K2.json
-WB-AG.LND.TOTL.RU.K2 ｜ 環境與資源｜Rural land area (sq. km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.RU.K2.json
+WB-AG.LND.PRCP.MM ｜ 環境與資源｜Average precipitation in depth (mm per year) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.PRCP.MM.json
+WB-AG.LND.TOTL.K2 ｜ 環境與資源｜Land area (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.K2.json
+WB-AG.LND.TOTL.RU.K2 ｜ 環境與資源｜Rural land area (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.RU.K2.json

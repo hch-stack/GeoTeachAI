@@ -57,7 +57,8 @@ concepts.json + 查證紀錄 + 圖層與製圖設定 ─────────
 | [guide/topics.json](guide/topics.json) | 教學詞彙、同義詞、相關主題及課綱代碼。`related` 只供探索，不能據此替換統計指標。 |
 | [guide/quality.json](guide/quality.json) | 以 `cards[id]` 查狀態，依 `legend` 解碼，再讀 `evidence[id]` 的查證日期、範圍或版本。 |
 | [guide/wdi48.json](guide/wdi48.json) | WDI 原表逐格比對，含原檔雜湊、年份、數值與空白數。查證範圍限本站摘錄。 |
-| [quick/methods.json](quick/methods.json) | 沒有預設圖的指標依建議圖表分組。讀取單卡的 `chart_review`，不可當作已登錄網址。[方法與更新](docs/library.md#世界銀行原表核對與無預設圖指標) |
+| [世界指標選圖](quick/world.html) · [範例 JSON](quick/draw/WB-SP.POP.TOTL.json) | 每個指標的 `browser.menu` 指向已登錄的 `routes`。依資料尺度、年份或經濟體選取完整網址。[選圖規則](docs/library.md#世界指標製圖) |
+| [每月原表巡檢](docs/monitor49.md) · [跨機構比對](docs/cross49.md) · [能源異常](docs/energy49.md) | 巡檢輸出差異與更新候選，實際改值需複核。第二來源保留取樣範圍與上游關係。 |
 
 ### 查證狀態
 

@@ -10,7 +10,7 @@ Gross fixed capital formation includes acquisitions less disposals of fixed asse
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.GDI.FTOT.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 馬拉威	MWI	缺值	缺值	缺值	缺值	缺值	缺值	2051841725.1789904	2241488534.4115663	2082624599.4005392	2226426899.9092507	2101383590.1838586	2041250742.3438132	1867162586.018156	2354036935.631596

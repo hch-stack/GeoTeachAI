@@ -10,7 +10,7 @@ Agriculture, forestry, and fishing corresponds to ISIC (Rev. 4) divisions 01-03 
 Country official statistics, National Statistical Organizations and/or Central Banks;
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.AGR.TOTL.CN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 葡萄牙	PRT	缺值	4273764000	3993366000	3652251000	3489918000	3543746000	3932213000	4289622999.9999995	4303903000	4680695000	4648448000	5778005000	5811912000	6013061000

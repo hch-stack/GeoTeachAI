@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 112 筆。本頁代碼 ABW 至 POL。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.IR.ZS.txt
+第 1/2 頁，本頁 111 筆。本頁代碼 ABW 至 PNG。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.IR.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.LBL.BMNY.IR.ZS--2.txt
 廣義貨幣與總準備資產之比 ｜ 金融｜Broad money to total reserves ratio · WB-FM.LBL.BMNY.IR.ZS
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 156 筆
@@ -9,7 +9,7 @@ World Bank WDI · CC BY 4.0
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/WB-FM.LBL.BMNY.IR.ZS.html
 Broad money is the sum of all liquid financial instruments held by money-holding sectors that are widely accepted in an economy as a medium of exchange, plus those that can be converted into a medium of exchange at short notice at, or close to, their full nominal value.  Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This indicator is expressed as a ratio (a÷b).
 International Financial Statistics database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-FM.LBL.BMNY.IR.ZS.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 荷屬阿魯巴	ABW	3.116993305343727	2.7595658453548055	4.124335990852846	4.17394784188132	2.4866831184185023	2.605590829823111	2.4944670419686754	2.5987350403823655	2.210257930176752	1.9812060324012954	2.005967711534185	2.126148351089208	缺值	缺值
@@ -123,4 +123,3 @@ International Financial Statistics database, International Monetary Fund (IMF)
 秘魯	PER	3.361333569941376	1.2775567237374312	1.9779125619514084	1.5914163151841318	1.293251504070288	1.485459651067154	1.7404562873823974	1.6368287259748635	1.9731757608229712	1.7438772187066605	2.09580861196159	缺值	缺值	缺值
 菲律賓	PHL	7.452588888569577	4.939003555542486	3.100177223006659	3.0281047666027363	1.9662305438230487	2.6949376625503354	3.2634375200582246	3.2244330275820565	2.976177095818716	3.2745726070880434	3.6147503459228867	缺值	缺值	缺值
 巴布亞紐幾內亞	PNG	2.649422052434234	5.314150521566851	3.7241355617035605	2.1777153897476635	1.5356757577472169	4.152989674867805	2.9310544620087358	2.8534796468195944	缺值	缺值	缺值	缺值	缺值	缺值
-波蘭	POL	4.402920575841149	2.9466071558622	2.5316827110633726	3.1017263966935626	2.780395803588091	3.2286063677840784	3.4225740708123316	3.175240572624059	3.0301471818702144	3.095496364496036	2.811724883639579	2.783297508879775	2.788646434578751	缺值

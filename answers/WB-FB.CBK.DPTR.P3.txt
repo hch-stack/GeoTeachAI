@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Depositors with commercial banks are the reported number of deposit account holders, including both resident non-financial corporations (both public and private) and individuals from the household sector, at commercial banks within the reporting jurisdiction for every 1,000 adults. The major types of deposits are checking accounts, savings accounts, and time deposits.
 Financial Access Survey, International Monetary Fund (IMF), uri: https://data.imf.org/en/datasets/IMF.STA:FAS
 For many countries data cover the total number of deposit accounts due to lack of information on account holders.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-FB.CBK.DPTR.P3.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024
 阿富汗	AFG	缺值	115.021890534614	197.605191363626	190.516274069417	199.743718237871	缺值	缺值	缺值	缺值	缺值

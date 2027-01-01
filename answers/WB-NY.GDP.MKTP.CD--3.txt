@@ -31,7 +31,7 @@ While GDP estimates based on the production approach are generally more reliable
 
 
 Among the difficulties faced by compilers of national accounts is the extent of unreported economic activity in the informal or secondary economy. In developing countries a large share of agricultural output is either not exchanged (because it is consumed within the household) or not exchanged for money.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.MKTP.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 越南	VNM	6471740805.56984	20736164458.950462	31172518403.316227	57633255738.19916	147201173196.97876	239258328381.7414	310106478394.6589	334365270496.66705	346615738537.7963	366474752771.00934	413445230668.5782	433805036898.465	476324572783.8072	514697215171.9372

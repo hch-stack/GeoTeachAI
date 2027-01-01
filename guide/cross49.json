@@ -1,0 +1,2804 @@
+{
+  "date": "2027-01-01",
+  "sources": {
+    "census": {
+      "label": "美國普查局 2025 版居民人口推計",
+      "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv",
+      "sha256": "6436d4f6972d415caf14cb20776807bc031fc9f1bfc9d6ff26055d592a2b0230"
+    },
+    "apro_cpsh1": {
+      "label": "Eurostat 歐盟標準含水率作物統計",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/apro_cpsh1?format=TSV&compressed=true",
+      "sha256": "beeac3055485ee17cbda7c67c78be999db83c5d06307821bb7eacc8c523c085e"
+    },
+    "nrg_bal_peh": {
+      "label": "Eurostat 按燃料別發電統計",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/nrg_bal_peh?format=TSV&compressed=true",
+      "sha256": "9bd224bf8bff95db36c5e789c0df9b698894ea334909563cdf5277f018039373"
+    },
+    "eia": {
+      "label": "美國能源資訊署 Monthly Energy Review 7.2a",
+      "url": "https://www.eia.gov/totalenergy/data/browser/csv.php?tbl=T07.02A",
+      "sha256": "9a2a2701e11231a52c6bc63ef737785fc3855ac1f3a91d44cee1f314cd49c137"
+    },
+    "env_air_gge": {
+      "label": "歐洲環境署排放清冊（Eurostat 發布）",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/env_air_gge?format=TSV&compressed=true",
+      "sha256": "b823820fccc568004d254b0ed07bbcaac6519149075acba51361d12a56ea806d"
+    },
+    "who": {
+      "label": "WHO Global Health Observatory SDGPM25",
+      "url": "https://ghoapi.azureedge.net/api/SDGPM25",
+      "sha256": "f73e6cbab64eeb93a051893fcfb93e45bedf0569c0c49088662d21de0bbb216d"
+    }
+  },
+  "cards": {
+    "WB-SP.POP.TOTL": {
+      "topic": "人口",
+      "unit": "人",
+      "source": "census",
+      "fields": [
+        "999"
+      ],
+      "formula": "原值",
+      "lineage": "可能同源",
+      "scope": "WDI 列各國統計機關為來源之一。美國 7 月 1 日居民人口對照年中人口。",
+      "wdi_source": "https://data.worldbank.org/indicator/SP.POP.TOTL",
+      "wdi_credit": "World Population Prospects, United Nations (UN), uri: https://population.un.org/wpp/, publisher: UN Population Division;\nStatistical databases and publications from national statistical offices, National Statistical Offices (NSOs), uri: https://unstats.un.org/home/nso_sites/, publisher: National Statistical Offices;\nEurostat: Demographic Statistics, Eurostat (ESTAT), uri: https://ec.europa.eu/eurostat/data/database?node_code=earn_ses_monthly, publisher: Eurostat;\nPopulation and Vital Statistics Report (various years), United Nations (UN), uri: https://unstats.un.org, publisher: UN Statistics Division",
+      "wdi_sha256": "0f3816cfabb817cfe2da17fb79101d1f0f2796bd74eb1311454fcdfab1079dff",
+      "rows": [
+        {
+          "economy": "USA",
+          "year": "2020",
+          "inputs": [
+            "331578104"
+          ],
+          "wdi": "331578104",
+          "external": "331578104",
+          "status": "equal",
+          "delta": "0"
+        },
+        {
+          "economy": "USA",
+          "year": "2021",
+          "inputs": [
+            "332100166"
+          ],
+          "wdi": "332100166",
+          "external": "332100166",
+          "status": "equal",
+          "delta": "0"
+        },
+        {
+          "economy": "USA",
+          "year": "2022",
+          "inputs": [
+            "333996304"
+          ],
+          "wdi": "333996304",
+          "external": "333996304",
+          "status": "equal",
+          "delta": "0"
+        },
+        {
+          "economy": "USA",
+          "year": "2023",
+          "inputs": [
+            "336755052"
+          ],
+          "wdi": "336755052",
+          "external": "336755052",
+          "status": "equal",
+          "delta": "0"
+        },
+        {
+          "economy": "USA",
+          "year": "2024",
+          "inputs": [
+            "340003797"
+          ],
+          "wdi": "340003797",
+          "external": "340003797",
+          "status": "equal",
+          "delta": "0"
+        },
+        {
+          "economy": "USA",
+          "year": "2025",
+          "inputs": [
+            "341784857"
+          ],
+          "wdi": "341784857",
+          "external": "341784857",
+          "status": "equal",
+          "delta": "0"
+        }
+      ]
+    },
+    "WB-SP.POP.65UP.TO.ZS": {
+      "topic": "人口",
+      "unit": "%",
+      "source": "census",
+      "fields": [
+        "65",
+        "66",
+        "67",
+        "68",
+        "69",
+        "70",
+        "71",
+        "72",
+        "73",
+        "74",
+        "75",
+        "76",
+        "77",
+        "78",
+        "79",
+        "80",
+        "81",
+        "82",
+        "83",
+        "84",
+        "85",
+        "86",
+        "87",
+        "88",
+        "89",
+        "90",
+        "91",
+        "92",
+        "93",
+        "94",
+        "95",
+        "96",
+        "97",
+        "98",
+        "99",
+        "100",
+        "999"
+      ],
+      "formula": "分母為最後一欄，前面各欄加總 ÷ 分母 × 100",
+      "lineage": "另行估算",
+      "scope": "美國 7 月 1 日 65 歲以上居民（100 含以上）占全體。WDI 採聯合國 WPP，可能共用普查基礎。",
+      "wdi_source": "https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS",
+      "wdi_credit": "World Population Prospects, United Nations (UN), publisher: UN Population Division",
+      "wdi_sha256": "65cbdf956748c51af5396365217c33b4d1332f3e667d14e80b01a18204a9ed15",
+      "rows": [
+        {
+          "economy": "USA",
+          "year": "2020",
+          "inputs": [
+            "3971255",
+            "3816871",
+            "3665530",
+            "3508712",
+            "3378002",
+            "3233073",
+            "3134353",
+            "3065307",
+            "3162555",
+            "2305216",
+            "2213791",
+            "2137717",
+            "2155510",
+            "1840717",
+            "1650210",
+            "1507667",
+            "1392011",
+            "1292043",
+            "1148623",
+            "1050962",
+            "966105",
+            "822176",
+            "752928",
+            "673521",
+            "597896",
+            "528491",
+            "435496",
+            "369474",
+            "302407",
+            "237865",
+            "187290",
+            "140502",
+            "102874",
+            "71153",
+            "50624",
+            "79080",
+            "331578104"
+          ],
+          "wdi": "16.0719119439363",
+          "external": "16.87325137729842378253058592",
+          "status": "different",
+          "delta": "0.80133943336212378253058592"
+        },
+        {
+          "economy": "USA",
+          "year": "2021",
+          "inputs": [
+            "3991717",
+            "3910508",
+            "3754519",
+            "3601476",
+            "3442703",
+            "3310312",
+            "3162119",
+            "3059654",
+            "2985237",
+            "3073559",
+            "2232858",
+            "2138495",
+            "2057589",
+            "2066779",
+            "1756828",
+            "1567101",
+            "1423331",
+            "1304871",
+            "1201974",
+            "1059406",
+            "960586",
+            "874583",
+            "736012",
+            "666774",
+            "588556",
+            "515175",
+            "448559",
+            "363436",
+            "302898",
+            "243210",
+            "187030",
+            "144205",
+            "105474",
+            "75311",
+            "50319",
+            "84596",
+            "332100166"
+          ],
+          "wdi": "16.4737700238047",
+          "external": "17.29832318120551616948002369",
+          "status": "different",
+          "delta": "0.82455315740081616948002369"
+        },
+        {
+          "economy": "USA",
+          "year": "2022",
+          "inputs": [
+            "4100003",
+            "3931846",
+            "3849080",
+            "3690959",
+            "3535843",
+            "3376206",
+            "3243410",
+            "3092130",
+            "2985300",
+            "2905027",
+            "2983984",
+            "2160324",
+            "2062909",
+            "1976973",
+            "1977095",
+            "1672055",
+            "1483210",
+            "1338298",
+            "1217554",
+            "1112531",
+            "971824",
+            "872894",
+            "786705",
+            "654243",
+            "585988",
+            "509946",
+            "439736",
+            "376867",
+            "300009",
+            "245401",
+            "193141",
+            "145004",
+            "109474",
+            "78008",
+            "54317",
+            "89106",
+            "333996304"
+          ],
+          "wdi": "16.9196203896458",
+          "external": "17.69702218022149131326914324",
+          "status": "different",
+          "delta": "0.77740179057569131326914324"
+        },
+        {
+          "economy": "USA",
+          "year": "2023",
+          "inputs": [
+            "4114440",
+            "4048779",
+            "3879343",
+            "3794177",
+            "3633718",
+            "3477134",
+            "3315086",
+            "3179544",
+            "3025001",
+            "2913811",
+            "2827736",
+            "2897341",
+            "2090523",
+            "1990084",
+            "1899144",
+            "1890614",
+            "1590461",
+            "1402190",
+            "1256593",
+            "1134561",
+            "1028478",
+            "890511",
+            "792363",
+            "706813",
+            "580816",
+            "514267",
+            "441018",
+            "374673",
+            "316060",
+            "247202",
+            "198471",
+            "153145",
+            "112260",
+            "83080",
+            "57679",
+            "98040",
+            "336755052"
+          ],
+          "wdi": "17.4318194823539",
+          "external": "18.10073988140198710367083075",
+          "status": "different",
+          "delta": "0.66892039904808710367083075"
+        },
+        {
+          "economy": "USA",
+          "year": "2024",
+          "inputs": [
+            "4106689",
+            "4065675",
+            "3996807",
+            "3825460",
+            "3737650",
+            "3576160",
+            "3417857",
+            "3252717",
+            "3113928",
+            "2956163",
+            "2840686",
+            "2748536",
+            "2808480",
+            "2018936",
+            "1915295",
+            "1819404",
+            "1802010",
+            "1506765",
+            "1319820",
+            "1174606",
+            "1052120",
+            "945991",
+            "811605",
+            "714958",
+            "630870",
+            "511852",
+            "447827",
+            "378237",
+            "316329",
+            "262437",
+            "201585",
+            "158786",
+            "120051",
+            "85828",
+            "62326",
+            "108135",
+            "340003797"
+          ],
+          "wdi": "17.9287302134033",
+          "external": "18.47408221738182529767454332",
+          "status": "different",
+          "delta": "0.54535200397852529767454332"
+        },
+        {
+          "economy": "USA",
+          "year": "2025",
+          "inputs": [
+            "4155651",
+            "4053717",
+            "4009421",
+            "3937544",
+            "3765126",
+            "3676071",
+            "3513126",
+            "3351950",
+            "3183604",
+            "3041941",
+            "2880970",
+            "2760961",
+            "2662822",
+            "2712909",
+            "1941929",
+            "1835073",
+            "1733996",
+            "1707298",
+            "1418183",
+            "1233760",
+            "1089965",
+            "968175",
+            "862937",
+            "732973",
+            "638772",
+            "557041",
+            "445826",
+            "385176",
+            "320003",
+            "263215",
+            "214551",
+            "161685",
+            "124803",
+            "92407",
+            "64325",
+            "119182",
+            "341784857"
+          ],
+          "wdi": "18.387224828496",
+          "external": "18.90577849679279383638696433",
+          "status": "different",
+          "delta": "0.51855366829679383638696433"
+        }
+      ]
+    },
+    "WB-AG.PRD.CREL.MT": {
+      "topic": "農業",
+      "unit": "公噸",
+      "source": "apro_cpsh1",
+      "fields": [
+        "A,C0000,HPRD_HUMD_EU_THS_T"
+      ],
+      "formula": "千單位 × 1000",
+      "lineage": "可能同源",
+      "scope": "WDI 採 FAO。Eurostat 和 FAO 可能使用同一國家申報。穀粒收穫量含種子，歐盟標準含水率及作物分類可能有別。",
+      "wdi_source": "https://data.worldbank.org/indicator/AG.PRD.CREL.MT",
+      "wdi_credit": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, publisher: Food and Agriculture Organization of the United Nations (FAO)",
+      "wdi_sha256": "3609424b4b7d66edcfeff18421d15b7fe183121ec2e4059bba8ed14ad555d4a4",
+      "rows": [
+        {
+          "economy": "BEL",
+          "year": "2020",
+          "inputs": [
+            "2565.70"
+          ],
+          "wdi": "2565850",
+          "external": "2565700.00",
+          "status": "different",
+          "delta": "-150.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2021",
+          "inputs": [
+            "2452.66"
+          ],
+          "wdi": "2452580",
+          "external": "2452660.00",
+          "status": "different",
+          "delta": "80.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2022",
+          "inputs": [
+            "2780.16"
+          ],
+          "wdi": "2779540",
+          "external": "2780160.00",
+          "status": "different",
+          "delta": "620.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2023",
+          "inputs": [
+            "2755.95"
+          ],
+          "wdi": "2754890",
+          "external": "2755950.00",
+          "status": "different",
+          "delta": "1060.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2024",
+          "inputs": [
+            "1933.41"
+          ],
+          "wdi": "1932850",
+          "external": "1933410.00",
+          "status": "different",
+          "delta": "560.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2020",
+          "inputs": [
+            "8126.66"
+          ],
+          "wdi": "8126660",
+          "external": "8126660.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2021",
+          "inputs": [
+            "8227.11"
+          ],
+          "wdi": "8227120",
+          "external": "8227110.00",
+          "status": "different",
+          "delta": "-10.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2022",
+          "inputs": [
+            "8218.42"
+          ],
+          "wdi": "8218420",
+          "external": "8218420.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2023",
+          "inputs": [
+            "7995.52"
+          ],
+          "wdi": "7995530",
+          "external": "7995520.00",
+          "status": "different",
+          "delta": "-10.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2024",
+          "inputs": [
+            "7520.79"
+          ],
+          "wdi": "7520790",
+          "external": "7520790.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2020",
+          "inputs": [
+            "43301.20"
+          ],
+          "wdi": "43265100",
+          "external": "43301200.00",
+          "status": "different",
+          "delta": "36100.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2021",
+          "inputs": [
+            "42397.60"
+          ],
+          "wdi": "42359400",
+          "external": "42397600.00",
+          "status": "different",
+          "delta": "38200.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2022",
+          "inputs": [
+            "43520.80"
+          ],
+          "wdi": "43479000",
+          "external": "43520800.00",
+          "status": "different",
+          "delta": "41800.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2023",
+          "inputs": [
+            "42507.70"
+          ],
+          "wdi": "42462800",
+          "external": "42507700.00",
+          "status": "different",
+          "delta": "44900.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2024",
+          "inputs": [
+            "39052.40"
+          ],
+          "wdi": "38975500",
+          "external": "39052400.00",
+          "status": "different",
+          "delta": "76900.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2020",
+          "inputs": [
+            "27329.48"
+          ],
+          "wdi": "27320900",
+          "external": "27329480.00",
+          "status": "different",
+          "delta": "8580.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2021",
+          "inputs": [
+            "25517.60"
+          ],
+          "wdi": "25510560",
+          "external": "25517600.00",
+          "status": "different",
+          "delta": "7040.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2022",
+          "inputs": [
+            "19296.30"
+          ],
+          "wdi": "19292230",
+          "external": "19296300.00",
+          "status": "different",
+          "delta": "4070.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2023",
+          "inputs": [
+            "11932.16"
+          ],
+          "wdi": "11928280",
+          "external": "11932160.00",
+          "status": "different",
+          "delta": "3880.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2024",
+          "inputs": [
+            "20870.04"
+          ],
+          "wdi": "20862990",
+          "external": "20870040.00",
+          "status": "different",
+          "delta": "7050.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2020",
+          "inputs": [
+            "3415.79"
+          ],
+          "wdi": "3415550",
+          "external": "3415790.00",
+          "status": "different",
+          "delta": "240.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2021",
+          "inputs": [
+            "2648.69"
+          ],
+          "wdi": "2648990",
+          "external": "2648690.00",
+          "status": "different",
+          "delta": "-300.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2022",
+          "inputs": [
+            "3590.05"
+          ],
+          "wdi": "3590090",
+          "external": "3590050.00",
+          "status": "different",
+          "delta": "-40.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2023",
+          "inputs": [
+            "3006.56"
+          ],
+          "wdi": "3006670",
+          "external": "3006560.00",
+          "status": "different",
+          "delta": "-110.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2024",
+          "inputs": [
+            "3276.97"
+          ],
+          "wdi": "3276940",
+          "external": "3276970.00",
+          "status": "different",
+          "delta": "30.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2020",
+          "inputs": [
+            "57098.50"
+          ],
+          "wdi": "57085160",
+          "external": "57098500.00",
+          "status": "different",
+          "delta": "13340.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2021",
+          "inputs": [
+            "66860.32"
+          ],
+          "wdi": "66877140",
+          "external": "66860320.00",
+          "status": "different",
+          "delta": "-16820.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2022",
+          "inputs": [
+            "59923.65"
+          ],
+          "wdi": "59927490",
+          "external": "59923650.00",
+          "status": "different",
+          "delta": "-3840.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2023",
+          "inputs": [
+            "64252.50"
+          ],
+          "wdi": "64240810",
+          "external": "64252500.00",
+          "status": "different",
+          "delta": "11690.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2024",
+          "inputs": [
+            "53574.10"
+          ],
+          "wdi": "53553470",
+          "external": "53574100.00",
+          "status": "different",
+          "delta": "20630.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2020",
+          "inputs": [
+            "5954.50"
+          ],
+          "wdi": "5954500",
+          "external": "5954500.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2021",
+          "inputs": [
+            "4980.30"
+          ],
+          "wdi": "4980300",
+          "external": "4980300.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2022",
+          "inputs": [
+            "5823.20"
+          ],
+          "wdi": "5823200",
+          "external": "5823200.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2023",
+          "inputs": [
+            "4328.10"
+          ],
+          "wdi": "4328000",
+          "external": "4328100.00",
+          "status": "different",
+          "delta": "100.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2024",
+          "inputs": [
+            "5149.70"
+          ],
+          "wdi": "5149700",
+          "external": "5149700.00",
+          "status": "equal",
+          "delta": "0.00"
+        }
+      ]
+    },
+    "WB-AG.LND.CREL.HA": {
+      "topic": "農業",
+      "unit": "公頃",
+      "source": "apro_cpsh1",
+      "fields": [
+        "A,C0000,AR_THS_HA"
+      ],
+      "formula": "千單位 × 1000",
+      "lineage": "可能同源",
+      "scope": "WDI 採 FAO。Eurostat 和 FAO 可能使用同一國家申報。穀物面積可能因播種與收穫面積、作物分類而異。",
+      "wdi_source": "https://data.worldbank.org/indicator/AG.LND.CREL.HA",
+      "wdi_credit": "FAO electronic files and web site, Food and Agriculture Organization of the United Nations (FAO), uri: https://www.fao.org/faostat/en/#data/QCL, note: Item code F1717, publisher: Food and Agriculture Organization of the United Nations (FAO)",
+      "wdi_sha256": "48fb8bd9fff416a7e7080301c5170da92258bbad3087ff56e5b3a61ee36dee93",
+      "rows": [
+        {
+          "economy": "BEL",
+          "year": "2020",
+          "inputs": [
+            "304.34"
+          ],
+          "wdi": "304350",
+          "external": "304340.00",
+          "status": "different",
+          "delta": "-10.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2021",
+          "inputs": [
+            "310.20"
+          ],
+          "wdi": "310210",
+          "external": "310200.00",
+          "status": "different",
+          "delta": "-10.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2022",
+          "inputs": [
+            "323.07"
+          ],
+          "wdi": "323070",
+          "external": "323070.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2023",
+          "inputs": [
+            "324.66"
+          ],
+          "wdi": "324650",
+          "external": "324660.00",
+          "status": "different",
+          "delta": "10.00"
+        },
+        {
+          "economy": "BEL",
+          "year": "2024",
+          "inputs": [
+            "281.94"
+          ],
+          "wdi": "281940",
+          "external": "281940.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2020",
+          "inputs": [
+            "1344.88"
+          ],
+          "wdi": "1344870",
+          "external": "1344880.00",
+          "status": "different",
+          "delta": "10.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2021",
+          "inputs": [
+            "1345.84"
+          ],
+          "wdi": "1345840",
+          "external": "1345840.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2022",
+          "inputs": [
+            "1386.01"
+          ],
+          "wdi": "1386000",
+          "external": "1386010.00",
+          "status": "different",
+          "delta": "10.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2023",
+          "inputs": [
+            "1317.20"
+          ],
+          "wdi": "1317200",
+          "external": "1317200.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "CZE",
+          "year": "2024",
+          "inputs": [
+            "1307.64"
+          ],
+          "wdi": "1307640",
+          "external": "1307640.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2020",
+          "inputs": [
+            "6074.90"
+          ],
+          "wdi": "6065200",
+          "external": "6074900.00",
+          "status": "different",
+          "delta": "9700.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2021",
+          "inputs": [
+            "6063.50"
+          ],
+          "wdi": "6053000",
+          "external": "6063500.00",
+          "status": "different",
+          "delta": "10500.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2022",
+          "inputs": [
+            "6112.50"
+          ],
+          "wdi": "6101400",
+          "external": "6112500.00",
+          "status": "different",
+          "delta": "11100.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2023",
+          "inputs": [
+            "6076.20"
+          ],
+          "wdi": "6059800",
+          "external": "6076200.00",
+          "status": "different",
+          "delta": "16400.00"
+        },
+        {
+          "economy": "DEU",
+          "year": "2024",
+          "inputs": [
+            "5757.90"
+          ],
+          "wdi": "5739700",
+          "external": "5757900.00",
+          "status": "different",
+          "delta": "18200.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2020",
+          "inputs": [
+            "6069.24"
+          ],
+          "wdi": "6069230",
+          "external": "6069240.00",
+          "status": "different",
+          "delta": "10.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2021",
+          "inputs": [
+            "6034.58"
+          ],
+          "wdi": "6034580",
+          "external": "6034580.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2022",
+          "inputs": [
+            "5832.99"
+          ],
+          "wdi": "5832980",
+          "external": "5832990.00",
+          "status": "different",
+          "delta": "10.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2023",
+          "inputs": [
+            "5444.50"
+          ],
+          "wdi": "5444490",
+          "external": "5444500.00",
+          "status": "different",
+          "delta": "10.00"
+        },
+        {
+          "economy": "ESP",
+          "year": "2024",
+          "inputs": [
+            "5510.76"
+          ],
+          "wdi": "5510760",
+          "external": "5510760.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2020",
+          "inputs": [
+            "951.50"
+          ],
+          "wdi": "951600",
+          "external": "951500.00",
+          "status": "different",
+          "delta": "-100.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2021",
+          "inputs": [
+            "953.82"
+          ],
+          "wdi": "953790",
+          "external": "953820.00",
+          "status": "different",
+          "delta": "30.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2022",
+          "inputs": [
+            "952.25"
+          ],
+          "wdi": "952250",
+          "external": "952250.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2023",
+          "inputs": [
+            "908.10"
+          ],
+          "wdi": "908230",
+          "external": "908100.00",
+          "status": "different",
+          "delta": "-130.00"
+        },
+        {
+          "economy": "FIN",
+          "year": "2024",
+          "inputs": [
+            "905.10"
+          ],
+          "wdi": "905200",
+          "external": "905100.00",
+          "status": "different",
+          "delta": "-100.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2020",
+          "inputs": [
+            "8926.84"
+          ],
+          "wdi": "8926700",
+          "external": "8926840.00",
+          "status": "different",
+          "delta": "140.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2021",
+          "inputs": [
+            "9318.20"
+          ],
+          "wdi": "9325710",
+          "external": "9318200.00",
+          "status": "different",
+          "delta": "-7510.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2022",
+          "inputs": [
+            "9005.09"
+          ],
+          "wdi": "9005010",
+          "external": "9005090.00",
+          "status": "different",
+          "delta": "80.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2023",
+          "inputs": [
+            "8831.54"
+          ],
+          "wdi": "8831520",
+          "external": "8831540.00",
+          "status": "different",
+          "delta": "20.00"
+        },
+        {
+          "economy": "FRA",
+          "year": "2024",
+          "inputs": [
+            "8527.39"
+          ],
+          "wdi": "8526600",
+          "external": "8527390.00",
+          "status": "different",
+          "delta": "790.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2020",
+          "inputs": [
+            "993.34"
+          ],
+          "wdi": "993340",
+          "external": "993340.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2021",
+          "inputs": [
+            "983.34"
+          ],
+          "wdi": "983340",
+          "external": "983340.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2022",
+          "inputs": [
+            "953.47"
+          ],
+          "wdi": "953470",
+          "external": "953470.00",
+          "status": "equal",
+          "delta": "0.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2023",
+          "inputs": [
+            "971.15"
+          ],
+          "wdi": "971160",
+          "external": "971150.00",
+          "status": "different",
+          "delta": "-10.00"
+        },
+        {
+          "economy": "SWE",
+          "year": "2024",
+          "inputs": [
+            "982.33"
+          ],
+          "wdi": "982330",
+          "external": "982330.00",
+          "status": "equal",
+          "delta": "0.00"
+        }
+      ]
+    },
+    "WB-EG.ELC.NUCL.ZS": {
+      "topic": "能源",
+      "unit": "%",
+      "source": "nrg_bal_peh",
+      "fields": [
+        "A,GEP,N900H,GWH",
+        "A,GEP,TOTAL,GWH"
+      ],
+      "formula": "分母為最後一欄，前面各欄加總 ÷ 分母 × 100",
+      "lineage": "可能同源",
+      "scope": "WDI 採 IEA。Eurostat 與 IEA 可能共用聯合能源問卷。核能毛發電量占全部毛發電量，兩者均為 GWh。",
+      "wdi_source": "https://data.worldbank.org/indicator/EG.ELC.NUCL.ZS",
+      "wdi_credit": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25",
+      "wdi_sha256": "dd0720806645398770cabbd9e97b5234ce886c891c3e202feb2e2c51a56110d2",
+      "rows": [
+        {
+          "economy": "BEL",
+          "year": "2020",
+          "inputs": [
+            "34434.700",
+            "89454.400"
+          ],
+          "wdi": "38.49395772081428",
+          "external": "38.49413779534600869269706130",
+          "status": "different",
+          "delta": "0.00018007453172869269706130"
+        },
+        {
+          "economy": "BEL",
+          "year": "2021",
+          "inputs": [
+            "50326.200",
+            "100482.100"
+          ],
+          "wdi": "50.085090713667256",
+          "external": "50.08474146141452059620569236",
+          "status": "different",
+          "delta": "-0.00034925225273540379430764"
+        },
+        {
+          "economy": "BEL",
+          "year": "2022",
+          "inputs": [
+            "43879.100",
+            "95950.200"
+          ],
+          "wdi": "45.73110995310057",
+          "external": "45.73111885123741274119282711",
+          "status": "different",
+          "delta": "0.00000889813684274119282711"
+        },
+        {
+          "economy": "BEL",
+          "year": "2023",
+          "inputs": [
+            "32927.900",
+            "83634.900"
+          ],
+          "wdi": "39.35670487551247",
+          "external": "39.37100420996497873495394865",
+          "status": "different",
+          "delta": "0.01429933445250873495394865"
+        },
+        {
+          "economy": "BEL",
+          "year": "2024",
+          "inputs": [
+            "31254.600",
+            "77223.500"
+          ],
+          "wdi": "40.5075431593136",
+          "external": "40.47291303812958490614903494",
+          "status": "different",
+          "delta": "-0.03463012118401509385096506"
+        },
+        {
+          "economy": "CZE",
+          "year": "2020",
+          "inputs": [
+            "30043.280",
+            "81524.535"
+          ],
+          "wdi": "36.85172464550316",
+          "external": "36.85182626309981406211025920",
+          "status": "different",
+          "delta": "0.00010161759665406211025920"
+        },
+        {
+          "economy": "CZE",
+          "year": "2021",
+          "inputs": [
+            "30731.180",
+            "85015.679"
+          ],
+          "wdi": "36.147738634358646",
+          "external": "36.14766165662218612639675559",
+          "status": "different",
+          "delta": "-0.00007697773645987360324441"
+        },
+        {
+          "economy": "CZE",
+          "year": "2022",
+          "inputs": [
+            "31021.810",
+            "84850.684"
+          ],
+          "wdi": "36.55981143193871",
+          "external": "36.56047133338371202758954778",
+          "status": "different",
+          "delta": "0.00065990144500202758954778"
+        },
+        {
+          "economy": "CZE",
+          "year": "2023",
+          "inputs": [
+            "30410.464",
+            "77004.256"
+          ],
+          "wdi": "39.491454989351205",
+          "external": "39.49192626443920190593101763",
+          "status": "different",
+          "delta": "0.00047127508799690593101763"
+        },
+        {
+          "economy": "CZE",
+          "year": "2024",
+          "inputs": [
+            "29696.397",
+            "73900.393"
+          ],
+          "wdi": "40.184032476319345",
+          "external": "40.18435598847221286089777628",
+          "status": "different",
+          "delta": "0.00032351215286786089777628"
+        },
+        {
+          "economy": "DEU",
+          "year": "2020",
+          "inputs": [
+            "64382.000",
+            "575462.000"
+          ],
+          "wdi": "11.18788034657371",
+          "external": "11.18788034657370947169404757",
+          "status": "different",
+          "delta": "-5.2830595243E-16"
+        },
+        {
+          "economy": "DEU",
+          "year": "2021",
+          "inputs": [
+            "69130.000",
+            "592799.200"
+          ],
+          "wdi": "11.662078086832125",
+          "external": "11.66162167560280108340227180",
+          "status": "different",
+          "delta": "-0.00045641122932391659772820"
+        },
+        {
+          "economy": "DEU",
+          "year": "2022",
+          "inputs": [
+            "34709.000",
+            "578948.015"
+          ],
+          "wdi": "5.995184368889779",
+          "external": "5.995184213560176037567034408",
+          "status": "different",
+          "delta": "-1.55329602962432965592E-7"
+        },
+        {
+          "economy": "DEU",
+          "year": "2023",
+          "inputs": [
+            "7216.000",
+            "522871.000"
+          ],
+          "wdi": "1.380072713919877",
+          "external": "1.380072713919876986866741510",
+          "status": "different",
+          "delta": "-1.3133258490E-17"
+        },
+        {
+          "economy": "DEU",
+          "year": "2024",
+          "inputs": [
+            "0.000",
+            "504584.026"
+          ],
+          "wdi": null,
+          "external": "0",
+          "status": "wdi_blank",
+          "delta": null
+        },
+        {
+          "economy": "ESP",
+          "year": "2020",
+          "inputs": [
+            "58299.000",
+            "263373.000"
+          ],
+          "wdi": "22.135526420703716",
+          "external": "22.13552642070371678190247292",
+          "status": "different",
+          "delta": "7.8190247292E-16"
+        },
+        {
+          "economy": "ESP",
+          "year": "2021",
+          "inputs": [
+            "56564.000",
+            "274312.000"
+          ],
+          "wdi": "20.620315553092826",
+          "external": "20.62031555309282860392545714",
+          "status": "different",
+          "delta": "2.60392545714E-15"
+        },
+        {
+          "economy": "ESP",
+          "year": "2022",
+          "inputs": [
+            "58590.000",
+            "292454.000"
+          ],
+          "wdi": "20.03391986432054",
+          "external": "20.03391986432054271782912868",
+          "status": "different",
+          "delta": "2.71782912868E-15"
+        },
+        {
+          "economy": "ESP",
+          "year": "2023",
+          "inputs": [
+            "56873.000",
+            "285880.753"
+          ],
+          "wdi": "19.89401147334546",
+          "external": "19.89395907320840168627931381",
+          "status": "different",
+          "delta": "-0.00005240013705831372068619"
+        },
+        {
+          "economy": "ESP",
+          "year": "2024",
+          "inputs": [
+            "54532.380",
+            "287914.758"
+          ],
+          "wdi": "18.94037802955049",
+          "external": "18.94046014827763709146163324",
+          "status": "different",
+          "delta": "0.00008211872714709146163324"
+        },
+        {
+          "economy": "FIN",
+          "year": "2020",
+          "inputs": [
+            "23291.000",
+            "69267.072"
+          ],
+          "wdi": "33.62495849394372",
+          "external": "33.62492354231459357773921785",
+          "status": "different",
+          "delta": "-0.00003495162912642226078215"
+        },
+        {
+          "economy": "FIN",
+          "year": "2021",
+          "inputs": [
+            "23598.000",
+            "72120.231"
+          ],
+          "wdi": "32.71955852583123",
+          "external": "32.72036108702979611920544181",
+          "status": "different",
+          "delta": "0.00080256119856611920544181"
+        },
+        {
+          "economy": "FIN",
+          "year": "2022",
+          "inputs": [
+            "25336.000",
+            "72186.834"
+          ],
+          "wdi": "35.098218491120164",
+          "external": "35.09781298900018249865342481",
+          "status": "different",
+          "delta": "-0.00040550211998150134657519"
+        },
+        {
+          "economy": "FIN",
+          "year": "2023",
+          "inputs": [
+            "34308.000",
+            "81540.775"
+          ],
+          "wdi": "42.075055187637965",
+          "external": "42.07465528749266854527688754",
+          "status": "different",
+          "delta": "-0.00039990014529645472311246"
+        },
+        {
+          "economy": "FIN",
+          "year": "2024",
+          "inputs": [
+            "32599.000",
+            "83152.987"
+          ],
+          "wdi": "39.203636669753344",
+          "external": "39.20364279878484701938608652",
+          "status": "different",
+          "delta": "0.00000612903150301938608652"
+        },
+        {
+          "economy": "FRA",
+          "year": "2020",
+          "inputs": [
+            "353832.867",
+            "532903.275"
+          ],
+          "wdi": "66.41340010360905",
+          "external": "66.39720256926550132385656665",
+          "status": "different",
+          "delta": "-0.01619753434354867614343335"
+        },
+        {
+          "economy": "FRA",
+          "year": "2021",
+          "inputs": [
+            "379361.292",
+            "555659.134"
+          ],
+          "wdi": "68.28504828504829",
+          "external": "68.27230378975467359095009496",
+          "status": "different",
+          "delta": "-0.01274449529361640904990504"
+        },
+        {
+          "economy": "FRA",
+          "year": "2022",
+          "inputs": [
+            "294731.038",
+            "475042.542"
+          ],
+          "wdi": "62.033612914768",
+          "external": "62.04308286982853000984488669",
+          "status": "different",
+          "delta": "0.00946995506053000984488669"
+        },
+        {
+          "economy": "FRA",
+          "year": "2023",
+          "inputs": [
+            "338202.283",
+            "524806.202"
+          ],
+          "wdi": "64.4317012764336",
+          "external": "64.44327100387430253730118837",
+          "status": "different",
+          "delta": "0.01156972744070253730118837"
+        },
+        {
+          "economy": "FRA",
+          "year": "2024",
+          "inputs": [
+            "380451.093",
+            "570595.139"
+          ],
+          "wdi": "66.66251979982898",
+          "external": "66.67618894664295413845087103",
+          "status": "different",
+          "delta": "0.01366914681397413845087103"
+        },
+        {
+          "economy": "SWE",
+          "year": "2020",
+          "inputs": [
+            "49198.000",
+            "163833.000"
+          ],
+          "wdi": "30.029359164515085",
+          "external": "30.02935916451508548338857251",
+          "status": "different",
+          "delta": "4.8338857251E-16"
+        },
+        {
+          "economy": "SWE",
+          "year": "2021",
+          "inputs": [
+            "52965.000",
+            "171798.000"
+          ],
+          "wdi": "30.829811755666537",
+          "external": "30.82981175566653860929696504",
+          "status": "different",
+          "delta": "1.60929696504E-15"
+        },
+        {
+          "economy": "SWE",
+          "year": "2022",
+          "inputs": [
+            "51944.000",
+            "173159.000"
+          ],
+          "wdi": "29.99786323552342",
+          "external": "29.99786323552342067117504721",
+          "status": "different",
+          "delta": "6.7117504721E-16"
+        },
+        {
+          "economy": "SWE",
+          "year": "2023",
+          "inputs": [
+            "48470.000",
+            "166093.000"
+          ],
+          "wdi": "29.182445979059924",
+          "external": "29.18244597905992425930051236",
+          "status": "different",
+          "delta": "2.5930051236E-16"
+        },
+        {
+          "economy": "SWE",
+          "year": "2024",
+          "inputs": [
+            "50665.000",
+            "172401.116"
+          ],
+          "wdi": "29.39367744405832",
+          "external": "29.38786080711913721022548369",
+          "status": "different",
+          "delta": "-0.00581663693918278977451631"
+        }
+      ]
+    },
+    "WB-EG.ELC.NGAS.ZS": {
+      "topic": "能源",
+      "unit": "%",
+      "source": "eia",
+      "fields": [
+        "NGETPUS",
+        "ELETPUS"
+      ],
+      "formula": "分母為最後一欄，前面各欄加總 ÷ 分母 × 100",
+      "lineage": "口徑不同",
+      "scope": "美國天然氣淨發電占總淨發電，兩者均為百萬度。與 WDI 的 IEA 發電口徑未對齊，可能共用國家統計，僅並列。",
+      "wdi_source": "https://data.worldbank.org/indicator/EG.ELC.NGAS.ZS",
+      "wdi_credit": "IEA Energy Statistics Data Browser, International Energy Agency (IEA), uri: https://www.iea.org/data-and-statistics/data-tools/energy-statistics-data-browser, publisher: International Energy Agency (IEA), date accessed: 2025-03-25",
+      "wdi_sha256": "506a419839320147ceba952b47b336f8118a20068edf156fe9ca5194a6d491e0",
+      "rows": [
+        {
+          "economy": "USA",
+          "year": "2020",
+          "inputs": [
+            "1626789.64",
+            "4009766.846"
+          ],
+          "wdi": "39.439578426790526",
+          "external": "40.57067910626342686858556564",
+          "status": "incompatible",
+          "delta": null
+        },
+        {
+          "economy": "USA",
+          "year": "2021",
+          "inputs": [
+            "1579189.987",
+            "4109699.39"
+          ],
+          "wdi": "37.353394857127704",
+          "external": "38.42592455405844172948133805",
+          "status": "incompatible",
+          "delta": null
+        },
+        {
+          "economy": "USA",
+          "year": "2022",
+          "inputs": [
+            "1687064.739",
+            "4230667.564"
+          ],
+          "wdi": "38.71585151649431",
+          "external": "39.87703390726636634407042245",
+          "status": "incompatible",
+          "delta": null
+        },
+        {
+          "economy": "USA",
+          "year": "2023",
+          "inputs": [
+            "1806062.912",
+            "4183270.479"
+          ],
+          "wdi": "41.892928955816",
+          "external": "43.17346729231179603101155344",
+          "status": "incompatible",
+          "delta": null
+        },
+        {
+          "economy": "USA",
+          "year": "2024",
+          "inputs": [
+            "1869902.146",
+            "4308634.298"
+          ],
+          "wdi": "41.9685054790109",
+          "external": "43.39895235174586636500845122",
+          "status": "incompatible",
+          "delta": null
+        }
+      ]
+    },
+    "WB-EN.GHG.CO2.MT.CE.AR5": {
+      "topic": "環境",
+      "unit": "百萬公噸 CO₂e",
+      "source": "env_air_gge",
+      "fields": [
+        "A,THS_T,CO2,TOTX4_MEMO"
+      ],
+      "formula": "千公噸 CO₂ ÷ 1000",
+      "lineage": "另行估算",
+      "scope": "國家清冊與 WDI 的 EDGAR／IEA 估算均排除土地利用、土地利用變遷與林業。清冊另排除備忘項目，地域邊界可能有別，也可能共用能源統計。",
+      "wdi_source": "https://data.worldbank.org/indicator/EN.GHG.CO2.MT.CE.AR5",
+      "wdi_credit": "EDGAR (Emissions Database for Global Atmospheric Research) Community GHG Database, Joint Research Centre (JRC) - European Commission, uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: JRC European Commission, date published: 2024;\nInternational Energy Agency (IEA), uri: https://edgar.jrc.ec.europa.eu/dataset_ghg2024, publisher: International Energy Agency (IEA), date published: 2024",
+      "wdi_sha256": "226d624a7787e16d24c5e10afe91cf479e791361926918fdb5b17533e779847d",
+      "rows": [
+        {
+          "economy": "BEL",
+          "year": "2020",
+          "inputs": [
+            "91328.77"
+          ],
+          "wdi": "91.9274",
+          "external": "91.32877",
+          "status": "different",
+          "delta": "-0.59863"
+        },
+        {
+          "economy": "BEL",
+          "year": "2021",
+          "inputs": [
+            "94904.03"
+          ],
+          "wdi": "96.0214",
+          "external": "94.90403",
+          "status": "different",
+          "delta": "-1.11737"
+        },
+        {
+          "economy": "BEL",
+          "year": "2022",
+          "inputs": [
+            "88859.15"
+          ],
+          "wdi": "89.6767",
+          "external": "88.85915",
+          "status": "different",
+          "delta": "-0.81755"
+        },
+        {
+          "economy": "BEL",
+          "year": "2023",
+          "inputs": [
+            "84606.92"
+          ],
+          "wdi": "85.7301",
+          "external": "84.60692",
+          "status": "different",
+          "delta": "-1.12318"
+        },
+        {
+          "economy": "BEL",
+          "year": "2024",
+          "inputs": [
+            "85499.46"
+          ],
+          "wdi": "86.6463",
+          "external": "85.49946",
+          "status": "different",
+          "delta": "-1.14684"
+        },
+        {
+          "economy": "CZE",
+          "year": "2020",
+          "inputs": [
+            "92216.91"
+          ],
+          "wdi": "94.8596",
+          "external": "92.21691",
+          "status": "different",
+          "delta": "-2.64269"
+        },
+        {
+          "economy": "CZE",
+          "year": "2021",
+          "inputs": [
+            "97173.57"
+          ],
+          "wdi": "99.5152",
+          "external": "97.17357",
+          "status": "different",
+          "delta": "-2.34163"
+        },
+        {
+          "economy": "CZE",
+          "year": "2022",
+          "inputs": [
+            "95547.58"
+          ],
+          "wdi": "97.6888",
+          "external": "95.54758",
+          "status": "different",
+          "delta": "-2.14122"
+        },
+        {
+          "economy": "CZE",
+          "year": "2023",
+          "inputs": [
+            "83680.77"
+          ],
+          "wdi": "85.6093",
+          "external": "83.68077",
+          "status": "different",
+          "delta": "-1.92853"
+        },
+        {
+          "economy": "CZE",
+          "year": "2024",
+          "inputs": [
+            "77608.26"
+          ],
+          "wdi": "77.7492",
+          "external": "77.60826",
+          "status": "different",
+          "delta": "-0.14094"
+        },
+        {
+          "economy": "DEU",
+          "year": "2020",
+          "inputs": [
+            "646682.84"
+          ],
+          "wdi": "642.0878",
+          "external": "646.68284",
+          "status": "different",
+          "delta": "4.59504"
+        },
+        {
+          "economy": "DEU",
+          "year": "2021",
+          "inputs": [
+            "679946.26"
+          ],
+          "wdi": "670.667",
+          "external": "679.94626",
+          "status": "different",
+          "delta": "9.27926"
+        },
+        {
+          "economy": "DEU",
+          "year": "2022",
+          "inputs": [
+            "670016.66"
+          ],
+          "wdi": "658.0886",
+          "external": "670.01666",
+          "status": "different",
+          "delta": "11.92806"
+        },
+        {
+          "economy": "DEU",
+          "year": "2023",
+          "inputs": [
+            "591373.02"
+          ],
+          "wdi": "589.6596",
+          "external": "591.37302",
+          "status": "different",
+          "delta": "1.71342"
+        },
+        {
+          "economy": "DEU",
+          "year": "2024",
+          "inputs": [
+            "573924.94"
+          ],
+          "wdi": "579.9356",
+          "external": "573.92494",
+          "status": "different",
+          "delta": "-6.01066"
+        },
+        {
+          "economy": "ESP",
+          "year": "2020",
+          "inputs": [
+            "209435.23"
+          ],
+          "wdi": "214.4546",
+          "external": "209.43523",
+          "status": "different",
+          "delta": "-5.01937"
+        },
+        {
+          "economy": "ESP",
+          "year": "2021",
+          "inputs": [
+            "226324.22"
+          ],
+          "wdi": "233.1927",
+          "external": "226.32422",
+          "status": "different",
+          "delta": "-6.86848"
+        },
+        {
+          "economy": "ESP",
+          "year": "2022",
+          "inputs": [
+            "230964.19"
+          ],
+          "wdi": "238.6544",
+          "external": "230.96419",
+          "status": "different",
+          "delta": "-7.69021"
+        },
+        {
+          "economy": "ESP",
+          "year": "2023",
+          "inputs": [
+            "211737.05"
+          ],
+          "wdi": "220.9934",
+          "external": "211.73705",
+          "status": "different",
+          "delta": "-9.25635"
+        },
+        {
+          "economy": "ESP",
+          "year": "2024",
+          "inputs": [
+            "208652.18"
+          ],
+          "wdi": "220.0839",
+          "external": "208.65218",
+          "status": "different",
+          "delta": "-11.43172"
+        },
+        {
+          "economy": "FIN",
+          "year": "2020",
+          "inputs": [
+            "37783.69"
+          ],
+          "wdi": "39.474",
+          "external": "37.78369",
+          "status": "different",
+          "delta": "-1.69031"
+        },
+        {
+          "economy": "FIN",
+          "year": "2021",
+          "inputs": [
+            "37879.1"
+          ],
+          "wdi": "39.3124",
+          "external": "37.8791",
+          "status": "different",
+          "delta": "-1.4333"
+        },
+        {
+          "economy": "FIN",
+          "year": "2022",
+          "inputs": [
+            "36379.93"
+          ],
+          "wdi": "37.1238",
+          "external": "36.37993",
+          "status": "different",
+          "delta": "-0.74387"
+        },
+        {
+          "economy": "FIN",
+          "year": "2023",
+          "inputs": [
+            "31917.11"
+          ],
+          "wdi": "32.8867",
+          "external": "31.91711",
+          "status": "different",
+          "delta": "-0.96959"
+        },
+        {
+          "economy": "FIN",
+          "year": "2024",
+          "inputs": [
+            "29944.94"
+          ],
+          "wdi": "31.1074",
+          "external": "29.94494",
+          "status": "different",
+          "delta": "-1.16246"
+        },
+        {
+          "economy": "FRA",
+          "year": "2020",
+          "inputs": [
+            "290814.25"
+          ],
+          "wdi": "287.0868",
+          "external": "290.81425",
+          "status": "different",
+          "delta": "3.72745"
+        },
+        {
+          "economy": "FRA",
+          "year": "2021",
+          "inputs": [
+            "317083.43"
+          ],
+          "wdi": "316.7044",
+          "external": "317.08343",
+          "status": "different",
+          "delta": "0.37903"
+        },
+        {
+          "economy": "FRA",
+          "year": "2022",
+          "inputs": [
+            "304364.71"
+          ],
+          "wdi": "307.6802",
+          "external": "304.36471",
+          "status": "different",
+          "delta": "-3.31549"
+        },
+        {
+          "economy": "FRA",
+          "year": "2023",
+          "inputs": [
+            "279015.17"
+          ],
+          "wdi": "284.1541",
+          "external": "279.01517",
+          "status": "different",
+          "delta": "-5.13893"
+        },
+        {
+          "economy": "FRA",
+          "year": "2024",
+          "inputs": [
+            "269857.86"
+          ],
+          "wdi": "274.4505",
+          "external": "269.85786",
+          "status": "different",
+          "delta": "-4.59264"
+        },
+        {
+          "economy": "SWE",
+          "year": "2020",
+          "inputs": [
+            "36595.49"
+          ],
+          "wdi": "38.0388",
+          "external": "36.59549",
+          "status": "different",
+          "delta": "-1.44331"
+        },
+        {
+          "economy": "SWE",
+          "year": "2021",
+          "inputs": [
+            "38546.79"
+          ],
+          "wdi": "40.4785",
+          "external": "38.54679",
+          "status": "different",
+          "delta": "-1.93171"
+        },
+        {
+          "economy": "SWE",
+          "year": "2022",
+          "inputs": [
+            "36073.15"
+          ],
+          "wdi": "37.7526",
+          "external": "36.07315",
+          "status": "different",
+          "delta": "-1.67945"
+        },
+        {
+          "economy": "SWE",
+          "year": "2023",
+          "inputs": [
+            "35418.55"
+          ],
+          "wdi": "36.6683",
+          "external": "35.41855",
+          "status": "different",
+          "delta": "-1.24975"
+        },
+        {
+          "economy": "SWE",
+          "year": "2024",
+          "inputs": [
+            "38832.14"
+          ],
+          "wdi": "37.7742",
+          "external": "38.83214",
+          "status": "different",
+          "delta": "1.05794"
+        }
+      ]
+    },
+    "WB-EN.ATM.PM25.MC.M3": {
+      "topic": "環境",
+      "unit": "μg/m³",
+      "source": "who",
+      "fields": [
+        "RESIDENCEAREATYPE_TOTL"
+      ],
+      "formula": "原值",
+      "lineage": "另行估算",
+      "scope": "WHO 全國城鄉合計年均 PM2.5 推估對照 WDI 的 GBD 2023 人口加權暴露值。模型與權重可能不同，也可能共用測站或衛星資料。",
+      "wdi_source": "https://data.worldbank.org/indicator/EN.ATM.PM25.MC.M3",
+      "wdi_credit": "Global Burden of Disease Study 2023 (GBD 2023) Air Pollution Exposure Estimates and Risk Curves 1990-2023, GBD Collaborator Network, uri: https://ghdx.healthdata.org/record/ihme-data/gbd-2023-air-pollution-exposure-estimates-1990-2023, note: Need to create account to retrieve data., publisher: Institute for Health Metrics and Evaluation (IHME), date accessed: 2026-04-03, date published: 2026-01-23",
+      "wdi_sha256": "038898f26da45343366b56a1ce5f1f204f38129e5ffe7957c2f52a8850f54ab8",
+      "rows": [
+        {
+          "economy": "BEL",
+          "year": "2020",
+          "inputs": [
+            "10.022804394"
+          ],
+          "wdi": "9.1455522668212",
+          "external": "10.022804394",
+          "status": "different",
+          "delta": "0.8772521271788"
+        },
+        {
+          "economy": "BEL",
+          "year": "2021",
+          "inputs": [
+            "10.315942871"
+          ],
+          "wdi": "10.7283609930744",
+          "external": "10.315942871",
+          "status": "different",
+          "delta": "-0.4124181220744"
+        },
+        {
+          "economy": "BEL",
+          "year": "2022",
+          "inputs": [
+            "10.433723814"
+          ],
+          "wdi": "10.074123834212",
+          "external": "10.433723814",
+          "status": "different",
+          "delta": "0.359599979788"
+        },
+        {
+          "economy": "BEL",
+          "year": "2023",
+          "inputs": [
+            "9.561515731"
+          ],
+          "wdi": "8.44918716609445",
+          "external": "9.561515731",
+          "status": "different",
+          "delta": "1.11232856490555"
+        },
+        {
+          "economy": "CZE",
+          "year": "2020",
+          "inputs": [
+            "12.482256984"
+          ],
+          "wdi": "12.7679260152194",
+          "external": "12.482256984",
+          "status": "different",
+          "delta": "-0.2856690312194"
+        },
+        {
+          "economy": "CZE",
+          "year": "2021",
+          "inputs": [
+            "13.718399637"
+          ],
+          "wdi": "13.9271630754611",
+          "external": "13.718399637",
+          "status": "different",
+          "delta": "-0.2087634384611"
+        },
+        {
+          "economy": "CZE",
+          "year": "2022",
+          "inputs": [
+            "12.747496892"
+          ],
+          "wdi": "12.8501106624388",
+          "external": "12.747496892",
+          "status": "different",
+          "delta": "-0.1026137704388"
+        },
+        {
+          "economy": "CZE",
+          "year": "2023",
+          "inputs": [
+            "10.968087755"
+          ],
+          "wdi": "12.7487592084261",
+          "external": "10.968087755",
+          "status": "different",
+          "delta": "-1.7806714534261"
+        },
+        {
+          "economy": "DEU",
+          "year": "2020",
+          "inputs": [
+            "9.150926114"
+          ],
+          "wdi": "9.06086572629572",
+          "external": "9.150926114",
+          "status": "different",
+          "delta": "0.09006038770428"
+        },
+        {
+          "economy": "DEU",
+          "year": "2021",
+          "inputs": [
+            "9.532036987"
+          ],
+          "wdi": "9.90412103549472",
+          "external": "9.532036987",
+          "status": "different",
+          "delta": "-0.37208404849472"
+        },
+        {
+          "economy": "DEU",
+          "year": "2022",
+          "inputs": [
+            "9.675379817"
+          ],
+          "wdi": "9.64877683820048",
+          "external": "9.675379817",
+          "status": "different",
+          "delta": "0.02660297879952"
+        },
+        {
+          "economy": "DEU",
+          "year": "2023",
+          "inputs": [
+            "8.691609110"
+          ],
+          "wdi": "8.81223056430691",
+          "external": "8.691609110",
+          "status": "different",
+          "delta": "-0.12062145430691"
+        },
+        {
+          "economy": "ESP",
+          "year": "2020",
+          "inputs": [
+            "9.142177257"
+          ],
+          "wdi": "10.0910228471584",
+          "external": "9.142177257",
+          "status": "different",
+          "delta": "-0.9488455901584"
+        },
+        {
+          "economy": "ESP",
+          "year": "2021",
+          "inputs": [
+            "9.452724372"
+          ],
+          "wdi": "10.2366414392856",
+          "external": "9.452724372",
+          "status": "different",
+          "delta": "-0.7839170672856"
+        },
+        {
+          "economy": "ESP",
+          "year": "2022",
+          "inputs": [
+            "10.333663902"
+          ],
+          "wdi": "11.9338447646942",
+          "external": "10.333663902",
+          "status": "different",
+          "delta": "-1.6001808626942"
+        },
+        {
+          "economy": "ESP",
+          "year": "2023",
+          "inputs": [
+            "8.029160326"
+          ],
+          "wdi": "10.0808338779581",
+          "external": "8.029160326",
+          "status": "different",
+          "delta": "-2.0516735519581"
+        },
+        {
+          "economy": "FIN",
+          "year": "2020",
+          "inputs": [
+            "4.574650882"
+          ],
+          "wdi": "4.95233131104412",
+          "external": "4.574650882",
+          "status": "different",
+          "delta": "-0.37768042904412"
+        },
+        {
+          "economy": "FIN",
+          "year": "2021",
+          "inputs": [
+            "4.557653572"
+          ],
+          "wdi": "5.26109490666293",
+          "external": "4.557653572",
+          "status": "different",
+          "delta": "-0.70344133466293"
+        },
+        {
+          "economy": "FIN",
+          "year": "2022",
+          "inputs": [
+            "4.443392257"
+          ],
+          "wdi": "5.11856750896099",
+          "external": "4.443392257",
+          "status": "different",
+          "delta": "-0.67517525196099"
+        },
+        {
+          "economy": "FIN",
+          "year": "2023",
+          "inputs": [
+            "4.117632187"
+          ],
+          "wdi": "4.56663882609005",
+          "external": "4.117632187",
+          "status": "different",
+          "delta": "-0.44900663909005"
+        },
+        {
+          "economy": "FRA",
+          "year": "2020",
+          "inputs": [
+            "9.266670610"
+          ],
+          "wdi": "8.77800001489545",
+          "external": "9.266670610",
+          "status": "different",
+          "delta": "0.48867059510455"
+        },
+        {
+          "economy": "FRA",
+          "year": "2021",
+          "inputs": [
+            "9.621798625"
+          ],
+          "wdi": "9.93627290816782",
+          "external": "9.621798625",
+          "status": "different",
+          "delta": "-0.31447428316782"
+        },
+        {
+          "economy": "FRA",
+          "year": "2022",
+          "inputs": [
+            "10.071832476"
+          ],
+          "wdi": "10.3836622746905",
+          "external": "10.071832476",
+          "status": "different",
+          "delta": "-0.3118297986905"
+        },
+        {
+          "economy": "FRA",
+          "year": "2023",
+          "inputs": [
+            "8.806273556"
+          ],
+          "wdi": "8.22738625697416",
+          "external": "8.806273556",
+          "status": "different",
+          "delta": "0.57888729902584"
+        },
+        {
+          "economy": "SWE",
+          "year": "2020",
+          "inputs": [
+            "5.274039882"
+          ],
+          "wdi": "5.36986329823469",
+          "external": "5.274039882",
+          "status": "different",
+          "delta": "-0.09582341623469"
+        },
+        {
+          "economy": "SWE",
+          "year": "2021",
+          "inputs": [
+            "5.208026379"
+          ],
+          "wdi": "5.82496147194208",
+          "external": "5.208026379",
+          "status": "different",
+          "delta": "-0.61693509294208"
+        },
+        {
+          "economy": "SWE",
+          "year": "2022",
+          "inputs": [
+            "5.184527469"
+          ],
+          "wdi": "5.68785506406734",
+          "external": "5.184527469",
+          "status": "different",
+          "delta": "-0.50332759506734"
+        },
+        {
+          "economy": "SWE",
+          "year": "2023",
+          "inputs": [
+            "4.619649031"
+          ],
+          "wdi": "5.25938129137927",
+          "external": "4.619649031",
+          "status": "different",
+          "delta": "-0.63973226037927"
+        },
+        {
+          "economy": "USA",
+          "year": "2020",
+          "inputs": [
+            "7.822942079"
+          ],
+          "wdi": "7.73512626395484",
+          "external": "7.822942079",
+          "status": "different",
+          "delta": "0.08781581504516"
+        },
+        {
+          "economy": "USA",
+          "year": "2021",
+          "inputs": [
+            "8.253013829"
+          ],
+          "wdi": "8.231389869812",
+          "external": "8.253013829",
+          "status": "different",
+          "delta": "0.021623959188"
+        },
+        {
+          "economy": "USA",
+          "year": "2022",
+          "inputs": [
+            "7.957013888"
+          ],
+          "wdi": "7.4282378905124",
+          "external": "7.957013888",
+          "status": "different",
+          "delta": "0.5287759974876"
+        },
+        {
+          "economy": "USA",
+          "year": "2023",
+          "inputs": [
+            "9.830661239"
+          ],
+          "wdi": "6.96804491055748",
+          "external": "9.830661239",
+          "status": "different",
+          "delta": "2.86261632844252"
+        },
+        {
+          "economy": "BRA",
+          "year": "2020",
+          "inputs": [
+            "22.803705009"
+          ],
+          "wdi": "13.6658296866126",
+          "external": "22.803705009",
+          "status": "different",
+          "delta": "9.1378753223874"
+        },
+        {
+          "economy": "BRA",
+          "year": "2021",
+          "inputs": [
+            "23.516039772"
+          ],
+          "wdi": "13.6869644159129",
+          "external": "23.516039772",
+          "status": "different",
+          "delta": "9.8290753560871"
+        },
+        {
+          "economy": "BRA",
+          "year": "2022",
+          "inputs": [
+            "20.945377979"
+          ],
+          "wdi": "14.946073685839",
+          "external": "20.945377979",
+          "status": "different",
+          "delta": "5.999304293161"
+        },
+        {
+          "economy": "BRA",
+          "year": "2023",
+          "inputs": [
+            "20.442073854"
+          ],
+          "wdi": "13.3827173243912",
+          "external": "20.442073854",
+          "status": "different",
+          "delta": "7.0593565296088"
+        },
+        {
+          "economy": "ZAF",
+          "year": "2020",
+          "inputs": [
+            "17.069641222"
+          ],
+          "wdi": "28.3262173044747",
+          "external": "17.069641222",
+          "status": "different",
+          "delta": "-11.2565760824747"
+        },
+        {
+          "economy": "ZAF",
+          "year": "2021",
+          "inputs": [
+            "17.449741843"
+          ],
+          "wdi": "27.7225927797214",
+          "external": "17.449741843",
+          "status": "different",
+          "delta": "-10.2728509367214"
+        },
+        {
+          "economy": "ZAF",
+          "year": "2022",
+          "inputs": [
+            "17.596354460"
+          ],
+          "wdi": "28.5062817047988",
+          "external": "17.596354460",
+          "status": "different",
+          "delta": "-10.9099272447988"
+        },
+        {
+          "economy": "ZAF",
+          "year": "2023",
+          "inputs": [
+            "18.252271524"
+          ],
+          "wdi": "27.7247110277789",
+          "external": "18.252271524",
+          "status": "different",
+          "delta": "-9.4724395037789"
+        },
+        {
+          "economy": "CHN",
+          "year": "2020",
+          "inputs": [
+            "32.824653610"
+          ],
+          "wdi": "33.6907047751319",
+          "external": "32.824653610",
+          "status": "different",
+          "delta": "-0.8660511651319"
+        },
+        {
+          "economy": "CHN",
+          "year": "2021",
+          "inputs": [
+            "31.262462558"
+          ],
+          "wdi": "31.918522723712",
+          "external": "31.262462558",
+          "status": "different",
+          "delta": "-0.656060165712"
+        },
+        {
+          "economy": "CHN",
+          "year": "2022",
+          "inputs": [
+            "29.292478118"
+          ],
+          "wdi": "31.8957749766111",
+          "external": "29.292478118",
+          "status": "different",
+          "delta": "-2.6032968586111"
+        },
+        {
+          "economy": "CHN",
+          "year": "2023",
+          "inputs": [
+            "31.568165157"
+          ],
+          "wdi": "31.991575365069",
+          "external": "31.568165157",
+          "status": "different",
+          "delta": "-0.423410208069"
+        },
+        {
+          "economy": "IND",
+          "year": "2020",
+          "inputs": [
+            "41.997414223"
+          ],
+          "wdi": "52.1933674059995",
+          "external": "41.997414223",
+          "status": "different",
+          "delta": "-10.1959531829995"
+        },
+        {
+          "economy": "IND",
+          "year": "2021",
+          "inputs": [
+            "44.769890350"
+          ],
+          "wdi": "55.6234726382873",
+          "external": "44.769890350",
+          "status": "different",
+          "delta": "-10.8535822882873"
+        },
+        {
+          "economy": "IND",
+          "year": "2022",
+          "inputs": [
+            "43.037005369"
+          ],
+          "wdi": "50.6577446303517",
+          "external": "43.037005369",
+          "status": "different",
+          "delta": "-7.6207392613517"
+        },
+        {
+          "economy": "IND",
+          "year": "2023",
+          "inputs": [
+            "42.496679624"
+          ],
+          "wdi": "54.0522242217331",
+          "external": "42.496679624",
+          "status": "different",
+          "delta": "-11.5555445977331"
+        },
+        {
+          "economy": "JPN",
+          "year": "2020",
+          "inputs": [
+            "9.166427437"
+          ],
+          "wdi": "11.2359883823418",
+          "external": "9.166427437",
+          "status": "different",
+          "delta": "-2.0695609453418"
+        },
+        {
+          "economy": "JPN",
+          "year": "2021",
+          "inputs": [
+            "8.731194228"
+          ],
+          "wdi": "11.541008097897",
+          "external": "8.731194228",
+          "status": "different",
+          "delta": "-2.809813869897"
+        },
+        {
+          "economy": "JPN",
+          "year": "2022",
+          "inputs": [
+            "8.699769975"
+          ],
+          "wdi": "12.4368126972419",
+          "external": "8.699769975",
+          "status": "different",
+          "delta": "-3.7370427222419"
+        },
+        {
+          "economy": "JPN",
+          "year": "2023",
+          "inputs": [
+            "8.497131458"
+          ],
+          "wdi": "11.4519383176575",
+          "external": "8.497131458",
+          "status": "different",
+          "delta": "-2.9548068596575"
+        },
+        {
+          "economy": "KOR",
+          "year": "2020",
+          "inputs": [
+            "19.505431871"
+          ],
+          "wdi": "20.9983697877048",
+          "external": "19.505431871",
+          "status": "different",
+          "delta": "-1.4929379167048"
+        },
+        {
+          "economy": "KOR",
+          "year": "2021",
+          "inputs": [
+            "18.923182660"
+          ],
+          "wdi": "21.5452573537044",
+          "external": "18.923182660",
+          "status": "different",
+          "delta": "-2.6220746937044"
+        },
+        {
+          "economy": "KOR",
+          "year": "2022",
+          "inputs": [
+            "18.319610209"
+          ],
+          "wdi": "23.4407513786108",
+          "external": "18.319610209",
+          "status": "different",
+          "delta": "-5.1211411696108"
+        },
+        {
+          "economy": "KOR",
+          "year": "2023",
+          "inputs": [
+            "19.181740436"
+          ],
+          "wdi": "21.8940234142942",
+          "external": "19.181740436",
+          "status": "different",
+          "delta": "-2.7122829782942"
+        }
+      ]
+    }
+  },
+  "independent_confirmed": 0,
+  "limit": "抽樣對照，未證實兩個獨立觀測來源，不調整查證等級。delta 為外部值減 WDI，百分比相減用百分點。"
+}

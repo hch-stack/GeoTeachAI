@@ -15,7 +15,7 @@ residents of the compiling economy, irrespective of physical movement of goods a
 Country official statistics, National Statistical Offices (NSOs);
 National Accounts data files, Central Banks;
 Staff estimates, World Bank (WB)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NE.IMP.GNFS.KN.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 塞爾維亞	SRB	缺值	301203343405.099	491866360728.229	1523194472401.65	1837098571362.16	2438865882164.1	3178905294260.1	3491921165711.53	3353088500873.83	3945739200000	4579301600000	4514995160346.84	4876049531875.681	5255096494469.391

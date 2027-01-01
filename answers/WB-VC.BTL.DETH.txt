@@ -8,7 +8,7 @@ World Bank WDI · CC BY 4.0
 Battle-related deaths are deaths in battle-related conflicts between warring parties in the conflict dyad (two conflict units that are parties to a conflict). Battle-related deaths refer to those deaths caused by the warring parties that can be directly related to combat. This includes battlefield fighting, guerrilla activities (e.g. hit and-run attacks/ambushes) and all kinds of bombardments of military bases, cities and villages etc. The target for the attacks is either the military forces or representatives for the parties, though there is often substantial collateral damage in the form of civilians being killed in the crossfire, indiscriminate bombings, etc. All fatalities, military as well as civilian, incurred in such situations are counted as battle-related deaths.
 UCDP Battle-related Deaths Dataset , Uppsala Conflict Data Program (UCDP), uri: https://ucdp.uu.se/downloads/, publisher: Uppsala University
 While the best estimate for battle-related deaths is considered a conservative minimum, the high estimate may still undercount actual fatalities due to unreported events, and users are cautioned that the apparent precision of the numbers does not eliminate underlying uncertainty.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-VC.BTL.DETH.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2015	2018	2019	2020	2021	2022	2023	2024
 阿富汗	AFG	1478	5499	5235	17303	25676	29940	20475	35787	917	237	260

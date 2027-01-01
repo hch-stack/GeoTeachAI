@@ -15,7 +15,7 @@ The OECD PPP Programme, Organisation for Economic Co-operation and Development (
 Staff estimates, World Bank (WB);
 National Accounts data files, Organisation for Economic Co-operation and Development (OECD);
 World Economic Outlook database, International Monetary Fund (IMF)
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NY.GDP.MKTP.PP.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 南非	ZAF	464877375065.51996	485036925875.43195	556596164467.6376	671722849232.029	782460458664.8276	870475098191.6848	900205917868.708	900757857575.9583	839659343074.6182	877721868939.8231	896986662743.8727	902404792733.7809	906544204426.6781	915120973963.3229

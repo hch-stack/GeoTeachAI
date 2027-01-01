@@ -1,4 +1,4 @@
-第 2/2 頁，本頁 72 筆。本頁代碼 MNE 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD.txt
+第 2/2 頁，本頁 73 筆。本頁代碼 MMR 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD.txt
 服務業每位就業者附加價值（2015 年不變美元） ｜ 經濟與債務｜Services, value added per worker (constant 2015 US$) · WB-NV.SRV.EMPL.KD
 1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 180 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
@@ -10,9 +10,10 @@ Services industries correspond to ISIC (Rev. 4) divisions 45-99 and includes who
 World Development Indicators database, World Bank (WB);
 ILOSTAT database, International Labour Organization (ILO)
 For comparability of individual sectors labor productivity is estimated according to national accounts conventions. However, there are still significant limitations on the availability of reliable data. Information on consistent series of output is not easily available, especially in low- and middle-income countries, because the definition, coverage, and methodology are not always consistent across countries. For more details, see Agriculture, forestry, and fishing, value added (constant 2015 US$) [NV.AGR.TOTL.KD], Industry (including construction), value added (constant 2015 US$) [NV.IND.TOTL.KD], and Services, value added (constant 2015 US$) [NV.SRV.TOTL.KD].
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-NV.SRV.EMPL.KD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+緬甸	MMR	缺值	缺值	缺值	2096.157723212685	3037.4763772152105	3400.5026192678315	3775.218141041311	3344.4715709506195	3169.6931908646584	3193.2441566476755	3132.1391795306354	3053.636145561668	2937.6338385549348
 蒙特內哥羅	MNE	缺值	18025.235064129465	15424.173815811597	15092.933188462443	15410.794023993441	16277.812911021025	16700.68899917645	15618.130320402875	18370.237850524692	17107.2942696305	16827.338219826823	17278.384551350646	17831.364016880983
 蒙古	MNG	缺值	缺值	缺值	7313.142237347249	9677.00485908983	10583.498513747241	10491.707569599424	9143.422244598445	10299.14154065647	10427.950510547187	11335.459120440317	12245.302543208449	12357.016224889006
 莫三比克	MOZ	1802.3211509953592	1912.257929457967	2138.3253703479745	2760.4713482048346	3409.3746291150806	3192.2088866098175	3156.9117071061287	3180.737549357167	3183.7304287938955	3189.012034871492	3114.5372465880732	3070.8498030821233	2901.1313504351524

@@ -1,4 +1,4 @@
-第 1/2 頁，本頁 137 筆。本頁代碼 AFG 至 UZB。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD.txt
+第 1/2 頁，本頁 136 筆。本頁代碼 AFG 至 URY。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD--2.txt
 來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜挪威（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Norway (current US$) · WB-DC.DAC.NORL.CD
 1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 146 筆
@@ -15,7 +15,7 @@ International Development Statistics database, Organisation for Economic Co-oper
 Data exclude DAC members’ multilateral aid (contributions to the regular budgets of the multilateral institutions). However, projects executed by multilateral institutions or nongovernmental organizations on behalf of DAC members are classified as bilateral aid (since the donor country effectively controls the use of the funds) and are included in the data.
 
 Aid to unspecified economies is included in regional totals and, when possible, income group totals. Aid not allocated by country or region - including administrative costs, research on development, and aid to nongovernmental organizations - is included in the world total. Thus regional and income group totals do not sum to the world total.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-DC.DAC.NORL.CD.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
 阿富汗	AFG	3349999.90463257	9199999.80926514	12569999.6948242	59950000.762939505	120180000.30517599	84703277.5878906	97711891.1743164	79490295.41015631	79241630.5541992	80168411.2548828	77761421.2036133	80271675.1098633
@@ -154,4 +154,3 @@ Aid to unspecified economies is included in regional totals and, when possible, 
 烏干達	UGA	7349999.90463257	20479999.5422363	21000000	45529998.779296905	71449996.9482422	44598606.109619096	35345039.3676758	35542133.3312988	33190704.345703095	32815917.96875	39764278.4118652	41405570.9838867
 烏克蘭	UKR	缺值	缺值	缺值	219999.998807907	3769999.98092651	40045215.606689505	22550964.3554688	25853839.8742676	24054557.800293002	18503330.2307129	551166137.695313	752518127.441406
 烏拉圭	URY	50000.0007450581	170000.00178813902	29999.999329447703	缺值	90000.0035762787	缺值	缺值	缺值	缺值	缺值	缺值	缺值
-烏茲別克	UZB	缺值	缺值	119999.997317791	529999.971389771	250000	135655.000805855	1843.9999548718301	17952.0007222891	缺值	缺值	16676.999628543897	缺值

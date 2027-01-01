@@ -39,7 +39,7 @@ class WorldEvidence(unittest.TestCase):
             self.assertEqual(k in groups,not c['settings']['plots'])
             if k not in groups:continue
             a=c['chart_review']
-            self.assertIsNone(a['default_url'])
+            self.assertEqual(a['default_url'] is None,groups[k] in ('資料表','暫緩製圖'))
             self.assertEqual(a['chart'],groups[k])
             self.assertIn(a['limit'],Reader('quick/'+k+'.html').visible)
             years,data=wb.local(k)

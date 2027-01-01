@@ -16,7 +16,7 @@ Most countries use an urban classification related to the size or characteristic
 Estimates of the world's urban population would change significantly if China, India, and a few other populous nations were to change their definition of urban centers.
 
 Because the estimates of city and metropolitan area are based on national definitions of what constitutes a city or metropolitan area, cross-country comparisons should be made with caution.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-SP.URB.TOTL.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 辛巴威	ZWE	2999828	3449315	3852926	4075625	4371391	4832491	5323482	5525756	5746465	5982278	6219612	6420625	6636012	6864246

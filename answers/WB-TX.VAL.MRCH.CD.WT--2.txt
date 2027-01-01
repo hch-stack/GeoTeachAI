@@ -29,7 +29,7 @@ Countries may report trade according to the general or special system of trade. 
 
 
 Data on exports of goods are derived from the same sources as data on imports. In principle, world exports and imports should be identical. Similarly, exports from an economy should equal the sum of imports by the rest of the world from that economy. But differences in timing and definitions result in discrepancies in reported values at all levels.
-此表無預設製圖連結。先確認資料適用性，切勿虛構本站網址。
+瀏覽器 Python 製圖與限制 https://hch-stack.github.io/GeoTeachAI/quick/WB-TX.VAL.MRCH.CD.WT.html
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
 俄羅斯	RUS	缺值	82419000000	105033000000	243798000000	400630000000	341419000000	443914000000	419721000000	333530000000	494161000000	592075000000	424749000000	433634000000	422074000000
