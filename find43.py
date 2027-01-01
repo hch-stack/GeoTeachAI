@@ -54,17 +54,17 @@ def publish(cards, counties, outlines, stock):
         section('臺灣鄉鎮市區｜高齡、扶養比、人口、出生與死亡登記、遷移',
                 [link(ROOT+'local-'+y+'.html', y) for y in years]),
         '<p>先選年份，再選指標看各縣市最高、最低的鄉鎮，或選縣市看全部數值。請直接使用「只畫」連結，保留完整網址。出生登記數不能當出生率。</p>',
-        section('世界人口與經濟', [link(ROOT+'world.html','各國分布圖｜人口密度、人均 GDP 等'),
+        section('世界人口與經濟', [link(SITE+'quick/world.html','選指標與年份｜世界銀行全部主題'),link(ROOT+'world.html','各國分布圖｜人口密度、人均 GDP 等'),
             link(ROOT+'countries.html','單一國家歷年趨勢｜高齡、都市化等'),
             link(SITE+'comparedata/population.html','各國人口比較'),link(SITE+'digest/WB-SP.POP.TOTL.html','各國逐年總人口與來源')]),
         section('空白地圖與地形', [link(ROOT+'blank.html','各國、臺灣鄉鎮無字底圖'),
             link(options['vietnam']['url'],'越南省界與新版行政區'),
             link(ROOT+'physical.html','等高線、板塊與震央、地形剖面、北回歸線'),
-            link(SITE+'gis/index.html','標準座標與圖層')]),
-        section('氣候與河川', [link(ROOT+'climate.html','城市月均溫與降水圖'),
+            link(SITE+'nature46/','地形剖面、氣候與板塊讀圖練習'),link(SITE+'gis/index.html','標準座標與圖層')]),
+        section('氣候與河川', [link(SITE+'quick/cities.html','依城市查逐月原值與製圖'),link(ROOT+'climate.html','城市月均溫與降水圖'),
             link(SITE+'atlas45/','雙城氣候比較｜彩色、黑白與練習圖'),
             link(ROOT+'regional.html','非洲氣候、澳洲與臺灣降雨、尼羅河')]),
-        section('臺灣農業', [link(ROOT+'farm.html','香蕉、鳳梨、落花生、茶葉原表與圖'),
+        section('臺灣農業', [link(SITE+'quick/farm.html','10 種作物｜各縣市與鄉鎮最高值、原表及製圖'),link(ROOT+'farm.html','香蕉、鳳梨、落花生、茶葉原表與圖'),
             link(ROOT+'crops.html','稻米等作物縣市分布圖')]),
         section('其他主題', [link(SITE+'lessons/','課綱、資料及教學活動'),link(SITE+'stock41/index.html','現成圖表'),link(SITE+'official/start.html','官方原表查證'),
              link(SITE+'maps/','統計地圖'),link(SITE+'digest/','全部主題與資料列'),link(SITE+'outlines/start.txt','空白圖圖資')])
@@ -76,7 +76,7 @@ def publish(cards, counties, outlines, stock):
             *topics('birth-rate','age')])
     page('regional','區域氣候與河川','點選圖名查圖源、範圍與資料處理方式。',topics('africa','australia','australia2024','taiwan','nile'))
     page('physical','地形、板塊與定位','請核對剖面方向、圖幅與取樣條件。',[
-        *topics('plates','andes','tropic','contour'),link(SITE+'digest/NAT116.html','安地斯剖面數值及圖源'),
+        link(SITE+'nature46/','自然地理剖面與樣線圖'),*topics('plates','andes','tropic','contour'),link(SITE+'digest/NAT116.html','安地斯剖面數值及圖源'),
         section('玉山等高線｜'+outlines['yushan']['credit'],[link(outlines['yushan']['page'],'調整製圖'),link(outlines['yushan']['geojson'],'等高線圖資')])])
     page('farm','農糧署縣市原表與圖','點選圖名看數值、原表網址和單位。原表未列縣市不補零。',topics('banana','pineapple','tea','peanut'))
     world = []

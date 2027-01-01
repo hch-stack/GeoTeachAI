@@ -1,0 +1,344 @@
+[
+  {
+    "id": "central",
+    "title": "臺灣中部與兩側海底地形剖面",
+    "period": "ETOPO 2022",
+    "source": "NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域",
+    "urls": [
+      "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6690:1:6930][17880:1:18150]"
+    ],
+    "inputs": {
+      "spatial/tw.json": "08724c667da32655927daeb953cb13c8f08a72633529b3050a6d1ed431a92b5e"
+    },
+    "kind": "elevation",
+    "tick": 2000,
+    "question": "最低的取樣點在最高點的哪一側？兩點高程相差約幾公尺？",
+    "answer": "最高點約在 121.08°E（3,245.8 m），最低點在其東側（-4,882.7 m），高差約 8,128 m。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "高程（公尺）"
+    ],
+    "method": "沿 23.508°N 由西向東，每隔 1 角分取一格心，共 181 點。高程基準為 EGM2008，高差以原值計算。",
+    "limit": "垂直方向誇大。折線連接取樣點，可能略過山頂或海溝最深處，不能直接量坡度。",
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/central.csv",
+    "svg": "nature46/central.svg",
+    "bw": "nature46/central-bw.svg",
+    "practice": "nature46/central-practice.svg"
+  },
+  {
+    "id": "north",
+    "title": "臺灣北部與兩側海底地形剖面",
+    "period": "ETOPO 2022",
+    "source": "NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域",
+    "urls": [
+      "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[6690:1:6930][17880:1:18150]"
+    ],
+    "inputs": {
+      "spatial/tw.json": "08724c667da32655927daeb953cb13c8f08a72633529b3050a6d1ed431a92b5e"
+    },
+    "kind": "elevation",
+    "tick": 500,
+    "question": "最高的取樣點靠近哪條經線？從該點往東到最低點，下降約幾公尺？",
+    "answer": "最高點約在 121.22°E（2,592.1 m），最低點在其東側（-691.0 m），高差約 3,283 m。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "高程（公尺）"
+    ],
+    "method": "沿 24.508°N 由西向東，每隔 1 角分取一格心，共 181 點。高程基準為 EGM2008，高差以原值計算。",
+    "limit": "垂直方向誇大。折線連接取樣點，可能略過山頂或海溝最深處，不能直接量坡度。",
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/north.csv",
+    "svg": "nature46/north.svg",
+    "bw": "nature46/north-bw.svg",
+    "practice": "nature46/north-practice.svg"
+  },
+  {
+    "id": "andes",
+    "title": "南美洲與安地斯山脈地形剖面",
+    "period": "ETOPO 2022",
+    "source": "NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域",
+    "urls": [
+      "https://www.ngdc.noaa.gov/thredds/dodsC/global/ETOPO2022/60s/60s_surface_elev_netcdf/ETOPO_2022_v1_60s_N90W180_surface.nc.ascii?z[1980:15:6210][5880:15:9000]"
+    ],
+    "inputs": {
+      "spatial/south.json": "a7eb6194dd081992007bb67d0f60c3288830652c3d5dd1a3bd4b01e85cdf28a8"
+    },
+    "kind": "elevation",
+    "tick": 2000,
+    "question": "從西向東讀圖，先遇到海底最低點或陸上最高點？兩點相差約幾公尺？",
+    "answer": "最高點約在 68.74°W（4,511.1 m），最低點在其西側（-6,709.8 m），高差約 11,221 m。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "高程（公尺）"
+    ],
+    "method": "沿 19.992°S 由西向東，每隔 15 角分取一格心，共 201 點。高程基準為 EGM2008，高差以原值計算。",
+    "limit": "垂直方向誇大。折線連接取樣點，可能略過山頂或海溝最深處，不能直接量坡度。",
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/andes.csv",
+    "svg": "nature46/andes.svg",
+    "bw": "nature46/andes-bw.svg",
+    "practice": "nature46/andes-practice.svg"
+  },
+  {
+    "id": "africa",
+    "title": "非洲氣候帶樣線",
+    "period": "1991–2020",
+    "source": "Beck et al. (2023) v3 · doi.org/10.6084/m9.figshare.21789074 · CC BY 4.0 · GeoTeachAI 裁切、重分組與製圖",
+    "urls": [
+      "https://doi.org/10.6084/m9.figshare.21789074.v2",
+      "https://doi.org/10.1038/s41597-023-02549-6",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "inputs": {
+      "nature42/africa.txt": "6a4edd13e2076c4a5e2f9f7f457c18eae6f3f60ee0275603a0764b488cc0dc55"
+    },
+    "kind": "climate",
+    "categories": [
+      [
+        3,
+        "BW 沙漠"
+      ],
+      [
+        4,
+        "BS 半乾燥草原"
+      ],
+      [
+        6,
+        "Cw、Cf 溫帶冬乾或無乾季"
+      ],
+      [
+        2,
+        "Aw 熱帶莽原"
+      ],
+      [
+        1,
+        "Af、Am 雨林與季風"
+      ]
+    ],
+    "method": "沿 20.05°E 由南向北，原格距 0.1°，每隔 1.0° 取一格心，共 61 點。每個方塊代表一個樣點。",
+    "question": "從赤道附近向北到北緯 30° 附近，依序出現哪些氣候類型？",
+    "answer": "由南向北依序為 Af、Am 雨林與季風 → Aw 熱帶莽原 → BS 半乾燥草原 → BW 沙漠。",
+    "limit": "柯本氣候類型合併為七組。類別取決於氣溫與降水，不能直接推論當地植被。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "原格網代碼",
+      "氣候類型"
+    ],
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/africa.csv",
+    "svg": "nature46/africa.svg",
+    "bw": "nature46/africa-bw.svg",
+    "practice": "nature46/africa-practice.svg"
+  },
+  {
+    "id": "taiwan",
+    "title": "臺灣中部一月降水樣線",
+    "period": "2024 年 1 月",
+    "source": "UCSB Climate Hazards Center · CHIRPS v2.0 · Funk et al. (2015) · 公眾領域 · GeoTeachAI 裁切與分級",
+    "urls": [
+      "https://www.chc.ucsb.edu/data/chirps",
+      "https://doi.org/10.1038/sdata.2015.66"
+    ],
+    "inputs": {
+      "nature42/taiwan.txt": "c40c5a0e882edca3eed17e10a83fa9f60a2c918d382aa04a659ed40b3722085f"
+    },
+    "kind": "rain",
+    "categories": [
+      [
+        6,
+        "160 以上"
+      ],
+      [
+        5,
+        "80 至未滿 160"
+      ],
+      [
+        4,
+        "40 至未滿 80"
+      ],
+      [
+        3,
+        "20 至未滿 40"
+      ],
+      [
+        2,
+        "10 至未滿 20"
+      ],
+      [
+        1,
+        "小於 10"
+      ]
+    ],
+    "method": "沿 23.975°N 由西向東，原格距 0.05°，每隔 0.05° 取一格心，共 29 點。每個方塊代表一個樣點。",
+    "question": "最西與最東兩個格心各落在哪個雨量級距？能算出確切差值嗎？",
+    "answer": "西端為小於 10 毫米，東端為20 至未滿 40 毫米。只知道級距，無法算出確切差值。",
+    "limit": "衛星與測站整合估計，山區及沿海可能有偏差。單月結果無法代表歷年一月常態。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "原格網代碼",
+      "降水級距（毫米）"
+    ],
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/taiwan.csv",
+    "svg": "nature46/taiwan.svg",
+    "bw": "nature46/taiwan-bw.svg",
+    "practice": "nature46/taiwan-practice.svg"
+  },
+  {
+    "id": "australia",
+    "title": "澳洲年平均降水樣線",
+    "period": "1991–2020",
+    "source": "Beck et al. (2023) v3 · doi.org/10.6084/m9.figshare.21789074 · CC BY 4.0 · GeoTeachAI 裁切、重分組與製圖",
+    "urls": [
+      "https://doi.org/10.6084/m9.figshare.21789074.v2",
+      "https://doi.org/10.1038/s41597-023-02549-6",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "inputs": {
+      "nature42/australia.txt": "a357feb8c53255471937d0e4d361938b7026f8e67d3c0dc82f00442d2c266052"
+    },
+    "kind": "rain",
+    "categories": [
+      [
+        6,
+        "1500 以上"
+      ],
+      [
+        5,
+        "1000 至未滿 1500"
+      ],
+      [
+        4,
+        "750 至未滿 1000"
+      ],
+      [
+        3,
+        "500 至未滿 750"
+      ],
+      [
+        2,
+        "250 至未滿 500"
+      ],
+      [
+        1,
+        "小於 250"
+      ]
+    ],
+    "method": "沿 27.75°S 由西向東，原格距 0.5°，每隔 0.5° 取一格心，共 79 點。每個方塊代表一個樣點。",
+    "question": "從西向東，在哪個經度附近首次見到年平均降水量達 500 毫米的格心？",
+    "answer": "首個達標格心位於 148.75°E，年平均降水量為 500 至未滿 750 毫米。",
+    "limit": "加總十二個月的多年平均降水量。粗格網會略去部分海岸、小島及山區差異。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "原格網代碼",
+      "降水級距（毫米）"
+    ],
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/australia.csv",
+    "svg": "nature46/australia.svg",
+    "bw": "nature46/australia-bw.svg",
+    "practice": "nature46/australia-practice.svg"
+  },
+  {
+    "id": "australia2024",
+    "title": "澳洲單年降水樣線",
+    "period": "2024 年",
+    "source": "UCSB Climate Hazards Center · CHIRPS v2.0 · Funk et al. (2015) · 公眾領域 · GeoTeachAI 裁切與分級",
+    "urls": [
+      "https://www.chc.ucsb.edu/data/chirps",
+      "https://doi.org/10.1038/sdata.2015.66"
+    ],
+    "inputs": {
+      "nature42/australia2024.txt": "cf650bb6f83fde6ea1b3a384a60d52861752ddeaa0e7a369fd79224f3d88dc10"
+    },
+    "kind": "rain",
+    "categories": [
+      [
+        6,
+        "1500 以上"
+      ],
+      [
+        5,
+        "1000 至未滿 1500"
+      ],
+      [
+        4,
+        "750 至未滿 1000"
+      ],
+      [
+        3,
+        "500 至未滿 750"
+      ],
+      [
+        2,
+        "250 至未滿 500"
+      ],
+      [
+        1,
+        "小於 250"
+      ]
+    ],
+    "method": "沿 27.775°S 由西向東，原格距 0.05°，每隔 0.5° 取一格心，共 79 點。每個方塊代表一個樣點。",
+    "question": "比較最西與最東兩個樣點。能據此推論長期降水分布嗎？",
+    "answer": "西端為250 至未滿 500 毫米，東端為1000 至未滿 1500 毫米。單年兩個樣點不足以判斷長期分布。",
+    "limit": "衛星與測站整合估計。與多年平均圖的資料來源和解析度不同，不能直接逐格計算距平。",
+    "fields": [
+      "經度（度）",
+      "緯度（度）",
+      "原格網代碼",
+      "降水級距（毫米）"
+    ],
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/australia2024.csv",
+    "svg": "nature46/australia2024.svg",
+    "bw": "nature46/australia2024-bw.svg",
+    "practice": "nature46/australia2024-practice.svg"
+  },
+  {
+    "id": "plates",
+    "title": "全球規模 ≥ 6 地震與板塊邊界",
+    "period": "2020–2024 UTC",
+    "source": "USGS ComCat 公眾領域 · PB2002 Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen · ODC-By 1.0",
+    "urls": [
+      "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake",
+      "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json",
+      "https://opendatacommons.org/licenses/by/1-0/"
+    ],
+    "inputs": {
+      "spatial/results.json": "b022f4b19be7c231f8ffa7f638f71bc37a5cc81ff75e695be6ddd28b28773240",
+      "spatial/quakes.geojson": "06abfc9c6d4f93ffdc2c5f1ad16b778e73b57403ec297307ad615f515c5c4a7f",
+      "spatial/plates.geojson": "d943237afdb90c01fd19db13dadb03be6ac9e9505153e51775e4f28c8100da6b"
+    },
+    "kind": "plates",
+    "fields": [
+      "年份 UTC",
+      "距離 ≤ 100 公里事件數",
+      "全年事件數",
+      "占比（%）"
+    ],
+    "method": "以各年全部入選事件為分母。量測震央至 PB2002 最近邊界的球面距離，忽略深度，包含 100 公里。",
+    "limit": "規模類型可能不同。模型邊界與活動斷層有別，鄰近不能證明成因，事件占比也不能預測風險。",
+    "question": "哪一年震央距板塊邊界 100 公里以內的占比最高？五年合計的占比是多少？",
+    "answer": "2024 年最高（72.73%）。五年共 427 ÷ 651 ≈ 65.59%，以事件總數計算。",
+    "credit": "HgeoH · GeoTeachAI 取樣、整理與製圖",
+    "teaching_license": "https://creativecommons.org/licenses/by/4.0/",
+    "csv": "nature46/plates.csv",
+    "svg": "nature46/plates.svg",
+    "bw": "nature46/plates-bw.svg",
+    "practice": "nature46/plates-practice.svg"
+  }
+]

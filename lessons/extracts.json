@@ -1,0 +1,208 @@
+{
+  "lessons/toilets.csv": {
+    "title": "中油加油站附設獨立無障礙公廁｜基隆兩站",
+    "source": "https://data.gov.tw/dataset/59744",
+    "period": "原表未列服務日期",
+    "unit": "時分",
+    "quality": "原表節錄 2 筆",
+    "limit": "時段可能調整，動線需另查。",
+    "license": "https://data.gov.tw/license",
+    "terms": "政府資料開放授權條款第 1 版",
+    "credit": "台灣中油股份有限公司，中油加油站附設獨立無障礙公廁｜基隆兩站。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "G-TN54011"
+    ],
+    "rows": 2,
+    "sha256": "333dc4c4eaa7b08261978dd0f4b87f074f5632ff7c0fee75ba01c4534195483e",
+    "inputs": [
+      {
+        "source": "https://vipmbr.cpc.com.tw/CPCSTN/Accessibletoilets.asmx/getAccessibletoiletsData_XML",
+        "sha256": "e6aeeef0ffa698e0f2c3c933f848dcda72f061ad13a51ae834ed254e14d5df9b"
+      }
+    ],
+    "fields": [
+      "站代號",
+      "站名",
+      "地址",
+      "提供服務時段"
+    ],
+    "method": "從 XML 選取站代號 D2041、D2042，保留站名、地址和提供服務時段。"
+  },
+  "lessons/sidewalks.csv": {
+    "title": "雲林縣國中無菸人行道",
+    "source": "https://data.gov.tw/dataset/36639",
+    "period": "原表未列生效日",
+    "unit": "處",
+    "quality": "原表節錄 3 筆",
+    "limit": "校址無法界定禁菸路段，須另核對公告。",
+    "license": "https://data.gov.tw/license",
+    "terms": "政府資料開放授權條款第 1 版",
+    "credit": "雲林縣衛生局，雲林縣國中無菸人行道。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "G-LC5336639"
+    ],
+    "rows": 3,
+    "sha256": "c7c714b346a3ac561d1639f055c5f5e7daf9489ace7bdf59af161d044c6694c7",
+    "inputs": [
+      {
+        "source": "https://ws.yunlin.gov.tw/Download.ashx?u=LzAwMS9VcGxvYWQvNTIwL3JlbGZpbGUvMTM1NjMvMjcxMjc3LzZjYTE2ZjY5LTI3OGMtNGFjOC04NzY2LWIyMjY3NTc4NThmMS5jc3Y%3d&n=6Zuy5p6X57ij5YWs5ZGK54Sh6I%2b455Kw5aKDLeWci%2bS4reeEoeiPuOS6uuihjOmBky5jc3Y%3d&icon=.csv",
+        "sha256": "53a9914a85af41a1d8b1b2a73b8b6c00f0f5a027d2adbf14e979d5906c67de5b"
+      }
+    ],
+    "fields": [
+      "編號",
+      "場所名稱",
+      "地址",
+      "類型"
+    ],
+    "method": "以 CP950 讀取三列，轉為 UTF-8。"
+  },
+  "lessons/schools.csv": {
+    "title": "高雄市國民小學學區劃分一覽表｜四校",
+    "source": "https://data.gov.tw/dataset/166370",
+    "period": "107 學年度",
+    "unit": "校",
+    "quality": "原表節錄 4 筆",
+    "limit": "不含里鄰，不能用來判斷現行學區。",
+    "license": "https://data.gov.tw/license",
+    "terms": "政府資料開放授權條款第 1 版",
+    "credit": "高雄市鳥松區公所，高雄市國民小學學區劃分一覽表｜四校。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "G-LC53166370"
+    ],
+    "rows": 4,
+    "sha256": "d10a98a55e6d27dcf916763e6737eeb7d064cedc91208bf3385fff72a76b058c",
+    "inputs": [
+      {
+        "source": "https://openapi.kcg.gov.tw/Api/Service/Get/8ffaa533-6e53-482d-8935-5f6f3b6106a2",
+        "sha256": "4a3fc3fbbbd4835e116058d89e4a456ee15a64f1e0698f09cc900c9f451fd0f2"
+      }
+    ],
+    "fields": [
+      "Seq",
+      "學校名稱",
+      "行政區"
+    ],
+    "method": "選取 107 學年度 JSON 的 Seq 1、2、3、8，保留原表行政區字串。"
+  },
+  "lessons/river.csv": {
+    "title": "彰化縣舊濁水溪畜牧廢水總量管制區｜依行政區",
+    "source": "https://data.gov.tw/dataset/179563",
+    "period": "原表未列生效日",
+    "unit": "列",
+    "quality": "原表節錄 7 筆",
+    "limit": "依原表保留全部與部分之別，精確範圍查公告。",
+    "license": "https://data.gov.tw/license",
+    "terms": "政府資料開放授權條款第 1 版",
+    "credit": "彰化縣環境保護局，彰化縣舊濁水溪畜牧廢水總量管制區｜依行政區。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "G-LC53179563"
+    ],
+    "rows": 7,
+    "sha256": "8586f14d47c20825db03f17f6fe824df5c35c3338d4b8cacdf5709c018d03430",
+    "inputs": [
+      {
+        "source": "https://www.chepb.gov.tw/opendata/彰化縣舊濁水溪畜牧廢水總量管制區-範圍(依行政區).csv",
+        "sha256": "228ad9dd1a2212c67701697901fade2a2f98c0d6eadf70bfea7b371aff139da2"
+      }
+    ],
+    "fields": [
+      "加嚴放流水標準區域(依公告)",
+      "涵蓋區域",
+      "鄉鎮別",
+      "村里"
+    ],
+    "method": "保留七列及前四欄，移除欄內換行，村里名依原表字形。"
+  },
+  "lessons/sewage.csv": {
+    "title": "臺北市污水下水道接管概況與污水處理",
+    "source": "https://data.gov.tw/dataset/133194",
+    "period": "民國 112–114 年",
+    "unit": "戶、公噸",
+    "quality": "原表節錄 3 筆",
+    "limit": "年底累計戶數與全年去除量分列，未提供放流水濃度。",
+    "license": "https://data.gov.tw/license",
+    "terms": "政府資料開放授權條款第 1 版",
+    "credit": "臺北市政府主計處，臺北市污水下水道接管概況與污水處理。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "G-LT5213",
+      "G-LT5212"
+    ],
+    "rows": 3,
+    "sha256": "a829691f364153ccbd0d2732dfbccf378d9d84b1a192a59924d8b0dbcc7bd677",
+    "inputs": [
+      {
+        "source": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=9000&kind=21&type=0&funid=a05021001&cycle=4&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1",
+        "sha256": "da54ebbcf13fdb66760fca30ca56ad7ff5e8e660165a40344706ae8ef1e2097e"
+      },
+      {
+        "source": "https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8700&kind=21&type=0&funid=a05021101&cycle=4&outmode=12&compmode=0&outkind=3&deflst=2&nzo=1",
+        "sha256": "61f3c82b52f09b9932c8e808c32777aec3bf14117580a0b4e70746da1ebfa59d"
+      }
+    ],
+    "fields": [
+      "民國年",
+      "年底累計接管總戶數（戶）",
+      "全年生化需氧量 BOD 去除量（公噸）"
+    ],
+    "method": "按民國年對齊 112 至 114 年的兩表。第一表取年底累計接管戶數總計，第二表取全年生化需氧量去除量。"
+  },
+  "lessons/post.csv": {
+    "title": "自助郵局據點｜臺北市四處",
+    "source": "https://data.gov.tw/dataset/7965",
+    "period": "原表未列設置日期",
+    "unit": "處",
+    "quality": "原表節錄 4 筆",
+    "limit": "服務性質依原表，設備是否運作請洽郵局。",
+    "license": "https://data.gov.tw/license",
+    "terms": "政府資料開放授權條款第 1 版",
+    "credit": "中華郵政股份有限公司，自助郵局據點｜臺北市四處。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "G-TN54010"
+    ],
+    "rows": 4,
+    "sha256": "c29f9a111d3600364a1d46a3ca40fd8f71a2810579705659ff63f185fb73aeb3",
+    "inputs": [
+      {
+        "source": "https://www.post.gov.tw/post/internet/Templates/getOpenDataFile.jsp?vkey=3E353689-96E6-4F52-82C7-AFAF14ABCFB0",
+        "sha256": "f74fc5ac0af97807bfb04aad8c920538be4ca5587575ff486e4430a475ccd188"
+      }
+    ],
+    "fields": [
+      "區域",
+      "名稱",
+      "管理單位",
+      "服務性質"
+    ],
+    "method": "取前四處據點的區域、名稱、管理單位與服務性質，去除欄值首尾空白。"
+  },
+  "lessons/heritage.csv": {
+    "title": "World Heritage List｜五項文化遺產",
+    "source": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d",
+    "period": "首次登錄 1979–2008 年",
+    "unit": "西元年",
+    "quality": "原表節錄 5 筆",
+    "limit": "登錄年與建造年不同。聯合登錄按一項計，未列擴展年份。",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "terms": "CC BY-SA 4.0",
+    "credit": "UNESCO，World Heritage List｜五項文化遺產。HgeoH／GeoTeachAI 節錄、整理。",
+    "cards": [
+      "H36A"
+    ],
+    "rows": 5,
+    "sha256": "e0cb9dccf1e01e609115dfff3abc36c36bf2ec0fd2d99cd2b1bd874c712ddd95",
+    "inputs": [
+      {
+        "source": "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d",
+        "sha256": "05393eebdda7c50d05238b3e8934c1454dc864d37cc7049cbaf5444aee04087e"
+      }
+    ],
+    "fields": [
+      "id_no",
+      "name_en",
+      "category",
+      "date_inscribed"
+    ],
+    "method": "選取編號 20、148、314、948、1223，保留英文名稱與類別，按首次登錄年排序。"
+  }
+}

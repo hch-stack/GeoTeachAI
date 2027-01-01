@@ -551,6 +551,8 @@
     "lessons": "https://hch-stack.github.io/GeoTeachAI/api/lessons.json",
     "curriculum": "https://hch-stack.github.io/GeoTeachAI/api/curriculum.json",
     "direct_maps": "https://hch-stack.github.io/GeoTeachAI/shelf/find.html",
+    "quick_topics": "https://hch-stack.github.io/GeoTeachAI/quick/index.json",
+    "nature_transects": "https://hch-stack.github.io/GeoTeachAI/nature46/index.json",
     "paired_climate": "https://hch-stack.github.io/GeoTeachAI/atlas45/index.json",
     "lesson_html": "https://hch-stack.github.io/GeoTeachAI/lessons/",
     "lesson_by_card": "https://hch-stack.github.io/GeoTeachAI/api/by-card.json"

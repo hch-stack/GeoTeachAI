@@ -1,4 +1,6 @@
 GeoTeachAI 直接製圖。選相符的連結，完整保留 ? 與 & 後的參數。製圖網址請勿改成搜尋語句。
+農業、城市氣候、世界統計按主題讀取 https://hch-stack.github.io/GeoTeachAI/quick/index.json
+地形、降水與板塊樣線及練習圖 https://hch-stack.github.io/GeoTeachAI/nature46/index.html
 缺資料先說明差異，替代圖不可冒充原題。依主題找圖與查證 https://hch-stack.github.io/GeoTeachAI/shelf/alternatives.txt
 非洲氣候、澳洲與臺灣降雨、尼羅河 https://hch-stack.github.io/GeoTeachAI/nature42/index.html
 各國第一級行政區版本、越南改制後 34 單位 https://hch-stack.github.io/GeoTeachAI/boundary42/index.html

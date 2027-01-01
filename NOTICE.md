@@ -16,3 +16,7 @@
 [課綱用表](lessons/wals.csv) 由 HgeoH 自 [CLDF WALS v2020.6](https://github.com/cldf-datasets/wals/tree/v2020.6) 的 [languages.csv](https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf/languages.csv) 篩選 ami、ata、mao、pai 四列，節錄並重排六欄，座標精度沿用來源。原表 SHA-256 為 `10e0742f158dadd4ef9484797ef7606a337306ee49a110a58c8e658826d3290e`。依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。
 
 Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. [The World Atlas of Language Structures Online](https://wals.info/). Leipzig, Max Planck Institute for Evolutionary Anthropology. 語言參考點不代表族群邊界或實際使用語言的人口分布。
+
+### 課綱活動節錄資料
+
+[節錄清單](lessons/extracts.json) 記載各檔的原始來源、欄位範圍、署名與檢查碼。學校、郵政、公廁、人行道、河川與污水處理節錄適用[政府資料開放授權條款第 1 版](https://data.gov.tw/license)，原提供機關請見各表署名。[世界遺產節錄](lessons/heritage.csv) 由 HgeoH／GeoTeachAI 自 [UNESCO World Heritage List](https://data.unesco.org/explore/dataset/whc001/) 選錄五項文化遺產並整理欄位，依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 分享，改作須依相同條件分享。以上資料各自適用原授權。

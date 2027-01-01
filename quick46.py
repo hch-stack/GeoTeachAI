@@ -1,0 +1,213 @@
+"""Small script-free paths to existing tables. Copy only registered chart URLs."""
+import csv
+from collections import defaultdict
+from decimal import Decimal
+from html import escape as esc
+from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
+from teaching_guide import SITE, load, save
+from routes41 import WORLD
+from find43 import link, section
+
+BASE = SITE+'quick/'
+OUT = Path('quick')
+FIND = SITE+'shelf/find.html'
+COMMON = {
+    **WORLD, 'NY.GDP.PCAP.KD':'人均 GDP（2015 年不變美元）',
+    'NY.GDP.MKTP.KD.ZG':'實質 GDP 年成長率','SL.UEM.TOTL.ZS':'失業率（國際勞工組織模型估計）',
+    'AG.LND.AGRI.ZS':'農業用地占土地面積比率','AG.YLD.CREL.KG':'穀物單位面積產量',
+    'EG.ELC.ACCS.ZS':'可使用電力的人口比例','EG.FEC.RNEW.ZS':'再生能源占最終能源消費比率',
+    'NV.AGR.TOTL.ZS':'農林漁業附加價值占 GDP 比率','FP.CPI.TOTL.ZG':'消費者物價年增率',
+    'NE.EXP.GNFS.ZS':'商品與服務出口占 GDP 比率','SI.POV.GINI':'吉尼指數',
+    'AG.PRD.FOOD.XD':'糧食生產指數','AG.LND.CROP.ZS':'永久作物用地占土地面積比率',
+}
+
+def page(name,title,note,body,parent='index'):
+    nav=link(FIND,'圖表速查')
+    if name!=parent:
+        nav+='　/　'+link(BASE+parent+'.html','回主題')
+    (OUT/(name+'.html')).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}｜GeoTeachAI</title><link rel="stylesheet" href="../shelf/find.css">
+<main><nav>{nav}</nav><h1>{esc(title)}</h1><p>{esc(note)}</p>
+{''.join(body)}
+<footer>{link(BASE+'index.json','分層 JSON 目錄')}　{link(SITE,'GeoTeachAI')}</footer></main></html>''',encoding='utf-8')
+    return BASE+name+'.html'
+
+def info(key):
+    return load('shelf/item/'+key+'.json')
+
+def table(card):
+    with Path(card['csv'].removeprefix(SITE)).open(encoding='utf-8-sig') as f:
+        rows=list(csv.DictReader(f))
+    assert len(rows)==card['rows'] and all(x['資料卡']==card['id'] for x in rows)
+    return rows
+
+def proof(c):
+    p=c['quality']['proof']
+    return p['date']+' 核對範圍｜'+p['scope'] if p else c['quality']['label']
+
+def refs(c):
+    return [link(c['csv'],'下載 CSV'), link(SITE+'digest/'+c['id']+'.html','全部原值'),
+            link(SITE+'shelf/item/'+c['id']+'.json','查證紀錄與設定')]
+
+def summary(rows,column):
+    values=[Decimal(r[column]) for r in rows]
+    assert values and all(v.is_finite() and v>=0 for v in values)
+    top=max(values)
+    return '、'.join(r['行政區'] for r,v in zip(rows,values) if v==top)+' '+format(top,',f')+' '+column.split('_')[1]
+
+def farm(keys,stock):
+    items=[]
+    for key in sorted(keys):
+        card=info(key)
+        rows=table(card)
+        title=card['title']
+        assert len(set(r['行政區代碼'] for r in rows))==len(rows)
+        by_area=defaultdict(list)
+        body=[]
+        for r in rows:
+            by_area[r['行政區'][:3]].append(r)
+        for chart in card['settings']['charts']:
+            url=chart['url']
+            query=parse_qs(urlsplit(url).query)
+            assert query['id']==[key] and query['scale']==['town' if key.endswith('T') else 'county']
+            metric=query['metric'][0]
+            col,=[col for col in rows[0] if col.startswith(metric+'_')]
+            body.append(section(metric+'最高｜'+summary(rows,col),
+                        [link(url,'畫'+metric+'比例符號圖'),*stock.get(url,[])]))
+        body.append(section('農糧署｜'+proof(card),[link(card['sources'][0],'農情報告資源網'),*refs(card)]))
+        cols=list(rows[0])[2:4]
+        if key.endswith('T'):
+            body.append('<h2>各縣市內表列最高鄉鎮市區</h2>')
+            for area,group in sorted(by_area.items()):
+                body.append('<article><strong>'+esc(area)+' · '+str(len(group))+' 區</strong><p>'+
+                    '<br>'.join(esc(col.split('_')[0]+'｜'+summary(group,col)) for col in cols)+'</p></article>')
+        else:
+            body.append('<article><strong>各縣市原值</strong><p>'+ '<br>'.join(esc(r['行政區']+'　'+
+                        '　'.join(r[col]+' '+col.split('_')[1] for col in cols)) for r in rows)+'</p></article>')
+        url=page(key,title,card['period']+'，只比較表列的 '+str(len(rows))+' 筆。'+('鄉鎮圖涵蓋全臺表列地區。' if key.endswith('T') else '')+card['limit'],body,'farm')
+        items.append(dict(id=key,title=title,url=url,settings=SITE+'shelf/item/'+key+'.json'))
+    page('farm','臺灣農作物｜縣市與鄉鎮','2025 年全年作。選作物和尺度，看種植面積、收量及表列最高地區。無資料不補零。',[
+        section(name,[link(d['url'],d['title'].split('｜')[0].removeprefix('2025 ')) for d in items if d['id'].endswith(suffix)])
+        for name,suffix in [('縣市','C'),('鄉鎮市區','T')]])
+    return items
+
+def climate(keys,stock):
+    items=[]
+    for key in sorted(keys):
+        c=info(key)
+        rows=table(c)
+        body=[]
+        names=[]
+        for chart in c['settings']['charts']:
+            url=chart['url']
+            name=parse_qs(urlsplit(url).query)['place'][0]
+            names.append(name)
+            group=sorted((r for r in rows if r['樣點']==name),key=lambda r:int(r['月']))
+            assert [int(r['月']) for r in group]==list(range(1,13))
+            coords={(Decimal(r['查詢經度']),Decimal(r['查詢緯度'])) for r in group}
+            (x,y),=coords
+            src,=[u for u in c['sources'] if all(Decimal(parse_qs(urlsplit(u).query)[k][0])==v
+                      for k,v in [('longitude',x),('latitude',y)])]
+            body.append(section(f'{name}｜經度 {x}、緯度 {y}',[link(url,'畫'+name+'氣候圖'),link(src,'NASA 原值'),*stock.get(url,[])]))
+            body.append('<table><caption>'+esc(name)+' · 2001–2025 年</caption><thead><tr><th>月份</th><th>均溫 °C</th><th>降水 mm／日</th></tr></thead><tbody>'+
+                ''.join('<tr><th>'+r['月']+'</th><td>'+esc(r['二公尺均溫攝氏'])+'</td><td>'+esc(r['平均每日降水毫米'])+'</td></tr>' for r in group)+'</tbody></table>')
+        assert len(set(names))==2 and len(rows)==24
+        title='、'.join(names)+'｜'+c['title']
+        body.append(section(proof(c),refs(c)))
+        path=page(key,title,'NASA POWER 2001–2025 年。'+c['limit']+' 氣候圖將每日量乘以該月份的平均日數，換算估計月總量（2 月按 28.24 天）。NASA 查詢網址未固定期間，核對回傳的起訖年再比較。',body,'cities')
+        items.append(dict(id=key,title=title,url=path,settings=SITE+'shelf/item/'+key+'.json'))
+    groups={
+        '臺灣與東亞':[36,1,2,3,4,35],
+        '東南亞、南亞、中亞與西亞':[5,6,7,8,9,48,49,50,51,10],
+        '非洲':[*range(11,16),*range(37,43)],
+        '歐洲與俄羅斯':[16,17,18,19],
+        '北美洲、中美洲與加勒比海':[20,21,22,23,43,44],
+        '南美洲':[24,25,26,45,46,47],
+        '大洋洲與太平洋':[27,28,29,30,52,53,54,55,56],
+        '極地與跨區域比較':[31,32,33,34],
+    }
+    lookup={r['id']:r for r in items}
+    assert sorted(f'CL{i:02d}' for group in groups.values() for i in group)==sorted(lookup)
+    parts=[]
+    for name,group in groups.items():
+        entries=[lookup[f'CL{i:02d}'] for i in group]
+        parts.append(section(name,[link(d['url'],d['title'].split('｜')[0]) for d in entries]))
+    page('cities','城市氣候圖','選一組地點查逐月原值或畫單點氣候圖。同名樣點請核對經緯度。',parts)
+    return items
+
+def world(keys):
+    geo={r[0] for r in load('geo/world.json')}
+    by_topic=defaultdict(list)
+    common=[]
+    for key in sorted(keys):
+        d=load('library/data/world/'+key+'.json')
+        c=info(key)
+        assert d['id']==key and d['source'] in c['sources']
+        plots=c['settings']['plots']
+        assert set(plots)<=set(d['fields'][1:])
+        names={r[0] for r in d['rows']}
+        assert len(names)==len(d['rows'])
+        number=[]
+        for i,year in enumerate(d['fields'][1:],1):
+            values={r[0]:Decimal(str(r[i])) for r in d['rows'] if r[i] is not None}
+            assert all(v.is_finite() for v in values.values())
+            matched=len(geo.intersection(values))
+            label=f'{year}｜{len(values)} 個有值'
+            if year in plots:
+                assert matched>=30 and parse_qs(urlsplit(plots[year]).query)=={'id':[key],'plot':[year]}
+                label+='，'+str(matched)+' 個可配對底圖'
+            number.append(section(label,[link(plots[year],'畫 '+year+' 年分布圖')] if year in plots else ['僅提供表格']))
+        alias=COMMON.get(d['code'])
+        title=d['title'].split('｜',1)[-1]
+        note='世界銀行 WDI · '+d['code']+' · '+d['unit']+'。'+proof(c)+'。僅計本表有值的經濟體。'
+        if plots:
+            note+='灰色區域表示缺值或無法配對。跨年請用同一組地區和級距，勿直接比顏色。'
+        body=[section('先核對指標與單位',[link(d['source'],'世界銀行原站'),*refs(c)])]
+        if alias:
+            body.append('<p>'+esc(title)+'</p>')
+        if not plots:
+            body.append('<p>這個指標沒有預設地圖。請查原值及定義，勿用其他指標替代。</p>')
+        path=page(key,alias or title,note,body+number,'world')
+        if alias:
+            common.append(link(path,alias))
+        by_topic[d['topic']].append(dict(id=key,title=title,url=path,settings=SITE+'shelf/item/'+key+'.json',maps=len(plots)))
+    topics=[]
+    links=[]
+    for idx,(topic,items) in enumerate(sorted(by_topic.items())):
+        slug='w'+str(idx)
+        save(OUT/(slug+'.json'),items)
+        batches=[]
+        for n in range(0,len(items),16):
+            batch=items[n:n+16]
+            label=batch[0]['id'][3:]+' 至 '+batch[-1]['id'][3:]
+            pageurl=page(slug+'-'+str(n),topic+'｜'+label,'點選指標查英文原名、原始來源、可用年份與製圖設定。',[
+                section(item['id'][3:]+' · '+(str(item['maps'])+' 年可製圖' if item['maps'] else '原值表'),
+                       [link(item['url'],item['title'])]) for item in batch],slug)
+            batches.append(link(pageurl,label))
+        url=page(slug,topic,'依世界銀行指標代碼排序。',[section('選取指標範圍',batches),link(BASE+slug+'.json','全部指標 JSON')],'world')
+        topics.append(dict(topic=topic,count=len(items),url=url,index=BASE+slug+'.json'))
+        links.append(link(url,topic+' · '+str(len(items))))
+    page('world','世界統計｜選指標與年份','先看有值的經濟體數及底圖配對數，再決定是否適合比較。空白不等於零。',[
+        section('常用指標',common),section('全部主題｜按指標代碼查',links)])
+    return topics
+
+def publish():
+    OUT.mkdir(exist_ok=True)
+    stock={}
+    for fig in load('stock41/index.json'):
+        stock[fig['url']]=[link(fig['svg'],'彩色圖'),link(fig['bw'],'黑白圖')]
+    cards=load('shelf/cards.json')
+    result={}
+    for prefix,slug,fn in [('CL','cities',climate),('FARM','farm',farm),('WB-','world',world)]:
+        keys=[key for key in cards if key.startswith(prefix)]
+        data=fn(keys) if fn is world else fn(keys,stock)
+        save(OUT/(slug+'.json'),data)
+        result[slug]=dict(index=BASE+slug+'.json',html=BASE+slug+'.html',count=sum(d.get('count',1) for d in data))
+    save(OUT/'index.json',dict(guide='依主題讀 index，世界統計再選 topic。開 url 讀原值及圖表連結或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result))
+    page('index','查數值與製圖','從原表查證，再選適合的地圖或圖表。',[section('依主題查詢',[
+        link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
+
+if __name__=='__main__':
+    publish()

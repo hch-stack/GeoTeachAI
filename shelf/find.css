@@ -12,4 +12,5 @@ section a,article a{background:#edf6ef;display:inline-block;border-radius:.55rem
 a:hover,a:focus-visible{background:#d9ede5;text-decoration:underline}
 article p{margin:.45rem 0 0}
 footer{margin-top:2rem}
+table{margin:1rem auto 1.6rem;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:.32rem .48rem;border-bottom:1px solid #dae5df}caption{text-align:left;font-weight:600}tbody tr:nth-child(odd){background:white}
 @media(max-width:480px){main{padding-top:1rem}section,article{padding:.85rem}section a,article a{font-size:.95rem;padding:.6rem .7rem}}

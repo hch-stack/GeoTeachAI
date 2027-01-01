@@ -7,11 +7,20 @@
     "limit": ""
   },
   "Aa-Ⅱ-2": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "聽輪椅使用者描述出門經驗，在無人入鏡的照片上指出一處可改善的設施。",
-    "limit": ""
+    "category": "優先",
+    "ids": [
+      "G-TN54011"
+    ],
+    "files": [
+      "lessons/toilets.csv"
+    ],
+    "activity": "一位使用輪椅的旅客晚上十點需要無障礙公廁。比對基隆兩站的時段，再列出出發前還要確認的兩件事。",
+    "limit": "時段可能改變。設施列名不保證動線暢通，勿代替使用者決定。",
+    "evidence": "中油表列八堵站全天服務，中正三路站為 07:00–21:00。",
+    "needed": "站名、服務時段、入口是否有階梯及使用者公開分享的需求。",
+    "refs": [
+      "https://data.gov.tw/dataset/59744"
+    ]
   },
   "Ab-Ⅱ-1": {
     "category": "補接",
@@ -65,11 +74,18 @@
     "limit": "前後照片須確認同一地點及拍攝季節。"
   },
   "Af-Ⅱ-1": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "CU05"
+    ],
     "files": [],
-    "activity": "讀兩位社區餐會參與者的分享，找出一道融合不同做法的料理。",
-    "limit": ""
+    "activity": "找出兩館合作展出的文物，扮演小小導覽員，說明一位東京觀眾能在當地看到什麼。",
+    "limit": "導覽對話是模擬，不能當作真實觀眾意見。",
+    "evidence": "東京國立博物館展覽頁記載，臺北故宮的翠玉白菜在東京展出至 2014 年 7 月 7 日。",
+    "needed": "藏品、出借館、展出館和單件展期。另找一則觀眾回饋。",
+    "refs": [
+      "https://www.tnm.jp/modules/r_free_page/index.php?id=1647&lang=en"
+    ]
   },
   "Ba-Ⅱ-1": {
     "category": "保留",
@@ -88,11 +104,25 @@
     "limit": "格網提供每月平均日雨量，生活方式還要查當地居民的經驗。"
   },
   "Bc-Ⅱ-1": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "H3806"
+    ],
     "files": [],
-    "activity": "聽族人介紹取名的故事，把名字的意義和講述者一起記在故事卡上。",
-    "limit": ""
+    "activity": "比較兩個祭典的名稱和收穫的作物，找一則族人公開說法，畫一張節慶卡。",
+    "limit": "各地舉辦時間與做法可能不同，不替族人指定習俗。",
+    "evidence": "原民會介紹阿美族豐年祭和排灣族小米收穫祭，兩者都和收成有關。",
+    "gap": "若要介紹命名方式，仍須另查當地族人公開說法。",
+    "needed": "族名、作物、地方名稱和故事出處。",
+    "refs": [
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/DBADF0287998968BD0636733C6861689/info.html?cumid=D0636733C6861689",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/67E3CC5AE2F10A8BD0636733C6861689/info.html?cumid=D0636733C6861689",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html"
+    ],
+    "reading": {
+      "title": "原民會｜阿美族的豐年祭",
+      "url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/DBADF0287998968BD0636733C6861689/info.html?cumid=D0636733C6861689"
+    }
   },
   "Bc-Ⅱ-2": {
     "category": "保留",
@@ -121,18 +151,36 @@
     "limit": "先核對兩期界線和面積，再比較密度變化，地勢只能提供背景。"
   },
   "Cb-Ⅱ-1": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "H3901"
+    ],
     "files": [],
-    "activity": "按年代排列家鄉古蹟的用途卡，查登錄資料為其中一次轉變加註說明。",
-    "limit": ""
+    "activity": "以安平古堡為例，在古蹟資料及歷史地圖找出舊稱與位置，替家鄉一處古蹟製作新舊對照卡。",
+    "limit": "改名與改建可能發生在不同年代，舊圖未標名也不代表建物不存在。",
+    "evidence": "臺南市政府記載安平古堡的前身為熱蘭遮堡。",
+    "needed": "古蹟名稱、年代、位置、用途和資料出處。",
+    "refs": [
+      "https://www.tainan.gov.tw/cp.aspx?n=13291",
+      "https://nchdb.boch.gov.tw/",
+      "https://gissrv4.sinica.edu.tw/gis/twhgis/"
+    ]
   },
   "Cc-Ⅱ-1": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "聽兩代店員分享結帳經驗，畫出以前和現在各用哪些工具。",
-    "limit": ""
+    "category": "優先",
+    "ids": [
+      "G-TN54010"
+    ],
+    "files": [
+      "lessons/post.csv"
+    ],
+    "activity": "從兩處自助郵局找出可自行操作的服務，再訪問長輩過去如何辦理，畫出兩種流程。",
+    "limit": "現在的設備表無法還原以前的工作，也不能代表每個人都能自行使用。",
+    "evidence": "臺北北門與龍山自助郵局都列有自動補摺機，北門另列觸摸式資訊服務機。",
+    "needed": "設備、服務項目、訪談年代和需要他人協助的步驟。",
+    "refs": [
+      "https://data.gov.tw/dataset/7965"
+    ]
   },
   "Da-Ⅱ-1": {
     "category": "保留",
@@ -170,11 +218,21 @@
     "limit": ""
   },
   "Aa-Ⅲ-2": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "讀圖書館借閱規定，演出忘記還書會怎樣影響下一位讀者。",
-    "limit": "地點名單只能定位，規範內容須查公告原文。"
+    "category": "優先",
+    "ids": [
+      "G-LC5336639"
+    ],
+    "files": [
+      "lessons/sidewalks.csv"
+    ],
+    "activity": "挑一處放學路線，為路人寫一張無菸提醒卡，說明遵守規範如何保護他人。",
+    "limit": "校址是查找起點，不能把整條路都畫成禁菸區。",
+    "evidence": "雲林縣衛生局列出臺西國中中山路、建國國中大同路與虎尾國中中興路三處人行道。",
+    "needed": "學校、道路、公告範圍和現場標示。",
+    "refs": [
+      "https://data.gov.tw/dataset/36639",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021"
+    ]
   },
   "Aa-Ⅲ-3": {
     "category": "保留",
@@ -226,53 +284,122 @@
     "limit": ""
   },
   "Ac-Ⅲ-2": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "把立法院審議法律的步驟排好，再從一條兒少保護條文找出保障對象。",
-    "limit": ""
+    "category": "優先",
+    "ids": [
+      "G-LC5336639"
+    ],
+    "files": [
+      "lessons/sidewalks.csv"
+    ],
+    "activity": "用三張卡分別寫出誰議決法律案、法律保障什麼、雲林在哪裡公告無菸人行道。",
+    "limit": "學校與校外人行道範圍不同，仍要查地方公告。",
+    "evidence": "《憲法》第 62、63 條可查立法院職權。《菸害防制法》第 1、18 條可查立法目的和禁菸場所。",
+    "needed": "兩部法規的條號和一處公告地點，分別記下立法院與地方機關的工作。",
+    "refs": [
+      "https://data.gov.tw/dataset/36639",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000001",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0070021"
+    ]
   },
   "Ac-Ⅲ-3": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "比對當年度入學公告與中央法規，標出學區劃分應向哪個機關詢問。",
-    "limit": ""
+    "category": "優先",
+    "ids": [
+      "G-LC53166370"
+    ],
+    "files": [
+      "lessons/schools.csv"
+    ],
+    "activity": "比較愛群國小和旗津國小的行政區欄，再依現行法說明查詢學區應找中央或地方。",
+    "limit": "歷史資料只列校名和行政區，不能用來判定現在可就讀哪一校。",
+    "evidence": "高雄市 107 學年度表列愛群國小涉及苓雅區、前鎮區。現行《國民教育法》第 2、10 條說明主管機關與學區劃分權責。",
+    "needed": "表的學年度、行政區、中央與地方主管機關及當學年入學公告。",
+    "refs": [
+      "https://data.gov.tw/dataset/166370",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0070001"
+    ]
   },
   "Ac-Ⅲ-4": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "閱讀一則交通裁罰通知範例，圈出維護安全的依據和提出異議的方法。",
-    "limit": "權益受影響的範圍還要對照處分依據及實際案例。"
+    "category": "優先",
+    "ids": [
+      "G-LC53179563"
+    ],
+    "files": [
+      "lessons/river.csv"
+    ],
+    "activity": "比對兩村管制範圍，分別從沿岸居民和畜牧戶的立場，提出一項要向政府查明的問題。",
+    "limit": "全部與部分指村里涵蓋範圍，不能據此認定個別農戶違規。",
+    "evidence": "彰化縣環保局表列田尾鄉柳鳳村為全部涵蓋，海豐村為部分涵蓋。",
+    "needed": "村名、涵蓋區域，以及公告中的適用對象、生效日與界線。",
+    "refs": [
+      "https://data.gov.tw/dataset/179563",
+      "https://www.chepb.gov.tw/GetFile.ashx?ID=5662225660091226968"
+    ]
   },
   "Ad-Ⅲ-1": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "CU11"
+    ],
     "files": [],
-    "activity": "依臺灣消保指引，分組扮演買家、店家和主管機關處理過期食品申訴。",
-    "limit": ""
+    "activity": "以食品安全爭議為例，依臺灣消保法第 43 條模擬消費者、店家和地方政府如何處理申訴。",
+    "limit": "美國食安資料只供了解風險。演練請用虛構資料，無須送出申訴。",
+    "evidence": "《消費者保護法》第 43 條規定企業經營者應自申訴之日起十五日內妥適處理。",
+    "needed": "首次申訴對象、業者處理期限，以及未獲妥適處理時可找誰。",
+    "refs": [
+      "https://www.cdc.gov/food-safety/foods/index.html",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001",
+      "https://appeal.cpc.ey.gov.tw/WWW/Default.aspx"
+    ],
+    "reading": {
+      "title": "消費者保護法｜第 43 條",
+      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0170001"
+    }
   },
   "Ae-Ⅲ-1": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "將同地同期的污水接管戶數與放流水檢測結果分欄，說明各能回答什麼問題。",
-    "limit": "接管戶數只能反映服務範圍，水質要看同期監測。"
+    "category": "優先",
+    "ids": [
+      "G-LT5213"
+    ],
+    "files": [
+      "lessons/sewage.csv"
+    ],
+    "activity": "分欄計算臺北市兩年接管戶數與 BOD 去除量的變化，說明為何還需要水質檢測。",
+    "limit": "接管規模與污染物去除量的單位和統計期間不同，不能相加或推定河水是否變乾淨。",
+    "evidence": "臺北市民國 113 至 114 年，年底累計接管戶數增加 11,398 戶，全年生化需氧量（BOD）去除量減少 7,784 公噸。",
+    "needed": "每欄各用 114 年減 113 年，標明戶或公噸。另查同地同期放流水濃度。",
+    "refs": [
+      "https://data.gov.tw/dataset/133194",
+      "https://data.gov.tw/dataset/133192"
+    ]
   },
   "Ae-Ⅲ-2": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "CU30"
+    ],
     "files": [],
-    "activity": "讀校園裝設攝影機的兩方意見，提出兼顧安全與隱私的安裝原則。",
-    "limit": ""
+    "activity": "讀核電資料，分別從空氣品質與廢棄物安全的角度，提出支持或質疑一項技術的理由。",
+    "limit": "角色立場屬課堂模擬，美國技術資料無法代表臺灣民意。",
+    "evidence": "美國能源資訊署將核電廠運轉時的空氣排放和放射性廢棄物分開討論。",
+    "needed": "各找一項資料依據，再查一則居民意見及一項政策回應。",
+    "refs": [
+      "https://www.eia.gov/energyexplained/nuclear/nuclear-power-and-the-environment.php"
+    ]
   },
   "Ae-Ⅲ-3": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "G3802"
+    ],
     "files": [],
-    "activity": "對讀無人機新規與修法理由，用自己的話寫出要防範的風險。",
-    "limit": ""
+    "activity": "替班級網站擬一行地圖署名，再從著作權法沿革追查網路傳播如何影響規範。",
+    "limit": "授權條款和國家法律效力不同，還須核對所用圖磚的提供者條款。",
+    "evidence": "《著作權法》第 3 條解釋公開傳輸。OpenStreetMap 的著作權頁列明使用資料時的署名要求。",
+    "needed": "資料提供者、授權名稱、公開傳輸的定義與修法理由。",
+    "refs": [
+      "https://www.openstreetmap.org/copyright",
+      "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0070017"
+    ]
   },
   "Af-Ⅲ-1": {
     "category": "補接",
@@ -285,18 +412,34 @@
     "limit": "陸域與海域保護率各用自己的面積作分母，兩個百分比不能相加。"
   },
   "Af-Ⅲ-2": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "CU04"
+    ],
     "files": [],
-    "activity": "讀同一場漁權爭議中兩國的聲明，圈出各自希望保有的利益。",
-    "limit": ""
+    "activity": "找出兩個有南極領土主張的國家，說明即使有利益競爭，仍可如何分享科學資料。",
+    "limit": "合作不代表領土爭議已解決，也不能推論已結成軍事同盟。",
+    "evidence": "南極條約秘書處列出七個提出領土主張的締約國，部分主張重疊。第 II、III 條說明科研合作，第 IV 條處理主張。",
+    "gap": "若要比較各自主張的範圍，還需各方地圖與聲明。",
+    "needed": "兩國名稱、主張內容與條約條號。",
+    "refs": [
+      "https://www.ats.aq/e/antarctictreaty.html"
+    ]
   },
   "Af-Ⅲ-3": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "CU24"
+    ],
     "files": [],
-    "activity": "從一則跨國救災報導畫出志工、民間團體和政府如何合作。",
-    "limit": ""
+    "activity": "從海地震後製圖專案找出志工能完成的任務，畫出資料如何交到救援者手中。",
+    "limit": "未查到的政府或救援團體分工請畫虛線，標為推想。",
+    "evidence": "OpenStreetMap 海地專案列有 2010 年 1 月 12 日地震後的製圖紀錄及協作入口。",
+    "needed": "任務、圖資來源、更新日期和能證明實際採用的救援紀錄。",
+    "refs": [
+      "https://wiki.openstreetmap.org/wiki/WikiProject_Haiti",
+      "https://www.openstreetmap.org/about"
+    ]
   },
   "Ba-Ⅲ-1": {
     "category": "保留",
@@ -316,11 +459,24 @@
     "limit": "臺中小樣區只代表圖框內的地表覆蓋，請先核對照片位置。"
   },
   "Bc-Ⅲ-1": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "H3806"
+    ],
     "files": [],
-    "activity": "讀兩個社群各自講述的節慶故事，替展品寫下習俗的由來與出處。",
-    "limit": ""
+    "activity": "比較兩個祭典與海洋、農作的關聯，查當地族人的敘事，為展覽寫一段說明。",
+    "limit": "自然環境只能解釋部分背景，還要尊重各地不同的歷史與意義。",
+    "evidence": "原民會的雅美族介紹可查蘭嶼飛魚祭，排灣族介紹可查小米收穫祭。",
+    "needed": "祭典、季節、生活方式與敘述者的社群。",
+    "refs": [
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/5839F78F6C869EE4D0636733C6861689/info.html?cumid=D0636733C6861689",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/67E3CC5AE2F10A8BD0636733C6861689/info.html?cumid=D0636733C6861689",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html"
+    ],
+    "reading": {
+      "title": "原民會｜雅美族的海洋生活",
+      "url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/5839F78F6C869EE4D0636733C6861689/info.html?cumid=D0636733C6861689"
+    }
   },
   "Bc-Ⅲ-2": {
     "category": "補充",
@@ -348,25 +504,56 @@
     "limit": "單期地表覆蓋無法顯示歷年變遷或法定土地用途。"
   },
   "Cb-Ⅲ-1": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "H3901"
+    ],
     "files": [],
-    "activity": "把臺灣開港和國際貿易事件排成年表，為兩者的關聯找一段史料。",
-    "limit": ""
+    "activity": "把兩件事排上時間線，查普羅民遮城在兩個政權下的用途，討論政權變動如何影響地方。",
+    "limit": "1661 年是來臺之年，圍城與投降的日期要分別查證。",
+    "evidence": "臺南市政府沿革記載 1624 年荷蘭人進入臺南及 1661 年鄭成功來臺。",
+    "gap": "地圖不能單獨證明政權更替原因，還要比對其他史料。",
+    "needed": "人物、事件、用途的史料出處和歷史地圖圖期。",
+    "refs": [
+      "https://www.tainan.gov.tw/cp.aspx?n=13291",
+      "https://gissrv4.sinica.edu.tw/gis/twhgis/",
+      "https://nchdb.boch.gov.tw/"
+    ]
   },
   "Cb-Ⅲ-2": {
-    "category": "補充",
-    "ids": [],
+    "category": "優先",
+    "ids": [
+      "H36K"
+    ],
     "files": [],
-    "activity": "從臺灣文化資產資料各選一處遺址與一項傳統技藝，設計兩張導覽卡。",
-    "limit": ""
+    "activity": "查臺灣一處考古遺址及一項傳統工藝，分別標出留下的物件與今天仍有人實踐的技術。",
+    "limit": "登錄時間不等於文化起源，不能依遺址位置推定當代族群。",
+    "evidence": "國家文化資產網可按考古遺址與傳統工藝兩類查找，統計單位分別為處與案。",
+    "needed": "所在地、年代、文化資產類別、指定或登錄理由與傳承者公開說明。",
+    "refs": [
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html",
+      "https://nchdb.boch.gov.tw/"
+    ],
+    "reading": {
+      "title": "國家文化資產網｜查考古遺址與傳統工藝",
+      "url": "https://nchdb.boch.gov.tw/"
+    }
   },
   "Cc-Ⅲ-1": {
-    "category": "補充",
-    "ids": [],
-    "files": [],
-    "activity": "比較兩個年代郵差的工作紀錄，說明新工具改變了哪一項服務。",
-    "limit": ""
+    "category": "優先",
+    "ids": [
+      "G-TN54010"
+    ],
+    "files": [
+      "lessons/post.csv"
+    ],
+    "activity": "挑一項自助設備能辦理的工作，對讀兩個年代的郵局服務紀錄，區分顧客與職員的角色。",
+    "limit": "同一單位管理不代表每處服務相同，也不能由設備數推估職員人數。",
+    "evidence": "臺北開封街與臺北北門自助郵局列出同一管理單位，但服務性質欄所列設備有別。",
+    "needed": "設備、管理單位、過去與現在由誰操作及資料日期。",
+    "refs": [
+      "https://data.gov.tw/dataset/7965"
+    ]
   },
   "Cc-Ⅲ-2": {
     "category": "補接",
@@ -491,16 +678,18 @@
   "地Ab-Ⅳ-3": {
     "category": "優先",
     "ids": [
-      "CU01"
+      "CU01",
+      "PH30"
     ],
     "files": [],
-    "activity": "依《領海及鄰接區法》第 3 條與《專屬經濟海域及大陸礁層法》第 2 條，從同一條基線標出 12 浬及 200 浬，畫概念示意圖，先不當成實際國界。",
-    "limit": "專屬經濟海域緊鄰領海外側，外緣距基線 200 浬。實際劃界須查公告與重疊主張，普通海岸線不能替代基線。",
+    "activity": "從同一基線標出領海外緣 12 浬與專屬經濟海域外緣 200 浬，再用 PH30 海域名稱和地名外框的東西經度，說明臺灣海峽與菲律賓海的相對位置。",
+    "limit": "兩種距離均從領海基線量起。PH30 是地名外框，只能輔助定位，不可用於量距、劃界或主張權利。",
     "needed": "兩法條文、行政院公告的基線版本，以及海域重疊時的劃界依據。",
     "refs": [
       "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000009",
       "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0000010"
-    ]
+    ],
+    "evidence": "《領海及鄰接區法》第 5、6 條和《專屬經濟海域及大陸礁層法》第 3、4 條可分別核對公告與重疊時的處理方式。"
   },
   "地Ab-Ⅳ-4": {
     "category": "補接",
@@ -588,8 +777,15 @@
     "limit": "簡介未呈現所有部落與當代生活，不能憑族名推斷個人參與何種祭典。",
     "needed": "各祭典的族人自述、地點、時間和紀錄者身分。",
     "refs": [
-      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html"
-    ]
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/67E3CC5AE2F10A8BD0636733C6861689/info.html?cumid=D0636733C6861689",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/DBADF0287998968BD0636733C6861689/info.html?cumid=D0636733C6861689"
+    ],
+    "evidence": "阿美族介紹以稻作收穫為線索，排灣族介紹則提到小米。祭典名稱、季節和地方差異可分欄記錄。",
+    "reading": {
+      "title": "原民會｜阿美族的豐年祭",
+      "url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/DBADF0287998968BD0636733C6861689/info.html?cumid=D0636733C6861689"
+    }
   },
   "地Ad-Ⅳ-4": {
     "category": "補接",
@@ -675,8 +871,14 @@
     "limit": "簡介只提供背景，規定效力與部落立場均需另證。勿標示未公開的採集點。",
     "needed": "規定名稱與適用海域、生效日期、部落公開聲明和發布日期。",
     "refs": [
-      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html"
-    ]
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/index.html",
+      "https://www.cip.gov.tw/zh-tw/tribe/grid-list/5839F78F6C869EE4D0636733C6861689/info.html?cumid=D0636733C6861689"
+    ],
+    "evidence": "原民會雅美族頁可查蘭嶼和飛魚祭。祭儀規範與政府公告的海域禁限措施應各列一欄。",
+    "reading": {
+      "title": "原民會｜雅美族的生活與祭儀",
+      "url": "https://www.cip.gov.tw/zh-tw/tribe/grid-list/5839F78F6C869EE4D0636733C6861689/info.html?cumid=D0636733C6861689"
+    }
   },
   "地Ba-Ⅳ-1": {
     "category": "補接",
@@ -723,12 +925,14 @@
       "CU03"
     ],
     "files": [],
-    "activity": "查中國國家統計局 2023 年公報，將東部與西部生產毛額 （單位為十億元人民幣）65,208.4 和 26,932.5相除，對照兩區年增率 5.4% 和 5.5%。",
+    "activity": "查中國國家統計局 2023 年公報，將東、西部生產毛額 65,208.4 與 26,932.5（十億元人民幣）相除，再比較年增率 5.4% 與 5.5%。核對註 20 的區域定義。",
     "limit": "公報按大區彙總。總量倍數與成長率回答不同問題，不能當作兩省人均所得差距。",
     "needed": "同一版公報的區域範圍、總量單位及年增率。增速之差以百分點表示。",
     "refs": [
-      "https://www.stats.gov.cn/english/PressRelease/202402/t20240228_1947918.html"
-    ]
+      "https://www.stats.gov.cn/english/PressRelease/202402/t20240228_1947918.html",
+      "https://www.stats.gov.cn/sj/zxfb/202402/t20240228_1947915.html"
+    ],
+    "evidence": "按公報列值，東部總量約為西部 2.42 倍，西部年增率高出 0.1 個百分點。"
   },
   "地Bb-Ⅳ-3": {
     "category": "補接",
@@ -844,10 +1048,11 @@
     "files": [],
     "activity": "查東京國立博物館 2014 年 6 月 24 日至 9 月 15 日臺北故宮藏品展，標示借展起訖地與展期，另查一項日本來臺展覽。",
     "limit": "展覽紀錄可證明交流事件，未提供文化接受程度或雙向旅客人次。",
-    "needed": "出借館與展館所在城市、展品名稱及實際展期。",
+    "needed": "分列出借館、展館、全展日期和單件展期，再核對反向借展的館方紀錄。",
     "refs": [
       "https://www.tnm.jp/modules/r_free_page/index.php?id=1647&lang=en"
-    ]
+    ],
+    "evidence": "展覽頁的 Jadeite Cabbage 條目列翠玉白菜展期為 2014 年 6 月 24 日至 7 月 7 日，短於全展。"
   },
   "地Be-Ⅳ-1": {
     "category": "補接",
@@ -904,14 +1109,17 @@
       "H3902",
       "CU06"
     ],
-    "files": [],
+    "files": [
+      "lessons/heritage.csv"
+    ],
     "activity": "對讀大都會藝術博物館的倭馬亞時期藝術與伊斯蘭藝術專文，在地圖標出耶路撒冷圓頂清真寺與大馬士革清真寺，核對文中 691 年及 706 年的記載。",
     "limit": "專文所列年代須按原文理解，不宜一概標為完工年。兩座建築不能代表各地穆斯林生活。",
-    "needed": "每座建築的城市、年代和選址或工藝線索，列出原文段落。",
+    "needed": "依編號查兩座古城的登錄年，與專文的建築年代分欄，再各摘一項選址線索。",
     "refs": [
       "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750",
       "https://www.metmuseum.org/essays/the-nature-of-islamic-art"
-    ]
+    ],
+    "evidence": "大都會藝術博物館專文標示耶路撒冷圓頂清真寺（691）與大馬士革清真寺（706）。UNESCO 148、20 號是所在古城的登錄項目。"
   },
   "地Bf-Ⅳ-3": {
     "category": "補接",
@@ -932,10 +1140,11 @@
     "files": [],
     "activity": "在納斯里德王朝專文搜尋 lusterware，標出馬拉加與馬尼塞斯，畫出西班牙金屬光澤陶器影響義大利製陶的示意箭頭。",
     "limit": "工藝影響的箭頭無法還原工匠實際移動路線，器物外觀也不能證明製作者的信仰。",
-    "needed": "兩處製陶中心、時期和工藝傳播的文字依據。",
+    "needed": "在 lusterware 段落分別找出生產中心轉移和跨區影響的證據，再標出哪些箭頭僅是示意。",
     "refs": [
       "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492"
-    ]
+    ],
+    "evidence": "專文指出至十五世紀，馬尼塞斯取代馬拉加成為主要生產中心，並提到西班牙製品對義大利 maiolica 的影響。"
   },
   "地Bg-Ⅳ-1": {
     "category": "補接",
@@ -967,7 +1176,8 @@
       "https://www.metmuseum.org/art/collection/search/318622",
       "https://www.metmuseum.org/essays/african-influences-in-modern-art"
     ],
-    "gap": "對照館方與原社群的詮釋時，需辨認每件作品的用途、歷史脈絡及流轉過程。"
+    "gap": "對照館方與原社群的詮釋時，需辨認每件作品的用途、歷史脈絡及流轉過程。",
+    "evidence": "館藏號 1978.412.323 的面具與貝寧王國王室有關。館方用推測語氣描述佩戴場合，應保留這項不確定性。"
   },
   "地Bg-Ⅳ-3": {
     "category": "補接",
@@ -989,11 +1199,17 @@
     "files": [],
     "activity": "查公平貿易組織的迦納與象牙海岸可可案例，在價格表按產地、生效日、交易條件與單位分列最低價格和溢價。",
     "limit": "最低價格與合作社溢價不能直接相加當作農戶淨收入，仍需交易量、收購紀錄與生產成本。",
-    "needed": "產地、認證規格、生效日、交貨條件、幣別、重量單位與兩項費率。",
+    "needed": "查 Cocoa beans 的一般品項、SPO、FOB、每公噸、幣別與生效日。未換算同日匯率前不可直接比較數字。",
     "refs": [
       "https://www.fairtrade.org.uk/farmers-and-workers/cocoa/",
-      "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html"
-    ]
+      "https://www.fairtrade.net/en/why-fairtrade/how-we-do-it/standards/fairtrade-minimum-price-and-premium-information.html",
+      "https://www.fairtrade.net/content/dam/fairtrade/global/minimum-price-table/Fairtrade_Minimum_Price_and_Premium_Table_EN_PUBLIC.pdf"
+    ],
+    "evidence": "公平貿易價格表將最低價格與溢價分欄。按 2026 年 9 月 1 日生效的普通可可豆小農組織 FOB 條目，迦納用美元，象牙海岸用歐元。",
+    "reading": {
+      "title": "公平貿易最低價格與溢價｜原表（PDF）",
+      "url": "https://www.fairtrade.net/content/dam/fairtrade/global/minimum-price-table/Fairtrade_Minimum_Price_and_Premium_Table_EN_PUBLIC.pdf"
+    }
   },
   "地Bh-Ⅳ-1": {
     "category": "補接",
@@ -1099,7 +1315,8 @@
     "refs": [
       "https://www.tainan.gov.tw/cp.aspx?n=13291",
       "https://gissrv4.sinica.edu.tw/gis/twhgis/"
-    ]
+    ],
+    "evidence": "臺南市政府列出 Taioan、Taiouan、Taivuan 等拼寫。先辨認文中所指的社名，再核對不同圖期所指的地方或行政範圍。"
   },
   "地Ca-Ⅳ-2": {
     "category": "優先",
@@ -1125,11 +1342,12 @@
     "files": [],
     "activity": "由臺南市政府舊稱表查鹽水區的月港、月津兩名，以古地圖核對聚落與水道位置，再查地方文史記載。",
     "limit": "舊稱與俗稱未必是正式行政名。僅憑漢字和水道位置無法判斷語源或族群。",
-    "needed": "舊稱的出處、地圖年代、水道位置與一則地方記述。",
+    "needed": "記下最早能查到的圖期、圖上的寫法、近旁水道與地方文史說法，未查到的年代留白。",
     "refs": [
       "https://www.tainan.gov.tw/cp.aspx?n=13293",
       "https://gissrv4.sinica.edu.tw/gis/twhgis/"
-    ]
+    ],
+    "evidence": "市府將月港、月津並列在「地名舊稱／俗稱」欄，沒有交代兩名的先後次序。"
   },
   "地Ca-Ⅳ-4": {
     "category": "補接",
@@ -1669,13 +1887,18 @@
     "ids": [
       "H36A"
     ],
-    "files": [],
+    "files": [
+      "lessons/heritage.csv"
+    ],
     "activity": "從 UNESCO 名錄找出馬六甲與喬治市聯合登錄項目及越南會安古城，比較登錄年，再以兩地有出處的街景記錄建築與招牌。",
     "limit": "聯合登錄的一個座標無法涵蓋兩座城市。登錄年不是建城年，街景也不能推定居民族籍。",
     "needed": "兩項世界遺產的名稱、登錄年、範圍及各一張可辨日期和地點的照片。",
     "refs": [
-      "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d"
-    ]
+      "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d",
+      "https://whc.unesco.org/en/list/948/",
+      "https://whc.unesco.org/en/list/1223/"
+    ],
+    "evidence": "名錄 948 號會安古城登錄於 1999 年，1223 號馬六甲與喬治市聯合項目登錄於 2008 年，相差 9 年。"
   },
   "地Cc-Ⅴ-3": {
     "category": "補接",
@@ -1758,16 +1981,19 @@
       "CU07",
       "CU06"
     ],
-    "files": [],
+    "files": [
+      "lessons/heritage.csv"
+    ],
     "activity": "對讀格拉納達阿爾罕布拉宮與耶路撒冷圓頂清真寺的裝飾與空間用途，再查一座南亞清真寺作區域對照。",
     "limit": "宗教建築與王宮用途不同，不能把所有差異都歸因於地域或信仰。",
-    "needed": "建築所在地、年代、用途與可核對的圖像記錄，分開比較功能和裝飾。",
+    "needed": "比對名錄登錄全名與建築名稱，再記下建築用途、裝飾、年代和圖片來源。",
     "refs": [
       "https://www.metmuseum.org/essays/the-nature-of-islamic-art",
       "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492",
       "https://www.metmuseum.org/essays/the-art-of-the-umayyad-period-661-750"
     ],
-    "gap": "仍需核對兩座建築的改建年代。比較地域差異時，應另配功能相近的案例。"
+    "gap": "仍需核對兩座建築的改建年代。比較地域差異時，應另配功能相近的案例。",
+    "evidence": "格拉納達 314 號和耶路撒冷 148 號登錄的範圍都超過單棟建築。館方專文可用於區分宮廷活動和宗教用途。"
   },
   "地Ce-Ⅴ-3": {
     "category": "補接",
@@ -1811,7 +2037,8 @@
     "needed": "棉產量占比的年份及分母、工廠所在區域和可查證的商品流向。",
     "refs": [
       "https://www.metmuseum.org/essays/industrialization-and-conflict-in-america-1840-1875"
-    ]
+    ],
+    "evidence": "搜尋 two-thirds 可找到產量分母及兩處工廠區域。示意箭頭可標流向，缺運量時不可用線寬表示比重。"
   },
   "地Cf-Ⅴ-3": {
     "category": "補接",
@@ -1907,7 +2134,8 @@
     "refs": [
       "https://www.metmuseum.org/art/collection/search/318622"
     ],
-    "gap": "若延伸至拉丁美洲或其他殖民地，須另查當地史料和文物取得經過。"
+    "gap": "若延伸至拉丁美洲或其他殖民地，須另查當地史料和文物取得經過。",
+    "evidence": "在館藏號 1978.412.323 的 Provenance 欄追查 1897 年與 1909 年的經手人，另讀 Credit Line 記錄的捐贈資訊。"
   },
   "地Ch-Ⅴ-4": {
     "category": "補接",
@@ -2237,8 +2465,10 @@
     "limit": "官方沿革不能替代社群觀點。不同年代名稱與多種在地語言須分開處理，勿代替社群指定唯一正名。",
     "needed": "官方與社群兩張圖的作者、年代、標名、語言和使用目的。",
     "refs": [
-      "https://www.nps.gov/dena/learn/historyculture/denali-origins.htm"
-    ]
+      "https://www.nps.gov/dena/learn/historyculture/denali-origins.htm",
+      "https://wiki.openstreetmap.org/wiki/Names"
+    ],
+    "evidence": "美國國家公園管理局將 Denali 追溯至 Koyukon 語 deenaalee，並說明山名與公園名稱各有沿革。"
   },
   "地Gb-Ⅴ-1": {
     "category": "補接",
@@ -2415,10 +2645,16 @@
     "files": [],
     "activity": "讀紐西蘭 Te Papa 博物館的毛利月曆介紹，列出播種、捕魚與月相的關係，提出一項可用當地資源監測資料檢驗的永續假設。",
     "limit": "不同社群的月初認定有別。知識與作業時序的關聯不能證明資源已恢復，另須社群同意和長期觀測。",
-    "needed": "兩則月相及相關活動記錄，另查同地同季的資源量或監測資料。",
+    "needed": "記下月初定義、捕魚時序的社群資料與同海域跨年資源量。博物館總覽不能提供漁獲趨勢。",
     "refs": [
+      "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/maori/maramataka-maori-calendar",
       "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori"
-    ]
+    ],
+    "evidence": "Te Papa 指出多數部族以新月 Whiro 為月初，部分以滿月 Rākaunui 為月初。日期對照前須確認地方曆法。",
+    "reading": {
+      "title": "Te Papa｜毛利月曆",
+      "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/maori/maramataka-maori-calendar"
+    }
   },
   "地Ja-Ⅴ-1": {
     "category": "補接",
@@ -2653,9 +2889,14 @@
     "limit": "兩卡共用博物館入口，不能相互驗證。仍須兩期社群材料，不得由當代介紹倒推知識流失。",
     "needed": "兩期經授權且可比較的敘事，記錄者、年代及工具使用情境。",
     "refs": [
-      "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori",
-      "https://www.maorilandcourt.govt.nz/en/maori-land/"
-    ]
+      "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/maori/maramataka-maori-calendar",
+      "https://www.tepapa.govt.nz/discover-collections/read-watch-play/maori"
+    ],
+    "evidence": "Te Papa 說明毛利月曆用於栽種和捕魚。比較兩期前，先確認使用者所指的月初與季節。",
+    "reading": {
+      "title": "Te Papa｜毛利月曆",
+      "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/maori/maramataka-maori-calendar"
+    }
   },
   "地Ma-Ⅴ-3": {
     "category": "優先",
@@ -2702,7 +2943,8 @@
     "needed": "作品名稱、創作年代與地點、對照影像的拍攝位置和年代。",
     "refs": [
       "https://www.metmuseum.org/art/collection/search/436535"
-    ]
+    ],
+    "evidence": "大都會藝術博物館館藏號 1993.132 是 1889 年的橫幅油畫。核對作品編號，以免混入同年其他版本。"
   },
   "地Mb-Ⅴ-3": {
     "category": "優先",
@@ -2710,14 +2952,18 @@
       "H36A",
       "CU07"
     ],
-    "files": [],
+    "files": [
+      "lessons/heritage.csv"
+    ],
     "activity": "核對 UNESCO 名錄中格拉納達阿爾罕布拉宮等地的 1984 年登錄紀錄，對讀王城歷史專文，再查當地管理計畫，提出一項兼顧保存與現代使用的條件。",
     "limit": "登錄年份與營建年代不同，單一定位點也不能代表完整保護範圍。現況和居民需求另須查證。",
     "needed": "世界遺產登錄範圍、王城歷史、現行管理措施及地方使用需求。",
     "refs": [
       "https://data.unesco.org/api/explore/v2.1/catalog/datasets/whc001/exports/json?select=name_en,id_no,category,date_inscribed,region,iso_codes,geo_point_2d",
-      "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492"
-    ]
+      "https://www.metmuseum.org/essays/the-art-of-the-nasrid-period-1232-1492",
+      "https://whc.unesco.org/en/list/314/"
+    ],
+    "evidence": "名錄 314 號的首次登錄年是 1984 年，UNESCO 個案頁另列 1994 年擴展。請把兩次紀錄分開。"
   },
   "地Mc-Ⅴ-1": {
     "category": "補充",

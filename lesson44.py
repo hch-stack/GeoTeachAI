@@ -18,6 +18,7 @@ class Lessons:
         self.review=read('lesson-links.json')
         assert set(codes)==self.review.keys()
         self.layers={'spatial/'+r['file']:r for r in read('spatial/layers.json').values()}
+        self.extracts=read('lessons/extracts.json')
         self.names=read('place-names.json')['stations']
         self.stock=defaultdict(list)
         for row in read('stock41/index.json'):
@@ -63,6 +64,10 @@ class Lessons:
 
     def layer(self,path):
         url=self.site+path
+        if path in self.extracts:
+            data=self.extracts[path]
+            return dict(id=path,url=url,csv=url,details=self.site+'lessons/extracts.json',
+                        **{k:data[k] for k in ('title','period','unit','source','quality','limit','license')})
         if path=='lessons/wals.csv':
             return dict(id=path,title='南島語言參考點｜阿美語、泰雅語、排灣語與毛利語',period='WALS v2020.6（版本，非調查年）',
                 quality='四筆六欄已與版本原表核對',source='https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf/languages.csv',
@@ -81,8 +86,9 @@ class Lessons:
         cfg=self.review[code]
         ids=list(dict.fromkeys(cfg['ids']+item['ids']))
         resources=[self.layer(p) for p in cfg['files']]+[self.card(k) for k in ids]
-        # Prefer a reviewed card over contextual layers, except the CWA normals.
+        # A short classroom extract takes priority over the general source card.
         def order(r):
+            if r['id'] in self.extracts:return 0
             if r['id']=='inquiry/normal.csv' and code!='地Cb-Ⅳ-1':return 0
             if r['id'] in cfg['ids']:return 1
             if r['id'] in cfg['files']:return 2
@@ -106,7 +112,9 @@ class Lessons:
         page=self.site+'lessons/'+slug+'.html'
         for key in ids:
             self.backlinks[key].append(code)
-        return dict(primary=primary,ids=ids,resources=resources,needed=cfg.get('needed',''),references=refs,activity=cfg['activity'],caution=cfg['limit'],
+        return dict(primary=primary,ids=ids,resources=resources,
+                    **{k:cfg[k] for k in ('evidence','reading') if k in cfg},
+                    needed=cfg.get('needed',''),references=refs,activity=cfg['activity'],caution=cfg['limit'],
                     url=page,coverage='課堂活動' if not primary else '可下載試算' if any(x.get('csv') for x in resources)
                     else '圖層輔助' if cfg['files'] else '須查原站')
 
@@ -116,6 +124,7 @@ class Lessons:
         if r.get('csv'):links.append(anchor(r['csv'],'下載 CSV'))
         links.append(anchor(r['source'],'原始來源'))
         if r.get('license'):links.append(anchor(r['license'],'授權條款'))
+        if r['id'] in self.extracts:links.append(anchor(r['details'],'節錄與署名'))
         if 'figure' in r:
             f=r['figure']
             links.extend([anchor(f['svg'],'現成圖'),anchor(f['bw'],'黑白圖')])
@@ -134,7 +143,12 @@ class Lessons:
         plan=item['selection']
         rows=plan['resources']
         part='<section class="selection"><p><b>試著做　</b>'+e(plan['activity'])+'</p>'
-        if plan['primary']:
+        if plan.get('evidence'):
+            part+='<p><b>核對線索　</b>'+e(plan['evidence'])+'</p>'
+        reading=plan.get('reading')
+        if reading:
+            part+='<p><b>先讀原文　</b>'+anchor(reading['url'],reading['title'])+'</p>'
+        elif plan['primary']:
             part+='<h3>先看這份資料</h3>'+self.resource(rows[0])
         if plan['primary']=='lessons/wals.csv':
             import csv
@@ -147,9 +161,22 @@ class Lessons:
             companions=[r for r in rows[1:] if r.get('csv')]
             if companions:
                 part+='<p>搭配下載　'+'　'.join(anchor(r['csv'],r['title']+'（'+str(r['period'])+'，CSV）') for r in companions)+'</p>'
-            refs=[u for u in plan['references'] if not rows or u!=rows[0]['source']]
+            shown={rows[0]['source']} if rows else set()
+            if reading:shown.add(reading['url'])
+            refs=[u for u in plan['references'] if u not in shown]
             if refs:
                 def refname(u):
+                    labels={'A0000001':'中華民國憲法','L0070021':'菸害防制法','H0070001':'國民教育法',
+                            'J0170001':'消費者保護法','J0070017':'著作權法','nchdb.boch':'國家文化資產網',
+                            'appeal.cpc':'行政院消費者保護會','chepb.gov':'彰化縣管制公告',
+                            'DBADF028':'阿美族','67E3CC5A':'排灣族','5839F78F':'雅美族',
+                            'maramataka':'毛利月曆','fairtrade/global':'公平貿易價格表（PDF）',
+                            'fairtrade.net':'最低價格與溢價','stats.gov.cn/sj':'2023 年公報中文版',
+                            'list/314/':'格拉納達','list/1223/':'馬六甲與喬治市','list/948/':'會安古城',
+                            'dataset/133192':'臺北市污水處理原表','318622':'貝寧王國面具',
+                            'the-art-of-the-umayyad':'倭馬亞時期藝術','nature-of-islamic':'伊斯蘭藝術概論'}
+                    for pattern,name in labels.items():
+                        if pattern in u:return name
                     if 'flood_200mm' in u:return '24 小時 200 毫米 SHP'
                     if 'flood_300mm' in u:return '12 小時 300 毫米 SHP'
                     if 'A0000010' in u:return '專屬經濟海域及大陸礁層法'
@@ -172,7 +199,7 @@ class Lessons:
             part+='<p>以課堂活動為主，無須搭配統計表。</p>'
         elif plan['coverage'] in ('須查原站','圖層輔助'):
             part+='<p>目前沒有可直接回答整題的試算表。'+e(item['gap'])+'</p>'
-        others=rows[1:] if plan['primary'] else rows
+        others=rows[1:] if plan['primary'] and not reading else rows
         if others:
             part+='<details><summary>相關資料與圖層（'+str(len(others))+'）</summary>'
             part+=''.join(map(self.resource,others[:5]))

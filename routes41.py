@@ -21,7 +21,9 @@ def write(path,lines):
 
 def publish(cards,outlines,stock):
     top=['GeoTeachAI 直接製圖。選相符的連結，完整保留 ? 與 & 後的參數。製圖網址請勿改成搜尋語句。']
-    top.extend(['缺資料先說明差異，替代圖不可冒充原題。依主題找圖與查證 '+ROOT+'alternatives.txt',
+    top.extend(['農業、城市氣候、世界統計按主題讀取 '+SITE+'quick/index.json',
+                '地形、降水與板塊樣線及練習圖 '+SITE+'nature46/index.html',
+                '缺資料先說明差異，替代圖不可冒充原題。依主題找圖與查證 '+ROOT+'alternatives.txt',
                 '非洲氣候、澳洲與臺灣降雨、尼羅河 '+SITE+'nature42/index.html',
                 '各國第一級行政區版本、越南改制後 34 單位 '+SITE+'boundary42/index.html',
                 '鳳梨歷年收量、落花生、香蕉結實面積、茶葉 '+SITE+'farm42/index.html'])

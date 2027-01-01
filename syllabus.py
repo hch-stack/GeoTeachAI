@@ -121,6 +121,10 @@ def generate(cards,site,page,link,dump):
         body+='</details>'
         plan=item['selection']
         prompt=f"請協助我教{stage}「{code} {content}」。{plan['activity']}\n請開啟 {plan['url']} 或 {item['url']} 先看 selection.primary 與 resources，核對原始來源、地區、年份和單位。{plan['caution']}{item['gap']} 有合適資料時請用 Python 製圖，或提供符合條件的現成圖與完整製圖網址。缺資料請明說，勿推測數值或因果。"
+        if plan.get('reading'):
+            prompt+= '\n本題優先查閱原文。'+plan['reading']['title']+' '+plan['reading']['url']
+        if plan.get('evidence'):
+            prompt+='\n請對照原文查核這項線索。'+plan['evidence']+'\n查證網址　'+'　'.join(plan['references'])
         if plan['needed']:
             prompt+='\n請逐項說明能核對與待補的證據。'+plan['needed']
         if code in extra:
@@ -129,7 +133,7 @@ def generate(cards,site,page,link,dump):
         body+=f'<p>'+link(item['official'],'課綱原文 · 第 '+str(item['page'])+' 頁')+'　'+link('participate.html?type=suggest&code='+code,'推薦這一條的資料')+'</p></details>'
     body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=45"></script>'
     picks.finish(dump)
-    lookup['instructions']='先讀 page 精簡網頁或 url 內的 selection。primary 是優先資料，resources 含來源、圖層與製圖範例，範例不代表整題答案。'+lookup['instructions']
+    lookup['instructions']='先讀 page 精簡網頁或 url 內的 selection。若有 reading 請先讀指定原文，evidence 是核對線索。primary 是優先資料，resources 含來源、圖層與製圖範例，範例不代表整題答案。'+lookup['instructions']
     dump('api/lessons.json',lookup)
     source['note']=note
     dump('api/curriculum.json',source)

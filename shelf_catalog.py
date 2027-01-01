@@ -190,12 +190,13 @@ def publish():
                 charts=sum(map(len,charts.values())),studio=len(maps),stats=len(stats),quality=quality['counts'])
     save('shelf/index.json',dict(policy=POLICY,caution=CAUTION,start=ROOT+'start.txt',counts=counts,
          note='各製圖工具設定重疊，不能相加為成圖數。空白圖及專題圖分列。',cards=ROOT+'cards.json',
-         direct=ROOT+'routes.txt',alternatives=ROOT+'alternatives.json',ready=dict(farm=SITE+'farm42/index.json',nature=SITE+'nature42/index.html',regions=SITE+'boundary42/index.json',tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
+         quick=SITE+'quick/index.json',transects=SITE+'nature46/index.json',direct=ROOT+'routes.txt',alternatives=ROOT+'alternatives.json',ready=dict(farm=SITE+'farm42/index.json',nature=SITE+'nature42/index.html',regions=SITE+'boundary42/index.json',tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
          settings=dict(studio=SITE+'studio/maps.json',statistics=SITE+'api/stat-all.json',charts=SITE+'api/charts.json',core=SITE+'core/index.json'),
          sources=SITE+'official/sources.json',quality=SITE+'guide/quality.json',topics=SITE+'guide/topics.json',groups=subjects))
     text=f"""GeoTeachAI｜找圖、找資料、查證。{POLICY}
 缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 {ROOT}alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 {ROOT}routes.txt
+農業、氣候、世界統計按主題查原值及製圖 {SITE}quick/index.json
 現成圖表（彩色、黑白、原站與調整設定） {SITE}stock41/index.html
 世界人口密度 2024 年 {cards['WB-EN.POP.DNST']['charts']['2024']}
 全球板塊界線與地震震央 {SITE}stock41/plates.svg 核對範圍 {SITE}stock41/plates.json

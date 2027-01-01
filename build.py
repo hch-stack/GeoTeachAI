@@ -250,6 +250,8 @@ extra['start']=site+'START.md'
 extra['lessons']=site+'api/lessons.json'
 extra['curriculum']=site+'api/curriculum.json'
 extra['direct_maps']=site+'shelf/find.html'
+extra['quick_topics']=site+'quick/index.json'
+extra['nature_transects']=site+'nature46/index.json'
 extra['paired_climate']=site+'atlas45/index.json'
 extra['lesson_html']=site+'lessons/'
 extra['lesson_by_card']=site+'api/by-card.json'
@@ -564,8 +566,12 @@ teaching_guide.publish()
 import farm42, nature42, boundary42
 farm42.publish()
 nature42.publish()
+import nature46
+nature46.publish()
 boundary42.publish()
 import stock41
 stock41.publish()
 import shelf_catalog
 shelf_catalog.publish()
+import quick46
+quick46.publish()

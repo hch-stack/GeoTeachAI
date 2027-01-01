@@ -49,7 +49,7 @@ class Direct45(unittest.TestCase):
         refs=load('lesson-links.json')
         rows=load('api/curriculum.json')['items']
         revised=[r for r in rows if r['selection'].get('needed')]
-        self.assertEqual(len(revised),33)
+        self.assertEqual(len(revised),52)
         for r in revised:
             s=r['selection']
             self.assertEqual(refs[r['code']]['category'],'優先')
