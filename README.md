@@ -56,6 +56,8 @@ concepts.json + 查證紀錄 + 圖層與製圖設定 ─────────
 | [core/index.json](core/index.json) | **核心資料庫**。按 `batches[].url` 讀取分組，或在 [core/search.json](core/search.json) 依 `format` 解析欄位，再讀 `core/{batch}.json`。卡片提供 CSV、JSON、摘要與可用圖表。 |
 | [guide/topics.json](guide/topics.json) | 教學詞彙、同義詞、相關主題及課綱代碼。`related` 只供探索，不能據此替換統計指標。 |
 | [guide/quality.json](guide/quality.json) | 以 `cards[id]` 查狀態，依 `legend` 解碼，再讀 `evidence[id]` 的查證日期、範圍或版本。 |
+| [guide/wdi48.json](guide/wdi48.json) | WDI 原表逐格比對，含原檔雜湊、年份、數值與空白數。查證範圍限本站摘錄。 |
+| [quick/methods.json](quick/methods.json) | 沒有預設圖的指標依建議圖表分組。讀取單卡的 `chart_review`，不可當作已登錄網址。[方法與更新](docs/library.md#世界銀行原表核對與無預設圖指標) |
 
 ### 查證狀態
 

@@ -121,7 +121,11 @@ def publish():
             alternatives[k].append({f:entry[f] for f in ['title','use','limit','url']})
     compare=related41.links()
     assert compare.keys()<=cards.keys()
-    import wdi47
+    import wdi47, check_wdi48
+    rules=check_wdi48.recommendations()
+    geo={r[0] for r in load('geo/world.json') if not r[0].startswith('_')}
+    if set(rules)!={k for k in wdi47.LABELS if not cards[k]['charts']}:
+        raise ValueError('請複核沒有預設圖的指標清單')
     groups=defaultdict(list)
     directory={}
     for key,a in answers.items():
@@ -151,6 +155,10 @@ def publish():
             z=wdi47.LABELS[key]
             directory[key]['title_zh']=z['zh']
             record.update(title_zh=z['zh'],keywords=z['keywords'],quick=SITE+'quick/'+key+'.html')
+            if key in rules:
+                assessment=check_wdi48.assess(load('library/data/world/'+key+'.json'),rules[key],geo)
+                assessment['coverage_fields']=['year','non_null','mapped','distinct_mapped']
+                record['chart_review']=assessment
             if 'note' in z:
                 record['reading_note']=z['note']
         if key=='G-WB5104':

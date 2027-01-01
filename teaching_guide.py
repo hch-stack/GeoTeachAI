@@ -88,6 +88,8 @@ def quality():
             if coverage.get(k)=='C':
                 coverage[k]='B'
                 evidence[k]=dict(date=proof['date'], scope=scope, checks=checks, source=SITE+path)
+    import check_wdi48
+    check_wdi48.apply(coverage,evidence,SITE)
     if coverage.keys() != load('answers/cards.json').keys():
         raise ValueError('查證清單與全庫不一致')
     return dict(legend=LEGEND, wdi_audit=SITE+'guide/wdi-check.json', note='version 是原表版本日期，非查證日。沒有 date 代表未留查證日期。B 不表示獨立雙來源。',

@@ -71,3 +71,13 @@
 其他主題每頁最多 10 卡。source 為第一個來源，完整來源及核對範圍見 settings 指向的資料卡。quality 對應全庫索引的 legend。values 為原值閱讀頁，csv 是下載網址。plots 僅列既有圖表設定，疊圖選項另見資料卡 settings.maps。資料卡標為 D 或 E 時只提供來源或連線說明，不推論完整數據。測站比較請查兩期年份及有效觀測年數。
 
 [世界銀行中英對照表](../wdi-zh.tsv) 以指標代碼為鍵，en 保留來源英文名稱，zh 是 GeoTeachAI 教學譯名，keywords 是相關詞，不能充當等義指標。譯名與教學詞彙依本站自寫文字條款使用。原始定義、授權及數值仍以個別來源為準。更換原表後須核對原名、單位、分母、價格基期與模型版本，再執行 `python build.py` 和 `python -m unittest test_catalog47 test_quick46`。來源名稱或代碼不符時建置會中止。
+
+## 世界銀行原表核對與無預設圖指標
+
+[查證紀錄](../guide/wdi48.json) 涵蓋本站各 WDI 摘錄表，與既有原目錄的查證紀錄分開。每張卡的 `quality.proof` 記錄原始網址、原表檔案日期、查核日期、比對範圍及有值與空白格數。原表檔案日期取自 ZIP 的 WDICSV.csv 成員，與統計年份分開。B 級只代表同源摘錄相符，不能當作獨立測量或全世界完整普查。
+
+1. 從[世界銀行](https://databank.worldbank.org/data/download/WDI_CSV.zip)取得整批原表並存於倉庫外。執行 `python check_wdi48.py /path/to/WDI_CSV.zip` 產生待審紀錄。保留原壓縮檔雜湊，原站會更新同一網址的檔案。
+2. 以英文名稱、指標代碼、經濟體及年份比對本站 CSV 和 JSON。只查本站已選錄的列與年份，不推斷未選錄範圍。數值採十進位比較，微小精度差單列，任何差異均不自動升級。新增值、消失的值、缺列和數值修訂分開記錄。原表與本站資料若有出入，先核對版本，請勿自動覆寫。
+3. 執行 `python build.py` 後用 `python -m unittest test_wdi48 test_quick46 test_catalog47` 複核。一般建置離線重驗檔案雜湊、欄位、筆數和核對紀錄，不重抓原表。數據改版時須重新比對。
+
+[製圖評估](../quick/methods.json) 依 [指標規則](../wdi-methods.tsv) 分組。讀取 `shelf/item/{id}.json` 的 `chart_review`，逐年 coverage 依次為年份、有值經濟體數、配對到底圖數及配對後相異數值個數。longest_series 為單一經濟體最多有值期數，未必連續。這些卡的 default_url 為 null，僅供下載後另行繪圖。即使能配對底圖也不表示適合畫地圖。時間圖橫軸用實際年份，缺年不連線。若原表有異常，保留原值並註記，待來源釐清後再繪圖。

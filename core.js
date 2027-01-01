@@ -222,7 +222,7 @@ async function openCard(c,batch,translations){
   a.textContent=label
   $('source').after(a)
  }
- if(c.english)companion('quick/'+c.id+'.html','查年份與製圖')
+ if(c.english)companion('quick/'+c.id+'.html',Object.keys(c.charts).length?'查年份與製圖':'查圖表建議與限制')
  if(c.html)companion(c.html.replace('https://hch-stack.github.io/GeoTeachAI/',''),'讀完整靜態表')
  if(c.group==='annual'){
   $('source').textContent='出生、死亡來源 '+c.source.split('/').pop()

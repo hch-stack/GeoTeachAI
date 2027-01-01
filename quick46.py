@@ -141,6 +141,7 @@ def climate(keys,stock):
 def world(keys):
     geo={r[0] for r in load('geo/world.json')}
     by_topic=defaultdict(list)
+    methods=defaultdict(list)
     common=[]
     for key in sorted(keys):
         d=load('library/data/world/'+key+'.json')
@@ -165,13 +166,21 @@ def world(keys):
         z=wdi47.LABELS[key]
         if z['en']!=title:
             raise ValueError('指標原名有異動，需重核譯名 '+key)
-        note='世界銀行 WDI · '+d['code']+'。'+z.get('note','')+proof(c)+'。僅計本表有值的經濟體。'
+        note='世界銀行 WDI · '+d['code']+'。'+z.get('note','')+proof(c).rstrip('。')+'。僅計本表有值的經濟體。'
         if plots:
             note+='灰色區域表示缺值或無法配對。跨年請用同一組地區和級距，勿直接比顏色。'
         body=[section('先核對指標與單位',[link(d['source'],'世界銀行原站'),*refs(c)])]
         body.append('<p lang="en">'+esc(title)+'</p><p>相關詞｜'+esc(z['keywords'])+'</p>')
         if not plots:
-            body.append('<p>這個指標沒有預設地圖。請查原值及定義，勿用其他指標替代。</p>')
+            review=c['chart_review']
+            methods[review['chart']].append(key)
+            body.append('<article><h2>圖表建議｜'+esc(review['chart'])+'</h2><p>'+esc(review['limit'])+
+                        '</p><p>沒有預設地圖。請下載 CSV 另行分析，不可自行拼接製圖網址。</p></article>')
+        proof_record=c['quality']['proof']
+        if proof_record:
+            body.append('<details><summary>查看原表核對方式</summary><p>比對指標、經濟體代碼、年份、數值與空白位置。原表檔案日期 '+
+                        esc(proof_record['member_date'])+'。僅涵蓋本站摘錄，未另查獨立來源。</p>'+
+                        link(proof_record['original'],'世界銀行整批原表（大型 ZIP）')+' · '+link(proof_record['source'],'核對紀錄 JSON')+'</details>')
         path=page(key,z["zh"],note,body+number,'world')
         if alias:
             common.append(link(path,alias))
@@ -202,9 +211,21 @@ def world(keys):
         for word in z['keywords'].split():
             terms[word].append(key)
     save(OUT/'terms.json',dict(guide='相關詞不代表同義詞。依資料卡代碼開啟 '+BASE+'{id}.html，先查英文原名、單位與適用年份。',terms=terms))
+    method_links=[]
+    for n,(method,keys) in enumerate(sorted(methods.items())):
+        parts=[]
+        for i in range(0,len(keys),24):
+            batch=keys[i:i+24]
+            url=page(f'method-{n}-{i}',method+' · '+str(i+1)+'–'+str(i+len(batch)),
+                     '建議供下載後自行處理。請點選指標確認年度、限制與原表。',
+                     [section('選擇指標',[link(BASE+k+'.html',wdi47.LABELS[k]['zh']) for k in batch])],'methods')
+            parts.append(link(url,str(i+1)+'–'+str(i+len(batch))+' · '+batch[0][3:]+' 至 '+batch[-1][3:]))
+        method_links.append(section(method+' · '+str(len(keys)),parts))
+    page('methods','沒有預設圖時怎麼選？','以下為評估建議。請先確認單位與涵蓋範圍，再使用 CSV 自行製圖。',method_links,'world')
+    save(OUT/'methods.json',dict(guide='依 id 讀 '+SITE+'shelf/item/{id}.json 的 chart_review。建議不等於可執行連結，default_url 為空。',methods=methods))
     words=['少子化','人口老化','人口密度','都市化','貧富差距','人均GDP','糧食安全','森林覆蓋率','降雨量']
     page('world','世界統計｜選指標與年份','先看有值的經濟體數及底圖配對數，再決定是否適合比較。空白不等於零。',[
-        section('找指標',[link(SITE+'directory.html?topic=core-world','用中文、英文或代碼搜尋'),link(BASE+'zh.json','中英對照 JSON')]),
+        section('找指標',[link(SITE+'directory.html?topic=core-world','用中文、英文或代碼搜尋'),link(BASE+'methods.html','沒有預設圖時怎麼選？'),link(BASE+'zh.json','中英對照 JSON')]),
         section('教學關鍵字',[link(SITE+'directory.html?topic=core-world&q='+word,word) for word in words]),
         '<p>中文為本站教學譯名。相關詞供搜尋，請以指標定義及單位判讀。</p>',section('常用指標',common),section('全部主題｜按指標代碼查',links)])
     return topics
@@ -227,7 +248,7 @@ def publish():
     import catalog47
     catalog47.publish(cards,page)
     result['catalog']=dict(index=BASE+'catalog.json',html=BASE+'catalog.html',count=len(cards))
-    save(OUT/'index.json',dict(guide='catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json'))
+    save(OUT/'index.json',dict(guide='catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
     page('index','查數值與製圖','從原表查證，再選適合的地圖或圖表。',[section('依主題查詢',[
         link(BASE+'catalog.html','跨主題速查'),link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
 
