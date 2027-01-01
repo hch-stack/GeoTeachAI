@@ -1,4 +1,8 @@
 GeoTeachAI 直接製圖。選相符的連結，完整保留 ? 與 & 後的參數。製圖網址請勿改成搜尋語句。
+缺資料先說明差異，替代圖不可冒充原題。依主題找圖與查證 https://hch-stack.github.io/GeoTeachAI/shelf/alternatives.txt
+非洲氣候、澳洲與臺灣降雨、尼羅河 https://hch-stack.github.io/GeoTeachAI/nature42/index.html
+各國第一級行政區版本、越南改制後 34 單位 https://hch-stack.github.io/GeoTeachAI/boundary42/index.html
+鳳梨歷年收量、落花生、香蕉結實面積、茶葉 https://hch-stack.github.io/GeoTeachAI/farm42/index.html
 臺灣單一縣市各區 2018–2025。先查當年縣市表，直接給含 county 的網址。出生死亡是登記數，不是率。高齡占比以年底人口為分母。
 高齡占比=senior_pct、扶養比=dependency_ratio、幼年人口=age0_14、15–64歲人口=age15_64、65歲以上人數=age65、年底人口=population
 範例（更換卡號中的年份、指標、縣市） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct&county=新竹縣

@@ -119,6 +119,9 @@ if __name__=='__main__':
     if args.scope in ('taiwan','all'):report.extend(check_taiwan(out))
     if args.scope in ('data','all'):report.extend(check_data())
     if args.scope in ('links','all'):report.extend(check_links(sources()))
+    if args.scope!='links' and (os.getenv('GITHUB_EVENT_NAME') in ('schedule','workflow_dispatch') or os.getenv('GEOTEACH_EXTENDED')=='1'):
+        from audit42 import scheduled
+        report.extend(scheduled(args.scope))
     counts=Counter(row[0] for row in report)
     with (out/'results.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['判定','編號','網址','地區','年或項目','原值','現值或狀態'])

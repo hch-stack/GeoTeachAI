@@ -8,7 +8,7 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 
 [專案規格書與驗收方式](docs/library.md)適用全站。先找符合範圍、期間和指標的現成館藏，主動推薦方法與圖層並由使用者決定，逐項標示可信程度與查證日期，教師及外部 AI 共用同一份館藏。缺資料時明列限制，舊網址持續可用。
 
-[精簡取用入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [圖表集](stock41/index.html) · [完整館藏索引](shelf/index.json) · [教師介面](shelf/index.html)
+[精簡取用入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [完整館藏索引](shelf/index.json) · [教師介面](shelf/index.html)
 
 ## 資料發布檢查
 

@@ -1,0 +1,1463 @@
+{
+  "date": "2027-01-01",
+  "period": "2001–2025 年格網氣候統計",
+  "records": {
+    "CL36": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.74&latitude=25.13&format=JSON",
+          "sha256": "05eb7a9545f81edb4859af2ae0922e960df31be14db035af033291ca7ebbe964",
+          "coordinates": [
+            121.74,
+            25.13
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=120.74&latitude=22.0&format=JSON",
+          "sha256": "cfd1499dece6f978fef01092917a826106172e15354bdb6fe7a95401f63675ed",
+          "coordinates": [
+            120.74,
+            22.0
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "77799a4b2ef5b4c1791f7cb1c48945372b40324db4082838a3602a14d8eff91c",
+        "e205111df51118f290c64adb2121d9b89cb7df45dda95eb5d7f7de254e35a38b"
+      ]
+    },
+    "CL13": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=36.82&latitude=-1.29&format=JSON",
+          "sha256": "218fc3fd7d74018a348a4721f63af0aa564fe68bd805a03bbf8f50dbf7ab7711",
+          "coordinates": [
+            36.82,
+            -1.29
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=39.67&latitude=-4.04&format=JSON",
+          "sha256": "fe19d7ee1495974bf03b54f802fcdc31401276fd8a3e43bdc7c6e62814a6d90d",
+          "coordinates": [
+            39.67,
+            -4.04
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "b45000cb5d2183f4abe237ff6831d2ae0ef2e047defb4541864c0f7b4546f1f0",
+        "46359878c380aea459e52ddac4f77002ba8d4a2a80076359a7ee29d6bbd9a012"
+      ]
+    },
+    "CL33": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.5&latitude=41.9&format=JSON",
+          "sha256": "0c8c035e69b58515ea3f43b379049ea52425d603b1d63832e6029378ae7be420",
+          "coordinates": [
+            12.5,
+            41.9
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-70.67&latitude=-33.45&format=JSON",
+          "sha256": "3215f9853d84247a945b0b9736776a5f1b93984fcc51db57b7339b288d64758f",
+          "coordinates": [
+            -70.67,
+            -33.45
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "c4e443e318a0eb1c8829db9d89b4547fe7220d4b00639b19840e356a8d32404a",
+        "935aeb472d0e6d3c1c48061f3cd20fc284226c1965a2858a7aadecbe58f8e48c"
+      ]
+    },
+    "CL35": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.56&latitude=25.04&format=JSON",
+          "sha256": "a0b0deda2aa42034a406a6c809ab9f6ebdd2dbc6ab0afa8b242ed9aff7c08069",
+          "coordinates": [
+            121.56,
+            25.04
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=127.68&latitude=26.21&format=JSON",
+          "sha256": "e20af6b6dab33e2ef407d21e98b8fbf3baf49b9f24bd64bb198ebaf8a2bd7c0f",
+          "coordinates": [
+            127.68,
+            26.21
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "d7a568f89eebe2892476bdceb43c81733ec2b8e04cbf0965b3ebfc89f5bea0e5",
+        "73bf7213d10ef2629caa07aca8d5d153e89be9c963e091198662740e478b4a54"
+      ]
+    },
+    "CL16": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-0.13&latitude=51.51&format=JSON",
+          "sha256": "7a90df12224c6821d369f883f0e82c0172256991f496972ad193e31ae1b2cc90",
+          "coordinates": [
+            -0.13,
+            51.51
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=21.01&latitude=52.23&format=JSON",
+          "sha256": "11e5e3ac03d4eb404699086e019793565bd33c239daa5b2fcc84abd09f0de2ea",
+          "coordinates": [
+            21.01,
+            52.23
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "aa231ff1693b8121139b2b550e0825609e9ea93a666bb1a096d1ac9358bc6f24",
+        "e7974688778d7eff2004a553d4211b6eac983ac76fbf657ee2495764317106c9"
+      ]
+    },
+    "CL01": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=138.99&latitude=37.92&format=JSON",
+          "sha256": "bbc1a99f116a760c686098e2b80f930d6d8f6ba380fcad103336516569928110",
+          "coordinates": [
+            138.99,
+            37.92
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=139.69&latitude=35.68&format=JSON",
+          "sha256": "b1ee51312733fbd560a77d20c1b87ca5964af3a3c23f9b469b3eaf052a9920bb",
+          "coordinates": [
+            139.69,
+            35.68
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "be04b71923be5d61336d3b63ada85d99b83390bd09b358bda9fae6f5c575ea68",
+        "85125885834068739b97dd8f7a0e3b137bb85433f8008d072d9c6c59a9068911"
+      ]
+    },
+    "CL02": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=121.47&latitude=31.23&format=JSON",
+          "sha256": "2bdee605c0cb1449e97df4e9c2e2bda84823fbc155ce0841d4d8fe4a53b3a57f",
+          "coordinates": [
+            121.47,
+            31.23
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=87.62&latitude=43.82&format=JSON",
+          "sha256": "7a473468ad22cd4703da6a52e689e157f365795c7fafdce061dc94e4fc0d975b",
+          "coordinates": [
+            87.62,
+            43.82
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "63ecdc6c4a709e0da08f42e4fea6bf380ec5217a306b89703736e6f481a87cbc",
+        "1210c14c6d9111cb1e0d7c0d03c64680ae01c622af80e47d4fe469949d4aa47d"
+      ]
+    },
+    "CL03": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=102.71&latitude=25.04&format=JSON",
+          "sha256": "11a9baf714ec78f52b8fbdaef4c927d05fee3af5370d92822c79676f97242640",
+          "coordinates": [
+            102.71,
+            25.04
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=104.07&latitude=30.67&format=JSON",
+          "sha256": "6833bf44332ae085c5822d2d2bb5ef45af8051bb200a7ee72b1e07311f457712",
+          "coordinates": [
+            104.07,
+            30.67
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "480dd871092b4bb4e9bdae5a5c022be51974b7e5c43eceb81c82300e36e62fa6",
+        "8a4b8cfa8922c35c16a135ad49ba2dfacfced95d0ee34e0ea69e11c206478618"
+      ]
+    },
+    "CL04": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=126.98&latitude=37.57&format=JSON",
+          "sha256": "12604929c3b8ea11ed2a036fdf6323164bc51a782df74175826476a89944b976",
+          "coordinates": [
+            126.98,
+            37.57
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=140.87&latitude=38.27&format=JSON",
+          "sha256": "6e2fb8e04acf172e086f9dbe8436674f177e1e8322dce697ede40f8508aceea6",
+          "coordinates": [
+            140.87,
+            38.27
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "e6b893207f7a95fa71aac2c9617690a3d4eba749a3e1c9133d3a1d41f5c9958f",
+        "1715bf5891983beb98231947164b8ddb708a8c5060f743cd44b472abaeba37d7"
+      ]
+    },
+    "CL05": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=103.82&latitude=1.35&format=JSON",
+          "sha256": "5fd2fdb0d79d9d699e4a6a4ddd901431e5d533244f663d5d0903f501820036fe",
+          "coordinates": [
+            103.82,
+            1.35
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=100.5&latitude=13.75&format=JSON",
+          "sha256": "65528565f7ad1d52e93942b63fa76def127d1fd2eb75a51d42ca2f1db82a396f",
+          "coordinates": [
+            100.5,
+            13.75
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "3220b04e09ca76422b3aa545c50b7f0095b462b54a1c72005172b0a46d340ad3",
+        "385b0dfe420aba4c880980941335c5f2d0d0d985ccf847a1a8f1fbbbf5332b40"
+      ]
+    },
+    "CL06": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=105.85&latitude=21.03&format=JSON",
+          "sha256": "cc34431984d40434994c2d4500e2d7e64bb5b73759b34599ffa8db6b893804dc",
+          "coordinates": [
+            105.85,
+            21.03
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=108.2&latitude=16.05&format=JSON",
+          "sha256": "d89424fcf764d13eabc8d5474a00f35064461efb54172c8d320c4792f9aebba5",
+          "coordinates": [
+            108.2,
+            16.05
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "2b572e7e927d307c69f2495d1c9ef030bf823dfcd22b561f6eeda343ec40aea3",
+        "9b24199bfa0afc026b75b09165a8d3da73e386f81e11dc4f484379c335676329"
+      ]
+    },
+    "CL07": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=72.88&latitude=19.08&format=JSON",
+          "sha256": "d3c90e283e1cf6b28c7e945b9a176062fb33dba5ffe238b28957bd1705c22c06",
+          "coordinates": [
+            72.88,
+            19.08
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=80.27&latitude=13.08&format=JSON",
+          "sha256": "7c7fa50288fac3f9c50e8333f28e62f0f422f43355baee5d584253b2bb7f930d",
+          "coordinates": [
+            80.27,
+            13.08
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "a7fa06bc91a23b3c1cb5865e87a65c700e52bb4142e5fe2c71ec51d258532a03",
+        "365125e83b986044970f8a3e6b424098c3843b8c3d765abaff58254e88054203"
+      ]
+    },
+    "CL08": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=77.21&latitude=28.61&format=JSON",
+          "sha256": "31280c4cbcb8ca5201e6bd40fadba671446a355fb1a4208547af198df753863e",
+          "coordinates": [
+            77.21,
+            28.61
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=88.36&latitude=22.57&format=JSON",
+          "sha256": "38cd033fb700e569045012975eef061823ba970231b2c795cfe9dc43714a72e8",
+          "coordinates": [
+            88.36,
+            22.57
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "607a3d321545350ab22a7921aee28f3b71283677488a6171beaa5065b5180d0f",
+        "d2bd838fb5ff601b039963e372c8ca0271aaf22e02b1400cd0444a83b9a05864"
+      ]
+    },
+    "CL09": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.24&latitude=41.3&format=JSON",
+          "sha256": "2f724cc815e37fa8e380160b7a4ed5e8d4dc8a8907a2958be738c88770c64f80",
+          "coordinates": [
+            69.24,
+            41.3
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=71.43&latitude=51.17&format=JSON",
+          "sha256": "3e04e5a90fd0487fbe9c5ec1686382c14394037af7362a9b944a24c9b55c0236",
+          "coordinates": [
+            71.43,
+            51.17
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "7c0606ab7c9c8e926d37a20d4f359a27bd59d852b7ba36ae1960e9f0c285206b",
+        "5af8eb6f98d06231d0506fe62790187a871eec2849b5c7685d3bc3fae8a4cf9f"
+      ]
+    },
+    "CL10": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=35.5&latitude=33.89&format=JSON",
+          "sha256": "735f2b25f18502028a8f0cc712f91619f78caf697287dc01ebb53b4881658791",
+          "coordinates": [
+            35.5,
+            33.89
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=46.68&latitude=24.71&format=JSON",
+          "sha256": "466f8281829bca12848da9b4529594c9f0d9156503ec67bc3f548203d0961911",
+          "coordinates": [
+            46.68,
+            24.71
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "432821247cbabe6adc99b0b4fea3149b32b064de463a872b30c15bd634bb3274",
+        "27067456db165e34e2ea3f2de21707422d2e57208c308a8cac23a3b5ecdbf25f"
+      ]
+    },
+    "CL11": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=29.92&latitude=31.2&format=JSON",
+          "sha256": "fafa6efc60e05084543faace60ed9c83896ad5a943e63ff0551a4d2a9748c256",
+          "coordinates": [
+            29.92,
+            31.2
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.9&latitude=24.09&format=JSON",
+          "sha256": "0d6c4c0ff66618c608d2e4a2b60faaab9f6236133517787f586cc26fe11c4f5a",
+          "coordinates": [
+            32.9,
+            24.09
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "fa6e4e4eb49a292acaf71c50b949750ceeba971ed893eec43e6347b5c3635cb3",
+        "f5d059e4630c27936f33c1f3929a8fb9e05a47f971685b9483187153eeac40a3"
+      ]
+    },
+    "CL12": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=2.11&latitude=13.51&format=JSON",
+          "sha256": "25b47b03d62cb2b75ed35926f7e114507b67483ed5692e7b041a22cff5524740",
+          "coordinates": [
+            2.11,
+            13.51
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-4.03&latitude=5.35&format=JSON",
+          "sha256": "902d8d5201a686413b1b0dbfab67af24c6605bb3af65e592d91cea85f435139a",
+          "coordinates": [
+            -4.03,
+            5.35
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "f3a37b0dfe6ffe315c9540ad3532303e172dd3c979c0137568bbf806d2320cba",
+        "8efb3373ecd809924863805c4dd07091bc7141dbc57fdd24e482cdf3c1a09282"
+      ]
+    },
+    "CL14": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=25.2&latitude=0.52&format=JSON",
+          "sha256": "43eac8e52d7f9bf0d2bb3a2e06ca01d05634f7186e6a9708ba4ff3630812a250",
+          "coordinates": [
+            25.2,
+            0.52
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=15.31&latitude=-4.33&format=JSON",
+          "sha256": "9c3f203ff0592e439cd6c756a1f733c448cc4bbad1ded2924e44c6761bedfeb2",
+          "coordinates": [
+            15.31,
+            -4.33
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "a793f99e5b1d3b57e1fd5db461347da66272687df367c4855375d086cb113248",
+        "0e9b5c5ff66b92001ec9618571e1b28fadfbf8a753c0abe47ff0e4953c802e4a"
+      ]
+    },
+    "CL15": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.42&latitude=-33.93&format=JSON",
+          "sha256": "a4f6f95803c18b02ffc050c986f2b6f76d1bcb995316748e4aea26822bf0806f",
+          "coordinates": [
+            18.42,
+            -33.93
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.02&latitude=-29.86&format=JSON",
+          "sha256": "3b544590637f1dc3276cb4514d7cf5c01775add9b41affda1bc31a517920e033",
+          "coordinates": [
+            31.02,
+            -29.86
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "e3057e9b2c5af6466276404eb9bf226bd42a341d016bff5df21f1fe36065d57d",
+        "23f4526c036410045534de647e55d340c4b5aacaf6abd7ce0aaa590e69aa8be3"
+      ]
+    },
+    "CL17": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=23.73&latitude=37.98&format=JSON",
+          "sha256": "0fc0448e12b452d407c9e620284233948384f83d2a9616adefb2662c5b5b9c71",
+          "coordinates": [
+            23.73,
+            37.98
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=13.4&latitude=52.52&format=JSON",
+          "sha256": "7e2fb096d421d8f2a3343c72482faee2b349bf5598cb495a4be99417ffb67ec0",
+          "coordinates": [
+            13.4,
+            52.52
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "de34da7b082611f39f430ee8e49f9b689269a98af5767d4c6b5a531b2e2edf81",
+        "29ed3161e3c63609b34e97484c71c4729b02999889d50f20b4a395b32372b2f6"
+      ]
+    },
+    "CL18": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=37.62&latitude=55.75&format=JSON",
+          "sha256": "aa00b5e61050223e22163ca88a581413cf08b2af2f2bb95c4c7cf7883219ee10",
+          "coordinates": [
+            37.62,
+            55.75
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=129.73&latitude=62.03&format=JSON",
+          "sha256": "31a38705369cb81db04185cc4a94a018e3ad75e6b361b78f6b3692c419d7d022",
+          "coordinates": [
+            129.73,
+            62.03
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "615faa7cf50c70fd79c45caf9d9781710af090205b37853ade190cebee116f9a",
+        "73b9f6975335d6baab6ef59de538d2e75c181941ccc6e12dbaec9d458421165e"
+      ]
+    },
+    "CL19": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=10.4&latitude=63.43&format=JSON",
+          "sha256": "67b5b13734631349533393d89189a35d5e898b81f3d102892f59cbf43a7e1232",
+          "coordinates": [
+            10.4,
+            63.43
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.64&latitude=63.18&format=JSON",
+          "sha256": "c9fab30098a4379ad6dd7e1dd9e914fc8e4de6be814781ecee0ead441d53897d",
+          "coordinates": [
+            14.64,
+            63.18
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "7c9493cfe15fb4be90833ad752b6366fd60738f5443c25c3ed43aedf1c6a75dd",
+        "884056b69b9cb922b5b3aa1c56ebceba34a496cdd07fb55d84eab9fa2d52bfc1"
+      ]
+    },
+    "CL20": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-123.12&latitude=49.28&format=JSON",
+          "sha256": "39a07c86131e5a5ba34d27125fbdd273fcc0e76cec67f04aade0b827608c1229",
+          "coordinates": [
+            -123.12,
+            49.28
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-114.07&latitude=51.05&format=JSON",
+          "sha256": "295fd3dd0df3759edc1cb4ae865504c2239e20c262d557a6039bce44f87a5d39",
+          "coordinates": [
+            -114.07,
+            51.05
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "de4d026061f74ccd0d3eea3b5f2315fe55278ad7a71771c8bef4625f25959711",
+        "95d1973cb44b472d1cb4ace511a6c546ec0e8fd7551e83bb7a3121c367e8c597"
+      ]
+    },
+    "CL21": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-118.24&latitude=34.05&format=JSON",
+          "sha256": "baa9909e5d3746578a38c7177bbcd1e81acef494c86b23bde4b6b64771547254",
+          "coordinates": [
+            -118.24,
+            34.05
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-79.93&latitude=32.78&format=JSON",
+          "sha256": "7994550d80cf6fcdd5306e328b9bbde4f9b9818069b3419d4c3c929e02b1f800",
+          "coordinates": [
+            -79.93,
+            32.78
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "91a8a94080859110ddbd940e34233fe302e901bf76a9aec916ab1f86e55a89ba",
+        "7d7553497e74266c962abfcd9dea8ceb5ccd3b47f6282c3304039464e931d067"
+      ]
+    },
+    "CL22": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-104.99&latitude=39.74&format=JSON",
+          "sha256": "0f155e27522caef4399a9b4598e7770170470e2839dfd0e400706067d1605c5b",
+          "coordinates": [
+            -104.99,
+            39.74
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-90.2&latitude=38.63&format=JSON",
+          "sha256": "704ed4ef0f9b04db8696d328ab8bf0f707817d899b049c3e19aa2e8e423119fa",
+          "coordinates": [
+            -90.2,
+            38.63
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "38f755b9d51ff49e2050b1096d93d8531c646920886d76942481d6265dfdd5ec",
+        "57f1326741b2150d4617ff6b607f8d491435c323a393766defe6261ae8e50f70"
+      ]
+    },
+    "CL23": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-99.13&latitude=19.43&format=JSON",
+          "sha256": "0dd420e94ce72750657ee64d1971b856dc85ffd724a6bcb17df710f434279f59",
+          "coordinates": [
+            -99.13,
+            19.43
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-96.14&latitude=19.17&format=JSON",
+          "sha256": "1fc0c193595d456d65ae6d97edc6fded417fe15cafc0ff6d2cf75c0276c6f2b5",
+          "coordinates": [
+            -96.14,
+            19.17
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "8cfa0f6878634f454da0a361ca9ad0e7648da531d1272926aceb66973a2cc3ad",
+        "e18ada97577b43b4817032b31d91989edfb42c68273c829c2e8378a95d52d9e4"
+      ]
+    },
+    "CL24": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-78.47&latitude=-0.18&format=JSON",
+          "sha256": "39153845d3a6bf0db8c34cf799ab4dd029c6b02e8425548745c29a66210daac8",
+          "coordinates": [
+            -78.47,
+            -0.18
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-60.02&latitude=-3.12&format=JSON",
+          "sha256": "f179f5c5fdf64474b6755791322b62b18291db07c6605a651219efff0ad7b6ea",
+          "coordinates": [
+            -60.02,
+            -3.12
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "2786412ad09f853114d81e8a5a2cb7f1280ef69af52eab5daa338a35247727a3",
+        "557aa642d8806409a4b7f17ffed301e145505d90014325bd835b164444292b90"
+      ]
+    },
+    "CL25": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-70.4&latitude=-23.65&format=JSON",
+          "sha256": "b395de0795e385fca1bef3a61cc26bd5dbccfc42be80f1e104f4a0d9af93b546",
+          "coordinates": [
+            -70.4,
+            -23.65
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-43.17&latitude=-22.91&format=JSON",
+          "sha256": "d80601d9bde8d2aa8422664a505163e8fffbf30278ec0d52b8ebee7167b33b98",
+          "coordinates": [
+            -43.17,
+            -22.91
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "735e2bf6dd7fe276c0a11f5e8a6306c8bed0f5fdeba5584db4681c72cf9ef516",
+        "2e9150f5eda8971e241fc7ce3d8c7c0f42b2eec0da817b954b5f29df0b4b8dd8"
+      ]
+    },
+    "CL26": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-72.07&latitude=-45.57&format=JSON",
+          "sha256": "5f62759bb6cf6fdb06f556588b5596372bc72ea24473ce7433e8418b6ec49de3",
+          "coordinates": [
+            -72.07,
+            -45.57
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-67.48&latitude=-45.86&format=JSON",
+          "sha256": "5115ec6c253ac31d0601ff2595841f9fc5e49d2ab58da5fda9ca7de43de5ea24",
+          "coordinates": [
+            -67.48,
+            -45.86
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "398a62e7bdf61478e127d2c3d223d60ec21021958467b847b4a4047d320f9d41",
+        "839718b4e41dbc955bfb186f850976b8fe845fd643adfe820eedadbae8a4eb93"
+      ]
+    },
+    "CL27": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=130.84&latitude=-12.46&format=JSON",
+          "sha256": "e87915a3d7ed43f5df5d90b2632404384d0d16d2b85ddb290af20ed018e32a4c",
+          "coordinates": [
+            130.84,
+            -12.46
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON",
+          "sha256": "b63e6e5b86c2844c583a3cffaf819d88e65e1e563820309778477c8276b3a979",
+          "coordinates": [
+            115.86,
+            -31.95
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "318b5cc7f88ddac00bafd69b4990ceaeb8ccf7df56f1343626098c2ce6ec6e91",
+        "200cbadd839843b244359fac8bd7ef8596598712d021a9be9efb9ccb46ac088b"
+      ]
+    },
+    "CL28": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=133.88&latitude=-23.7&format=JSON",
+          "sha256": "42a9abc9e17bf470902865df8fa20a92f0f99c3a5bac7df4c63f79fba094ce78",
+          "coordinates": [
+            133.88,
+            -23.7
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=153.03&latitude=-27.47&format=JSON",
+          "sha256": "aeff6342d14df2228d925fceb8852b31be28f475d1567246f2b83a3bf1aff346",
+          "coordinates": [
+            153.03,
+            -27.47
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "6fba96ee8c5177e0162c7895b1a9478d515f743f3e8ae28407b72a15d2d7428f",
+        "7ef7980d962099ee28f70a8ec30364d069fd26a8fcc4137830e7690c77cd0410"
+      ]
+    },
+    "CL29": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.96&latitude=-42.72&format=JSON",
+          "sha256": "a0d7287718f6b6019a33f0aa13c4d6ebe1708b144090f1104162dcf826c9ae6a",
+          "coordinates": [
+            170.96,
+            -42.72
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.63&latitude=-43.53&format=JSON",
+          "sha256": "dce8e0e68f2ee6684ef3ceb929b0421f3f862e583bfd11766468b52a96d24646",
+          "coordinates": [
+            172.63,
+            -43.53
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "a3274c4e218068c60dac1b8db5eecd306b84fbd5ff9c779d6c89cc6abecd4b85",
+        "ee9a344a3419cff7b667f4e0f8ef1d1a22ba3b14da045617ed6ba759122bb153"
+      ]
+    },
+    "CL30": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=178.44&latitude=-18.14&format=JSON",
+          "sha256": "d69c5372ba8674a204dd03f0108ffbc52544642519b97d7d4227842954c626ba",
+          "coordinates": [
+            178.44,
+            -18.14
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-171.75&latitude=-13.83&format=JSON",
+          "sha256": "1d8f6e6f8286a9cc9d2706fad123be0ce6b5523500b23d9d5bc6c802a67bca94",
+          "coordinates": [
+            -171.75,
+            -13.83
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "ebbdd10903b6d8a99d9770d2efd5d0db61ccc7baf342be979fff6412bf762bbc",
+        "817862a8716e251321de0a942c42636eb031e40748daaf9325dcfcc5205c7912"
+      ]
+    },
+    "CL31": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=18.96&latitude=69.65&format=JSON",
+          "sha256": "2fe8fabfc27dffc76d50e5f04a705395b359d93c5f8ffa2111c33d12fbe03703",
+          "coordinates": [
+            18.96,
+            69.65
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=27.03&latitude=68.91&format=JSON",
+          "sha256": "40a94738db49299cadc1a74dca269135b07afdb76f4f7bde3892b5110aaf4e3f",
+          "coordinates": [
+            27.03,
+            68.91
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "a670437c6b2a73ad8d78bd06d04c0239b77b501fddb42c57f09bbff6cca7676b",
+        "02209a3b375ebdbcddd2174f76878bcde49b1f8f25f85aca5a518454c27768f3"
+      ]
+    },
+    "CL32": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=166.67&latitude=-77.85&format=JSON",
+          "sha256": "30e7acb46f2bd80dea98841a15a7a2a42567e2ec38555eec58a98fe7c2b9faa5",
+          "coordinates": [
+            166.67,
+            -77.85
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=106.84&latitude=-78.46&format=JSON",
+          "sha256": "e66c0247a6db0edfbed3731413f5f6e4823db167b5335a002b687cc01893c0b6",
+          "coordinates": [
+            106.84,
+            -78.46
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "d3ae4060e3a06e027c0d8f330fb511683b48412537e862009c3b41a57137c892",
+        "115a6feb5c056eff91e6c57c233f75a3d3d162f521bd967e1445abcfddf16fbc"
+      ]
+    },
+    "CL34": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-157.86&latitude=21.31&format=JSON",
+          "sha256": "179c737ff221ee12bcf96148ef47211b3069a83ae4c33bdacf193965a5352246",
+          "coordinates": [
+            -157.86,
+            21.31
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=166.46&latitude=-22.28&format=JSON",
+          "sha256": "4b61ea50ca7c3ce82b84451d60e8934235a41364eeea4425096844c5520bb528",
+          "coordinates": [
+            166.46,
+            -22.28
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "33a5357c3cbe98f9a9812be1d7e1a2cd3d9ed163f2372532b379ff6a3233c1aa",
+        "0291404b212e5f977baf0625b31edaa66e26bf8d8c8e5194444c8ef26b14b83b"
+      ]
+    },
+    "CL37": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=38.76&latitude=9.03&format=JSON",
+          "sha256": "43a1cc75bbcbd22ca32fd924d1d08abb8180a48e31844ae3bd5a895d36700250",
+          "coordinates": [
+            38.76,
+            9.03
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=43.15&latitude=11.59&format=JSON",
+          "sha256": "ac33c26f83c84d09097d14b4912576e9ddb9de294989eaa1c3b5b6279d67c1f6",
+          "coordinates": [
+            43.15,
+            11.59
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "2db630a307baa730e796de76b62224ea1d18dc9f8365a6c6437a237f4c240b89",
+        "e39aef0f74d422f8f6959f50a5bb80abecfbcd363908499f901837fb85244bf0"
+      ]
+    },
+    "CL38": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-17.45&latitude=14.69&format=JSON",
+          "sha256": "a9c4875b2c2e59ea8e0ce34589269a4100f06f17335684fb804a41f12ef06bd5",
+          "coordinates": [
+            -17.45,
+            14.69
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-10.8&latitude=6.31&format=JSON",
+          "sha256": "d390595c9474fd7ee1b8439939843f638cc7f09c08b626a601e41ad6c28cd487",
+          "coordinates": [
+            -10.8,
+            6.31
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "50692f9a3250fc7c411a97ca45c51f2a17a20f4ee62ba001336417fa79ff1c9b",
+        "870031d3bfc4ec42d45ea34baa6b53163ec832bc9c46d07a00a8ce6b25e1fe9f"
+      ]
+    },
+    "CL39": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=49.4&latitude=-18.15&format=JSON",
+          "sha256": "c28d14e17f4ccb54202e2f1f39c7530e97b723afd74dc05baf971a53d0185112",
+          "coordinates": [
+            49.4,
+            -18.15
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=44.28&latitude=-20.28&format=JSON",
+          "sha256": "cc330b750e4a5c6f76a82f9ed71e2ad9fd98dd42fd6e0bab621171c4425e7156",
+          "coordinates": [
+            44.28,
+            -20.28
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "9d78684ae1742b7eae418e3454cf06bb2a2ba43e6b34ac81aeebad026ed01509",
+        "c282a540328d352c31dae43baf12a711b3db829135d29430c0bab11c0d191303"
+      ]
+    },
+    "CL40": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.05&latitude=-17.83&format=JSON",
+          "sha256": "6afdc5cce02de55e623e9b2a983719017b42c832fb8a7f0ddfd20f0caf91ba60",
+          "coordinates": [
+            31.05,
+            -17.83
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=34.84&latitude=-19.84&format=JSON",
+          "sha256": "09cfb61d4db50ad07635fbc4b25d46b3cbc855e9ef1bc8f282585e105de41e72",
+          "coordinates": [
+            34.84,
+            -19.84
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "f669bcd33e2287f3eef8384d2e3deb03b9ee9e9c3813ddb379d4912ee62584ba",
+        "78311da2ad13978f15963fa8594cb29cb683964cc1131945572965fad64630cf"
+      ]
+    },
+    "CL41": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.46&latitude=0.05&format=JSON",
+          "sha256": "6598832ecf216adaa094de44af2088d8fde2986db937fa173ad3ce4440dd41a1",
+          "coordinates": [
+            32.46,
+            0.05
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=39.67&latitude=-4.05&format=JSON",
+          "sha256": "609f01048142b77945b3143f718571fecaa51211f1397873f69d3a89eeb0b5fe",
+          "coordinates": [
+            39.67,
+            -4.05
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "75743f8a98ec11c17c458583b5fd9967a7946c9c9d383b94fbaeabf33b2864d7",
+        "4f1dca180906ffa75596cf03f5bb6168424587af184704c92d08d4f88d084e4c"
+      ]
+    },
+    "CL42": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.5&latitude=-22.96&format=JSON",
+          "sha256": "bf8cae5fbe943982ee0e6527297a5b4ea6ab0cb040f3e0b8d02ba57face78588",
+          "coordinates": [
+            14.5,
+            -22.96
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.08&latitude=-22.56&format=JSON",
+          "sha256": "caa38cfd0c82210c3edde96d6e6582ca82d980526d4e333bb1dcfa03faee3074",
+          "coordinates": [
+            17.08,
+            -22.56
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "46f607aa8903c72d0bac9e0633737cd317af5e9d245a704496c8ca0fdadb8c66",
+        "26c00ab672d3a19271dc6fbc59a9aa9092f3e293c750b6d9d951b1b68cc41326"
+      ]
+    },
+    "CL43": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-83.03&latitude=9.99&format=JSON",
+          "sha256": "8d985207af38b57ef04eaf6e0c18562651b98ba27233ca8c0aac7742f616d208",
+          "coordinates": [
+            -83.03,
+            9.99
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-84.83&latitude=9.98&format=JSON",
+          "sha256": "9add7b3896f3f7e966a7b49bbd4beb7d98c0503ba5a2a00caca0d50df1102531",
+          "coordinates": [
+            -84.83,
+            9.98
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "c2d56483ec6893d4da87756fe7420749620ff73f2619b04d6644a0c9a9c44f07",
+        "73a6519bf0e07fb73ffd2459221bfb8bef710c5165f55f8590eaa2a8f2ee1daa"
+      ]
+    },
+    "CL44": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-76.79&latitude=17.97&format=JSON",
+          "sha256": "56e8f57d5b29c69d2e4dca879b0cae08e2da5ed06335d485d6419d94292fb3ec",
+          "coordinates": [
+            -76.79,
+            17.97
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-82.37&latitude=23.11&format=JSON",
+          "sha256": "d68c60923b731ad5e494f2029064825514ad973ace4058dd5fa38f6aa1e2a867",
+          "coordinates": [
+            -82.37,
+            23.11
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "e68e5ac92444661ce2689928cb9c4a4eb200c65fae52683b14ae496566bdb645",
+        "263553f6de1930b23b47576664c6d8d3fde891d3b61b2dc72593ccd3eb5d0ed6"
+      ]
+    },
+    "CL45": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-78.47&latitude=-0.18&format=JSON",
+          "sha256": "39153845d3a6bf0db8c34cf799ab4dd029c6b02e8425548745c29a66210daac8",
+          "coordinates": [
+            -78.47,
+            -0.18
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-79.9&latitude=-2.19&format=JSON",
+          "sha256": "8c847e081d0ea9a5b085941c55a2e29c996517cc062ffc9d731f64cc40671932",
+          "coordinates": [
+            -79.9,
+            -2.19
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "2ede5de364c24b429d2fc48553a680cb34a991898b99c5bc6c39f9fe8e15e1ba",
+        "a88ae5f27cf5f0bd6d29c67f8835c88cdb420770c9b8a89fe465017fe2eb50b3"
+      ]
+    },
+    "CL46": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-40.5&latitude=-9.39&format=JSON",
+          "sha256": "f71588047fc5041599aa35ca68504c8afb59f45eb9561f53f71b1443dbaa8785",
+          "coordinates": [
+            -40.5,
+            -9.39
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-34.88&latitude=-8.05&format=JSON",
+          "sha256": "085d125b812fb09011efffba0956244ee8d3303a778aca7958cb799bc4a21b8f",
+          "coordinates": [
+            -34.88,
+            -8.05
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "b85dadc98f2c508e8785ce6d32231d2c889861c3f4837ae918ce830598546672",
+        "27fb8f41b631a004916a84aaf4c5ef12e47a31474f33f9051d6b66d8293a53e3"
+      ]
+    },
+    "CL47": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-58.38&latitude=-34.6&format=JSON",
+          "sha256": "87ec4fd37459e64383d1b763cba377a6379cf0696ed29a5e3fdc3dff5518d3de",
+          "coordinates": [
+            -58.38,
+            -34.6
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-68.84&latitude=-32.89&format=JSON",
+          "sha256": "1b98ecd6bddefb94c9e1ec45c5907dd226d22939cc8e4e05dc898f44f495d7c9",
+          "coordinates": [
+            -68.84,
+            -32.89
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "333345e2cd571a517b2a7db2ccf807317408378f27319c2c197b59eef211536b",
+        "3b411e35e7c5fb844d67d493012dd09bd14fe0c9de1ebe27d37ed7e116f9d107"
+      ]
+    },
+    "CL48": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=71.43&latitude=51.16&format=JSON",
+          "sha256": "2fc2988eb5bf30f858e5e554c2f27507c066d987043e4aeb13990332fa4cd0ed",
+          "coordinates": [
+            71.43,
+            51.16
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.59&latitude=42.32&format=JSON",
+          "sha256": "e29c62cdc4118cdc2e586e1eaedd98c0df23b8eeed16def6649b5dce1b179ac5",
+          "coordinates": [
+            69.59,
+            42.32
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "ec7522ec6b8d8ace549e1e0266840d21bd6199e7c751f5a6af79628fde351988",
+        "c5dbb0c0f91e7cab35061f9ef228c8884ad1932b546abb8266c88e067ee6cfde"
+      ]
+    },
+    "CL49": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.6&latitude=42.87&format=JSON",
+          "sha256": "26ebbd55b700756b18ef51c4c123ef99ce56d3ed2d217921bc2a0621d64cbf44",
+          "coordinates": [
+            74.6,
+            42.87
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=68.78&latitude=38.56&format=JSON",
+          "sha256": "9a4fe9f5d9cc870be6ec13d6f091ec5b70e716bc57e221ee8c0d7a3345a8d11d",
+          "coordinates": [
+            68.78,
+            38.56
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "febd90d434cd5c9a3240a9efc50120b9094e8685925a2e90f4190df5c91cd339",
+        "11c9f5880230640874c07f1fc9dd84cacf376c8dc38a4c7c69bfb62806cd2cdc"
+      ]
+    },
+    "CL50": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=60.36&latitude=41.38&format=JSON",
+          "sha256": "43e5b6d2493e5e20831f40c90bb54288220038aee7fab22a8db83b6a38019581",
+          "coordinates": [
+            60.36,
+            41.38
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=58.38&latitude=37.96&format=JSON",
+          "sha256": "1b631b9f53d5bbd1db214c08a331f49162bf1ee30f72fc3cdf71996e4847285a",
+          "coordinates": [
+            58.38,
+            37.96
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "17993965ae1a8f7766443d8e70f54953edd8f29c2cb2840aa0cf0e8c9224dfce",
+        "0899e8d6445613d0aba61a0e86e061172c55b5733a4b9b8fd9ceb2fde485d592"
+      ]
+    },
+    "CL51": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=61.67&latitude=46.8&format=JSON",
+          "sha256": "67327b0df444718483ef1ea27563d1986366bb3d6479cd956e01a456e2672f6f",
+          "coordinates": [
+            61.67,
+            46.8
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=51.17&latitude=43.65&format=JSON",
+          "sha256": "e9170345fd002ff0f15e6928a3b969cac4a63b85e5b19e1d506bfce7f12b9c61",
+          "coordinates": [
+            51.17,
+            43.65
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "e517552a2cbaf00191c42313785dfc4fcc9cbb874e0958898eb74596f0879453",
+        "a47bc47b7a6c4e9ce4fe2ac9f6ba8f77cb2c16613e4bf45b5c9a730c8dd041e3"
+      ]
+    },
+    "CL52": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=147.18&latitude=-9.44&format=JSON",
+          "sha256": "5aa837b2e7eb00eaed89af8948666a16b53dc16a8aaaf7838de549d0717cfd24",
+          "coordinates": [
+            147.18,
+            -9.44
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=145.8&latitude=-5.22&format=JSON",
+          "sha256": "3421b9adf3b92d94f5330d6bd2b4b8d9544b5f718f7e1cc8ff356f4718123037",
+          "coordinates": [
+            145.8,
+            -5.22
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "e4bc9fabf2f979f346f601e53064294d9bfd6e483f1f21a5d3ff8b386e59bafe",
+        "de2c147ff7aef92d2d7821e9c09fede1f1ad7815d2514c652e538edb224c23f6"
+      ]
+    },
+    "CL53": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=168.32&latitude=-17.73&format=JSON",
+          "sha256": "95f5b59e91a658bd905d1ce0dc37c346f51a28f907119a19dbf09284ea1a786c",
+          "coordinates": [
+            168.32,
+            -17.73
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=159.95&latitude=-9.43&format=JSON",
+          "sha256": "9926d7c09b4d27d59bc4441b5c80466cc509e8ff64cc88c29dc46c65c0d7c7e6",
+          "coordinates": [
+            159.95,
+            -9.43
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "66f00e2cfa74ec022b4948a6a7f428fbe163e306ec0cc7bc79454c0be0fac16e",
+        "1dcabc33ce3b43ab16f3e38069363a7f85c008a9cc3847f0732fa14f2e2cdf8f"
+      ]
+    },
+    "CL54": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.98&latitude=1.45&format=JSON",
+          "sha256": "7b4aafce6504669755daf9d6c28d3b834b50489e2020a64356edf431ea8963d9",
+          "coordinates": [
+            172.98,
+            1.45
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=179.2&latitude=-8.52&format=JSON",
+          "sha256": "b28eadbbf75a411012bc12a616d7774aab9e04ba394059962fb5c20de7af3ec3",
+          "coordinates": [
+            179.2,
+            -8.52
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "af89ed5d7123a8da7508f1faa6e3a3957d5a3c6975c35d1db088811f78698c11",
+        "1c3e77825ac228ef1b346e28a9a6c170edf71f7376ccb4a66e52cf7354654648"
+      ]
+    },
+    "CL55": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON",
+          "sha256": "b63e6e5b86c2844c583a3cffaf819d88e65e1e563820309778477c8276b3a979",
+          "coordinates": [
+            115.86,
+            -31.95
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=144.96&latitude=-37.81&format=JSON",
+          "sha256": "399392833c2bcab6d6bcecd87152afd57b860c4c53d30dd5905262e3292beed3",
+          "coordinates": [
+            144.96,
+            -37.81
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "35948900ef6efe13eb37667e181f1d19993e8f83e83eeb7dedce4f6eb3945c02",
+        "4c4ede6ab4d41483474eb12b21e31596594b437fac87ac1c15238a5589088c46"
+      ]
+    },
+    "CL56": {
+      "inputs": [
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.76&latitude=-36.85&format=JSON",
+          "sha256": "5b2e2b6d271f7cf863b6cf0fbcd521bc6cd264cc9c776c8d2d2d46a5da0db166",
+          "coordinates": [
+            174.76,
+            -36.85
+          ],
+          "checks": 24
+        },
+        {
+          "url": "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.5&latitude=-45.87&format=JSON",
+          "sha256": "215bfca64e1f1207a530c3ae3e08f739294111533700ea8e91f55cc12d25e0af",
+          "coordinates": [
+            170.5,
+            -45.87
+          ],
+          "checks": 24
+        }
+      ],
+      "hashes": [
+        "6b24b78cad365812885f69cc9426c104fb611414580fb57f42c28a5c6dd925cd",
+        "5b4328a4e978d1aee8334823f21f4dfc0bff83de406c2618a9346db0bb7bb806"
+      ]
+    }
+  },
+  "pending": {}
+}

@@ -40,7 +40,7 @@ class Routes(unittest.TestCase):
         self.assertIn('JPN',bases)
         self.assertIn('town-65000090',bases)
         self.assertEqual(seen,{SITE+str(f) for f in Path('shelf/local').glob('*.txt')}|
-                         {SITE+'shelf/'+k+'.txt' for k in ('routes','people','world','countries','blank','climate','crops')})
+                         {SITE+'shelf/'+k+'.txt' for k in ('routes','alternatives','people','world','countries','blank','climate','crops')})
         groups=json.loads(Path('outlines/index.json').read_text())['groups']
         self.assertEqual(bases,{k for g in ['town','county','taiwan','country','region'] for k in groups[g]})
 

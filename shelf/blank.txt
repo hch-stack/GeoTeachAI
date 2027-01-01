@@ -1,4 +1,5 @@
 無字底圖。原 SVG 可能有標題與經緯線，要無字請用下列網址。國界概化，不含各國國內省界。
+越南省級界線 2025 改制後 34 單位（另附圖，舊統計不可直接套用） https://hch-stack.github.io/GeoTeachAI/boundary42/outline.svg 黑白 https://hch-stack.github.io/GeoTeachAI/boundary42/outline-bw.svg 對照與來源 https://hch-stack.github.io/GeoTeachAI/boundary42/index.html#vnm
 臺灣縣市界與北回歸線（約 23.44°N）含臺澎金馬，圖框外遠離島未顯示。彩色 https://hch-stack.github.io/GeoTeachAI/stock41/tropic.svg 黑白 https://hch-stack.github.io/GeoTeachAI/stock41/tropic-bw.svg 圖資 https://hch-stack.github.io/GeoTeachAI/gis/county.geojson
 不丹、中國、中非共和國、丹麥、亞塞拜然、亞士摩及卡地爾群島、亞美尼亞、以色列、伊拉克、伊朗、俄羅斯、保加利亞、克羅埃西亞、冰島、列支敦斯登、利比亞、剛果（布拉薩）、剛果（金夏沙）、加彭、加拿大、匈牙利、北賽普勒斯、北韓、北馬其頓、北馬利安納群島、千里達及托巴哥、南喬治亞及南三明治群島、南極洲、南蘇丹、南非 https://hch-stack.github.io/GeoTeachAI/shelf/local/country-1.txt
 卡達、印尼、印度、厄利垂亞、厄瓜多、古巴、史瓦帝尼、吉布地、吉爾吉斯、吉里巴斯、吐瓦魯、哈薩克、哥倫比亞、哥斯大黎加、喀麥隆、喬治亞、土克斯及開科斯群島、土庫曼、土耳其、坦尚尼亞、埃及、塔吉克、塞內加爾、塞席爾、塞爾維亞、墨西哥、多哥、多明尼加共和國、多米尼克、奈及利亞 https://hch-stack.github.io/GeoTeachAI/shelf/local/country-2.txt

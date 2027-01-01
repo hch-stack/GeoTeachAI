@@ -101,7 +101,7 @@ function searchDirectory(q,topic,kind,original,norm){
    el,label:label+(el.querySelector('small').textContent==='C60'?' 氣象署 測站 常年均溫 臺北 高雄':''),id:el.querySelector('small').textContent,topic:el.dataset.topic,
    kind:el.dataset.kind,chart:el.dataset.kind!=='source'
  }))
- let found=[],shown=0,topics,quality
+ let found=[],shown=0,topics,quality,options=[]
  const context=document.createElement('aside')
  context.className='topic-note'
  list.before(context)
@@ -209,6 +209,18 @@ function searchDirectory(q,topic,kind,original,norm){
          for(const [label,url] of Object.entries(d.recommend.layers))appendLink(layers,local(url),label)
          line('先確認範圍與比例尺，選錄資料未涵蓋所有地物。')
        }
+       if(d.recommend.options?.length){
+         const choices=document.createElement('details'),title=document.createElement('summary')
+         title.textContent='可用圖表與限制'
+         choices.append(title)
+         for(const opt of d.recommend.options){
+           const row=document.createElement('p')
+           appendLink(row,local(opt.url),opt.title)
+           row.append(' '+opt.use+opt.limit)
+           choices.append(row)
+         }
+         content.append(choices)
+       }
        if(d.recommend.references?.length){
          const choices=document.createElement('details'),title=document.createElement('summary')
          title.textContent='相關原表與比較方式'
@@ -276,6 +288,21 @@ function searchDirectory(q,topic,kind,original,norm){
      return query.every(w=>text.includes(w)||(terms[w]&&text.includes(terms[w]))||(w==='地圖'&&(term||query.length>1)&&r.map))
    })
    guidance(term,lesson)
+   const wordsOnly=phrase.replace(/\s/g,'')
+   const tips=(!lesson&&!topic.value&&!kind.value&&wordsOnly)
+     ?options.filter(r=>r.match.every(g=>g.some(w=>wordsOnly.includes(w))))
+       .filter(r=>r.id!=='adm1'||!wordsOnly.includes('越南')).slice(0,2):[]
+   for(const r of tips){
+     const row=document.createElement('p')
+     appendLink(row,r.url.replace('https://hch-stack.github.io/GeoTeachAI/',''),r.title)
+     row.append(' '+r.use+r.limit)
+     const exact=r.figures?.find(v=>wordsOnly.includes(v.place.slice(0,2)))
+     if(exact){
+       appendLink(row,exact.svg.replace('https://hch-stack.github.io/GeoTeachAI/',''),exact.place+'彩色圖')
+       appendLink(row,exact.bw.replace('https://hch-stack.github.io/GeoTeachAI/',''),exact.place+'黑白圖')
+     }
+     context.append(row)
+   }
    places.replaceChildren()
    if(phrase&&!kind.value&&!topic.value){
      const place=phrase.replace(/出生登記人數|出生登記|各行政區|各區|人數|年底|高齡人口|人口老化|高齡|老化|遷移|人口|出生|死亡|扶養比|比例|占比|20(?:1[89]|2[0-5])年?|\s/g,'')
@@ -304,7 +331,9 @@ function searchDirectory(q,topic,kind,original,norm){
    }
    found.sort((a,b)=>rank(a)-rank(b))
    count.textContent=found.length?'找到 '+found.length.toLocaleString('zh-TW')+' 張資料卡':places.childElementCount?'找到鄉鎮歷年資料':lesson&&!lesson.cards.length?'已找到課綱，這條學習內容尚無對應資料卡':term||lesson?'目前條件下沒有相符的資料卡':'找不到資料，試試較短的關鍵字或清除條件。'
-   if(!found.length&&!term&&!lesson&&!places.childElementCount){
+   if(!found.length&&tips.length)count.textContent='沒有完全符合的資料卡，以下是相關資料與限制。'
+   else if(!found.length&&!term&&!lesson&&!places.childElementCount){
+     appendLink(context,'shelf/index.html','改查現成圖與資料')
      appendLink(context,'guide/topics.html','瀏覽教學用語與來源')
      appendLink(context,'curriculum.html','改依課綱找')
    }
@@ -333,6 +362,7 @@ function searchDirectory(q,topic,kind,original,norm){
  more.onclick=()=>{const last=shown;next();list.children[last]?.querySelector('a').focus()}
  update()
  const optional=path=>fetch(path).then(r=>r.json()).catch(()=>null)
+ optional('shelf/alternatives.json').then(data=>{if(data?.items){options=data.items;update()}})
  optional('guide/quality.json').then(data=>{quality=data;update()})
  optional('guide/topics.json').then(data=>{
    if(!data)return

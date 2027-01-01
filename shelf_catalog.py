@@ -1,6 +1,6 @@
 """One derived catalogue. URLs and values come from the existing registries."""
 from collections import defaultdict
-import routes41, related41
+import routes41, related41, alternatives42
 from pathlib import Path
 from teaching_guide import SITE, load, save
 
@@ -114,6 +114,11 @@ def publish():
     for r in stock:
         assert r['id'] in cards
         printed[r['id']].append(r)
+    alternatives=defaultdict(list)
+    for entry in alternatives42.publish():
+        for k in entry['cards']:
+            assert k in cards
+            alternatives[k].append({f:entry[f] for f in ['title','use','limit','url']})
     compare=related41.links()
     assert compare.keys()<=cards.keys()
     groups=defaultdict(list)
@@ -144,6 +149,8 @@ def publish():
         if key=='G-WB5104':
             record.update(period='長期平均（2022 資料欄）',unit='毫米／年',fallback=SITE+'rain.html',
                           limit=SPECIAL[key],terms='World Bank WDI · FAOSTAT · CC BY 4.0')
+        if key in alternatives:
+            record['recommend']['options']=alternatives[key]
         if key in printed:
             record['editions']=printed[key]
         if key in compare:
@@ -178,15 +185,16 @@ def publish():
         path='shelf/groups/'+group+'.txt'
         Path(path).write_text(labels[group]+' · 依資料編號排序\n'+'\n'.join(pages)+'\n')
         subjects[group]=dict(title=labels[group],count=len(rows),url=SITE+path)
-    counts=dict(cards=len(cards),outlines=len(outlines),static_stat_topics=len(static),additional_figures=len(stock)+2,
+    counts=dict(cards=len(cards),outlines=len(outlines),static_stat_topics=len(static),additional_figures=len(stock)+2+sum(1 for d in ("farm42","nature42","boundary42") for f in Path(d).glob("*-bw.svg")),
                 core_plots=sum(len(c.get('charts',{})) for c in cards.values() if 'group' in c),
                 charts=sum(map(len,charts.values())),studio=len(maps),stats=len(stats),quality=quality['counts'])
     save('shelf/index.json',dict(policy=POLICY,caution=CAUTION,start=ROOT+'start.txt',counts=counts,
          note='各製圖工具設定重疊，不能相加為成圖數。空白圖及專題圖分列。',cards=ROOT+'cards.json',
-         direct=ROOT+'routes.txt',ready=dict(tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
+         direct=ROOT+'routes.txt',alternatives=ROOT+'alternatives.json',ready=dict(farm=SITE+'farm42/index.json',nature=SITE+'nature42/index.html',regions=SITE+'boundary42/index.json',tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
          settings=dict(studio=SITE+'studio/maps.json',statistics=SITE+'api/stat-all.json',charts=SITE+'api/charts.json',core=SITE+'core/index.json'),
          sources=SITE+'official/sources.json',quality=SITE+'guide/quality.json',topics=SITE+'guide/topics.json',groups=subjects))
     text=f"""GeoTeachAI｜找圖、找資料、查證。{POLICY}
+缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 {ROOT}alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 {ROOT}routes.txt
 現成圖表（彩色、黑白、原站與調整設定） {SITE}stock41/index.html
 世界人口密度 2024 年 {cards['WB-EN.POP.DNST']['charts']['2024']}

@@ -49,7 +49,9 @@ class Shelf(unittest.TestCase):
         self.assertEqual(len(h['inputs']),12)
         self.assertEqual(h['totals'],{'births':107812,'deaths':200268})
         self.assertIn('未核對遷移',load('shelf/item/TWA2025.json')['quality']['proof']['scope'])
-        self.assertEqual(load('shelf/item/AGE2025.json')['quality']['code'],'C')
+        assertion=load('shelf/item/AGE2025.json')['quality']
+        self.assertEqual(assertion['code'],'B')
+        self.assertEqual(assertion['proof']['checks'],2208)
         self.assertEqual(load('shelf/item/C60.json')['rows'],0)
         self.assertIn('長期平均',load('shelf/item/G-WB5104.json')['period'])
         self.assertIn('黑白',Path('shelf/start.txt').read_text())

@@ -1,0 +1,36 @@
+先核對地區與尺度、界線版本、年份、指標、單位和分母。相符才給成圖和原始來源。找不到時先說缺什麼，再列可回答的問題、差異及來源。替代圖須明標「僅供參考」。不要用相近指標作答、換年份排名、把缺值當零或猜網址。無法核實就停止計算，請補原表或確認是否接受替代。
+逐項機讀 https://hch-stack.github.io/GeoTeachAI/shelf/alternatives.json
+粗出生率與出生登記｜可查各區全年出生登記人數。要算粗出生率，須有同地區、同年度、同口徑的年中人口及定義。只找到年底人口就停止排名。 https://hch-stack.github.io/GeoTeachAI/explore/towns.html
+人口年齡結構 2018–2025｜依縣市與年份查鄉鎮市區。高齡占比用全體人口，扶養比用 15 至 64 歲人口當分母。戶籍人口不等於實住人口。 https://hch-stack.github.io/GeoTeachAI/explore/towns.html
+香蕉結實面積前五名｜2025｜比較有結果實的面積。原表分列種植面積和結實面積。若問收穫面積，先確認定義，不能以兩者直接排名。 https://hch-stack.github.io/GeoTeachAI/farm42/index.html#banana
+彩色 https://hch-stack.github.io/GeoTeachAI/farm42/banana.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/banana-bw.svg
+雲林與彰化落花生收量｜2025｜比較全年作收量（公斤）。限兩縣，總收量不能當作每公頃收量。 https://hch-stack.github.io/GeoTeachAI/farm42/index.html#peanut
+彩色 https://hch-stack.github.io/GeoTeachAI/farm42/peanut.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/peanut-bw.svg
+鳳梨收量｜2021–2025｜分縣市查五年變化。使用縣市原表。鄉鎮加總可能有尾差，未列地區不補零。 https://hch-stack.github.io/GeoTeachAI/farm42/index.html#pineapple
+屏東縣 彩色 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-bw.svg
+高雄市 彩色 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-khh.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-khh-bw.svg
+臺南市 彩色 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-tnn.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-tnn-bw.svg
+南投縣 彩色 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-ntc.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-ntc-bw.svg
+嘉義縣 彩色 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-cyi.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/pineapple-cyi-bw.svg
+茶葉收量前五名｜2025｜查農糧署縣市收量和原表。前五名圖無法代替全臺分布圖。 https://hch-stack.github.io/GeoTeachAI/farm42/index.html#tea
+彩色 https://hch-stack.github.io/GeoTeachAI/farm42/tea.svg 黑白 https://hch-stack.github.io/GeoTeachAI/farm42/tea-bw.svg
+越南省級界線｜改制後 34 單位｜查新版空白圖、圖資與改制對照。舊版 63 單位不可直接配新版數值。跨年時先統一區界，比例須重算分母。 https://hch-stack.github.io/GeoTeachAI/boundary42/index.html#vnm
+彩色 https://hch-stack.github.io/GeoTeachAI/boundary42/outline.svg 黑白 https://hch-stack.github.io/GeoTeachAI/boundary42/outline-bw.svg
+各國第一級行政區圖資版本｜查可用版本與涵蓋範圍。只有國家輪廓無法推知省界。版本不合時先查當地主管機關。 https://hch-stack.github.io/GeoTeachAI/boundary42/index.html#world
+非洲及周邊氣候分區｜1991–2020｜比較長期氣候帶。合併為七組，不是逐年降水量或完整氣候細類。 https://hch-stack.github.io/GeoTeachAI/nature42/index.html#africa
+彩色 https://hch-stack.github.io/GeoTeachAI/nature42/africa.svg 黑白 https://hch-stack.github.io/GeoTeachAI/nature42/africa-bw.svg
+澳洲年平均降水量｜1991–2020｜比較內陸與沿海的多年平均。不能指稱某年的實際雨量。 https://hch-stack.github.io/GeoTeachAI/nature42/index.html#australia
+彩色 https://hch-stack.github.io/GeoTeachAI/nature42/australia.svg 黑白 https://hch-stack.github.io/GeoTeachAI/nature42/australia-bw.svg
+澳洲全年降水量｜2024｜查看單年估計。與多年平均圖的來源和解析度不同，不宜直接逐格相減。 https://hch-stack.github.io/GeoTeachAI/nature42/index.html#australia2024
+彩色 https://hch-stack.github.io/GeoTeachAI/nature42/australia2024.svg 黑白 https://hch-stack.github.io/GeoTeachAI/nature42/australia2024-bw.svg
+臺灣本島及周邊降水量｜2024 年 1 月｜比較單月格網分布。不代表歷年冬季或全部離島。格網估計不能替代測站紀錄。 https://hch-stack.github.io/GeoTeachAI/nature42/index.html#taiwan
+彩色 https://hch-stack.github.io/GeoTeachAI/nature42/taiwan.svg 黑白 https://hch-stack.github.io/GeoTeachAI/nature42/taiwan-bw.svg
+尼羅河主要河段與湖泊｜沿主要河段判讀位置。選錄河段無法界定完整集水區，亦不能僅由線條繪製順序判定流向。 https://hch-stack.github.io/GeoTeachAI/nature42/index.html#nile
+彩色 https://hch-stack.github.io/GeoTeachAI/nature42/nile.svg 黑白 https://hch-stack.github.io/GeoTeachAI/nature42/nile-bw.svg
+秘魯海溝與安地斯山地表剖面｜比較海底和地表高程。無法推算地下板塊深度或隱沒角度。 https://hch-stack.github.io/GeoTeachAI/core.html?id=NAT116&plot=line
+全球板塊與震央｜2020–2024｜比較板塊界線與規模 6 以上震央。不能當成全體地震、地下剖面或災害風險。 https://hch-stack.github.io/GeoTeachAI/stock41/index.html#plates
+彩色 https://hch-stack.github.io/GeoTeachAI/stock41/plates.svg 黑白 https://hch-stack.github.io/GeoTeachAI/stock41/plates-bw.svg
+玉山周邊等高線｜以等高線觀察地表起伏。辨讀 V 字須先確認山脊或谷地和高低方向。不能以概化河段強定實際流向。 https://hch-stack.github.io/GeoTeachAI/outlines/svg/yushan.svg
+世界氣候圖｜2001–2025｜比較同一格網資料的季節差異。NASA POWER 為格網平均，不代表整個國家或測站實測。降水為日均量，估計月量須乘當月平均天數。 https://hch-stack.github.io/GeoTeachAI/stock41/index.html#climate
+臺灣縣市界與北回歸線｜定位約北緯 23.44°。含臺澎金馬，部分遠離島未顯示。 https://hch-stack.github.io/GeoTeachAI/stock41/index.html#tw
+彩色 https://hch-stack.github.io/GeoTeachAI/stock41/tropic.svg 黑白 https://hch-stack.github.io/GeoTeachAI/stock41/tropic-bw.svg

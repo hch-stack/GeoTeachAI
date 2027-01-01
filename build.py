@@ -534,6 +534,10 @@ rank_audit.main()
 
 import teaching_guide
 teaching_guide.publish()
+import farm42, nature42, boundary42
+farm42.publish()
+nature42.publish()
+boundary42.publish()
 import stock41
 stock41.publish()
 import shelf_catalog

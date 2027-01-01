@@ -21,6 +21,10 @@ def write(path,lines):
 
 def publish(cards,outlines,stock):
     top=['GeoTeachAI 直接製圖。選相符的連結，完整保留 ? 與 & 後的參數。製圖網址請勿改成搜尋語句。']
+    top.extend(['缺資料先說明差異，替代圖不可冒充原題。依主題找圖與查證 '+ROOT+'alternatives.txt',
+                '非洲氣候、澳洲與臺灣降雨、尼羅河 '+SITE+'nature42/index.html',
+                '各國第一級行政區版本、越南改制後 34 單位 '+SITE+'boundary42/index.html',
+                '鳳梨歷年收量、落花生、香蕉結實面積、茶葉 '+SITE+'farm42/index.html'])
     years=sorted(int(k[3:]) for k in cards if k.startswith('AGE') and k[3:].isdigit() and cards[k].get('group')=='ages')
     top+=['臺灣單一縣市各區 2018–2025。先查當年縣市表，直接給含 county 的網址。出生死亡是登記數，不是率。高齡占比以年底人口為分母。']
     for group in ('AGE','TWA'):
@@ -58,11 +62,13 @@ def publish(cards,outlines,stock):
             page='local/'+group+'-'+str(start//30+1)
             write(page,[name+' '+url+'&title=0&grid=0' for name,url in chunk])
             blank.append('、'.join(t for t,_ in chunk)+' '+ROOT+page+'.txt')
-    blank[1:1]=['臺灣縣市界與北回歸線（約 23.44°N）含臺澎金馬，圖框外遠離島未顯示。彩色 '+SITE+'stock41/tropic.svg 黑白 '+SITE+'stock41/tropic-bw.svg 圖資 '+SITE+'gis/county.geojson']
+    blank[1:1]=['越南省級界線 2025 改制後 34 單位（另附圖，舊統計不可直接套用） '+SITE+'boundary42/outline.svg 黑白 '+SITE+'boundary42/outline-bw.svg 對照與來源 '+SITE+'boundary42/index.html#vnm','臺灣縣市界與北回歸線（約 23.44°N）含臺澎金馬，圖框外遠離島未顯示。彩色 '+SITE+'stock41/tropic.svg 黑白 '+SITE+'stock41/tropic-bw.svg 圖資 '+SITE+'gis/county.geojson']
     write('blank',blank)
     categories=defaultdict(list)
     for r in stock:
         category='climate' if r['id'].startswith('CL') else 'crops' if r['id'].startswith('FARM') else 'people'
         categories[category].append(r['title']+' '+r['svg'])
+    categories['climate'].insert(0,'區域氣候分區與降水格網（非洲、澳洲、臺灣） '+SITE+'nature42/index.html')
+    categories['crops'].insert(0,'縣市鳳梨歷年圖、落花生、香蕉結實面積、茶葉 '+SITE+'farm42/index.html 數值與圖檔 '+SITE+'farm42/index.json')
     for group,lines in categories.items():
         write(group,['現成彩色圖。黑白版、原始資料與查證限制 '+SITE+'stock41/index.html',*lines])

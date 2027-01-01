@@ -1,7 +1,7 @@
 """Small shared vocabulary and evidence register. Never infer verification from a working link."""
 from collections import Counter
 import csv
-import check_household
+import check_household, check_power, check_age42
 from hashlib import sha256
 from html import escape
 import json
@@ -80,6 +80,14 @@ def quality():
                 coverage[key] = 'B'
                 evidence[key] = dict(date=registration['date'], scope=scope,
                                      checks=check_household.CHECKS, source=SITE+path)
+    for path,review,scope,checks in [
+        ('guide/age42.json', check_age42.reviewed, '年底村里原表逐齡加總，核對四種人口數、高齡占比、扶養比。', 368*6),
+        ('guide/power42.json', lambda a:check_power.reviewed(a, load('api/cards.json')), '2001–2025 年兩個格網樣點的十二個月均溫與平均每日降水。未核定換算後的月總量。', 48)]:
+        proof=load(path)
+        for k in review(proof):
+            if coverage.get(k)=='C':
+                coverage[k]='B'
+                evidence[k]=dict(date=proof['date'], scope=scope, checks=checks, source=SITE+path)
     if coverage.keys() != load('answers/cards.json').keys():
         raise ValueError('查證清單與全庫不一致')
     return dict(legend=LEGEND, wdi_audit=SITE+'guide/wdi-check.json', note='version 是原表版本日期，非查證日。沒有 date 代表未留查證日期。B 不表示獨立雙來源。',

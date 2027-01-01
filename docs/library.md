@@ -23,3 +23,19 @@
 由[製圖速查](../shelf/routes.txt)依地區、年度和指標取得完整網址。國別資料的 settings.plots 列有各指標的製圖網址。先核對來源與資料年，最近有收錄的年份可能有缺值。國家輪廓不能代替省界，月均溫雨量圖不能代表整區分布。粗出生率須確認分母，不使用年底人口代替年中人口。
 
 [圖表集](../stock41/index.html)的統計圖沿用已登錄的 Python 製圖設定，單卡 editions 提供圖檔、原表及重繪網址。板塊與震央、臺灣北回歸線各自列入 shelf/index.json。recommend.references 供跨卡比較，原始資料相同的兩張卡只算單一來源。變更黑白製圖邏輯後須同步重建 `official/offline.zip` 和 `spatial/bundle.zip`，再驗證解壓內容。
+
+## 指標或範圍不合時
+
+[替代圖與限制](../shelf/alternatives.txt)與[機讀規則](../shelf/alternatives.json)由同一份 alternatives42.py 產生。首頁開頭、[製圖速查](../shelf/routes.txt)和各主題目錄都能抵達圖源。單卡 recommend.options 提供可回答的範圍和不可替代的條件。查詢詞 match 的外層為「且」，同一組內為「或」，只用來篩選候選項。列出前仍須核對範圍、年份、指標與分母。多地區圖另依 figures 的 place 欄選地區。
+
+- 原題相符時附圖、圖源、期間及單位。地圖下載成功只表示檔案可用。
+- 只有近似資料時，先列缺少的條件，清楚說明替代圖能回答的問題。不得用單月格網冒充多年平均、用年底人口代替年中人口，或把不同區界版本直接合併。
+- 無法支持結論時保留缺口，提出原表連結或必要的追問。未取得來源或未完成計算時，不聲稱已查證。
+
+[行政區版本](../boundary42/index.json)的 areas 記錄 Natural Earth 參考圖涵蓋範圍，VNM_2025 另列越南 34 個省級單位的版本、空白圖、對照圖、資料來源和授權。[自然地理教學圖](../nature42/index.html)的格網檔為分級代碼，不可當原始連續值計算。各圖下載與改作須保留原署名及限制。[作物縣市比較](../farm42/index.json)只列指定數值與原站連結。鳳梨縣市趨勢使用農糧署縣市原表，鄉鎮加總有尾差時保留差異說明。
+
+## 自動查證與重新建置
+
+執行 `python check_age42.py` 重新下載內政部 2018–2025 年 12 月村里單一年齡原表，對照 368 個鄉鎮市區各六個欄位。執行 `python check_power.py` 逐卡核對 NASA POWER 的原始月份、座標、單位、均溫與平均日降水。執行 `python farm42.py --verify` 對照縣市年報及下載表。個別查證失敗或來源變動，須由維護者複查。歷史比對紀錄分別位於 [人口](../guide/age42.json)與[氣候](../guide/power42.json)。查證等級 B 限於明載欄位的單一原表。
+
+既有 GitHub Actions 每週排程及手動巡檢會執行上述三項檢查，個別失敗不影響其他機構的檢查。也可在本機執行 `GEOTEACH_EXTENDED=1 python monitor.py --scope taiwan` 與 `GEOTEACH_EXTENDED=1 python monitor.py --scope data`。報告寫入 reports/results.csv，沒有自動覆蓋正式資料。驗收時外部平台、模擬查找、直接重播網址分項記錄。

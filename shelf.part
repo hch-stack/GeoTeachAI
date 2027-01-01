@@ -8,7 +8,7 @@
 <form action="../directory.html"><input type="search" name="q" aria-label="搜尋館藏" placeholder="輸入地名、主題或資料編號"><button>搜尋</button></form>
 <section>
 <article><h2>下載現成圖</h2><p>@OUTLINES@ 張底圖，另有專題圖與統計圖。</p>
-<a href="../stock41/index.html">彩色與黑白圖表集</a><a href="../outlines/svg/tw-town.svg">全臺鄉鎮界 SVG</a><a href="../curriculum.html?maps=1">依課綱挑底圖</a><a href="../C49.svg">臺中高齡占比 · 2025 年底</a><a href="../C49-bw.svg">同一張圖的黑白版</a><a href="../R3901.svg">巴西人口前五州 · 2022 年</a></article>
+<a href="../stock41/index.html">彩色與黑白圖表集</a><a href="../nature42/index.html">氣候與河川</a><a href="../boundary42/index.html">各國行政區</a><a href="../farm42/index.html">農作物比較</a><a href="../outlines/svg/tw-town.svg">全臺鄉鎮界 SVG</a><a href="../curriculum.html?maps=1">依課綱挑底圖</a><a href="../C49.svg">臺中高齡占比 · 2025 年底</a><a href="../C49-bw.svg">同一張圖的黑白版</a><a href="../R3901.svg">巴西人口前五州 · 2022 年</a></article>
 <article><h2>找數值與來源</h2><p>@CARDS@ 張資料卡，含僅提供來源的項目。</p>
 <a href="../directory.html">搜尋全部資料卡</a><a href="../explore/towns.html">各縣市人口與遷移</a><a href="../official/start.html">查官方原表</a><a href="../guide/topics.html#quality">看查證範圍</a></article>
 <article><h2>自己畫圖</h2><p>選好設定，由瀏覽器執行 Python。</p>
