@@ -1,0 +1,650 @@
+[
+  {
+    "title": "非洲之角｜內陸高地與紅海一側",
+    "ids": [
+      "CL37"
+    ],
+    "region": "非洲",
+    "places": [
+      "阿迪斯阿貝巴",
+      "吉布地市"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=38.76&latitude=9.03&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=43.15&latitude=11.59&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL37.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "同在低緯度，哪個樣點 7 月較涼？兩地氣溫差多少？",
+    "answer": "阿迪斯阿貝巴較涼，氣溫相差約 18.5 °C。可再查高程資料，檢驗地勢的影響。",
+    "svg": "atlas45/CL37.svg",
+    "bw": "atlas45/CL37-bw.svg",
+    "practice": "atlas45/CL37-practice.svg"
+  },
+  {
+    "title": "西非｜大西洋沿岸乾濕差異",
+    "ids": [
+      "CL38"
+    ],
+    "region": "非洲",
+    "places": [
+      "達卡市",
+      "蒙羅維亞"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-17.45&latitude=14.69&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-10.8&latitude=6.31&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL38.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地降水最多的月份相同嗎？哪裡的高峰較高？",
+    "answer": "都在 8 月達到高峰。蒙羅維亞約 400 mm，約為塞內加爾達卡市的兩倍。",
+    "svg": "atlas45/CL38.svg",
+    "bw": "atlas45/CL38-bw.svg",
+    "practice": "atlas45/CL38-practice.svg"
+  },
+  {
+    "title": "馬達加斯加｜島嶼東西岸",
+    "ids": [
+      "CL39"
+    ],
+    "region": "非洲",
+    "places": [
+      "圖阿馬西納",
+      "穆龍達瓦"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=49.4&latitude=-18.15&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=44.28&latitude=-20.28&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL39.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較 1 月和 7 月，哪個月的東西岸降水差距較大？",
+    "answer": "7 月差距較大。東岸圖阿馬西納約 125 mm，西岸穆龍達瓦僅約 5 mm。",
+    "svg": "atlas45/CL39.svg",
+    "bw": "atlas45/CL39-bw.svg",
+    "practice": "atlas45/CL39-practice.svg"
+  },
+  {
+    "title": "南部非洲｜高原與印度洋岸",
+    "ids": [
+      "CL40"
+    ],
+    "region": "非洲",
+    "places": [
+      "哈拉雷",
+      "貝拉"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=31.05&latitude=-17.83&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=34.84&latitude=-19.84&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL40.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "南半球冬季的 6 至 8 月，哪裡的月均溫都低於 20 °C？",
+    "answer": "內陸高原的哈拉雷。印度洋岸的貝拉在這三個月都高於 20 °C。",
+    "svg": "atlas45/CL40.svg",
+    "bw": "atlas45/CL40-bw.svg",
+    "practice": "atlas45/CL40-practice.svg"
+  },
+  {
+    "title": "東非｜大湖與沿海",
+    "ids": [
+      "CL41"
+    ],
+    "region": "非洲",
+    "places": [
+      "恩德培",
+      "蒙巴薩"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=32.46&latitude=0.05&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=39.67&latitude=-4.05&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL41.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較 3 至 5 月的降水量，兩地各在哪個月最多？",
+    "answer": "恩德培在 4 月、蒙巴薩在 5 月最多。兩地到 6 月降水量都明顯下降。",
+    "svg": "atlas45/CL41.svg",
+    "bw": "atlas45/CL41-bw.svg",
+    "practice": "atlas45/CL41-practice.svg"
+  },
+  {
+    "title": "非洲西南｜沙漠岸與內陸",
+    "ids": [
+      "CL42"
+    ],
+    "region": "非洲",
+    "places": [
+      "鯨灣港",
+      "溫荷克"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=14.5&latitude=-22.96&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=17.08&latitude=-22.56&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL42.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地緯度相近，哪裡的氣溫年較差較小？",
+    "answer": "沿海的鯨灣港約 4.5 °C，小於內陸溫荷克的約 11.8 °C。年較差為最高與最低月均溫之差。",
+    "svg": "atlas45/CL42.svg",
+    "bw": "atlas45/CL42-bw.svg",
+    "practice": "atlas45/CL42-practice.svg"
+  },
+  {
+    "title": "厄瓜多｜赤道高低地",
+    "ids": [
+      "CL45"
+    ],
+    "region": "南美洲",
+    "places": [
+      "基多",
+      "瓜亞基爾"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-78.47&latitude=-0.18&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-79.9&latitude=-2.19&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL45.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地都靠近赤道，哪裡全年月均溫都低於 20 °C？",
+    "answer": "高地的基多全年約 17 至 18 °C。低地的瓜亞基爾全年高於 25 °C。",
+    "svg": "atlas45/CL45.svg",
+    "bw": "atlas45/CL45-bw.svg",
+    "practice": "atlas45/CL45-practice.svg"
+  },
+  {
+    "title": "巴西｜東北內陸與大西洋岸",
+    "ids": [
+      "CL46"
+    ],
+    "region": "南美洲",
+    "places": [
+      "彼得羅利納",
+      "雷西費"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-40.5&latitude=-9.39&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-34.88&latitude=-8.05&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL46.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較巴西東北部兩地，6 月降水量相差多少？",
+    "answer": "大西洋岸的雷西費約 261.3 mm，內陸的彼得羅利納約 11.7 mm，相差約 249.6 mm。",
+    "svg": "atlas45/CL46.svg",
+    "bw": "atlas45/CL46-bw.svg",
+    "practice": "atlas45/CL46-practice.svg"
+  },
+  {
+    "title": "南美南部｜平原與山麓",
+    "ids": [
+      "CL47"
+    ],
+    "region": "南美洲",
+    "places": [
+      "布宜諾斯艾利斯",
+      "門多薩"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-58.38&latitude=-34.6&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-68.84&latitude=-32.89&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL47.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "南半球冬季的 6 至 8 月，哪裡每月降水都少於 20 mm？",
+    "answer": "安地斯山麓的門多薩。東側平原的布宜諾斯艾利斯同期每月都超過 50 mm。",
+    "svg": "atlas45/CL47.svg",
+    "bw": "atlas45/CL47-bw.svg",
+    "practice": "atlas45/CL47-practice.svg"
+  },
+  {
+    "title": "中亞｜哈薩克南北",
+    "ids": [
+      "CL48"
+    ],
+    "region": "亞洲",
+    "places": [
+      "阿斯塔納",
+      "奇姆肯特"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=71.43&latitude=51.16&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=69.59&latitude=42.32&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL48.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "哈薩克兩地的 1 月與 7 月溫差，何處較大？",
+    "answer": "較北的阿斯塔納約差 38 °C，南側奇姆肯特約差 31 °C。",
+    "svg": "atlas45/CL48.svg",
+    "bw": "atlas45/CL48-bw.svg",
+    "practice": "atlas45/CL48-practice.svg"
+  },
+  {
+    "title": "中亞｜山前城市",
+    "ids": [
+      "CL49"
+    ],
+    "region": "亞洲",
+    "places": [
+      "比斯凱克",
+      "杜尚貝"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=74.6&latitude=42.87&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=68.78&latitude=38.56&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL49.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地 7 月均溫相近，降水量也相近嗎？",
+    "answer": "兩地均溫都約 28 °C，比斯凱克降水約 20 mm，杜尚貝僅約 2 mm。",
+    "svg": "atlas45/CL49.svg",
+    "bw": "atlas45/CL49-bw.svg",
+    "practice": "atlas45/CL49-practice.svg"
+  },
+  {
+    "title": "中亞｜荒漠綠洲",
+    "ids": [
+      "CL50"
+    ],
+    "region": "亞洲",
+    "places": [
+      "希瓦",
+      "阿什哈巴德"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=60.36&latitude=41.38&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=58.38&latitude=37.96&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL50.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較 3 月與 7 月，兩地較熱的月份也是較多雨的月份嗎？",
+    "answer": "兩地都是 7 月較熱、3 月降水較多。只看降水圖無法判斷綠洲的灌溉水源。",
+    "svg": "atlas45/CL50.svg",
+    "bw": "atlas45/CL50-bw.svg",
+    "practice": "atlas45/CL50-practice.svg"
+  },
+  {
+    "title": "中亞｜鹹海與裏海鄰近地點",
+    "ids": [
+      "CL51"
+    ],
+    "region": "亞洲",
+    "places": [
+      "阿拉爾斯克",
+      "阿克套"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=61.67&latitude=46.8&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=51.17&latitude=43.65&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL51.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地 1 月與 7 月的氣溫差距，哪個月較大？",
+    "answer": "1 月兩地相差約 14 °C，7 月僅差約 1 °C。若要討論水體調節，還須考慮緯度等因素。",
+    "svg": "atlas45/CL51.svg",
+    "bw": "atlas45/CL51-bw.svg",
+    "practice": "atlas45/CL51-practice.svg"
+  },
+  {
+    "title": "中美洲｜加勒比海與太平洋岸",
+    "ids": [
+      "CL43"
+    ],
+    "region": "中美洲與加勒比海",
+    "places": [
+      "利蒙",
+      "蓬塔雷納斯"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-83.03&latitude=9.99&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-84.83&latitude=9.98&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL43.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "同在北緯 10° 附近，哪一岸 1 至 3 月降水較少？",
+    "answer": "太平洋岸的蓬塔雷納斯在這三個月都少於 20 mm，加勒比海岸的利蒙都超過 90 mm。",
+    "svg": "atlas45/CL43.svg",
+    "bw": "atlas45/CL43-bw.svg",
+    "practice": "atlas45/CL43-practice.svg"
+  },
+  {
+    "title": "加勒比海｜島嶼季節",
+    "ids": [
+      "CL44"
+    ],
+    "region": "中美洲與加勒比海",
+    "places": [
+      "京斯敦",
+      "哈瓦那"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-76.79&latitude=17.97&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-82.37&latitude=23.11&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL44.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較兩地的 1 月與 7 月均溫，哪裡的季節差異較大？",
+    "answer": "哈瓦那兩個月相差約 7 °C，京斯敦約差 2 °C。",
+    "svg": "atlas45/CL44.svg",
+    "bw": "atlas45/CL44-bw.svg",
+    "practice": "atlas45/CL44-practice.svg"
+  },
+  {
+    "title": "紐西蘭｜南阿爾卑斯山兩側",
+    "ids": [
+      "CL29"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "霍基蒂卡",
+      "基督城"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.96&latitude=-42.72&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.63&latitude=-43.53&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL29.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "山脈西側的霍基蒂卡和東側的基督城，何處全年每月降水都超過 100 mm？",
+    "answer": "霍基蒂卡。基督城每月都少於 100 mm，可另查盛行風向與地形，判讀迎風面。",
+    "svg": "atlas45/CL29.svg",
+    "bw": "atlas45/CL29-bw.svg",
+    "practice": "atlas45/CL29-practice.svg"
+  },
+  {
+    "title": "太平洋｜熱帶島嶼的雨季",
+    "ids": [
+      "CL30"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "蘇瓦",
+      "阿皮亞"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=178.44&latitude=-18.14&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-171.75&latitude=-13.83&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL30.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩個南太平洋島嶼樣點的降水高峰分別在幾月？",
+    "answer": "蘇瓦在 3 月，阿皮亞在 1 月。兩地的 7 至 8 月降水量都比 1 至 3 月少。",
+    "svg": "atlas45/CL30.svg",
+    "bw": "atlas45/CL30-bw.svg",
+    "practice": "atlas45/CL30-practice.svg"
+  },
+  {
+    "title": "大洋洲｜新幾內亞南北",
+    "ids": [
+      "CL52"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "莫士比港",
+      "馬當"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=147.18&latitude=-9.44&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=145.8&latitude=-5.22&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL52.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "新幾內亞南北兩地中，哪裡 7 至 9 月每月降水都少於 50 mm？",
+    "answer": "南側的莫士比港。北側的馬當在這三個月每月都超過 70 mm。",
+    "svg": "atlas45/CL52.svg",
+    "bw": "atlas45/CL52-bw.svg",
+    "practice": "atlas45/CL52-practice.svg"
+  },
+  {
+    "title": "大洋洲｜美拉尼西亞",
+    "ids": [
+      "CL53"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "維拉港",
+      "荷尼阿拉"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=168.32&latitude=-17.73&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=159.95&latitude=-9.43&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL53.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地降水最少的月份是否相同？該月降水量相差多少？",
+    "answer": "都在 9 月最少。維拉港約 58.5 mm，荷尼阿拉約 107.4 mm，相差約 48.9 mm。",
+    "svg": "atlas45/CL53.svg",
+    "bw": "atlas45/CL53-bw.svg",
+    "practice": "atlas45/CL53-practice.svg"
+  },
+  {
+    "title": "大洋洲｜赤道太平洋",
+    "ids": [
+      "CL54"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "塔拉瓦",
+      "富納富提"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=172.98&latitude=1.45&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=179.2&latitude=-8.52&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL54.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "兩地月均溫變化都小，1 月的降水量是否也接近？",
+    "answer": "富納富提約 325 mm，塔拉瓦約 212 mm，兩地相差超過 100 mm。",
+    "svg": "atlas45/CL54.svg",
+    "bw": "atlas45/CL54-bw.svg",
+    "practice": "atlas45/CL54-practice.svg"
+  },
+  {
+    "title": "澳洲｜西南與東南",
+    "ids": [
+      "CL55"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "伯斯",
+      "墨爾本"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=115.86&latitude=-31.95&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=144.96&latitude=-37.81&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL55.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較 1 月與 7 月，哪裡的冬雨、夏乾特徵較明顯？",
+    "answer": "伯斯。南半球冬季的 7 月降水約 128 mm，夏季的 1 月約 18 mm。",
+    "svg": "atlas45/CL55.svg",
+    "bw": "atlas45/CL55-bw.svg",
+    "practice": "atlas45/CL55-practice.svg"
+  },
+  {
+    "title": "紐西蘭｜南北島緯度差",
+    "ids": [
+      "CL56"
+    ],
+    "region": "大洋洲",
+    "places": [
+      "奧克蘭",
+      "達尼丁"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=174.76&latitude=-36.85&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=170.5&latitude=-45.87&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL56.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "哪個樣點離赤道較遠？它在 1 月和 7 月的均溫是否都較低？",
+    "answer": "南島的達尼丁離赤道較遠，這兩個月都比北島的奧克蘭冷。",
+    "svg": "atlas45/CL56.svg",
+    "bw": "atlas45/CL56-bw.svg",
+    "practice": "atlas45/CL56-practice.svg"
+  },
+  {
+    "title": "跨半球｜地中海型氣候",
+    "ids": [
+      "CL33"
+    ],
+    "region": "跨半球",
+    "places": [
+      "羅馬",
+      "聖地牙哥"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=12.5&latitude=41.9&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-70.67&latitude=-33.45&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL33.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "羅馬與智利聖地牙哥的暖季各落在年中或年初？同期降水有何共同特徵？",
+    "answer": "羅馬年中較暖，聖地牙哥年初較暖。兩地暖季的降水量都比各自的冷季少。",
+    "svg": "atlas45/CL33.svg",
+    "bw": "atlas45/CL33-bw.svg",
+    "practice": "atlas45/CL33-practice.svg"
+  },
+  {
+    "title": "跨洋｜南北半球的信風帶",
+    "ids": [
+      "CL34"
+    ],
+    "region": "跨半球",
+    "places": [
+      "檀香山",
+      "努美阿"
+    ],
+    "source": "NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0",
+    "urls": [
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=-157.86&latitude=21.31&format=JSON",
+      "https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&community=AG&longitude=166.46&latitude=-22.28&format=JSON"
+    ],
+    "credit": "NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。",
+    "terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/",
+    "csv": "https://hch-stack.github.io/GeoTeachAI/samples/CL34.csv",
+    "period": "2001–2025 年格網氣候統計",
+    "limit": "25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。",
+    "method": "估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。",
+    "question": "比較 2 月與 8 月，兩地較暖的月份相同嗎？",
+    "answer": "北半球的檀香山在 8 月較暖，南半球的努美阿在 2 月較暖。氣候圖無法直接顯示風向。",
+    "svg": "atlas45/CL34.svg",
+    "bw": "atlas45/CL34-bw.svg",
+    "practice": "atlas45/CL34-practice.svg"
+  }
+]

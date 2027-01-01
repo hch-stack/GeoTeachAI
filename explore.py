@@ -71,6 +71,7 @@ def towns():
         other={r[1]:r for r in fr}
         assert len(other)==len(fr)==len(set(r[1] for r in ar))==len(ar)==368
         counties=defaultdict(list)
+        workers=defaultdict(int)
         for r in ar:
             f=other[r[1]]
             assert r[:3]==f[:3] and int(r[2])==year
@@ -78,6 +79,7 @@ def towns():
             birth,death,natural,arrive,leave,net=map(int,f[3:])
             assert kids+working+old==pop and birth-death==natural and arrive-leave==net
             assert abs(old*100/pop-float(r[7]))<=.005001 and abs((kids+old)*100/working-float(r[8]))<=.005001
+            workers[r[0][:3]]+=working
             counties[r[0][:3]].append([r[0],pop,old,r[7],r[8],natural,net,birth,death])
         assert len(counties)==22
         fields={'77132':'年底人口與年齡','131138':'出生與死亡','77140':'出生與死亡','77144':'戶籍遷移'}
@@ -91,7 +93,14 @@ def towns():
         for i,(c,rows) in enumerate(counties.items()):
             charts=[(line.split(' ',1)[1].rsplit(' ',1)) for line in (ah+'\n'+fh).splitlines() if line.startswith('Python ')]
             local=' · '.join(a(label,url+'&county='+c) for label,url in charts)
-            top=f'<p>只畫{c}鄉鎮市區 · {local}</p><p>內政部戶政司 · {sources}。出生與死亡按登記年計，並非發生年。高齡占比為年底 65 歲以上戶籍人口除以年底戶籍人口。</p>'
+            total,old,net,births,deaths=[sum(r[j] for r in rows) for j in (1,2,6,7,8)]
+            work=workers[c]
+            dep=(total-work)*100/work
+            top=(f'<p>{c}合計　年底戶籍人口 {total:,} 人，65 歲以上 {old:,} 人（{old*100/total:.2f}%）。'
+                 f'扶養比 {dep:.2f}，由幼年與高齡共 {total-work:,} 人除以 15 至 64 歲人口 {work:,} 人後乘 100。</p>'
+                 f'<p>全年出生登記 {births:,} 人、死亡登記 {deaths:,} 人、淨遷移 {net:,} 人。全縣市依人數合計後計算。'
+                 '未提供年中人口，不能據此計算粗出生率。</p>')
+            top+=f'<p>只畫{c}鄉鎮市區（瀏覽器需開啟 JavaScript） · {local}</p><p>內政部戶政司 · {sources}。出生與死亡按登記年計，並非發生年。高齡占比為年底 65 歲以上戶籍人口除以年底戶籍人口。</p>'
             if year==2025 and c=='臺中市':
                 top+=a('現成高齡占比圖',BASE+'C49.svg')+' · '+a('黑白版',BASE+'C49-bw.svg')
             top+=f'<h2 id="c{i}">{c}</h2><div class="scroll"><table><caption>{year} 年 · 人口以人計，全年按登記數計</caption><tr>'+''.join('<th>'+s+'</th>' for s in ['行政區','年底人口','65歲以上','高齡占比%','扶養比','自然增減','淨遷移','出生登記','死亡登記'])+'</tr>'

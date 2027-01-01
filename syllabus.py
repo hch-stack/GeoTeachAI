@@ -68,6 +68,11 @@ def generate(cards,site,page,link,dump):
         item['url']=site+path
         item['alias']=alias
         item['selection']=picks.select(item,slug)
+        if item['selection']['needed']:
+            item['task']=item['selection']['activity']
+            item['gap']=picks.review[code].get('gap',item['gap'])
+            item['method']='核對以下證據，再判斷原始資料能回答到哪一步。'+item['selection']['needed']
+            item['practice']=item['selection']['needed']
         downloadable=sum(bool(r.get('csv')) for r in item['selection']['resources'])
         item['status']='有試算表' if downloadable else ('到原站查資料' if ids else '課堂活動')
         lookup['items'].append({k:item[k] for k in ('code','alias','stage','content','status','url')})
@@ -90,8 +95,9 @@ def generate(cards,site,page,link,dump):
             item['supplement']=extra[code]
             body+=supplement_panel(extra[code])
         for heading,key in [('試著做','task'),('建議方法','method'),('還要查什麼','gap')]:
+            if item['selection']['needed'] and key!='gap':continue
             body+='<p class="'+key+'"><strong>'+heading+'</strong>　'+e(item[key])+'</p>'
-        if 'practice' in item:
+        if 'practice' in item and not item['selection']['needed']:
             label='試算步驟' if downloadable else '到原站怎麼查'
             body+='<p class="practice"><strong>'+label+'</strong>　'+e(item['practice'])+'</p>'
         if downloadable:body+='<p>試算表可能只涵蓋部分問題。點資料卡查看製圖選項。</p>'
@@ -115,11 +121,13 @@ def generate(cards,site,page,link,dump):
         body+='</details>'
         plan=item['selection']
         prompt=f"請協助我教{stage}「{code} {content}」。{plan['activity']}\n請開啟 {plan['url']} 或 {item['url']} 先看 selection.primary 與 resources，核對原始來源、地區、年份和單位。{plan['caution']}{item['gap']} 有合適資料時請用 Python 製圖，或提供符合條件的現成圖與完整製圖網址。缺資料請明說，勿推測數值或因果。"
+        if plan['needed']:
+            prompt+='\n請逐項說明能核對與待補的證據。'+plan['needed']
         if code in extra:
             prompt+='\n延伸讀圖僅供部分探究。'+extra[code]['title']+' '+extra[code]['url']+' '+extra[code]['note']
         body+=f'<button data-copy="ask-{slug}">複製給 AI</button>　'+link(path,'AI 資料入口')+f'<details><summary>查看提問內容</summary><pre id="ask-{slug}">'+e(prompt)+'</pre></details>'
         body+=f'<p>'+link(item['official'],'課綱原文 · 第 '+str(item['page'])+' 頁')+'　'+link('participate.html?type=suggest&code='+code,'推薦這一條的資料')+'</p></details>'
-    body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=44"></script>'
+    body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=45"></script>'
     picks.finish(dump)
     lookup['instructions']='先讀 page 精簡網頁或 url 內的 selection。primary 是優先資料，resources 含來源、圖層與製圖範例，範例不代表整題答案。'+lookup['instructions']
     dump('api/lessons.json',lookup)

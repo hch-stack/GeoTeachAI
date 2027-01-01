@@ -22,6 +22,9 @@ class Lessons:
         self.stock=defaultdict(list)
         for row in read('stock41/index.json'):
             self.stock[row['id']].append(row)
+        for row in read('atlas45/index.json'):
+            self.stock[row['ids'][0]].append(dict(title=row['title']+' · '+'、'.join(row['places']),
+                url=site+'atlas45/index.html#'+row['ids'][0],**{k:site+row[k] for k in ('svg','bw','practice')}))
         self.pages=defaultdict(list)
         self.backlinks=defaultdict(list)
         Path('lessons').mkdir(exist_ok=True)
@@ -41,7 +44,7 @@ class Lessons:
             r['checked']=proof['date']
         if self.stock[k]:
             first=self.stock[k][0]
-            r['figure']={key:first[key] for key in ['title','svg','bw','url']}
+            r['figure']={key:first[key] for key in ['title','svg','bw','url','practice'] if key in first}
         elif row['ready']:
             r['figure']=dict(title=title,svg=row['ready'][0],bw=row['ready'][1])
         settings=row['settings']
@@ -60,6 +63,11 @@ class Lessons:
 
     def layer(self,path):
         url=self.site+path
+        if path=='lessons/wals.csv':
+            return dict(id=path,title='南島語言參考點｜阿美語、泰雅語、排灣語與毛利語',period='WALS v2020.6（版本，非調查年）',
+                quality='四筆六欄已與版本原表核對',source='https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf/languages.csv',
+                csv=url,url=url,unit='十進位度，先經度後緯度',limit='Dryer 與 Haspelmath 主編（2013），WALS Online，CLDF v2020.6，CC BY 4.0。本站擷取四筆，點位不代表族群界線。',
+                license='https://creativecommons.org/licenses/by/4.0/')
         if path=='inquiry/normal.csv':
             return dict(id=path,title='中央氣象署｜臺灣 25 站氣候平均值',period='1991–2020，新竹 1992–2020',
                 quality='已逐值核對四張原表，使用前請確認版本',source='https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html',
@@ -80,11 +88,25 @@ class Lessons:
             if r['id'] in cfg['files']:return 2
             return 3 if r.get('csv') else 4
         resources.sort(key=order)
+        refs=cfg.get('refs',[])
+        for i,r in enumerate(resources):
+            if r['id'] in ('G-TW48B','G-TW48D') and code=='地Fa-Ⅴ-2':
+                resources[i]=dict(r,source=read('shelf/item/'+r['id']+'.json')['sources'][2])
+            if not refs or r['id'] not in cfg['ids']:continue
+            sources=read('shelf/item/'+r['id']+'.json')['sources']
+            matches=[url for url in refs if url in sources]
+            if matches:
+                names={'CU08':'非洲藝術對現代藝術的影響','H3902':'倭馬亞時期的藝術與建築',
+                       'G-TW48A':'淹水潛勢圖｜12 小時 300 毫米（SHP）','CU06':'伊斯蘭藝術概論',
+                       'CU07':'納斯里德王朝的藝術與建築','CU33':'毛利文化與土地關係'}
+                resources[i]=dict(r,source=matches[0],title=names.get(r['id'],r['title']))
+        if 'lessons/wals.csv' in cfg['files']:
+            resources.sort(key=lambda r:r['id']!='lessons/wals.csv')
         primary=resources[0]['id'] if resources and cfg['category']!='保留' else None
         page=self.site+'lessons/'+slug+'.html'
         for key in ids:
             self.backlinks[key].append(code)
-        return dict(primary=primary,ids=ids,resources=resources,activity=cfg['activity'],caution=cfg['limit'],
+        return dict(primary=primary,ids=ids,resources=resources,needed=cfg.get('needed',''),references=refs,activity=cfg['activity'],caution=cfg['limit'],
                     url=page,coverage='課堂活動' if not primary else '可下載試算' if any(x.get('csv') for x in resources)
                     else '圖層輔助' if cfg['files'] else '須查原站')
 
@@ -93,9 +115,11 @@ class Lessons:
         links=[anchor(r['url'],label)] if r['url']!=r.get('csv') else []
         if r.get('csv'):links.append(anchor(r['csv'],'下載 CSV'))
         links.append(anchor(r['source'],'原始來源'))
+        if r.get('license'):links.append(anchor(r['license'],'授權條款'))
         if 'figure' in r:
             f=r['figure']
             links.extend([anchor(f['svg'],'現成圖'),anchor(f['bw'],'黑白圖')])
+            if f.get('practice'):links.append(anchor(f['practice'],'練習圖'))
         if 'plot' in r:
             plot=r['plot']
             links.append(anchor(plot['url'],'開啟製圖'))
@@ -112,6 +136,36 @@ class Lessons:
         part='<section class="selection"><p><b>試著做　</b>'+e(plan['activity'])+'</p>'
         if plan['primary']:
             part+='<h3>先看這份資料</h3>'+self.resource(rows[0])
+        if plan['primary']=='lessons/wals.csv':
+            import csv
+            with Path('lessons/wals.csv').open(encoding='utf-8-sig') as f:
+                points=list(csv.DictReader(f))
+            part+='<p>四個參考點均屬南島語系。下列數字依序為經度與緯度（度）。</p><ul>'+''.join(
+                '<li>'+e(f"{r['Name']}（{r['ID']}） {float(r['Longitude']):.2f}，{float(r['Latitude']):.2f}")+'</li>' for r in points)+'</ul>'
+        if plan['needed']:
+            part+='<p><b>查證時請記下　</b>'+e(plan['needed'])+'</p>'
+            companions=[r for r in rows[1:] if r.get('csv')]
+            if companions:
+                part+='<p>搭配下載　'+'　'.join(anchor(r['csv'],r['title']+'（'+str(r['period'])+'，CSV）') for r in companions)+'</p>'
+            refs=[u for u in plan['references'] if not rows or u!=rows[0]['source']]
+            if refs:
+                def refname(u):
+                    if 'flood_200mm' in u:return '24 小時 200 毫米 SHP'
+                    if 'flood_300mm' in u:return '12 小時 300 毫米 SHP'
+                    if 'A0000010' in u:return '專屬經濟海域及大陸礁層法'
+                    if 'A0000009' in u:return '領海及鄰接區法'
+                    if 'railway.gov.tw' in u:return '臺鐵車站原表'
+                    if 'opdadm.moi' in u:return '內政部鄉鎮統計原表'
+                    if 'ncei.noaa.gov' in u:return '颱風路徑說明'
+                    if 'cip.gov.tw' in u:return '原住民族委員會'
+                    if 'sinica.edu.tw' in u:return '臺灣百年歷史地圖'
+                    if 'planetarycomputer' in u:return '衛星影像資訊'
+                    if 'esa-worldcover' in u:return '土地覆蓋原始圖檔（大型 TIFF）'
+                    if 'nasrid' in u:return '納斯里德王朝藝術'
+                    if 'african-influences' in u:return '非洲藝術的影響'
+                    if 'LICENSE' in u:return '資料授權'
+                    return urlparse(u).netloc.removeprefix('www.')
+                part+='<p>延伸查證　'+'　'.join(anchor(u,str(i)+'. '+refname(u)) for i,u in enumerate(refs,1))+'</p>'
         if plan['caution']:
             part+='<p>'+e(plan['caution'])+'</p>'
         if plan['coverage']=='課堂活動':
@@ -130,7 +184,9 @@ class Lessons:
         self.pages[item['stage']].append((title,plan['url']))
         more=''.join(self.resource(r) for r in others)
         short=part.split('<details>')[0]+('</section>' if others else '')
-        self.write(slug,title,short+'<p>分析方法　'+e(item['method'])+'</p><p>仍待查證　'+e(item['gap'])+'</p>'+
+        method='' if plan['needed'] else '<p>分析方法　'+e(item['method'])+'</p>'
+        gap='' if plan['coverage'] in ('須查原站','圖層輔助') else '<p>仍待查證　'+e(item['gap'])+'</p>'
+        self.write(slug,title,short+method+gap+
                    anchor(item['url'],'完整資料、圖層及限制 JSON')+' · '+anchor(item['official'],'課綱原文')+
                    ''.join('<p>'+anchor(x['url'],x['title'])+'</p>' for x in item.get('map_exercises',[]))+
                    ('<h2>延伸資料</h2>'+more if others else ''))

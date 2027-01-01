@@ -189,6 +189,8 @@ import map_packets
 map_packets.publish(D,S,R,site,dump)
 import ready
 ready.publish(D,R,groups,site,dump)
+import atlas45
+atlas45.build()
 ready.text_entry(site)
 import review_cards
 review_info=review_cards.publish(D,site)
@@ -247,6 +249,8 @@ extra['maps']=site+'api/maps.json'
 extra['start']=site+'START.md'
 extra['lessons']=site+'api/lessons.json'
 extra['curriculum']=site+'api/curriculum.json'
+extra['direct_maps']=site+'shelf/find.html'
+extra['paired_climate']=site+'atlas45/index.json'
 extra['lesson_html']=site+'lessons/'
 extra['lesson_by_card']=site+'api/by-card.json'
 idx.update(resources=extra,scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))

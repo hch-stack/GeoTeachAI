@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="844" viewBox="0 0 1200 844" xml:lang="zh-Hant" role="img" aria-labelledby="title desc">
+<title id="title">大洋洲｜赤道太平洋 · 雙城氣候比較</title>
+<desc id="desc">塔拉瓦、富納富提。上圖為月均溫，下圖為估計月降水量。兩地月均溫變化都小，1 月的降水量是否也接近？富納富提約 325 mm，塔拉瓦約 212 mm，兩地相差超過 100 mm。</desc>
+<metadata>{&quot;ids&quot;: [&quot;CL54&quot;], &quot;urls&quot;: [&quot;https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=172.98&amp;latitude=1.45&amp;format=JSON&quot;, &quot;https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=179.2&amp;latitude=-8.52&amp;format=JSON&quot;], &quot;credit&quot;: &quot;NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。&quot;, &quot;terms&quot;: &quot;CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/&quot;, &quot;csv&quot;: &quot;https://hch-stack.github.io/GeoTeachAI/samples/CL54.csv&quot;, &quot;period&quot;: &quot;2001–2025 年格網氣候統計&quot;}</metadata>
+<rect width="1200" height="844" fill="white"/>
+<g font-family="Noto Sans CJK TC, Microsoft JhengHei, sans-serif" fill="#111111">
+<text x="35" y="47" font-size="31" text-anchor="start" font-weight="700" fill="inherit">大洋洲｜赤道太平洋 · 雙城氣候比較</text>
+<text x="1165" y="44" font-size="20" text-anchor="end" font-weight="400" fill="inherit">2001–2025 年格網氣候統計  /  CL54</text>
+<path d="M35 68H1165" stroke="#111111" stroke-width="2"/>
+<text x="36" y="108" font-size="27" text-anchor="start" font-weight="700" fill="inherit">塔拉瓦</text>
+<text x="578" y="106" font-size="19" text-anchor="end" font-weight="400" fill="inherit">1.45°N   172.98°E</text>
+<text x="36" y="140" font-size="18" text-anchor="start" font-weight="700" fill="#111111">月均溫（°C）</text>
+<text x="74" y="328.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">0</text>
+<path d="M86 322.0h492" stroke="#111111"/>
+<text x="74" y="288.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">10</text>
+<path d="M86 282.0h492" stroke="#bbbbbb"/>
+<text x="74" y="248.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">20</text>
+<path d="M86 242.0h492" stroke="#bbbbbb"/>
+<text x="74" y="208.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">30</text>
+<path d="M86 202.0h492" stroke="#bbbbbb"/>
+<text x="74" y="168.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">40</text>
+<path d="M86 162.0h492" stroke="#bbbbbb"/>
+<text x="106.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.0</text>
+<circle cx="106.5" cy="210.040" r="4.5" fill="#111111"/>
+<text x="147.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">27.9</text>
+<circle cx="147.5" cy="210.600" r="4.5" fill="#111111"/>
+<text x="188.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">27.8</text>
+<circle cx="188.5" cy="210.680" r="4.5" fill="#111111"/>
+<text x="229.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">27.9</text>
+<circle cx="229.5" cy="210.320" r="4.5" fill="#111111"/>
+<text x="270.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.1</text>
+<circle cx="270.5" cy="209.440" r="4.5" fill="#111111"/>
+<text x="311.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.2</text>
+<circle cx="311.5" cy="209.080" r="4.5" fill="#111111"/>
+<text x="352.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.2</text>
+<circle cx="352.5" cy="209.240" r="4.5" fill="#111111"/>
+<text x="393.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.2</text>
+<circle cx="393.5" cy="209.320" r="4.5" fill="#111111"/>
+<text x="434.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.3</text>
+<circle cx="434.5" cy="208.960" r="4.5" fill="#111111"/>
+<text x="475.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.1</text>
+<circle cx="475.5" cy="209.520" r="4.5" fill="#111111"/>
+<text x="516.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.2</text>
+<circle cx="516.5" cy="209.160" r="4.5" fill="#111111"/>
+<text x="557.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.1</text>
+<circle cx="557.5" cy="209.720" r="4.5" fill="#111111"/>
+<polyline points="106.5,210.040 147.5,210.600 188.5,210.680 229.5,210.320 270.5,209.440 311.5,209.080 352.5,209.240 393.5,209.320 434.5,208.960 475.5,209.520 516.5,209.160 557.5,209.720" fill="none" stroke="#111111" stroke-width="3"/>
+<text x="36" y="383" font-size="18" text-anchor="start" font-weight="700" fill="#666666">估計月降水量（mm）</text>
+<text x="74" y="571.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">0</text>
+<path d="M86 565.0h492" stroke="#111111"/>
+<text x="74" y="531.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">100</text>
+<path d="M86 525.0h492" stroke="#bbbbbb"/>
+<text x="74" y="491.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">200</text>
+<path d="M86 485.0h492" stroke="#bbbbbb"/>
+<text x="74" y="451.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">300</text>
+<path d="M86 445.0h492" stroke="#bbbbbb"/>
+<text x="74" y="411.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">400</text>
+<path d="M86 405.0h492" stroke="#bbbbbb"/>
+<text x="106.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">211.7</text>
+<rect x="93.5" y="480.308" width="26" height="84.692" fill="#666666"/>
+<text x="106.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">1</text>
+<text x="147.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">156.4</text>
+<rect x="134.5" y="502.420" width="26" height="62.580" fill="#666666"/>
+<text x="147.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">2</text>
+<text x="188.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">219.5</text>
+<rect x="175.5" y="477.208" width="26" height="87.792" fill="#666666"/>
+<text x="188.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">3</text>
+<text x="229.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">170.7</text>
+<rect x="216.5" y="496.720" width="26" height="68.280" fill="#666666"/>
+<text x="229.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">4</text>
+<text x="270.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">102.6</text>
+<rect x="257.5" y="523.956" width="26" height="41.044" fill="#666666"/>
+<text x="270.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">5</text>
+<text x="311.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">135.6</text>
+<rect x="298.5" y="510.760" width="26" height="54.240" fill="#666666"/>
+<text x="311.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">6</text>
+<text x="352.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">119.0</text>
+<rect x="339.5" y="517.384" width="26" height="47.616" fill="#666666"/>
+<text x="352.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">7</text>
+<text x="393.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">106.6</text>
+<rect x="380.5" y="522.344" width="26" height="42.656" fill="#666666"/>
+<text x="393.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">8</text>
+<text x="434.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">92.1</text>
+<rect x="421.5" y="528.160" width="26" height="36.840" fill="#666666"/>
+<text x="434.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">9</text>
+<text x="475.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">94.6</text>
+<rect x="462.5" y="527.180" width="26" height="37.820" fill="#666666"/>
+<text x="475.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">10</text>
+<text x="516.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">95.1</text>
+<rect x="503.5" y="526.960" width="26" height="38.040" fill="#666666"/>
+<text x="516.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">11</text>
+<text x="557.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">208.3</text>
+<rect x="544.5" y="481.672" width="26" height="83.328" fill="#666666"/>
+<text x="557.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">12</text>
+<text x="74" y="619" font-size="18" text-anchor="end" font-weight="400" fill="inherit">月</text>
+<text x="616" y="108" font-size="27" text-anchor="start" font-weight="700" fill="inherit">富納富提</text>
+<text x="1158" y="106" font-size="19" text-anchor="end" font-weight="400" fill="inherit">8.52°S   179.2°E</text>
+<text x="616" y="140" font-size="18" text-anchor="start" font-weight="700" fill="#111111">月均溫（°C）</text>
+<text x="654" y="328.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">0</text>
+<path d="M666 322.0h492" stroke="#111111"/>
+<text x="654" y="288.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">10</text>
+<path d="M666 282.0h492" stroke="#bbbbbb"/>
+<text x="654" y="248.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">20</text>
+<path d="M666 242.0h492" stroke="#bbbbbb"/>
+<text x="654" y="208.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">30</text>
+<path d="M666 202.0h492" stroke="#bbbbbb"/>
+<text x="654" y="168.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">40</text>
+<path d="M666 162.0h492" stroke="#bbbbbb"/>
+<text x="686.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.5</text>
+<circle cx="686.5" cy="207.880" r="4.5" fill="#111111"/>
+<text x="727.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.3</text>
+<circle cx="727.5" cy="208.640" r="4.5" fill="#111111"/>
+<text x="768.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.2</text>
+<circle cx="768.5" cy="209.160" r="4.5" fill="#111111"/>
+<text x="809.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.4</text>
+<circle cx="809.5" cy="208.360" r="4.5" fill="#111111"/>
+<text x="850.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.6</text>
+<circle cx="850.5" cy="207.720" r="4.5" fill="#111111"/>
+<text x="891.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.6</text>
+<circle cx="891.5" cy="207.560" r="4.5" fill="#111111"/>
+<text x="932.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.4</text>
+<circle cx="932.5" cy="208.360" r="4.5" fill="#111111"/>
+<text x="973.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.3</text>
+<circle cx="973.5" cy="209.000" r="4.5" fill="#111111"/>
+<text x="1014.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.4</text>
+<circle cx="1014.5" cy="208.400" r="4.5" fill="#111111"/>
+<text x="1055.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.4</text>
+<circle cx="1055.5" cy="208.480" r="4.5" fill="#111111"/>
+<text x="1096.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.5</text>
+<circle cx="1096.5" cy="208.000" r="4.5" fill="#111111"/>
+<text x="1137.5" y="346" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">28.5</text>
+<circle cx="1137.5" cy="208.080" r="4.5" fill="#111111"/>
+<polyline points="686.5,207.880 727.5,208.640 768.5,209.160 809.5,208.360 850.5,207.720 891.5,207.560 932.5,208.360 973.5,209.000 1014.5,208.400 1055.5,208.480 1096.5,208.000 1137.5,208.080" fill="none" stroke="#111111" stroke-width="3"/>
+<text x="616" y="383" font-size="18" text-anchor="start" font-weight="700" fill="#666666">估計月降水量（mm）</text>
+<text x="654" y="571.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">0</text>
+<path d="M666 565.0h492" stroke="#111111"/>
+<text x="654" y="531.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">100</text>
+<path d="M666 525.0h492" stroke="#bbbbbb"/>
+<text x="654" y="491.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">200</text>
+<path d="M666 485.0h492" stroke="#bbbbbb"/>
+<text x="654" y="451.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">300</text>
+<path d="M666 445.0h492" stroke="#bbbbbb"/>
+<text x="654" y="411.0" font-size="17" text-anchor="end" font-weight="400" fill="inherit">400</text>
+<path d="M666 405.0h492" stroke="#bbbbbb"/>
+<text x="686.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">325.2</text>
+<rect x="673.5" y="434.924" width="26" height="130.076" fill="#666666"/>
+<text x="686.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">1</text>
+<text x="727.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">316.6</text>
+<rect x="714.5" y="438.372" width="26" height="126.628" fill="#666666"/>
+<text x="727.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">2</text>
+<text x="768.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">237.2</text>
+<rect x="755.5" y="470.140" width="26" height="94.860" fill="#666666"/>
+<text x="768.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">3</text>
+<text x="809.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">164.7</text>
+<rect x="796.5" y="499.120" width="26" height="65.880" fill="#666666"/>
+<text x="809.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">4</text>
+<text x="850.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">164.9</text>
+<rect x="837.5" y="499.032" width="26" height="65.968" fill="#666666"/>
+<text x="850.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">5</text>
+<text x="891.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">164.7</text>
+<rect x="878.5" y="499.120" width="26" height="65.880" fill="#666666"/>
+<text x="891.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">6</text>
+<text x="932.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">171.1</text>
+<rect x="919.5" y="496.552" width="26" height="68.448" fill="#666666"/>
+<text x="932.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">7</text>
+<text x="973.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">167.4</text>
+<rect x="960.5" y="498.040" width="26" height="66.960" fill="#666666"/>
+<text x="973.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">8</text>
+<text x="1014.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">136.5</text>
+<rect x="1001.5" y="510.400" width="26" height="54.600" fill="#666666"/>
+<text x="1014.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">9</text>
+<text x="1055.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">184.1</text>
+<rect x="1042.5" y="491.344" width="26" height="73.656" fill="#666666"/>
+<text x="1055.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">10</text>
+<text x="1096.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">215.4</text>
+<rect x="1083.5" y="478.840" width="26" height="86.160" fill="#666666"/>
+<text x="1096.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">11</text>
+<text x="1137.5" y="589" font-size="15" text-anchor="middle" font-weight="400" fill="#111111">284.0</text>
+<rect x="1124.5" y="451.416" width="26" height="113.584" fill="#666666"/>
+<text x="1137.5" y="619" font-size="18" text-anchor="middle" font-weight="700" fill="inherit">12</text>
+<text x="654" y="619" font-size="18" text-anchor="end" font-weight="400" fill="inherit">月</text>
+<rect x="35" y="638" width="1130" height="99" fill="#f3f3f3"/>
+<text x="54" y="673" font-size="22" text-anchor="start" font-weight="700" fill="inherit">兩地月均溫變化都小，1 月的降水量是否也接近？</text>
+<text x="54" y="714" font-size="20" text-anchor="start" font-weight="400" fill="inherit">富納富提約 325 mm，塔拉瓦約 212 mm，兩地相差超過 100 mm。</text>
+<text x="35" y="767" font-size="17" text-anchor="start" font-weight="400" fill="inherit">估計月降水量＝該月平均每日降水量 × 該月平均天數（2 月按 28.24 天）。  同圖兩地刻度相同，跨圖比較請先核對刻度。</text>
+<text x="35" y="796" font-size="17" text-anchor="start" font-weight="400" fill="inherit">25 年格網平均，非測站實測或 30 年標準常年值。兩點不能代表全區，解釋成因還需地形、風向等證據。</text>
+<text x="35" y="825" font-size="16" text-anchor="start" font-weight="400" fill="inherit">NASA POWER Climatology API v2.10.2 · MERRA-2 · CC BY 4.0  /  GeoTeachAI 換算與製圖  ·  https://hch-stack.github.io/GeoTeachAI/samples/CL54.csv</text>
+</g></svg>

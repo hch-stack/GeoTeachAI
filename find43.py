@@ -3,7 +3,7 @@ from html import escape
 from pathlib import Path
 from collections import defaultdict
 from teaching_guide import SITE, load
-from routes41 import WORLD
+from routes41 import WORLD, LABELS
 
 ROOT = SITE + 'shelf/'
 
@@ -48,18 +48,21 @@ def publish(cards, counties, outlines, stock):
         return rows
 
     years = sorted((k[3:] for k in cards if k.startswith('AGE') and k[3:].isdigit() and 'TWA'+k[3:] in cards), reverse=True)
+    from direct45 import metrics
+    metrics(years,counties,page,section,link)
     page('find', '圖表速查', '依問題查原值與出處，核對年份、範圍、單位與分母。請保留完整製圖網址。未核對原表要註明，缺值不當零，替代圖請說明差異。', [
         section('臺灣鄉鎮市區｜高齡、扶養比、人口、出生與死亡登記、遷移',
                 [link(ROOT+'local-'+y+'.html', y) for y in years]),
-        '<p>單一縣市請選該縣市表上方含 county 的圖。出生登記數不能當出生率。</p>',
+        '<p>先選年份，再選指標看各縣市最高、最低的鄉鎮，或選縣市看全部數值。請直接使用「只畫」連結，保留完整網址。出生登記數不能當出生率。</p>',
         section('世界人口與經濟', [link(ROOT+'world.html','各國分布圖｜人口密度、人均 GDP 等'),
             link(ROOT+'countries.html','單一國家歷年趨勢｜高齡、都市化等'),
-            link(SITE+'comparedata/population.html','各國人口比較')]),
+            link(SITE+'comparedata/population.html','各國人口比較'),link(SITE+'digest/WB-SP.POP.TOTL.html','各國逐年總人口與來源')]),
         section('空白地圖與地形', [link(ROOT+'blank.html','各國、臺灣鄉鎮無字底圖'),
             link(options['vietnam']['url'],'越南省界與新版行政區'),
             link(ROOT+'physical.html','等高線、板塊與震央、地形剖面、北回歸線'),
             link(SITE+'gis/index.html','標準座標與圖層')]),
         section('氣候與河川', [link(ROOT+'climate.html','城市月均溫與降水圖'),
+            link(SITE+'atlas45/','雙城氣候比較｜彩色、黑白與練習圖'),
             link(ROOT+'regional.html','非洲氣候、澳洲與臺灣降雨、尼羅河')]),
         section('臺灣農業', [link(ROOT+'farm.html','香蕉、鳳梨、落花生、茶葉原表與圖'),
             link(ROOT+'crops.html','稻米等作物縣市分布圖')]),
@@ -68,6 +71,7 @@ def publish(cards, counties, outlines, stock):
     ])
     for y in years:
         page('local-'+y, y+' 年各縣市人口與遷移', '選縣市看鄉鎮市區數值、戶政司來源與十二種製圖連結。高齡占比分母為年底人口，出生與死亡按登記年計。', [
+            section('依指標查各縣市內的鄉鎮高低值與製圖', [link(ROOT+'range-'+y+'-'+key+'.html',label) for key,label in LABELS.items()]),
             section('各縣市', [link(SITE+f'explore/{y}-{name}.html',name) for name in counties]),
             *topics('birth-rate','age')])
     page('regional','區域氣候與河川','點選圖名查圖源、範圍與資料處理方式。',topics('africa','australia','australia2024','taiwan','nile'))
@@ -92,6 +96,8 @@ def publish(cards, counties, outlines, stock):
         section('依名稱查找', [link(SITE+'digest/'+k+'.html',name) for name,k in profiles])])
     for slug,title,note in [('climate','城市氣候圖',options['station']['limit']+'原值為每日平均降水量（mm／日），圖上為估計月量（mm），跨圖請先確認縱軸刻度。'),('crops','臺灣作物縣市分布','核對作物、年度與統計欄名。收量和面積不能互換。')]:
         rows = [link(SITE+'stock41/index.html#'+('climate' if slug=='climate' else 'farm'),'圖表與處理說明')]
+        if slug=='climate':
+            rows.insert(0,link(SITE+'atlas45/','雙城比較圖｜另 24 組氣候資料與練習圖'))
         for r in stock:
             if r['id'].startswith('CL' if slug=='climate' else 'FARM'):
                 rows.append(section(r['title'],[link(r['svg'],'彩色圖'), link(r['bw'],'黑白圖'),link(r['url'],'調整製圖'),link(SITE+'digest/'+r['id']+'.html','數值'),link(r['source'],'原始來源')]))

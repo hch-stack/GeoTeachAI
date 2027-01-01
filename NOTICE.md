@@ -10,3 +10,9 @@
 > HgeoH，[GeoTeachAI 地理教學 AI](https://hch-stack.github.io/GeoTeachAI/)，[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。本學習單已節錄並改寫。
 
 使用地圖時，請另列資料與底圖提供機關、年份、原始網址及該來源要求的署名。若未改寫，請按實際使用情況調整範例。
+
+### 南島語言參考點節錄
+
+[課綱用表](lessons/wals.csv) 由 HgeoH 自 [CLDF WALS v2020.6](https://github.com/cldf-datasets/wals/tree/v2020.6) 的 [languages.csv](https://raw.githubusercontent.com/cldf-datasets/wals/v2020.6/cldf/languages.csv) 篩選 ami、ata、mao、pai 四列，節錄並重排六欄，座標精度沿用來源。原表 SHA-256 為 `10e0742f158dadd4ef9484797ef7606a337306ee49a110a58c8e658826d3290e`。依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 提供。
+
+Dryer, Matthew S. & Haspelmath, Martin (eds.) 2013. [The World Atlas of Language Structures Online](https://wals.info/). Leipzig, Max Planck Institute for Evolutionary Anthropology. 語言參考點不代表族群邊界或實際使用語言的人口分布。
