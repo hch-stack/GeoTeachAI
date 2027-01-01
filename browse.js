@@ -184,6 +184,11 @@ function searchDirectory(q,topic,kind,original,norm){
        line(d.recommend.method)
        const actions=line('')
        d.ready.forEach((url,i)=>appendLink(actions,local(url),i?'黑白圖':'彩色圖'))
+       for(const e of d.editions||[]){
+         const files=line(e.title+'　')
+         appendLink(files,local(e.svg),'彩色圖')
+         appendLink(files,local(e.bw),'黑白圖')
+       }
        if(d.county_links)appendLink(actions,'explore/'+d.period+'.html','只畫一個縣市')
        if(d.settings.charts.length)appendLink(actions,local(d.settings.charts[0].url),d.settings.charts[0].title)
        else if(Object.keys(d.settings.plots).length)appendLink(actions,local(d.page),'選擇指標與製圖')
@@ -203,6 +208,18 @@ function searchDirectory(q,topic,kind,original,norm){
          const layers=line('可參考的圖層　')
          for(const [label,url] of Object.entries(d.recommend.layers))appendLink(layers,local(url),label)
          line('先確認範圍與比例尺，選錄資料未涵蓋所有地物。')
+       }
+       if(d.recommend.references?.length){
+         const choices=document.createElement('details'),title=document.createElement('summary')
+         title.textContent='相關原表與比較方式'
+         choices.append(title)
+         for(const ref of d.recommend.references){
+           const row=document.createElement('p')
+           appendLink(row,local(ref.url),ref.title)
+           row.append(' '+ref.note)
+           choices.append(row)
+         }
+         content.append(choices)
        }
        if(d.candidate){
          const alt=line('待核對的線索　')

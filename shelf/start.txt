@@ -1,10 +1,14 @@
 GeoTeachAI｜找圖、找資料、查證。先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+直接取圖，縣市、世界指標、底圖、氣候與作物 https://hch-stack.github.io/GeoTeachAI/shelf/routes.txt
+現成圖表（彩色、黑白、原站與調整設定） https://hch-stack.github.io/GeoTeachAI/stock41/index.html
+世界人口密度 2024 年 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2024
+全球板塊界線與地震震央 https://hch-stack.github.io/GeoTeachAI/stock41/plates.svg 核對範圍 https://hch-stack.github.io/GeoTeachAI/stock41/plates.json
 現成空白圖、國家、鄉鎮 https://hch-stack.github.io/GeoTeachAI/outlines/start.txt
 臺中市 2025 年底高齡占比 https://hch-stack.github.io/GeoTeachAI/C49.svg 原表核對與黑白版 https://hch-stack.github.io/GeoTeachAI/shelf/item/C49.json
 臺灣 2018–2025 年各縣市的鄉鎮出生、死亡、遷移、年底人口與高齡占比 https://hch-stack.github.io/GeoTeachAI/explore/towns.html
 各縣市製圖速查 https://hch-stack.github.io/GeoTeachAI/shelf/towns.txt
 請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
-2025 出生與死亡逐月原表核對 https://hch-stack.github.io/GeoTeachAI/guide/registrations-2025.json
+2018–2025 出生與死亡逐月原表核對，依年份更換檔名 https://hch-stack.github.io/GeoTeachAI/guide/registrations-2025.json
 例如臺南市 https://hch-stack.github.io/GeoTeachAI/explore/2025-臺南市.html
 出生登記 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births&county=臺南市
 巴西 2022 年普查人口前五州（現成統計圖，完整表需連線） https://hch-stack.github.io/GeoTeachAI/shelf/item/R3901.json

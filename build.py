@@ -534,5 +534,7 @@ rank_audit.main()
 
 import teaching_guide
 teaching_guide.publish()
+import stock41
+stock41.publish()
 import shelf_catalog
 shelf_catalog.publish()

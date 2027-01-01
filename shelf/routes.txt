@@ -1,0 +1,36 @@
+GeoTeachAI 直接製圖。選相符的連結，完整保留 ? 與 & 後的參數。製圖網址請勿改成搜尋語句。
+臺灣單一縣市各區 2018–2025。先查當年縣市表，直接給含 county 的網址。出生死亡是登記數，不是率。高齡占比以年底人口為分母。
+高齡占比=senior_pct、扶養比=dependency_ratio、幼年人口=age0_14、15–64歲人口=age15_64、65歲以上人數=age65、年底人口=population
+範例（更換卡號中的年份、指標、縣市） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct&county=新竹縣
+出生登記人數=births、死亡登記人數=deaths、遷入=move_in、遷出=move_out、淨遷移=net_moves、自然增減=natural_change
+範例（更換卡號中的年份、指標、縣市） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births&county=新竹縣
+2025 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2025.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2025.txt
+2024 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2024.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2024.txt
+2023 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2023.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2023.txt
+2022 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2022.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2022.txt
+2021 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2021.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2021.txt
+2020 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2020.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2020.txt
+2019 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2019.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2019.txt
+2018 人口 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2018.txt 出生、死亡與遷移 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2018.txt
+各國空白圖與臺灣鄉鎮無字底圖 https://hch-stack.github.io/GeoTeachAI/shelf/blank.txt
+氣候圖 https://hch-stack.github.io/GeoTeachAI/shelf/climate.txt
+臺灣作物 https://hch-stack.github.io/GeoTeachAI/shelf/crops.txt
+臺灣與世界人口 https://hch-stack.github.io/GeoTeachAI/shelf/people.txt
+作物縣市原表（含落花生、茶葉）請查 recommend.references https://hch-stack.github.io/GeoTeachAI/shelf/item/AG301.json
+臺灣縣市界與北回歸線（有範圍限制） https://hch-stack.github.io/GeoTeachAI/stock41/tropic.svg
+板塊與震央（有年代與規模限制） https://hch-stack.github.io/GeoTeachAI/stock41/plates.svg
+圖源與選錄範圍 https://hch-stack.github.io/GeoTeachAI/stock41/plates.json
+各國指標（選讀年份與缺值，經濟體不等同主權國家）
+人口密度（每平方公里陸地人口） 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-EN.POP.DNST&plot=2024
+人均 GDP（當年美元） 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.GDP.PCAP.CD&plot=2025
+高齡人口比例 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.65UP.TO.ZS&plot=2025
+都市人口比例 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.URB.TOTL.IN.ZS&plot=2025
+總生育率 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.DYN.TFRT.IN&plot=2024
+森林面積比例 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.FRST.ZS&plot=2024
+可耕地比例 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-AG.LND.ARBL.ZS&plot=2024
+人口成長率 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.GROW&plot=2025
+幼年人口比例 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.POP.0014.TO.ZS&plot=2025
+鄉村人口比例 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SP.RUR.TOTL.ZS&plot=2025
+世界指標來源 https://hch-stack.github.io/GeoTeachAI/shelf/world.txt
+各國與地區歷年趨勢 https://hch-stack.github.io/GeoTeachAI/shelf/countries.txt
+更多資料與限制 https://hch-stack.github.io/GeoTeachAI/shelf/start.txt

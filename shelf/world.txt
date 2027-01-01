@@ -1,0 +1,30 @@
+人口密度（每平方公里陸地人口） people per square kilometer of land area
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.POP.DNST.json
+https://data.worldbank.org/indicator/EN.POP.DNST
+人均 GDP（當年美元） current US$
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.CD.json
+https://data.worldbank.org/indicator/NY.GDP.PCAP.CD
+高齡人口比例 Percentage
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.TO.ZS.json
+https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
+都市人口比例 Percentage
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.URB.TOTL.IN.ZS.json
+https://data.worldbank.org/indicator/SP.URB.TOTL.IN.ZS
+總生育率 Births per woman
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.DYN.TFRT.IN.json
+https://data.worldbank.org/indicator/SP.DYN.TFRT.IN
+森林面積比例 % (share) of land area
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.FRST.ZS.json
+https://data.worldbank.org/indicator/AG.LND.FRST.ZS
+可耕地比例 % (share) of land area
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.ARBL.ZS.json
+https://data.worldbank.org/indicator/AG.LND.ARBL.ZS
+人口成長率 Percentage
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.GROW.json
+https://data.worldbank.org/indicator/SP.POP.GROW
+幼年人口比例 Percentage
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.0014.TO.ZS.json
+https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS
+鄉村人口比例 Percentage
+https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.RUR.TOTL.ZS.json
+https://data.worldbank.org/indicator/SP.RUR.TOTL.ZS

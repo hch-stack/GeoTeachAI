@@ -1,5 +1,6 @@
 """One derived catalogue. URLs and values come from the existing registries."""
 from collections import defaultdict
+import routes41, related41
 from pathlib import Path
 from teaching_guide import SITE, load, save
 
@@ -107,6 +108,14 @@ def publish():
             url=cards[kind+str(year)]['charts'][metric]
             quick.append(label+'（例） '+url+'&county=臺南市')
     Path('shelf/towns.txt').write_text('\n'.join(quick)+'\n')
+    stock=load('stock41/index.json')
+    routes41.publish(cards,outlines,stock)
+    printed=defaultdict(list)
+    for r in stock:
+        assert r['id'] in cards
+        printed[r['id']].append(r)
+    compare=related41.links()
+    assert compare.keys()<=cards.keys()
     groups=defaultdict(list)
     directory={}
     for key,a in answers.items():
@@ -135,6 +144,10 @@ def publish():
         if key=='G-WB5104':
             record.update(period='長期平均（2022 資料欄）',unit='毫米／年',fallback=SITE+'rain.html',
                           limit=SPECIAL[key],terms='World Bank WDI · FAOSTAT · CC BY 4.0')
+        if key in printed:
+            record['editions']=printed[key]
+        if key in compare:
+            record['recommend']['references']=compare[key]
         if group in TOWN:
             record['county_links']=ROOT+'local/'+key+'.txt'
             lines=[titles[key]+'｜選縣市讀各區數值與當地製圖連結。']
@@ -165,20 +178,24 @@ def publish():
         path='shelf/groups/'+group+'.txt'
         Path(path).write_text(labels[group]+' · 依資料編號排序\n'+'\n'.join(pages)+'\n')
         subjects[group]=dict(title=labels[group],count=len(rows),url=SITE+path)
-    counts=dict(cards=len(cards),outlines=len(outlines),static_stat_topics=len(static),
+    counts=dict(cards=len(cards),outlines=len(outlines),static_stat_topics=len(static),additional_figures=len(stock)+2,
                 core_plots=sum(len(c.get('charts',{})) for c in cards.values() if 'group' in c),
                 charts=sum(map(len,charts.values())),studio=len(maps),stats=len(stats),quality=quality['counts'])
     save('shelf/index.json',dict(policy=POLICY,caution=CAUTION,start=ROOT+'start.txt',counts=counts,
          note='各製圖工具設定重疊，不能相加為成圖數。空白圖及專題圖分列。',cards=ROOT+'cards.json',
-         ready=dict(outlines=SITE+'outlines/index.json',statistical=static),
+         direct=ROOT+'routes.txt',ready=dict(tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
          settings=dict(studio=SITE+'studio/maps.json',statistics=SITE+'api/stat-all.json',charts=SITE+'api/charts.json',core=SITE+'core/index.json'),
          sources=SITE+'official/sources.json',quality=SITE+'guide/quality.json',topics=SITE+'guide/topics.json',groups=subjects))
     text=f"""GeoTeachAI｜找圖、找資料、查證。{POLICY}
+直接取圖，縣市、世界指標、底圖、氣候與作物 {ROOT}routes.txt
+現成圖表（彩色、黑白、原站與調整設定） {SITE}stock41/index.html
+世界人口密度 2024 年 {cards['WB-EN.POP.DNST']['charts']['2024']}
+全球板塊界線與地震震央 {SITE}stock41/plates.svg 核對範圍 {SITE}stock41/plates.json
 現成空白圖、國家、鄉鎮 {SITE}outlines/start.txt
 臺中市 2025 年底高齡占比 {SITE}C49.svg 原表核對與黑白版 {ROOT}item/C49.json
 臺灣 2018–2025 年各縣市的鄉鎮出生、死亡、遷移、年底人口與高齡占比 {SITE}explore/towns.html
 各縣市製圖速查 {ROOT}towns.txt\n請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
-2025 出生與死亡逐月原表核對 {SITE}guide/registrations-2025.json
+2018–2025 出生與死亡逐月原表核對，依年份更換檔名 {SITE}guide/registrations-2025.json
 例如臺南市 {SITE}explore/2025-臺南市.html
 出生登記 {cards['TWA2025']['charts']['births']}&county=臺南市
 巴西 2022 年普查人口前五州（現成統計圖，完整表需連線） {ROOT}item/R3901.json

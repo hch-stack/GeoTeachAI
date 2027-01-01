@@ -1180,7 +1180,7 @@ def print_svg(svg):
     scale('479ba4 98cecc 1b797c e79b50 126858 a75220 e87839 c75423 086889 ce401d',[176,185,50,168,50,170,30,20,220,20])
     for c in ['dadfe0','d7dddd','e5e8e3']:
         fills[c]=pattern('up')
-    fills.update({'914609':pattern('down',60,255),'edb461':pattern('down',196,20),
+    fills.update({'e8f2ee':tone(236),'914609':pattern('down',60,255),'edb461':pattern('down',196,20),
                   'f7f5ed':'#fff','78c7cd':'#aaa','14537b':'#222'})
     cover=[tone(45),pattern('vertical'),tone(185),pattern('bars'),pattern('grid',115,255),
            tone(130),tone(245),tone(85),pattern('dots'),pattern('cross'),pattern('dots',80,255)]

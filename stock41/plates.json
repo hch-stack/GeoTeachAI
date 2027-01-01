@@ -1,0 +1,57 @@
+{
+  "title": "全球板塊界線與地震震央",
+  "svg": "https://hch-stack.github.io/GeoTeachAI/stock41/plates.svg",
+  "bw": "https://hch-stack.github.io/GeoTeachAI/stock41/plates-bw.svg",
+  "projection": "等距圓柱投影，北朝上。中央經線 180°，左右圖緣均為 0°。高緯度變形較大。",
+  "period": "2020-01-01 至 2024-12-31 UTC",
+  "events": 651,
+  "annual": {
+    "2020": 121,
+    "2021": 157,
+    "2022": 127,
+    "2023": 147,
+    "2024": 99
+  },
+  "selection": "USGS ComCat 地震事件，規模 ≥ 6。規模無單位，保留各事件原規模類型，不統稱芮氏規模。",
+  "method": "板塊界線原有 241 筆，完全相同座標序列只繪一次，共 235 條。180° 兩側按原圖層分段銜接。每個事件碼繪一個等大圓點。",
+  "limit": "震央可能重疊，點的大小不代表規模、深度或災情。板塊界線為全球模型，不能定位活動斷層或據以預測地震。地震目錄日後可能修訂。",
+  "layers": {
+    "plates": {
+      "title": "全球板塊邊界",
+      "file": "plates.geojson",
+      "count": 241,
+      "period": "PB2002",
+      "fields": "Name、PlateA、PlateB、Type 為模型原欄位",
+      "source": [
+        "https://raw.githubusercontent.com/fraxen/tectonicplates/master/GeoJSON/PB2002_boundaries.json"
+      ],
+      "credit": "Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen，ODC-By 1.0 https://opendatacommons.org/licenses/by/1-0/",
+      "limit": "板塊模型非活動斷層，鄰近不能證明成因。",
+      "sha256": "d943237afdb90c01fd19db13dadb03be6ac9e9505153e51775e4f28c8100da6b",
+      "url": "https://hch-stack.github.io/GeoTeachAI/spatial/plates.geojson"
+    },
+    "quakes": {
+      "title": "全球規模至少 6 地震",
+      "file": "quakes.geojson",
+      "count": 651,
+      "period": "2020–2024 UTC",
+      "fields": "id 事件碼、utc 時刻、depth_km 震源深度、mag 規模、mag_type 規模類別",
+      "source": [
+        "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake"
+      ],
+      "credit": "USGS ComCat 事件事實，公眾領域",
+      "limit": "僅震央，非受災範圍。規模類型可能不同，目錄可能修訂。",
+      "sha256": "06abfc9c6d4f93ffdc2c5f1ad16b778e73b57403ec297307ad615f515c5c4a7f",
+      "url": "https://hch-stack.github.io/GeoTeachAI/spatial/quakes.geojson"
+    },
+    "land": {
+      "credit": "Natural Earth v5.1.2 1:50m，公眾領域。GeoTeachAI 合併並簡化國家與地區面，僅供定位。",
+      "source": [
+        "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson"
+      ],
+      "url": "https://hch-stack.github.io/GeoTeachAI/workshop/world.json",
+      "field": "paths.land",
+      "path_sha256": "ce86f035051c8eed7d4b99181364a7f7057621436e336667a0c31004d7390e70"
+    }
+  }
+}

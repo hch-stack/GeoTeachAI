@@ -1,0 +1,160 @@
+{
+  "date": "2027-01-01",
+  "source": "https://data.gov.tw/dataset/77140",
+  "scope": "2019 年 368 鄉鎮市區出生、死亡登記，逐月加總。未核對遷移欄位。",
+  "checks": 736,
+  "totals": {
+    "births": 177767,
+    "deaths": 176296
+  },
+  "inputs": {
+    "10801": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/3B7D6EF7-3636-4E0C-85CC-A5A37B4A90C2/download",
+      "sha256": "5131235c65cc9a48c55a5e230f54f7a345767b764d59bd343ef03b3a7ea6207a",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201901",
+      "checks": 736,
+      "hashes": {
+        "csv": "08d2da98873d845adba02997c91acb96a01281bb30a6a296c35cd3a4754076a0",
+        "json": "82f34d9e94acac568e6813254ebdd4a5326d722757f4b21beb177e7e8dd3d58f"
+      }
+    },
+    "10802": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/4BF572BD-2FA9-46DB-BA94-1E63B793E5F1/download",
+      "sha256": "2d9a335ee25eeeab61848120d3a4a820b2269a3d455f64f01e2c146fda26d893",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201902",
+      "checks": 736,
+      "hashes": {
+        "csv": "83c4767ca2ba99ab5a51362050f3be7d43aaa014c7c92dd23f0a16a206a9bb12",
+        "json": "e6d559d423f89931b5d78c37b9f3ab27a4a8bfcd8e30408d475d5096ab9ab18b"
+      }
+    },
+    "10803": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/6F8A99C8-F483-4650-9DD9-28FC784A8FFE/download",
+      "sha256": "3bd0dab1fac973157427c8a1f5e6d33cb90d173651d30a2408d8f3c1f48e43bc",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201903",
+      "checks": 736,
+      "hashes": {
+        "csv": "256b0b69a3fe52aaedce4a29ea76a82044a625480689e072f4897397090e430e",
+        "json": "646b5b110b34ca70a55156956e7167c1828f850b59d99df0dabfa0560b2eed57"
+      }
+    },
+    "10804": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/756555A9-79EF-4F10-B9D6-70521152D107/download",
+      "sha256": "50d433d79d64cfecfa59e804e3596bccb14e4330929ca4122cfd1d0a9f922645",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201904",
+      "checks": 736,
+      "hashes": {
+        "csv": "ca5565c5d26552e13f25e4cb2e4963dff4d1cf7dd3e82fd31d2688eca33655c4",
+        "json": "512ac9674c1ecc172894bea19ba33d229ff30fd984146bd3935f942d01b9a9bf"
+      }
+    },
+    "10805": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/A871246E-FE4F-4C18-9DB4-44D5521F639E/download",
+      "sha256": "1c4d8e55d87975c2689023c34eff9fafa1fb845ad07a05fb4d98ca56202b2501",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201905",
+      "checks": 736,
+      "hashes": {
+        "csv": "cb444ab09e3cb2b285cf6ced75ba3389b1d2a54e1f85468097374d2e39feebca",
+        "json": "25a34129567b16e45ddc81b2e3434d7d81aa9446f848a3859f301b6164fc5c24"
+      }
+    },
+    "10806": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/A984E388-1977-4331-A842-B4C15BAA012C/download",
+      "sha256": "59be12882aa32d1fa43d4ca838cf661a8552f6cdbc60156f0088b7e85e9a4b7d",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201906",
+      "checks": 736,
+      "hashes": {
+        "csv": "8df0a56b137d20701e1816c3eb2db1fb8aa330ac099974ce819b0d739ad05bc8",
+        "json": "58d3cf44ed1fe58ecfee34fb14a1d18c8bb1c26d3e5d8cacbdd12d50657bc1e4"
+      }
+    },
+    "10807": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/4BBBB8F7-C7E7-4F03-81C0-3C4C8E2AE9A8/download",
+      "sha256": "71ddd6b50eb650192b819022af62caf0e42dad77896bd2c005eee0cf773d5361",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201907",
+      "checks": 736,
+      "hashes": {
+        "csv": "3c61a9a1f0350548437130a7ff4bab2cb5f75d7109953fcb8ce30de31a6a3b34",
+        "json": "8fa5d4e8b52c3fa6f2e2972a51613001a3580781dc067e3e84675dd9c74f1b49"
+      }
+    },
+    "10808": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/A801B728-E93E-4E96-80B1-A875A646189D/download",
+      "sha256": "a6b7d3c1bc4f3501017f8ac6a597fc33524f1342d57bb99853dc22d0560616f6",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201908",
+      "checks": 736,
+      "hashes": {
+        "csv": "b91ea2f92effdf9d3e2f76979579e354ab56ab074731faa625d659716f66ced4",
+        "json": "4b17389c79fedd87321f517888927fb2945543a52df559d1ac7190f65c540bde"
+      }
+    },
+    "10809": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/E00626E5-D818-4D95-A25C-90FF9EA34182/download",
+      "sha256": "572ce6cf9d36f1ee3816a6748190b3236e1735a183a29a9e989a85ad2006e417",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201909",
+      "checks": 736,
+      "hashes": {
+        "csv": "304ded1a5b4179139b7e6aede4105ee39c7dc7a52cfd70134fcb4aea98025508",
+        "json": "da89f0973f38fcb7564f35543f8f8440ab4c8f8528fb6a863862a6fa1407bcca"
+      }
+    },
+    "10810": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/9EA69DC3-1A87-4D67-9560-3A6633DE6FB3/download",
+      "sha256": "898650722ef85f430ef111ab25626f243e9da21c456bc427febcc1de70c14c0b",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201910",
+      "checks": 736,
+      "hashes": {
+        "csv": "77ac2c355278302e9094c26d4f40e2591ba6bbe90f3a66fa8cddb4de174bbd8c",
+        "json": "0c49db181465126988e73307d961584f32e755d99e2b59b4ae1a48af1814380e"
+      }
+    },
+    "10811": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/91E0CD48-9D34-48A9-A06B-FDB61377FFF6/download",
+      "sha256": "79022e80e2fedab39a765827f293023cf7c39d5e42ceb8bd14e545b7d8c63b31",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201911",
+      "checks": 736,
+      "hashes": {
+        "csv": "b4e1d690bff8a198a4dd7388ee99e1f40b5ff56e0a8234b0055d98b43f84fc02",
+        "json": "39cff01ab63023f3455516b463af564bee75d4752c2e02950e76ee3b108bdb42"
+      }
+    },
+    "10812": {
+      "url": "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/B60A43E8-55E7-4E8C-9807-BED277979054/resource/8B50AA05-6345-4280-A2D8-A4DC4BF797F5/download",
+      "sha256": "edf5670d0c40c056505fde104a8efe45eb2191f290c78db0654d33c1cced904f",
+      "source": "https://data.gov.tw/dataset/77140",
+      "rows": 7760,
+      "card": "TWVS201912",
+      "checks": 736,
+      "hashes": {
+        "csv": "b8abfdb96a0bd25023c8761ea31a01e75dba6bae23d942cd8938a637252267b2",
+        "json": "30dbcde08e6111f427f9ad8e667bac2261f62b01acb56e92d0d64ea77c5e94cc"
+      }
+    }
+  },
+  "hashes": {
+    "csv": "a76997f14c601a432b0df24337be7ed8577ae050de106a48d9004e78523a857b",
+    "json": "3b9cc4b196ebf6c7eeb4b7d863333c4aab79bba5406cff1dab1166e411823805"
+  }
+}

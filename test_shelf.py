@@ -98,6 +98,34 @@ assert.equal(decodeURIComponent(link.href),'core.html?id=TWA2025&plot=births&cou
 assert.equal(match('2025年台南市各區出生登記人數分級符號圖').mismatch,false)
 assert.equal(decodeURIComponent(match('桃園市各區2024年底高齡人口比例').href),'core.html?id=AGE2024&plot=senior_pct&county=桃園市')
 for(const q of ['2025年臺南市各區出生率','2026年臺南市出生','2025年底臺南市出生','2024年臺南市2025年出生','2025年臺南市各區出生登記加河川','2025年南臺市死亡登記'])assert.equal(match(q),undefined)
+const areas=JSON.parse(require('node:fs').readFileSync('local-layers.json','utf8')).areas
+const resolve=q=>countyRequest(q,areas)
+const req='請使用AGE2024資料，繪製2024年底宜蘭縣12個鄉鎮市65歲以上人口占比的分層設色圖，只顯示宜蘭縣界線及縣內鄉鎮市界線。'
+assert.equal(decodeURIComponent(resolve(req).href),'core.html?id=AGE2024&plot=senior_pct&county=宜蘭縣')
+assert.equal(resolve(req).mismatch,false)
+assert.equal(resolve(req.replace('占比','人數')).mismatch,true)
+for(const [from,to] of [['AGE2024','TWA2024'],['AGE2024','AGE2023'],['12個','13個'],['65歲','60歲'],
+ ['年底','年初'],['縣內','市內'],['縣內','新竹縣'],['宜蘭縣界線','花蓮縣界線'],['分層設色圖','等值線圖'],
+ ['占比','變化率'],['占比','占比與人數'],['。','，加上鐵路。'],['界線。','界線，使用五等分位數。']]){
+ assert.equal(resolve(req.replace(from,to)),undefined,from+' → '+to)
+}
+const metrics={births:'出生登記人數',deaths:'死亡登記人數',net_moves:'淨遷移',natural_change:'自然增減',
+ move_in:'遷入登記',move_out:'遷出登記',dependency_ratio:'扶養比',population:'總人口數',
+ age0_14:'0至14歲人口數',age15_64:'15–64歲人口數',age65:'65歲以上人口數',senior_pct:'高齡人口佔比'}
+const counties=[...new Set(Object.keys(areas).map(n=>n.slice(0,3)))]
+for(let year=2018;year<=2025;year++){
+ for(const series of ['AGE','TWA']){
+  const id=series+year
+  const plots=JSON.parse(require('node:fs').readFileSync('shelf/item/'+id+'.json','utf8')).settings.plots
+  for(const [plot,url] of Object.entries(plots)){
+   for(const county of counties){
+    const n=Object.keys(areas).filter(k=>k.startsWith(county)).length
+    const q='請使用 '+id+' 資料，繪製'+year+'年'+county+n+'個鄉鎮市區'+metrics[plot]+'地圖'
+    assert.equal(decodeURIComponent(resolve(q).href),url.split('/GeoTeachAI/')[1]+'&county='+county,q)
+   }
+  }
+ }
+}
 """
         subprocess.run(['node','-e',script],check=True)
         for y in range(2018,2026):

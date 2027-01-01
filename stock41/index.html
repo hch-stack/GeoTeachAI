@@ -1,0 +1,352 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>現成教學圖表下載｜GeoTeachAI</title>
+<style>
+body{max-width:64rem;margin:auto;padding:1.5rem 5% 4rem;color:#183b36;background:#fafaf7;font:1rem/1.65 system-ui,sans-serif}
+h1,h2,p{margin:.45em 0}a{color:#006753;text-underline-offset:.23em}
+nav,article,span{display:flex;gap:.5rem 1.1rem;flex-wrap:wrap;align-items:center}
+section{margin:2em 0}h3{margin:1.3em 0 .4em}article{justify-content:space-between;gap:.25rem;padding:.65rem 0;border-top:1px solid #cbdcd6}
+small{font-size:.85rem;color:#516862}span a{padding:.25rem 0}
+a[download]{font-weight:650}summary{cursor:pointer}details{margin-top:1rem;overflow-wrap:anywhere}
+@media(max-width:54rem){article{display:block}span{gap:1rem}}
+</style>
+<main id="top"><a href="../">GeoTeachAI 地理教學 AI</a>
+<h1>現成教學圖表</h1>
+<p>80 組統計圖及兩張疊圖。點圖名預覽彩圖，選彩色或黑白下載。列印時請按紙張大小縮放並保留圖源。</p>
+<nav><a href="#tw">臺灣縣市</a><a href="#plates">板塊與震央</a><a href="#people">臺灣與世界人口</a><a href="#farm">臺灣縣市農業</a><a href="#climate">世界氣候</a><a href="index.json">統計圖 JSON 目錄</a></nav>
+<section id="tw"><h2>臺灣縣市</h2>
+<article><a href="tropic.svg">臺灣縣市界與北回歸線｜無地名</a>
+<span><a download href="tropic.svg">彩色</a><a download href="tropic-bw.svg">黑白</a>
+<a href="../blank.html?base=tw-county&amp;title=0&amp;grid=0">空白底圖</a>
+<a href="../gis/county.geojson">縣市界圖資</a></span></article>
+<small>北回歸線約為北緯 23.44°。含臺澎金馬，部分遠離島未顯示。縣市界由內政部村里界合併簡化。</small></section>
+<section id="plates"><h2>板塊與震央</h2>
+<article><a href="plates.svg">全球板塊界線與地震震央｜2020–2024 年，規模 6 以上</a>
+<span><a download href="plates.svg">彩色</a><a download href="plates-bw.svg">黑白</a>
+<a href="plates.json">圖源與限制</a></span></article>
+<small>PB2002 板塊模型、USGS ComCat 震央、Natural Earth 陸地。太平洋置中，每一點代表一次地震。</small></section>
+<section id="people"><h2>臺灣與世界人口</h2><p>臺灣取 2025 年底戶籍人口，世界各經濟體取 2022 年資料。分位數圖的級距依各圖資料而定。未配對地區不計為零。</p>
+<article id="C08-1">
+<div><small>C08</small>　<a href="C08-1.svg">臺灣 22 縣市｜2025 年底高齡人口比例（%）· 固定級距</a></div>
+<span><a download href="C08-1.svg">彩色</a><a download href="C08-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=C08&amp;year=2025&amp;chart=map&amp;method=fixed&amp;scale=county">製圖</a><a href="https://data.gov.tw/dataset/77132">原始來源</a>
+<a href="../data/C08.html">資料卡</a></span></article><article id="C08-2">
+<div><small>C08</small>　<a href="C08-2.svg">臺灣 22 縣市｜2025 年底高齡人口比例（%）· 分位數</a></div>
+<span><a download href="C08-2.svg">彩色</a><a download href="C08-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=C08&amp;year=2025&amp;chart=map&amp;method=quantile&amp;scale=county">製圖</a><a href="https://data.gov.tw/dataset/77132">原始來源</a>
+<a href="../data/C08.html">資料卡</a></span></article><article id="C08-3">
+<div><small>C08</small>　<a href="C08-3.svg">臺灣 22 縣市｜2025 年底總人口（人）</a></div>
+<span><a download href="C08-3.svg">彩色</a><a download href="C08-3-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=C08&amp;year=2025&amp;chart=symbol&amp;metric=total&amp;scale=county">製圖</a><a href="https://data.gov.tw/dataset/77132">原始來源</a>
+<a href="../data/C08.html">資料卡</a></span></article><article id="C08-4">
+<div><small>C08</small>　<a href="C08-4.svg">臺灣 22 縣市｜2025 年底65 歲以上人口（人）</a></div>
+<span><a download href="C08-4.svg">彩色</a><a download href="C08-4-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=C08&amp;year=2025&amp;chart=symbol&amp;metric=age65&amp;scale=county">製圖</a><a href="https://data.gov.tw/dataset/77132">原始來源</a>
+<a href="../data/C08.html">資料卡</a></span></article><article id="C02-1">
+<div><small>C02</small>　<a href="C02-1.svg">世界各經濟體｜2022 年 65 歲以上人口比例（%）· 固定級距</a></div>
+<span><a download href="C02-1.svg">彩色</a><a download href="C02-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=C02&amp;year=2022&amp;chart=map&amp;method=fixed">製圖</a><a href="https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS">原始來源</a>
+<a href="../data/C02.html">資料卡</a></span></article><article id="C02-2">
+<div><small>C02</small>　<a href="C02-2.svg">世界各經濟體｜2022 年 65 歲以上人口比例（%）· 分位數</a></div>
+<span><a download href="C02-2.svg">彩色</a><a download href="C02-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=C02&amp;year=2022&amp;chart=map&amp;method=quantile">製圖</a><a href="https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS">原始來源</a>
+<a href="../data/C02.html">資料卡</a></span></article><details><summary>署名與授權</summary><p>內政部戶政司。地理教學AI 篩選、整理欄名及地名。 原表「村里戶數、單一年齡人口（新增區域代碼）」。 政府資料開放授權條款第1版 https://data.gov.tw/license</p><p>內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license</p><p>The World Bank: World Development Indicators: SP.POP.65UP.TO.ZS Population ages 65 and above (% of total population) — World Population Prospects, United Nations (UN), publisher: UN Population Division。GeoTeachAI 節錄、欄名中文化。 限 World Development Indicators 所列彙整值。CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ 與世界銀行附加條款 https://data.worldbank.org/summary-terms-of-use （含爭議處理）。保留指標、世界銀行、原供稿方、來源與修改說明，轉授權時傳遞同等署名要求。不得暗示背書。上游原庫另核。</p><p>Natural Earth 1:50m Admin 0 · Equal Earth 簡化 Public domain</p></details></section><section id="farm"><h2>臺灣縣市農業</h2><p>2025 全年作。圓面積表示公頃或公斤，圓心只標示縣市。面積可重複計作，稻穀總產量為六類稻作加總。</p>
+<article id="FARMRICEC-1">
+<div><small>FARMRICEC</small>　<a href="FARMRICEC-1.svg">2025 稻米（六類稻作）｜各縣市實際種植面積（公頃）</a></div>
+<span><a download href="FARMRICEC-1.svg">彩色</a><a download href="FARMRICEC-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARMRICEC&amp;year=2025&amp;chart=symbol&amp;metric=%E5%AF%A6%E9%9A%9B%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgricecity_cond.jsp">原始來源</a>
+<a href="../data/FARMRICEC.html">資料卡</a></span></article><article id="FARMRICEC-2">
+<div><small>FARMRICEC</small>　<a href="FARMRICEC-2.svg">2025 稻米（六類稻作）｜各縣市稻穀總產量（公斤）</a></div>
+<span><a download href="FARMRICEC-2.svg">彩色</a><a download href="FARMRICEC-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARMRICEC&amp;year=2025&amp;chart=symbol&amp;metric=%E7%A8%BB%E7%A9%80%E7%B8%BD%E7%94%A2%E9%87%8F&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgricecity_cond.jsp">原始來源</a>
+<a href="../data/FARMRICEC.html">資料卡</a></span></article><article id="FARM305C-1">
+<div><small>FARM305C</small>　<a href="FARM305C-1.svg">2025 茶葉（茶）｜各縣市種植面積（公頃）</a></div>
+<span><a download href="FARM305C-1.svg">彩色</a><a download href="FARM305C-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM305C&amp;year=2025&amp;chart=symbol&amp;metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM305C.html">資料卡</a></span></article><article id="FARM305C-2">
+<div><small>FARM305C</small>　<a href="FARM305C-2.svg">2025 茶葉（茶）｜各縣市收量（公斤）</a></div>
+<span><a download href="FARM305C-2.svg">彩色</a><a download href="FARM305C-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM305C&amp;year=2025&amp;chart=symbol&amp;metric=%E6%94%B6%E9%87%8F&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM305C.html">資料卡</a></span></article><article id="FARM601C-1">
+<div><small>FARM601C</small>　<a href="FARM601C-1.svg">2025 香蕉｜各縣市種植面積（公頃）</a></div>
+<span><a download href="FARM601C-1.svg">彩色</a><a download href="FARM601C-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM601C&amp;year=2025&amp;chart=symbol&amp;metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM601C.html">資料卡</a></span></article><article id="FARM601C-2">
+<div><small>FARM601C</small>　<a href="FARM601C-2.svg">2025 香蕉｜各縣市收量（公斤）</a></div>
+<span><a download href="FARM601C-2.svg">彩色</a><a download href="FARM601C-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM601C&amp;year=2025&amp;chart=symbol&amp;metric=%E6%94%B6%E9%87%8F&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM601C.html">資料卡</a></span></article><article id="FARM602C-1">
+<div><small>FARM602C</small>　<a href="FARM602C-1.svg">2025 鳳梨｜各縣市種植面積（公頃）</a></div>
+<span><a download href="FARM602C-1.svg">彩色</a><a download href="FARM602C-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM602C&amp;year=2025&amp;chart=symbol&amp;metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM602C.html">資料卡</a></span></article><article id="FARM602C-2">
+<div><small>FARM602C</small>　<a href="FARM602C-2.svg">2025 鳳梨｜各縣市收量（公斤）</a></div>
+<span><a download href="FARM602C-2.svg">彩色</a><a download href="FARM602C-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM602C&amp;year=2025&amp;chart=symbol&amp;metric=%E6%94%B6%E9%87%8F&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM602C.html">資料卡</a></span></article><article id="FARM201C-1">
+<div><small>FARM201C</small>　<a href="FARM201C-1.svg">2025 甘藷｜各縣市種植面積（公頃）</a></div>
+<span><a download href="FARM201C-1.svg">彩色</a><a download href="FARM201C-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM201C&amp;year=2025&amp;chart=symbol&amp;metric=%E7%A8%AE%E6%A4%8D%E9%9D%A2%E7%A9%8D&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM201C.html">資料卡</a></span></article><article id="FARM201C-2">
+<div><small>FARM201C</small>　<a href="FARM201C-2.svg">2025 甘藷｜各縣市收量（公斤）</a></div>
+<span><a download href="FARM201C-2.svg">彩色</a><a download href="FARM201C-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=FARM201C&amp;year=2025&amp;chart=symbol&amp;metric=%E6%94%B6%E9%87%8F&amp;scale=county">製圖</a><a href="https://agr.afa.gov.tw/afa/pgcropcity_cond.jsp">原始來源</a>
+<a href="../data/FARM201C.html">資料卡</a></span></article><details><summary>署名與授權</summary><p>農業部農糧署農情報告資源網，GeoTeachAI 整理及配對行政區。 政府資料開放授權條款第1版 https://data.gov.tw/license</p><p>內政部地政司 2025-10-31 村里界合併簡化 · TWD97 TM2 121 政府資料開放授權條款第1版 https://data.gov.tw/license</p></details></section><section id="climate"><h2>世界氣候</h2><p>NASA POWER 2001–2025 年格網平均。折線讀左軸氣溫（°C），長條讀右軸估計月雨量（mm）。日均量乘當月平均天數，二月按 28.24 天換算。各圖刻度可能不同。</p>
+<nav aria-label="氣候圖地區"><a href="#CL01">亞洲</a><a href="#CL11">非洲</a><a href="#CL16">歐洲與俄羅斯</a><a href="#CL20">北美洲</a><a href="#CL24">南美洲</a><a href="#CL27">澳洲</a><a href="#CL31">極地</a><a href="#CL35">臺灣與那霸</a></nav><h3 id="CL01">亞洲</h3><article id="CL01-1">
+<div><small>CL01</small>　<a href="CL01-1.svg">新潟｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL01-1.svg">彩色</a><a download href="CL01-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL01&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%96%B0%E6%BD%9F">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=138.99&amp;latitude=37.92&amp;format=JSON">原始來源</a>
+<a href="../data/CL01.html">資料卡</a></span></article><article id="CL01-2">
+<div><small>CL01</small>　<a href="CL01-2.svg">東京｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL01-2.svg">彩色</a><a download href="CL01-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL01&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%9D%B1%E4%BA%AC">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=139.69&amp;latitude=35.68&amp;format=JSON">原始來源</a>
+<a href="../data/CL01.html">資料卡</a></span></article><article id="CL02-1">
+<div><small>CL02</small>　<a href="CL02-1.svg">上海｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL02-1.svg">彩色</a><a download href="CL02-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL02&amp;year=2001-2025&amp;chart=climate&amp;place=%E4%B8%8A%E6%B5%B7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=121.47&amp;latitude=31.23&amp;format=JSON">原始來源</a>
+<a href="../data/CL02.html">資料卡</a></span></article><article id="CL02-2">
+<div><small>CL02</small>　<a href="CL02-2.svg">烏魯木齊｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL02-2.svg">彩色</a><a download href="CL02-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL02&amp;year=2001-2025&amp;chart=climate&amp;place=%E7%83%8F%E9%AD%AF%E6%9C%A8%E9%BD%8A">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=87.62&amp;latitude=43.82&amp;format=JSON">原始來源</a>
+<a href="../data/CL02.html">資料卡</a></span></article><article id="CL03-1">
+<div><small>CL03</small>　<a href="CL03-1.svg">昆明｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL03-1.svg">彩色</a><a download href="CL03-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL03&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%98%86%E6%98%8E">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=102.71&amp;latitude=25.04&amp;format=JSON">原始來源</a>
+<a href="../data/CL03.html">資料卡</a></span></article><article id="CL03-2">
+<div><small>CL03</small>　<a href="CL03-2.svg">成都｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL03-2.svg">彩色</a><a download href="CL03-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL03&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%88%90%E9%83%BD">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=104.07&amp;latitude=30.67&amp;format=JSON">原始來源</a>
+<a href="../data/CL03.html">資料卡</a></span></article><article id="CL04-1">
+<div><small>CL04</small>　<a href="CL04-1.svg">首爾｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL04-1.svg">彩色</a><a download href="CL04-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL04&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%A6%96%E7%88%BE">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=126.98&amp;latitude=37.57&amp;format=JSON">原始來源</a>
+<a href="../data/CL04.html">資料卡</a></span></article><article id="CL04-2">
+<div><small>CL04</small>　<a href="CL04-2.svg">仙台｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL04-2.svg">彩色</a><a download href="CL04-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL04&amp;year=2001-2025&amp;chart=climate&amp;place=%E4%BB%99%E5%8F%B0">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=140.87&amp;latitude=38.27&amp;format=JSON">原始來源</a>
+<a href="../data/CL04.html">資料卡</a></span></article><article id="CL05-1">
+<div><small>CL05</small>　<a href="CL05-1.svg">新加坡｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL05-1.svg">彩色</a><a download href="CL05-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL05&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%96%B0%E5%8A%A0%E5%9D%A1">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=103.82&amp;latitude=1.35&amp;format=JSON">原始來源</a>
+<a href="../data/CL05.html">資料卡</a></span></article><article id="CL05-2">
+<div><small>CL05</small>　<a href="CL05-2.svg">曼谷｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL05-2.svg">彩色</a><a download href="CL05-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL05&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%9B%BC%E8%B0%B7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=100.5&amp;latitude=13.75&amp;format=JSON">原始來源</a>
+<a href="../data/CL05.html">資料卡</a></span></article><article id="CL06-1">
+<div><small>CL06</small>　<a href="CL06-1.svg">河內｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL06-1.svg">彩色</a><a download href="CL06-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL06&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%B2%B3%E5%85%A7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=105.85&amp;latitude=21.03&amp;format=JSON">原始來源</a>
+<a href="../data/CL06.html">資料卡</a></span></article><article id="CL06-2">
+<div><small>CL06</small>　<a href="CL06-2.svg">峴港｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL06-2.svg">彩色</a><a download href="CL06-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL06&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%B3%B4%E6%B8%AF">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=108.2&amp;latitude=16.05&amp;format=JSON">原始來源</a>
+<a href="../data/CL06.html">資料卡</a></span></article><article id="CL07-1">
+<div><small>CL07</small>　<a href="CL07-1.svg">孟買｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL07-1.svg">彩色</a><a download href="CL07-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL07&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%AD%9F%E8%B2%B7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=72.88&amp;latitude=19.08&amp;format=JSON">原始來源</a>
+<a href="../data/CL07.html">資料卡</a></span></article><article id="CL07-2">
+<div><small>CL07</small>　<a href="CL07-2.svg">清奈｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL07-2.svg">彩色</a><a download href="CL07-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL07&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%B8%85%E5%A5%88">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=80.27&amp;latitude=13.08&amp;format=JSON">原始來源</a>
+<a href="../data/CL07.html">資料卡</a></span></article><article id="CL08-1">
+<div><small>CL08</small>　<a href="CL08-1.svg">德里｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL08-1.svg">彩色</a><a download href="CL08-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL08&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%BE%B7%E9%87%8C">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=77.21&amp;latitude=28.61&amp;format=JSON">原始來源</a>
+<a href="../data/CL08.html">資料卡</a></span></article><article id="CL08-2">
+<div><small>CL08</small>　<a href="CL08-2.svg">加爾各答｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL08-2.svg">彩色</a><a download href="CL08-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL08&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%8A%A0%E7%88%BE%E5%90%84%E7%AD%94">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=88.36&amp;latitude=22.57&amp;format=JSON">原始來源</a>
+<a href="../data/CL08.html">資料卡</a></span></article><article id="CL09-1">
+<div><small>CL09</small>　<a href="CL09-1.svg">塔什干｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL09-1.svg">彩色</a><a download href="CL09-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL09&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%A1%94%E4%BB%80%E5%B9%B2">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=69.24&amp;latitude=41.3&amp;format=JSON">原始來源</a>
+<a href="../data/CL09.html">資料卡</a></span></article><article id="CL09-2">
+<div><small>CL09</small>　<a href="CL09-2.svg">阿斯塔納｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL09-2.svg">彩色</a><a download href="CL09-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL09&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%98%BF%E6%96%AF%E5%A1%94%E7%B4%8D">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=71.43&amp;latitude=51.17&amp;format=JSON">原始來源</a>
+<a href="../data/CL09.html">資料卡</a></span></article><article id="CL10-1">
+<div><small>CL10</small>　<a href="CL10-1.svg">貝魯特｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL10-1.svg">彩色</a><a download href="CL10-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL10&amp;year=2001-2025&amp;chart=climate&amp;place=%E8%B2%9D%E9%AD%AF%E7%89%B9">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=35.5&amp;latitude=33.89&amp;format=JSON">原始來源</a>
+<a href="../data/CL10.html">資料卡</a></span></article><article id="CL10-2">
+<div><small>CL10</small>　<a href="CL10-2.svg">利雅德｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL10-2.svg">彩色</a><a download href="CL10-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL10&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%88%A9%E9%9B%85%E5%BE%B7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=46.68&amp;latitude=24.71&amp;format=JSON">原始來源</a>
+<a href="../data/CL10.html">資料卡</a></span></article><h3 id="CL11">非洲</h3><article id="CL11-1">
+<div><small>CL11</small>　<a href="CL11-1.svg">亞歷山卓｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL11-1.svg">彩色</a><a download href="CL11-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL11&amp;year=2001-2025&amp;chart=climate&amp;place=%E4%BA%9E%E6%AD%B7%E5%B1%B1%E5%8D%93">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=29.92&amp;latitude=31.2&amp;format=JSON">原始來源</a>
+<a href="../data/CL11.html">資料卡</a></span></article><article id="CL11-2">
+<div><small>CL11</small>　<a href="CL11-2.svg">亞斯文｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL11-2.svg">彩色</a><a download href="CL11-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL11&amp;year=2001-2025&amp;chart=climate&amp;place=%E4%BA%9E%E6%96%AF%E6%96%87">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=32.9&amp;latitude=24.09&amp;format=JSON">原始來源</a>
+<a href="../data/CL11.html">資料卡</a></span></article><article id="CL12-1">
+<div><small>CL12</small>　<a href="CL12-1.svg">尼阿美｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL12-1.svg">彩色</a><a download href="CL12-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL12&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%B0%BC%E9%98%BF%E7%BE%8E">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=2.11&amp;latitude=13.51&amp;format=JSON">原始來源</a>
+<a href="../data/CL12.html">資料卡</a></span></article><article id="CL12-2">
+<div><small>CL12</small>　<a href="CL12-2.svg">阿比讓｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL12-2.svg">彩色</a><a download href="CL12-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL12&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%98%BF%E6%AF%94%E8%AE%93">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-4.03&amp;latitude=5.35&amp;format=JSON">原始來源</a>
+<a href="../data/CL12.html">資料卡</a></span></article><article id="CL13-1">
+<div><small>CL13</small>　<a href="CL13-1.svg">奈洛比｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL13-1.svg">彩色</a><a download href="CL13-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL13&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%A5%88%E6%B4%9B%E6%AF%94">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=36.82&amp;latitude=-1.29&amp;format=JSON">原始來源</a>
+<a href="../data/CL13.html">資料卡</a></span></article><article id="CL13-2">
+<div><small>CL13</small>　<a href="CL13-2.svg">蒙巴薩｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL13-2.svg">彩色</a><a download href="CL13-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL13&amp;year=2001-2025&amp;chart=climate&amp;place=%E8%92%99%E5%B7%B4%E8%96%A9">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=39.67&amp;latitude=-4.04&amp;format=JSON">原始來源</a>
+<a href="../data/CL13.html">資料卡</a></span></article><article id="CL14-1">
+<div><small>CL14</small>　<a href="CL14-1.svg">基桑加尼｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL14-1.svg">彩色</a><a download href="CL14-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL14&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%9F%BA%E6%A1%91%E5%8A%A0%E5%B0%BC">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=25.2&amp;latitude=0.52&amp;format=JSON">原始來源</a>
+<a href="../data/CL14.html">資料卡</a></span></article><article id="CL14-2">
+<div><small>CL14</small>　<a href="CL14-2.svg">金夏沙｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL14-2.svg">彩色</a><a download href="CL14-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL14&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%87%91%E5%A4%8F%E6%B2%99">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=15.31&amp;latitude=-4.33&amp;format=JSON">原始來源</a>
+<a href="../data/CL14.html">資料卡</a></span></article><article id="CL15-1">
+<div><small>CL15</small>　<a href="CL15-1.svg">開普敦｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL15-1.svg">彩色</a><a download href="CL15-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL15&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%96%8B%E6%99%AE%E6%95%A6">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=18.42&amp;latitude=-33.93&amp;format=JSON">原始來源</a>
+<a href="../data/CL15.html">資料卡</a></span></article><article id="CL15-2">
+<div><small>CL15</small>　<a href="CL15-2.svg">德班｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL15-2.svg">彩色</a><a download href="CL15-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL15&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%BE%B7%E7%8F%AD">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=31.02&amp;latitude=-29.86&amp;format=JSON">原始來源</a>
+<a href="../data/CL15.html">資料卡</a></span></article><h3 id="CL16">歐洲與俄羅斯</h3><article id="CL16-1">
+<div><small>CL16</small>　<a href="CL16-1.svg">倫敦｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL16-1.svg">彩色</a><a download href="CL16-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL16&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%80%AB%E6%95%A6">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-0.13&amp;latitude=51.51&amp;format=JSON">原始來源</a>
+<a href="../data/CL16.html">資料卡</a></span></article><article id="CL16-2">
+<div><small>CL16</small>　<a href="CL16-2.svg">華沙｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL16-2.svg">彩色</a><a download href="CL16-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL16&amp;year=2001-2025&amp;chart=climate&amp;place=%E8%8F%AF%E6%B2%99">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=21.01&amp;latitude=52.23&amp;format=JSON">原始來源</a>
+<a href="../data/CL16.html">資料卡</a></span></article><article id="CL17-1">
+<div><small>CL17</small>　<a href="CL17-1.svg">雅典｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL17-1.svg">彩色</a><a download href="CL17-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL17&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%9B%85%E5%85%B8">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=23.73&amp;latitude=37.98&amp;format=JSON">原始來源</a>
+<a href="../data/CL17.html">資料卡</a></span></article><article id="CL17-2">
+<div><small>CL17</small>　<a href="CL17-2.svg">柏林｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL17-2.svg">彩色</a><a download href="CL17-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL17&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%9F%8F%E6%9E%97">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=13.4&amp;latitude=52.52&amp;format=JSON">原始來源</a>
+<a href="../data/CL17.html">資料卡</a></span></article><article id="CL18-1">
+<div><small>CL18</small>　<a href="CL18-1.svg">莫斯科｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL18-1.svg">彩色</a><a download href="CL18-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL18&amp;year=2001-2025&amp;chart=climate&amp;place=%E8%8E%AB%E6%96%AF%E7%A7%91">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=37.62&amp;latitude=55.75&amp;format=JSON">原始來源</a>
+<a href="../data/CL18.html">資料卡</a></span></article><article id="CL18-2">
+<div><small>CL18</small>　<a href="CL18-2.svg">雅庫次克｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL18-2.svg">彩色</a><a download href="CL18-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL18&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%9B%85%E5%BA%AB%E6%AC%A1%E5%85%8B">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=129.73&amp;latitude=62.03&amp;format=JSON">原始來源</a>
+<a href="../data/CL18.html">資料卡</a></span></article><article id="CL19-1">
+<div><small>CL19</small>　<a href="CL19-1.svg">特隆赫姆｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL19-1.svg">彩色</a><a download href="CL19-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL19&amp;year=2001-2025&amp;chart=climate&amp;place=%E7%89%B9%E9%9A%86%E8%B5%AB%E5%A7%86">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=10.4&amp;latitude=63.43&amp;format=JSON">原始來源</a>
+<a href="../data/CL19.html">資料卡</a></span></article><article id="CL19-2">
+<div><small>CL19</small>　<a href="CL19-2.svg">厄斯特松德｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL19-2.svg">彩色</a><a download href="CL19-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL19&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%8E%84%E6%96%AF%E7%89%B9%E6%9D%BE%E5%BE%B7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=14.64&amp;latitude=63.18&amp;format=JSON">原始來源</a>
+<a href="../data/CL19.html">資料卡</a></span></article><h3 id="CL20">北美洲</h3><article id="CL20-1">
+<div><small>CL20</small>　<a href="CL20-1.svg">溫哥華｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL20-1.svg">彩色</a><a download href="CL20-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL20&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%BA%AB%E5%93%A5%E8%8F%AF">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-123.12&amp;latitude=49.28&amp;format=JSON">原始來源</a>
+<a href="../data/CL20.html">資料卡</a></span></article><article id="CL20-2">
+<div><small>CL20</small>　<a href="CL20-2.svg">卡加利｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL20-2.svg">彩色</a><a download href="CL20-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL20&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%8D%A1%E5%8A%A0%E5%88%A9">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-114.07&amp;latitude=51.05&amp;format=JSON">原始來源</a>
+<a href="../data/CL20.html">資料卡</a></span></article><article id="CL21-1">
+<div><small>CL21</small>　<a href="CL21-1.svg">洛杉磯｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL21-1.svg">彩色</a><a download href="CL21-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL21&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%B4%9B%E6%9D%89%E7%A3%AF">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-118.24&amp;latitude=34.05&amp;format=JSON">原始來源</a>
+<a href="../data/CL21.html">資料卡</a></span></article><article id="CL21-2">
+<div><small>CL21</small>　<a href="CL21-2.svg">查爾斯頓｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL21-2.svg">彩色</a><a download href="CL21-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL21&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%9F%A5%E7%88%BE%E6%96%AF%E9%A0%93">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-79.93&amp;latitude=32.78&amp;format=JSON">原始來源</a>
+<a href="../data/CL21.html">資料卡</a></span></article><article id="CL22-1">
+<div><small>CL22</small>　<a href="CL22-1.svg">丹佛｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL22-1.svg">彩色</a><a download href="CL22-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL22&amp;year=2001-2025&amp;chart=climate&amp;place=%E4%B8%B9%E4%BD%9B">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-104.99&amp;latitude=39.74&amp;format=JSON">原始來源</a>
+<a href="../data/CL22.html">資料卡</a></span></article><article id="CL22-2">
+<div><small>CL22</small>　<a href="CL22-2.svg">聖路易｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL22-2.svg">彩色</a><a download href="CL22-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL22&amp;year=2001-2025&amp;chart=climate&amp;place=%E8%81%96%E8%B7%AF%E6%98%93">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-90.2&amp;latitude=38.63&amp;format=JSON">原始來源</a>
+<a href="../data/CL22.html">資料卡</a></span></article><article id="CL23-1">
+<div><small>CL23</small>　<a href="CL23-1.svg">墨西哥城｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL23-1.svg">彩色</a><a download href="CL23-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL23&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%A2%A8%E8%A5%BF%E5%93%A5%E5%9F%8E">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-99.13&amp;latitude=19.43&amp;format=JSON">原始來源</a>
+<a href="../data/CL23.html">資料卡</a></span></article><article id="CL23-2">
+<div><small>CL23</small>　<a href="CL23-2.svg">韋拉克魯斯｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL23-2.svg">彩色</a><a download href="CL23-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL23&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%9F%8B%E6%8B%89%E5%85%8B%E9%AD%AF%E6%96%AF">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-96.14&amp;latitude=19.17&amp;format=JSON">原始來源</a>
+<a href="../data/CL23.html">資料卡</a></span></article><h3 id="CL24">南美洲</h3><article id="CL24-1">
+<div><small>CL24</small>　<a href="CL24-1.svg">基多｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL24-1.svg">彩色</a><a download href="CL24-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL24&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%9F%BA%E5%A4%9A">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-78.47&amp;latitude=-0.18&amp;format=JSON">原始來源</a>
+<a href="../data/CL24.html">資料卡</a></span></article><article id="CL24-2">
+<div><small>CL24</small>　<a href="CL24-2.svg">瑪瑙斯｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL24-2.svg">彩色</a><a download href="CL24-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL24&amp;year=2001-2025&amp;chart=climate&amp;place=%E7%91%AA%E7%91%99%E6%96%AF">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-60.02&amp;latitude=-3.12&amp;format=JSON">原始來源</a>
+<a href="../data/CL24.html">資料卡</a></span></article><article id="CL25-1">
+<div><small>CL25</small>　<a href="CL25-1.svg">安托法加斯塔｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL25-1.svg">彩色</a><a download href="CL25-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL25&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%AE%89%E6%89%98%E6%B3%95%E5%8A%A0%E6%96%AF%E5%A1%94">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-70.4&amp;latitude=-23.65&amp;format=JSON">原始來源</a>
+<a href="../data/CL25.html">資料卡</a></span></article><article id="CL25-2">
+<div><small>CL25</small>　<a href="CL25-2.svg">里約熱內盧｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL25-2.svg">彩色</a><a download href="CL25-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL25&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%87%8C%E7%B4%84%E7%86%B1%E5%85%A7%E7%9B%A7">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-43.17&amp;latitude=-22.91&amp;format=JSON">原始來源</a>
+<a href="../data/CL25.html">資料卡</a></span></article><article id="CL26-1">
+<div><small>CL26</small>　<a href="CL26-1.svg">科伊艾克｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL26-1.svg">彩色</a><a download href="CL26-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL26&amp;year=2001-2025&amp;chart=climate&amp;place=%E7%A7%91%E4%BC%8A%E8%89%BE%E5%85%8B">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-72.07&amp;latitude=-45.57&amp;format=JSON">原始來源</a>
+<a href="../data/CL26.html">資料卡</a></span></article><article id="CL26-2">
+<div><small>CL26</small>　<a href="CL26-2.svg">里瓦達維亞海軍准將城｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL26-2.svg">彩色</a><a download href="CL26-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL26&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%87%8C%E7%93%A6%E9%81%94%E7%B6%AD%E4%BA%9E%E6%B5%B7%E8%BB%8D%E5%87%86%E5%B0%87%E5%9F%8E">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=-67.48&amp;latitude=-45.86&amp;format=JSON">原始來源</a>
+<a href="../data/CL26.html">資料卡</a></span></article><h3 id="CL27">澳洲</h3><article id="CL27-1">
+<div><small>CL27</small>　<a href="CL27-1.svg">達爾文｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL27-1.svg">彩色</a><a download href="CL27-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL27&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%81%94%E7%88%BE%E6%96%87">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=130.84&amp;latitude=-12.46&amp;format=JSON">原始來源</a>
+<a href="../data/CL27.html">資料卡</a></span></article><article id="CL27-2">
+<div><small>CL27</small>　<a href="CL27-2.svg">伯斯｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL27-2.svg">彩色</a><a download href="CL27-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL27&amp;year=2001-2025&amp;chart=climate&amp;place=%E4%BC%AF%E6%96%AF">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=115.86&amp;latitude=-31.95&amp;format=JSON">原始來源</a>
+<a href="../data/CL27.html">資料卡</a></span></article><article id="CL28-1">
+<div><small>CL28</small>　<a href="CL28-1.svg">愛麗斯泉｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL28-1.svg">彩色</a><a download href="CL28-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL28&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%84%9B%E9%BA%97%E6%96%AF%E6%B3%89">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=133.88&amp;latitude=-23.7&amp;format=JSON">原始來源</a>
+<a href="../data/CL28.html">資料卡</a></span></article><article id="CL28-2">
+<div><small>CL28</small>　<a href="CL28-2.svg">布里斯本｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL28-2.svg">彩色</a><a download href="CL28-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL28&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%B8%83%E9%87%8C%E6%96%AF%E6%9C%AC">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=153.03&amp;latitude=-27.47&amp;format=JSON">原始來源</a>
+<a href="../data/CL28.html">資料卡</a></span></article><h3 id="CL31">極地</h3><article id="CL31-1">
+<div><small>CL31</small>　<a href="CL31-1.svg">特羅姆瑟｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL31-1.svg">彩色</a><a download href="CL31-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL31&amp;year=2001-2025&amp;chart=climate&amp;place=%E7%89%B9%E7%BE%85%E5%A7%86%E7%91%9F">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=18.96&amp;latitude=69.65&amp;format=JSON">原始來源</a>
+<a href="../data/CL31.html">資料卡</a></span></article><article id="CL31-2">
+<div><small>CL31</small>　<a href="CL31-2.svg">因納里｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL31-2.svg">彩色</a><a download href="CL31-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL31&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%9B%A0%E7%B4%8D%E9%87%8C">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=27.03&amp;latitude=68.91&amp;format=JSON">原始來源</a>
+<a href="../data/CL31.html">資料卡</a></span></article><article id="CL32-1">
+<div><small>CL32</small>　<a href="CL32-1.svg">麥克默多站附近｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL32-1.svg">彩色</a><a download href="CL32-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL32&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%BA%A5%E5%85%8B%E9%BB%98%E5%A4%9A%E7%AB%99%E9%99%84%E8%BF%91">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=166.67&amp;latitude=-77.85&amp;format=JSON">原始來源</a>
+<a href="../data/CL32.html">資料卡</a></span></article><article id="CL32-2">
+<div><small>CL32</small>　<a href="CL32-2.svg">沃斯托克站附近｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL32-2.svg">彩色</a><a download href="CL32-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL32&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%B2%83%E6%96%AF%E6%89%98%E5%85%8B%E7%AB%99%E9%99%84%E8%BF%91">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=106.84&amp;latitude=-78.46&amp;format=JSON">原始來源</a>
+<a href="../data/CL32.html">資料卡</a></span></article><h3 id="CL35">臺灣與那霸</h3><article id="CL35-1">
+<div><small>CL35</small>　<a href="CL35-1.svg">臺北｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL35-1.svg">彩色</a><a download href="CL35-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL35&amp;year=2001-2025&amp;chart=climate&amp;place=%E8%87%BA%E5%8C%97">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=121.56&amp;latitude=25.04&amp;format=JSON">原始來源</a>
+<a href="../data/CL35.html">資料卡</a></span></article><article id="CL35-2">
+<div><small>CL35</small>　<a href="CL35-2.svg">那霸｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL35-2.svg">彩色</a><a download href="CL35-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL35&amp;year=2001-2025&amp;chart=climate&amp;place=%E9%82%A3%E9%9C%B8">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=127.68&amp;latitude=26.21&amp;format=JSON">原始來源</a>
+<a href="../data/CL35.html">資料卡</a></span></article><article id="CL36-1">
+<div><small>CL36</small>　<a href="CL36-1.svg">基隆｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL36-1.svg">彩色</a><a download href="CL36-1-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL36&amp;year=2001-2025&amp;chart=climate&amp;place=%E5%9F%BA%E9%9A%86">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=121.74&amp;latitude=25.13&amp;format=JSON">原始來源</a>
+<a href="../data/CL36.html">資料卡</a></span></article><article id="CL36-2">
+<div><small>CL36</small>　<a href="CL36-2.svg">恆春｜2001–2025 年格網氣候圖</a></div>
+<span><a download href="CL36-2.svg">彩色</a><a download href="CL36-2-bw.svg">黑白</a>
+<a href="https://hch-stack.github.io/GeoTeachAI/?id=CL36&amp;year=2001-2025&amp;chart=climate&amp;place=%E6%81%86%E6%98%A5">製圖</a><a href="https://power.larc.nasa.gov/api/temporal/climatology/point?parameters=T2M,PRECTOTCORR&amp;community=AG&amp;longitude=120.74&amp;latitude=22.0&amp;format=JSON">原始來源</a>
+<a href="../data/CL36.html">資料卡</a></span></article><details><summary>署名與授權</summary><p>NASA Langley Research Center, Prediction Of Worldwide Energy Resources (POWER), funded by NASA Earth Science Division. POWER Climatology API v2.10.2，MERRA-2，2026/12/26 UTC 取用，地理教學AI 配對樣點、譯名及轉列。 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/。保留 NASA POWER 來源與版本。發表或提供其他研究者時，計畫方請使用者通知。https://power.larc.nasa.gov/docs/referencing/</p></details></section>
+<a href="#top">回到頁首</a></main></html>

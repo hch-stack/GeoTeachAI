@@ -1,6 +1,7 @@
 """Small shared vocabulary and evidence register. Never infer verification from a working link."""
 from collections import Counter
 import csv
+import check_household
 from hashlib import sha256
 from html import escape
 import json
@@ -71,14 +72,14 @@ def quality():
             coverage[key] = 'B'
             evidence[key] = {'date': proof['checked_at'][:10], 'scope': proof['scope'],
                              'checks': proof['expected_numbers'], 'source': SITE+'guide/checks.json'}
-    registration = load('guide/registrations-2025.json')
-    if (coverage.get('TWA2025') == 'C' and registration['checks'] == 736
-            and len(registration['inputs']) == 12
-            and {m:r['url'] for m,r in registration['inputs'].items()} == load('guide/months-2025.json')
-            and registration['hashes'] == {e:digest('library/data/annual/TWA2025.'+e) for e in ('csv','json')}):
-        coverage['TWA2025'] = 'B'
-        evidence['TWA2025'] = {k:registration[k] for k in ('date','scope','checks')}
-        evidence['TWA2025']['source'] = SITE+'guide/registrations-2025.json'
+    for year in check_household.YEARS:
+        path = f'guide/registrations-{year}.json'
+        registration = load(path)
+        for key, scope in check_household.reviewed(year,registration).items():
+            if coverage.get(key) == 'C':
+                coverage[key] = 'B'
+                evidence[key] = dict(date=registration['date'], scope=scope,
+                                     checks=check_household.CHECKS, source=SITE+path)
     if coverage.keys() != load('answers/cards.json').keys():
         raise ValueError('查證清單與全庫不一致')
     return dict(legend=LEGEND, wdi_audit=SITE+'guide/wdi-check.json', note='version 是原表版本日期，非查證日。沒有 date 代表未留查證日期。B 不表示獨立雙來源。',
@@ -113,7 +114,9 @@ def publish():
         doc.append('<p>'+' · '.join(f'<a href="{escape(url)}">{escape(label)}</a>' for label,url in links)+'</p>')
     doc.insert(6, '<section id="quality"><h2>查證標示</h2>'+''.join(
         f'<p>{k}　{v}（{audit["counts"][k]:,} 張）</p>' for k,v in LEGEND.items())+
-        '<p>'+audit['note']+' <a href="checks.json">臺灣比對範圍</a> · <a href="../api/verified.json">世界銀行比對範圍</a> · <a href="wdi-check.json">巡檢紀錄</a></p></section>')
+        '<p>'+audit['note']+' <a href="checks.json">臺灣比對範圍</a> · <a href="../api/verified.json">世界銀行比對範圍</a> · <a href="wdi-check.json">巡檢紀錄</a></p>'+
+        '<details><summary>各月及全年出生、死亡登記的原表核對紀錄</summary><p>按登記年月逐村里加總，未核對遷移欄位。'+
+        ' · '.join(f'<a href="registrations-{y}.json">{y}</a>' for y in check_household.YEARS)+'</p></details></section>')
     P('guide/topics.html').write_text('\n'.join(doc)+'\n</main></html>\n')
     used = {k for t in terms for k in t['layers']}
     save('guide/topics.json', dict(instructions='同義詞可搜尋，related 僅供延伸。依 resources 讀數值、期間、來源及製圖網址。沒有數值須回原站，不得代填。課綱關聯只表示共用卡片，讀 url 查 gap。',

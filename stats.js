@@ -192,26 +192,42 @@ async function worldChart(key){
 // Resolve only a single named county, registration year and licensed metric.
 // Never silently substitute a different chart type, year or spatial scope.
 function countyRequest(query,areas){
- const [raw,...clauses]=query.replaceAll('台','臺').replace(/\s/g,'').replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'')
-   .replace(/。$/,'').replace(/分[層級]設色圖/,'分層設色圖').split(/[，,]/)
- const units=raw.match(/([1-9]\d?)個(?:行政區|鄉鎮市區|區)/)
- const text=units?raw.replace(units[0],'各區'):raw
- const match=/^(?:(20(?:1[89]|2[0-5]))年(底)?)?([一-龥]{2}[市縣])(?:各行政區|各區|各鄉鎮市區|鄉鎮市區|各鄉鎮)?(?:(20(?:1[89]|2[0-5]))年(底)?)?(?:的)?(出生(?:登記)?(?:人數|數)?|死亡(?:登記)?(?:人數|數)?|高齡人口(?:比例|占比|人數)|65歲以上人口(?:比例|占比|人數)|扶養比|淨遷移|自然增減)(分層設色圖|分級符號圖|地圖|分布圖)?$/.exec(text)
- if(!match||!!match[1]===!!match[4])return
- const [,first,end,county,last,yearEnd,field,style]=match
+ if(query.length>160)return
+ // Optional card hints are constraints. Never let them override the year or subject.
+ const input=query.normalize('NFKC').replaceAll('台','臺').replaceAll('佔','占')
+   .replace(/\s/g,'').replace(/[。.]$/,'').replace(/分[層級]設色圖/,'分層設色圖')
+ const hint=/^(?:請)?(?:使用|利用|用)((?:AGE|TWA)\d{4})(?:的)?(?:資料卡|資料|數據)?(?:,|來)?/i.exec(input)
+ const [raw,...clauses]=input.slice(hint?.[0].length||0)
+   .replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'').split(',')
+ const match=/^(?:(20(?:1[89]|2[0-5]))年(底)?)?([一-龥]{2}[市縣])(?:(?:各|([1-9]\d?)個?)?(?:行政區|區|鄉鎮市區|鄉鎮市|鄉鎮))?(?:(20(?:1[89]|2[0-5]))年(底)?)?(?:的|之)?(.+?)(?:(?:的|之)?(分層設色圖|分級符號圖|地圖|分布圖))?$/.exec(raw)
+ if(!match||!!match[1]===!!match[5])return
+ const [,first,end,county,units,last,yearEnd,field,style]=match
  const count=Object.keys(areas).filter(n=>n.slice(0,3)===county).length
- if(!count||units&&+units[1]!==count)return
- // Restrict optional scope reminders to the same named county.
- const allowed=['不顯示其他縣市','不顯示其他縣市的資料','只顯示'+county,'只顯示'+county+'各區','只顯示'+county+'各行政區']
- if(clauses.some(clause=>!allowed.includes(clause)))return
- const year=first||last
- const metric=field.startsWith('出生')?'births':field.startsWith('死亡')?'deaths':
-   field==='淨遷移'?'net_moves':field==='自然增減'?'natural_change':
-   field==='扶養比'?'dependency_ratio':field.endsWith('人數')?'age65':'senior_pct'
- const annual=['births','deaths','net_moves','natural_change'].includes(metric)
+ if(!count||units&&+units!==count)return
+ // The existing county map already includes its own perimeter and township lines.
+ // Do not consume any other layer, named area, classification or labelling request.
+ const inner=county.endsWith('縣')?'縣內':'市內'
+ const border=new RegExp('^(?:只|僅)(?:顯示|保留)'+county+'(?:行政區)?界(?:線)?(?:及|與|和|、)(?:'+inner+'|'+county+')(?:各)?(?:鄉鎮市區|鄉鎮市|行政區|區)界(?:線)?$')
+ const scope=new RegExp('^(?:只|僅)(?:顯示|保留)'+county+'(?:各區|各行政區|各鄉鎮市區|各鄉鎮市)?$')
+ if(clauses.some(c=>!scope.test(c)&&!border.test(c)&&!/^不顯示其他縣市(?:的資料)?$/.test(c)))return
+ const metrics=[
+   [/^出生(?:登記)?(?:人數|數)?$/,'births'],[/^死亡(?:登記)?(?:人數|數)?$/,'deaths'],
+   [/^遷入(?:登記)?(?:人數|數)?$/,'move_in'],[/^遷出(?:登記)?(?:人數|數)?$/,'move_out'],
+   [/^淨遷移(?:人數|數)?$/,'net_moves'],[/^自然增減(?:人數|數)?$/,'natural_change'],
+   [/^扶養比$/,'dependency_ratio'],[/^(?:年底)?(?:戶籍)?總人口(?:數)?$/,'population'],
+   [/^(?:高齡|老年|65歲以上)人口(?:占總人口比例|占比|比例|比率)$/,'senior_pct'],
+   [/^(?:高齡|老年|65歲以上)(?:人口(?:人數|數)?|人數)$/,'age65'],
+   [/^0(?:至|[-–~])14歲人口(?:人數|數)?$/,'age0_14'],
+   [/^15(?:至|[-–~])64歲人口(?:人數|數)?$/,'age15_64']
+ ]
+ const metric=metrics.find(([pattern])=>pattern.test(field))?.[1]
+ if(!metric)return
+ const annual=['births','deaths','move_in','move_out','net_moves','natural_change'].includes(metric)
  if(annual&&(end||yearEnd))return
- const kind=['births','deaths','age65'].includes(metric)?'分級符號圖':'分層設色圖'
- const href='core.html?'+new URLSearchParams({id:(annual?'TWA':'AGE')+year,plot:metric,county})
+ const year=first||last,id=(annual?'TWA':'AGE')+year
+ if(hint&&hint[1].toUpperCase()!==id)return
+ const kind=['net_moves','natural_change','dependency_ratio','senior_pct'].includes(metric)?'分層設色圖':'分級符號圖'
+ const href='core.html?'+new URLSearchParams({id,plot:metric,county})
  const mismatch=['分層設色圖','分級符號圖'].includes(style)&&style!==kind
  return {href,mismatch,label:year+' 年'+county+' '+field+' · '+kind}
 }
