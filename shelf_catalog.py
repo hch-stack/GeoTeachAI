@@ -99,6 +99,14 @@ def publish():
     county_rows=load('library/data/annual/TWA2025.json')
     counties=sorted({r['name'][:3] for r in county_rows})
     assert len(counties)==22
+    quick=['臺灣鄉鎮製圖。只畫單一縣市時保留 county 及完整縣市名。先讀當年縣市表核對來源，不用 studio 搜尋文字代替製圖連結。',
+           '範圍 '+'、'.join(counties),'總量用分級符號圖，比例用分層設色圖。']
+    for year in range(2025,2017,-1):
+        quick.append(f'{year} 各縣市原值與逐項連結 {ROOT}local/TWA{year}.txt')
+        for kind,label,metric in [('TWA','出生登記','births'),('TWA','死亡登記','deaths'),('AGE','高齡占比','senior_pct'),('AGE','高齡人數','age65')]:
+            url=cards[kind+str(year)]['charts'][metric]
+            quick.append(label+'（例） '+url+'&county=臺南市')
+    Path('shelf/towns.txt').write_text('\n'.join(quick)+'\n')
     groups=defaultdict(list)
     directory={}
     for key,a in answers.items():
@@ -169,7 +177,7 @@ def publish():
 現成空白圖、國家、鄉鎮 {SITE}outlines/start.txt
 臺中市 2025 年底高齡占比 {SITE}C49.svg 原表核對與黑白版 {ROOT}item/C49.json
 臺灣 2018–2025 年各縣市的鄉鎮出生、死亡、遷移、年底人口與高齡占比 {SITE}explore/towns.html
-各縣市製圖請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
+各縣市製圖速查 {ROOT}towns.txt\n請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
 2025 出生與死亡逐月原表核對 {SITE}guide/registrations-2025.json
 例如臺南市 {SITE}explore/2025-臺南市.html
 出生登記 {cards['TWA2025']['charts']['births']}&county=臺南市

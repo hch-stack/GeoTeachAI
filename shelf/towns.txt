@@ -1,0 +1,43 @@
+臺灣鄉鎮製圖。只畫單一縣市時保留 county 及完整縣市名。先讀當年縣市表核對來源，不用 studio 搜尋文字代替製圖連結。
+範圍 南投縣、嘉義市、嘉義縣、基隆市、宜蘭縣、屏東縣、彰化縣、新北市、新竹市、新竹縣、桃園市、澎湖縣、臺中市、臺北市、臺南市、臺東縣、花蓮縣、苗栗縣、連江縣、金門縣、雲林縣、高雄市
+總量用分級符號圖，比例用分層設色圖。
+2025 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2025.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2025&plot=age65&county=臺南市
+2024 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2024.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2024&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2024&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=age65&county=臺南市
+2023 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2023.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2023&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2023&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2023&plot=age65&county=臺南市
+2022 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2022.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2022&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2022&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2022&plot=age65&county=臺南市
+2021 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2021.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2021&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2021&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2021&plot=age65&county=臺南市
+2020 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2020.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2020&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2020&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=age65&county=臺南市
+2019 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2019.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2019&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2019&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=age65&county=臺南市
+2018 各縣市原值與逐項連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2018.txt
+出生登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2018&plot=births&county=臺南市
+死亡登記（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2018&plot=deaths&county=臺南市
+高齡占比（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=senior_pct&county=臺南市
+高齡人數（例） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2018&plot=age65&county=臺南市

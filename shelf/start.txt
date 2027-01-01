@@ -2,7 +2,8 @@ GeoTeachAI｜找圖、找資料、查證。先核對範圍、期間、指標、�
 現成空白圖、國家、鄉鎮 https://hch-stack.github.io/GeoTeachAI/outlines/start.txt
 臺中市 2025 年底高齡占比 https://hch-stack.github.io/GeoTeachAI/C49.svg 原表核對與黑白版 https://hch-stack.github.io/GeoTeachAI/shelf/item/C49.json
 臺灣 2018–2025 年各縣市的鄉鎮出生、死亡、遷移、年底人口與高齡占比 https://hch-stack.github.io/GeoTeachAI/explore/towns.html
-各縣市製圖請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
+各縣市製圖速查 https://hch-stack.github.io/GeoTeachAI/shelf/towns.txt
+請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
 2025 出生與死亡逐月原表核對 https://hch-stack.github.io/GeoTeachAI/guide/registrations-2025.json
 例如臺南市 https://hch-stack.github.io/GeoTeachAI/explore/2025-臺南市.html
 出生登記 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births&county=臺南市

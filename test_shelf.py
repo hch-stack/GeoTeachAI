@@ -78,3 +78,24 @@ class Shelf(unittest.TestCase):
             self.assertTrue(all(p[0].text.startswith(county) for p in paths))
             with self.assertRaises(AssertionError):
                 env['core_chart'](dict(c,county='不存在'),data,metric,geo)
+
+    def test_free_text_county_links(self):
+        import subprocess
+        js=Path('stats.js').read_text()
+        fn=js[js.index('function countyRequest'):js.index('try{\n ;[catalog,index]')]
+        script=fn+"""
+const names={'臺南市安南區':{},'桃園市中壢區':{}}
+const match=q=>countyRequest(q,names)
+const assert=require('node:assert/strict')
+const link=match('2025年臺南市各區出生登記人數分層設色圖')
+assert.equal(link.mismatch,true)
+assert.equal(decodeURIComponent(link.href),'core.html?id=TWA2025&plot=births&county=臺南市')
+assert.equal(match('2025年台南市各區出生登記人數分級符號圖').mismatch,false)
+assert.equal(decodeURIComponent(match('桃園市各區2024年底高齡人口比例').href),'core.html?id=AGE2024&plot=senior_pct&county=桃園市')
+for(const q of ['2025年臺南市各區出生率','2026年臺南市出生','2025年底臺南市出生','2024年臺南市2025年出生','2025年臺南市各區出生登記加河川','2025年南臺市死亡登記'])assert.equal(match(q),undefined)
+"""
+        subprocess.run(['node','-e',script],check=True)
+        for y in range(2018,2026):
+            for k in ('TWA','AGE'):
+                self.assertIn('&county=',Path(f'answers/{k}{y}.txt').read_text())
+                self.assertIn('&amp;county=',Path(f'tables/{k}{y}.html').read_text())

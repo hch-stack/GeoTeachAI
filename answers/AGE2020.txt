@@ -5,6 +5,7 @@
 政府資料開放授權條款第1版 https://data.gov.tw/license
 來源 https://data.gov.tw/dataset/77132
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/AGE2020.html
+只畫單一縣市各區時，請在下列 Python 網址末尾加 &county=完整縣市名，例如 &county=臺南市 。人數用分級符號圖。縣市連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/AGE2020.txt
 Python 高齡占比 (%) https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=senior_pct
 Python 扶養比（每百人） https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=dependency_ratio
 Python 0–14歲 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2020&plot=age0_14

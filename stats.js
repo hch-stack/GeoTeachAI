@@ -189,6 +189,25 @@ async function worldChart(key){
  location.replace('core.html?'+new URLSearchParams({id,plot:year}))
  return true
 }
+// Resolve only a single named county, registration year and licensed metric.
+// Never silently substitute a different chart type, year or spatial scope.
+function countyRequest(query,areas){
+ const text=query.replaceAll('台','臺').replace(/\s/g,'').replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'')
+ const match=/^(?:(20(?:1[89]|2[0-5]))年(底)?)?([一-龥]{2}[市縣])(?:各行政區|各區|各鄉鎮市區|鄉鎮市區|各鄉鎮)?(?:(20(?:1[89]|2[0-5]))年(底)?)?(?:的)?(出生(?:登記)?(?:人數|數)?|死亡(?:登記)?(?:人數|數)?|高齡人口(?:比例|占比|人數)|65歲以上人口(?:比例|占比|人數)|扶養比|淨遷移|自然增減)(分層設色圖|分級符號圖|地圖|分布圖)?$/.exec(text)
+ if(!match||!!match[1]===!!match[4])return
+ const [,first,end,county,last,yearEnd,field,style]=match
+ if(!Object.keys(areas).some(n=>n.slice(0,3)===county))return
+ const year=first||last
+ const metric=field.startsWith('出生')?'births':field.startsWith('死亡')?'deaths':
+   field==='淨遷移'?'net_moves':field==='自然增減'?'natural_change':
+   field==='扶養比'?'dependency_ratio':field.endsWith('人數')?'age65':'senior_pct'
+ const annual=['births','deaths','net_moves','natural_change'].includes(metric)
+ if(annual&&(end||yearEnd))return
+ const kind=['births','deaths','age65'].includes(metric)?'分級符號圖':'分層設色圖'
+ const href='core.html?'+new URLSearchParams({id:(annual?'TWA':'AGE')+year,plot:metric,county})
+ const mismatch=['分層設色圖','分級符號圖'].includes(style)&&style!==kind
+ return {href,mismatch,label:year+' 年'+county+' '+field+' · '+kind}
+}
 try{
  ;[catalog,index]=await Promise.all([load('api/stat-all.json'),load('api/stat-maps.json')])
  const [extras,localPack,zhIndex]=await Promise.all([load('studio/extra.json?v=13'),load('local-layers.json?v=13'),load('studio/zh.json')])
@@ -318,6 +337,16 @@ try{
    lookup.oninput()
    el('status').textContent='請先從搜尋結果選一張圖，確認年份與圖層。'
   }else el('status').textContent='連結不在目錄內，未製圖。請重新選擇資料。'
+  const local=q&&countyRequest(q,localAreas)
+  if(local){
+   const link=document.createElement('a')
+   link.className='btn'
+   link.href=local.href
+   link.textContent=local.label
+   matches.replaceChildren(link)
+   el('status').textContent=local.mismatch?'指定的圖種與這項指標不符，請確認後選擇建議的製圖方式。':'正在開啟指定縣市的地圖。'
+   if(!local.mismatch)location.replace(local.href)
+  }
   if(q && /氣象站|測站/.test(q)){
    const guide=document.createElement('a')
    guide.href='geo/coordinates.html'

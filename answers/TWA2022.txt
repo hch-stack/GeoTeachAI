@@ -6,6 +6,7 @@
 來源 https://data.gov.tw/dataset/131138
 來源 https://data.gov.tw/dataset/77144
 完整資料 https://hch-stack.github.io/GeoTeachAI/tables/TWA2022.html
+只畫單一縣市各區時，請在下列 Python 網址末尾加 &county=完整縣市名，例如 &county=臺南市 。人數用分級符號圖。縣市連結 https://hch-stack.github.io/GeoTeachAI/shelf/local/TWA2022.txt
 Python 出生登記 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2022&plot=births
 Python 死亡登記 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2022&plot=deaths
 Python 遷入 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2022&plot=move_in

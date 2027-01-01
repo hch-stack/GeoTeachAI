@@ -93,6 +93,8 @@ def publish():
             title=(ALIASES.get(k,'')+' '+c['title']).strip()
             head=[c['period']+' · '+c['unit']+' · '+str(len(rows))+' 筆',c['limit'],NOTES[g],c['license'],
                   *['來源 '+url for url in c.get('sources',[c['source']])], '完整資料 '+c['html']]
+            if g in ('annual','ages'):
+                head.append('只畫單一縣市各區時，請在下列 Python 網址末尾加 &county=完整縣市名，例如 &county=臺南市 。人數用分級符號圖。縣市連結 '+base+'shelf/local/'+k+'.txt')
             if 'lat' in c:head.append(f"緯度 {c['lat']} 經度 {c['lon']}")
             if isinstance(d,dict):
                 head.extend(str(d[f]) for f in ['definition','credit','method','limitations'] if d.get(f))

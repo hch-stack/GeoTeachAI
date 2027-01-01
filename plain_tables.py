@@ -51,6 +51,8 @@ def make(c,groups,economies):
     if 'lat' in c:info.append(f"緯度 {c['lat']}　經度 {c['lon']}")
     body='<p>'+link(g+'.html',groups[g])+' · '+escape(' · '.join(info))+'</p><p>'+escape(c['limit'])+'</p>'
     body+='<p>'+'　'.join([link(c['csv'],'下載 CSV'),link(c['json'],'完整 JSON')]+[link(url,'來源 '+str(i)) for i,url in enumerate(c.get('sources',[c['source']]),1)])+'</p>'
+    if g in ('annual','ages'):
+        body+='<p>只畫單一縣市時，在下方製圖網址加上 &amp;county=完整縣市名。'+link(base+'explore/'+c['period']+'.html','依縣市取得各區數值與製圖連結')+'。人數用分級符號圖，比例用分層設色圖。</p>'
     if c['charts']:
         body+='<p>用 Python 製圖　'+'　'.join(link(url,c.get('indicators',{}).get(k,LABELS.get(k,k))) for k,url in c['charts'].items())+'</p>'
     if 'comparison' in c:

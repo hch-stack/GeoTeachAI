@@ -138,6 +138,9 @@ function searchDirectory(q,topic,kind,original,norm){
    }
    context.append(info)
  }
+ // Late vocabulary, quality and core responses re-sort the list. Reuse open
+ // panels (including a pending fetch) instead of discarding a reader's choice.
+ const openPanels=new Map()
  function describe(r){
    const item=card(r)
    const grade=quality?.cards[r.id],proof=quality?.evidence[r.id]
@@ -149,8 +152,13 @@ function searchDirectory(q,topic,kind,original,norm){
    if(proof)note.append(proof.date?' · 查證日 '+proof.date:' · 查證日未記錄')
    if(proof?.scope)note.append(' · '+proof.scope)
    item.querySelector('a').append(note)
+   if(openPanels.has(r.id)){
+     item.querySelector('a').after(openPanels.get(r.id))
+     return item
+   }
    const panel=document.createElement('details'),summary=document.createElement('summary')
    panel.className='shelf-choice'
+   panel.dataset.card=r.id
    summary.textContent='選圖與查證'
    panel.append(summary)
    item.querySelector('a').after(panel)
@@ -284,9 +292,14 @@ function searchDirectory(q,topic,kind,original,norm){
      appendLink(context,'curriculum.html','改依課綱找')
    }
    reset.disabled=!(q.value||topic.value||kind.value)
+   const previous=shown
+   openPanels.clear()
+   for(const box of list.querySelectorAll('.shelf-choice[open]'))openPanels.set(box.dataset.card,box)
    shown=0
    list.replaceChildren()
    next()
+   while(openPanels.size&&shown<previous&&shown<found.length)next()
+   openPanels.clear()
  }
  function change(){
    for(const [k,v] of [['q',q.value],['topic',topic.value],['kind',kind.value]]){

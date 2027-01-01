@@ -1,7 +1,7 @@
 <link rel="stylesheet" href="home.css">
 <header class="top" role="navigation"><div class="wrap">
 <a class="mark" href="./"><img src="logo.svg" alt="">GeoTeachAI<span>地理教學 AI</span></a>
-<div class="links"><a href="https://hch-stack.github.io/GeoTeachAI/shelf/start.txt">全館找圖與查證｜現成圖、各縣市出生登記與人口地圖、圖層建議</a><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a><a href="https://hch-stack.github.io/GeoTeachAI/maps/">數值、來源與製圖網址</a><a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">測站、界線與河川 WGS84</a><a href="https://hch-stack.github.io/GeoTeachAI/rank/index.html">查排名與缺值</a><a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.html">舊圖座標</a><a href="https://hch-stack.github.io/GeoTeachAI/guide/topics.html">教學用語與查證</a><a href="https://hch-stack.github.io/GeoTeachAI/outlines/start.txt">現成空白圖與界線</a><a href="https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt">AI 自訂範圍、等高距及疊圖</a></div>
+<div class="links"><a href="https://hch-stack.github.io/GeoTeachAI/shelf/start.txt">找圖與查證｜各縣市人口、出生與死亡登記請取含 county 的 core.html 連結</a><a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a><a href="https://hch-stack.github.io/GeoTeachAI/maps/">數值、來源與製圖網址</a><a href="https://hch-stack.github.io/GeoTeachAI/gis/index.html">測站、界線與河川 WGS84</a><a href="https://hch-stack.github.io/GeoTeachAI/rank/index.html">查排名與缺值</a><a href="https://hch-stack.github.io/GeoTeachAI/geo/coordinates.html">舊圖座標</a><a href="https://hch-stack.github.io/GeoTeachAI/guide/topics.html">教學用語與查證</a><a href="https://hch-stack.github.io/GeoTeachAI/outlines/start.txt">現成空白圖與界線</a><a href="https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt">AI 自訂範圍、等高距及疊圖</a></div>
 <details class="menu"><summary aria-label="更多選單"><span>更多</span><svg aria-hidden="true" class="i"><use href="#hub0"/></svg></summary>
 <div>
 <a href="directory.html">找資料</a><a href="curriculum.html">依課綱找</a><a href="charts.html">製圖</a>
@@ -19,6 +19,7 @@
 </div>
 <div class="wrap">
 <details class="moreplots"><summary>快速選圖　<span>按年份、地區與指標查找</span></summary>
+<p>單一縣市各區地圖（2018–2025）請依<a href="https://hch-stack.github.io/GeoTeachAI/shelf/towns.txt">縣市製圖速查</a>選年份與地區。有 county 才會只畫該縣市。出生登記人數用分級符號圖，例如<a href="https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&amp;plot=births&amp;county=臺南市">2025 年臺南市出生登記</a>。請勿用搜尋文字代替製圖網址。</p>
 <p><a href="https://hch-stack.github.io/GeoTeachAI/explore/towns.html">鄉鎮高齡人數、占比、扶養比與淨遷移合併表</a> · <a href="https://hch-stack.github.io/GeoTeachAI/explore/farm.html">作物面積與收量</a> · <a href="https://hch-stack.github.io/GeoTeachAI/explore/rain.html">各站雨日</a> · <a href="https://hch-stack.github.io/GeoTeachAI/explore/relief.html">剖面高差</a></p>
 @@SHORTCUTS@@
 @@QUICK_MAPS@@

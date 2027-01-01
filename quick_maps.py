@@ -66,6 +66,8 @@ def page(slug, title, sources, maps, fields, rows, notes):
         body += '<h2>本站整理值 · '+str(len(rows))+' 筆</h2>'
         body += '<pre>'+e('\n'.join('|'.join(map(str,row)) for row in [fields,*rows]))+'</pre>'
     if local:
+        county=slug.split('-',1)[1]
+        body+='<p>另查 '+link(base+'explore/2025-'+county+'.html',county+'各區出生、死亡與遷移數值及製圖連結')+'（全年登記）。</p>'
         body += later + '<p>'+RULE+'</p>'
     body += '<h2>資料說明與使用限制</h2>'+''.join('<p>'+e(s)+'</p>' for s in notes if s)
     write(slug,title,body)
