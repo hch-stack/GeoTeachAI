@@ -56,3 +56,16 @@ class WorldEvidence(unittest.TestCase):
         self.assertEqual(groups['WB-AG.LND.PRCP.MM'],'長期平均分層設色圖')
         self.assertEqual(groups['WB-EG.ELC.RNWX.KH'],'暫緩製圖')
         self.assertEqual(groups['WB-FP.WPI.TOTL'],'資料表')
+
+    def test_lesson_status_matches_shelf(self):
+        cards=load('guide/quality.json')
+        count=0
+        for lesson in load('api/curriculum.json')['items']:
+            for ref in lesson['selection']['resources']:
+                key=ref['id']
+                if key not in wb.LABELS:
+                    continue
+                count+=1
+                self.assertEqual(ref['quality'],cards['legend'][cards['cards'][key]])
+                self.assertEqual(ref.get('checked'),cards['evidence'].get(key,{}).get('date'))
+        self.assertGreater(count,0)

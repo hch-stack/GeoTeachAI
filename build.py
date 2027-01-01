@@ -577,3 +577,7 @@ import shelf_catalog
 shelf_catalog.publish()
 import quick46
 quick46.publish()
+# First pass builds reverse links and lesson IDs for teaching_guide.
+# Refresh evidence labels only after the shelf reflects this build's audit.
+if generate(D,site,page,link,dump) != reverse:
+    raise ValueError('課綱反向連結在查證資料更新後發生變動')
