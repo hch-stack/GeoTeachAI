@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 12 筆。本頁代碼 UKR 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.LO.MA.ZS.txt
-教育｜Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative) · WB-SE.SEC.CUAT.LO.MA.ZS
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of male population ages 25+ · 188 筆
+第 2/2 頁，本頁 13 筆。本頁代碼 UGA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.LO.MA.ZS.txt
+25 歲以上人口至少完成前期中等教育的累計比率｜男性（%） ｜ 教育｜Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative) · WB-SE.SEC.CUAT.LO.MA.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 188 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -23,6 +23,7 @@ Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.L
 Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.LO.MA.ZS&plot=2025
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+烏干達	UGA	缺值	缺值	33.6826591491699	缺值	缺值	缺值	缺值	缺值	缺值	缺值	38.4794692993164	缺值
 烏克蘭	UKR	缺值	缺值	缺值	缺值	缺值	99.2634429931641	缺值	缺值	缺值	缺值	缺值	缺值
 烏拉圭	URY	缺值	缺值	48.235538482666	52.1356086730957	54.5792083740234	55.4565391540527	缺值	59.2999992370605	60.7000007629395	60.0999984741211	60.740909576416	62.7000007629395
 美國	USA	96.3339462280273	93.4958801269531	94.5925903320312	95.1797866821289	95.9792175292969	97.5718231201172	96.3666610717773	95.0670928955078	96.3259429931641	96.4077911376953	96.4930114746094	缺值

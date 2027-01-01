@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 130 筆。本頁代碼 AFG 至 SAU。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.JPNL.CD.txt
+第 1/2 頁，本頁 129 筆。本頁代碼 AFG 至 RWA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.JPNL.CD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.JPNL.CD--2.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Japan (current US$) · WB-DC.DAC.JPNL.CD
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Net bilateral aid flows from DAC donors, Japan (current US$) · 173 筆
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜日本（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Japan (current US$) · WB-DC.DAC.JPNL.CD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 173 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -147,4 +147,3 @@ Aid to unspecified economies is included in regional totals and, when possible, 
 羅馬尼亞	ROU	230000.004172325	8310000.419616699	19500000	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 俄羅斯	RUS	缺值	3849999.90463257	6469999.79019165	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 盧安達	RWA	13829999.923706101	1500000	3349999.90463257	2849999.90463257	22819999.6948242	16389999.389648398	37749580.3833008	78691055.2978516	56007656.0974121	70932876.5869141	67480140.6860352	22161296.8444824
-沙烏地阿拉伯	SAU	7079999.92370605	8279999.73297119	13880000.1144409	5179999.82833862	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

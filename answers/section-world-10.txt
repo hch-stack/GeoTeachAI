@@ -1,20 +1,20 @@
 世界指標 貧窮
-貧窮｜Income share held by second 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.02ND.20.txt
-貧窮｜Income share held by third 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.03RD.20.txt
-貧窮｜Income share held by fourth 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.04TH.20.txt
-貧窮｜Income share held by highest 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.05TH.20.txt
-貧窮｜Income share held by highest 10% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.10TH.10.txt
-貧窮｜Proportion of people living below 50 percent of median income (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.50MD.txt
-貧窮｜Income share held by lowest 10% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.FRST.10.txt
-貧窮｜Income share held by lowest 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.FRST.20.txt
-貧窮｜Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.DDAY.txt
-貧窮｜Poverty gap at $3.00 a day (2021 PPP) (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.GAPS.txt
-貧窮｜Gini index 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.GINI.txt
-貧窮｜Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.LMIC.txt
-貧窮｜Poverty gap at $4.20 a day (2021 PPP) (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.LMIC.GP.txt
-貧窮｜Multidimensional poverty headcount ratio (World Bank) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.MPWB.txt
-貧窮｜Poverty headcount ratio at national poverty lines (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.NAHC.txt
-貧窮｜Poverty headcount ratio at societal poverty line (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.SOPO.txt
-貧窮｜Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.UMIC.txt
-貧窮｜Poverty gap at $8.30 a day (2021 PPP) (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.UMIC.GP.txt
-貧窮｜Prosperity gap (average shortfall from a prosperity standard of $28/day) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.SPR.PGAP.txt
+所得由低到高排序後第二個五分位人口的所得占比（%） ｜ 貧窮｜Income share held by second 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.02ND.20.txt
+所得由低到高排序後第三個五分位人口的所得占比（%） ｜ 貧窮｜Income share held by third 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.03RD.20.txt
+所得由低到高排序後第四個五分位人口的所得占比（%） ｜ 貧窮｜Income share held by fourth 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.04TH.20.txt
+所得最高 20% 人口的所得占比（%） ｜ 貧窮｜Income share held by highest 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.05TH.20.txt
+所得最高 10% 人口的所得占比（%） ｜ 貧窮｜Income share held by highest 10% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.10TH.10.txt
+所得低於所得中位數一半的人口比率（%） ｜ 貧窮｜Proportion of people living below 50 percent of median income (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.50MD.txt
+所得最低 10% 人口的所得占比（%） ｜ 貧窮｜Income share held by lowest 10% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.FRST.10.txt
+所得最低 20% 人口的所得占比（%） ｜ 貧窮｜Income share held by lowest 20% 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.DST.FRST.20.txt
+貧窮率（每日 3.00 國際元，2021 年購買力平價，%） ｜ 貧窮｜Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.DDAY.txt
+貧窮缺口率（每日 3.00 國際元，2021 年購買力平價，%） ｜ 貧窮｜Poverty gap at $3.00 a day (2021 PPP) (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.GAPS.txt
+吉尼指數（0 至 100） ｜ 貧窮｜Gini index 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.GINI.txt
+貧窮率（每日 4.20 國際元，2021 年購買力平價，%） ｜ 貧窮｜Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.LMIC.txt
+貧窮缺口率（每日 4.20 國際元，2021 年購買力平價，%） ｜ 貧窮｜Poverty gap at $4.20 a day (2021 PPP) (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.LMIC.GP.txt
+多維貧窮人口比率（世界銀行，%） ｜ 貧窮｜Multidimensional poverty headcount ratio (World Bank) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.MPWB.txt
+依國家貧窮線計算的貧窮率（%） ｜ 貧窮｜Poverty headcount ratio at national poverty lines (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.NAHC.txt
+依社會貧窮線計算的貧窮率（%） ｜ 貧窮｜Poverty headcount ratio at societal poverty line (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.SOPO.txt
+貧窮率（每日 8.30 國際元，2021 年購買力平價，%） ｜ 貧窮｜Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.UMIC.txt
+貧窮缺口率（每日 8.30 國際元，2021 年購買力平價，%） ｜ 貧窮｜Poverty gap at $8.30 a day (2021 PPP) (%) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.POV.UMIC.GP.txt
+繁榮差距（相對每日 28 美元標準的平均差距） ｜ 貧窮｜Prosperity gap (average shortfall from a prosperity standard of $28/day) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SI.SPR.PGAP.txt

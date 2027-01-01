@@ -121,6 +121,7 @@ def publish():
             alternatives[k].append({f:entry[f] for f in ['title','use','limit','url']})
     compare=related41.links()
     assert compare.keys()<=cards.keys()
+    import wdi47
     groups=defaultdict(list)
     directory={}
     for key,a in answers.items():
@@ -146,6 +147,12 @@ def publish():
                     terms=c.get('license') or c.get('terms'),csv=c.get('csv'),ready=ready,
                     recommend=suggestions(key,group,c,terms[key],guide['layers'],titles),
                     fallback=c.get('html') or c.get('url'),caution=CAUTION)
+        if key in wdi47.LABELS:
+            z=wdi47.LABELS[key]
+            directory[key]['title_zh']=z['zh']
+            record.update(title_zh=z['zh'],keywords=z['keywords'],quick=SITE+'quick/'+key+'.html')
+            if 'note' in z:
+                record['reading_note']=z['note']
         if key=='G-WB5104':
             record.update(period='長期平均（2022 資料欄）',unit='毫米／年',fallback=SITE+'rain.html',
                           limit=SPECIAL[key],terms='World Bank WDI · FAOSTAT · CC BY 4.0')

@@ -72,6 +72,7 @@ def publish():
     economies=read('library/data/world/economies.json')
     from digest import Digest
     digest=Digest(groups)
+    import wdi47
     def register(k,g,theme,title,head,cols,rows,charts):
         digest.card(k,g,theme,title,head,cols,rows,charts,clean)
         assert k not in registry
@@ -93,6 +94,11 @@ def publish():
             title=(ALIASES.get(k,'')+' '+c['title']).strip()
             head=[c['period']+' · '+c['unit']+' · '+str(len(rows))+' 筆',c['limit'],NOTES[g],c['license'],
                   *['來源 '+url for url in c.get('sources',[c['source']])], '完整資料 '+c['html']]
+            if g=='world':
+                z=wdi47.LABELS[k]
+                title=z['zh']+' ｜ '+c['title']
+                head[0]=c['period']+' · '+str(len(rows))+' 筆'
+                if 'note' in z:head.insert(1,z['note'])
             if g in ('annual','ages'):
                 head.append('只畫單一縣市各區時，請在下列 Python 網址末尾加 &county=完整縣市名，例如 &county=臺南市 。人數用分級符號圖。縣市連結 '+base+'shelf/local/'+k+'.txt')
             if 'lat' in c:head.append(f"緯度 {c['lat']} 經度 {c['lon']}")

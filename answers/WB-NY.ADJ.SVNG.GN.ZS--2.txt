@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 3 筆。本頁代碼 ZAF 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
-經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) · WB-NY.ADJ.SVNG.GN.ZS
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · % · 160 筆
+第 2/2 頁，本頁 4 筆。本頁代碼 WSM 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
+調整後淨儲蓄含懸浮微粒排放損害（占 GNI 比率，%） ｜ 經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) · WB-NY.ADJ.SVNG.GN.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · 160 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -32,6 +32,7 @@ Python 2020 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.G
 Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.GN.ZS&plot=2021
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021
+薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	24.8070631318408	31.1744107301636	30.8610547851774	27.7439491250457	缺值
 南非	ZAF	-3.57447358037776	4.26795370062368	0.535252372196965	4.34520641494514	2.10970243636129	0.0396880724616373	-1.80649610692418	-2.13329026073249	-2.53622105825838	缺值
 尚比亞	ZMB	缺值	缺值	缺值	缺值	6.19548353690852	17.9056711971187	22.4898613988108	22.8310678289682	22.4509165549466	缺值
 辛巴威	ZWE	0.0386085841405476	缺值	缺值	缺值	-19.3847954342527	-26.4058339072408	2.26714640577488	5.66445548248983	1.45449220565206	缺值

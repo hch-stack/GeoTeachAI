@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 85 筆。本頁代碼 MDV 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R4.ZS.txt
-企業與貿易｜Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) · WB-TX.VAL.MRCH.R4.ZS
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) · 201 筆
+第 2/2 頁，本頁 84 筆。本頁代碼 MEX 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R4.ZS.txt
+銷往中東與北非中低所得經濟體的商品占出口總額比率（%） ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) · WB-TX.VAL.MRCH.R4.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 201 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -23,7 +23,6 @@ Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TX.VAL.MRCH.R
 Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TX.VAL.MRCH.R4.ZS&plot=2023
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
-馬爾地夫	MDV	缺值	缺值	缺值	缺值	3.498831575992882	缺值	缺值	0.010355340543213349	0.012459523364262955	0.1775911701370369	0.050316092765975574	0.5044752432669153
 墨西哥	MEX	0.27195912252535787	0.053938520797414395	0.02947687475377666	0.0955318284834529	0.09667506152560566	0.10094112208885436	0.09271561135477954	0.09369830820389313	0.08438465305068756	0.09628062964897294	0.10204013612347129	0.10300528477091803
 馬紹爾群島	MHL	缺值	缺值	缺值	缺值	0.01116797590218553	0.00011222277807529877	0.0392466686150037	0.01658645793900743	0.04578178679894941	0.0108183491999422	0.014136905716053487	0.021818302901002104
 北馬其頓	MKD	缺值	1.207407728099208	0.9408882382199385	0.2385056465810013	0.36234674916911735	0.14001600124404923	0.16220214539747388	0.21487535444251624	0.21028187513546093	0.16276271068573633	0.20116922708468676	0.15523574270810067

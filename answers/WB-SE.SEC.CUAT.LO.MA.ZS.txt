@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 176 筆。本頁代碼 ABW 至 UGA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.LO.MA.ZS.txt
+第 1/2 頁，本頁 175 筆。本頁代碼 ABW 至 TZA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.LO.MA.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.LO.MA.ZS--2.txt
-教育｜Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative) · WB-SE.SEC.CUAT.LO.MA.ZS
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of male population ages 25+ · 188 筆
+25 歲以上人口至少完成前期中等教育的累計比率｜男性（%） ｜ 教育｜Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative) · WB-SE.SEC.CUAT.LO.MA.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 188 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -199,4 +199,3 @@ Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.L
 土耳其	TUR	41.0547790527344	40.2220115661621	57.6179885864258	67.1706619262695	缺值	75.9415283203125	缺值	缺值	缺值	缺值	缺值	64.7810363769531
 吐瓦魯	TUV	缺值	缺值	74.5897064208984	缺值	缺值	58.5021705627441	缺值	缺值	缺值	缺值	缺值	缺值
 坦尚尼亞	TZA	缺值	缺值	14.8676013946533	15.0064601898193	14.2674398422241	缺值	缺值	缺值	18.2996406555176	缺值	22.0408096313477	缺值
-烏干達	UGA	缺值	缺值	33.6826591491699	缺值	缺值	缺值	缺值	缺值	缺值	缺值	38.4794692993164	缺值

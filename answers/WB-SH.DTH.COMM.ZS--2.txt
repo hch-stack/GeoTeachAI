@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 9 筆。本頁代碼 VCT 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.COMM.ZS.txt
-人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) · WB-SH.DTH.COMM.ZS
-2000、2010、2015、2019、2020、2021、2022、2023 · Percentage · 185 筆
+第 2/2 頁，本頁 10 筆。本頁代碼 UZB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.COMM.ZS.txt
+傳染病及孕產、產前與營養因素占死因比率（%） ｜ 人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) · WB-SH.DTH.COMM.ZS
+2000、2010、2015、2019、2020、2021、2022、2023 · 185 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -19,6 +19,7 @@ Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.Z
 Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.ZS&plot=2023
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2010	2015	2019	2020	2021	2022	2023
+烏茲別克	UZB	19.2883695225878	11.2375420356477	8.48143912681534	7.16226073248472	9.1546652126919	9.98005837220675	7.26835785040817	6.52153766356278
 聖文森及格瑞那丁	VCT	18.2586025951199	16.084610026153	14.0955631184803	11.1131474828704	18.9345807865728	20.8409322505332	23.5600173651555	11.9184564929682
 委內瑞拉	VEN	15.0255708391779	11.0022468037399	11.9507001551504	12.0799033176262	13.0105072649093	17.4762989626738	10.9729526419382	10.0652692767643
 越南	VNM	20.0864422676282	13.6088337323681	11.6080081735652	10.0935224896431	10.1807469136367	20.2789881983597	13.9246366884756	9.63227731660526

@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 175 筆。本頁代碼 AFG 至 YEM。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWST.ZS.txt
+第 1/2 頁，本頁 174 筆。本頁代碼 AFG 至 VNM。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWST.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWST.ZS--2.txt
-環境與資源｜Level of water stress: freshwater withdrawal as a proportion of available freshwater resources · WB-ER.H2O.FWST.ZS
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022 · % (ratio) · 178 筆
+水資源壓力（淡水取水量占可用淡水資源比率，%） ｜ 環境與資源｜Level of water stress: freshwater withdrawal as a proportion of available freshwater resources · WB-ER.H2O.FWST.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022 · 178 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -223,4 +223,3 @@ Other limitations that affect the interpretation of the water stress indicator i
 聖文森及格瑞那丁	VCT	缺值	10	9.75	9.5	8.5	7.9	7.9	7.9	7.9	7.9	7.9
 委內瑞拉	VEN	2.468066667	2.744138889	3.019633333	6.012385176	7.540366667	7.540366667	7.540366667	7.540366667	7.540366667	7.540366667	7.540366667
 越南	VNM	11.40990432	13.65742381	15.9049433	18.13031538	18.13031538	18.13031538	18.13031538	18.13031538	18.13031538	18.13031538	18.13031538
-葉門	YEM	139.1428571	150.2857143	161.1428571	169.7619048	169.7619048	169.7619048	169.7619048	169.7619048	169.7619048	169.7619048	169.7619048

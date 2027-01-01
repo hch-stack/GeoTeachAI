@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 157 筆。本頁代碼 AGO 至 WSM。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
+第 1/2 頁，本頁 156 筆。本頁代碼 AGO 至 VUT。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS--2.txt
-經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) · WB-NY.ADJ.SVNG.GN.ZS
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · % · 160 筆
+調整後淨儲蓄含懸浮微粒排放損害（占 GNI 比率，%） ｜ 經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) · WB-NY.ADJ.SVNG.GN.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · 160 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -189,4 +189,3 @@ Python 2021 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NY.ADJ.SVNG.G
 烏茲別克	UZB	缺值	缺值	缺值	3.93145189819562	11.4821137587397	11.941982989711	9.60504654244797	11.4486897843012	10.3298374924047	2.72093371017478
 越南	VNM	缺值	缺值	18.9936098137592	12.1078662213225	17.317674936552	15.3847569450526	18.4803426029682	18.2520295619832	19.8871574483186	19.0361774796962
 萬那杜	VUT	19.2975847533633	7.29447590013676	-0.375172924524659	12.6156892228308	10.6552050397753	21.6662491914864	31.5817569393049	40.2637436083803	37.984459067282	缺值
-薩摩亞	WSM	缺值	缺值	缺值	缺值	缺值	24.8070631318408	31.1744107301636	30.8610547851774	27.7439491250457	缺值

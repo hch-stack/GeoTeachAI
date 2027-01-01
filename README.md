@@ -8,7 +8,7 @@ GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源
 
 [網站](https://hch-stack.github.io/GeoTeachAI/) · [全庫索引](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [GIS 圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.json) · [查證紀錄](https://hch-stack.github.io/GeoTeachAI/guide/quality.json) · [協作規範](CONTRIBUTING.md) · [授權](NOTICE.md) · [English](README_EN.md)
 
-[HTML 圖表速查](shelf/find.html) · [跨主題製圖索引](quick/index.json) · [自然地理樣線與剖面](nature46/index.json) · [統一館藏與推薦規格](docs/library.md) · [短文字入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [機器索引](shelf/index.json) · [教師館藏](https://hch-stack.github.io/GeoTeachAI/shelf/index.html)
+[HTML 圖表速查](shelf/find.html) · [跨主題速查](https://hch-stack.github.io/GeoTeachAI/quick/catalog.html) · [分層 JSON 索引](quick/index.json) · [世界銀行指標中英對照](wdi-zh.tsv) · [自然地理樣線與剖面](nature46/index.json) · [統一館藏與推薦規格](docs/library.md) · [短文字入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [機器索引](shelf/index.json) · [教師館藏](https://hch-stack.github.io/GeoTeachAI/shelf/index.html)
 
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |

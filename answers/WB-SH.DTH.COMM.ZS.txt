@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 176 筆。本頁代碼 AFG 至 UZB。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.COMM.ZS.txt
+第 1/2 頁，本頁 175 筆。本頁代碼 AFG 至 USA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.COMM.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SH.DTH.COMM.ZS--2.txt
-人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) · WB-SH.DTH.COMM.ZS
-2000、2010、2015、2019、2020、2021、2022、2023 · Percentage · 185 筆
+傳染病及孕產、產前與營養因素占死因比率（%） ｜ 人口與健康｜Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total) · WB-SH.DTH.COMM.ZS
+2000、2010、2015、2019、2020、2021、2022、2023 · 185 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -195,4 +195,3 @@ Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SH.DTH.COMM.Z
 烏克蘭	UKR	4.06540382069047	4.55149138616619	3.59941723892207	2.6393225956102	9.91748215406037	28.1142831246255	13.7828862504092	2.63753087064854
 烏拉圭	URY	7.2563531487992	8.08211977513384	7.28435737848059	7.88682413441593	7.54875068320282	21.7412749685693	14.801829631384	9.51461311953573
 美國	USA	6.33273365787847	5.73871888817749	5.74227330719686	5.12715786255255	15.7308048589513	17.217029978705	10.9570418768137	6.7099630339393
-烏茲別克	UZB	19.2883695225878	11.2375420356477	8.48143912681534	7.16226073248472	9.1546652126919	9.98005837220675	7.26835785040817	6.52153766356278

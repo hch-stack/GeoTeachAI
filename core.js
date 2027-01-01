@@ -192,13 +192,19 @@ function mapPreview(svg){
  $('map-tools').hidden=false
  legend.hidden=legend.childElementCount<2
 }
-async function openCard(c,batch){
+async function openCard(c,batch,translations){
  const requested=args.get('plot')
  const county=(args.get('county')||'').replace(/^台/,'臺')
  const local=c&&['annual','ages'].includes(c.group)
  if(args.has('county')&&(!local||!requested||!/^[一-龥]{2}[縣市]$/.test(county)))throw Error('請指定有效縣市、年份與指標。')
  if(!c||args.size!==(args.has('plot')?2:1)+(county?1:0)||args.has('plot')&&!Object.hasOwn(c.charts,requested))throw Error('不支援這個製圖連結，請重新選擇。')
  const data=await packet(c,batch)
+ if(c.group==='world'){
+  const z=translations[c.id]
+  if(z&&c.title.endsWith('｜'+z.en)){
+   c={...c,title:z.zh,english:z.en,unit:'',limit:[z.note,c.limit].filter(Boolean).join(' ')}
+  }
+ }
  const rows=county?data.filter(r=>r.name.slice(0,3)===county):data.rows||data
  if(county){
   if(!rows.length)throw Error('查無這個縣市，不以全臺圖替代。')
@@ -216,6 +222,7 @@ async function openCard(c,batch){
   a.textContent=label
   $('source').after(a)
  }
+ if(c.english)companion('quick/'+c.id+'.html','查年份與製圖')
  if(c.html)companion(c.html.replace('https://hch-stack.github.io/GeoTeachAI/',''),'讀完整靜態表')
  if(c.group==='annual'){
   $('source').textContent='出生、死亡來源 '+c.source.split('/').pop()
@@ -238,7 +245,7 @@ async function openCard(c,batch){
   for(const v of Array.isArray(row)?row:keys.map(k=>row[k]))r.insertCell().textContent=v??'缺值'
  }
  $('table').append(table)
- $('credit').textContent=[c.license,data.credit||c.credit,data.method,data.definition,data.limitations,c.group==='world'?'空白代表缺值。不同年份的資料覆蓋與設色分級會改變。':''].filter(Boolean).join(' · ')
+ $('credit').textContent=[c.english,c.license,data.credit||c.credit,data.method,data.definition,data.limitations,c.group==='world'?'空白代表缺值。不同年份的資料覆蓋與設色分級會改變。':''].filter(Boolean).join(' · ')
  get('guide/quality.json').then(q=>{
   if(!q.cards[c.id])return
   const a=document.createElement('a')
@@ -306,12 +313,20 @@ async function openCard(c,batch){
  if(requested)await draw()
 }
 try{
- const rows=await get('core/search.json')
+ const needLabels=!args.has('id')||args.get('id').startsWith('WB-')
+ const [rows,dict]=await Promise.all([get('core/search.json'),needLabels?get('quick/zh.json','json',8000).catch(()=>({})):{}])
+ if(!args.has('id'))for(const row of rows){
+  const z=dict[row[0]]
+  if(z){
+   row[5]+=' '+row[4]+' '+z.keywords
+   row[4]=z.zh
+  }
+ }
  if(!args.has('id')&&!args.has('plot'))browse(await get('core/index.json'),rows)
  else{
   const row=rows.find(r=>r[0]===args.get('id'))
   if(!row)throw Error('資料卡不存在，請回到核心資料庫重新選擇。')
   const cards=await get('core/'+row[1]+'.json')
-  await openCard(cards.find(c=>c.id===row[0]),row[1])
+  await openCard(cards.find(c=>c.id===row[0]),row[1],dict)
  }
 }catch(e){$('message').textContent='已停止取用。'+e.message}

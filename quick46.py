@@ -1,5 +1,6 @@
 """Small script-free paths to existing tables. Copy only registered chart URLs."""
 import csv
+import wdi47
 from collections import defaultdict
 from decimal import Decimal
 from html import escape as esc
@@ -161,36 +162,51 @@ def world(keys):
             number.append(section(label,[link(plots[year],'畫 '+year+' 年分布圖')] if year in plots else ['僅提供表格']))
         alias=COMMON.get(d['code'])
         title=d['title'].split('｜',1)[-1]
-        note='世界銀行 WDI · '+d['code']+' · '+d['unit']+'。'+proof(c)+'。僅計本表有值的經濟體。'
+        z=wdi47.LABELS[key]
+        if z['en']!=title:
+            raise ValueError('指標原名有異動，需重核譯名 '+key)
+        note='世界銀行 WDI · '+d['code']+'。'+z.get('note','')+proof(c)+'。僅計本表有值的經濟體。'
         if plots:
             note+='灰色區域表示缺值或無法配對。跨年請用同一組地區和級距，勿直接比顏色。'
         body=[section('先核對指標與單位',[link(d['source'],'世界銀行原站'),*refs(c)])]
-        if alias:
-            body.append('<p>'+esc(title)+'</p>')
+        body.append('<p lang="en">'+esc(title)+'</p><p>相關詞｜'+esc(z['keywords'])+'</p>')
         if not plots:
             body.append('<p>這個指標沒有預設地圖。請查原值及定義，勿用其他指標替代。</p>')
-        path=page(key,alias or title,note,body+number,'world')
+        path=page(key,z["zh"],note,body+number,'world')
         if alias:
             common.append(link(path,alias))
-        by_topic[d['topic']].append(dict(id=key,title=title,url=path,settings=SITE+'shelf/item/'+key+'.json',maps=len(plots)))
+        by_topic[d['topic']].append(dict(id=key,title=title,title_zh=z["zh"],keywords=z["keywords"],url=path,settings=SITE+'shelf/item/'+key+'.json',maps=len(plots)))
     topics=[]
     links=[]
     for idx,(topic,items) in enumerate(sorted(by_topic.items())):
         slug='w'+str(idx)
         save(OUT/(slug+'.json'),items)
         batches=[]
+        parts=[]
         for n in range(0,len(items),16):
             batch=items[n:n+16]
-            label=batch[0]['id'][3:]+' 至 '+batch[-1]['id'][3:]
+            label=batch[0]['title_zh'].split('（')[0]+' 等｜'+batch[0]['id'][3:]+' 至 '+batch[-1]['id'][3:]
             pageurl=page(slug+'-'+str(n),topic+'｜'+label,'點選指標查英文原名、原始來源、可用年份與製圖設定。',[
                 section(item['id'][3:]+' · '+(str(item['maps'])+' 年可製圖' if item['maps'] else '原值表'),
-                       [link(item['url'],item['title'])]) for item in batch],slug)
+                       [link(item['url'],item['title_zh'])]) for item in batch],slug)
+            part=slug+'-'+str(n)+'.json'
+            save(OUT/part,batch)
+            parts.append(dict(label=label,index=BASE+part,count=len(batch)))
             batches.append(link(pageurl,label))
+        save(OUT/(slug+'-parts.json'),parts)
         url=page(slug,topic,'依世界銀行指標代碼排序。',[section('選取指標範圍',batches),link(BASE+slug+'.json','全部指標 JSON')],'world')
-        topics.append(dict(topic=topic,count=len(items),url=url,index=BASE+slug+'.json'))
+        topics.append(dict(topic=topic,count=len(items),url=url,parts=BASE+slug+"-parts.json",index=BASE+slug+'.json'))
         links.append(link(url,topic+' · '+str(len(items))))
+    terms=defaultdict(list)
+    for key,z in wdi47.LABELS.items():
+        for word in z['keywords'].split():
+            terms[word].append(key)
+    save(OUT/'terms.json',dict(guide='相關詞不代表同義詞。依資料卡代碼開啟 '+BASE+'{id}.html，先查英文原名、單位與適用年份。',terms=terms))
+    words=['少子化','人口老化','人口密度','都市化','貧富差距','人均GDP','糧食安全','森林覆蓋率','降雨量']
     page('world','世界統計｜選指標與年份','先看有值的經濟體數及底圖配對數，再決定是否適合比較。空白不等於零。',[
-        section('常用指標',common),section('全部主題｜按指標代碼查',links)])
+        section('找指標',[link(SITE+'directory.html?topic=core-world','用中文、英文或代碼搜尋'),link(BASE+'zh.json','中英對照 JSON')]),
+        section('教學關鍵字',[link(SITE+'directory.html?topic=core-world&q='+word,word) for word in words]),
+        '<p>中文為本站教學譯名。相關詞供搜尋，請以指標定義及單位判讀。</p>',section('常用指標',common),section('全部主題｜按指標代碼查',links)])
     return topics
 
 def publish():
@@ -199,15 +215,21 @@ def publish():
     for fig in load('stock41/index.json'):
         stock[fig['url']]=[link(fig['svg'],'彩色圖'),link(fig['bw'],'黑白圖')]
     cards=load('shelf/cards.json')
+    if set(wdi47.LABELS)!={k for k in cards if k.startswith('WB-')}:
+        raise ValueError('請核對世界指標與中英對照表')
+    save(OUT/'zh.json',wdi47.LABELS)
     result={}
     for prefix,slug,fn in [('CL','cities',climate),('FARM','farm',farm),('WB-','world',world)]:
         keys=[key for key in cards if key.startswith(prefix)]
         data=fn(keys) if fn is world else fn(keys,stock)
         save(OUT/(slug+'.json'),data)
         result[slug]=dict(index=BASE+slug+'.json',html=BASE+slug+'.html',count=sum(d.get('count',1) for d in data))
-    save(OUT/'index.json',dict(guide='依主題讀 index，世界統計再選 topic。開 url 讀原值及圖表連結或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result))
+    import catalog47
+    catalog47.publish(cards,page)
+    result['catalog']=dict(index=BASE+'catalog.json',html=BASE+'catalog.html',count=len(cards))
+    save(OUT/'index.json',dict(guide='catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json'))
     page('index','查數值與製圖','從原表查證，再選適合的地圖或圖表。',[section('依主題查詢',[
-        link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
+        link(BASE+'catalog.html','跨主題速查'),link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
 
 if __name__=='__main__':
     publish()

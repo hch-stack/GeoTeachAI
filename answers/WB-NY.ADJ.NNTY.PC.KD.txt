@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 160 筆。本頁代碼 ABW 至 TJK。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.txt
+第 1/2 頁，本頁 159 筆。本頁代碼 ABW 至 THA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD--2.txt
-經濟與債務｜Adjusted net national income per capita (constant 2015 US$) · WB-NY.ADJ.NNTY.PC.KD
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · constant 2015 US$ · 179 筆
+每人調整後國民所得淨額（2015 年不變美元） ｜ 經濟與債務｜Adjusted net national income per capita (constant 2015 US$) · WB-NY.ADJ.NNTY.PC.KD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · 179 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -183,4 +183,3 @@ The SNA includes non-produced natural assets (such as land, mineral resources, a
 查德	TCD	缺值	缺值	缺值	401.44858866394827	578.9774238737994	577.548394358774	484.544242629675	497.1975127410816	419.1607015498517	429.0536479604726
 多哥	TGO	531.966420824255	362.08631370715796	480.12929606326463	431.1611563380702	435.13050539707217	516.9033427590914	892.0590230182862	937.9593303537085	919.5869575376225	898.4344709135119
 泰國	THA	缺值	缺值	缺值	缺值	缺值	4349.372478688849	缺值	缺值	缺值	缺值
-塔吉克	TJK	缺值	缺值	缺值	899.636110002823	932.543549088523	1029.7922571422434	1143.4115178174532	1159.1019317284358	1155.803102534254	1152.2541588665763

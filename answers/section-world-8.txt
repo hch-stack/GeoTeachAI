@@ -1,138 +1,139 @@
+第 1/2 頁，本頁 136 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-8.txt
+下一頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-8--2.txt
 世界指標 環境與資源
-環境與資源｜Fertilizer consumption (% of fertilizer production) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.CON.FERT.PT.ZS.txt
-環境與資源｜Fertilizer consumption (kilograms per hectare of arable land) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.CON.FERT.ZS.txt
-環境與資源｜Agricultural land (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.AGRI.K2.txt
-農地面積比例 環境與資源｜Agricultural land (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.AGRI.ZS.txt
-環境與資源｜Arable land (hectares) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.HA.txt
-環境與資源｜Arable land (hectares per person) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.HA.PC.txt
-環境與資源｜Arable land (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.ZS.txt
-環境與資源｜Land under cereal production (hectares) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.CREL.HA.txt
-環境與資源｜Permanent cropland (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.CROP.ZS.txt
-環境與資源｜Rural land area where elevation is below 5 meters (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.RU.K2.txt
-環境與資源｜Rural land area where elevation is below 5 meters (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.RU.ZS.txt
-環境與資源｜Urban land area where elevation is below 5 meters (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.UR.K2.txt
-環境與資源｜Urban land area where elevation is below 5 meters (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.UR.ZS.txt
-環境與資源｜Land area where elevation is below 5 meters (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.ZS.txt
-環境與資源｜Forest area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.FRST.K2.txt
-森林面積比例 環境與資源｜Forest area (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.FRST.ZS.txt
-環境與資源｜Agricultural irrigated land (% of total agricultural land) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.IRIG.AG.ZS.txt
-環境與資源｜Average precipitation in depth (mm per year) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.PRCP.MM.txt
-環境與資源｜Land area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.TOTL.K2.txt
-環境與資源｜Rural land area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.TOTL.RU.K2.txt
-環境與資源｜Urban land area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.TOTL.UR.K2.txt
-環境與資源｜Cereal production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.CREL.MT.txt
-環境與資源｜Crop production index (2014-2016 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.CROP.XD.txt
-環境與資源｜Food production index (2014-2016 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.FOOD.XD.txt
-環境與資源｜Livestock production index (2014-2016 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.LVSK.XD.txt
-環境與資源｜Surface area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.SRF.TOTL.K2.txt
-環境與資源｜Cereal yield (kg per hectare) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.YLD.CREL.KG.txt
-環境與資源｜Access to clean fuels and technologies for cooking, rural (% of rural population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.CFT.ACCS.RU.ZS.txt
-環境與資源｜Access to clean fuels and technologies for cooking, urban (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.CFT.ACCS.UR.ZS.txt
-環境與資源｜Energy intensity level of primary energy (MJ/$2021 PPP GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.EGY.PRIM.PP.KD.txt
-環境與資源｜Access to electricity, rural (% of rural population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.RU.ZS.txt
-環境與資源｜Access to electricity, urban (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.UR.ZS.txt
-用電人口比例 電力可及率 環境與資源｜Access to electricity (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.ZS.txt
-環境與資源｜Electricity production from coal sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.COAL.ZS.txt
-環境與資源｜Electricity production from oil, gas and coal sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.FOSL.ZS.txt
-環境與資源｜Electricity production from hydroelectric sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.HYRO.ZS.txt
-環境與資源｜Electric power transmission and distribution losses (% of output) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.LOSS.ZS.txt
-環境與資源｜Electricity production from natural gas sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.NGAS.ZS.txt
-環境與資源｜Electricity production from nuclear sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.NUCL.ZS.txt
-環境與資源｜Electricity production from oil sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.PETR.ZS.txt
-環境與資源｜Renewable electricity output (% of total electricity output) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.RNEW.ZS.txt
-環境與資源｜Electricity production from renewable sources, excluding hydroelectric (kWh) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.RNWX.KH.txt
-環境與資源｜Electricity production from renewable sources, excluding hydroelectric (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.RNWX.ZS.txt
-再生能源消費比例 環境與資源｜Renewable energy consumption (% of total final energy consumption) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.FEC.RNEW.ZS.txt
-環境與資源｜GDP per unit of energy use (PPP $ per kg of oil equivalent) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.GDP.PUSE.KO.PP.txt
-環境與資源｜GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.GDP.PUSE.KO.PP.KD.txt
-環境與資源｜Energy imports, net (% of energy use) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.IMP.CONS.ZS.txt
-環境與資源｜Alternative and nuclear energy (% of total energy use) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.COMM.CL.ZS.txt
-環境與資源｜Fossil fuel energy consumption (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.COMM.FO.ZS.txt
-環境與資源｜Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.COMM.GD.PP.KD.txt
-環境與資源｜Combustible renewables and waste (% of total energy) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.CRNW.ZS.txt
-環境與資源｜Electric power consumption (kWh per capita) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.ELEC.KH.PC.txt
-環境與資源｜Energy use (kg of oil equivalent per capita) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.PCAP.KG.OE.txt
-環境與資源｜PM2.5 air pollution, mean annual exposure (micrograms per cubic meter) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.M3.txt
-環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.T1.ZS.txt
-環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.T2.ZS.txt
-環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.T3.ZS.txt
-環境與資源｜PM2.5 air pollution, population exposed to levels exceeding WHO guideline value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.ZS.txt
-環境與資源｜Bird species, threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.BIR.THRD.NO.txt
-環境與資源｜Fish species, threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.FSH.THRD.NO.txt
-環境與資源｜Total greenhouse gas emissions including LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.ALL.LU.MT.CE.AR5.txt
-環境與資源｜Total greenhouse gas emissions excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.ALL.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Agriculture (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.AG.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Building (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.BU.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.FE.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.IC.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Industrial Processes (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.IP.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.PI.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Transport (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.TR.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions from Waste (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.WA.MT.CE.AR5.txt
-環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.ZG.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.AG.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.BU.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.FE.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.IC.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.IP.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.DF.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.FL.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Other Land (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.OL.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Organic Soil (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.OS.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.PC.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.PI.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.TR.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions from Waste (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.WA.MT.CE.AR5.txt
-環境與資源｜Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.ZG.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.AG.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.BU.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Fugitive Emissions (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.FE.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Industrial Combustion (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.IC.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Industrial Processes (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.IP.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.PI.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.TR.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions from Waste (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.WA.MT.CE.AR5.txt
-環境與資源｜Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.ZG.AR5.txt
-環境與資源｜Total greenhouse gas emissions excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.TOT.ZG.AR5.txt
-環境與資源｜Plant species (higher), threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.HPT.THRD.NO.txt
-環境與資源｜Mammal species, threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.MAM.THRD.NO.txt
-環境與資源｜Population density (people per sq. km of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.DNST.txt
-環境與資源｜Rural population living in areas where elevation is below 5 meters (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.EL5M.RU.ZS.txt
-環境與資源｜Urban population living in areas where elevation is below 5 meters (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.EL5M.UR.ZS.txt
-環境與資源｜Population living in areas where elevation is below 5 meters (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.EL5M.ZS.txt
-環境與資源｜Population living in slums (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.SLUM.UR.ZS.txt
-環境與資源｜Population in largest city 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.LCTY.txt
-環境與資源｜Population in the largest city (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.LCTY.UR.ZS.txt
-環境與資源｜Population in urban agglomerations of more than 1 million 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.MCTY.txt
-環境與資源｜Population in urban agglomerations of more than 1 million (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.MCTY.TL.ZS.txt
-環境與資源｜Aquaculture production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.FSH.AQUA.MT.txt
-環境與資源｜Capture fisheries production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.FSH.CAPT.MT.txt
-環境與資源｜Total fisheries production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.FSH.PROD.MT.txt
-環境與資源｜Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.GDP.FWTL.M3.KD.txt
-環境與資源｜Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWAG.ZS.txt
-環境與資源｜Annual freshwater withdrawals, domestic (% of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWDM.ZS.txt
-環境與資源｜Annual freshwater withdrawals, industry (% of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWIN.ZS.txt
-環境與資源｜Level of water stress: freshwater withdrawal as a proportion of available freshwater resources 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWST.ZS.txt
-環境與資源｜Annual freshwater withdrawals, total (billion cubic meters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWTL.K3.txt
-環境與資源｜Annual freshwater withdrawals, total (% of internal resources) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWTL.ZS.txt
-環境與資源｜Renewable internal freshwater resources, total (billion cubic meters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.INTR.K3.txt
-環境與資源｜Renewable internal freshwater resources per capita (cubic meters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.INTR.PC.txt
-環境與資源｜Terrestrial protected areas (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.LND.PTLD.ZS.txt
-環境與資源｜Marine protected areas (% of territorial waters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.MRN.PTMR.ZS.txt
-環境與資源｜Terrestrial and marine protected areas (% of total territorial area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.PTD.TOTL.ZS.txt
-環境與資源｜Coal rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.COAL.RT.ZS.txt
-環境與資源｜Forest rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.FRST.RT.ZS.txt
-環境與資源｜Mineral rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MINR.RT.ZS.txt
-環境與資源｜Natural gas rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.NGAS.RT.ZS.txt
-環境與資源｜Oil rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PETR.RT.ZS.txt
-環境與資源｜Total natural resources rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.TOTL.RT.ZS.txt
-環境與資源｜Rural population 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.RUR.TOTL.txt
-環境與資源｜Rural population growth (annual %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.RUR.TOTL.ZG.txt
-環境與資源｜Rural population (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.RUR.TOTL.ZS.txt
-環境與資源｜Urban population growth (annual %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.URB.GROW.txt
-環境與資源｜Urban population 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.URB.TOTL.txt
-都市化 都市人口比例 城市人口比例 環境與資源｜Urban population (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.URB.TOTL.IN.ZS.txt
+肥料使用量占肥料產量比率（%） ｜ 環境與資源｜Fertilizer consumption (% of fertilizer production) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.CON.FERT.PT.ZS.txt
+每公頃可耕地肥料使用量（公斤） ｜ 環境與資源｜Fertilizer consumption (kilograms per hectare of arable land) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.CON.FERT.ZS.txt
+農業用地面積（平方公里） ｜ 環境與資源｜Agricultural land (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.AGRI.K2.txt
+農業用地占陸地面積比率（%） ｜ 環境與資源｜Agricultural land (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.AGRI.ZS.txt
+可耕地面積（公頃） ｜ 環境與資源｜Arable land (hectares) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.HA.txt
+每人可耕地面積（公頃） ｜ 環境與資源｜Arable land (hectares per person) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.HA.PC.txt
+可耕地占陸地面積比率（%） ｜ 環境與資源｜Arable land (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.ARBL.ZS.txt
+穀物生產用地面積（公頃） ｜ 環境與資源｜Land under cereal production (hectares) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.CREL.HA.txt
+永久作物用地占陸地面積比率（%） ｜ 環境與資源｜Permanent cropland (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.CROP.ZS.txt
+海拔低於 5 公尺的鄉村土地面積（平方公里） ｜ 環境與資源｜Rural land area where elevation is below 5 meters (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.RU.K2.txt
+海拔低於 5 公尺的鄉村土地占全部陸地面積比率（%） ｜ 環境與資源｜Rural land area where elevation is below 5 meters (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.RU.ZS.txt
+海拔低於 5 公尺的都市土地面積（平方公里） ｜ 環境與資源｜Urban land area where elevation is below 5 meters (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.UR.K2.txt
+海拔低於 5 公尺的都市土地占全部陸地面積比率（%） ｜ 環境與資源｜Urban land area where elevation is below 5 meters (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.UR.ZS.txt
+海拔低於 5 公尺的土地占陸地面積比率（%） ｜ 環境與資源｜Land area where elevation is below 5 meters (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.EL5M.ZS.txt
+森林面積（平方公里） ｜ 環境與資源｜Forest area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.FRST.K2.txt
+森林覆蓋率（占陸地面積，%） ｜ 環境與資源｜Forest area (% of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.FRST.ZS.txt
+灌溉農地占農業用地比率（%） ｜ 環境與資源｜Agricultural irrigated land (% of total agricultural land) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.IRIG.AG.ZS.txt
+長期平均年降水量（毫米／年） ｜ 環境與資源｜Average precipitation in depth (mm per year) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.PRCP.MM.txt
+陸地面積（平方公里） ｜ 環境與資源｜Land area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.TOTL.K2.txt
+鄉村土地面積（平方公里） ｜ 環境與資源｜Rural land area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.TOTL.RU.K2.txt
+都市土地面積（平方公里） ｜ 環境與資源｜Urban land area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.LND.TOTL.UR.K2.txt
+穀物產量（公噸） ｜ 環境與資源｜Cereal production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.CREL.MT.txt
+作物生產指數（2014–2016 年＝100） ｜ 環境與資源｜Crop production index (2014-2016 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.CROP.XD.txt
+糧食生產指數（2014–2016 年＝100） ｜ 環境與資源｜Food production index (2014-2016 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.FOOD.XD.txt
+畜牧生產指數（2014–2016 年＝100） ｜ 環境與資源｜Livestock production index (2014-2016 = 100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.PRD.LVSK.XD.txt
+總面積（含內陸水域，平方公里） ｜ 環境與資源｜Surface area (sq. km) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.SRF.TOTL.K2.txt
+穀物單位面積產量（公斤／公頃） ｜ 環境與資源｜Cereal yield (kg per hectare) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-AG.YLD.CREL.KG.txt
+鄉村人口可使用潔淨烹飪燃料與技術的比率（%） ｜ 環境與資源｜Access to clean fuels and technologies for cooking, rural (% of rural population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.CFT.ACCS.RU.ZS.txt
+都市人口可使用潔淨烹飪燃料與技術的比率（%） ｜ 環境與資源｜Access to clean fuels and technologies for cooking, urban (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.CFT.ACCS.UR.ZS.txt
+初級能源密集度（每 2021 年購買力平價國際元 GDP 的百萬焦耳數） ｜ 環境與資源｜Energy intensity level of primary energy (MJ/$2021 PPP GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.EGY.PRIM.PP.KD.txt
+鄉村人口可使用電力的比率（%） ｜ 環境與資源｜Access to electricity, rural (% of rural population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.RU.ZS.txt
+都市人口可使用電力的比率（%） ｜ 環境與資源｜Access to electricity, urban (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.UR.ZS.txt
+全體人口可使用電力的比率（%） ｜ 環境與資源｜Access to electricity (% of population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.ACCS.ZS.txt
+燃煤發電量占總發電量比率（%） ｜ 環境與資源｜Electricity production from coal sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.COAL.ZS.txt
+石油、天然氣與煤炭發電量占總發電量比率（%） ｜ 環境與資源｜Electricity production from oil, gas and coal sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.FOSL.ZS.txt
+水力發電量占總發電量比率（%） ｜ 環境與資源｜Electricity production from hydroelectric sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.HYRO.ZS.txt
+輸配電損失占電力產出比率（%） ｜ 環境與資源｜Electric power transmission and distribution losses (% of output) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.LOSS.ZS.txt
+天然氣發電量占總發電量比率（%） ｜ 環境與資源｜Electricity production from natural gas sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.NGAS.ZS.txt
+核能發電量占總發電量比率（%） ｜ 環境與資源｜Electricity production from nuclear sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.NUCL.ZS.txt
+石油發電量占總發電量比率（%） ｜ 環境與資源｜Electricity production from oil sources (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.PETR.ZS.txt
+再生能源發電量占總發電量比率（%） ｜ 環境與資源｜Renewable electricity output (% of total electricity output) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.RNEW.ZS.txt
+非水力再生能源發電量（度） ｜ 環境與資源｜Electricity production from renewable sources, excluding hydroelectric (kWh) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.RNWX.KH.txt
+非水力再生能源發電量（占總發電量比率，%） ｜ 環境與資源｜Electricity production from renewable sources, excluding hydroelectric (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.ELC.RNWX.ZS.txt
+再生能源占最終能源消費比率（%） ｜ 環境與資源｜Renewable energy consumption (% of total final energy consumption) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.FEC.RNEW.ZS.txt
+每公斤油當量能源產出的 GDP（購買力平價國際元） ｜ 環境與資源｜GDP per unit of energy use (PPP $ per kg of oil equivalent) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.GDP.PUSE.KO.PP.txt
+每公斤油當量能源產出的 GDP（2021 年不變購買力平價國際元） ｜ 環境與資源｜GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.GDP.PUSE.KO.PP.KD.txt
+能源淨進口占能源使用量比率（%） ｜ 環境與資源｜Energy imports, net (% of energy use) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.IMP.CONS.ZS.txt
+替代能源與核能占能源使用量比率（%） ｜ 環境與資源｜Alternative and nuclear energy (% of total energy use) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.COMM.CL.ZS.txt
+化石燃料占能源消費比率（%） ｜ 環境與資源｜Fossil fuel energy consumption (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.COMM.FO.ZS.txt
+每千元 GDP 能源用量（2021 年不變購買力平價國際元，公斤油當量） ｜ 環境與資源｜Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.COMM.GD.PP.KD.txt
+可燃再生能源與廢棄物占能源總量比率（%） ｜ 環境與資源｜Combustible renewables and waste (% of total energy) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.CRNW.ZS.txt
+每人用電量（度） ｜ 環境與資源｜Electric power consumption (kWh per capita) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.ELEC.KH.PC.txt
+每人能源用量（公斤油當量） ｜ 環境與資源｜Energy use (kg of oil equivalent per capita) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EG.USE.PCAP.KG.OE.txt
+細懸浮微粒 PM2.5 年平均暴露濃度（微克／立方公尺） ｜ 環境與資源｜PM2.5 air pollution, mean annual exposure (micrograms per cubic meter) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.M3.txt
+PM2.5 暴露濃度超過世界衛生組織第一階段暫行目標的人口比例（%） ｜ 環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.T1.ZS.txt
+PM2.5 暴露濃度超過世界衛生組織第二階段暫行目標的人口比例（%） ｜ 環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.T2.ZS.txt
+PM2.5 暴露濃度超過世界衛生組織第三階段暫行目標的人口比例（%） ｜ 環境與資源｜PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.T3.ZS.txt
+PM2.5 暴露濃度超過世界衛生組織指引值的人口比例（%） ｜ 環境與資源｜PM2.5 air pollution, population exposed to levels exceeding WHO guideline value (% of total) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.ATM.PM25.MC.ZS.txt
+受威脅鳥類物種數 ｜ 環境與資源｜Bird species, threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.BIR.THRD.NO.txt
+受威脅魚類物種數 ｜ 環境與資源｜Fish species, threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.FSH.THRD.NO.txt
+溫室氣體排放量（含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量） ｜ 環境與資源｜Total greenhouse gas emissions including LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.ALL.LU.MT.CE.AR5.txt
+溫室氣體排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量） ｜ 環境與資源｜Total greenhouse gas emissions excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.ALL.MT.CE.AR5.txt
+農業的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Agriculture (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.AG.MT.CE.AR5.txt
+建築用能的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Building (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.BU.MT.CE.AR5.txt
+能源逸散的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.FE.MT.CE.AR5.txt
+工業燃燒的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.IC.MT.CE.AR5.txt
+工業製程的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Industrial Processes (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.IP.MT.CE.AR5.txt
+甲烷排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.MT.CE.AR5.txt
+電力業的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.PI.MT.CE.AR5.txt
+運輸用能的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Transport (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.TR.MT.CE.AR5.txt
+廢棄物的甲烷排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Methane (CH4) emissions from Waste (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.WA.MT.CE.AR5.txt
+甲烷排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%） ｜ 環境與資源｜Methane (CH4) emissions (total) excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CH4.ZG.AR5.txt
+農業的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.AG.MT.CE.AR5.txt
+建築用能的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.BU.MT.CE.AR5.txt
+能源逸散的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.FE.MT.CE.AR5.txt
+工業燃燒的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.IC.MT.CE.AR5.txt
+工業製程的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.IP.MT.CE.AR5.txt
+土地利用、土地利用變遷與林業的二氧化碳淨通量｜森林砍伐（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.DF.MT.CE.AR5.txt
+土地利用、土地利用變遷與林業的二氧化碳淨通量｜林地（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.FL.MT.CE.AR5.txt
+土地利用、土地利用變遷與林業的二氧化碳淨通量｜合計（不含非熱帶火災）（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.MT.CE.AR5.txt
+土地利用、土地利用變遷與林業的二氧化碳淨通量｜其他土地（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Other Land (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.OL.MT.CE.AR5.txt
+土地利用、土地利用變遷與林業的二氧化碳淨通量｜有機土壤（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) net fluxes from LULUCF - Organic Soil (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.LU.OS.MT.CE.AR5.txt
+二氧化碳排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.MT.CE.AR5.txt
+每人二氧化碳排放量（不含土地利用、土地利用變遷與林業）（公噸二氧化碳當量／人） ｜ 環境與資源｜Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.PC.CE.AR5.txt
+電力業的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.PI.MT.CE.AR5.txt
+運輸用能的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.TR.MT.CE.AR5.txt
+廢棄物的二氧化碳排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Carbon dioxide (CO2) emissions from Waste (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.WA.MT.CE.AR5.txt
+二氧化碳排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%） ｜ 環境與資源｜Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.CO2.ZG.AR5.txt
+農業的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.AG.MT.CE.AR5.txt
+建築用能的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.BU.MT.CE.AR5.txt
+能源逸散的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Fugitive Emissions (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.FE.MT.CE.AR5.txt
+工業燃燒的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Industrial Combustion (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.IC.MT.CE.AR5.txt
+工業製程的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Industrial Processes (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.IP.MT.CE.AR5.txt
+氧化亞氮排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.MT.CE.AR5.txt
+電力業的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.PI.MT.CE.AR5.txt
+運輸用能的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.TR.MT.CE.AR5.txt
+廢棄物的氧化亞氮排放量（百萬公噸二氧化碳當量） ｜ 環境與資源｜Nitrous oxide (N2O) emissions from Waste (Mt CO2e) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.WA.MT.CE.AR5.txt
+氧化亞氮排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%） ｜ 環境與資源｜Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.N2O.ZG.AR5.txt
+溫室氣體排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%） ｜ 環境與資源｜Total greenhouse gas emissions excluding LULUCF (% change from 1990) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.GHG.TOT.ZG.AR5.txt
+受威脅高等植物物種數 ｜ 環境與資源｜Plant species (higher), threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.HPT.THRD.NO.txt
+受威脅哺乳類物種數 ｜ 環境與資源｜Mammal species, threatened 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.MAM.THRD.NO.txt
+人口密度（每平方公里陸地人口） ｜ 環境與資源｜Population density (people per sq. km of land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.DNST.txt
+海拔低於 5 公尺的鄉村人口占總人口比率（%） ｜ 環境與資源｜Rural population living in areas where elevation is below 5 meters (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.EL5M.RU.ZS.txt
+海拔低於 5 公尺的都市人口占總人口比率（%） ｜ 環境與資源｜Urban population living in areas where elevation is below 5 meters (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.EL5M.UR.ZS.txt
+海拔低於 5 公尺的人口占總人口比率（%） ｜ 環境與資源｜Population living in areas where elevation is below 5 meters (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.EL5M.ZS.txt
+貧民窟人口占都市人口比率（%） ｜ 環境與資源｜Population living in slums (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.POP.SLUM.UR.ZS.txt
+最大城市人口數 ｜ 環境與資源｜Population in largest city 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.LCTY.txt
+最大城市人口占都市人口比率（%） ｜ 環境與資源｜Population in the largest city (% of urban population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.LCTY.UR.ZS.txt
+逾百萬人都市聚集區人口數 ｜ 環境與資源｜Population in urban agglomerations of more than 1 million 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.MCTY.txt
+逾百萬人都市聚集區人口占總人口比率（%） ｜ 環境與資源｜Population in urban agglomerations of more than 1 million (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-EN.URB.MCTY.TL.ZS.txt
+水產養殖產量（公噸） ｜ 環境與資源｜Aquaculture production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.FSH.AQUA.MT.txt
+捕撈漁業產量（公噸） ｜ 環境與資源｜Capture fisheries production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.FSH.CAPT.MT.txt
+漁業總產量（公噸） ｜ 環境與資源｜Total fisheries production (metric tons) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.FSH.PROD.MT.txt
+水資源生產力（每立方公尺淡水取水量產生的 GDP，2015 年不變美元） ｜ 環境與資源｜Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.GDP.FWTL.M3.KD.txt
+農業年取水量占淡水總取水量比率（%） ｜ 環境與資源｜Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWAG.ZS.txt
+民生年取水量占淡水總取水量比率（%） ｜ 環境與資源｜Annual freshwater withdrawals, domestic (% of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWDM.ZS.txt
+工業年取水量占淡水總取水量比率（%） ｜ 環境與資源｜Annual freshwater withdrawals, industry (% of total freshwater withdrawal) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWIN.ZS.txt
+水資源壓力（淡水取水量占可用淡水資源比率，%） ｜ 環境與資源｜Level of water stress: freshwater withdrawal as a proportion of available freshwater resources 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWST.ZS.txt
+淡水年取水量（十億立方公尺） ｜ 環境與資源｜Annual freshwater withdrawals, total (billion cubic meters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWTL.K3.txt
+淡水年取水量占境內淡水資源比率（%） ｜ 環境與資源｜Annual freshwater withdrawals, total (% of internal resources) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.FWTL.ZS.txt
+境內可再生淡水資源總量（十億立方公尺） ｜ 環境與資源｜Renewable internal freshwater resources, total (billion cubic meters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.INTR.K3.txt
+每人境內可再生淡水資源量（立方公尺） ｜ 環境與資源｜Renewable internal freshwater resources per capita (cubic meters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.H2O.INTR.PC.txt
+陸域保護區占陸地面積比率（%） ｜ 環境與資源｜Terrestrial protected areas (% of total land area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.LND.PTLD.ZS.txt
+海洋保護區占領海面積比率（%） ｜ 環境與資源｜Marine protected areas (% of territorial waters) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.MRN.PTMR.ZS.txt
+陸海保護區占領域總面積比率（%） ｜ 環境與資源｜Terrestrial and marine protected areas (% of total territorial area) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-ER.PTD.TOTL.ZS.txt
+煤炭資源租（占 GDP 比率，%） ｜ 環境與資源｜Coal rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.COAL.RT.ZS.txt
+森林資源租（占 GDP 比率，%） ｜ 環境與資源｜Forest rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.FRST.RT.ZS.txt
+礦產資源租（占 GDP 比率，%） ｜ 環境與資源｜Mineral rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MINR.RT.ZS.txt
+天然氣資源租（占 GDP 比率，%） ｜ 環境與資源｜Natural gas rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.NGAS.RT.ZS.txt
+石油資源租（占 GDP 比率，%） ｜ 環境與資源｜Oil rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PETR.RT.ZS.txt
+天然資源租合計（占 GDP 比率，%） ｜ 環境與資源｜Total natural resources rents (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.TOTL.RT.ZS.txt
+鄉村人口數 ｜ 環境與資源｜Rural population 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.RUR.TOTL.txt
+鄉村人口年成長率（%） ｜ 環境與資源｜Rural population growth (annual %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.RUR.TOTL.ZG.txt
+鄉村人口占總人口比率（%） ｜ 環境與資源｜Rural population (% of total population) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.RUR.TOTL.ZS.txt
+都市人口年成長率（%） ｜ 環境與資源｜Urban population growth (annual %) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.URB.GROW.txt
+都市人口數 ｜ 環境與資源｜Urban population 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.URB.TOTL.txt

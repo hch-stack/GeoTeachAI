@@ -1,13 +1,13 @@
 世界指標 制度
-制度｜Control of Corruption - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_EST.txt
-制度｜Control of Corruption - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_SC.txt
-制度｜Government Effectiveness - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_EST.txt
-制度｜Government Effectiveness - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_SC.txt
-制度｜Political Stability - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_PV_EST.txt
-制度｜Political Stability - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_PV_SC.txt
-制度｜Rule of Law - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_EST.txt
-制度｜Rule of Law - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_SC.txt
-制度｜Regulatory Quality - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RQ_EST.txt
-制度｜Regulatory Quality - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RQ_SC.txt
-制度｜Voice and Accountability - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_VA_EST.txt
-制度｜Voice and Accountability - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_VA_SC.txt
+貪腐控制治理估計值（約 −2.5 至 2.5） ｜ 制度｜Control of Corruption - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_EST.txt
+貪腐控制治理分數（0 至 100） ｜ 制度｜Control of Corruption - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_SC.txt
+政府效能治理估計值（約 −2.5 至 2.5） ｜ 制度｜Government Effectiveness - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_EST.txt
+政府效能治理分數（0 至 100） ｜ 制度｜Government Effectiveness - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_SC.txt
+政治穩定治理估計值（約 −2.5 至 2.5） ｜ 制度｜Political Stability - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_PV_EST.txt
+政治穩定治理分數（0 至 100） ｜ 制度｜Political Stability - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_PV_SC.txt
+法治治理估計值（約 −2.5 至 2.5） ｜ 制度｜Rule of Law - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_EST.txt
+法治治理分數（0 至 100） ｜ 制度｜Rule of Law - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RL_SC.txt
+監管品質治理估計值（約 −2.5 至 2.5） ｜ 制度｜Regulatory Quality - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RQ_EST.txt
+監管品質治理分數（0 至 100） ｜ 制度｜Regulatory Quality - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_RQ_SC.txt
+發言權與問責治理估計值（約 −2.5 至 2.5） ｜ 制度｜Voice and Accountability - Governance estimate (approx. -2.5 to +2.5) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_VA_EST.txt
+發言權與問責治理分數（0 至 100） ｜ 制度｜Voice and Accountability - Governance score (0-100) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_VA_SC.txt

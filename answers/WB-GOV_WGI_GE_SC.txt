@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 170 筆。本頁代碼 ABW 至 STP。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_SC.txt
+第 1/2 頁，本頁 169 筆。本頁代碼 ABW 至 SSD。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_SC.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_GE_SC--2.txt
-制度｜Government Effectiveness - Governance score (0-100) · WB-GOV_WGI_GE_SC
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Score · 205 筆
+政府效能治理分數（0 至 100） ｜ 制度｜Government Effectiveness - Governance score (0-100) · WB-GOV_WGI_GE_SC
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 205 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -188,4 +188,3 @@ Regarding the usage of the published WGI data, the six composite WGI measures ar
 索馬利亞	SOM	9.3954729	10.1382538	7.805352	8.4629266	8.9509813	9.4029193	10.8033608	10.4635594	10.9134015	12.4733293	11.9917652	13.3160865
 塞爾維亞	SRB	31.4810609	43.5785336	49.4137938	53.2367338	56.7200607	55.4244731	53.1692001	54.0742776	56.2572764	55.3163565	54.0387771	53.0155493
 南蘇丹	SSD	缺值	缺值	缺值	11.0055526	8.7210854	8.3189309	6.842713	5.0281817	5.569917	5.8240251	6.8406497	6.2695237
-聖多美普林西比	STP	35.0063871	33.6045189	34.8636419	38.5129641	44.0582617	42.3782841	41.7306715	39.408577	38.5647862	38.0679526	37.3059273	36.6630899

@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 189 筆。本頁代碼 ABW 至 TUR。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRR.FE.txt
+第 1/2 頁，本頁 190 筆。本頁代碼 ABW 至 TUV。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRR.FE.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRR.FE--2.txt
-教育｜School enrollment, secondary, female (% gross) · WB-SE.SEC.ENRR.FE
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female population in the 5-year age group immediately following primary education · 207 筆
+中等教育粗在學率｜女性（%） ｜ 教育｜School enrollment, secondary, female (% gross) · WB-SE.SEC.ENRR.FE
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 207 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -215,3 +215,4 @@ Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR.F
 千里達及托巴哥	TTO	84.98449	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	95.18767	缺值	100.5218582
 突尼西亞	TUN	38.23665	52.23738	74.79232	87.71739	90.75521	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 土耳其	TUR	36.69069	47.0438	62.96971	缺值	81.30655	106.70797	111.40913	110.27634	111.51171	113.14852	114.4554	119.1723	108.21712	缺值
+吐瓦魯	TUV	81.74157	缺值	缺值	缺值	缺值	96.63866	86.41221	85.40707	79.68992248	96.50238474	100	104.8739496	104.3993232	111.5577889

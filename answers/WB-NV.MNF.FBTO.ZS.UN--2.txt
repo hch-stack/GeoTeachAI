@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 18 筆。本頁代碼 TGO 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.FBTO.ZS.UN.txt
-經濟與債務｜Food, beverages and tobacco (% of value added in manufacturing) · WB-NV.MNF.FBTO.ZS.UN
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · % · 151 筆
+第 2/2 頁，本頁 19 筆。本頁代碼 SYR 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.FBTO.ZS.UN.txt
+食品、飲料與菸草附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Food, beverages and tobacco (% of value added in manufacturing) · WB-NV.MNF.FBTO.ZS.UN
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 151 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -23,6 +23,7 @@ Python 2022 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.Z
 Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-NV.MNF.FBTO.ZS.UN&plot=2023
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023
+敘利亞	SYR	34.95398773006135	18.277831901514478	-62.5735240723259	27.696512844604836	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 多哥	TGO	缺值	缺值	缺值	缺值	缺值	缺值	缺值	44.98776183585985	42.06662740809288	48.00261841053033	缺值	缺值
 泰國	THA	23.726955521984998	16.100686393642256	17.6993340689786	15.695527678789773	19.024593720627536	19.989620385488184	缺值	缺值	缺值	17.473870641416553	缺值	缺值
 千里達及托巴哥	TTO	30.484242482287044	24.354898480622573	20.601447320580334	10.437501167783951	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值

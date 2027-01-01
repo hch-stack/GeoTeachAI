@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 9 筆。本頁代碼 UZB 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.CUAT.FE.ZS.txt
-教育｜Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative) · WB-SE.PRM.CUAT.FE.ZS
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female population ages 25+ · 186 筆
+第 2/2 頁，本頁 10 筆。本頁代碼 USA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.CUAT.FE.ZS.txt
+25 歲以上人口至少完成初等教育的累計比率｜女性（%） ｜ 教育｜Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative) · WB-SE.PRM.CUAT.FE.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 186 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -23,6 +23,7 @@ Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.F
 Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.FE.ZS&plot=2025
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+美國	USA	99.5083160400391	98.4959030151367	98.7053909301758	98.7678298950195	98.9852600097656	99.6304473876953	99.0882110595703	97.3503875732422	99.0954437255859	99.0356292724609	99.0853424072266	缺值
 烏茲別克	UZB	缺值	缺值	缺值	缺值	99.9814529418945	100	缺值	99.9956817626953	100	缺值	缺值	99.3873291015625
 委內瑞拉	VEN	74.8000030517578	78.5	84.3000030517578	88.7082824707031	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 越南	VNM	缺值	缺值	74.3507232666016	缺值	缺值	86.2658004760742	缺值	82.379280090332	84.4796600341797	84.9134521484375	85.7877960205078	缺值

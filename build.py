@@ -319,8 +319,10 @@ plot_ids = {card['id'] for batch in core_catalog['batches']
             for card in json.loads(P(batch['url'].removeprefix(site)).read_text()) if card['charts']}
 search_rows = [[key,group,theme,title,extra,key in plot_ids,text_atlas.ALIASES.get(key,'')]
                for key,_,group,theme,title,extra in json.loads(P('core/search.json').read_text())]
+import wdi47
+wdi47.localize(search_rows)
 dump('find-core.json',dict(groups=core_catalog['groups'],rows=search_rows,towns=[[t['name'],t['code']] for t in json.loads(P('comparedata/index.json').read_text())['towns']],maps=[k for k,v in routes.items() if set(v)&{'map','symbol','points','coordinates'}]))
-page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p class="find-links"><a href="external.html">外部來源</a><a href="agriculture.html">臺灣農業</a><a href="core.html">核心資料庫</a><a href="tables/index.html">數值表</a><noscript>下方列出原目錄 {len(D):,} 張資料卡，請使用瀏覽器的尋找功能。</noscript></p>'+filters+listing(D))
+page('directory.html','地理資料總目錄',f'<h1>找地理資料</h1><p class="find-links"><a href="quick/catalog.html">跨主題速查</a><a href="external.html">外部來源</a><a href="agriculture.html">臺灣農業</a><a href="core.html">核心資料庫</a><a href="tables/index.html">數值表</a><noscript>下方列出原目錄 {len(D):,} 張資料卡，請使用瀏覽器的尋找功能。</noscript></p>'+filters+listing(D))
 page('charts.html','可製圖資料','<h1>選一份資料畫圖</h1><p><a class="btn" href="studio.html">地理製圖工坊</a>　選擇底圖、資料和圖層，下載地圖。</p><p><a href="core.html">核心資料庫製圖 · 世界指標、地形剖面、測站氣溫與臺灣鄉鎮</a></p><p><a href="compare.html">跨年比較</a>　<a href="atlas.html">界線與圖磚</a>　393 份固定資料及 1 份官方連線資料。先選資料卡，再選年份與圖表。或直接選擇<a href="stats.html">統計地圖</a>。也能<a href="?custom=1" onclick="return true">自備資料</a>。</p>'.replace('?custom','./?custom')+'<div class="actions">'+link(routes['C02']['map'],'世界高齡地圖')+' · '+link(routes['C08']['map'],'臺灣縣市圖')+' · '+link(routes['C49']['map'],'臺中市各區圖')+'</div><br>'+filters+listing(routes))
 from syllabus import generate
 reverse=generate(D,site,page,link,dump)

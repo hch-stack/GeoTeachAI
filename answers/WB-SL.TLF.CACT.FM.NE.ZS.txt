@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 125 筆。本頁代碼 ABW 至 MRT。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SL.TLF.CACT.FM.NE.ZS.txt
+第 1/2 頁，本頁 124 筆。本頁代碼 ABW 至 MOZ。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SL.TLF.CACT.FM.NE.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SL.TLF.CACT.FM.NE.ZS--2.txt
-勞動與社會保障｜Ratio of female to male labor force participation rate (%) (national estimate) · WB-SL.TLF.CACT.FM.NE.ZS
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 197 筆
+女性勞動力參與率相對男性比率（各國估計，%） ｜ 勞動與社會保障｜Ratio of female to male labor force participation rate (%) (national estimate) · WB-SL.TLF.CACT.FM.NE.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 197 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -163,4 +163,3 @@ Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SL.TLF.CACT.F
 蒙古	MNG	缺值	缺值	82.5102136736686	94.63391687107288	83.74386517270118	81.69063062245807	77.0844110735031	79.931203661829	79.21276956079937	77.50144843568944	78.57530335474662	76.58477800040654	76.75764036958068	75.96406160867085
 北馬利安納群島	MNP	86.16296092963674	84.14157482104305	缺值	缺值	85.74741072808779	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 莫三比克	MOZ	缺值	缺值	缺值	缺值	缺值	97.56536070117613	缺值	缺值	缺值	缺值	95.73125371950009	缺值	缺值	缺值
-茅利塔尼亞	MRT	缺值	缺值	44.18604651162791	缺值	缺值	缺值	缺值	46.4922414062256	缺值	缺值	缺值	缺值	缺值	缺值

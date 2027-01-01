@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 177 筆。本頁代碼 ABW 至 SWZ。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_EST.txt
+第 1/2 頁，本頁 176 筆。本頁代碼 ABW 至 SWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_EST.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-GOV_WGI_CC_EST--2.txt
-制度｜Control of Corruption - Governance estimate (approx. -2.5 to +2.5) · WB-GOV_WGI_CC_EST
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Number · 207 筆
+貪腐控制治理估計值（約 −2.5 至 2.5） ｜ 制度｜Control of Corruption - Governance estimate (approx. -2.5 to +2.5) · WB-GOV_WGI_CC_EST
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 207 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -195,4 +195,3 @@ Regarding the usage of the published WGI data, the six composite WGI measures ar
 斯洛伐克	SVK	0.3701151	0.4541793	0.2327568	0.1748453	0.2620916	0.2486161	0.337027	0.3602428	0.3788672	0.3530811	0.0968239	0.0561274
 斯洛維尼亞	SVN	0.83757	0.8463384	0.7387164	0.6434139	0.8209671	0.8516506	0.7089589	0.7147282	0.7633346	0.7478285	0.6676462	0.6269149
 瑞典	SWE	2.3819716	2.0340631	2.1326664	2.0914863	2.1212909	2.1341677	2.143466	2.0962255	2.03287	1.988578	1.9508588	1.9551424
-史瓦帝尼	SWZ	-0.032844	-0.2994616	-0.0913743	-0.2898042	-0.306944	-0.3280896	-0.3327149	-0.6084403	-0.6363412	-0.6567973	-0.8071528	-0.7998347

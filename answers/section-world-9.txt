@@ -1,201 +1,133 @@
-第 1/2 頁，本頁 198 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-9.txt
+第 1/2 頁，本頁 130 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-9.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-9--2.txt
 世界指標 經濟與債務
-經濟與債務｜Trade in services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BG.GSR.NFSV.GD.ZS.txt
-經濟與債務｜Communications, computer, etc. (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.CMCP.ZS.txt
-經濟與債務｜Primary income payments (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.FCTY.CD.txt
-經濟與債務｜Insurance and financial services (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.INSF.ZS.txt
-經濟與債務｜Charges for the use of intellectual property, payments (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.ROYL.CD.txt
-經濟與債務｜Transport services (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.TRAN.ZS.txt
-經濟與債務｜Travel services (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.TRVL.ZS.txt
-經濟與債務｜Foreign direct investment, net outflows (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.KLT.DINV.CD.WD.txt
-經濟與債務｜Foreign direct investment, net outflows (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.KLT.DINV.WD.GD.ZS.txt
-經濟與債務｜Secondary income, other sectors, payments (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.TRF.PRVT.CD.txt
-經濟與債務｜Personal remittances, paid (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.TRF.PWKR.CD.DT.txt
-經濟與債務｜Current account balance (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.CAB.XOKA.GD.ZS.txt
-經濟與債務｜Net financial account (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.FIN.TOTL.CD.txt
-經濟與債務｜Net capital account (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD.txt
-經濟與債務｜Grants, excluding technical cooperation (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GRT.EXTA.CD.WD.txt
-經濟與債務｜Technical cooperation grants (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GRT.TECH.CD.WD.txt
-經濟與債務｜Communications, computer, etc. (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.CMCP.ZS.txt
-經濟與債務｜Primary income receipts (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.FCTY.CD.txt
-經濟與債務｜Insurance and financial services (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.INSF.ZS.txt
-經濟與債務｜Charges for the use of intellectual property, receipts (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.ROYL.CD.txt
-經濟與債務｜Transport services (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.TRAN.ZS.txt
-經濟與債務｜Travel services (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.TRVL.ZS.txt
-經濟與債務｜Foreign direct investment, net inflows (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.KLT.DINV.CD.WD.txt
-經濟與債務｜Foreign direct investment, net inflows (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.KLT.DINV.WD.GD.ZS.txt
-經濟與債務｜Portfolio equity, net inflows (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.PEF.TOTL.CD.WD.txt
-經濟與債務｜Secondary income receipts (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.TRF.CURR.CD.txt
-經濟與債務｜Personal remittances, received (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.TRF.PWKR.CD.DT.txt
-經濟與債務｜Personal remittances, received (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.TRF.PWKR.DT.GD.ZS.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Australia (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUSL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Austria (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUTL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Belgium (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.BELL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Canada (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CANL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, European Union institutions (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CECL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Switzerland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CHEL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Germany (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Denmark (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DNKL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Spain (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ESPL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Estonia (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ESTL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Finland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.FINL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, France (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.FRAL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, United Kingdom (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Greece (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GRCL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Hungary (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.HUNL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Ireland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.IRLL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Iceland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ISLL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Italy (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ITAL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Japan (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.JPNL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Korea, Rep. (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.KORL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Lithuania (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.LTUL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Luxembourg (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.LUXL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Netherlands (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NLDL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Norway (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, New Zealand (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NZLL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Poland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.POLL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Portugal (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.PRTL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Slovak Republic (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.SVKL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Slovenia (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.SVNL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Sweden (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.SWEL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, Total (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.TOTL.CD.txt
-經濟與債務｜Net bilateral aid flows from DAC donors, United States (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.USAL.CD.txt
-經濟與債務｜Net ODA provided, to the least developed countries (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TLDC.CD.txt
-經濟與債務｜Net ODA provided to the least developed countries (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TLDC.GN.ZS.txt
-經濟與債務｜Net ODA provided, total (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TOTL.CD.txt
-經濟與債務｜Net ODA provided, total (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TOTL.GN.ZS.txt
-經濟與債務｜Net ODA provided, total (constant 2023 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TOTL.KD.txt
-經濟與債務｜External debt stocks, total (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DECT.CD.txt
-經濟與債務｜External debt stocks (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DECT.GN.ZS.txt
-經濟與債務｜Use of IMF credit (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DIMF.CD.txt
-經濟與債務｜External debt stocks, long-term (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DLXF.CD.txt
-經濟與債務｜External debt stocks, private nonguaranteed (PNG) (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DPNG.CD.txt
-經濟與債務｜External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DPPG.CD.txt
-經濟與債務｜External debt stocks, short-term (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.CD.txt
-經濟與債務｜Short-term debt (% of total reserves) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.IR.ZS.txt
-經濟與債務｜Short-term debt (% of exports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.XP.ZS.txt
-經濟與債務｜Short-term debt (% of total external debt) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.ZS.txt
-經濟與債務｜PPG, IBRD (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.MIBR.CD.txt
-經濟與債務｜PPG, IDA (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.MIDA.CD.txt
-經濟與債務｜IBRD loans and IDA credits (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.MWBG.CD.txt
-經濟與債務｜Net financial flows, bilateral (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.BLAT.CD.txt
-經濟與債務｜Portfolio investment, bonds (PPG + PNG) (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.BOND.CD.txt
-經濟與債務｜Net official flows from UN agencies, CERF (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.CERF.CD.txt
-經濟與債務｜Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.DPNG.CD.txt
-經濟與債務｜Net official flows from UN agencies, FAO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.FAOG.CD.txt
-經濟與債務｜Net official flows from UN agencies, IAEA (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.IAEA.CD.txt
-經濟與債務｜Net official flows from UN agencies, IFAD (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.IFAD.CD.txt
-經濟與債務｜Net official flows from UN agencies, ILO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.ILOG.CD.txt
-經濟與債務｜Net financial flows, IMF nonconcessional (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.IMFN.CD.txt
-經濟與債務｜Net financial flows, IBRD (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MIBR.CD.txt
-經濟與債務｜Net financial flows, IDA (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MIDA.CD.txt
-經濟與債務｜Net financial flows, multilateral (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MLAT.CD.txt
-經濟與債務｜Net financial flows, others (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MOTH.CD.txt
-經濟與債務｜PPG, bonds (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PBND.CD.txt
-經濟與債務｜PPG, commercial banks (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PCBK.CD.txt
-經濟與債務｜Commercial banks and other lending (PPG + PNG) (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PCBO.CD.txt
-經濟與債務｜PNG, bonds (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PNGB.CD.txt
-經濟與債務｜PNG, commercial banks and other creditors (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PNGC.CD.txt
-經濟與債務｜PPG, other private creditors (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PROP.CD.txt
-經濟與債務｜Net financial flows, RDB concessional (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.RDBC.CD.txt
-經濟與債務｜Net financial flows, RDB nonconcessional (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.RDBN.CD.txt
-經濟與債務｜Net official flows from UN agencies, SDGFUND (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.SDGF.CD.txt
-經濟與債務｜Net official flows from UN agencies, SPRP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.SPRP.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNAIDS (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNAI.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNICEF (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNCF.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNHCR (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNCR.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNCOVID (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNCV.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNDP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNDP.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNFPA (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNFP.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNIDO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNIDO.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNPBF (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNPB.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNTA (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNTA.CD.txt
-經濟與債務｜Net official flows from UN agencies, UNWOMEN (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNWN.CD.txt
-經濟與債務｜Net official flows from UN agencies, WFP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.WFPG.CD.txt
-經濟與債務｜Net official flows from UN agencies, WHO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.WHOL.CD.txt
-經濟與債務｜Net official flows from UN agencies, WTO-ITC (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.WITC.CD.txt
-經濟與債務｜Net official development assistance and official aid received (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.CD.txt
-經濟與債務｜Net official development assistance and official aid received (constant 2023 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD.txt
-經濟與債務｜Net official development assistance received (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.CD.txt
-經濟與債務｜Net ODA received (% of gross capital formation) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.GI.ZS.txt
-經濟與債務｜Net ODA received (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.GN.ZS.txt
-經濟與債務｜Net official development assistance received (constant 2023 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.KD.txt
-經濟與債務｜Net ODA received (% of imports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.MP.ZS.txt
-經濟與債務｜Net ODA received per capita (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.PC.ZS.txt
-經濟與債務｜Net ODA received (% of central government expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.XP.ZS.txt
-經濟與債務｜Debt service on external debt, total (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DECT.CD.txt
-經濟與債務｜Total debt service (% of exports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DECT.EX.ZS.txt
-經濟與債務｜Total debt service (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DECT.GN.ZS.txt
-經濟與債務｜IMF repurchases and charges (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DIMF.CD.txt
-經濟與債務｜Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DPPG.CD.txt
-經濟與債務｜Public and publicly guaranteed debt service (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DPPG.GN.ZS.txt
-經濟與債務｜Public and publicly guaranteed debt service (% of exports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DPPG.XP.ZS.txt
-經濟與債務｜Multilateral debt service (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.MLAT.CD.txt
-經濟與債務｜Multilateral debt service (% of public and publicly guaranteed debt service) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.MLAT.PG.ZS.txt
-經濟與債務｜Total reserves (% of total external debt) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FI.RES.TOTL.DT.ZS.txt
-經濟與債務｜Total reserves in months of imports 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FI.RES.TOTL.MO.txt
-經濟與債務｜General government final consumption expenditure (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.CD.txt
-經濟與債務｜General government final consumption expenditure (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.CN.txt
-經濟與債務｜General government final consumption expenditure (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KD.txt
-經濟與債務｜General government final consumption expenditure (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KD.ZG.txt
-經濟與債務｜General government final consumption expenditure (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN.txt
-經濟與債務｜General government final consumption expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.ZS.txt
-經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PCAP.PP.CD.txt
-經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PCAP.PP.KD.txt
-經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PRVT.PP.CD.txt
-經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PRVT.PP.KD.txt
-經濟與債務｜Households and NPISHs final consumption expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PRVT.ZS.txt
-經濟與債務｜Final consumption expenditure (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.CD.txt
-經濟與債務｜Final consumption expenditure (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.CN.txt
-經濟與債務｜Final consumption expenditure (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.KD.txt
-經濟與債務｜Final consumption expenditure (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.KD.ZG.txt
-經濟與債務｜Final consumption expenditure (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.KN.txt
-經濟與債務｜Final consumption expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.ZS.txt
-經濟與債務｜Gross national expenditure deflator (base year varies by country) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.DEFL.ZS.txt
-經濟與債務｜Gross national expenditure (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.CD.txt
-經濟與債務｜Gross national expenditure (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.CN.txt
-經濟與債務｜Gross national expenditure (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.KD.txt
-經濟與債務｜Gross national expenditure (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.KN.txt
-經濟與債務｜Gross national expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.ZS.txt
-經濟與債務｜Exports of goods and services (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.CD.txt
-經濟與債務｜Exports of goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.CN.txt
-經濟與債務｜Exports of goods and services (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.KD.txt
-經濟與債務｜Exports of goods and services (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.KD.ZG.txt
-經濟與債務｜Exports of goods and services (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.KN.txt
-經濟與債務｜Exports of goods and services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.ZS.txt
-經濟與債務｜Gross fixed capital formation, private sector (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FPRV.CN.txt
-經濟與債務｜Gross fixed capital formation, private sector (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FPRV.ZS.txt
-經濟與債務｜Gross fixed capital formation (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CD.txt
-經濟與債務｜Gross fixed capital formation (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN.txt
-經濟與債務｜Gross fixed capital formation (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.KD.txt
-經濟與債務｜Gross fixed capital formation (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.KD.ZG.txt
-經濟與債務｜Gross fixed capital formation (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.KN.txt
-經濟與債務｜Gross fixed capital formation (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.ZS.txt
-經濟與債務｜Changes in inventories (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.STKB.CD.txt
-經濟與債務｜Changes in inventories (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.STKB.CN.txt
-經濟與債務｜Changes in inventories (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.STKB.KN.txt
-經濟與債務｜Gross capital formation (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.CD.txt
-經濟與債務｜Gross capital formation (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.CN.txt
-經濟與債務｜Gross capital formation (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.KD.txt
-經濟與債務｜Gross capital formation (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.KD.ZG.txt
-經濟與債務｜Gross capital formation (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.KN.txt
-經濟與債務｜Gross capital formation (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.ZS.txt
-經濟與債務｜Imports of goods and services (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.CD.txt
-經濟與債務｜Imports of goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.CN.txt
-經濟與債務｜Imports of goods and services (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.KD.txt
-經濟與債務｜Imports of goods and services (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.KD.ZG.txt
-經濟與債務｜Imports of goods and services (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.KN.txt
-經濟與債務｜Imports of goods and services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.ZS.txt
-經濟與債務｜External balance on goods and services (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.CD.txt
-經濟與債務｜External balance on goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.CN.txt
-經濟與債務｜External balance on goods and services (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.KN.txt
-經濟與債務｜External balance on goods and services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.ZS.txt
-經濟與債務｜Trade (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.TRD.GNFS.ZS.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added per worker (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.EMPL.KD.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.CD.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.CN.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KD.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KD.ZG.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KN.txt
-經濟與債務｜Agriculture, forestry, and fishing, value added (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.ZS.txt
+服務貿易額占 GDP 比率（%） ｜ 經濟與債務｜Trade in services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BG.GSR.NFSV.GD.ZS.txt
+通訊、電腦等服務占服務進口比率（國際收支，%） ｜ 經濟與債務｜Communications, computer, etc. (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.CMCP.ZS.txt
+初次所得支出（國際收支，當年美元） ｜ 經濟與債務｜Primary income payments (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.FCTY.CD.txt
+保險與金融服務占服務進口比率（國際收支，%） ｜ 經濟與債務｜Insurance and financial services (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.INSF.ZS.txt
+智慧財產權使用費支出（國際收支，當年美元） ｜ 經濟與債務｜Charges for the use of intellectual property, payments (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.ROYL.CD.txt
+運輸服務占服務進口比率（國際收支，%） ｜ 經濟與債務｜Transport services (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.TRAN.ZS.txt
+旅行服務占服務進口比率（國際收支，%） ｜ 經濟與債務｜Travel services (% of service imports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.GSR.TRVL.ZS.txt
+外國直接投資淨流出（國際收支，當年美元） ｜ 經濟與債務｜Foreign direct investment, net outflows (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.KLT.DINV.CD.WD.txt
+外國直接投資淨流出（占 GDP 比率，%） ｜ 經濟與債務｜Foreign direct investment, net outflows (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.KLT.DINV.WD.GD.ZS.txt
+其他部門二次所得支出（國際收支，當年美元） ｜ 經濟與債務｜Secondary income, other sectors, payments (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.TRF.PRVT.CD.txt
+個人匯款匯出額（當年美元） ｜ 經濟與債務｜Personal remittances, paid (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BM.TRF.PWKR.CD.DT.txt
+經常帳餘額占 GDP 比率（%） ｜ 經濟與債務｜Current account balance (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.CAB.XOKA.GD.ZS.txt
+金融帳淨額（國際收支，當年美元） ｜ 經濟與債務｜Net financial account (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.FIN.TOTL.CD.txt
+資本帳淨額（國際收支，當年美元） ｜ 經濟與債務｜Net capital account (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BN.TRF.KOGT.CD.txt
+贈款（不含技術合作）（國際收支，當年美元） ｜ 經濟與債務｜Grants, excluding technical cooperation (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GRT.EXTA.CD.WD.txt
+技術合作贈款（國際收支，當年美元） ｜ 經濟與債務｜Technical cooperation grants (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GRT.TECH.CD.WD.txt
+通訊、電腦等服務占服務出口比率（國際收支，%） ｜ 經濟與債務｜Communications, computer, etc. (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.CMCP.ZS.txt
+初次所得收入（國際收支，當年美元） ｜ 經濟與債務｜Primary income receipts (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.FCTY.CD.txt
+保險與金融服務占服務出口比率（國際收支，%） ｜ 經濟與債務｜Insurance and financial services (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.INSF.ZS.txt
+智慧財產權使用費收入（國際收支，當年美元） ｜ 經濟與債務｜Charges for the use of intellectual property, receipts (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.ROYL.CD.txt
+運輸服務占服務出口比率（國際收支，%） ｜ 經濟與債務｜Transport services (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.TRAN.ZS.txt
+旅行服務占服務出口比率（國際收支，%） ｜ 經濟與債務｜Travel services (% of service exports, BoP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.GSR.TRVL.ZS.txt
+外國直接投資淨流入（國際收支，當年美元） ｜ 經濟與債務｜Foreign direct investment, net inflows (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.KLT.DINV.CD.WD.txt
+外國直接投資淨流入（占 GDP 比率，%） ｜ 經濟與債務｜Foreign direct investment, net inflows (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.KLT.DINV.WD.GD.ZS.txt
+股權證券投資淨流入（國際收支，當年美元） ｜ 經濟與債務｜Portfolio equity, net inflows (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.PEF.TOTL.CD.WD.txt
+二次所得收入（國際收支，當年美元） ｜ 經濟與債務｜Secondary income receipts (BoP, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.TRF.CURR.CD.txt
+個人匯款匯入額（當年美元） ｜ 經濟與債務｜Personal remittances, received (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.TRF.PWKR.CD.DT.txt
+個人匯款匯入額占 GDP 比率（%） ｜ 經濟與債務｜Personal remittances, received (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-BX.TRF.PWKR.DT.GD.ZS.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜澳洲（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Australia (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUSL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜奧地利（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Austria (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.AUTL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜比利時（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Belgium (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.BELL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜加拿大（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Canada (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CANL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜歐盟機構（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, European Union institutions (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CECL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜瑞士（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Switzerland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.CHEL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜德國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Germany (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DEUL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜丹麥（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Denmark (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.DNKL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜西班牙（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Spain (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ESPL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜愛沙尼亞（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Estonia (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ESTL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜芬蘭（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Finland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.FINL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜法國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, France (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.FRAL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜英國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, United Kingdom (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GBRL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜希臘（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Greece (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.GRCL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜匈牙利（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Hungary (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.HUNL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜愛爾蘭（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Ireland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.IRLL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜冰島（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Iceland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ISLL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜義大利（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Italy (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.ITAL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜日本（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Japan (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.JPNL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜南韓（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Korea, Rep. (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.KORL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜立陶宛（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Lithuania (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.LTUL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜盧森堡（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Luxembourg (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.LUXL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜荷蘭（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Netherlands (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NLDL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜挪威（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Norway (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NORL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜紐西蘭（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, New Zealand (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.NZLL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜波蘭（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Poland (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.POLL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜葡萄牙（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Portugal (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.PRTL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜斯洛伐克（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Slovak Republic (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.SVKL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜斯洛維尼亞（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Slovenia (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.SVNL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜瑞典（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Sweden (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.SWEL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜全部（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Total (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.TOTL.CD.txt
+來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜美國（當年美元） ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, United States (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.DAC.USAL.CD.txt
+提供給最低度開發國家的官方發展援助淨額（當年美元） ｜ 經濟與債務｜Net ODA provided, to the least developed countries (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TLDC.CD.txt
+提供給最低度開發國家的官方發展援助淨額（占 GNI 比率，%） ｜ 經濟與債務｜Net ODA provided to the least developed countries (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TLDC.GN.ZS.txt
+提供的官方發展援助淨額（當年美元） ｜ 經濟與債務｜Net ODA provided, total (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TOTL.CD.txt
+提供的官方發展援助淨額（占 GNI 比率，%） ｜ 經濟與債務｜Net ODA provided, total (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TOTL.GN.ZS.txt
+提供的官方發展援助淨額（2023年不變美元） ｜ 經濟與債務｜Net ODA provided, total (constant 2023 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DC.ODA.TOTL.KD.txt
+外債餘額（當年美元） ｜ 經濟與債務｜External debt stocks, total (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DECT.CD.txt
+外債餘額占 GNI 比率（%） ｜ 經濟與債務｜External debt stocks (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DECT.GN.ZS.txt
+國際貨幣基金信貸使用餘額（當年美元） ｜ 經濟與債務｜Use of IMF credit (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DIMF.CD.txt
+長期外債餘額（當年美元） ｜ 經濟與債務｜External debt stocks, long-term (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DLXF.CD.txt
+無公共擔保的民間外債餘額（當年美元） ｜ 經濟與債務｜External debt stocks, private nonguaranteed (PNG) (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DPNG.CD.txt
+公共及公共擔保外債餘額（當年美元） ｜ 經濟與債務｜External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DPPG.CD.txt
+短期外債餘額（當年美元） ｜ 經濟與債務｜External debt stocks, short-term (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.CD.txt
+短期外債占總準備資產比率（%） ｜ 經濟與債務｜Short-term debt (% of total reserves) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.IR.ZS.txt
+短期外債占商品與服務出口及初次所得收入合計比率（%） ｜ 經濟與債務｜Short-term debt (% of exports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.XP.ZS.txt
+短期外債占外債總額比率（%） ｜ 經濟與債務｜Short-term debt (% of total external debt) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.DSTC.ZS.txt
+國際復興開發銀行公共及公共擔保債務餘額（當年美元） ｜ 經濟與債務｜PPG, IBRD (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.MIBR.CD.txt
+國際開發協會公共及公共擔保債務餘額（當年美元） ｜ 經濟與債務｜PPG, IDA (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.MIDA.CD.txt
+國際復興開發銀行貸款與國際開發協會信貸餘額（當年美元） ｜ 經濟與債務｜IBRD loans and IDA credits (DOD, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.DOD.MWBG.CD.txt
+雙邊融資淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, bilateral (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.BLAT.CD.txt
+債券投資（含公共及民間）淨流量（當年美元） ｜ 經濟與債務｜Portfolio investment, bonds (PPG + PNG) (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.BOND.CD.txt
+聯合國機構官方資金淨流量｜中央緊急應變基金 CERF（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, CERF (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.CERF.CD.txt
+無公共擔保民間外債淨流量（當年美元） ｜ 經濟與債務｜Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.DPNG.CD.txt
+聯合國機構官方資金淨流量｜糧農組織 FAO（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, FAO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.FAOG.CD.txt
+聯合國機構官方資金淨流量｜國際原子能總署 IAEA（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, IAEA (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.IAEA.CD.txt
+聯合國機構官方資金淨流量｜國際農業發展基金 IFAD（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, IFAD (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.IFAD.CD.txt
+聯合國機構官方資金淨流量｜國際勞工組織 ILO（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, ILO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.ILOG.CD.txt
+國際貨幣基金非優惠融資淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, IMF nonconcessional (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.IMFN.CD.txt
+國際復興開發銀行淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, IBRD (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MIBR.CD.txt
+國際開發協會淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, IDA (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MIDA.CD.txt
+多邊融資淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, multilateral (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MLAT.CD.txt
+其他融資淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, others (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.MOTH.CD.txt
+公共及公共擔保債券淨流量（當年美元） ｜ 經濟與債務｜PPG, bonds (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PBND.CD.txt
+公共及公共擔保商業銀行貸款淨流量（當年美元） ｜ 經濟與債務｜PPG, commercial banks (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PCBK.CD.txt
+商業銀行及其他貸款（含公共及民間）淨流量（當年美元） ｜ 經濟與債務｜Commercial banks and other lending (PPG + PNG) (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PCBO.CD.txt
+無公共擔保民間債券淨流量（當年美元） ｜ 經濟與債務｜PNG, bonds (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PNGB.CD.txt
+無公共擔保民間銀行及其他債權人貸款淨流量（當年美元） ｜ 經濟與債務｜PNG, commercial banks and other creditors (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PNGC.CD.txt
+公共及公共擔保其他民間債權人貸款淨流量（當年美元） ｜ 經濟與債務｜PPG, other private creditors (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.PROP.CD.txt
+區域開發銀行優惠融資淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, RDB concessional (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.RDBC.CD.txt
+區域開發銀行非優惠融資淨流量（當年美元） ｜ 經濟與債務｜Net financial flows, RDB nonconcessional (NFL, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.RDBN.CD.txt
+聯合國機構官方資金淨流量｜永續發展目標基金 SDGFUND（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, SDGFUND (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.SDGF.CD.txt
+聯合國機構官方資金淨流量｜策略整備與應變計畫 SPRP（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, SPRP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.SPRP.CD.txt
+聯合國機構官方資金淨流量｜聯合國愛滋病規劃署 UNAIDS（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNAIDS (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNAI.CD.txt
+聯合國機構官方資金淨流量｜兒童基金會 UNICEF（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNICEF (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNCF.CD.txt
+聯合國機構官方資金淨流量｜難民署 UNHCR（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNHCR (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNCR.CD.txt
+聯合國機構官方資金淨流量｜COVID-19應變基金 UNCOVID（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNCOVID (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNCV.CD.txt
+聯合國機構官方資金淨流量｜開發計畫署 UNDP（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNDP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNDP.CD.txt
+聯合國機構官方資金淨流量｜人口基金 UNFPA（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNFPA (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNFP.CD.txt
+聯合國機構官方資金淨流量｜工業發展組織 UNIDO（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNIDO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNIDO.CD.txt
+聯合國機構官方資金淨流量｜建設和平基金 UNPBF（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNPBF (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNPB.CD.txt
+聯合國機構官方資金淨流量｜技術援助 UNTA（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNTA (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNTA.CD.txt
+聯合國機構官方資金淨流量｜婦女署 UNWOMEN（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, UNWOMEN (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.UNWN.CD.txt
+聯合國機構官方資金淨流量｜世界糧食計畫署 WFP（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, WFP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.WFPG.CD.txt
+聯合國機構官方資金淨流量｜世界衛生組織 WHO（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, WHO (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.WHOL.CD.txt
+聯合國機構官方資金淨流量｜國際貿易中心 WTO-ITC（當年美元） ｜ 經濟與債務｜Net official flows from UN agencies, WTO-ITC (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.NFL.WITC.CD.txt
+收到的官方發展援助與官方援助淨額（當年美元） ｜ 經濟與債務｜Net official development assistance and official aid received (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.CD.txt
+收到的官方發展援助與官方援助淨額（2023年不變美元） ｜ 經濟與債務｜Net official development assistance and official aid received (constant 2023 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ALLD.KD.txt
+收到的官方發展援助淨額（當年美元） ｜ 經濟與債務｜Net official development assistance received (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.CD.txt
+收到的官方發展援助淨額（占資本形成毛額比率，%） ｜ 經濟與債務｜Net ODA received (% of gross capital formation) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.GI.ZS.txt
+收到的官方發展援助淨額（占 GNI 比率，%） ｜ 經濟與債務｜Net ODA received (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.GN.ZS.txt
+收到的官方發展援助淨額（2023年不變美元） ｜ 經濟與債務｜Net official development assistance received (constant 2023 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.KD.txt
+收到的官方發展援助淨額（占商品與服務進口及初次所得支出合計比率，%） ｜ 經濟與債務｜Net ODA received (% of imports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.MP.ZS.txt
+平均每人收到的官方發展援助淨額（當年美元） ｜ 經濟與債務｜Net ODA received per capita (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.PC.ZS.txt
+收到的官方發展援助淨額占中央政府費用比率（%） ｜ 經濟與債務｜Net ODA received (% of central government expense) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.ODA.ODAT.XP.ZS.txt
+外債還本付息總額（當年美元） ｜ 經濟與債務｜Debt service on external debt, total (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DECT.CD.txt
+外債還本付息總額（占商品與服務出口及初次所得收入合計比率，%） ｜ 經濟與債務｜Total debt service (% of exports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DECT.EX.ZS.txt
+外債還本付息總額（占 GNI 比率，%） ｜ 經濟與債務｜Total debt service (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DECT.GN.ZS.txt
+國際貨幣基金回購款與費用（當年美元） ｜ 經濟與債務｜IMF repurchases and charges (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DIMF.CD.txt
+公共及公共擔保外債還本付息額（當年美元） ｜ 經濟與債務｜Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DPPG.CD.txt
+公共及公共擔保外債還本付息額（占 GNI 比率，%） ｜ 經濟與債務｜Public and publicly guaranteed debt service (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DPPG.GN.ZS.txt
+公共及公共擔保外債還本付息額（占商品與服務出口及初次所得收入合計比率，%） ｜ 經濟與債務｜Public and publicly guaranteed debt service (% of exports of goods, services and primary income) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.DPPG.XP.ZS.txt

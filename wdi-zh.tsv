@@ -1,0 +1,1182 @@
+code	en	zh	keywords
+AG.CON.FERT.PT.ZS	Fertilizer consumption (% of fertilizer production)	肥料使用量占肥料產量比率（%）	農業地理 土地利用
+AG.CON.FERT.ZS	Fertilizer consumption (kilograms per hectare of arable land)	每公頃可耕地肥料使用量（公斤）	耕地 農業地理 土地利用
+AG.LND.AGRI.K2	Agricultural land (sq. km)	農業用地面積（平方公里）	農地 農地利用 農業地理 土地利用
+AG.LND.AGRI.ZS	Agricultural land (% of land area)	農業用地占陸地面積比率（%）	農地 農地利用 農業地理 土地利用
+AG.LND.ARBL.HA.PC	Arable land (hectares per person)	每人可耕地面積（公頃）	耕地 農業地理 土地利用
+AG.LND.ARBL.HA	Arable land (hectares)	可耕地面積（公頃）	耕地 農業地理 土地利用
+AG.LND.ARBL.ZS	Arable land (% of land area)	可耕地占陸地面積比率（%）	耕地 農業地理 土地利用
+AG.LND.CREL.HA	Land under cereal production (hectares)	穀物生產用地面積（公頃）	農業地理 土地利用
+AG.LND.CROP.ZS	Permanent cropland (% of land area)	永久作物用地占陸地面積比率（%）	農業地理 土地利用
+AG.LND.EL5M.RU.K2	Rural land area where elevation is below 5 meters (sq. km)	海拔低於 5 公尺的鄉村土地面積（平方公里）	農村 農業地理 土地利用
+AG.LND.EL5M.RU.ZS	Rural land area where elevation is below 5 meters (% of total land area)	海拔低於 5 公尺的鄉村土地占全部陸地面積比率（%）	農村 農業地理 土地利用
+AG.LND.EL5M.UR.K2	Urban land area where elevation is below 5 meters (sq. km)	海拔低於 5 公尺的都市土地面積（平方公里）	城市 農業地理 土地利用
+AG.LND.EL5M.UR.ZS	Urban land area where elevation is below 5 meters (% of total land area)	海拔低於 5 公尺的都市土地占全部陸地面積比率（%）	城市 農業地理 土地利用
+AG.LND.EL5M.ZS	Land area where elevation is below 5 meters (% of total land area)	海拔低於 5 公尺的土地占陸地面積比率（%）	農業地理 土地利用
+AG.LND.FRST.K2	Forest area (sq. km)	森林面積（平方公里）	森林覆蓋 林地面積 森林資源 農業地理 土地利用
+AG.LND.FRST.ZS	Forest area (% of land area)	森林覆蓋率（占陸地面積，%）	森林覆蓋率 森林率 林地占比 森林資源 農業地理 土地利用 森林覆蓋面積比例
+AG.LND.IRIG.AG.ZS	Agricultural irrigated land (% of total agricultural land)	灌溉農地占農業用地比率（%）	農地 農地利用 農業地理 土地利用
+AG.LND.PRCP.MM	Average precipitation in depth (mm per year)	長期平均年降水量（毫米／年）	降雨量 年雨量 年降水量 多年平均 雨量分布
+AG.LND.TOTL.K2	Land area (sq. km)	陸地面積（平方公里）	國土面積 陸域面積
+AG.LND.TOTL.RU.K2	Rural land area (sq. km)	鄉村土地面積（平方公里）	農村 農業地理 土地利用
+AG.LND.TOTL.UR.K2	Urban land area (sq. km)	都市土地面積（平方公里）	城市 農業地理 土地利用
+AG.PRD.CREL.MT	Cereal production (metric tons)	穀物產量（公噸）	糧食生產 穀類作物 農業地理 土地利用
+AG.PRD.CROP.XD	Crop production index (2014-2016 = 100)	作物生產指數（2014–2016 年＝100）	農業地理 土地利用
+AG.PRD.FOOD.XD	Food production index (2014-2016 = 100)	糧食生產指數（2014–2016 年＝100）	糧食安全 農業地理 土地利用
+AG.PRD.LVSK.XD	Livestock production index (2014-2016 = 100)	畜牧生產指數（2014–2016 年＝100）	農業地理 土地利用
+AG.SRF.TOTL.K2	Surface area (sq. km)	總面積（含內陸水域，平方公里）	國土面積 水域
+AG.YLD.CREL.KG	Cereal yield (kg per hectare)	穀物單位面積產量（公斤／公頃）	單位面積產量 單產 農業地理 土地利用
+BG.GSR.NFSV.GD.ZS	Trade in services (% of GDP)	服務貿易額占 GDP 比率（%）	國內生產毛額 國內生產總值 國際收支
+BM.GSR.CMCP.ZS	Communications, computer, etc. (% of service imports, BoP)	通訊、電腦等服務占服務進口比率（國際收支，%）	國際收支
+BM.GSR.FCTY.CD	Primary income payments (BoP, current US$)	初次所得支出（國際收支，當年美元）	國際收支
+BM.GSR.INSF.ZS	Insurance and financial services (% of service imports, BoP)	保險與金融服務占服務進口比率（國際收支，%）	國際收支
+BM.GSR.ROYL.CD	Charges for the use of intellectual property, payments (BoP, current US$)	智慧財產權使用費支出（國際收支，當年美元）	國際收支
+BM.GSR.TRAN.ZS	Transport services (% of service imports, BoP)	運輸服務占服務進口比率（國際收支，%）	國際收支
+BM.GSR.TRVL.ZS	Travel services (% of service imports, BoP)	旅行服務占服務進口比率（國際收支，%）	國際收支
+BM.KLT.DINV.CD.WD	Foreign direct investment, net outflows (BoP, current US$)	外國直接投資淨流出（國際收支，當年美元）	FDI 外資 國際收支
+BM.KLT.DINV.WD.GD.ZS	Foreign direct investment, net outflows (% of GDP)	外國直接投資淨流出（占 GDP 比率，%）	國內生產毛額 國內生產總值 FDI 外資 國際收支
+BM.TRF.PRVT.CD	Secondary income, other sectors, payments (BoP, current US$)	其他部門二次所得支出（國際收支，當年美元）	國際收支
+BM.TRF.PWKR.CD.DT	Personal remittances, paid (current US$)	個人匯款匯出額（當年美元）	僑匯 國際收支
+BN.CAB.XOKA.GD.ZS	Current account balance (% of GDP)	經常帳餘額占 GDP 比率（%）	國內生產毛額 國內生產總值 國際收支
+BN.FIN.TOTL.CD	Net financial account (BoP, current US$)	金融帳淨額（國際收支，當年美元）	國際收支
+BN.TRF.KOGT.CD	Net capital account (BoP, current US$)	資本帳淨額（國際收支，當年美元）	國際收支
+BX.GRT.EXTA.CD.WD	Grants, excluding technical cooperation (BoP, current US$)	贈款（不含技術合作）（國際收支，當年美元）	國際收支
+BX.GRT.TECH.CD.WD	Technical cooperation grants (BoP, current US$)	技術合作贈款（國際收支，當年美元）	國際收支
+BX.GSR.CCIS.CD	ICT service exports (BoP, current US$)	資訊與通訊科技服務出口額（國際收支，當年美元）	國際收支
+BX.GSR.CCIS.ZS	ICT service exports (% of service exports, BoP)	資訊與通訊科技服務占服務出口比率（國際收支，%）	國際收支
+BX.GSR.CMCP.ZS	Communications, computer, etc. (% of service exports, BoP)	通訊、電腦等服務占服務出口比率（國際收支，%）	國際收支
+BX.GSR.FCTY.CD	Primary income receipts (BoP, current US$)	初次所得收入（國際收支，當年美元）	國際收支
+BX.GSR.INSF.ZS	Insurance and financial services (% of service exports, BoP)	保險與金融服務占服務出口比率（國際收支，%）	國際收支
+BX.GSR.ROYL.CD	Charges for the use of intellectual property, receipts (BoP, current US$)	智慧財產權使用費收入（國際收支，當年美元）	國際收支
+BX.GSR.TRAN.ZS	Transport services (% of service exports, BoP)	運輸服務占服務出口比率（國際收支，%）	國際收支
+BX.GSR.TRVL.ZS	Travel services (% of service exports, BoP)	旅行服務占服務出口比率（國際收支，%）	國際收支
+BX.KLT.DINV.CD.WD	Foreign direct investment, net inflows (BoP, current US$)	外國直接投資淨流入（國際收支，當年美元）	FDI 外資 國際收支
+BX.KLT.DINV.WD.GD.ZS	Foreign direct investment, net inflows (% of GDP)	外國直接投資淨流入（占 GDP 比率，%）	國內生產毛額 國內生產總值 FDI 外資 國際收支
+BX.PEF.TOTL.CD.WD	Portfolio equity, net inflows (BoP, current US$)	股權證券投資淨流入（國際收支，當年美元）	國際收支
+BX.TRF.CURR.CD	Secondary income receipts (BoP, current US$)	二次所得收入（國際收支，當年美元）	國際收支
+BX.TRF.PWKR.CD.DT	Personal remittances, received (current US$)	個人匯款匯入額（當年美元）	僑匯 國際收支
+BX.TRF.PWKR.DT.GD.ZS	Personal remittances, received (% of GDP)	個人匯款匯入額占 GDP 比率（%）	國內生產毛額 國內生產總值 僑匯 國際收支
+CM.MKT.INDX.ZG	S&P Global Equity Indices (annual % change)	標普全球股票指數年變動率（%）	國際金融
+CM.MKT.LCAP.CD	Market capitalization of listed domestic companies (current US$)	國內上市公司市值（當年美元）	國際金融
+CM.MKT.LCAP.GD.ZS	Market capitalization of listed domestic companies (% of GDP)	國內上市公司市值占 GDP 比率（%）	國內生產毛額 國內生產總值 國際金融
+CM.MKT.LDOM.NO	Listed domestic companies, total	國內上市公司家數	國際金融
+CM.MKT.TRAD.CD	Stocks traded, total value (current US$)	股票成交總額（當年美元）	國際金融
+CM.MKT.TRAD.GD.ZS	Stocks traded, total value (% of GDP)	股票成交總額占 GDP 比率（%）	國內生產毛額 國內生產總值 國際金融
+CM.MKT.TRNR	Stocks traded, turnover ratio of domestic shares (%)	國內股票週轉率（%）	國際金融
+DC.DAC.AUSL.CD	Net bilateral aid flows from DAC donors, Australia (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜澳洲（當年美元）	國際金融
+DC.DAC.AUTL.CD	Net bilateral aid flows from DAC donors, Austria (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜奧地利（當年美元）	國際金融
+DC.DAC.BELL.CD	Net bilateral aid flows from DAC donors, Belgium (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜比利時（當年美元）	國際金融
+DC.DAC.CANL.CD	Net bilateral aid flows from DAC donors, Canada (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜加拿大（當年美元）	國際金融
+DC.DAC.CECL.CD	Net bilateral aid flows from DAC donors, European Union institutions (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜歐盟機構（當年美元）	國際金融
+DC.DAC.CHEL.CD	Net bilateral aid flows from DAC donors, Switzerland (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜瑞士（當年美元）	國際金融
+DC.DAC.DEUL.CD	Net bilateral aid flows from DAC donors, Germany (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜德國（當年美元）	國際金融
+DC.DAC.DNKL.CD	Net bilateral aid flows from DAC donors, Denmark (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜丹麥（當年美元）	國際金融
+DC.DAC.ESPL.CD	Net bilateral aid flows from DAC donors, Spain (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜西班牙（當年美元）	國際金融
+DC.DAC.ESTL.CD	Net bilateral aid flows from DAC donors, Estonia (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜愛沙尼亞（當年美元）	國際金融
+DC.DAC.FINL.CD	Net bilateral aid flows from DAC donors, Finland (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜芬蘭（當年美元）	國際金融
+DC.DAC.FRAL.CD	Net bilateral aid flows from DAC donors, France (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜法國（當年美元）	國際金融
+DC.DAC.GBRL.CD	Net bilateral aid flows from DAC donors, United Kingdom (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜英國（當年美元）	國際金融
+DC.DAC.GRCL.CD	Net bilateral aid flows from DAC donors, Greece (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜希臘（當年美元）	國際金融
+DC.DAC.HUNL.CD	Net bilateral aid flows from DAC donors, Hungary (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜匈牙利（當年美元）	國際金融
+DC.DAC.IRLL.CD	Net bilateral aid flows from DAC donors, Ireland (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜愛爾蘭（當年美元）	國際金融
+DC.DAC.ISLL.CD	Net bilateral aid flows from DAC donors, Iceland (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜冰島（當年美元）	國際金融
+DC.DAC.ITAL.CD	Net bilateral aid flows from DAC donors, Italy (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜義大利（當年美元）	國際金融
+DC.DAC.JPNL.CD	Net bilateral aid flows from DAC donors, Japan (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜日本（當年美元）	國際金融
+DC.DAC.KORL.CD	Net bilateral aid flows from DAC donors, Korea, Rep. (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜南韓（當年美元）	國際金融
+DC.DAC.LTUL.CD	Net bilateral aid flows from DAC donors, Lithuania (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜立陶宛（當年美元）	國際金融
+DC.DAC.LUXL.CD	Net bilateral aid flows from DAC donors, Luxembourg (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜盧森堡（當年美元）	國際金融
+DC.DAC.NLDL.CD	Net bilateral aid flows from DAC donors, Netherlands (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜荷蘭（當年美元）	國際金融
+DC.DAC.NORL.CD	Net bilateral aid flows from DAC donors, Norway (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜挪威（當年美元）	國際金融
+DC.DAC.NZLL.CD	Net bilateral aid flows from DAC donors, New Zealand (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜紐西蘭（當年美元）	國際金融
+DC.DAC.POLL.CD	Net bilateral aid flows from DAC donors, Poland (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜波蘭（當年美元）	國際金融
+DC.DAC.PRTL.CD	Net bilateral aid flows from DAC donors, Portugal (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜葡萄牙（當年美元）	國際金融
+DC.DAC.SVKL.CD	Net bilateral aid flows from DAC donors, Slovak Republic (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜斯洛伐克（當年美元）	國際金融
+DC.DAC.SVNL.CD	Net bilateral aid flows from DAC donors, Slovenia (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜斯洛維尼亞（當年美元）	國際金融
+DC.DAC.SWEL.CD	Net bilateral aid flows from DAC donors, Sweden (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜瑞典（當年美元）	國際金融
+DC.DAC.TOTL.CD	Net bilateral aid flows from DAC donors, Total (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜全部（當年美元）	國際金融
+DC.DAC.USAL.CD	Net bilateral aid flows from DAC donors, United States (current US$)	來自發展援助委員會（DAC）捐助方的雙邊援助淨額｜美國（當年美元）	國際金融
+DC.ODA.TLDC.CD	Net ODA provided, to the least developed countries (current US$)	提供給最低度開發國家的官方發展援助淨額（當年美元）	ODA 國際援助 國際金融
+DC.ODA.TLDC.GN.ZS	Net ODA provided to the least developed countries (% of GNI)	提供給最低度開發國家的官方發展援助淨額（占 GNI 比率，%）	ODA 國際援助 國際金融
+DC.ODA.TOTL.CD	Net ODA provided, total (current US$)	提供的官方發展援助淨額（當年美元）	ODA 國際援助 國際金融
+DC.ODA.TOTL.GN.ZS	Net ODA provided, total (% of GNI)	提供的官方發展援助淨額（占 GNI 比率，%）	ODA 國際援助 國際金融
+DC.ODA.TOTL.KD	Net ODA provided, total (constant 2023 US$)	提供的官方發展援助淨額（2023年不變美元）	ODA 國際援助 國際金融
+DT.DOD.DECT.CD	External debt stocks, total (DOD, current US$)	外債餘額（當年美元）	國際金融
+DT.DOD.DECT.GN.ZS	External debt stocks (% of GNI)	外債餘額占 GNI 比率（%）	國際金融
+DT.DOD.DIMF.CD	Use of IMF credit (DOD, current US$)	國際貨幣基金信貸使用餘額（當年美元）	國際金融
+DT.DOD.DLXF.CD	External debt stocks, long-term (DOD, current US$)	長期外債餘額（當年美元）	國際金融
+DT.DOD.DPNG.CD	External debt stocks, private nonguaranteed (PNG) (DOD, current US$)	無公共擔保的民間外債餘額（當年美元）	國際金融
+DT.DOD.DPPG.CD	External debt stocks, public and publicly guaranteed (PPG) (DOD, current US$)	公共及公共擔保外債餘額（當年美元）	國際金融
+DT.DOD.DSTC.CD	External debt stocks, short-term (DOD, current US$)	短期外債餘額（當年美元）	國際金融
+DT.DOD.DSTC.IR.ZS	Short-term debt (% of total reserves)	短期外債占總準備資產比率（%）	國際金融
+DT.DOD.DSTC.XP.ZS	Short-term debt (% of exports of goods, services and primary income)	短期外債占商品與服務出口及初次所得收入合計比率（%）	國際金融
+DT.DOD.DSTC.ZS	Short-term debt (% of total external debt)	短期外債占外債總額比率（%）	國際金融
+DT.DOD.MIBR.CD	PPG, IBRD (DOD, current US$)	國際復興開發銀行公共及公共擔保債務餘額（當年美元）	國際金融
+DT.DOD.MIDA.CD	PPG, IDA (DOD, current US$)	國際開發協會公共及公共擔保債務餘額（當年美元）	國際金融
+DT.DOD.MWBG.CD	IBRD loans and IDA credits (DOD, current US$)	國際復興開發銀行貸款與國際開發協會信貸餘額（當年美元）	國際金融
+DT.NFL.BLAT.CD	Net financial flows, bilateral (NFL, current US$)	雙邊融資淨流量（當年美元）	國際金融
+DT.NFL.BOND.CD	Portfolio investment, bonds (PPG + PNG) (NFL, current US$)	債券投資（含公共及民間）淨流量（當年美元）	國際金融
+DT.NFL.CERF.CD	Net official flows from UN agencies, CERF (current US$)	聯合國機構官方資金淨流量｜中央緊急應變基金 CERF（當年美元）	國際金融
+DT.NFL.DPNG.CD	Net flows on external debt, private nonguaranteed (PNG) (NFL, current US$)	無公共擔保民間外債淨流量（當年美元）	國際金融
+DT.NFL.FAOG.CD	Net official flows from UN agencies, FAO (current US$)	聯合國機構官方資金淨流量｜糧農組織 FAO（當年美元）	國際金融
+DT.NFL.IAEA.CD	Net official flows from UN agencies, IAEA (current US$)	聯合國機構官方資金淨流量｜國際原子能總署 IAEA（當年美元）	國際金融
+DT.NFL.IFAD.CD	Net official flows from UN agencies, IFAD (current US$)	聯合國機構官方資金淨流量｜國際農業發展基金 IFAD（當年美元）	國際金融
+DT.NFL.ILOG.CD	Net official flows from UN agencies, ILO (current US$)	聯合國機構官方資金淨流量｜國際勞工組織 ILO（當年美元）	國際金融
+DT.NFL.IMFN.CD	Net financial flows, IMF nonconcessional (NFL, current US$)	國際貨幣基金非優惠融資淨流量（當年美元）	國際金融
+DT.NFL.MIBR.CD	Net financial flows, IBRD (NFL, current US$)	國際復興開發銀行淨流量（當年美元）	國際金融
+DT.NFL.MIDA.CD	Net financial flows, IDA (NFL, current US$)	國際開發協會淨流量（當年美元）	國際金融
+DT.NFL.MLAT.CD	Net financial flows, multilateral (NFL, current US$)	多邊融資淨流量（當年美元）	國際金融
+DT.NFL.MOTH.CD	Net financial flows, others (NFL, current US$)	其他融資淨流量（當年美元）	國際金融
+DT.NFL.PBND.CD	PPG, bonds (NFL, current US$)	公共及公共擔保債券淨流量（當年美元）	國際金融
+DT.NFL.PCBK.CD	PPG, commercial banks (NFL, current US$)	公共及公共擔保商業銀行貸款淨流量（當年美元）	國際金融
+DT.NFL.PCBO.CD	Commercial banks and other lending (PPG + PNG) (NFL, current US$)	商業銀行及其他貸款（含公共及民間）淨流量（當年美元）	國際金融
+DT.NFL.PNGB.CD	PNG, bonds (NFL, current US$)	無公共擔保民間債券淨流量（當年美元）	國際金融
+DT.NFL.PNGC.CD	PNG, commercial banks and other creditors (NFL, current US$)	無公共擔保民間銀行及其他債權人貸款淨流量（當年美元）	國際金融
+DT.NFL.PROP.CD	PPG, other private creditors (NFL, current US$)	公共及公共擔保其他民間債權人貸款淨流量（當年美元）	國際金融
+DT.NFL.RDBC.CD	Net financial flows, RDB concessional (NFL, current US$)	區域開發銀行優惠融資淨流量（當年美元）	國際金融
+DT.NFL.RDBN.CD	Net financial flows, RDB nonconcessional (NFL, current US$)	區域開發銀行非優惠融資淨流量（當年美元）	國際金融
+DT.NFL.SDGF.CD	Net official flows from UN agencies, SDGFUND (current US$)	聯合國機構官方資金淨流量｜永續發展目標基金 SDGFUND（當年美元）	國際金融
+DT.NFL.SPRP.CD	Net official flows from UN agencies, SPRP (current US$)	聯合國機構官方資金淨流量｜策略整備與應變計畫 SPRP（當年美元）	國際金融
+DT.NFL.UNAI.CD	Net official flows from UN agencies, UNAIDS (current US$)	聯合國機構官方資金淨流量｜聯合國愛滋病規劃署 UNAIDS（當年美元）	國際金融
+DT.NFL.UNCF.CD	Net official flows from UN agencies, UNICEF (current US$)	聯合國機構官方資金淨流量｜兒童基金會 UNICEF（當年美元）	國際金融
+DT.NFL.UNCR.CD	Net official flows from UN agencies, UNHCR (current US$)	聯合國機構官方資金淨流量｜難民署 UNHCR（當年美元）	被迫遷移 國際金融
+DT.NFL.UNCV.CD	Net official flows from UN agencies, UNCOVID (current US$)	聯合國機構官方資金淨流量｜COVID-19應變基金 UNCOVID（當年美元）	國際金融
+DT.NFL.UNDP.CD	Net official flows from UN agencies, UNDP (current US$)	聯合國機構官方資金淨流量｜開發計畫署 UNDP（當年美元）	國際金融
+DT.NFL.UNFP.CD	Net official flows from UN agencies, UNFPA (current US$)	聯合國機構官方資金淨流量｜人口基金 UNFPA（當年美元）	國際金融
+DT.NFL.UNIDO.CD	Net official flows from UN agencies, UNIDO (current US$)	聯合國機構官方資金淨流量｜工業發展組織 UNIDO（當年美元）	國際金融
+DT.NFL.UNPB.CD	Net official flows from UN agencies, UNPBF (current US$)	聯合國機構官方資金淨流量｜建設和平基金 UNPBF（當年美元）	國際金融
+DT.NFL.UNTA.CD	Net official flows from UN agencies, UNTA (current US$)	聯合國機構官方資金淨流量｜技術援助 UNTA（當年美元）	國際金融
+DT.NFL.UNWN.CD	Net official flows from UN agencies, UNWOMEN (current US$)	聯合國機構官方資金淨流量｜婦女署 UNWOMEN（當年美元）	國際金融
+DT.NFL.WFPG.CD	Net official flows from UN agencies, WFP (current US$)	聯合國機構官方資金淨流量｜世界糧食計畫署 WFP（當年美元）	糧食安全 國際金融
+DT.NFL.WHOL.CD	Net official flows from UN agencies, WHO (current US$)	聯合國機構官方資金淨流量｜世界衛生組織 WHO（當年美元）	國際金融
+DT.NFL.WITC.CD	Net official flows from UN agencies, WTO-ITC (current US$)	聯合國機構官方資金淨流量｜國際貿易中心 WTO-ITC（當年美元）	國際金融
+DT.ODA.ALLD.CD	Net official development assistance and official aid received (current US$)	收到的官方發展援助與官方援助淨額（當年美元）	ODA 國際援助 國際金融
+DT.ODA.ALLD.KD	Net official development assistance and official aid received (constant 2023 US$)	收到的官方發展援助與官方援助淨額（2023年不變美元）	ODA 國際援助 國際金融
+DT.ODA.ODAT.CD	Net official development assistance received (current US$)	收到的官方發展援助淨額（當年美元）	ODA 國際援助 國際金融
+DT.ODA.ODAT.GI.ZS	Net ODA received (% of gross capital formation)	收到的官方發展援助淨額（占資本形成毛額比率，%）	ODA 國際援助 國際金融
+DT.ODA.ODAT.GN.ZS	Net ODA received (% of GNI)	收到的官方發展援助淨額（占 GNI 比率，%）	ODA 國際援助 國際金融
+DT.ODA.ODAT.KD	Net official development assistance received (constant 2023 US$)	收到的官方發展援助淨額（2023年不變美元）	ODA 國際援助 國際金融
+DT.ODA.ODAT.MP.ZS	Net ODA received (% of imports of goods, services and primary income)	收到的官方發展援助淨額（占商品與服務進口及初次所得支出合計比率，%）	ODA 國際援助 國際金融
+DT.ODA.ODAT.PC.ZS	Net ODA received per capita (current US$)	平均每人收到的官方發展援助淨額（當年美元）	ODA 國際援助 國際金融
+DT.ODA.ODAT.XP.ZS	Net ODA received (% of central government expense)	收到的官方發展援助淨額占中央政府費用比率（%）	ODA 國際援助 國際金融
+DT.TDS.DECT.CD	Debt service on external debt, total (TDS, current US$)	外債還本付息總額（當年美元）	國際金融
+DT.TDS.DECT.EX.ZS	Total debt service (% of exports of goods, services and primary income)	外債還本付息總額（占商品與服務出口及初次所得收入合計比率，%）	國際金融
+DT.TDS.DECT.GN.ZS	Total debt service (% of GNI)	外債還本付息總額（占 GNI 比率，%）	國際金融
+DT.TDS.DIMF.CD	IMF repurchases and charges (TDS, current US$)	國際貨幣基金回購款與費用（當年美元）	國際金融
+DT.TDS.DPPG.CD	Debt service on external debt, public and publicly guaranteed (PPG) (TDS, current US$)	公共及公共擔保外債還本付息額（當年美元）	國際金融
+DT.TDS.DPPG.GN.ZS	Public and publicly guaranteed debt service (% of GNI)	公共及公共擔保外債還本付息額（占 GNI 比率，%）	國際金融
+DT.TDS.DPPG.XP.ZS	Public and publicly guaranteed debt service (% of exports of goods, services and primary income)	公共及公共擔保外債還本付息額（占商品與服務出口及初次所得收入合計比率，%）	國際金融
+DT.TDS.MLAT.CD	Multilateral debt service (TDS, current US$)	多邊債務還本付息額（當年美元）	國際金融
+DT.TDS.MLAT.PG.ZS	Multilateral debt service (% of public and publicly guaranteed debt service)	多邊債務還本付息額（占公共及公共擔保債務還本付息額比率，%）	國際金融
+EG.CFT.ACCS.RU.ZS	Access to clean fuels and technologies for cooking, rural (% of rural population)	鄉村人口可使用潔淨烹飪燃料與技術的比率（%）	農村 能源地理
+EG.CFT.ACCS.UR.ZS	Access to clean fuels and technologies for cooking, urban (% of urban population)	都市人口可使用潔淨烹飪燃料與技術的比率（%）	城市 能源地理
+EG.EGY.PRIM.PP.KD	Energy intensity level of primary energy (MJ/$2021 PPP GDP)	初級能源密集度（每 2021 年購買力平價國際元 GDP 的百萬焦耳數）	PPP 國內生產毛額 國內生產總值 能源地理
+EG.ELC.ACCS.RU.ZS	Access to electricity, rural (% of rural population)	鄉村人口可使用電力的比率（%）	電力普及率 電力可及率 農村 能源地理
+EG.ELC.ACCS.UR.ZS	Access to electricity, urban (% of urban population)	都市人口可使用電力的比率（%）	電力普及率 電力可及率 城市 能源地理
+EG.ELC.ACCS.ZS	Access to electricity (% of population)	全體人口可使用電力的比率（%）	電力普及率 電力可及率 能源地理
+EG.ELC.COAL.ZS	Electricity production from coal sources (% of total)	燃煤發電量占總發電量比率（%）	電力 能源結構 能源地理
+EG.ELC.FOSL.ZS	Electricity production from oil, gas and coal sources (% of total)	石油、天然氣與煤炭發電量占總發電量比率（%）	電力 能源結構 能源地理
+EG.ELC.HYRO.ZS	Electricity production from hydroelectric sources (% of total)	水力發電量占總發電量比率（%）	電力 能源結構 能源地理
+EG.ELC.LOSS.ZS	Electric power transmission and distribution losses (% of output)	輸配電損失占電力產出比率（%）	能源地理
+EG.ELC.NGAS.ZS	Electricity production from natural gas sources (% of total)	天然氣發電量占總發電量比率（%）	電力 能源結構 能源地理
+EG.ELC.NUCL.ZS	Electricity production from nuclear sources (% of total)	核能發電量占總發電量比率（%）	電力 能源結構 能源地理
+EG.ELC.PETR.ZS	Electricity production from oil sources (% of total)	石油發電量占總發電量比率（%）	電力 能源結構 能源地理
+EG.ELC.RNEW.ZS	Renewable electricity output (% of total electricity output)	再生能源發電量占總發電量比率（%）	綠能 可再生能源 電力 能源結構 能源地理
+EG.ELC.RNWX.KH	Electricity production from renewable sources, excluding hydroelectric (kWh)	非水力再生能源發電量（度）	綠能 可再生能源 電力 能源結構 能源地理
+EG.ELC.RNWX.ZS	Electricity production from renewable sources, excluding hydroelectric (% of total)	非水力再生能源發電量（占總發電量比率，%）	綠能 可再生能源 電力 能源結構 能源地理
+EG.FEC.RNEW.ZS	Renewable energy consumption (% of total final energy consumption)	再生能源占最終能源消費比率（%）	綠能 可再生能源 能源地理
+EG.GDP.PUSE.KO.PP.KD	GDP per unit of energy use (constant 2021 PPP $ per kg of oil equivalent)	每公斤油當量能源產出的 GDP（2021 年不變購買力平價國際元）	PPP 國內生產毛額 國內生產總值 能源地理
+EG.GDP.PUSE.KO.PP	GDP per unit of energy use (PPP $ per kg of oil equivalent)	每公斤油當量能源產出的 GDP（購買力平價國際元）	PPP 國內生產毛額 國內生產總值 能源地理
+EG.IMP.CONS.ZS	Energy imports, net (% of energy use)	能源淨進口占能源使用量比率（%）	能源地理
+EG.USE.COMM.CL.ZS	Alternative and nuclear energy (% of total energy use)	替代能源與核能占能源使用量比率（%）	能源地理
+EG.USE.COMM.FO.ZS	Fossil fuel energy consumption (% of total)	化石燃料占能源消費比率（%）	能源地理
+EG.USE.COMM.GD.PP.KD	Energy use (kg of oil equivalent) per $1,000 GDP (constant 2021 PPP)	每千元 GDP 能源用量（2021 年不變購買力平價國際元，公斤油當量）	PPP 國內生產毛額 國內生產總值 能源地理
+EG.USE.CRNW.ZS	Combustible renewables and waste (% of total energy)	可燃再生能源與廢棄物占能源總量比率（%）	綠能 可再生能源 能源地理
+EG.USE.ELEC.KH.PC	Electric power consumption (kWh per capita)	每人用電量（度）	能源地理
+EG.USE.PCAP.KG.OE	Energy use (kg of oil equivalent per capita)	每人能源用量（公斤油當量）	能源地理
+EN.ATM.PM25.MC.M3	PM2.5 air pollution, mean annual exposure (micrograms per cubic meter)	細懸浮微粒 PM2.5 年平均暴露濃度（微克／立方公尺）	空氣污染 PM2.5 空氣品質
+EN.ATM.PM25.MC.T1.ZS	PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-1 value (% of total)	PM2.5 暴露濃度超過世界衛生組織第一階段暫行目標的人口比例（%）	空氣污染 空氣品質
+EN.ATM.PM25.MC.T2.ZS	PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-2 value (% of total)	PM2.5 暴露濃度超過世界衛生組織第二階段暫行目標的人口比例（%）	空氣污染 空氣品質
+EN.ATM.PM25.MC.T3.ZS	PM2.5 pollution, population exposed to levels exceeding WHO Interim Target-3 value (% of total)	PM2.5 暴露濃度超過世界衛生組織第三階段暫行目標的人口比例（%）	空氣污染 空氣品質
+EN.ATM.PM25.MC.ZS	PM2.5 air pollution, population exposed to levels exceeding WHO guideline value (% of total)	PM2.5 暴露濃度超過世界衛生組織指引值的人口比例（%）	空氣污染 空氣品質
+EN.BIR.THRD.NO	Bird species, threatened	受威脅鳥類物種數	瀕危物種 生物多樣性
+EN.FSH.THRD.NO	Fish species, threatened	受威脅魚類物種數	瀕危物種 生物多樣性
+EN.GHG.ALL.LU.MT.CE.AR5	Total greenhouse gas emissions including LULUCF (Mt CO2e)	溫室氣體排放量（含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.ALL.MT.CE.AR5	Total greenhouse gas emissions excluding LULUCF (Mt CO2e)	溫室氣體排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.AG.MT.CE.AR5	Methane (CH4) emissions from Agriculture (Mt CO2e)	農業的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.BU.MT.CE.AR5	Methane (CH4) emissions from Building (Energy) (Mt CO2e)	建築用能的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.FE.MT.CE.AR5	Methane (CH4) emissions from Fugitive Emissions (Energy) (Mt CO2e)	能源逸散的甲烷排放量（百萬公噸二氧化碳當量）	CO2 能源地理 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.IC.MT.CE.AR5	Methane (CH4) emissions from Industrial Combustion (Energy) (Mt CO2e)	工業燃燒的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.IP.MT.CE.AR5	Methane (CH4) emissions from Industrial Processes (Mt CO2e)	工業製程的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.MT.CE.AR5	Methane (CH4) emissions (total) excluding LULUCF (Mt CO2e)	甲烷排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.PI.MT.CE.AR5	Methane (CH4) emissions from Power Industry (Energy) (Mt CO2e)	電力業的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.TR.MT.CE.AR5	Methane (CH4) emissions from Transport (Energy) (Mt CO2e)	運輸用能的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.WA.MT.CE.AR5	Methane (CH4) emissions from Waste (Mt CO2e)	廢棄物的甲烷排放量（百萬公噸二氧化碳當量）	CO2 CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CH4.ZG.AR5	Methane (CH4) emissions (total) excluding LULUCF (% change from 1990)	甲烷排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%）	CH4 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.AG.MT.CE.AR5	Carbon dioxide (CO2) emissions from Agriculture (Mt CO2e)	農業的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.BU.MT.CE.AR5	Carbon dioxide (CO2) emissions from Building (Energy) (Mt CO2e)	建築用能的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.FE.MT.CE.AR5	Carbon dioxide (CO2) emissions from Fugitive Emissions (Energy) (Mt CO2e)	能源逸散的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 能源地理 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.IC.MT.CE.AR5	Carbon dioxide (CO2) emissions from Industrial Combustion (Energy) (Mt CO2e)	工業燃燒的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.IP.MT.CE.AR5	Carbon dioxide (CO2) emissions from Industrial Processes (Mt CO2e)	工業製程的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.LU.DF.MT.CE.AR5	Carbon dioxide (CO2) net fluxes from LULUCF - Deforestation (Mt CO2e)	土地利用、土地利用變遷與林業的二氧化碳淨通量｜森林砍伐（百萬公噸二氧化碳當量）	CO2 森林資源 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.LU.FL.MT.CE.AR5	Carbon dioxide (CO2) net fluxes from LULUCF - Forest Land (Mt CO2e)	土地利用、土地利用變遷與林業的二氧化碳淨通量｜林地（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.LU.MT.CE.AR5	Carbon dioxide (CO2) net fluxes from LULUCF - Total excluding non-tropical fires (Mt CO2e)	土地利用、土地利用變遷與林業的二氧化碳淨通量｜合計（不含非熱帶火災）（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.LU.OL.MT.CE.AR5	Carbon dioxide (CO2) net fluxes from LULUCF - Other Land (Mt CO2e)	土地利用、土地利用變遷與林業的二氧化碳淨通量｜其他土地（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.LU.OS.MT.CE.AR5	Carbon dioxide (CO2) net fluxes from LULUCF - Organic Soil (Mt CO2e)	土地利用、土地利用變遷與林業的二氧化碳淨通量｜有機土壤（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.MT.CE.AR5	Carbon dioxide (CO2) emissions (total) excluding LULUCF (Mt CO2e)	二氧化碳排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.PC.CE.AR5	Carbon dioxide (CO2) emissions excluding LULUCF per capita (t CO2e/capita)	每人二氧化碳排放量（不含土地利用、土地利用變遷與林業）（公噸二氧化碳當量／人）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.PI.MT.CE.AR5	Carbon dioxide (CO2) emissions from Power Industry (Energy) (Mt CO2e)	電力業的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.TR.MT.CE.AR5	Carbon dioxide (CO2) emissions from Transport (Energy) (Mt CO2e)	運輸用能的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.WA.MT.CE.AR5	Carbon dioxide (CO2) emissions from Waste (Mt CO2e)	廢棄物的二氧化碳排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.CO2.ZG.AR5	Carbon dioxide (CO2) emissions (total) excluding LULUCF (% change from 1990)	二氧化碳排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.AG.MT.CE.AR5	Nitrous oxide (N2O) emissions from Agriculture (Mt CO2e)	農業的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.BU.MT.CE.AR5	Nitrous oxide (N2O) emissions from Building (Energy) (Mt CO2e)	建築用能的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.FE.MT.CE.AR5	Nitrous oxide (N2O) emissions from Fugitive Emissions (Energy) (Mt CO2e)	能源逸散的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 能源地理 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.IC.MT.CE.AR5	Nitrous oxide (N2O) emissions from Industrial Combustion (Energy) (Mt CO2e)	工業燃燒的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.IP.MT.CE.AR5	Nitrous oxide (N2O) emissions from Industrial Processes (Mt CO2e)	工業製程的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.MT.CE.AR5	Nitrous oxide (N2O) emissions (total) excluding LULUCF (Mt CO2e)	氧化亞氮排放量（不含土地利用、土地利用變遷與林業）（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.PI.MT.CE.AR5	Nitrous oxide (N2O) emissions from Power Industry (Energy) (Mt CO2e)	電力業的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.TR.MT.CE.AR5	Nitrous oxide (N2O) emissions from Transport (Energy) (Mt CO2e)	運輸用能的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.WA.MT.CE.AR5	Nitrous oxide (N2O) emissions from Waste (Mt CO2e)	廢棄物的氧化亞氮排放量（百萬公噸二氧化碳當量）	CO2 氣候變遷 溫室氣體 碳排放
+EN.GHG.N2O.ZG.AR5	Nitrous oxide (N2O) emissions (total) excluding LULUCF (% change from 1990)	氧化亞氮排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%）	氣候變遷 溫室氣體 碳排放
+EN.GHG.TOT.ZG.AR5	Total greenhouse gas emissions excluding LULUCF (% change from 1990)	溫室氣體排放量（不含土地利用、土地利用變遷與林業）相較 1990 年變動率（%）	氣候變遷 溫室氣體 碳排放
+EN.HPT.THRD.NO	Plant species (higher), threatened	受威脅高等植物物種數	瀕危物種 生物多樣性
+EN.MAM.THRD.NO	Mammal species, threatened	受威脅哺乳類物種數	瀕危物種 生物多樣性
+EN.POP.DNST	Population density (people per sq. km of land area)	人口密度（每平方公里陸地人口）	人口分布 人口稠密 人口疏密 每平方公里人口數 人地關係
+EN.POP.EL5M.RU.ZS	Rural population living in areas where elevation is below 5 meters (% of total population)	海拔低於 5 公尺的鄉村人口占總人口比率（%）	農村
+EN.POP.EL5M.UR.ZS	Urban population living in areas where elevation is below 5 meters (% of total population)	海拔低於 5 公尺的都市人口占總人口比率（%）	城市
+EN.POP.EL5M.ZS	Population living in areas where elevation is below 5 meters (% of total population)	海拔低於 5 公尺的人口占總人口比率（%）	環境與資源
+EN.POP.SLUM.UR.ZS	Population living in slums (% of urban population)	貧民窟人口占都市人口比率（%）	城市
+EN.URB.LCTY.UR.ZS	Population in the largest city (% of urban population)	最大城市人口占都市人口比率（%）	城市
+EN.URB.LCTY	Population in largest city	最大城市人口數	環境與資源
+EN.URB.MCTY.TL.ZS	Population in urban agglomerations of more than 1 million (% of total population)	逾百萬人都市聚集區人口占總人口比率（%）	城市
+EN.URB.MCTY	Population in urban agglomerations of more than 1 million	逾百萬人都市聚集區人口數	城市
+ER.FSH.AQUA.MT	Aquaculture production (metric tons)	水產養殖產量（公噸）	環境與資源
+ER.FSH.CAPT.MT	Capture fisheries production (metric tons)	捕撈漁業產量（公噸）	環境與資源
+ER.FSH.PROD.MT	Total fisheries production (metric tons)	漁業總產量（公噸）	環境與資源
+ER.GDP.FWTL.M3.KD	Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal)	水資源生產力（每立方公尺淡水取水量產生的 GDP，2015 年不變美元）	水資源 國內生產毛額 國內生產總值
+ER.H2O.FWAG.ZS	Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal)	農業年取水量占淡水總取水量比率（%）	水資源
+ER.H2O.FWDM.ZS	Annual freshwater withdrawals, domestic (% of total freshwater withdrawal)	民生年取水量占淡水總取水量比率（%）	水資源
+ER.H2O.FWIN.ZS	Annual freshwater withdrawals, industry (% of total freshwater withdrawal)	工業年取水量占淡水總取水量比率（%）	水資源
+ER.H2O.FWST.ZS	Level of water stress: freshwater withdrawal as a proportion of available freshwater resources	水資源壓力（淡水取水量占可用淡水資源比率，%）	水資源
+ER.H2O.FWTL.K3	Annual freshwater withdrawals, total (billion cubic meters)	淡水年取水量（十億立方公尺）	水資源
+ER.H2O.FWTL.ZS	Annual freshwater withdrawals, total (% of internal resources)	淡水年取水量占境內淡水資源比率（%）	水資源
+ER.H2O.INTR.K3	Renewable internal freshwater resources, total (billion cubic meters)	境內可再生淡水資源總量（十億立方公尺）	水資源
+ER.H2O.INTR.PC	Renewable internal freshwater resources per capita (cubic meters)	每人境內可再生淡水資源量（立方公尺）	水資源 每人可用水資源
+ER.LND.PTLD.ZS	Terrestrial protected areas (% of total land area)	陸域保護區占陸地面積比率（%）	環境與資源
+ER.MRN.PTMR.ZS	Marine protected areas (% of territorial waters)	海洋保護區占領海面積比率（%）	環境與資源
+ER.PTD.TOTL.ZS	Terrestrial and marine protected areas (% of total territorial area)	陸海保護區占領域總面積比率（%）	環境與資源
+FB.AST.NPER.ZS	Bank nonperforming loans to total gross loans (%)	銀行不良貸款占貸款總額比率（%）	金融
+FB.ATM.TOTL.P5	Automated teller machines (ATMs) (per 100,000 adults)	每十萬名成人的自動櫃員機數	金融
+FB.BNK.CAPA.ZS	Bank capital to assets ratio (%)	銀行資本占資產比率（%）	金融
+FB.CBK.BRCH.P5	Commercial bank branches (per 100,000 adults)	每十萬名成人的商業銀行分行數	金融
+FB.CBK.BRWR.P3	Borrowers from commercial banks (per 1,000 adults)	每千名成人的商業銀行借款人數	金融
+FB.CBK.DPTR.P3	Depositors with commercial banks (per 1,000 adults)	每千名成人的商業銀行存款人數	金融
+FD.AST.PRVT.GD.ZS	Domestic credit to private sector by banks (% of GDP)	銀行對民間部門國內授信占 GDP 比率（%）	國內生產毛額 國內生產總值
+FD.RES.LIQU.AS.ZS	Bank liquid reserves to bank assets ratio (%)	銀行流動準備占銀行資產比率（%）	金融
+FI.RES.TOTL.DT.ZS	Total reserves (% of total external debt)	總準備資產占外債總額比率（%）	經濟與債務
+FI.RES.TOTL.MO	Total reserves in months of imports	總準備資產可支付進口月數	經濟與債務
+FM.AST.CGOV.ZG.M3	Claims on central government (annual growth as % of broad money)	對中央政府債權年增額占廣義貨幣比率（%）	金融
+FM.AST.DOMO.ZG.M3	Claims on other sectors of the domestic economy (annual growth as % of broad money)	對國內其他部門債權年增額占廣義貨幣比率（%）	金融
+FM.AST.DOMS.CN	Net domestic credit (current LCU)	國內信用淨額（當年本幣）	金融
+FM.AST.NFRG.CN	Net foreign assets (current LCU)	國外資產淨額（當年本幣）	金融
+FM.AST.PRVT.ZG.M3	Claims on private sector (annual growth as % of broad money)	對民間部門債權年增額占廣義貨幣比率（%）	金融
+FM.LBL.BMNY.CN	Broad money (current LCU)	廣義貨幣（當年本幣）	金融
+FM.LBL.BMNY.GD.ZS	Broad money (% of GDP)	廣義貨幣占 GDP 比率（%）	國內生產毛額 國內生產總值
+FM.LBL.BMNY.IR.ZS	Broad money to total reserves ratio	廣義貨幣與總準備資產之比	金融
+FP.CPI.TOTL	Consumer price index (2010 = 100)	消費者物價指數（2010 年＝100）	金融
+FP.WPI.TOTL	Wholesale price index (2010 = 100)	躉售物價指數（2010 年＝100）	金融
+FR.INR.DPST	Deposit interest rate (%)	存款利率（%）	金融
+FR.INR.LEND	Lending interest rate (%)	放款利率（%）	金融
+FR.INR.LNDP	Interest rate spread (lending rate minus deposit rate, %)	存放款利差（放款減存款，%）	金融
+FR.INR.RINR	Real interest rate (%)	實質利率（%）	金融
+FR.INR.RISK	Risk premium on lending (lending rate minus treasury bill rate, %)	放款風險溢酬（放款利率減國庫券利率，%）	金融
+FS.AST.DOMO.GD.ZS	Claims on other sectors of the domestic economy (% of GDP)	對國內其他部門債權占 GDP 比率（%）	國內生產毛額 國內生產總值
+FS.AST.DOMS.GD.ZS	Domestic credit provided by financial sector (% of GDP)	金融部門提供的國內授信占 GDP 比率（%）	國內生產毛額 國內生產總值
+FS.AST.PRVT.GD.ZS	Domestic credit to private sector (% of GDP)	對民間部門國內授信占 GDP 比率（%）	國內生產毛額 國內生產總值
+GB.XPD.RSDV.GD.ZS	Research and development expenditure (% of GDP)	研究發展支出占 GDP 比率（%）	國內生產毛額 國內生產總值
+GC.AST.TOTL.CN	Net acquisition of financial assets (current LCU)	金融資產淨取得額（當年本幣）	公共部門
+GC.AST.TOTL.GD.ZS	Net acquisition of financial assets (% of GDP)	金融資產淨取得額（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.DOD.TOTL.CN	Central government debt, total (current LCU)	中央政府債務總額（當年本幣）	公共部門
+GC.DOD.TOTL.GD.ZS	Central government debt, total (% of GDP)	中央政府債務總額（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.LBL.TOTL.CN	Net incurrence of liabilities, total (current LCU)	負債淨增加額（當年本幣）	公共部門
+GC.LBL.TOTL.GD.ZS	Net incurrence of liabilities, total (% of GDP)	負債淨增加額（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.NFN.TOTL.CN	Net investment in nonfinancial assets (current LCU)	非金融資產淨投資（當年本幣）	公共部門
+GC.NFN.TOTL.GD.ZS	Net investment in nonfinancial assets (% of GDP)	非金融資產淨投資（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.NLD.TOTL.CN	Net lending (+) / net borrowing (-) (current LCU)	淨貸出（正）或淨借入（負）（當年本幣）	公共部門
+GC.NLD.TOTL.GD.ZS	Net lending (+) / net borrowing (-) (% of GDP)	淨貸出（正）或淨借入（負）（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.REV.GOTR.CN	Grants and other revenue (current LCU)	補助及其他收入（當年本幣）	公共部門
+GC.REV.GOTR.ZS	Grants and other revenue (% of revenue)	補助及其他收入（占收入比率，%）	公共部門
+GC.REV.SOCL.CN	Social contributions (current LCU)	社會保險捐（當年本幣）	公共部門
+GC.REV.SOCL.ZS	Social contributions (% of revenue)	社會保險捐（占收入比率，%）	公共部門
+GC.REV.XGRT.CN	Revenue, excluding grants (current LCU)	政府收入（不含補助）（當年本幣）	公共部門
+GC.REV.XGRT.GD.ZS	Revenue, excluding grants (% of GDP)	政府收入（不含補助）（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.TAX.EXPT.CN	Taxes on exports (current LCU)	出口稅（當年本幣）	公共部門
+GC.TAX.EXPT.ZS	Taxes on exports (% of tax revenue)	出口稅（占稅收比率，%）	公共部門
+GC.TAX.GSRV.CN	Taxes on goods and services (current LCU)	商品及服務稅（當年本幣）	公共部門
+GC.TAX.GSRV.RV.ZS	Taxes on goods and services (% of revenue)	商品及服務稅（占收入比率，%）	公共部門
+GC.TAX.IMPT.CN	Customs and other import duties (current LCU)	關稅及其他進口稅（當年本幣）	公共部門
+GC.TAX.IMPT.ZS	Customs and other import duties (% of tax revenue)	關稅及其他進口稅（占稅收比率，%）	公共部門
+GC.TAX.INTT.CN	Taxes on international trade (current LCU)	國際貿易稅（當年本幣）	公共部門
+GC.TAX.INTT.RV.ZS	Taxes on international trade (% of revenue)	國際貿易稅（占收入比率，%）	公共部門
+GC.TAX.OTHR.CN	Other taxes (current LCU)	其他稅收（當年本幣）	公共部門
+GC.TAX.OTHR.RV.ZS	Other taxes (% of revenue)	其他稅收（占收入比率，%）	公共部門
+GC.TAX.TOTL.CN	Tax revenue (current LCU)	稅收總額（當年本幣）	公共部門
+GC.TAX.TOTL.GD.ZS	Tax revenue (% of GDP)	稅收總額（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.TAX.YPKG.CN	Taxes on income, profits and capital gains (current LCU)	所得、利潤及資本利得稅（當年本幣）	公共部門
+GC.TAX.YPKG.RV.ZS	Taxes on income, profits and capital gains (% of revenue)	所得、利潤及資本利得稅（占收入比率，%）	公共部門
+GC.TAX.YPKG.ZS	Taxes on income, profits and capital gains (% of total taxes)	所得、利潤及資本利得稅（占總稅收比率，%）	公共部門
+GC.XPN.COMP.CN	Compensation of employees (current LCU)	員工報酬（當年本幣）	公共部門
+GC.XPN.COMP.ZS	Compensation of employees (% of expense)	員工報酬（占費用比率，%）	公共部門
+GC.XPN.GSRV.CN	Goods and services expense (current LCU)	商品及服務費用（當年本幣）	公共部門
+GC.XPN.GSRV.ZS	Goods and services expense (% of expense)	商品及服務費用（占費用比率，%）	公共部門
+GC.XPN.INTP.CN	Interest payments (current LCU)	利息支出（當年本幣）	公共部門
+GC.XPN.INTP.RV.ZS	Interest payments (% of revenue)	利息支出（占收入比率，%）	公共部門
+GC.XPN.INTP.ZS	Interest payments (% of expense)	利息支出（占費用比率，%）	公共部門
+GC.XPN.OTHR.CN	Other expense (current LCU)	其他費用（當年本幣）	公共部門
+GC.XPN.OTHR.ZS	Other expense (% of expense)	其他費用（占費用比率，%）	公共部門
+GC.XPN.TOTL.CN	Expense (current LCU)	政府費用（當年本幣）	公共部門
+GC.XPN.TOTL.GD.ZS	Expense (% of GDP)	政府費用（占 GDP 比率，%）	國內生產毛額 國內生產總值
+GC.XPN.TRFT.CN	Subsidies and other transfers (current LCU)	補貼及其他移轉（當年本幣）	公共部門
+GC.XPN.TRFT.ZS	Subsidies and other transfers (% of expense)	補貼及其他移轉（占費用比率，%）	公共部門
+GF.XPD.BUDG.ZS	Primary government expenditures as a proportion of original approved budget (%)	政府初級支出占原核定預算比率（%）	公共部門
+GOV_WGI_CC_EST	Control of Corruption - Governance estimate (approx. -2.5 to +2.5)	貪腐控制治理估計值（約 −2.5 至 2.5）	制度
+GOV_WGI_CC_SC	Control of Corruption - Governance score (0-100)	貪腐控制治理分數（0 至 100）	制度
+GOV_WGI_GE_EST	Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)	政府效能治理估計值（約 −2.5 至 2.5）	制度
+GOV_WGI_GE_SC	Government Effectiveness - Governance score (0-100)	政府效能治理分數（0 至 100）	制度
+GOV_WGI_PV_EST	Political Stability - Governance estimate (approx. -2.5 to +2.5)	政治穩定治理估計值（約 −2.5 至 2.5）	制度
+GOV_WGI_PV_SC	Political Stability - Governance score (0-100)	政治穩定治理分數（0 至 100）	制度
+GOV_WGI_RL_EST	Rule of Law - Governance estimate (approx. -2.5 to +2.5)	法治治理估計值（約 −2.5 至 2.5）	制度
+GOV_WGI_RL_SC	Rule of Law - Governance score (0-100)	法治治理分數（0 至 100）	制度
+GOV_WGI_RQ_EST	Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)	監管品質治理估計值（約 −2.5 至 2.5）	制度
+GOV_WGI_RQ_SC	Regulatory Quality - Governance score (0-100)	監管品質治理分數（0 至 100）	制度
+GOV_WGI_VA_EST	Voice and Accountability - Governance estimate (approx. -2.5 to +2.5)	發言權與問責治理估計值（約 −2.5 至 2.5）	制度
+GOV_WGI_VA_SC	Voice and Accountability - Governance score (0-100)	發言權與問責治理分數（0 至 100）	制度
+IC.BUS.NDNS.ZS	New business density (new registrations per 1,000 people ages 15-64)	新設企業密度（每千名 15–64 歲人口新登記家數）	工作年齡人口 青壯年人口
+IC.BUS.NREG	New businesses registered (number)	新登記企業家數	企業與貿易
+IC.ELC.DURS	Time to obtain an electrical connection (days)	取得供電所需天數	企業與貿易
+IC.ELC.OUTG.ZS	Firms experiencing electrical outages (% of firms)	遭遇停電的企業比率（%）	企業與貿易
+IC.FRM.BKWC.ZS	Firms using banks to finance working capital (% of firms)	向銀行融通週轉金的企業比率（%）	企業與貿易
+IC.FRM.BNKS.ZS	Firms using banks to finance investment (% of firms)	向銀行融資進行投資的企業比率（%）	企業與貿易
+IC.FRM.BRIB.ZS	Bribery incidence (% of firms experiencing at least one bribe payment request)	至少一次被要求行賄的企業比率（%）	企業與貿易
+IC.FRM.CMPU.ZS	Firms competing against unregistered firms (% of firms)	與未登記企業競爭的企業比率（%）	企業與貿易
+IC.FRM.CORR.ZS	Informal payments to public officials (% of firms)	向公務員非正式付款的企業比率（%）	企業與貿易
+IC.FRM.DURS	Time required to obtain an operating license (days)	取得營業許可所需天數	企業與貿易
+IC.FRM.FEMM.ZS	Firms with female top manager (% of firms)	最高主管為女性的企業比率（%）	企業與貿易
+IC.FRM.FEMO.ZS	Firms with female participation in ownership (% of firms)	有女性持有所有權的企業比率（%）	企業與貿易
+IC.FRM.FREG.ZS	Firms formally registered when operations started (% of firms)	開始營運時已正式登記的企業比率（%）	企業與貿易
+IC.FRM.OUTG.ZS	Value lost due to electrical outages (% of sales for affected firms)	停電損失占受影響企業銷售額比率（%）	企業與貿易
+IC.GOV.DURS.ZS	Time spent dealing with the requirements of government regulations (% of senior management time)	因應政府法規占高階主管工時比率（%）	企業與貿易
+IC.TAX.GIFT.ZS	Firms expected to give gifts in meetings with tax officials (% of firms)	會晤稅務人員時被期待送禮的企業比率（%）	企業與貿易
+IE.PPI.ENGY.CD	Investment in energy with private participation (current US$)	民間參與的能源投資額（當年美元）	能源地理
+IE.PPN.ENGY.CD	Public private partnerships investment in energy (current US$)	公私協力能源投資額（當年美元）	能源地理
+IP.IDS.NRCT	Industrial design applications, nonresident, by count	非居民工業設計申請件數	基礎設施
+IP.IDS.RSCT	Industrial design applications, resident, by count	居民工業設計申請件數	基礎設施
+IP.JRN.ARTC.SC	Scientific and technical journal articles	科技期刊論文篇數	基礎設施
+IP.PAT.NRES	Patent applications, nonresidents	非居民專利申請件數	基礎設施
+IP.PAT.RESD	Patent applications, residents	居民專利申請件數	基礎設施
+IP.TMK.NRCT	Trademark applications, nonresident, by count	非居民商標申請件數	基礎設施
+IP.TMK.RSCT	Trademark applications, resident, by count	居民商標申請件數	基礎設施
+IQ.CPA.BREG.XQ	CPIA business regulatory environment rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜企業法規環境（1 分最低，6 分最高）	制度與發展
+IQ.CPA.DEBT.XQ	CPIA debt policy rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜債務政策（1 分最低，6 分最高）	制度與發展
+IQ.CPA.ECON.XQ	CPIA economic management cluster average (1=low to 6=high)	國家政策與制度評估（CPIA）｜經濟管理類平均（1 分最低，6 分最高）	制度與發展
+IQ.CPA.ENVR.XQ	CPIA policy and institutions for environmental sustainability rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜環境永續政策與制度（1 分最低，6 分最高）	制度與發展
+IQ.CPA.FINQ.XQ	CPIA quality of budgetary and financial management rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜預算與財務管理品質（1 分最低，6 分最高）	制度與發展
+IQ.CPA.FINS.XQ	CPIA financial sector rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜金融部門（1 分最低，6 分最高）	制度與發展
+IQ.CPA.FISP.XQ	CPIA fiscal policy rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜財政政策（1 分最低，6 分最高）	制度與發展
+IQ.CPA.GNDR.XQ	CPIA gender equality rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜性別平等（1 分最低，6 分最高）	制度與發展
+IQ.CPA.HRES.XQ	CPIA building human resources rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜人力資源培育（1 分最低，6 分最高）	制度與發展
+IQ.CPA.IRAI.XQ	IDA resource allocation index (1=low to 6=high)	國際開發協會資源分配指數（1 分最低，6 分最高）	制度與發展
+IQ.CPA.MACR.XQ	CPIA macroeconomic management rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜總體經濟管理（1 分最低，6 分最高）	制度與發展
+IQ.CPA.PADM.XQ	CPIA quality of public administration rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜公共行政品質（1 分最低，6 分最高）	制度與發展
+IQ.CPA.PRES.XQ	CPIA equity of public resource use rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜公共資源使用公平性（1 分最低，6 分最高）	制度與發展
+IQ.CPA.PROP.XQ	CPIA property rights and rule-based governance rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜財產權與依法治理（1 分最低，6 分最高）	制度與發展
+IQ.CPA.PROT.XQ	CPIA social protection rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜社會保障（1 分最低，6 分最高）	制度與發展
+IQ.CPA.PUBS.XQ	CPIA public sector management and institutions cluster average (1=low to 6=high)	國家政策與制度評估（CPIA）｜公部門管理與制度類平均（1 分最低，6 分最高）	制度與發展
+IQ.CPA.REVN.XQ	CPIA efficiency of revenue mobilization rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜政府收入籌措效率（1 分最低，6 分最高）	制度與發展
+IQ.CPA.SOCI.XQ	CPIA policies for social inclusion/equity cluster average (1=low to 6=high)	國家政策與制度評估（CPIA）｜社會包容與公平政策類平均（1 分最低，6 分最高）	制度與發展
+IQ.CPA.STRC.XQ	CPIA structural policies cluster average (1=low to 6=high)	國家政策與制度評估（CPIA）｜結構政策類平均（1 分最低，6 分最高）	制度與發展
+IQ.CPA.TRAD.XQ	CPIA trade rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜貿易（1 分最低，6 分最高）	制度與發展
+IQ.CPA.TRAN.XQ	CPIA transparency, accountability, and corruption in the public sector rating (1=low to 6=high)	國家政策與制度評估（CPIA）｜公部門透明度、問責與貪腐（1 分最低，6 分最高）	制度與發展
+IQ.SPI.OVRL	Statistical performance indicators (SPI): Overall score (scale 0-100)	統計績效指標（SPI）｜總分（0 至 100 分）	公共部門
+IQ.SPI.PIL1	Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100)	統計績效指標（SPI）｜資料使用（0 至 100 分）	公共部門
+IQ.SPI.PIL2	Statistical performance indicators (SPI): Pillar 2 data services score (scale 0-100)	統計績效指標（SPI）｜資料服務（0 至 100 分）	公共部門
+IQ.SPI.PIL3	Statistical performance indicators (SPI): Pillar 3 data products score  (scale 0-100)	統計績效指標（SPI）｜資料產品（0 至 100 分）	公共部門
+IQ.SPI.PIL4	Statistical performance indicators (SPI): Pillar 4 data sources score (scale 0-100)	統計績效指標（SPI）｜資料來源（0 至 100 分）	公共部門
+IQ.SPI.PIL5	Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100)	統計績效指標（SPI）｜資料基礎設施（0 至 100 分）	公共部門
+IS.AIR.DPRT	Air transport, registered carrier departures worldwide	本國註冊航空公司全球起飛架次	空運 交通運輸 交通地理
+IS.AIR.GOOD.MT.K1	Air transport, freight (million ton-km)	航空貨運量（百萬公噸公里）	空運 交通運輸 交通地理
+IS.AIR.PSGR	Air transport, passengers carried	航空客運量（人次）	空運 交通運輸 交通地理
+IS.RRS.GOOD.MT.K6	Railways, goods transported (million ton-km)	鐵路貨運量（百萬公噸公里）	鐵道運輸 交通運輸 交通地理
+IS.RRS.PASG.KM	Railways, passengers carried (million passenger-km)	鐵路客運量（百萬延人公里）	鐵道運輸 交通運輸 交通地理
+IS.RRS.TOTL.KM	Rail lines (total route-km)	鐵路路線總長（公里）	鐵道運輸 交通運輸 交通地理
+IS.SHP.GCNW.XQ	Liner shipping connectivity index (maximum value in 2004 = 100)	定期貨櫃航運連結度指數（2004 年最高值＝100）	海運 交通運輸 交通地理
+IS.SHP.GOOD.TU	Container port traffic (TEU: 20 foot equivalent units)	港口貨櫃吞吐量（20 呎標準貨櫃，TEU）	海運 交通運輸 交通地理
+IT.CEL.SETS.P2	Mobile cellular subscriptions (per 100 people)	每百人行動電話用戶數	資訊社會 數位落差
+IT.CEL.SETS	Mobile cellular subscriptions	行動電話用戶數	資訊社會 數位落差
+IT.MLT.MAIN.P2	Fixed telephone subscriptions (per 100 people)	每百人固定電話用戶數	資訊社會 數位落差
+IT.MLT.MAIN	Fixed telephone subscriptions	固定電話用戶數	資訊社會 數位落差
+IT.NET.BBND.P2	Fixed broadband subscriptions (per 100 people)	每百人固定寬頻用戶數	資訊社會 數位落差
+IT.NET.BBND	Fixed broadband subscriptions	固定寬頻用戶數	資訊社會 數位落差
+IT.NET.SECR.P6	Secure Internet servers (per 1 million people)	每百萬人安全網際網路伺服器數	網路使用 資訊社會 數位落差
+IT.NET.SECR	Secure Internet servers	安全網際網路伺服器數	網路使用 資訊社會 數位落差
+IT.NET.USER.FE.ZS	Individuals using the Internet, female (% of female population)	女性網路使用率（%）	資訊社會 數位落差
+IT.NET.USER.MA.ZS	Individuals using the Internet, male (% of male population)	男性網路使用率（%）	資訊社會 數位落差
+IT.NET.USER.ZS	Individuals using the Internet (% of population)	全體人口網路使用率（%）	資訊社會 數位落差
+LP.EXP.DURS.MD	Lead time to export, median case (days)	出口前置時間中位數（天）	企業與貿易
+LP.IMP.DURS.MD	Lead time to import, median case (days)	進口前置時間中位數（天）	企業與貿易
+MS.MIL.TOTL.P1	Armed forces personnel, total	武裝部隊總人數	公共部門
+MS.MIL.TOTL.TF.ZS	Armed forces personnel (% of total labor force)	武裝部隊人數占勞動力比率（%）	公共部門
+NE.CON.GOVT.CD	General government final consumption expenditure (current US$)	一般政府最終消費支出（當年美元）	經濟與債務
+NE.CON.GOVT.CN	General government final consumption expenditure (current LCU)	一般政府最終消費支出（當年本幣）	經濟與債務
+NE.CON.GOVT.KD.ZG	General government final consumption expenditure (annual % growth)	一般政府最終消費支出（年成長率，%）	經濟與債務 年增率
+NE.CON.GOVT.KD	General government final consumption expenditure (constant 2015 US$)	一般政府最終消費支出（2015 年不變美元）	經濟與債務
+NE.CON.GOVT.KN	General government final consumption expenditure (constant LCU)	一般政府最終消費支出（不變價格本幣）	經濟與債務
+NE.CON.GOVT.ZS	General government final consumption expenditure (% of GDP)	一般政府最終消費支出（占 GDP 比率，%）	國內生產毛額 國內生產總值
+NE.CON.PCAP.PP.CD	Households and NPISHs Final consumption expenditure per capita, PPP (current international $)	家庭及服務家庭的非營利機構每人最終消費支出（購買力平價，當年國際元）	PPP
+NE.CON.PCAP.PP.KD	Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $)	家庭及服務家庭的非營利機構每人最終消費支出（購買力平價，2021 年不變國際元）	PPP
+NE.CON.PRVT.PP.CD	Households and NPISHs Final consumption expenditure, PPP (current international $)	家庭及服務家庭的非營利機構最終消費支出（購買力平價，當年國際元）	PPP
+NE.CON.PRVT.PP.KD	Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $)	家庭及服務家庭的非營利機構最終消費支出（購買力平價，2021 年不變國際元）	PPP
+NE.CON.PRVT.ZS	Households and NPISHs final consumption expenditure (% of GDP)	家庭及服務家庭的非營利機構最終消費支出（占 GDP 比率，%）	國內生產毛額 國內生產總值
+NE.CON.TOTL.CD	Final consumption expenditure (current US$)	最終消費支出（當年美元）	經濟與債務
+NE.CON.TOTL.CN	Final consumption expenditure (current LCU)	最終消費支出（當年本幣）	經濟與債務
+NE.CON.TOTL.KD.ZG	Final consumption expenditure (annual % growth)	最終消費支出（年成長率，%）	經濟地理 年增率
+NE.CON.TOTL.KD	Final consumption expenditure (constant 2015 US$)	最終消費支出（2015 年不變美元）	經濟地理
+NE.CON.TOTL.KN	Final consumption expenditure (constant LCU)	最終消費支出（不變價格本幣）	經濟地理
+NE.CON.TOTL.ZS	Final consumption expenditure (% of GDP)	最終消費支出（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.DAB.DEFL.ZS	Gross national expenditure deflator (base year varies by country)	國民支出平減指數（基期因國而異）	經濟地理
+NE.DAB.TOTL.CD	Gross national expenditure (current US$)	國民支出毛額（當年美元）	經濟地理
+NE.DAB.TOTL.CN	Gross national expenditure (current LCU)	國民支出毛額（當年本幣）	經濟地理
+NE.DAB.TOTL.KD	Gross national expenditure (constant 2015 US$)	國民支出毛額（2015 年不變美元）	經濟地理
+NE.DAB.TOTL.KN	Gross national expenditure (constant LCU)	國民支出毛額（不變價格本幣）	經濟地理
+NE.DAB.TOTL.ZS	Gross national expenditure (% of GDP)	國民支出毛額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.EXP.GNFS.CD	Exports of goods and services (current US$)	商品與服務出口（當年美元）	經濟地理
+NE.EXP.GNFS.CN	Exports of goods and services (current LCU)	商品與服務出口（當年本幣）	經濟地理
+NE.EXP.GNFS.KD.ZG	Exports of goods and services (annual % growth)	商品與服務出口（年成長率，%）	經濟地理 年增率
+NE.EXP.GNFS.KD	Exports of goods and services (constant 2015 US$)	商品與服務出口（2015 年不變美元）	經濟地理
+NE.EXP.GNFS.KN	Exports of goods and services (constant LCU)	商品與服務出口（不變價格本幣）	經濟地理
+NE.EXP.GNFS.ZS	Exports of goods and services (% of GDP)	商品與服務出口（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.GDI.FPRV.CN	Gross fixed capital formation, private sector (current LCU)	民間固定資本形成毛額（當年本幣）	經濟地理
+NE.GDI.FPRV.ZS	Gross fixed capital formation, private sector (% of GDP)	民間固定資本形成毛額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.GDI.FTOT.CD	Gross fixed capital formation (current US$)	固定資本形成毛額（當年美元）	經濟地理
+NE.GDI.FTOT.CN	Gross fixed capital formation (current LCU)	固定資本形成毛額（當年本幣）	經濟地理
+NE.GDI.FTOT.KD.ZG	Gross fixed capital formation (annual % growth)	固定資本形成毛額（年成長率，%）	經濟地理 年增率
+NE.GDI.FTOT.KD	Gross fixed capital formation (constant 2015 US$)	固定資本形成毛額（2015 年不變美元）	經濟地理
+NE.GDI.FTOT.KN	Gross fixed capital formation (constant LCU)	固定資本形成毛額（不變價格本幣）	經濟地理
+NE.GDI.FTOT.ZS	Gross fixed capital formation (% of GDP)	固定資本形成毛額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.GDI.STKB.CD	Changes in inventories (current US$)	存貨變動（當年美元）	經濟地理
+NE.GDI.STKB.CN	Changes in inventories (current LCU)	存貨變動（當年本幣）	經濟地理
+NE.GDI.STKB.KN	Changes in inventories (constant LCU)	存貨變動（不變價格本幣）	經濟地理
+NE.GDI.TOTL.CD	Gross capital formation (current US$)	資本形成毛額（當年美元）	經濟地理
+NE.GDI.TOTL.CN	Gross capital formation (current LCU)	資本形成毛額（當年本幣）	經濟地理
+NE.GDI.TOTL.KD.ZG	Gross capital formation (annual % growth)	資本形成毛額（年成長率，%）	經濟地理 年增率
+NE.GDI.TOTL.KD	Gross capital formation (constant 2015 US$)	資本形成毛額（2015 年不變美元）	經濟地理
+NE.GDI.TOTL.KN	Gross capital formation (constant LCU)	資本形成毛額（不變價格本幣）	經濟地理
+NE.GDI.TOTL.ZS	Gross capital formation (% of GDP)	資本形成毛額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.IMP.GNFS.CD	Imports of goods and services (current US$)	商品與服務進口（當年美元）	經濟地理
+NE.IMP.GNFS.CN	Imports of goods and services (current LCU)	商品與服務進口（當年本幣）	經濟地理
+NE.IMP.GNFS.KD.ZG	Imports of goods and services (annual % growth)	商品與服務進口（年成長率，%）	經濟地理 年增率
+NE.IMP.GNFS.KD	Imports of goods and services (constant 2015 US$)	商品與服務進口（2015 年不變美元）	經濟地理
+NE.IMP.GNFS.KN	Imports of goods and services (constant LCU)	商品與服務進口（不變價格本幣）	經濟地理
+NE.IMP.GNFS.ZS	Imports of goods and services (% of GDP)	商品與服務進口（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.RSB.GNFS.CD	External balance on goods and services (current US$)	商品與服務貿易差額（當年美元）	經濟地理
+NE.RSB.GNFS.CN	External balance on goods and services (current LCU)	商品與服務貿易差額（當年本幣）	經濟地理
+NE.RSB.GNFS.KN	External balance on goods and services (constant LCU)	商品與服務貿易差額（不變價格本幣）	經濟地理
+NE.RSB.GNFS.ZS	External balance on goods and services (% of GDP)	商品與服務貿易差額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NE.TRD.GNFS.ZS	Trade (% of GDP)	貿易總額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NV.AGR.EMPL.KD	Agriculture, forestry, and fishing, value added per worker (constant 2015 US$)	農林漁業每位就業者附加價值（2015 年不變美元）	第一級產業 初級產業 經濟地理
+NV.AGR.TOTL.CD	Agriculture, forestry, and fishing, value added (current US$)	農林漁業附加價值（當年美元）	第一級產業 初級產業 經濟地理
+NV.AGR.TOTL.CN	Agriculture, forestry, and fishing, value added (current LCU)	農林漁業附加價值（當年本幣）	第一級產業 初級產業 經濟地理
+NV.AGR.TOTL.KD.ZG	Agriculture, forestry, and fishing, value added (annual % growth)	農林漁業附加價值（年成長率，%）	第一級產業 初級產業 經濟地理 年增率
+NV.AGR.TOTL.KD	Agriculture, forestry, and fishing, value added (constant 2015 US$)	農林漁業附加價值（2015 年不變美元）	第一級產業 初級產業 經濟地理
+NV.AGR.TOTL.KN	Agriculture, forestry, and fishing, value added (constant LCU)	農林漁業附加價值（不變價格本幣）	第一級產業 初級產業 經濟地理
+NV.AGR.TOTL.ZS	Agriculture, forestry, and fishing, value added (% of GDP)	農林漁業附加價值（占 GDP 比率，%）	國內生產毛額 國內生產總值 第一級產業 初級產業 經濟地理
+NV.IND.MANF.CD	Manufacturing, value added (current US$)	製造業附加價值（當年美元）	工業地理 經濟地理
+NV.IND.MANF.CN	Manufacturing, value added (current LCU)	製造業附加價值（當年本幣）	工業地理 經濟地理
+NV.IND.MANF.KD.ZG	Manufacturing, value added (annual % growth)	製造業附加價值（年成長率，%）	工業地理 經濟地理 年增率
+NV.IND.MANF.KD	Manufacturing, value added (constant 2015 US$)	製造業附加價值（2015 年不變美元）	工業地理 經濟地理
+NV.IND.MANF.KN	Manufacturing, value added (constant LCU)	製造業附加價值（不變價格本幣）	工業地理 經濟地理
+NV.IND.MANF.ZS	Manufacturing, value added (% of GDP)	製造業附加價值（占 GDP 比率，%）	國內生產毛額 國內生產總值 工業地理 經濟地理
+NV.MNF.CHEM.ZS.UN	Chemicals (% of value added in manufacturing)	化學製品附加價值占製造業附加價值比率（%）	工業地理 經濟地理
+NV.MNF.FBTO.ZS.UN	Food, beverages and tobacco (% of value added in manufacturing)	食品、飲料與菸草附加價值占製造業附加價值比率（%）	工業地理 經濟地理
+NV.MNF.MTRN.ZS.UN	Machinery and transport equipment (% of value added in manufacturing)	機械及運輸設備附加價值占製造業附加價值比率（%）	工業地理 經濟地理
+NV.MNF.OTHR.ZS.UN	Other manufacturing (% of value added in manufacturing)	其他製造業附加價值占製造業附加價值比率（%）	工業地理 經濟地理
+NV.MNF.TECH.ZS.UN	Medium and high-tech manufacturing value added (% manufacturing value added)	中高科技製造業附加價值占製造業附加價值比率（%）	工業地理 經濟地理
+NV.MNF.TXTL.ZS.UN	Textiles and clothing (% of value added in manufacturing)	紡織及成衣附加價值占製造業附加價值比率（%）	工業地理 經濟地理
+NV.SRV.EMPL.KD	Services, value added per worker (constant 2015 US$)	服務業每位就業者附加價值（2015 年不變美元）	第三級產業 三級產業 經濟地理
+NV.SRV.TOTL.CD	Services, value added (current US$)	服務業附加價值（當年美元）	第三級產業 三級產業 經濟地理
+NV.SRV.TOTL.CN	Services, value added (current LCU)	服務業附加價值（當年本幣）	第三級產業 三級產業 經濟地理
+NV.SRV.TOTL.KD.ZG	Services, value added (annual % growth)	服務業附加價值（年成長率，%）	第三級產業 三級產業 經濟地理 年增率
+NV.SRV.TOTL.KD	Services, value added (constant 2015 US$)	服務業附加價值（2015 年不變美元）	第三級產業 三級產業 經濟地理
+NV.SRV.TOTL.KN	Services, value added (constant LCU)	服務業附加價值（不變價格本幣）	第三級產業 三級產業 經濟地理
+NV.SRV.TOTL.ZS	Services, value added (% of GDP)	服務業附加價值（占 GDP 比率，%）	國內生產毛額 國內生產總值 第三級產業 三級產業 經濟地理
+NY.ADJ.NNTY.CD	Adjusted net national income (current US$)	調整後國民所得淨額（當年美元）	GNI 經濟地理
+NY.ADJ.NNTY.KD.ZG	Adjusted net national income (annual % growth)	調整後國民所得淨額（年成長率，%）	GNI 經濟地理 年增率
+NY.ADJ.NNTY.KD	Adjusted net national income (constant 2015 US$)	調整後國民所得淨額（2015 年不變美元）	GNI 經濟地理
+NY.ADJ.NNTY.PC.CD	Adjusted net national income per capita (current US$)	每人調整後國民所得淨額（當年美元）	GNI 經濟地理
+NY.ADJ.NNTY.PC.KD.ZG	Adjusted net national income per capita (annual % growth)	每人調整後國民所得淨額（年成長率，%）	GNI 經濟地理 年增率
+NY.ADJ.NNTY.PC.KD	Adjusted net national income per capita (constant 2015 US$)	每人調整後國民所得淨額（2015 年不變美元）	GNI 經濟地理
+NY.ADJ.SVNG.CD	Adjusted net savings, including particulate emission damage (current US$)	調整後淨儲蓄含懸浮微粒排放損害（當年美元）	空氣污染 PM2.5 經濟地理
+NY.ADJ.SVNG.GN.ZS	Adjusted net savings, including particulate emission damage (% of GNI)	調整後淨儲蓄含懸浮微粒排放損害（占 GNI 比率，%）	空氣污染 PM2.5 經濟地理
+NY.ADJ.SVNX.CD	Adjusted net savings, excluding particulate emission damage (current US$)	調整後淨儲蓄不含懸浮微粒排放損害（當年美元）	空氣污染 PM2.5 經濟地理
+NY.ADJ.SVNX.GN.ZS	Adjusted net savings, excluding particulate emission damage (% of GNI)	調整後淨儲蓄不含懸浮微粒排放損害（占 GNI 比率，%）	空氣污染 PM2.5 經濟地理
+NY.EXP.CAPM.KN	Exports as a capacity to import (constant LCU)	出口購買力（不變價格本幣）	經濟地理
+NY.GDP.COAL.RT.ZS	Coal rents (% of GDP)	煤炭資源租（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟地理
+NY.GDP.DEFL.ZS	GDP deflator (base year varies by country)	GDP 平減指數（基期因國而異）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.DISC.CN	Discrepancy in expenditure estimate of GDP (current LCU)	支出面 GDP 估計差額（當年本幣）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.DISC.KN	Discrepancy in expenditure estimate of GDP (constant LCU)	支出面 GDP 估計差額（不變價格本幣）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.FRST.RT.ZS	Forest rents (% of GDP)	森林資源租（占 GDP 比率，%）	森林資源 國內生產毛額 國內生產總值 經濟發展
+NY.GDP.MINR.RT.ZS	Mineral rents (% of GDP)	礦產資源租（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.MKTP.CD	GDP (current US$)	國內生產毛額 GDP（當年美元）	名目GDP 國內生產總值 經濟規模 國內生產毛額 經濟發展
+NY.GDP.MKTP.CN	GDP (current LCU)	國內生產毛額 GDP（當年本幣）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.MKTP.KD	GDP (constant 2015 US$)	國內生產毛額 GDP（2015 年不變美元）	國內生產毛額 國內生產總值 經濟發展 實質GDP
+NY.GDP.MKTP.KN	GDP (constant LCU)	國內生產毛額 GDP（不變價格本幣）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.MKTP.PP.CD	GDP, PPP (current international $)	國內生產毛額 GDP（購買力平價，當年國際元）	PPP 國內生產毛額 國內生產總值 經濟發展
+NY.GDP.MKTP.PP.KD	GDP, PPP (constant 2021 international $)	國內生產毛額 GDP（購買力平價，2021 年不變國際元）	PPP 國內生產毛額 國內生產總值 經濟發展
+NY.GDP.NGAS.RT.ZS	Natural gas rents (% of GDP)	天然氣資源租（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.PCAP.CD	GDP per capita (current US$)	每人國內生產毛額 GDP（當年美元）	人均GDP 人均國內生產毛額 平均每人GDP 名目GDP 國內生產毛額 國內生產總值 經濟發展
+NY.GDP.PCAP.CN	GDP per capita (current LCU)	每人國內生產毛額 GDP（當年本幣）	國內生產毛額 國內生產總值 人均GDP 人均國內生產毛額 經濟發展
+NY.GDP.PCAP.KD	GDP per capita (constant 2015 US$)	每人國內生產毛額 GDP（2015 年不變美元）	國內生產毛額 國內生產總值 人均GDP 人均國內生產毛額 經濟發展 實質人均GDP
+NY.GDP.PCAP.KN	GDP per capita (constant LCU)	每人國內生產毛額 GDP（不變價格本幣）	國內生產毛額 國內生產總值 人均GDP 人均國內生產毛額 經濟發展
+NY.GDP.PCAP.PP.CD	GDP per capita, PPP (current international $)	每人國內生產毛額 GDP（購買力平價，當年國際元）	PPP 國內生產毛額 國內生產總值 人均GDP 人均國內生產毛額 經濟發展
+NY.GDP.PCAP.PP.KD	GDP per capita, PPP (constant 2021 international $)	每人國內生產毛額 GDP（購買力平價，2021 年不變國際元）	PPP 國內生產毛額 國內生產總值 人均GDP 人均國內生產毛額 經濟發展
+NY.GDP.PETR.RT.ZS	Oil rents (% of GDP)	石油資源租（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟發展
+NY.GDP.TOTL.RT.ZS	Total natural resources rents (% of GDP)	天然資源租合計（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟發展
+NY.GDS.TOTL.CD	Gross domestic savings (current US$)	國內儲蓄毛額（當年美元）	經濟發展
+NY.GDS.TOTL.CN	Gross domestic savings (current LCU)	國內儲蓄毛額（當年本幣）	經濟發展
+NY.GDS.TOTL.ZS	Gross domestic savings (% of GDP)	國內儲蓄毛額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟發展
+NY.GDY.TOTL.KN	Gross domestic income (constant LCU)	國內所得毛額（不變價格本幣）	經濟發展
+NY.GNP.ATLS.CD	GNI, Atlas method (current US$)	國民所得毛額 GNI（世界銀行 Atlas 法）（當年美元）	GNI 經濟發展
+NY.GNP.MKTP.CD	GNI (current US$)	國民所得毛額 GNI（當年美元）	GNI 經濟發展
+NY.GNP.MKTP.CN	GNI (current LCU)	國民所得毛額 GNI（當年本幣）	GNI 經濟發展
+NY.GNP.MKTP.KD	GNI (constant 2015 US$)	國民所得毛額 GNI（2015 年不變美元）	GNI 經濟發展
+NY.GNP.MKTP.KN	GNI (constant LCU)	國民所得毛額 GNI（不變價格本幣）	GNI 經濟發展
+NY.GNP.MKTP.PP.CD	GNI, PPP (current international $)	國民所得毛額 GNI（購買力平價，當年國際元）	GNI PPP 經濟發展
+NY.GNP.MKTP.PP.KD	GNI, PPP (constant 2021 international $)	國民所得毛額 GNI（購買力平價，2021 年不變國際元）	GNI PPP 經濟發展
+NY.GNP.PCAP.CD	GNI per capita, Atlas method (current US$)	每人國民所得毛額 GNI（世界銀行 Atlas 法）（當年美元）	GNI 經濟發展 人均GNI 人均國民所得
+NY.GNP.PCAP.CN	GNI per capita (current LCU)	每人國民所得毛額 GNI（當年本幣）	GNI 經濟發展 人均GNI 人均國民所得
+NY.GNP.PCAP.KD	GNI per capita (constant 2015 US$)	每人國民所得毛額 GNI（2015 年不變美元）	GNI 經濟發展 人均GNI 人均國民所得
+NY.GNP.PCAP.KN	GNI per capita (constant LCU)	每人國民所得毛額 GNI（不變價格本幣）	GNI 經濟發展 人均GNI 人均國民所得
+NY.GNP.PCAP.PP.CD	GNI per capita, PPP (current international $)	每人國民所得毛額 GNI（購買力平價，當年國際元）	GNI PPP 經濟發展 人均GNI 人均國民所得
+NY.GNP.PCAP.PP.KD	GNI per capita, PPP (constant 2021 international $)	每人國民所得毛額 GNI（購買力平價，2021 年不變國際元）	GNI PPP 經濟發展 人均GNI 人均國民所得
+NY.GNS.ICTR.CD	Gross savings (current US$)	儲蓄毛額（當年美元）	經濟發展
+NY.GNS.ICTR.CN	Gross savings (current LCU)	儲蓄毛額（當年本幣）	經濟發展
+NY.GNS.ICTR.GN.ZS	Gross savings (% of GNI)	儲蓄毛額（占 GNI 比率，%）	經濟發展
+NY.GNS.ICTR.ZS	Gross savings (% of GDP)	儲蓄毛額（占 GDP 比率，%）	國內生產毛額 國內生產總值 經濟發展
+NY.TAX.NIND.CD	Taxes less subsidies on products (current US$)	產品稅減補貼（當年美元）	經濟發展
+NY.TAX.NIND.CN	Taxes less subsidies on products (current LCU)	產品稅減補貼（當年本幣）	經濟發展
+NY.TAX.NIND.KN	Taxes less subsidies on products (constant LCU)	產品稅減補貼（不變價格本幣）	經濟發展
+NY.TTF.GNFS.KN	Terms of trade adjustment (constant LCU)	貿易條件調整額（不變價格本幣）	經濟發展
+PA.NUS.ATLS	DEC alternative conversion factor (LCU per US$)	世界銀行 DEC 替代換算率（每美元折合本幣）	經濟發展
+PA.NUS.FCRF	Official exchange rate (LCU per US$, period average)	官方匯率（期間平均，每美元折合本幣）	經濟發展
+PA.NUS.GDP.PLI	Price level index (GDP)	國內生產毛額物價水準指數	經濟與債務
+PA.NUS.PPP	PPP conversion factor, GDP (LCU per international $)	GDP 購買力平價換算率（每國際元折合本幣）	PPP 國內生產毛額 國內生產總值
+PA.NUS.PRVT.PLI	Price level index (Households and NPISHs Final consumption expenditure)	家庭及服務家庭的非營利機構最終消費支出物價水準指數	經濟與債務
+PA.NUS.PRVT.PP	PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $)	家庭及服務家庭的非營利機構最終消費支出購買力平價換算率（每國際元折合本幣）	PPP
+PX.REX.REER	Real effective exchange rate index (2010 = 100)	實質有效匯率指數（2010 年＝100）	金融
+SE.ADT.1524.LT.FE.ZS	Literacy rate, youth female (% of females ages 15-24)	15–24 歲女性識字率（%）	教育程度 教育地理 教育發展
+SE.ADT.1524.LT.FM.ZS	Literacy rate, youth (ages 15-24), gender parity index (GPI)	15–24 歲識字率性別平等指數（女／男）	教育程度 教育地理 教育發展
+SE.ADT.1524.LT.MA.ZS	Literacy rate, youth male (% of males ages 15-24)	15–24 歲男性識字率（%）	教育程度 教育地理 教育發展
+SE.ADT.1524.LT.ZS	Literacy rate, youth total (% of people ages 15-24)	15–24 歲青年識字率（%）	教育程度 教育地理 教育發展
+SE.ADT.LITR.FE.ZS	Literacy rate, adult female (% of females ages 15 and above)	15 歲以上人口識字率｜女性（%）	教育程度 教育地理 教育發展
+SE.ADT.LITR.MA.ZS	Literacy rate, adult male (% of males ages 15 and above)	15 歲以上人口識字率｜男性（%）	教育程度 教育地理 教育發展
+SE.ADT.LITR.ZS	Literacy rate, adult total (% of people ages 15 and above)	15 歲以上人口識字率｜全體（%）	教育程度 教育地理 教育發展
+SE.COM.DURS	Compulsory education, duration (years)	義務教育年限	教育地理 教育發展
+SE.ENR.PRIM.FM.ZS	School enrollment, primary (gross), gender parity index (GPI)	初等教育粗在學率性別平等指數（女／男）	教育地理 教育發展
+SE.ENR.PRSC.FM.ZS	School enrollment, primary and secondary (gross), gender parity index (GPI)	初等與中等教育粗在學率性別平等指數（女／男）	教育地理 教育發展
+SE.ENR.SECO.FM.ZS	School enrollment, secondary (gross), gender parity index (GPI)	中等教育粗在學率性別平等指數（女／男）	教育地理 教育發展
+SE.ENR.TERT.FM.ZS	School enrollment, tertiary (gross), gender parity index (GPI)	高等教育粗在學率性別平等指數（女／男）	教育地理 教育發展
+SE.PRE.DURS	Preprimary education, duration (years)	學前教育年限	教育地理 教育發展
+SE.PRE.ENRL.TC.ZS	Pupil-teacher ratio, preprimary	學前教育生師比	教育地理 教育發展
+SE.PRE.ENRR.FE	School enrollment, preprimary, female (% gross)	學前教育粗在學率｜女性（%）	教育地理 教育發展
+SE.PRE.ENRR.MA	School enrollment, preprimary, male (% gross)	學前教育粗在學率｜男性（%）	教育地理 教育發展
+SE.PRE.ENRR	School enrollment, preprimary (% gross)	學前教育粗在學率｜全體（%）	教育地理 教育發展
+SE.PRE.TCAQ.FE.ZS	Trained teachers in preprimary education, female (% of female teachers)	學前教育受訓教師比率｜女性（%）	教育地理 教育發展
+SE.PRE.TCAQ.MA.ZS	Trained teachers in preprimary education, male (% of male teachers)	學前教育受訓教師比率｜男性（%）	教育地理 教育發展
+SE.PRE.TCAQ.ZS	Trained teachers in preprimary education (% of total teachers)	學前教育受訓教師比率｜全體（%）	教育地理 教育發展
+SE.PRM.AGES	Primary school starting age (years)	小學入學年齡（歲）	教育地理 教育發展
+SE.PRM.CMPT.FE.ZS	Primary completion rate, female (% of relevant age group)	初等教育完成率｜女性（%）	教育地理 教育發展
+SE.PRM.CMPT.MA.ZS	Primary completion rate, male (% of relevant age group)	初等教育完成率｜男性（%）	教育地理 教育發展
+SE.PRM.CMPT.ZS	Primary completion rate, total (% of relevant age group)	初等教育完成率｜全體（%）	教育地理 教育發展
+SE.PRM.CUAT.FE.ZS	Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative)	25 歲以上人口至少完成初等教育的累計比率｜女性（%）	教育地理 教育發展
+SE.PRM.CUAT.MA.ZS	Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative)	25 歲以上人口至少完成初等教育的累計比率｜男性（%）	教育地理 教育發展
+SE.PRM.CUAT.ZS	Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative)	25 歲以上人口至少完成初等教育的累計比率｜全體（%）	教育地理 教育發展
+SE.PRM.DURS	Primary education, duration (years)	初等教育年限	教育地理 教育發展
+SE.PRM.ENRL.FE.ZS	Primary education, pupils (% female)	小學女生占學生比率（%）	教育地理 教育發展
+SE.PRM.ENRL.TC.ZS	Pupil-teacher ratio, primary	初等教育生師比	教育地理 教育發展
+SE.PRM.ENRL	Primary education, pupils	小學學生人數	教育地理 教育發展
+SE.PRM.ENRR.FE	School enrollment, primary, female (% gross)	初等教育粗在學率｜女性（%）	教育地理 教育發展
+SE.PRM.ENRR.MA	School enrollment, primary, male (% gross)	初等教育粗在學率｜男性（%）	教育地理 教育發展
+SE.PRM.ENRR	School enrollment, primary (% gross)	初等教育粗在學率｜全體（%）	教育地理 教育發展
+SE.PRM.GINT.FE.ZS	Gross intake ratio in first grade of primary education, female (% of relevant age group)	小學一年級粗入學率｜女性（%）	就學率 教育地理 教育發展
+SE.PRM.GINT.MA.ZS	Gross intake ratio in first grade of primary education, male (% of relevant age group)	小學一年級粗入學率｜男性（%）	就學率 教育地理 教育發展
+SE.PRM.GINT.ZS	Gross intake ratio in first grade of primary education, total (% of relevant age group)	小學一年級粗入學率｜全體（%）	就學率 教育地理 教育發展
+SE.PRM.NENR.FE	School enrollment, primary, female (% net)	初等教育淨在學率｜女性（%）	教育地理 教育發展
+SE.PRM.NENR.MA	School enrollment, primary, male (% net)	初等教育淨在學率｜男性（%）	教育地理 教育發展
+SE.PRM.NENR	School enrollment, primary (% net)	初等教育淨在學率｜全體（%）	教育地理 教育發展
+SE.PRM.NINT.FE.ZS	Net intake rate in grade 1, female (% of official school-age population)	小學一年級淨入學率｜女性（%）	就學率 教育地理 教育發展
+SE.PRM.NINT.MA.ZS	Net intake rate in grade 1, male (% of official school-age population)	小學一年級淨入學率｜男性（%）	就學率 教育地理 教育發展
+SE.PRM.NINT.ZS	Net intake rate in grade 1 (% of official school-age population)	小學一年級淨入學率｜全體（%）	就學率 教育地理 教育發展
+SE.PRM.OENR.FE.ZS	Over-age students, primary, female (% of female enrollment)	小學超齡在學生比率｜女性（%）	教育地理 教育發展
+SE.PRM.OENR.MA.ZS	Over-age students, primary, male (% of male enrollment)	小學超齡在學生比率｜男性（%）	教育地理 教育發展
+SE.PRM.OENR.ZS	Over-age students, primary (% of enrollment)	小學超齡在學生比率｜全體（%）	教育地理 教育發展
+SE.PRM.PRIV.ZS	School enrollment, primary, private (% of total primary)	私立小學學生占小學生比率（%）	教育地理 教育發展
+SE.PRM.PRS5.FE.ZS	Persistence to grade 5, female (% of cohort)	小學同屆學生持續就讀至五年級比率｜女性（%）	教育地理 教育發展
+SE.PRM.PRS5.MA.ZS	Persistence to grade 5, male (% of cohort)	小學同屆學生持續就讀至五年級比率｜男性（%）	教育地理 教育發展
+SE.PRM.PRS5.ZS	Persistence to grade 5, total (% of cohort)	小學同屆學生持續就讀至五年級比率｜全體（%）	教育地理 教育發展
+SE.PRM.PRSL.FE.ZS	Persistence to last grade of primary, female (% of cohort)	小學同屆學生持續就讀至畢業年級比率｜女性（%）	教育地理 教育發展
+SE.PRM.PRSL.MA.ZS	Persistence to last grade of primary, male (% of cohort)	小學同屆學生持續就讀至畢業年級比率｜男性（%）	教育地理 教育發展
+SE.PRM.PRSL.ZS	Persistence to last grade of primary, total (% of cohort)	小學同屆學生持續就讀至畢業年級比率｜全體（%）	教育地理 教育發展
+SE.PRM.REPT.FE.ZS	Repeaters, primary, female (% of female enrollment)	小學留級生比率｜女性（%）	教育地理 教育發展
+SE.PRM.REPT.MA.ZS	Repeaters, primary, male (% of male enrollment)	小學留級生比率｜男性（%）	教育地理 教育發展
+SE.PRM.REPT.ZS	Repeaters, primary, total (% of total enrollment)	小學留級生比率｜全體（%）	教育地理 教育發展
+SE.PRM.TCAQ.FE.ZS	Trained teachers in primary education, female (% of female teachers)	初等教育受訓教師比率｜女性（%）	教育地理 教育發展
+SE.PRM.TCAQ.MA.ZS	Trained teachers in primary education, male (% of male teachers)	初等教育受訓教師比率｜男性（%）	教育地理 教育發展
+SE.PRM.TCAQ.ZS	Trained teachers in primary education (% of total teachers)	初等教育受訓教師比率｜全體（%）	教育地理 教育發展
+SE.PRM.TCHR.FE.ZS	Primary education, teachers (% female)	小學女性教師比率（%）	教育地理 教育發展
+SE.PRM.TCHR	Primary education, teachers	小學教師人數	教育地理 教育發展
+SE.PRM.TENR.FE	Adjusted net enrollment rate, primary, female (% of primary school age children)	初等教育調整後淨在學率｜女性（%）	教育地理 教育發展
+SE.PRM.TENR.MA	Adjusted net enrollment rate, primary, male (% of primary school age children)	初等教育調整後淨在學率｜男性（%）	教育地理 教育發展
+SE.PRM.TENR	Adjusted net enrollment rate, primary (% of primary school age children)	初等教育調整後淨在學率｜全體（%）	教育地理 教育發展
+SE.PRM.UNER.FE.ZS	Children out of school, female (% of female primary school age)	小學學齡兒童未在學比率｜女性（%）	教育地理 教育發展
+SE.PRM.UNER.FE	Children out of school, primary, female	小學學齡兒童未在學人數｜女性	教育地理 教育發展
+SE.PRM.UNER.MA.ZS	Children out of school, male (% of male primary school age)	小學學齡兒童未在學比率｜男性（%）	教育地理 教育發展
+SE.PRM.UNER.MA	Children out of school, primary, male	小學學齡兒童未在學人數｜男性	教育地理 教育發展
+SE.PRM.UNER.ZS	Children out of school (% of primary school age)	小學學齡兒童未在學比率｜全體（%）	教育地理 教育發展
+SE.PRM.UNER	Children out of school, primary	小學學齡兒童未在學人數｜全體	教育地理 教育發展
+SE.SEC.AGES	Lower secondary school starting age (years)	前期中等教育入學年齡（歲）	教育地理 教育發展
+SE.SEC.CMPT.LO.FE.ZS	Lower secondary completion rate, female (% of relevant age group)	前期中等教育完成率｜女性（%）	教育地理 教育發展
+SE.SEC.CMPT.LO.MA.ZS	Lower secondary completion rate, male (% of relevant age group)	前期中等教育完成率｜男性（%）	教育地理 教育發展
+SE.SEC.CMPT.LO.ZS	Lower secondary completion rate, total (% of relevant age group)	前期中等教育完成率｜全體（%）	教育地理 教育發展
+SE.SEC.CUAT.LO.FE.ZS	Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative)	25 歲以上人口至少完成前期中等教育的累計比率｜女性（%）	教育地理 教育發展
+SE.SEC.CUAT.LO.MA.ZS	Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative)	25 歲以上人口至少完成前期中等教育的累計比率｜男性（%）	教育地理 教育發展
+SE.SEC.CUAT.LO.ZS	Educational attainment, at least completed lower secondary, population 25+, total (%) (cumulative)	25 歲以上人口至少完成前期中等教育的累計比率｜全體（%）	教育地理 教育發展
+SE.SEC.CUAT.PO.FE.ZS	Educational attainment, at least completed post-secondary, population 25+, female (%) (cumulative)	25 歲以上人口至少完成中等後教育的累計比率｜女性（%）	教育地理 教育發展
+SE.SEC.CUAT.PO.MA.ZS	Educational attainment, at least completed post-secondary, population 25+, male (%) (cumulative)	25 歲以上人口至少完成中等後教育的累計比率｜男性（%）	教育地理 教育發展
+SE.SEC.CUAT.PO.ZS	Educational attainment, at least completed post-secondary, population 25+, total (%) (cumulative)	25 歲以上人口至少完成中等後教育的累計比率｜全體（%）	教育地理 教育發展
+SE.SEC.CUAT.UP.FE.ZS	Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative)	25 歲以上人口至少完成後期中等教育的累計比率｜女性（%）	教育地理 教育發展
+SE.SEC.CUAT.UP.MA.ZS	Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative)	25 歲以上人口至少完成後期中等教育的累計比率｜男性（%）	教育地理 教育發展
+SE.SEC.CUAT.UP.ZS	Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative)	25 歲以上人口至少完成後期中等教育的累計比率｜全體（%）	教育地理 教育發展
+SE.SEC.DURS	Secondary education, duration (years)	中等教育年限	教育地理 教育發展
+SE.SEC.ENRL.FE.ZS	Secondary education, pupils (% female)	中等教育女生比率（%）	教育地理 教育發展
+SE.SEC.ENRL.GC.FE.ZS	Secondary education, general pupils (% female)	普通中等教育女生比率（%）	教育地理 教育發展
+SE.SEC.ENRL.GC	Secondary education, general pupils	普通中等教育學生人數	教育地理 教育發展
+SE.SEC.ENRL.LO.TC.ZS	Pupil-teacher ratio, lower secondary	前期中等教育生師比	教育地理 教育發展
+SE.SEC.ENRL.TC.ZS	Pupil-teacher ratio, secondary	中等教育生師比	教育地理 教育發展
+SE.SEC.ENRL.UP.TC.ZS	Pupil-teacher ratio, upper secondary	後期中等教育生師比	教育地理 教育發展
+SE.SEC.ENRL.VO.FE.ZS	Secondary education, vocational pupils (% female)	中等職業教育女生比率（%）	教育地理 教育發展
+SE.SEC.ENRL.VO	Secondary education, vocational pupils	中等職業教育學生人數	教育地理 教育發展
+SE.SEC.ENRL	Secondary education, pupils	中等教育學生人數	教育地理 教育發展
+SE.SEC.ENRR.FE	School enrollment, secondary, female (% gross)	中等教育粗在學率｜女性（%）	教育地理 教育發展
+SE.SEC.ENRR.MA	School enrollment, secondary, male (% gross)	中等教育粗在學率｜男性（%）	教育地理 教育發展
+SE.SEC.ENRR	School enrollment, secondary (% gross)	中等教育粗在學率｜全體（%）	教育地理 教育發展
+SE.SEC.NENR.FE	School enrollment, secondary, female (% net)	中等教育淨在學率｜女性（%）	教育地理 教育發展
+SE.SEC.NENR.MA	School enrollment, secondary, male (% net)	中等教育淨在學率｜男性（%）	教育地理 教育發展
+SE.SEC.NENR	School enrollment, secondary (% net)	中等教育淨在學率｜全體（%）	教育地理 教育發展
+SE.SEC.PRIV.ZS	School enrollment, secondary, private (% of total secondary)	私立中等學校學生占中等教育學生比率（%）	教育地理 教育發展
+SE.SEC.PROG.FE.ZS	Progression to secondary school, female (%)	升入中等教育比率｜女性（%）	教育地理 教育發展
+SE.SEC.PROG.MA.ZS	Progression to secondary school, male (%)	升入中等教育比率｜男性（%）	教育地理 教育發展
+SE.SEC.PROG.ZS	Progression to secondary school (%)	升入中等教育比率｜全體（%）	教育地理 教育發展
+SE.SEC.TCAQ.FE.ZS	Trained teachers in secondary education, female (% of female teachers)	中等教育受訓教師比率｜女性（%）	教育地理 教育發展
+SE.SEC.TCAQ.LO.FE.ZS	Trained teachers in lower secondary education, female (% of female teachers)	前期中等教育受訓教師比率｜女性（%）	教育地理 教育發展
+SE.SEC.TCAQ.LO.MA.ZS	Trained teachers in lower secondary education, male (% of male teachers)	前期中等教育受訓教師比率｜男性（%）	教育地理 教育發展
+SE.SEC.TCAQ.LO.ZS	Trained teachers in lower secondary education (% of total teachers)	前期中等教育受訓教師比率｜全體（%）	教育地理 教育發展
+SE.SEC.TCAQ.MA.ZS	Trained teachers in secondary education, male (% of male teachers)	中等教育受訓教師比率｜男性（%）	教育地理 教育發展
+SE.SEC.TCAQ.UP.FE.ZS	Trained teachers in upper secondary education, female (% of female teachers)	後期中等教育受訓教師比率｜女性（%）	教育地理 教育發展
+SE.SEC.TCAQ.UP.MA.ZS	Trained teachers in upper secondary education, male (% of male teachers)	後期中等教育受訓教師比率｜男性（%）	教育地理 教育發展
+SE.SEC.TCAQ.UP.ZS	Trained teachers in upper secondary education (% of total teachers)	後期中等教育受訓教師比率｜全體（%）	教育地理 教育發展
+SE.SEC.TCAQ.ZS	Trained teachers in secondary education (% of total teachers)	中等教育受訓教師比率｜全體（%）	教育地理 教育發展
+SE.SEC.TCHR.FE.ZS	Secondary education, teachers (% female)	中等教育女性教師比率（%）	教育地理 教育發展
+SE.SEC.TCHR.FE	Secondary education, teachers, female	中等教育女性教師人數	教育地理 教育發展
+SE.SEC.TCHR	Secondary education, teachers	中等教育教師總人數	教育地理 教育發展
+SE.SEC.UNER.LO.FE.ZS	Adolescents out of school, female (% of female lower secondary school age)	前期中等教育學齡青少年未在學比率｜女性（%）	教育地理 教育發展
+SE.SEC.UNER.LO.MA.ZS	Adolescents out of school, male (% of male lower secondary school age)	前期中等教育學齡青少年未在學比率｜男性（%）	教育地理 教育發展
+SE.SEC.UNER.LO.ZS	Adolescents out of school (% of lower secondary school age)	前期中等教育學齡青少年未在學比率｜全體（%）	教育地理 教育發展
+SE.TER.CUAT.BA.FE.ZS	Educational attainment, at least Bachelor's or equivalent, population 25+, female (%) (cumulative)	25 歲以上人口至少完成學士或同等學歷的累計比率｜女性（%）	教育地理 教育發展
+SE.TER.CUAT.BA.MA.ZS	Educational attainment, at least Bachelor's or equivalent, population 25+, male (%) (cumulative)	25 歲以上人口至少完成學士或同等學歷的累計比率｜男性（%）	教育地理 教育發展
+SE.TER.CUAT.BA.ZS	Educational attainment, at least Bachelor's or equivalent, population 25+, total (%) (cumulative)	25 歲以上人口至少完成學士或同等學歷的累計比率｜全體（%）	教育地理 教育發展
+SE.TER.CUAT.DO.FE.ZS	Educational attainment, Doctoral or equivalent, population 25+, female (%) (cumulative)	25 歲以上人口至少完成博士或同等學歷的累計比率｜女性（%）	教育地理 教育發展
+SE.TER.CUAT.DO.MA.ZS	Educational attainment, Doctoral or equivalent, population 25+, male (%) (cumulative)	25 歲以上人口至少完成博士或同等學歷的累計比率｜男性（%）	教育地理 教育發展
+SE.TER.CUAT.DO.ZS	Educational attainment, Doctoral or equivalent, population 25+, total (%) (cumulative)	25 歲以上人口至少完成博士或同等學歷的累計比率｜全體（%）	教育地理 教育發展
+SE.TER.CUAT.MS.FE.ZS	Educational attainment, at least Master's or equivalent, population 25+, female (%) (cumulative)	25 歲以上人口至少完成碩士或同等學歷的累計比率｜女性（%）	教育地理 教育發展
+SE.TER.CUAT.MS.MA.ZS	Educational attainment, at least Master's or equivalent, population 25+, male (%) (cumulative)	25 歲以上人口至少完成碩士或同等學歷的累計比率｜男性（%）	教育地理 教育發展
+SE.TER.CUAT.MS.ZS	Educational attainment, at least Master's or equivalent, population 25+, total (%) (cumulative)	25 歲以上人口至少完成碩士或同等學歷的累計比率｜全體（%）	教育地理 教育發展
+SE.TER.CUAT.ST.FE.ZS	Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative)	25 歲以上人口至少完成短期高等教育的累計比率｜女性（%）	教育地理 教育發展
+SE.TER.CUAT.ST.MA.ZS	Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative)	25 歲以上人口至少完成短期高等教育的累計比率｜男性（%）	教育地理 教育發展
+SE.TER.CUAT.ST.ZS	Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative)	25 歲以上人口至少完成短期高等教育的累計比率｜全體（%）	教育地理 教育發展
+SE.TER.ENRL.TC.ZS	Pupil-teacher ratio, tertiary	高等教育生師比	教育地理 教育發展
+SE.TER.ENRR.FE	School enrollment, tertiary, female (% gross)	高等教育粗在學率｜女性（%）	教育地理 教育發展
+SE.TER.ENRR.MA	School enrollment, tertiary, male (% gross)	高等教育粗在學率｜男性（%）	教育地理 教育發展
+SE.TER.ENRR	School enrollment, tertiary (% gross)	高等教育粗在學率｜全體（%）	教育地理 教育發展
+SE.TER.TCHR.FE.ZS	Tertiary education, academic staff (% female)	高等教育女性教學人員比率（%）	教育地理 教育發展
+SE.XPD.CPRM.ZS	Current education expenditure, primary (% of total expenditure in primary public institutions)	公立初等教育機構經常支出占該類機構總支出比率（%）	教育地理 教育發展
+SE.XPD.CSEC.ZS	Current education expenditure, secondary (% of total expenditure in secondary public institutions)	公立中等教育機構經常支出占該類機構總支出比率（%）	教育地理 教育發展
+SE.XPD.CTER.ZS	Current education expenditure, tertiary (% of total expenditure in tertiary public institutions)	公立高等教育機構經常支出占該類機構總支出比率（%）	教育地理 教育發展
+SE.XPD.CTOT.ZS	Current education expenditure, total (% of total expenditure in public institutions)	公立各級教育機構經常支出占該類機構總支出比率（%）	教育地理 教育發展
+SE.XPD.PRIM.PC.ZS	Government expenditure per student, primary (% of GDP per capita)	初等教育每生政府支出占人均 GDP 比率（%）	國內生產毛額 國內生產總值 教育地理 教育發展
+SE.XPD.PRIM.ZS	Expenditure on primary education (% of government expenditure on education)	初等教育支出占政府教育支出比率（%）	教育地理 教育發展
+SE.XPD.SECO.PC.ZS	Government expenditure per student, secondary (% of GDP per capita)	中等教育每生政府支出占人均 GDP 比率（%）	國內生產毛額 國內生產總值 教育地理 教育發展
+SE.XPD.SECO.ZS	Expenditure on secondary education (% of government expenditure on education)	中等教育支出占政府教育支出比率（%）	教育地理 教育發展
+SE.XPD.TERT.PC.ZS	Government expenditure per student, tertiary (% of GDP per capita)	高等教育每生政府支出占人均 GDP 比率（%）	國內生產毛額 國內生產總值 教育地理 教育發展
+SE.XPD.TERT.ZS	Expenditure on tertiary education (% of government expenditure on education)	高等教育支出占政府教育支出比率（%）	教育地理 教育發展
+SE.XPD.TOTL.GB.ZS	Government expenditure on education, total (% of government expenditure)	政府教育支出占政府支出比率（%）	教育地理 教育發展
+SE.XPD.TOTL.GD.ZS	Government expenditure on education, total (% of GDP)	政府教育支出占 GDP 比率（%）	國內生產毛額 國內生產總值 教育地理 教育發展
+SG.GEN.PARL.ZS	Proportion of seats held by women in national parliaments (%)	女性國會議員席次比率（%）	性別
+SH.ALC.PCAP.FE.LI	Total alcohol consumption per capita, female (liters of pure alcohol, projected estimates, female 15+ years of age)	15 歲以上每人純酒精消費量（公升，推估）｜女性	健康地理 公共衛生
+SH.ALC.PCAP.LI	Total alcohol consumption per capita (liters of pure alcohol, projected estimates, 15+ years of age)	15 歲以上每人純酒精消費量（公升，推估）｜全體	健康地理 公共衛生
+SH.ALC.PCAP.MA.LI	Total alcohol consumption per capita, male (liters of pure alcohol, projected estimates, male 15+ years of age)	15 歲以上每人純酒精消費量（公升，推估）｜男性	健康地理 公共衛生
+SH.ANM.ALLW.ZS	Prevalence of anemia among women of reproductive age (% of women ages 15-49)	15–49 歲女性貧血盛行率（%）	健康地理 公共衛生
+SH.ANM.CHLD.ZS	Prevalence of anemia among children (% of children ages 6-59 months)	6–59 個月幼兒貧血盛行率（%）	健康地理 公共衛生
+SH.ANM.NPRG.ZS	Prevalence of anemia among non-pregnant women (% of women ages 15-49)	15–49 歲非孕女性貧血盛行率（%）	健康地理 公共衛生
+SH.DTH.0509	Number of deaths ages 5-9 years	5–9 歲死亡人數	健康地理 公共衛生
+SH.DTH.1014	Number of deaths ages 10-14 years	10–14 歲死亡人數	健康地理 公共衛生
+SH.DTH.1519	Number of deaths ages 15-19 years	15–19 歲死亡人數	健康地理 公共衛生
+SH.DTH.2024	Number of deaths ages 20-24 years	20–24 歲死亡人數	健康地理 公共衛生
+SH.DTH.COMM.ZS	Cause of death, by communicable diseases and maternal, prenatal and nutrition conditions (% of total)	傳染病及孕產、產前與營養因素占死因比率（%）	健康地理 公共衛生
+SH.DTH.IMRT	Number of infant deaths	嬰兒死亡人數	健康地理 公共衛生
+SH.DTH.INJR.ZS	Cause of death, by injury (% of total)	傷害占死因比率（%）	健康地理 公共衛生
+SH.DTH.MORT	Number of under-five deaths	未滿五歲死亡人數	健康地理 公共衛生
+SH.DTH.NCOM.ZS	Cause of death, by non-communicable diseases (% of total)	非傳染性疾病占死因比率（%）	健康地理 公共衛生
+SH.DTH.NMRT	Number of neonatal deaths	新生兒死亡人數	健康地理 公共衛生
+SH.DYN.0509	Probability of dying among children ages 5-9 years (per 1,000)	5–9 歲期間死亡機率（‰）	健康地理 公共衛生
+SH.DYN.1014	Probability of dying among adolescents ages 10-14 years (per 1,000)	10–14 歲期間死亡機率（‰）	健康地理 公共衛生
+SH.DYN.1519	Probability of dying among adolescents ages 15-19 years (per 1,000)	15–19 歲期間死亡機率（‰）	健康地理 公共衛生
+SH.DYN.2024	Probability of dying among youth ages 20-24 years (per 1,000)	20–24 歲期間死亡機率（‰）	健康地理 公共衛生
+SH.DYN.AIDS.FE.ZS	Women's share of population ages 15+ living with HIV (%)	15 歲以上 HIV 感染者中的女性比率（%）	健康地理 公共衛生
+SH.DYN.AIDS.ZS	Prevalence of HIV, total (% of population ages 15-49)	15–49 歲人口 HIV 盛行率（%）	健康地理 公共衛生
+SH.DYN.MORT.FE	Mortality rate, under-5, female (per 1,000 live births)	未滿五歲死亡率（每千名活產嬰兒）｜女性	健康地理 公共衛生
+SH.DYN.MORT.MA	Mortality rate, under-5, male (per 1,000 live births)	未滿五歲死亡率（每千名活產嬰兒）｜男性	健康地理 公共衛生
+SH.DYN.MORT	Mortality rate, under-5 (per 1,000 live births)	未滿五歲死亡率（每千名活產嬰兒）｜全體	健康地理 公共衛生
+SH.DYN.NCOM.FE.ZS	Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%)	30 至 70 歲間死於心血管疾病、癌症、糖尿病或慢性呼吸道疾病的機率｜女性（%）	健康地理 公共衛生
+SH.DYN.NCOM.MA.ZS	Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%)	30 至 70 歲間死於心血管疾病、癌症、糖尿病或慢性呼吸道疾病的機率｜男性（%）	健康地理 公共衛生
+SH.DYN.NCOM.ZS	Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%)	30 至 70 歲間死於心血管疾病、癌症、糖尿病或慢性呼吸道疾病的機率｜全體（%）	健康地理 公共衛生
+SH.DYN.NMRT	Mortality rate, neonatal (per 1,000 live births)	新生兒死亡率（每千名活產嬰兒）	健康地理 公共衛生
+SH.H2O.BASW.RU.ZS	People using at least basic drinking water services, rural (% of rural population)	可使用至少基本飲用水服務的人口比率｜鄉村（%）	農村 健康地理 公共衛生
+SH.H2O.BASW.UR.ZS	People using at least basic drinking water services, urban (% of urban population)	可使用至少基本飲用水服務的人口比率｜都市（%）	城市 健康地理 公共衛生
+SH.H2O.BASW.ZS	People using at least basic drinking water services (% of population)	可使用至少基本飲用水服務的人口比率｜全體（%）	健康地理 公共衛生
+SH.H2O.SMDW.RU.ZS	People using safely managed drinking water services, rural (% of rural population)	可使用安全管理飲用水服務的人口比率｜鄉村（%）	農村 健康地理 公共衛生
+SH.H2O.SMDW.UR.ZS	People using safely managed drinking water services, urban (% of urban population)	可使用安全管理飲用水服務的人口比率｜都市（%）	城市 健康地理 公共衛生
+SH.H2O.SMDW.ZS	People using safely managed drinking water services (% of population)	可使用安全管理飲用水服務的人口比率｜全體（%）	健康地理 公共衛生
+SH.HIV.0014	Children (0-14) living with HIV	0–14 歲 HIV 感染人數	健康地理 公共衛生
+SH.HIV.1524.FE.ZS	Prevalence of HIV, female (% ages 15-24)	15–24 歲女性 HIV 盛行率（%）	健康地理 公共衛生
+SH.HIV.1524.MA.ZS	Prevalence of HIV, male (% ages 15-24)	15–24 歲男性 HIV 盛行率（%）	健康地理 公共衛生
+SH.HIV.ARTC.ZS	Antiretroviral therapy coverage (% of people living with HIV)	HIV 感染者抗反轉錄病毒治療涵蓋率（%）	健康地理 公共衛生
+SH.HIV.INCD.14	Children (ages 0-14) newly infected with HIV	0–14 歲 HIV 新增感染人數	健康地理 公共衛生
+SH.HIV.INCD.TL.P3	Incidence of HIV, all (per 1,000 uninfected population)	HIV 發生率（每千名未感染者）	健康地理 公共衛生
+SH.HIV.INCD.TL	Adults (ages 15+) and children (ages 0-14) newly infected with HIV	全年齡 HIV 新增感染人數	健康地理 公共衛生
+SH.HIV.INCD.YG.P3	Incidence of HIV, ages 15-24 (per 1,000 uninfected population ages 15-24)	15–24 歲 HIV 發生率（每千名未感染者）	健康地理 公共衛生
+SH.HIV.INCD.YG	Young people (ages 15-24) newly infected with HIV	15–24 歲 HIV 新增感染人數	健康地理 公共衛生
+SH.HIV.INCD.ZS	Incidence of HIV, ages 15-49 (per 1,000 uninfected population ages 15-49)	15–49 歲 HIV 發生率（每千名未感染者）	健康地理 公共衛生
+SH.HIV.INCD	Adults (ages 15-49) newly infected with HIV	15–49 歲 HIV 新增感染人數	健康地理 公共衛生
+SH.HIV.PMTC.ZS	Antiretroviral therapy coverage for PMTCT (% of pregnant women living with HIV)	感染 HIV 孕婦預防母嬰傳染的抗反轉錄病毒治療涵蓋率（%）	健康地理 公共衛生
+SH.IMM.HEPB	Immunization, HepB3 (% of one-year-old children)	一歲幼兒 B 型肝炎疫苗第三劑接種率（%）	健康地理 公共衛生
+SH.IMM.IDPT	Immunization, DPT (% of children ages 12-23 months)	12–23 個月幼兒白喉、百日咳、破傷風疫苗接種率（%）	健康地理 公共衛生
+SH.IMM.MEAS	Immunization, measles (% of children ages 12-23 months)	12–23 個月幼兒麻疹疫苗接種率（%）	健康地理 公共衛生
+SH.MED.BEDS.ZS	Hospital beds (per 1,000 people)	每千人病床數	健康地理 公共衛生
+SH.MED.NUMW.P3	Nurses and midwives (per 1,000 people)	每千人護理及助產人員數	健康地理 公共衛生
+SH.MED.PHYS.ZS	Physicians (per 1,000 people)	每千人醫師數	健康地理 公共衛生
+SH.MLR.INCD.P3	Incidence of malaria (per 1,000 population at risk)	瘧疾發生率（每千名風險人口）	健康地理 公共衛生
+SH.MMR.DTHS	Number of maternal deaths	孕產婦死亡人數	健康地理 公共衛生
+SH.MMR.RISK.ZS	Lifetime risk of maternal death (%)	孕產婦終生死亡風險（%）	健康地理 公共衛生
+SH.MMR.RISK	Lifetime risk of maternal death (1 in: rate varies by country)	孕產婦終生死亡風險（每幾人有一人）	健康地理 公共衛生
+SH.PRG.ANEM	Prevalence of anemia among pregnant women (%)	孕婦貧血盛行率（%）	健康地理 公共衛生
+SH.SGR.CRSK.ZS	Risk of catastrophic expenditure for surgical care (% of people at risk)	手術費用造成災難性支出的風險（%）	健康地理 公共衛生
+SH.SGR.IRSK.ZS	Risk of impoverishing expenditure for surgical care (% of people at risk)	手術費用致貧風險（%）	健康地理 公共衛生
+SH.STA.ANVC.ZS	Pregnant women receiving prenatal care (%)	接受產前照護的孕婦比率（%）	健康地理 公共衛生
+SH.STA.BASS.RU.ZS	People using at least basic sanitation services, rural (% of rural population)	可使用至少基本環境衛生服務的人口比率｜鄉村（%）	農村 健康地理 公共衛生
+SH.STA.BASS.UR.ZS	People using at least basic sanitation services, urban (% of urban population)	可使用至少基本環境衛生服務的人口比率｜都市（%）	城市 健康地理 公共衛生
+SH.STA.BASS.ZS	People using at least basic sanitation services (% of population)	可使用至少基本環境衛生服務的人口比率｜全體（%）	健康地理 公共衛生
+SH.STA.BFED.ZS	Exclusive breastfeeding (% of children under 6 months)	未滿六個月嬰兒純母乳哺育率（%）	健康地理 公共衛生
+SH.STA.BRTC.ZS	Births attended by skilled health staff (% of total)	由專業醫護人員接生的出生比率（%）	健康地理 公共衛生
+SH.STA.BRTW.ZS	Low-birthweight babies (% of births)	低出生體重嬰兒比率（%）	健康地理 公共衛生
+SH.STA.HYGN.RU.ZS	People with basic handwashing facilities including soap and water, rural (% of rural population)	有肥皂與水等基本洗手設施的人口比率｜鄉村（%）	農村 健康地理 公共衛生
+SH.STA.HYGN.UR.ZS	People with basic handwashing facilities including soap and water, urban (% of urban population)	有肥皂與水等基本洗手設施的人口比率｜都市（%）	城市 健康地理 公共衛生
+SH.STA.HYGN.ZS	People with basic handwashing facilities including soap and water (% of population)	有肥皂與水等基本洗手設施的人口比率｜全體（%）	健康地理 公共衛生
+SH.STA.MALN.FE.ZS	Prevalence of underweight, weight for age, female (% of children under 5)	未滿五歲兒童體重過輕比率（依年齡別體重）｜女性（%）	健康地理 公共衛生
+SH.STA.MALN.MA.ZS	Prevalence of underweight, weight for age, male (% of children under 5)	未滿五歲兒童體重過輕比率（依年齡別體重）｜男性（%）	健康地理 公共衛生
+SH.STA.MALN.ZS	Prevalence of underweight, weight for age (% of children under 5)	未滿五歲兒童體重過輕比率（依年齡別體重）｜全體（%）	健康地理 公共衛生
+SH.STA.MMRT.NE	Maternal mortality ratio (national estimate, per 100,000 live births)	每十萬名活產嬰兒的孕產婦死亡數（各國估計）	健康地理 公共衛生
+SH.STA.MMRT	Maternal mortality ratio (modeled estimate, per 100,000 live births)	每十萬名活產嬰兒的孕產婦死亡數（模型估計）	健康地理 公共衛生
+SH.STA.ODFC.RU.ZS	People practicing open defecation, rural (% of rural population)	露天排便的人口比率｜鄉村（%）	農村 健康地理 公共衛生
+SH.STA.ODFC.UR.ZS	People practicing open defecation, urban (% of urban population)	露天排便的人口比率｜都市（%）	城市 健康地理 公共衛生
+SH.STA.ODFC.ZS	People practicing open defecation (% of population)	露天排便的人口比率｜全體（%）	健康地理 公共衛生
+SH.STA.ORCF.ZS	Diarrhea treatment (% of children under 5 receiving oral rehydration and continued feeding)	未滿五歲腹瀉兒童接受口服補液並持續餵食的比率（%）	健康地理 公共衛生
+SH.STA.ORTH	Diarrhea treatment (% of children under 5 who received ORS packet)	未滿五歲腹瀉兒童接受口服補液鹽包的比率（%）	健康地理 公共衛生
+SH.STA.OWGH.FE.ZS	Prevalence of overweight, weight for height, female (% of children under 5)	未滿五歲兒童過重比率（依身高別體重）｜女性（%）	健康地理 公共衛生
+SH.STA.OWGH.MA.ZS	Prevalence of overweight, weight for height, male (% of children under 5)	未滿五歲兒童過重比率（依身高別體重）｜男性（%）	健康地理 公共衛生
+SH.STA.OWGH.ZS	Prevalence of overweight, weight for height (% of children under 5)	未滿五歲兒童過重比率（依身高別體重）｜全體（%）	健康地理 公共衛生
+SH.STA.POIS.P5.FE	Mortality rate attributed to unintentional poisoning, female (per 100,000 female population)	意外中毒死亡率（每十萬人）｜女性	健康地理 公共衛生
+SH.STA.POIS.P5.MA	Mortality rate attributed to unintentional poisoning, male (per 100,000 male population)	意外中毒死亡率（每十萬人）｜男性	健康地理 公共衛生
+SH.STA.POIS.P5	Mortality rate attributed to unintentional poisoning (per 100,000 population)	意外中毒死亡率（每十萬人）｜全體	健康地理 公共衛生
+SH.STA.SMSS.RU.ZS	People using safely managed sanitation services, rural (% of rural population)	使用安全管理環境衛生服務的人口比率｜鄉村（%）	農村 健康地理 公共衛生
+SH.STA.SMSS.UR.ZS	People using safely managed sanitation services, urban (% of urban population)	使用安全管理環境衛生服務的人口比率｜都市（%）	城市 健康地理 公共衛生
+SH.STA.SMSS.ZS	People using safely managed sanitation services (% of population)	使用安全管理環境衛生服務的人口比率｜全體（%）	健康地理 公共衛生
+SH.STA.STNT.FE.ZS	Prevalence of stunting, height for age, female (% of children under 5)	未滿五歲兒童生長遲緩比率（依年齡別身高）｜女性（%）	健康地理 公共衛生
+SH.STA.STNT.MA.ZS	Prevalence of stunting, height for age, male (% of children under 5)	未滿五歲兒童生長遲緩比率（依年齡別身高）｜男性（%）	健康地理 公共衛生
+SH.STA.STNT.ZS	Prevalence of stunting, height for age (% of children under 5)	未滿五歲兒童生長遲緩比率（依年齡別身高）｜全體（%）	健康地理 公共衛生
+SH.STA.SUIC.FE.P5	Suicide mortality rate, female (per 100,000 female population)	自殺死亡率（每十萬人）｜女性	健康地理 公共衛生
+SH.STA.SUIC.MA.P5	Suicide mortality rate, male (per 100,000 male population)	自殺死亡率（每十萬人）｜男性	健康地理 公共衛生
+SH.STA.SUIC.P5	Suicide mortality rate (per 100,000 population)	自殺死亡率（每十萬人）｜全體	健康地理 公共衛生
+SH.STA.TRAF.P5	Mortality caused by road traffic injury (per 100,000 population)	道路交通傷害死亡率（每十萬人）	健康地理 公共衛生
+SH.STA.WAST.FE.ZS	Prevalence of wasting, weight for height, female (% of children under 5)	未滿五歲兒童消瘦比率（依身高別體重）｜女性（%）	健康地理 公共衛生
+SH.STA.WAST.MA.ZS	Prevalence of wasting, weight for height, male (% of children under 5)	未滿五歲兒童消瘦比率（依身高別體重）｜男性（%）	健康地理 公共衛生
+SH.STA.WAST.ZS	Prevalence of wasting, weight for height (% of children under 5)	未滿五歲兒童消瘦比率（依身高別體重）｜全體（%）	健康地理 公共衛生
+SH.SVR.WAST.FE.ZS	Prevalence of severe wasting, weight for height, female (% of children under 5)	未滿五歲兒童重度消瘦比率（依身高別體重）｜女性（%）	健康地理 公共衛生
+SH.SVR.WAST.MA.ZS	Prevalence of severe wasting, weight for height, male (% of children under 5)	未滿五歲兒童重度消瘦比率（依身高別體重）｜男性（%）	健康地理 公共衛生
+SH.SVR.WAST.ZS	Prevalence of severe wasting, weight for height (% of children under 5)	未滿五歲兒童重度消瘦比率（依身高別體重）｜全體（%）	健康地理 公共衛生
+SH.TBS.CURE.ZS	Tuberculosis treatment success rate (% of new cases)	結核病新病例治療成功率（%）	健康地理 公共衛生
+SH.TBS.DTEC.ZS	Tuberculosis case detection rate (%, all forms)	各類結核病病例發現率（%）	健康地理 公共衛生
+SH.TBS.INCD	Incidence of tuberculosis (per 100,000 people)	結核病發生率（每十萬人）	健康地理 公共衛生
+SH.VAC.TTNS.ZS	Newborns protected against tetanus (%)	新生兒受破傷風免疫保護比率（%）	健康地理 公共衛生
+SH.XPD.CHEX.GD.ZS	Current health expenditure (% of GDP)	經常性醫療保健支出占 GDP 比率（%）	國內生產毛額 國內生產總值 健康地理 公共衛生
+SH.XPD.CHEX.PC.CD	Current health expenditure per capita (current US$)	每人經常性醫療保健支出（當年美元）	健康地理 公共衛生
+SH.XPD.CHEX.PP.CD	Current health expenditure per capita, PPP (current international $)	每人經常性醫療保健支出（購買力平價，當年國際元）	PPP 健康地理 公共衛生
+SH.XPD.EHEX.CH.ZS	External health expenditure (% of current health expenditure)	外部來源醫療保健支出占經常性醫療保健支出比率（%）	健康地理 公共衛生
+SH.XPD.EHEX.PC.CD	External health expenditure per capita (current US$)	每人外部來源醫療保健支出（當年美元）	健康地理 公共衛生
+SH.XPD.EHEX.PP.CD	External health expenditure per capita, PPP (current international $)	每人外部來源醫療保健支出（購買力平價，當年國際元）	PPP 健康地理 公共衛生
+SH.XPD.GHED.CH.ZS	Domestic general government health expenditure (% of current health expenditure)	國內一般政府醫療保健支出占經常性醫療保健支出比率（%）	健康地理 公共衛生
+SH.XPD.GHED.GD.ZS	Domestic general government health expenditure (% of GDP)	國內一般政府醫療保健支出占 GDP 比率（%）	國內生產毛額 國內生產總值 健康地理 公共衛生
+SH.XPD.GHED.GE.ZS	Domestic general government health expenditure (% of general government expenditure)	國內一般政府醫療保健支出占一般政府支出比率（%）	健康地理 公共衛生
+SH.XPD.GHED.PC.CD	Domestic general government health expenditure per capita (current US$)	每人國內一般政府醫療保健支出（當年美元）	健康地理 公共衛生
+SH.XPD.GHED.PP.CD	Domestic general government health expenditure per capita, PPP (current international $)	每人國內一般政府醫療保健支出（購買力平價，當年國際元）	PPP 健康地理 公共衛生
+SH.XPD.OOPC.CH.ZS	Out-of-pocket expenditure (% of current health expenditure)	自付醫療費用占經常性醫療保健支出比率（%）	健康地理 公共衛生
+SH.XPD.OOPC.PC.CD	Out-of-pocket expenditure per capita (current US$)	每人自付醫療費用（當年美元）	健康地理 公共衛生
+SH.XPD.OOPC.PP.CD	Out-of-pocket expenditure per capita, PPP (current international $)	每人自付醫療費用（購買力平價，當年國際元）	PPP 健康地理 公共衛生
+SH.XPD.PVTD.CH.ZS	Domestic private health expenditure (% of current health expenditure)	國內民間醫療保健支出占經常性醫療保健支出比率（%）	健康地理 公共衛生
+SH.XPD.PVTD.PC.CD	Domestic private health expenditure per capita (current US$)	每人國內民間醫療保健支出（當年美元）	健康地理 公共衛生
+SH.XPD.PVTD.PP.CD	Domestic private health expenditure per capita, PPP (current international $)	每人國內民間醫療保健支出（購買力平價，當年國際元）	PPP 健康地理 公共衛生
+SH_UHC_FH40	Proportion of population facing financial hardship due to out-of-pocket health expenditure (%)	因自付醫療費用而面臨財務困難的人口比率（%）	健康地理 公共衛生
+SH_UHC_FH40_FURTHER	Proportion of population further impoverished due to out-of-pocket health expenditure, based on the societal poverty line (%)	因自付醫療費用而貧窮加深（社會貧窮線）的人口比率（%）	貧困 貧富差距 健康地理 公共衛生
+SH_UHC_FH40_IMPOV	Proportion of population facing impoverishing out-of-pocket health expenditure, based on the societal poverty line (%)	因自付醫療費用而陷入或加深貧窮（社會貧窮線）的人口比率（%）	貧困 貧富差距 健康地理 公共衛生
+SH_UHC_FH40_LARGE	Proportion of population facing large (but non-impoverishing) out-of-pocket health expenditure (%)	因自付醫療費用而負擔高額支出但未致貧的人口比率（%）	健康地理 公共衛生
+SH_UHC_FH40_PUSHED	Proportion of population pushed into poverty (based on the societal poverty line) due to out-of-pocket health expenditure (%)	因自付醫療費用而跌至社會貧窮線以下的人口比率（%）	貧困 貧富差距 健康地理 公共衛生
+SH_UHC_SCI	UHC service coverage index	全民健康覆蓋服務涵蓋指數｜總指數	健康地理 公共衛生
+SH_UHC_SCI_CAPACITY	UHC service coverage sub-index on service capacity and access	全民健康覆蓋服務涵蓋指數｜服務量能與可近性分項	健康地理 公共衛生
+SH_UHC_SCI_ID	UHC service coverage sub-index on infectious diseases	全民健康覆蓋服務涵蓋指數｜傳染病分項	健康地理 公共衛生
+SH_UHC_SCI_NCD	UHC service coverage sub-index on non-communicable diseases	全民健康覆蓋服務涵蓋指數｜非傳染性疾病分項	健康地理 公共衛生
+SH_UHC_SCI_RMNCH	UHC service coverage sub-index on reproductive, maternal, newborn and child health	全民健康覆蓋服務涵蓋指數｜生殖、孕產、新生兒及兒童健康分項	健康地理 公共衛生
+SI.DST.02ND.20	Income share held by second 20%	所得由低到高排序後第二個五分位人口的所得占比（%）	所得分配 經濟不平等
+SI.DST.03RD.20	Income share held by third 20%	所得由低到高排序後第三個五分位人口的所得占比（%）	所得分配 經濟不平等
+SI.DST.04TH.20	Income share held by fourth 20%	所得由低到高排序後第四個五分位人口的所得占比（%）	所得分配 經濟不平等
+SI.DST.05TH.20	Income share held by highest 20%	所得最高 20% 人口的所得占比（%）	所得分配 經濟不平等
+SI.DST.10TH.10	Income share held by highest 10%	所得最高 10% 人口的所得占比（%）	所得分配 經濟不平等
+SI.DST.50MD	Proportion of people living below 50 percent of median income (%)	所得低於所得中位數一半的人口比率（%）	所得分配 經濟不平等
+SI.DST.FRST.10	Income share held by lowest 10%	所得最低 10% 人口的所得占比（%）	所得分配 經濟不平等
+SI.DST.FRST.20	Income share held by lowest 20%	所得最低 20% 人口的所得占比（%）	所得分配 經濟不平等
+SI.POV.DDAY	Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population)	貧窮率（每日 3.00 國際元，2021 年購買力平價，%）	PPP 貧困 貧富差距 所得分配 經濟不平等
+SI.POV.GAPS	Poverty gap at $3.00 a day (2021 PPP) (%)	貧窮缺口率（每日 3.00 國際元，2021 年購買力平價，%）	PPP 貧困 貧富差距 所得分配 經濟不平等
+SI.POV.GINI	Gini index	吉尼指數（0 至 100）	吉尼係數 吉尼系數 所得分配 貧富差距 所得不均 經濟不平等
+SI.POV.LMIC.GP	Poverty gap at $4.20 a day (2021 PPP) (%)	貧窮缺口率（每日 4.20 國際元，2021 年購買力平價，%）	PPP 貧困 貧富差距 所得分配 經濟不平等
+SI.POV.LMIC	Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population)	貧窮率（每日 4.20 國際元，2021 年購買力平價，%）	PPP 貧困 貧富差距 所得分配 經濟不平等
+SI.POV.MPWB	Multidimensional poverty headcount ratio (World Bank) (% of population)	多維貧窮人口比率（世界銀行，%）	貧困 貧富差距 所得分配 經濟不平等
+SI.POV.NAHC	Poverty headcount ratio at national poverty lines (% of population)	依國家貧窮線計算的貧窮率（%）	貧困 貧富差距 所得分配 經濟不平等
+SI.POV.SOPO	Poverty headcount ratio at societal poverty line (% of population)	依社會貧窮線計算的貧窮率（%）	貧困 貧富差距 所得分配 經濟不平等
+SI.POV.UMIC.GP	Poverty gap at $8.30 a day (2021 PPP) (%)	貧窮缺口率（每日 8.30 國際元，2021 年購買力平價，%）	PPP 貧困 貧富差距 所得分配 經濟不平等
+SI.POV.UMIC	Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population)	貧窮率（每日 8.30 國際元，2021 年購買力平價，%）	PPP 貧困 貧富差距 所得分配 經濟不平等
+SI.SPR.PGAP	Prosperity gap (average shortfall from a prosperity standard of $28/day)	繁榮差距（相對每日 28 美元標準的平均差距）	所得分配 經濟不平等
+SL.AGR.EMPL.FE.ZS	Employment in agriculture, female (% of female employment) (modeled ILO estimate)	農業就業比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.AGR.EMPL.MA.ZS	Employment in agriculture, male (% of male employment) (modeled ILO estimate)	農業就業比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.AGR.EMPL.ZS	Employment in agriculture (% of total employment) (modeled ILO estimate)	農業就業比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.1524.SP.FE.NE.ZS	Employment to population ratio, ages 15-24, female (%) (national estimate)	15–24 歲就業人口比率｜女性（各國估計，%）	勞動市場 就業結構
+SL.EMP.1524.SP.FE.ZS	Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate)	15–24 歲就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.1524.SP.MA.NE.ZS	Employment to population ratio, ages 15-24, male (%) (national estimate)	15–24 歲就業人口比率｜男性（各國估計，%）	勞動市場 就業結構
+SL.EMP.1524.SP.MA.ZS	Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate)	15–24 歲就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.1524.SP.NE.ZS	Employment to population ratio, ages 15-24, total (%) (national estimate)	15–24 歲就業人口比率｜全體（各國估計，%）	勞動市場 就業結構
+SL.EMP.1524.SP.ZS	Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate)	15–24 歲就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.MPYR.FE.ZS	Employers, female (% of female employment) (modeled ILO estimate)	雇主占就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.MPYR.MA.ZS	Employers, male (% of male employment) (modeled ILO estimate)	雇主占就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.MPYR.ZS	Employers, total (% of total employment) (modeled ILO estimate)	雇主占就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.SELF.FE.ZS	Self-employed, female (% of female employment) (modeled ILO estimate)	自營就業者占就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.SELF.MA.ZS	Self-employed, male (% of male employment) (modeled ILO estimate)	自營就業者占就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.SELF.ZS	Self-employed, total (% of total employment) (modeled ILO estimate)	自營就業者占就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.SMGT.FE.ZS	Female share of employment in senior and middle management (%)	女性占高階及中階主管比率（%）	勞動市場 就業結構
+SL.EMP.TOTL.SP.FE.NE.ZS	Employment to population ratio, 15+, female (%) (national estimate)	15 歲以上就業人口比率｜女性（各國估計，%）	勞動市場 就業結構
+SL.EMP.TOTL.SP.FE.ZS	Employment to population ratio, 15+, female (%) (modeled ILO estimate)	15 歲以上就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.TOTL.SP.MA.NE.ZS	Employment to population ratio, 15+, male (%) (national estimate)	15 歲以上就業人口比率｜男性（各國估計，%）	勞動市場 就業結構
+SL.EMP.TOTL.SP.MA.ZS	Employment to population ratio, 15+, male (%) (modeled ILO estimate)	15 歲以上就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.TOTL.SP.NE.ZS	Employment to population ratio, 15+, total (%) (national estimate)	15 歲以上就業人口比率｜全體（各國估計，%）	勞動市場 就業結構
+SL.EMP.TOTL.SP.ZS	Employment to population ratio, 15+, total (%) (modeled ILO estimate)	15 歲以上就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.VULN.FE.ZS	Vulnerable employment, female (% of female employment) (modeled ILO estimate)	脆弱就業者占就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.VULN.MA.ZS	Vulnerable employment, male (% of male employment) (modeled ILO estimate)	脆弱就業者占就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.VULN.ZS	Vulnerable employment, total (% of total employment) (modeled ILO estimate)	脆弱就業者占就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.WORK.FE.ZS	Wage and salaried workers, female (% of female employment) (modeled ILO estimate)	受僱者占就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.WORK.MA.ZS	Wage and salaried workers, male (% of male employment) (modeled ILO estimate)	受僱者占就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.EMP.WORK.ZS	Wage and salaried workers, total (% of total employment) (modeled ILO estimate)	受僱者占就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.FAM.WORK.FE.ZS	Contributing family workers, female (% of female employment) (modeled ILO estimate)	無酬家屬工作者占就業人口比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.FAM.WORK.MA.ZS	Contributing family workers, male (% of male employment) (modeled ILO estimate)	無酬家屬工作者占就業人口比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.FAM.WORK.ZS	Contributing family workers, total (% of total employment) (modeled ILO estimate)	無酬家屬工作者占就業人口比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.GDP.PCAP.EM.KD	GDP per person employed (constant 2021 PPP $)	每位就業者 GDP（2021 年不變購買力平價國際元）	PPP 國內生產毛額 國內生產總值 勞動市場 就業結構
+SL.IND.EMPL.FE.ZS	Employment in industry, female (% of female employment) (modeled ILO estimate)	工業就業比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.IND.EMPL.MA.ZS	Employment in industry, male (% of male employment) (modeled ILO estimate)	工業就業比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.IND.EMPL.ZS	Employment in industry (% of total employment) (modeled ILO estimate)	工業就業比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.SRV.EMPL.FE.ZS	Employment in services, female (% of female employment) (modeled ILO estimate)	服務業就業比率｜女性（國際勞工組織模型估計，%）	第三級產業 三級產業 勞動市場 就業結構
+SL.SRV.EMPL.MA.ZS	Employment in services, male (% of male employment) (modeled ILO estimate)	服務業就業比率｜男性（國際勞工組織模型估計，%）	第三級產業 三級產業 勞動市場 就業結構
+SL.SRV.EMPL.ZS	Employment in services (% of total employment) (modeled ILO estimate)	服務業就業比率｜全體（國際勞工組織模型估計，%）	第三級產業 三級產業 勞動市場 就業結構
+SL.TLF.ACTI.1524.FE.NE.ZS	Labor force participation rate for ages 15-24, female (%) (national estimate)	15–24 歲勞動力參與率｜女性（各國估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.1524.FE.ZS	Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate)	15–24 歲勞動力參與率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.1524.MA.NE.ZS	Labor force participation rate for ages 15-24, male (%) (national estimate)	15–24 歲勞動力參與率｜男性（各國估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.1524.MA.ZS	Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate)	15–24 歲勞動力參與率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.1524.NE.ZS	Labor force participation rate for ages 15-24, total (%) (national estimate)	15–24 歲勞動力參與率｜全體（各國估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.1524.ZS	Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate)	15–24 歲勞動力參與率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.FE.ZS	Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate)	15–64 歲勞動力參與率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.MA.ZS	Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate)	15–64 歲勞動力參與率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.ACTI.ZS	Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate)	15–64 歲勞動力參與率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.ADVN.FE.ZS	Labor force with advanced education, female (% of female working-age population with advanced education)	高等教育程度工作年齡人口勞動力參與率｜女性（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.ADVN.MA.ZS	Labor force with advanced education, male (% of male working-age population with advanced education)	高等教育程度工作年齡人口勞動力參與率｜男性（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.ADVN.ZS	Labor force with advanced education (% of total working-age population with advanced education)	高等教育程度工作年齡人口勞動力參與率｜全體（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.BASC.FE.ZS	Labor force with basic education, female (% of female working-age population with basic education)	基礎教育程度工作年齡人口勞動力參與率｜女性（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.BASC.MA.ZS	Labor force with basic education, male (% of male working-age population with basic education)	基礎教育程度工作年齡人口勞動力參與率｜男性（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.BASC.ZS	Labor force with basic education (% of total working-age population with basic education)	基礎教育程度工作年齡人口勞動力參與率｜全體（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.CACT.FE.NE.ZS	Labor force participation rate, female (% of female population ages 15+) (national estimate)	15 歲以上勞動力參與率｜女性（各國估計，%）	勞動市場 就業結構
+SL.TLF.CACT.FE.ZS	Labor force participation rate, female (% of female population ages 15+) (modeled ILO estimate)	15 歲以上勞動力參與率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.CACT.FM.NE.ZS	Ratio of female to male labor force participation rate (%) (national estimate)	女性勞動力參與率相對男性比率（各國估計，%）	勞動市場 就業結構
+SL.TLF.CACT.FM.ZS	Ratio of female to male labor force participation rate (%) (modeled ILO estimate)	女性勞動力參與率相對男性比率（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.CACT.MA.NE.ZS	Labor force participation rate, male (% of male population ages 15+) (national estimate)	15 歲以上勞動力參與率｜男性（各國估計，%）	勞動市場 就業結構
+SL.TLF.CACT.MA.ZS	Labor force participation rate, male (% of male population ages 15+) (modeled ILO estimate)	15 歲以上勞動力參與率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.CACT.NE.ZS	Labor force participation rate, total (% of total population ages 15+) (national estimate)	15 歲以上勞動力參與率｜全體（各國估計，%）	勞動市場 就業結構
+SL.TLF.CACT.ZS	Labor force participation rate, total (% of total population ages 15+) (modeled ILO estimate)	15 歲以上勞動力參與率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.TLF.INTM.FE.ZS	Labor force with intermediate education, female (% of female working-age population with intermediate education)	中等教育程度工作年齡人口勞動力參與率｜女性（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.INTM.MA.ZS	Labor force with intermediate education, male (% of male working-age population with intermediate education)	中等教育程度工作年齡人口勞動力參與率｜男性（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.INTM.ZS	Labor force with intermediate education (% of total working-age population with intermediate education)	中等教育程度工作年齡人口勞動力參與率｜全體（%）	勞動年齡 勞動市場 就業結構
+SL.TLF.PART.FE.ZS	Part time employment, female (% of total female employment)	部分工時就業比率｜女性（%）	勞動市場 就業結構
+SL.TLF.PART.MA.ZS	Part time employment, male (% of total male employment)	部分工時就業比率｜男性（%）	勞動市場 就業結構
+SL.TLF.PART.ZS	Part time employment, total (% of total employment)	部分工時就業比率｜全體（%）	勞動市場 就業結構
+SL.TLF.TOTL.FE.ZS	Labor force, female (% of total labor force)	女性占勞動力比率（%）	勞動市場 就業結構
+SL.TLF.TOTL.IN	Labor force, total	勞動力總人數	勞動市場 就業結構
+SL.UEM.1524.FE.NE.ZS	Unemployment, youth female (% of female labor force ages 15-24) (national estimate)	15–24 歲青年失業率｜女性（各國估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.1524.FE.ZS	Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate)	15–24 歲青年失業率｜女性（國際勞工組織模型估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.1524.MA.NE.ZS	Unemployment, youth male (% of male labor force ages 15-24) (national estimate)	15–24 歲青年失業率｜男性（各國估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.1524.MA.ZS	Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate)	15–24 歲青年失業率｜男性（國際勞工組織模型估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.1524.NE.ZS	Unemployment, youth total (% of total labor force ages 15-24) (national estimate)	15–24 歲青年失業率｜全體（各國估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.1524.ZS	Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate)	15–24 歲青年失業率｜全體（國際勞工組織模型估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.ADVN.FE.ZS	Unemployment with advanced education, female (% of female labor force with advanced education)	高等教育程度勞動力失業率｜女性（%）	就業問題 勞動市場 就業結構
+SL.UEM.ADVN.MA.ZS	Unemployment with advanced education, male (% of male labor force with advanced education)	高等教育程度勞動力失業率｜男性（%）	就業問題 勞動市場 就業結構
+SL.UEM.ADVN.ZS	Unemployment with advanced education (% of total labor force with advanced education)	高等教育程度勞動力失業率｜全體（%）	就業問題 勞動市場 就業結構
+SL.UEM.BASC.FE.ZS	Unemployment with basic education, female (% of female labor force with basic education)	基礎教育程度勞動力失業率｜女性（%）	就業問題 勞動市場 就業結構
+SL.UEM.BASC.MA.ZS	Unemployment with basic education, male (% of male labor force with basic education)	基礎教育程度勞動力失業率｜男性（%）	就業問題 勞動市場 就業結構
+SL.UEM.BASC.ZS	Unemployment with basic education (% of total labor force with basic education)	基礎教育程度勞動力失業率｜全體（%）	就業問題 勞動市場 就業結構
+SL.UEM.INTM.FE.ZS	Unemployment with intermediate education, female (% of female labor force with intermediate education)	中等教育程度勞動力失業率｜女性（%）	就業問題 勞動市場 就業結構
+SL.UEM.INTM.MA.ZS	Unemployment with intermediate education, male (% of male labor force with intermediate education)	中等教育程度勞動力失業率｜男性（%）	就業問題 勞動市場 就業結構
+SL.UEM.INTM.ZS	Unemployment with intermediate education (% of total labor force with intermediate education)	中等教育程度勞動力失業率｜全體（%）	就業問題 勞動市場 就業結構
+SL.UEM.NEET.FE.ME.ZS	Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate)	未就學、未就業且未受訓的青年比率｜女性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.UEM.NEET.FE.ZS	Share of youth not in education, employment or training, female (% of female youth population)	未就學、未就業且未受訓的青年比率｜女性（%）	勞動市場 就業結構
+SL.UEM.NEET.MA.ME.ZS	Share of youth not in education, employment or training, male (% of male youth population)  (modeled ILO estimate)	未就學、未就業且未受訓的青年比率｜男性（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.UEM.NEET.MA.ZS	Share of youth not in education, employment or training, male (% of male youth population)	未就學、未就業且未受訓的青年比率｜男性（%）	勞動市場 就業結構
+SL.UEM.NEET.ME.ZS	Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate)	未就學、未就業且未受訓的青年比率｜全體（國際勞工組織模型估計，%）	勞動市場 就業結構
+SL.UEM.NEET.ZS	Share of youth not in education, employment or training, total (% of youth population)	未就學、未就業且未受訓的青年比率｜全體（%）	勞動市場 就業結構
+SL.UEM.TOTL.FE.NE.ZS	Unemployment, female (% of female labor force) (national estimate)	失業率｜女性（各國估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.TOTL.FE.ZS	Unemployment, female (% of female labor force) (modeled ILO estimate)	失業率｜女性（國際勞工組織模型估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.TOTL.MA.NE.ZS	Unemployment, male (% of male labor force) (national estimate)	失業率｜男性（各國估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.TOTL.MA.ZS	Unemployment, male (% of male labor force) (modeled ILO estimate)	失業率｜男性（國際勞工組織模型估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.TOTL.NE.ZS	Unemployment, total (% of total labor force) (national estimate)	失業率｜全體（各國估計，%）	就業問題 勞動市場 就業結構
+SL.UEM.TOTL.ZS	Unemployment, total (% of total labor force) (modeled ILO estimate)	失業率｜全體（國際勞工組織模型估計，%）	就業問題 勞動市場 就業結構
+SM.POP.ASYS.EA	Asylum-seekers by country or territory of asylum	尋求庇護人數（按庇護國家或地區）	人口遷移 國際移動
+SM.POP.ASYS.EO	Asylum-seekers by country or territory of origin	尋求庇護人數（按原屬國家或地區）	人口遷移 國際移動
+SM.POP.FDIP	Forcibly displaced people	被迫流離失所人數	人口遷移 國際移動
+SM.POP.NETM	Net migration	淨遷移人數	淨移民 社會增加 人口移動 遷徙 人口遷移 國際移動
+SM.POP.RHCR.EA	Refugees under the mandate of the UNHCR by country or territory of asylum	聯合國難民署職權範圍內難民人數（按庇護國家或地區）	被迫遷移 人口遷移 國際移動
+SM.POP.RHCR.EO	Refugees under the mandate of the UNHCR by country or territory of origin	聯合國難民署職權範圍內難民人數（按原屬國家或地區）	被迫遷移 人口遷移 國際移動
+SM.POP.TOTL.ZS	International migrant stock (% of population)	國際移民存量占人口比率（%）	人口遷移 國際移動
+SM.POP.TOTL	International migrant stock, total	國際移民存量（人）	跨國移民 人口移動 人口遷移 國際移動
+SN.ITK.DEFC.ZS	Prevalence of undernourishment (% of population)	營養不足人口比率（%）	糧食安全
+SN.ITK.MSFI.ZS	Prevalence of moderate or severe food insecurity in the population (%)	中度或重度糧食不安全人口比率（%）	糧食安全
+SN.ITK.SVFI.ZS	Prevalence of severe food insecurity in the population (%)	重度糧食不安全人口比率（%）	糧食安全
+SN.ITK.VITA.ZS	Vitamin A supplementation coverage rate (% of children ages 6-59 months)	6–59 個月幼兒維生素 A 補充涵蓋率（%）	人口與健康
+SP.ADO.TFRT	Adolescent fertility rate (births per 1,000 women ages 15-19)	青少女生育率（每千名 15–19 歲女性的出生數）	生育水準 人口變遷
+SP.DYN.AMRT.FE	Mortality rate, adult, female (per 1,000 female adults)	女性成人死亡率（‰）	人口變遷
+SP.DYN.AMRT.MA	Mortality rate, adult, male (per 1,000 male adults)	男性成人死亡率（‰）	人口變遷
+SP.DYN.CBRT.IN	Birth rate, crude (per 1,000 people)	粗出生率（‰）	出生率 少子化 少子女化 人口自然增加 人口變遷
+SP.DYN.CDRT.IN	Death rate, crude (per 1,000 people)	粗死亡率（‰）	死亡率 人口自然增加 人口變遷
+SP.DYN.CONM.ZS	Contraceptive prevalence, any modern method (% of married women ages 15-49)	15–49 歲已婚女性現代避孕方法使用率（%）	人口變遷
+SP.DYN.CONU.ZS	Contraceptive prevalence, any method (% of married women ages 15-49)	15–49 歲已婚女性任一避孕方法使用率（%）	人口變遷
+SP.DYN.IMRT.FE.IN	Mortality rate, infant, female (per 1,000 live births)	嬰兒死亡率（每千名活產嬰兒）｜女性	人口變遷
+SP.DYN.IMRT.IN	Mortality rate, infant (per 1,000 live births)	嬰兒死亡率（每千名活產嬰兒）｜全體	人口變遷
+SP.DYN.IMRT.MA.IN	Mortality rate, infant, male (per 1,000 live births)	嬰兒死亡率（每千名活產嬰兒）｜男性	人口變遷
+SP.DYN.TFRT.IN	Fertility rate, total (births per woman)	總生育率（每名女性平均生育子女數）	少子化 少子女化 總和生育率 生育水準 生育率 TFR 人口變遷
+SP.DYN.TO65.FE.ZS	Survival to age 65, female (% of cohort)	女性存活至 65 歲的比率（%）	人口變遷
+SP.DYN.TO65.MA.ZS	Survival to age 65, male (% of cohort)	男性存活至 65 歲的比率（%）	人口變遷
+SP.POP.0004.FE.5Y	Population ages 00-04, female (% of female population)	0–4 歲女性人口占全部女性人口比率（%）	人口變遷
+SP.POP.0004.MA.5Y	Population ages 00-04, male (% of male population)	0–4 歲男性人口占全部男性人口比率（%）	人口變遷
+SP.POP.0014.FE.IN	Population ages 0-14, female	0–14 歲女性人口數	人口結構 年齡結構 人口金字塔
+SP.POP.0014.FE.ZS	Population ages 0-14, female (% of female population)	0–14 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.0014.MA.IN	Population ages 0-14, male	0–14 歲男性人口數	人口結構 年齡結構 人口金字塔
+SP.POP.0014.MA.ZS	Population ages 0-14, male (% of male population)	0–14 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.0014.TO.ZS	Population ages 0-14 (% of total population)	0–14 歲人口占總人口比率（%）	幼年人口 人口結構 年齡結構 人口金字塔 幼年人口比例 少子化
+SP.POP.0014.TO	Population ages 0-14, total	0–14 歲人口數	幼年人口 人口結構 年齡結構 人口金字塔
+SP.POP.0509.FE.5Y	Population ages 05-09, female (% of female population)	5–9 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.0509.MA.5Y	Population ages 05-09, male (% of male population)	5–9 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1014.FE.5Y	Population ages 10-14, female (% of female population)	10–14 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1014.MA.5Y	Population ages 10-14, male (% of male population)	10–14 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1519.FE.5Y	Population ages 15-19, female (% of female population)	15–19 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1519.MA.5Y	Population ages 15-19, male (% of male population)	15–19 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1564.FE.IN	Population ages 15-64, female	15–64 歲女性人口數	人口結構 年齡結構 人口金字塔
+SP.POP.1564.FE.ZS	Population ages 15-64, female (% of female population)	15–64 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1564.MA.IN	Population ages 15-64, male	15–64 歲男性人口數	人口結構 年齡結構 人口金字塔
+SP.POP.1564.MA.ZS	Population ages 15-64, male (% of male population)	15–64 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.1564.TO.ZS	Population ages 15-64 (% of total population)	15–64 歲人口占總人口比率（%）	工作年齡人口 青壯年人口 人口結構 年齡結構 人口金字塔 人口紅利 勞動年齡人口
+SP.POP.1564.TO	Population ages 15-64, total	15–64 歲人口數	工作年齡人口 青壯年人口 人口結構 年齡結構 人口金字塔
+SP.POP.2024.FE.5Y	Population ages 20-24, female (% of female population)	20–24 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.2024.MA.5Y	Population ages 20-24, male (% of male population)	20–24 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.2529.FE.5Y	Population ages 25-29, female (% of female population)	25–29 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.2529.MA.5Y	Population ages 25-29, male (% of male population)	25–29 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.3034.FE.5Y	Population ages 30-34, female (% of female population)	30–34 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.3034.MA.5Y	Population ages 30-34, male (% of male population)	30–34 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.3539.FE.5Y	Population ages 35-39, female (% of female population)	35–39 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.3539.MA.5Y	Population ages 35-39, male (% of male population)	35–39 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.4044.FE.5Y	Population ages 40-44, female (% of female population)	40–44 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.4044.MA.5Y	Population ages 40-44, male (% of male population)	40–44 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.4549.FE.5Y	Population ages 45-49, female (% of female population)	45–49 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.4549.MA.5Y	Population ages 45-49, male (% of male population)	45–49 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.5054.FE.5Y	Population ages 50-54, female (% of female population)	50–54 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.5054.MA.5Y	Population ages 50-54, male (% of male population)	50–54 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.5559.FE.5Y	Population ages 55-59, female (% of female population)	55–59 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.5559.MA.5Y	Population ages 55-59, male (% of male population)	55–59 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.6064.FE.5Y	Population ages 60-64, female (% of female population)	60–64 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.6064.MA.5Y	Population ages 60-64, male (% of male population)	60–64 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.6569.FE.5Y	Population ages 65-69, female (% of female population)	65–69 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.6569.MA.5Y	Population ages 65-69, male (% of male population)	65–69 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.65UP.FE.IN	Population ages 65 and above, female	65 歲以上女性人口數	老年人口 高齡人口 人口結構 年齡結構 人口金字塔
+SP.POP.65UP.FE.ZS	Population ages 65 and above, female (% of female population)	65 歲以上女性人口占全部女性人口比率（%）	老年人口 高齡人口 人口結構 年齡結構 人口金字塔
+SP.POP.65UP.MA.IN	Population ages 65 and above, male	65 歲以上男性人口數	老年人口 高齡人口 人口結構 年齡結構 人口金字塔
+SP.POP.65UP.MA.ZS	Population ages 65 and above, male (% of male population)	65 歲以上男性人口占全部男性人口比率（%）	老年人口 高齡人口 人口結構 年齡結構 人口金字塔
+SP.POP.65UP.TO.ZS	Population ages 65 and above (% of total population)	65 歲以上人口占總人口比率（%）	人口老化 高齡化 老年人口比例 老年人口占比 高齡人口比例 高齡人口占比 高齡社會 老年人口 高齡人口 人口結構 年齡結構 人口金字塔 高齡化社會 老化程度
+SP.POP.65UP.TO	Population ages 65 and above, total	65 歲以上人口數	人口老化 高齡化 高齡人口數 老年人口數 老年人口 高齡人口 人口結構 年齡結構 人口金字塔
+SP.POP.7074.FE.5Y	Population ages 70-74, female (% of female population)	70–74 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.7074.MA.5Y	Population ages 70-74, male (% of male population)	70–74 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.7579.FE.5Y	Population ages 75-79, female (% of female population)	75–79 歲女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.7579.MA.5Y	Population ages 75-79, male (% of male population)	75–79 歲男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.80UP.FE.5Y	Population ages 80 and above, female (% of female population)	80 歲以上女性人口占全部女性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.80UP.MA.5Y	Population ages 80 and above, male (% of male population)	80 歲以上男性人口占全部男性人口比率（%）	人口結構 年齡結構 人口金字塔
+SP.POP.BRTH.MF	Sex ratio at birth (male births per female births)	出生性別比（每名女嬰對應男嬰數）	人口結構 年齡結構 人口金字塔
+SP.POP.DPND.OL	Age dependency ratio, old (% of working-age population)	扶老比（65 歲以上人口相對於 15–64 歲人口，%）	人口老化 高齡化 扶老比 老年扶養比 老年人口 高齡人口 工作年齡人口 青壯年人口 人口結構 年齡結構 人口金字塔
+SP.POP.DPND.YG	Age dependency ratio, young (% of working-age population)	扶幼比（0–14 歲人口相對於 15–64 歲人口，%）	扶幼比 幼年扶養比 幼年人口 工作年齡人口 青壯年人口 人口結構 年齡結構 人口金字塔
+SP.POP.DPND	Age dependency ratio (% of working-age population)	扶養比（幼年及老年人口相對於 15–64 歲人口，%）	扶養比 總扶養比 依賴比 工作年齡人口 青壯年人口 人口結構 年齡結構 人口金字塔 人口紅利
+SP.POP.GROW	Population growth (annual %)	人口年成長率（%）	人口增長率 人口成長率 人口變遷 年增率
+SP.POP.SCIE.RD.P6	Researchers in R&D (per million people)	每百萬人研究人員數	基礎設施
+SP.POP.TECH.RD.P6	Technicians in R&D (per million people)	每百萬人研發技術人員數	基礎設施
+SP.POP.TOTL.FE.IN	Population, female	女性人口數	人口與健康
+SP.POP.TOTL.FE.ZS	Population, female (% of total population)	女性占總人口比率（%）	人口與健康
+SP.POP.TOTL.MA.IN	Population, male	男性人口數	人口與健康
+SP.POP.TOTL.MA.ZS	Population, male (% of total population)	男性占總人口比率（%）	人口與健康
+SP.POP.TOTL	Population, total	總人口數	人口總數 人口規模 人口分布 總人口 人口總量
+SP.REG.BRTH.FE.ZS	Completeness of birth registration, female (%)	出生登記完整率｜女性（%）	人口與健康
+SP.REG.BRTH.MA.ZS	Completeness of birth registration, male (%)	出生登記完整率｜男性（%）	人口與健康
+SP.REG.BRTH.ZS	Completeness of birth registration (%)	出生登記完整率｜全體（%）	人口與健康
+SP.RUR.TOTL.ZG	Rural population growth (annual %)	鄉村人口年成長率（%）	農村 城鄉分布 年增率
+SP.RUR.TOTL.ZS	Rural population (% of total population)	鄉村人口占總人口比率（%）	鄉村人口比例 農村人口比率 農村 城鄉分布
+SP.RUR.TOTL	Rural population	鄉村人口數	農村 城鄉分布
+SP.URB.GROW	Urban population growth (annual %)	都市人口年成長率（%）	都市人口成長率 城市人口增長 城市 城鄉分布 年增率
+SP.URB.TOTL.IN.ZS	Urban population (% of total population)	都市人口占總人口比率（%）	都市化 都市化程度 都市化率 城市化 城市人口比例 都市人口比例 城市 城鄉分布 都市人口占比 都市人口比率
+SP.URB.TOTL	Urban population	都市人口數	都市人口數 城市人口數 城市 城鄉分布
+SP.UWT.TFRT	Unmet need for contraception (% of married women ages 15-49)	避孕需求未獲滿足的 15–49 歲已婚女性比率（%）	人口與健康
+ST.INT.ARVL	International tourism, number of arrivals	國際旅遊入境人次	觀光地理 國際旅遊
+ST.INT.DPRT	International tourism, number of departures	國際旅遊出境人次	觀光地理 國際旅遊
+ST.INT.RCPT.CD	International tourism, receipts (current US$)	國際旅遊收入（當年美元）	觀光地理 國際旅遊
+ST.INT.RCPT.XP.ZS	International tourism, receipts (% of total exports)	國際旅遊收入占出口總額比率（%）	觀光地理 國際旅遊
+ST.INT.TRNR.CD	International tourism, receipts for passenger transport items (current US$)	國際旅遊客運收入（當年美元）	觀光地理 國際旅遊
+ST.INT.TRNX.CD	International tourism, expenditures for passenger transport items (current US$)	國際旅遊客運支出（當年美元）	觀光地理 國際旅遊
+ST.INT.TVLR.CD	International tourism, receipts for travel items (current US$)	國際旅遊旅行項目收入（當年美元）	觀光地理 國際旅遊
+ST.INT.TVLX.CD	International tourism, expenditures for travel items (current US$)	國際旅遊旅行項目支出（當年美元）	觀光地理 國際旅遊
+ST.INT.XPND.CD	International tourism, expenditures (current US$)	國際旅遊支出（當年美元）	觀光地理 國際旅遊
+ST.INT.XPND.MP.ZS	International tourism, expenditures (% of total imports)	國際旅遊支出占進口總額比率（%）	觀光地理 國際旅遊
+TG.VAL.TOTL.GD.ZS	Merchandise trade (% of GDP)	商品貿易額占 GDP 比率（%）	國內生產毛額 國內生產總值 國際貿易 全球化
+TM.QTY.MRCH.XD.WD	Import volume index (2015 = 100)	進口數量指數（2015 年＝100）	國際貿易 全球化
+TM.TAX.MANF.BC.ZS	Binding coverage, manufactured products (%)	製成品關稅約束涵蓋率（%）	國際貿易 全球化
+TM.TAX.MANF.BR.ZS	Bound rate, simple mean, manufactured products (%)	製成品約束關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.MANF.SM.AR.ZS	Tariff rate, applied, simple mean, manufactured products (%)	製成品實施關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.MANF.SM.FN.ZS	Tariff rate, most favored nation, simple mean, manufactured products (%)	製成品最惠國關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.MANF.WM.AR.ZS	Tariff rate, applied, weighted mean, manufactured products (%)	製成品實施關稅加權平均稅率（%）	國際貿易 全球化
+TM.TAX.MANF.WM.FN.ZS	Tariff rate, most favored nation, weighted mean, manufactured products (%)	製成品最惠國關稅加權平均稅率（%）	國際貿易 全球化
+TM.TAX.MRCH.BC.ZS	Binding coverage, all products (%)	全部產品關稅約束涵蓋率（%）	國際貿易 全球化
+TM.TAX.MRCH.BR.ZS	Bound rate, simple mean, all products (%)	全部產品約束關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.MRCH.SM.AR.ZS	Tariff rate, applied, simple mean, all products (%)	全部產品實施關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.MRCH.SM.FN.ZS	Tariff rate, most favored nation, simple mean, all products (%)	全部產品最惠國關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.MRCH.WM.AR.ZS	Tariff rate, applied, weighted mean, all products (%)	全部產品實施關稅加權平均稅率（%）	國際貿易 全球化
+TM.TAX.MRCH.WM.FN.ZS	Tariff rate, most favored nation, weighted mean, all products (%)	全部產品最惠國關稅加權平均稅率（%）	國際貿易 全球化
+TM.TAX.TCOM.BC.ZS	Binding coverage, primary products (%)	初級產品關稅約束涵蓋率（%）	國際貿易 全球化
+TM.TAX.TCOM.BR.ZS	Bound rate, simple mean, primary products (%)	初級產品約束關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.TCOM.SM.AR.ZS	Tariff rate, applied, simple mean, primary products (%)	初級產品實施關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.TCOM.SM.FN.ZS	Tariff rate, most favored nation, simple mean, primary products (%)	初級產品最惠國關稅簡單平均稅率（%）	國際貿易 全球化
+TM.TAX.TCOM.WM.AR.ZS	Tariff rate, applied, weighted mean, primary products (%)	初級產品實施關稅加權平均稅率（%）	國際貿易 全球化
+TM.TAX.TCOM.WM.FN.ZS	Tariff rate, most favored nation, weighted mean, primary products (%)	初級產品最惠國關稅加權平均稅率（%）	國際貿易 全球化
+TM.UVI.MRCH.XD.WD	Import unit value index (2015 = 100)	進口單位價值指數（2015 年＝100）	國際貿易 全球化
+TM.VAL.AGRI.ZS.UN	Agricultural raw materials imports (% of merchandise imports)	農業原料占商品進口總額比率（%）	國際貿易 全球化
+TM.VAL.FOOD.ZS.UN	Food imports (% of merchandise imports)	食品占商品進口總額比率（%）	國際貿易 全球化
+TM.VAL.FUEL.ZS.UN	Fuel imports (% of merchandise imports)	燃料占商品進口總額比率（%）	國際貿易 全球化
+TM.VAL.ICTG.ZS.UN	ICT goods imports (% total goods imports)	資訊與通訊科技產品占商品進口總額比率（%）	國際貿易 全球化
+TM.VAL.INSF.ZS.WT	Insurance and financial services (% of commercial service imports)	保險及金融服務占商業服務進口總額比率（%）	國際貿易 全球化
+TM.VAL.MANF.ZS.UN	Manufactures imports (% of merchandise imports)	製成品占商品進口總額比率（%）	國際貿易 全球化
+TM.VAL.MMTL.ZS.UN	Ores and metals imports (% of merchandise imports)	礦砂及金屬占商品進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.AL.ZS	Merchandise imports from economies in the Arab World (% of total merchandise imports)	來自阿拉伯世界的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.CD.WT	Merchandise imports (current US$)	商品進口總額（當年美元）	國際貿易 全球化
+TM.VAL.MRCH.HI.ZS	Merchandise imports from high-income economies (% of total merchandise imports)	來自高所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.OR.ZS	Merchandise imports from low- and middle-income economies outside region (% of total merchandise imports)	來自區外中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.R1.ZS	Merchandise imports from low- and middle-income economies in East Asia & Pacific (% of total merchandise imports)	來自東亞與太平洋中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.R2.ZS	Merchandise imports from low- and middle-income economies in Europe & Central Asia (% of total merchandise imports)	來自歐洲與中亞中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.R3.ZS	Merchandise imports from low- and middle-income economies in Latin America & the Caribbean (% of total merchandise imports)	來自拉丁美洲與加勒比海中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.R4.ZS	Merchandise imports from low- and middle-income economies in Middle East & North Africa (% of total merchandise imports)	來自中東與北非中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.R5.ZS	Merchandise imports from low- and middle-income economies in South Asia (% of total merchandise imports)	來自南亞中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.R6.ZS	Merchandise imports from low- and middle-income economies in Sub-Saharan Africa (% of total merchandise imports)	來自撒哈拉以南非洲中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.RS.ZS	Merchandise imports by the reporting economy, residual (% of total merchandise imports)	申報經濟體商品進口剩餘項占比（%）	國際貿易 全球化
+TM.VAL.MRCH.WL.CD	Merchandise imports by the reporting economy (current US$)	申報經濟體商品進口額（當年美元）	國際貿易 全球化
+TM.VAL.MRCH.WR.ZS	Merchandise imports from low- and middle-income economies within region (% of total merchandise imports)	來自區內中低所得經濟體的商品占進口總額比率（%）	國際貿易 全球化
+TM.VAL.MRCH.XD.WD	Import value index (2015 = 100)	進口金額指數（2015 年＝100）	國際貿易 全球化
+TM.VAL.OTHR.ZS.WT	Computer, communications and other services (% of commercial service imports)	電腦、通訊及其他服務占商業服務進口比率（%）	國際貿易 全球化
+TM.VAL.SERV.CD.WT	Commercial service imports (current US$)	商業服務進口額（當年美元）	國際貿易 全球化
+TM.VAL.TRAN.ZS.WT	Transport services (% of commercial service imports)	運輸服務占商業服務進口比率（%）	國際貿易 全球化
+TM.VAL.TRVL.ZS.WT	Travel services (% of commercial service imports)	旅行服務占商業服務進口比率（%）	國際貿易 全球化
+TT.PRI.MRCH.XD.WD	Net barter terms of trade index (2015 = 100)	淨商品貿易條件指數（2015 年＝100）	國際貿易 全球化
+TX.MNF.TECH.ZS.UN	Medium and high-tech exports (% manufactured exports)	中高科技產品占製成品出口比率（%）	國際貿易 全球化
+TX.QTY.MRCH.XD.WD	Export volume index (2015 = 100)	出口數量指數（2015 年＝100）	國際貿易 全球化
+TX.UVI.MRCH.XD.WD	Export unit value index (2015 = 100)	出口單位價值指數（2015 年＝100）	國際貿易 全球化
+TX.VAL.AGRI.ZS.UN	Agricultural raw materials exports (% of merchandise exports)	農業原料占商品出口總額比率（%）	國際貿易 全球化
+TX.VAL.FOOD.ZS.UN	Food exports (% of merchandise exports)	食品占商品出口總額比率（%）	國際貿易 全球化
+TX.VAL.FUEL.ZS.UN	Fuel exports (% of merchandise exports)	燃料占商品出口總額比率（%）	國際貿易 全球化
+TX.VAL.ICTG.ZS.UN	ICT goods exports (% of total goods exports)	資訊與通訊科技產品占商品出口總額比率（%）	國際貿易 全球化
+TX.VAL.INSF.ZS.WT	Insurance and financial services (% of commercial service exports)	保險及金融服務占商業服務出口總額比率（%）	國際貿易 全球化
+TX.VAL.MANF.ZS.UN	Manufactures exports (% of merchandise exports)	製成品占商品出口總額比率（%）	國際貿易 全球化
+TX.VAL.MMTL.ZS.UN	Ores and metals exports (% of merchandise exports)	礦砂及金屬占商品出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.AL.ZS	Merchandise exports to economies in the Arab World (% of total merchandise exports)	銷往阿拉伯世界的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.CD.WT	Merchandise exports (current US$)	商品出口總額（當年美元）	國際貿易 全球化
+TX.VAL.MRCH.HI.ZS	Merchandise exports to high-income economies (% of total merchandise exports)	銷往高所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.OR.ZS	Merchandise exports to low- and middle-income economies outside region (% of total merchandise exports)	銷往區外中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.R1.ZS	Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports)	銷往東亞與太平洋中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.R2.ZS	Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports)	銷往歐洲與中亞中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.R3.ZS	Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports)	銷往拉丁美洲與加勒比海中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.R4.ZS	Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports)	銷往中東與北非中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.R5.ZS	Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports)	銷往南亞中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.R6.ZS	Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports)	銷往撒哈拉以南非洲中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.RS.ZS	Merchandise exports by the reporting economy, residual (% of total merchandise exports)	申報經濟體商品出口剩餘項占比（%）	國際貿易 全球化
+TX.VAL.MRCH.WL.CD	Merchandise exports by the reporting economy (current US$)	申報經濟體商品出口額（當年美元）	國際貿易 全球化
+TX.VAL.MRCH.WR.ZS	Merchandise exports to low- and middle-income economies within region (% of total merchandise exports)	銷往區內中低所得經濟體的商品占出口總額比率（%）	國際貿易 全球化
+TX.VAL.MRCH.XD.WD	Export value index (2015 = 100)	出口金額指數（2015 年＝100）	國際貿易 全球化
+TX.VAL.OTHR.ZS.WT	Computer, communications and other services (% of commercial service exports)	電腦、通訊及其他服務占商業服務出口比率（%）	國際貿易 全球化
+TX.VAL.SERV.CD.WT	Commercial service exports (current US$)	商業服務出口額（當年美元）	國際貿易 全球化
+TX.VAL.TECH.CD	High-technology exports (current US$)	高科技產品出口額（當年美元）	國際貿易 全球化
+TX.VAL.TECH.MF.ZS	High-technology exports (% of manufactured exports)	高科技產品占製成品出口比率（%）	國際貿易 全球化
+TX.VAL.TRAN.ZS.WT	Transport services (% of commercial service exports)	運輸服務占商業服務出口比率（%）	國際貿易 全球化
+TX.VAL.TRVL.ZS.WT	Travel services (% of commercial service exports)	旅行服務占商業服務出口比率（%）	國際貿易 全球化
+VC.BTL.DETH	Battle-related deaths (number of people)	戰鬥相關死亡人數	社會安全
+VC.IDP.NWCV	Internally displaced persons, new displacement associated with conflict and violence (number of cases)	衝突與暴力造成的境內新增流離失所人次	社會安全
+VC.IDP.NWDS	Internally displaced persons, new displacement associated with disasters (number of cases)	災害造成的境內新增流離失所人次	社會安全
+VC.IHR.PSRC.FE.P5	Intentional homicides, female (per 100,000 female)	故意殺人被害死亡率（每十萬人）｜女性	社會安全
+VC.IHR.PSRC.MA.P5	Intentional homicides, male (per 100,000 male)	故意殺人被害死亡率（每十萬人）｜男性	社會安全
+VC.IHR.PSRC.P5	Intentional homicides (per 100,000 people)	故意殺人被害死亡率（每十萬人）｜全體	社會安全
+per_allsp.adq_pop_tot	Adequacy of social protection and labor programs (% of total welfare of beneficiary households)	社會保護與勞動計畫給付充分性（占受益家庭福利比率，%）	社會福利 社會保障
+per_allsp.ben_q1_tot	Benefit incidence of social protection and labor programs to poorest quintile (% of total SPL benefits)	社會保護與勞動計畫中最貧窮五分之一人口的給付占比（%）	貧困 貧富差距 社會福利 社會保障
+per_allsp.cov_pop_tot	Coverage of social protection and labor programs (% of population)	社會保護與勞動計畫人口涵蓋率（%）	社會福利 社會保障
+per_sa_allsa.adq_pop_tot	Adequacy of social safety net programs (% of total welfare of beneficiary households)	社會安全網計畫給付充分性（占受益家庭福利比率，%）	社會福利 社會保障
+per_sa_allsa.ben_q1_tot	Benefit incidence of social safety net programs to poorest quintile (% of total safety net benefits)	社會安全網計畫中最貧窮五分之一人口的給付占比（%）	貧困 貧富差距 社會福利 社會保障
+per_sa_allsa.cov_pop_tot	Coverage of social safety net programs (% of population)	社會安全網計畫人口涵蓋率（%）	社會福利 社會保障
+per_sa_allsa.cov_q1_tot	Coverage of social safety net programs in poorest quintile (% of population)	社會安全網計畫涵蓋率｜福利分組由低至高最低組（五等分，%）	社會福利 社會保障
+per_sa_allsa.cov_q2_tot	Coverage of social safety net programs in 2nd quintile (% of population)	社會安全網計畫涵蓋率｜福利分組由低至高第二組（五等分，%）	社會福利 社會保障
+per_sa_allsa.cov_q3_tot	Coverage of social safety net programs in 3rd quintile (% of population)	社會安全網計畫涵蓋率｜福利分組由低至高第三組（五等分，%）	社會福利 社會保障
+per_sa_allsa.cov_q4_tot	Coverage of social safety net programs in 4th quintile (% of population)	社會安全網計畫涵蓋率｜福利分組由低至高第四組（五等分，%）	社會福利 社會保障
+per_sa_allsa.cov_q5_tot	Coverage of social safety net programs in richest quintile (% of population)	社會安全網計畫涵蓋率｜福利分組由低至高最高組（五等分，%）	社會福利 社會保障
+per_si_allsi.adq_pop_tot	Adequacy of social insurance programs (% of total welfare of beneficiary households)	社會保險計畫給付充分性（占受益家庭福利比率，%）	社會福利 社會保障
+per_si_allsi.ben_q1_tot	Benefit incidence of social insurance programs to poorest quintile (% of total social insurance benefits)	社會保險計畫中最貧窮五分之一人口的給付占比（%）	貧困 貧富差距 社會福利 社會保障
+per_si_allsi.cov_pop_tot	Coverage of social insurance programs (% of population)	社會保險計畫人口涵蓋率（%）	社會福利 社會保障
+per_si_allsi.cov_q1_tot	Coverage of social insurance programs in poorest quintile (% of population)	社會保險計畫涵蓋率｜福利分組由低至高最低組（五等分，%）	社會福利 社會保障
+per_si_allsi.cov_q2_tot	Coverage of social insurance programs in 2nd quintile (% of population)	社會保險計畫涵蓋率｜福利分組由低至高第二組（五等分，%）	社會福利 社會保障
+per_si_allsi.cov_q3_tot	Coverage of social insurance programs in 3rd quintile (% of population)	社會保險計畫涵蓋率｜福利分組由低至高第三組（五等分，%）	社會福利 社會保障
+per_si_allsi.cov_q4_tot	Coverage of social insurance programs in 4th quintile (% of population)	社會保險計畫涵蓋率｜福利分組由低至高第四組（五等分，%）	社會福利 社會保障
+per_si_allsi.cov_q5_tot	Coverage of social insurance programs in richest quintile (% of population)	社會保險計畫涵蓋率｜福利分組由低至高最高組（五等分，%）	社會福利 社會保障

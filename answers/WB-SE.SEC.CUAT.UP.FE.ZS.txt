@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 172 筆。本頁代碼 ABW 至 TUR。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.UP.FE.ZS.txt
+第 1/2 頁，本頁 171 筆。本頁代碼 ABW 至 TUN。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.UP.FE.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.UP.FE.ZS--2.txt
-教育｜Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative) · WB-SE.SEC.CUAT.UP.FE.ZS
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female population ages 25+ · 186 筆
+25 歲以上人口至少完成後期中等教育的累計比率｜女性（%） ｜ 教育｜Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative) · WB-SE.SEC.CUAT.UP.FE.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 186 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -195,4 +195,3 @@ Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.U
 東加	TON	缺值	缺值	缺值	缺值	65.080322265625	缺值	缺值	68.5894470214844	缺值	缺值	缺值	缺值
 千里達及托巴哥	TTO	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	65.1747589111328	缺值	缺值	68.0405502319336
 突尼西亞	TUN	缺值	26.6039257049561	32.8333930969238	缺值	缺值	缺值	缺值	22.6109447479248	缺值	19.730899810791	缺值	缺值
-土耳其	TUR	9.13864231109619	15.6406402587891	23.5827598571777	30.4469699859619	缺值	35.9632682800293	缺值	32.2902641296387	33.8728675842285	35.7886924743652	37.1643142700195	38.5503196716309

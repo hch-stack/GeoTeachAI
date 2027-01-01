@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 130 筆。本頁代碼 AFG 至 TGO。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.DOMO.ZG.M3.txt
+第 1/2 頁，本頁 129 筆。本頁代碼 AFG 至 TCD。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.DOMO.ZG.M3.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-FM.AST.DOMO.ZG.M3--2.txt
-金融｜Claims on other sectors of the domestic economy (annual growth as % of broad money) · WB-FM.AST.DOMO.ZG.M3
-2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % · 151 筆
+對國內其他部門債權年增額占廣義貨幣比率（%） ｜ 金融｜Claims on other sectors of the domestic economy (annual growth as % of broad money) · WB-FM.AST.DOMO.ZG.M3
+2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 151 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -152,4 +152,3 @@ Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-FM.AST.DOMO.Z
 塞席爾	SYC	4.209281791553944	8.082741202014972	5.238366573669033	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 敘利亞	SYR	9.304389520094592	10.25686508199506	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 查德	TCD	20.08184019624838	9.330041977215918	2.651086703367978	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
-多哥	TGO	11.156687704976644	5.9190613179142995	18.5996523714994	3.092289479991956	4.379541642933947	0.23274794293924053	5.938485740087746	10.550674199921517	2.8835947266941466	3.552053227550794	-1.1289189920527796

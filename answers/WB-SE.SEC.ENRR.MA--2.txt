@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 18 筆。本頁代碼 TUV 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRR.MA.txt
-教育｜School enrollment, secondary, male (% gross) · WB-SE.SEC.ENRR.MA
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of male population in the 5-year age group immediately following primary education · 207 筆
+第 2/2 頁，本頁 17 筆。本頁代碼 TZA 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.ENRR.MA.txt
+中等教育粗在學率｜男性（%） ｜ 教育｜School enrollment, secondary, male (% gross) · WB-SE.SEC.ENRR.MA
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 207 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -25,7 +25,6 @@ Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR.M
 Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.ENRR.MA&plot=2025
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	1990	1995	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
-吐瓦魯	TUV	85.64103	缺值	缺值	缺值	缺值	79.12814	71.84066	75.4902	74.6799431	81.96248196	84.93353028	82.95964126	78.57142857	86.80351906
 坦尚尼亞	TZA	缺值	5.57738	缺值	缺值	35.17149	26.2694	28.0322213	29.17606668	29.68474019	27.26459	缺值	缺值	缺值	缺值
 烏干達	UGA	14.10591	缺值	缺值	缺值	28.83012381	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值	缺值
 烏克蘭	UKR	缺值	缺值	94.23235	94.40928	97.83827	85.91755	80.84534	79.27785	79.05619	79.08504	缺值	86.84211	85.96764	82.59205

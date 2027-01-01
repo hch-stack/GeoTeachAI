@@ -1,7 +1,8 @@
 第 1/3 頁，本頁 98 筆。本頁代碼 ABW 至 JOR。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.DPND.OL.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SP.POP.DPND.OL--2.txt
-人口與健康｜Age dependency ratio, old (% of working-age population) · WB-SP.POP.DPND.OL
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · Percentage · 217 筆
+扶老比（65 歲以上人口相對於 15–64 歲人口，%） ｜ 人口與健康｜Age dependency ratio, old (% of working-age population) · WB-SP.POP.DPND.OL
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 217 筆
+分母為 15–64 歲人口，與高齡人口占總人口的比例不同。
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0

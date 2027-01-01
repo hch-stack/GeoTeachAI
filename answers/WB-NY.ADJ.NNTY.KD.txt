@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 161 筆。本頁代碼 ABW 至 TLS。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.txt
+第 1/2 頁，本頁 160 筆。本頁代碼 ABW 至 TJK。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD--2.txt
-經濟與債務｜Adjusted net national income (constant 2015 US$) · WB-NY.ADJ.NNTY.KD
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · constant 2015 US$ · 179 筆
+調整後國民所得淨額（2015 年不變美元） ｜ 經濟與債務｜Adjusted net national income (constant 2015 US$) · WB-NY.ADJ.NNTY.KD
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021 · 179 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -184,4 +184,3 @@ The SNA includes non-produced natural assets (such as land, mineral resources, a
 多哥	TGO	1975734458.2361202	1488337688.1775875	2296805076.4223523	2333941738.0760503	2752543329.4747343	3655283022.1276	6653159957.829121	7147179750.345483	7161792882.998712	7130134085.636511
 泰國	THA	缺值	缺值	缺值	缺值	缺值	306808192397.832	缺值	缺值	缺值	缺值
 塔吉克	TJK	缺值	缺值	缺值	6229728163.658749	7135954726.2657995	8901359503.97641	10642111752.36247	11046201999.906315	11268282745.568228	11484411194.04055
-東帝汶	TLS	缺值	缺值	缺值	缺值	缺值	1616381801.50379	1298974489.123626	1760611589.3819714	1548627403.078012	531864816.4327199

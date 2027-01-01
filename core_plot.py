@@ -159,5 +159,5 @@ def core_chart(c,packet,plot,geo):
         if group=='profiles':title=c['name']+' ｜ '+c['period']
         if group=='climate':title=c['title'].split('（1961')[0]+' ｜ '+c['period']+' ｜ '+str(c['lat'])+'°, '+str(c['lon'])+'°'
         body,note=series(c,packet,plot)
-    header=''.join(text(22,30+j*23,v,17,part='title') for j,v in enumerate(textwrap.wrap(title,88)))
+    header=''.join(text(22,30+j*23,v,17,part='title') for j,v in enumerate(textwrap.wrap(title,50 if group=="world" and c.get("english") else 88)))
     return json.dumps([svg(header+body+text(20,711,footer+' · '+c['id']+' · GeoTeachAI',14),730),note])

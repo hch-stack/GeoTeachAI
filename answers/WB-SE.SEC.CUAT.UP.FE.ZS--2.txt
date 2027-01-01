@@ -1,6 +1,6 @@
-第 2/2 頁，本頁 14 筆。本頁代碼 TUV 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.UP.FE.ZS.txt
-教育｜Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative) · WB-SE.SEC.CUAT.UP.FE.ZS
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female population ages 25+ · 186 筆
+第 2/2 頁，本頁 15 筆。本頁代碼 TUR 至 ZWE。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.SEC.CUAT.UP.FE.ZS.txt
+25 歲以上人口至少完成後期中等教育的累計比率｜女性（%） ｜ 教育｜Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative) · WB-SE.SEC.CUAT.UP.FE.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 186 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -23,6 +23,7 @@ Python 2024 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.U
 Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.SEC.CUAT.UP.FE.ZS&plot=2025
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 地區	經濟體代碼	2000	2005	2010	2015	2018	2019	2020	2021	2022	2023	2024	2025
+土耳其	TUR	9.13864231109619	15.6406402587891	23.5827598571777	30.4469699859619	缺值	35.9632682800293	缺值	32.2902641296387	33.8728675842285	35.7886924743652	37.1643142700195	38.5503196716309
 吐瓦魯	TUV	缺值	缺值	缺值	缺值	缺值	31.4083805084229	缺值	缺值	缺值	缺值	缺值	缺值
 坦尚尼亞	TZA	缺值	缺值	1.0559070110321	3.62316989898682	2.96411991119385	缺值	3.07624340057373	缺值	5.04094982147217	缺值	4.45886993408203	缺值
 烏干達	UGA	缺值	缺值	8.02359962463379	缺值	缺值	10.4998378753662	缺值	缺值	缺值	缺值	18.5066299438477	缺值

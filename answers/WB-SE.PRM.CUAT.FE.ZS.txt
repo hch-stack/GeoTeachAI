@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 177 筆。本頁代碼 ABW 至 USA。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.CUAT.FE.ZS.txt
+第 1/2 頁，本頁 176 筆。本頁代碼 ABW 至 URY。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.CUAT.FE.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-SE.PRM.CUAT.FE.ZS--2.txt
-教育｜Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative) · WB-SE.PRM.CUAT.FE.ZS
-2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · % of female population ages 25+ · 186 筆
+25 歲以上人口至少完成初等教育的累計比率｜女性（%） ｜ 教育｜Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative) · WB-SE.PRM.CUAT.FE.ZS
+2000、2005、2010、2015、2018、2019、2020、2021、2022、2023、2024、2025 · 186 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -200,4 +200,3 @@ Python 2025 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-SE.PRM.CUAT.F
 烏干達	UGA	缺值	缺值	36.5858688354492	缺值	缺值	缺值	缺值	缺值	缺值	缺值	39.3612213134766	缺值
 烏克蘭	UKR	缺值	缺值	缺值	缺值	缺值	100	缺值	缺值	缺值	缺值	缺值	缺值
 烏拉圭	URY	94.5365142822266	82.4669799804688	85.7723922729492	89.5132293701172	91.3962936401367	91.5983276367188	缺值	92.5999984741211	93.3000030517578	93.1999969482422	93.9811630249023	93.9000015258789
-美國	USA	99.5083160400391	98.4959030151367	98.7053909301758	98.7678298950195	98.9852600097656	99.6304473876953	99.0882110595703	97.3503875732422	99.0954437255859	99.0356292724609	99.0853424072266	缺值

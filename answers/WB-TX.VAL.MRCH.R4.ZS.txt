@@ -1,7 +1,7 @@
-第 1/2 頁，本頁 116 筆。本頁代碼 ABW 至 MDG。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R4.ZS.txt
+第 1/2 頁，本頁 117 筆。本頁代碼 ABW 至 MDV。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R4.ZS.txt
 下一頁 https://hch-stack.github.io/GeoTeachAI/answers/WB-TX.VAL.MRCH.R4.ZS--2.txt
-企業與貿易｜Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) · WB-TX.VAL.MRCH.R4.ZS
-1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) · 201 筆
+銷往中東與北非中低所得經濟體的商品占出口總額比率（%） ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) · WB-TX.VAL.MRCH.R4.ZS
+1990、1995、2000、2005、2010、2015、2018、2019、2020、2021、2022、2023 · 201 筆
 間隔年份摘錄，空白為缺值。各年覆蓋可能不同，請查原始定義與國別註記。
 按指標查不同經濟體與年份。只比較相同單位、年份及口徑的有效值。
 World Bank WDI · CC BY 4.0
@@ -140,3 +140,4 @@ Python 2023 https://hch-stack.github.io/GeoTeachAI/core.html?id=WB-TX.VAL.MRCH.R
 摩洛哥	MAR	8.41382953784831	7.42166989617616	2.932461706832814	2.533551040847237	3.9059299437162807	3.6440966117569777	2.41273774575223	3.0015280799082724	2.76579959617747	2.1702151445615967	2.288352994532086	2.414239819281094
 摩爾多瓦	MDA	缺值	0.12142471667566108	0.9364814612229861	0.9570675297355873	2.221824694414862	1.884913507907599	1.3309579802939346	1.6980937924443849	1.107668565477271	1.4985566512387496	2.4913326920183083	1.5101028378772754
 馬達加斯加	MDG	0.22368346443452425	2.264257319405731	0.2593792212220561	0.43265095749312604	1.2656701475890697	0.6292243191007628	1.5366900255453582	1.177114282569594	0.9334645679079724	0.4218891382668771	0.3360327226096267	0.4436552065105286
+馬爾地夫	MDV	缺值	缺值	缺值	缺值	3.498831575992882	缺值	缺值	0.010355340543213349	0.012459523364262955	0.1775911701370369	0.050316092765975574	0.5044752432669153

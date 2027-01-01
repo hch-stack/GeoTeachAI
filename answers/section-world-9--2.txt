@@ -1,75 +1,143 @@
-第 2/2 頁，本頁 73 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-9.txt
+第 2/2 頁，本頁 141 筆。未讀完不可作全體排名。首頁 https://hch-stack.github.io/GeoTeachAI/answers/section-world-9.txt
 世界指標 經濟與債務
-經濟與債務｜Manufacturing, value added (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.CD.txt
-經濟與債務｜Manufacturing, value added (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.CN.txt
-經濟與債務｜Manufacturing, value added (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.txt
-經濟與債務｜Manufacturing, value added (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.ZG.txt
-經濟與債務｜Manufacturing, value added (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KN.txt
-經濟與債務｜Manufacturing, value added (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.ZS.txt
-經濟與債務｜Chemicals (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.CHEM.ZS.UN.txt
-經濟與債務｜Food, beverages and tobacco (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.FBTO.ZS.UN.txt
-經濟與債務｜Machinery and transport equipment (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.MTRN.ZS.UN.txt
-經濟與債務｜Other manufacturing (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.OTHR.ZS.UN.txt
-經濟與債務｜Medium and high-tech manufacturing value added (% manufacturing value added) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.TECH.ZS.UN.txt
-經濟與債務｜Textiles and clothing (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.TXTL.ZS.UN.txt
-經濟與債務｜Services, value added per worker (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD.txt
-經濟與債務｜Services, value added (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.CD.txt
-經濟與債務｜Services, value added (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.CN.txt
-經濟與債務｜Services, value added (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.KD.txt
-經濟與債務｜Services, value added (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.KD.ZG.txt
-經濟與債務｜Services, value added (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.KN.txt
-經濟與債務｜Services, value added (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.ZS.txt
-經濟與債務｜Adjusted net national income (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.CD.txt
-經濟與債務｜Adjusted net national income (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.txt
-經濟與債務｜Adjusted net national income (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.ZG.txt
-經濟與債務｜Adjusted net national income per capita (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.CD.txt
-經濟與債務｜Adjusted net national income per capita (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.txt
-經濟與債務｜Adjusted net national income per capita (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.ZG.txt
-經濟與債務｜Adjusted net savings, including particulate emission damage (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.CD.txt
-經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
-經濟與債務｜Adjusted net savings, excluding particulate emission damage (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNX.CD.txt
-經濟與債務｜Adjusted net savings, excluding particulate emission damage (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNX.GN.ZS.txt
-經濟與債務｜Exports as a capacity to import (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.EXP.CAPM.KN.txt
-經濟與債務｜Discrepancy in expenditure estimate of GDP (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.DISC.CN.txt
-經濟與債務｜Discrepancy in expenditure estimate of GDP (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.DISC.KN.txt
-經濟與債務｜GDP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.CD.txt
-經濟與債務｜GDP (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.CN.txt
-經濟與債務｜GDP (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.KD.txt
-經濟與債務｜GDP (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.KN.txt
-經濟與債務｜GDP, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.PP.CD.txt
-經濟與債務｜GDP, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.PP.KD.txt
-人均 GDP 現價美元 經濟與債務｜GDP per capita (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.CD.txt
-經濟與債務｜GDP per capita (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.CN.txt
-經濟與債務｜GDP per capita (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.KD.txt
-經濟與債務｜GDP per capita (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.KN.txt
-經濟與債務｜GDP per capita, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.PP.CD.txt
-經濟與債務｜GDP per capita, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.PP.KD.txt
-經濟與債務｜Gross domestic savings (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDS.TOTL.CD.txt
-經濟與債務｜Gross domestic savings (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDS.TOTL.CN.txt
-經濟與債務｜Gross domestic savings (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDS.TOTL.ZS.txt
-經濟與債務｜Gross domestic income (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDY.TOTL.KN.txt
-經濟與債務｜GNI, Atlas method (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.ATLS.CD.txt
-經濟與債務｜GNI (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.CD.txt
-經濟與債務｜GNI (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.CN.txt
-經濟與債務｜GNI (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.KD.txt
-經濟與債務｜GNI (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.KN.txt
-經濟與債務｜GNI, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.PP.CD.txt
-經濟與債務｜GNI, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.PP.KD.txt
-經濟與債務｜GNI per capita, Atlas method (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.CD.txt
-經濟與債務｜GNI per capita (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.CN.txt
-經濟與債務｜GNI per capita (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.KD.txt
-經濟與債務｜GNI per capita (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.KN.txt
-經濟與債務｜GNI per capita, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.PP.CD.txt
-經濟與債務｜GNI per capita, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.PP.KD.txt
-經濟與債務｜Gross savings (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.CD.txt
-經濟與債務｜Gross savings (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.CN.txt
-經濟與債務｜Gross savings (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.GN.ZS.txt
-經濟與債務｜Gross savings (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.ZS.txt
-經濟與債務｜Taxes less subsidies on products (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TAX.NIND.CD.txt
-經濟與債務｜Taxes less subsidies on products (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TAX.NIND.CN.txt
-經濟與債務｜Taxes less subsidies on products (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TAX.NIND.KN.txt
-經濟與債務｜Terms of trade adjustment (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TTF.GNFS.KN.txt
-經濟與債務｜Price level index (GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.GDP.PLI.txt
-經濟與債務｜PPP conversion factor, GDP (LCU per international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.PPP.txt
-經濟與債務｜Price level index (Households and NPISHs Final consumption expenditure) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.PRVT.PLI.txt
-經濟與債務｜PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.PRVT.PP.txt
+多邊債務還本付息額（當年美元） ｜ 經濟與債務｜Multilateral debt service (TDS, current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.MLAT.CD.txt
+多邊債務還本付息額（占公共及公共擔保債務還本付息額比率，%） ｜ 經濟與債務｜Multilateral debt service (% of public and publicly guaranteed debt service) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-DT.TDS.MLAT.PG.ZS.txt
+總準備資產占外債總額比率（%） ｜ 經濟與債務｜Total reserves (% of total external debt) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FI.RES.TOTL.DT.ZS.txt
+總準備資產可支付進口月數 ｜ 經濟與債務｜Total reserves in months of imports 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-FI.RES.TOTL.MO.txt
+一般政府最終消費支出（當年美元） ｜ 經濟與債務｜General government final consumption expenditure (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.CD.txt
+一般政府最終消費支出（當年本幣） ｜ 經濟與債務｜General government final consumption expenditure (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.CN.txt
+一般政府最終消費支出（2015 年不變美元） ｜ 經濟與債務｜General government final consumption expenditure (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KD.txt
+一般政府最終消費支出（年成長率，%） ｜ 經濟與債務｜General government final consumption expenditure (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KD.ZG.txt
+一般政府最終消費支出（不變價格本幣） ｜ 經濟與債務｜General government final consumption expenditure (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.KN.txt
+一般政府最終消費支出（占 GDP 比率，%） ｜ 經濟與債務｜General government final consumption expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.GOVT.ZS.txt
+家庭及服務家庭的非營利機構每人最終消費支出（購買力平價，當年國際元） ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PCAP.PP.CD.txt
+家庭及服務家庭的非營利機構每人最終消費支出（購買力平價，2021 年不變國際元） ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure per capita, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PCAP.PP.KD.txt
+家庭及服務家庭的非營利機構最終消費支出（購買力平價，當年國際元） ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PRVT.PP.CD.txt
+家庭及服務家庭的非營利機構最終消費支出（購買力平價，2021 年不變國際元） ｜ 經濟與債務｜Households and NPISHs Final consumption expenditure, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PRVT.PP.KD.txt
+家庭及服務家庭的非營利機構最終消費支出（占 GDP 比率，%） ｜ 經濟與債務｜Households and NPISHs final consumption expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.PRVT.ZS.txt
+最終消費支出（當年美元） ｜ 經濟與債務｜Final consumption expenditure (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.CD.txt
+最終消費支出（當年本幣） ｜ 經濟與債務｜Final consumption expenditure (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.CN.txt
+最終消費支出（2015 年不變美元） ｜ 經濟與債務｜Final consumption expenditure (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.KD.txt
+最終消費支出（年成長率，%） ｜ 經濟與債務｜Final consumption expenditure (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.KD.ZG.txt
+最終消費支出（不變價格本幣） ｜ 經濟與債務｜Final consumption expenditure (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.KN.txt
+最終消費支出（占 GDP 比率，%） ｜ 經濟與債務｜Final consumption expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.CON.TOTL.ZS.txt
+國民支出平減指數（基期因國而異） ｜ 經濟與債務｜Gross national expenditure deflator (base year varies by country) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.DEFL.ZS.txt
+國民支出毛額（當年美元） ｜ 經濟與債務｜Gross national expenditure (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.CD.txt
+國民支出毛額（當年本幣） ｜ 經濟與債務｜Gross national expenditure (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.CN.txt
+國民支出毛額（2015 年不變美元） ｜ 經濟與債務｜Gross national expenditure (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.KD.txt
+國民支出毛額（不變價格本幣） ｜ 經濟與債務｜Gross national expenditure (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.KN.txt
+國民支出毛額（占 GDP 比率，%） ｜ 經濟與債務｜Gross national expenditure (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.DAB.TOTL.ZS.txt
+商品與服務出口（當年美元） ｜ 經濟與債務｜Exports of goods and services (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.CD.txt
+商品與服務出口（當年本幣） ｜ 經濟與債務｜Exports of goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.CN.txt
+商品與服務出口（2015 年不變美元） ｜ 經濟與債務｜Exports of goods and services (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.KD.txt
+商品與服務出口（年成長率，%） ｜ 經濟與債務｜Exports of goods and services (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.KD.ZG.txt
+商品與服務出口（不變價格本幣） ｜ 經濟與債務｜Exports of goods and services (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.KN.txt
+商品與服務出口（占 GDP 比率，%） ｜ 經濟與債務｜Exports of goods and services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.EXP.GNFS.ZS.txt
+民間固定資本形成毛額（當年本幣） ｜ 經濟與債務｜Gross fixed capital formation, private sector (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FPRV.CN.txt
+民間固定資本形成毛額（占 GDP 比率，%） ｜ 經濟與債務｜Gross fixed capital formation, private sector (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FPRV.ZS.txt
+固定資本形成毛額（當年美元） ｜ 經濟與債務｜Gross fixed capital formation (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CD.txt
+固定資本形成毛額（當年本幣） ｜ 經濟與債務｜Gross fixed capital formation (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.CN.txt
+固定資本形成毛額（2015 年不變美元） ｜ 經濟與債務｜Gross fixed capital formation (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.KD.txt
+固定資本形成毛額（年成長率，%） ｜ 經濟與債務｜Gross fixed capital formation (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.KD.ZG.txt
+固定資本形成毛額（不變價格本幣） ｜ 經濟與債務｜Gross fixed capital formation (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.KN.txt
+固定資本形成毛額（占 GDP 比率，%） ｜ 經濟與債務｜Gross fixed capital formation (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.FTOT.ZS.txt
+存貨變動（當年美元） ｜ 經濟與債務｜Changes in inventories (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.STKB.CD.txt
+存貨變動（當年本幣） ｜ 經濟與債務｜Changes in inventories (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.STKB.CN.txt
+存貨變動（不變價格本幣） ｜ 經濟與債務｜Changes in inventories (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.STKB.KN.txt
+資本形成毛額（當年美元） ｜ 經濟與債務｜Gross capital formation (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.CD.txt
+資本形成毛額（當年本幣） ｜ 經濟與債務｜Gross capital formation (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.CN.txt
+資本形成毛額（2015 年不變美元） ｜ 經濟與債務｜Gross capital formation (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.KD.txt
+資本形成毛額（年成長率，%） ｜ 經濟與債務｜Gross capital formation (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.KD.ZG.txt
+資本形成毛額（不變價格本幣） ｜ 經濟與債務｜Gross capital formation (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.KN.txt
+資本形成毛額（占 GDP 比率，%） ｜ 經濟與債務｜Gross capital formation (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.GDI.TOTL.ZS.txt
+商品與服務進口（當年美元） ｜ 經濟與債務｜Imports of goods and services (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.CD.txt
+商品與服務進口（當年本幣） ｜ 經濟與債務｜Imports of goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.CN.txt
+商品與服務進口（2015 年不變美元） ｜ 經濟與債務｜Imports of goods and services (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.KD.txt
+商品與服務進口（年成長率，%） ｜ 經濟與債務｜Imports of goods and services (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.KD.ZG.txt
+商品與服務進口（不變價格本幣） ｜ 經濟與債務｜Imports of goods and services (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.KN.txt
+商品與服務進口（占 GDP 比率，%） ｜ 經濟與債務｜Imports of goods and services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.IMP.GNFS.ZS.txt
+商品與服務貿易差額（當年美元） ｜ 經濟與債務｜External balance on goods and services (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.CD.txt
+商品與服務貿易差額（當年本幣） ｜ 經濟與債務｜External balance on goods and services (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.CN.txt
+商品與服務貿易差額（不變價格本幣） ｜ 經濟與債務｜External balance on goods and services (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.KN.txt
+商品與服務貿易差額（占 GDP 比率，%） ｜ 經濟與債務｜External balance on goods and services (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.RSB.GNFS.ZS.txt
+貿易總額（占 GDP 比率，%） ｜ 經濟與債務｜Trade (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NE.TRD.GNFS.ZS.txt
+農林漁業每位就業者附加價值（2015 年不變美元） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added per worker (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.EMPL.KD.txt
+農林漁業附加價值（當年美元） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.CD.txt
+農林漁業附加價值（當年本幣） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.CN.txt
+農林漁業附加價值（2015 年不變美元） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KD.txt
+農林漁業附加價值（年成長率，%） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KD.ZG.txt
+農林漁業附加價值（不變價格本幣） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.KN.txt
+農林漁業附加價值（占 GDP 比率，%） ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.AGR.TOTL.ZS.txt
+製造業附加價值（當年美元） ｜ 經濟與債務｜Manufacturing, value added (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.CD.txt
+製造業附加價值（當年本幣） ｜ 經濟與債務｜Manufacturing, value added (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.CN.txt
+製造業附加價值（2015 年不變美元） ｜ 經濟與債務｜Manufacturing, value added (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.txt
+製造業附加價值（年成長率，%） ｜ 經濟與債務｜Manufacturing, value added (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KD.ZG.txt
+製造業附加價值（不變價格本幣） ｜ 經濟與債務｜Manufacturing, value added (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.KN.txt
+製造業附加價值（占 GDP 比率，%） ｜ 經濟與債務｜Manufacturing, value added (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.IND.MANF.ZS.txt
+化學製品附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Chemicals (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.CHEM.ZS.UN.txt
+食品、飲料與菸草附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Food, beverages and tobacco (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.FBTO.ZS.UN.txt
+機械及運輸設備附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Machinery and transport equipment (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.MTRN.ZS.UN.txt
+其他製造業附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Other manufacturing (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.OTHR.ZS.UN.txt
+中高科技製造業附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Medium and high-tech manufacturing value added (% manufacturing value added) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.TECH.ZS.UN.txt
+紡織及成衣附加價值占製造業附加價值比率（%） ｜ 經濟與債務｜Textiles and clothing (% of value added in manufacturing) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.MNF.TXTL.ZS.UN.txt
+服務業每位就業者附加價值（2015 年不變美元） ｜ 經濟與債務｜Services, value added per worker (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.EMPL.KD.txt
+服務業附加價值（當年美元） ｜ 經濟與債務｜Services, value added (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.CD.txt
+服務業附加價值（當年本幣） ｜ 經濟與債務｜Services, value added (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.CN.txt
+服務業附加價值（2015 年不變美元） ｜ 經濟與債務｜Services, value added (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.KD.txt
+服務業附加價值（年成長率，%） ｜ 經濟與債務｜Services, value added (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.KD.ZG.txt
+服務業附加價值（不變價格本幣） ｜ 經濟與債務｜Services, value added (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.KN.txt
+服務業附加價值（占 GDP 比率，%） ｜ 經濟與債務｜Services, value added (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NV.SRV.TOTL.ZS.txt
+調整後國民所得淨額（當年美元） ｜ 經濟與債務｜Adjusted net national income (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.CD.txt
+調整後國民所得淨額（2015 年不變美元） ｜ 經濟與債務｜Adjusted net national income (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.txt
+調整後國民所得淨額（年成長率，%） ｜ 經濟與債務｜Adjusted net national income (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.KD.ZG.txt
+每人調整後國民所得淨額（當年美元） ｜ 經濟與債務｜Adjusted net national income per capita (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.CD.txt
+每人調整後國民所得淨額（2015 年不變美元） ｜ 經濟與債務｜Adjusted net national income per capita (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.txt
+每人調整後國民所得淨額（年成長率，%） ｜ 經濟與債務｜Adjusted net national income per capita (annual % growth) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.NNTY.PC.KD.ZG.txt
+調整後淨儲蓄含懸浮微粒排放損害（當年美元） ｜ 經濟與債務｜Adjusted net savings, including particulate emission damage (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.CD.txt
+調整後淨儲蓄含懸浮微粒排放損害（占 GNI 比率，%） ｜ 經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNG.GN.ZS.txt
+調整後淨儲蓄不含懸浮微粒排放損害（當年美元） ｜ 經濟與債務｜Adjusted net savings, excluding particulate emission damage (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNX.CD.txt
+調整後淨儲蓄不含懸浮微粒排放損害（占 GNI 比率，%） ｜ 經濟與債務｜Adjusted net savings, excluding particulate emission damage (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.ADJ.SVNX.GN.ZS.txt
+出口購買力（不變價格本幣） ｜ 經濟與債務｜Exports as a capacity to import (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.EXP.CAPM.KN.txt
+支出面 GDP 估計差額（當年本幣） ｜ 經濟與債務｜Discrepancy in expenditure estimate of GDP (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.DISC.CN.txt
+支出面 GDP 估計差額（不變價格本幣） ｜ 經濟與債務｜Discrepancy in expenditure estimate of GDP (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.DISC.KN.txt
+國內生產毛額 GDP（當年美元） ｜ 經濟與債務｜GDP (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.CD.txt
+國內生產毛額 GDP（當年本幣） ｜ 經濟與債務｜GDP (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.CN.txt
+國內生產毛額 GDP（2015 年不變美元） ｜ 經濟與債務｜GDP (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.KD.txt
+國內生產毛額 GDP（不變價格本幣） ｜ 經濟與債務｜GDP (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.KN.txt
+國內生產毛額 GDP（購買力平價，當年國際元） ｜ 經濟與債務｜GDP, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.PP.CD.txt
+國內生產毛額 GDP（購買力平價，2021 年不變國際元） ｜ 經濟與債務｜GDP, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.MKTP.PP.KD.txt
+每人國內生產毛額 GDP（當年美元） ｜ 經濟與債務｜GDP per capita (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.CD.txt
+每人國內生產毛額 GDP（當年本幣） ｜ 經濟與債務｜GDP per capita (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.CN.txt
+每人國內生產毛額 GDP（2015 年不變美元） ｜ 經濟與債務｜GDP per capita (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.KD.txt
+每人國內生產毛額 GDP（不變價格本幣） ｜ 經濟與債務｜GDP per capita (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.KN.txt
+每人國內生產毛額 GDP（購買力平價，當年國際元） ｜ 經濟與債務｜GDP per capita, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.PP.CD.txt
+每人國內生產毛額 GDP（購買力平價，2021 年不變國際元） ｜ 經濟與債務｜GDP per capita, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDP.PCAP.PP.KD.txt
+國內儲蓄毛額（當年美元） ｜ 經濟與債務｜Gross domestic savings (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDS.TOTL.CD.txt
+國內儲蓄毛額（當年本幣） ｜ 經濟與債務｜Gross domestic savings (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDS.TOTL.CN.txt
+國內儲蓄毛額（占 GDP 比率，%） ｜ 經濟與債務｜Gross domestic savings (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDS.TOTL.ZS.txt
+國內所得毛額（不變價格本幣） ｜ 經濟與債務｜Gross domestic income (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GDY.TOTL.KN.txt
+國民所得毛額 GNI（世界銀行 Atlas 法）（當年美元） ｜ 經濟與債務｜GNI, Atlas method (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.ATLS.CD.txt
+國民所得毛額 GNI（當年美元） ｜ 經濟與債務｜GNI (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.CD.txt
+國民所得毛額 GNI（當年本幣） ｜ 經濟與債務｜GNI (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.CN.txt
+國民所得毛額 GNI（2015 年不變美元） ｜ 經濟與債務｜GNI (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.KD.txt
+國民所得毛額 GNI（不變價格本幣） ｜ 經濟與債務｜GNI (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.KN.txt
+國民所得毛額 GNI（購買力平價，當年國際元） ｜ 經濟與債務｜GNI, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.PP.CD.txt
+國民所得毛額 GNI（購買力平價，2021 年不變國際元） ｜ 經濟與債務｜GNI, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.MKTP.PP.KD.txt
+每人國民所得毛額 GNI（世界銀行 Atlas 法）（當年美元） ｜ 經濟與債務｜GNI per capita, Atlas method (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.CD.txt
+每人國民所得毛額 GNI（當年本幣） ｜ 經濟與債務｜GNI per capita (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.CN.txt
+每人國民所得毛額 GNI（2015 年不變美元） ｜ 經濟與債務｜GNI per capita (constant 2015 US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.KD.txt
+每人國民所得毛額 GNI（不變價格本幣） ｜ 經濟與債務｜GNI per capita (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.KN.txt
+每人國民所得毛額 GNI（購買力平價，當年國際元） ｜ 經濟與債務｜GNI per capita, PPP (current international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.PP.CD.txt
+每人國民所得毛額 GNI（購買力平價，2021 年不變國際元） ｜ 經濟與債務｜GNI per capita, PPP (constant 2021 international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNP.PCAP.PP.KD.txt
+儲蓄毛額（當年美元） ｜ 經濟與債務｜Gross savings (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.CD.txt
+儲蓄毛額（當年本幣） ｜ 經濟與債務｜Gross savings (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.CN.txt
+儲蓄毛額（占 GNI 比率，%） ｜ 經濟與債務｜Gross savings (% of GNI) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.GN.ZS.txt
+儲蓄毛額（占 GDP 比率，%） ｜ 經濟與債務｜Gross savings (% of GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.GNS.ICTR.ZS.txt
+產品稅減補貼（當年美元） ｜ 經濟與債務｜Taxes less subsidies on products (current US$) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TAX.NIND.CD.txt
+產品稅減補貼（當年本幣） ｜ 經濟與債務｜Taxes less subsidies on products (current LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TAX.NIND.CN.txt
+產品稅減補貼（不變價格本幣） ｜ 經濟與債務｜Taxes less subsidies on products (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TAX.NIND.KN.txt
+貿易條件調整額（不變價格本幣） ｜ 經濟與債務｜Terms of trade adjustment (constant LCU) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-NY.TTF.GNFS.KN.txt
+國內生產毛額物價水準指數 ｜ 經濟與債務｜Price level index (GDP) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.GDP.PLI.txt
+GDP 購買力平價換算率（每國際元折合本幣） ｜ 經濟與債務｜PPP conversion factor, GDP (LCU per international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.PPP.txt
+家庭及服務家庭的非營利機構最終消費支出物價水準指數 ｜ 經濟與債務｜Price level index (Households and NPISHs Final consumption expenditure) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.PRVT.PLI.txt
+家庭及服務家庭的非營利機構最終消費支出購買力平價換算率（每國際元折合本幣） ｜ 經濟與債務｜PPP conversion factor, households and NPISHs Final consumption expenditure (LCU per international $) 數值 https://hch-stack.github.io/GeoTeachAI/answers/WB-PA.NUS.PRVT.PP.txt
