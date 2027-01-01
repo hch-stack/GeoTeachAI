@@ -42,6 +42,9 @@ def publish(cards, counties, outlines, stock):
                 if item.get(field):
                     urls.append(link(item[field], label))
             rows.append('<article>'+' '.join(urls)+'<p>'+escape(item['use']+item['limit'])+'</p></article>')
+            for fig in item.get('figures', []):
+                rows.append(section(fig['place']+'｜'+item['title'],
+                                    [link(fig['svg'],'彩色圖'),link(fig['bw'],'黑白圖')]))
         return rows
 
     years = sorted((k[3:] for k in cards if k.startswith('AGE') and k[3:].isdigit() and 'TWA'+k[3:] in cards), reverse=True)
@@ -79,6 +82,10 @@ def publish(cards, counties, outlines, stock):
         if c and c.get('charts'):
             year = max(c['charts'])
             world.append(section(label,[link(c['charts'][year],year+' 製圖'),link(SITE+'digest/'+key+'.html','各年數值與製圖'),link(c['source'],'世界銀行')]))
+        elif c:
+            world.append(section(label+'｜選年資料，無預設分布圖',
+                         [link(SITE+'digest/'+key+'.html','各年原值'),
+                          link(c['source'],'世界銀行'),link(ROOT+'countries.html','另查各國逐年趨勢')]))
     page('world','各國分布圖','年份為本站收錄的製圖年份。先查該年有值的經濟體，不能將缺值視為零。',world)
     profiles = sorted((c['name'],k) for k,c in cards.items() if c.get('group')=='profiles')
     page('countries','各國與地區歷年趨勢','點選經濟體查世界銀行逐年數值、原始來源與各指標折線圖。', [

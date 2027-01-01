@@ -76,6 +76,7 @@ class QuickHTML(unittest.TestCase):
                 continue
             row = load(str(path))
             plots = row['settings']['plots']
+            self.assertIn(SITE+'digest/WB-'+code+'.html',world)
             if plots:
                 self.assertIn(plots[max(plots)],world)
                 self.assertIn(row['sources'][0],world)
@@ -95,3 +96,6 @@ class QuickHTML(unittest.TestCase):
                 if r['id'] in keys:
                     self.assertIn(r['limit'],doc.visible)
                     self.assertIn(r['url'],doc.urls)
+                    for fig in r.get('figures', []):
+                        self.assertIn(fig['svg'],doc.urls)
+                        self.assertIn(fig['bw'],doc.urls)
