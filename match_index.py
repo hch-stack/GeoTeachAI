@@ -65,7 +65,8 @@ def publish(site, groups):
         # Each URL occurs verbatim in the plain directory. Split large cards across shards.
         for index,(desc,url) in enumerate(routes[k]):
             assert url.startswith(site)
-            short = '<a href="'+escape(url[len(site):])+'">'+escape(desc)+'</a>'
+            # A query alone would open match.html?id=… instead of the chart at the site root.
+            short = '<a href="./'+escape(url[len(site):])+'">'+escape(desc)+'</a>'
             add('chart-'+card.get('browse',card['topic']),label+'｜地圖與圖表',(head+' · ' if index==0 else k+' ')+short,
                 title+' '+desc+' '+url+' 原表 '+card['url'])
 
@@ -121,7 +122,7 @@ def publish(site, groups):
         if old not in files and old.read_text().splitlines()[0].endswith('｜核對範圍、期間與單位。原表列有來源。'):
             old.unlink()
     (out/'index.txt').write_text('\n'.join(guide)+'\n')
-    return ('<details id="match"><summary>依地區、年份和指標找製圖連結</summary>'
+    return ('<details id="match" open><summary>依地區、年份和指標找製圖連結</summary>'
             '<p>請先確認年份、地區、統計單位及圖種。鄉鎮和縣市不可互換。沒有相符項目時請說明缺口，勿自行改參數。'
             '僅供查來源的卡片可讀 '+site+'data/{卡號}.html，沒有預設製圖網址。</p>'
             '<p>核心資料每列依序為代碼、主題、期間、可用選項。原表 '+site+'tables/{代碼}.html。'

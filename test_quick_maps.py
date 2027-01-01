@@ -10,13 +10,15 @@ class QuickMaps(unittest.TestCase):
     def test_static_links(self):
         home = Path('index.html').read_text()
         self.assertIn(START,home[:3000])
+        self.assertIn('href="plot-links.html"',home)
+        shortcuts = Path('plot-links.html').read_text()
         found = Counter()
         pages = list(ROOT.glob('*.html'))
         index = (ROOT/'index.html').read_text()
         for path in pages:
             if path.stem=='index':
                 continue
-            self.assertIn(base+str(path),home[:24000])
+            self.assertIn(base+str(path),shortcuts[:24000])
             self.assertIn(base+str(path),index)
             self.assertLess(path.stat().st_size,24000,path)
             html = unescape(path.read_text())

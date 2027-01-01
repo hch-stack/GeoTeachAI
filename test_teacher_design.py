@@ -39,6 +39,24 @@ class TeacherDesign(unittest.TestCase):
             self.assertIn(ROOT + target, links)
         self.assertEqual(Entry('index.html', 8192).searches, 1)
 
+    def test_compact_home_and_static_indexes(self):
+        home = Path('index.html')
+        self.assertLessEqual(home.stat().st_size, 25000)
+        links = Entry(home).links
+        html = home.read_text()
+        for anchor in ('topics', 'ai-tools', 'match', 'map-finder', 'studio'):
+            self.assertIn(f'id="{anchor}"', html)
+        self.assertNotIn('@@', html)
+        sitemap = Path('sitemap.xml').read_text()
+        for path in ('plot-links.html', 'map-finder.html', 'observations.html', 'match.html'):
+            self.assertIn(ROOT+path, links)
+            self.assertIn('<loc>'+ROOT+path+'</loc>', sitemap)
+            text = Path(path).read_text()
+            self.assertNotIn('<script', text)
+            self.assertNotIn('@@', text)
+            if path != 'match.html':
+                self.assertLessEqual(len(text.encode()), 32000, path)
+
     def test_official_entry(self):
         links = Entry('official/start.html').links
         for f in ('finder.json','flow.zip','offline.zip'):

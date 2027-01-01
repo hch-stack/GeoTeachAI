@@ -93,3 +93,100 @@ class TaiwanAudit(unittest.TestCase):
         self.assertNotIn('differences', audit[0])
         self.assertEqual(audit[1]['sha256'], hashlib.sha256(FARM).hexdigest())
         self.assertEqual(audit[2]['differences'], 1)
+
+
+class FarmRecovery(unittest.TestCase):
+    def setUp(self):
+        self.records = tw.read('guide/checks.json')
+        self.record = next(r for r in self.records if r['id']=='FARM601C')
+        self.record['checked_at'] = (tw.datetime.now(tw.timezone.utc) - tw.timedelta(days=1)).isoformat()
+        self.read = tw.read
+
+    def run_farm(self, responses, allow_recent=True, baseline=None):
+        def read(path):
+            return self.records if path == 'guide/checks.json' else self.read(path)
+        source = ('FARM601C', tw.FARM_PAGE, tw.bananas)
+        baseline = list(tw.baseline('FARM601C')) if baseline is None else baseline
+        with tempfile.TemporaryDirectory() as folder, patch('builtins.print'), \
+             patch('monitor_retry.sleep'), patch.object(tw,'read',side_effect=read), \
+             patch.object(tw,'sources',return_value=[source]), patch.object(tw,'baseline',return_value=baseline), \
+             patch.object(tw,'download',side_effect=responses) as fetch:
+            rows = tw.check_taiwan(Path(folder),allow_recent=allow_recent)
+            audit, = json.loads(Path(folder,'taiwan.json').read_bytes())
+            return rows, audit, [c.args[0] for c in fetch.call_args_list]
+
+    def test_live_alternate_still_checks_values(self):
+        original = list(tw.bananas(FARM))
+        changed = FARM.replace(b'87,168',b'87,169')
+        for errors, urls in [([], [tw.FARM_PAGE]), ([TimeoutError()], [tw.FARM_PAGE,tw.FARM_EXPORT])]:
+            rows, audit, requests = self.run_farm(errors+[changed], baseline=original)
+            self.assertEqual(requests, urls)
+            self.assertEqual(rows[0][:3], ['數值改變','FARM601C',urls[-1]])
+            self.assertEqual(rows[0][-2:], [87168,87169])
+            self.assertEqual(audit['sha256'],hashlib.sha256(changed).hexdigest())
+            self.assertNotIn('prior_check',audit)
+
+    def test_push_discloses_prior_check_and_failed_downloads(self):
+        error = tw.URLError(OSError(tw.ENETUNREACH,'internal details'))
+        rows, audit, calls = self.run_farm([error,error])
+        self.assertEqual(calls,[tw.FARM_PAGE,tw.FARM_EXPORT])
+        self.assertEqual(rows[0][0],tw.RECENT)
+        self.assertIn('ENETUNREACH',rows[0][-1])
+        self.assertNotIn('internal details',rows[0][-1])
+        self.assertEqual(audit['prior_check']['checked_at'],self.record['checked_at'])
+        self.assertIn('expires_at',audit['prior_check'])
+        self.assertEqual(len(audit['network_errors']),2)
+        for field in ('checked_at','sha256','differences'):
+            self.assertNotIn(field,audit)
+
+    def test_fail_closed(self):
+        from ssl import SSLCertVerificationError
+        failures = [
+            [tw.HTTPError(tw.FARM_PAGE,429,'',{},None)],
+            [tw.URLError(SSLCertVerificationError())],
+            [FARM.replace('香蕉'.encode(),'鳳梨'.encode())],
+            [TimeoutError(),tw.HTTPError(tw.FARM_EXPORT,403,'',{},None)],
+            [TimeoutError(),FARM.replace('公斤'.encode(),'公噸'.encode())],
+        ]
+        for responses in failures:
+            with self.subTest(responses=responses):
+                rows, audit, _ = self.run_farm(responses)
+                self.assertEqual(rows[0][0],'資料讀取失敗')
+                self.assertNotIn('prior_check',audit)
+        rows, _, _ = self.run_farm([TimeoutError(),TimeoutError()],allow_recent=False)
+        self.assertEqual(rows[0][0],'資料讀取失敗')
+
+    def test_reject_stale_future_or_changed_proof(self):
+        now = tw.datetime.now(tw.timezone.utc)
+        for field,value in [('checked_at',(now-tw.timedelta(days=7)).isoformat()),
+                            ('checked_at',(now+tw.timedelta(hours=1)).isoformat()),
+                            ('local_sha256','f'*64),('sha256','0'*64),('url',tw.FARM_EXPORT),
+                            ('expected_numbers',40),('expected_nulls',1),('differences',1)]:
+            with self.subTest(field=field), patch.dict(self.record,{field:value}):
+                rows, _, _ = self.run_farm([TimeoutError(),TimeoutError()])
+                self.assertEqual(rows[0][0],'資料讀取失敗')
+
+    def test_push_only_and_visible_summary(self):
+        import os
+        import runpy
+        import sys
+        with tempfile.TemporaryDirectory() as folder, patch('builtins.print'), \
+             patch('audit42.scheduled', return_value=[]), patch('monitor_retry.sleep'), \
+             patch.object(tw,'sources',return_value=[('FARM601C',tw.FARM_PAGE,tw.bananas)]), \
+             patch.object(tw,'download',side_effect=TimeoutError()), \
+             patch.object(tw,'read',side_effect=lambda p: self.records if p=='guide/checks.json' else self.read(p)), \
+             patch.object(sys,'argv',['monitor.py','--scope','taiwan','--output-dir',folder]):
+            for event in ('push','schedule','workflow_dispatch',''):
+                summary = Path(folder, event+'.md')
+                env = dict(GITHUB_STEP_SUMMARY=str(summary), GITHUB_EVENT_NAME=event, GEOTEACH_EXTENDED='')
+                with self.subTest(event=event), patch.dict(os.environ,env), self.assertRaises(SystemExit) as result:
+                    runpy.run_path('monitor.py',run_name='__main__')
+                self.assertEqual(result.exception.code,0 if event=='push' else 1)
+                text = summary.read_text(encoding='utf-8')
+                if event == 'push':
+                    self.assertIn(tw.RECENT,text)
+                    self.assertIn('七日效期至',text)
+                    self.assertIn('本次未取得原表',text)
+                else:
+                    self.assertIn('資料讀取失敗',text)
+                    self.assertNotIn(tw.RECENT,text)

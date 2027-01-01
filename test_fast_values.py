@@ -48,7 +48,8 @@ class FastValues(unittest.TestCase):
         for p in [Path('read.html'),*Path('quickdata').glob('*')]:
             self.assertLess(p.stat().st_size,32000,p)
             self.assertNotIn('<script',p.read_text())
-        for p in ['read.html','index.html']:
+        self.assertIn('href="observations.html"',Path('index.html').read_text())
+        for p in ['read.html','observations.html']:
             text=Path(p).read_text()
             for path in Path('quickdata').glob('*.html'):
                 self.assertIn('quickdata/'+path.name,text)

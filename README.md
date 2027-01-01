@@ -6,7 +6,7 @@ GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源
 
 [網站](https://hch-stack.github.io/GeoTeachAI/) · [全庫索引](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [GIS 圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.json) · [查證紀錄](https://hch-stack.github.io/GeoTeachAI/guide/quality.json) · [協作規範](CONTRIBUTING.md) · [授權](NOTICE.md) · [English](README_EN.md)
 
-[統一館藏與推薦規格](docs/library.md) · [短文字入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [機器索引](shelf/index.json) · [教師館藏](https://hch-stack.github.io/GeoTeachAI/shelf/index.html)
+[HTML 圖表速查](shelf/find.html) · [統一館藏與推薦規格](docs/library.md) · [短文字入口](shelf/start.txt) · [直接製圖](shelf/routes.txt) · [替代圖與限制](shelf/alternatives.txt) · [圖表集](stock41/index.html) · [機器索引](shelf/index.json) · [教師館藏](https://hch-stack.github.io/GeoTeachAI/shelf/index.html)
 
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
@@ -191,6 +191,12 @@ git status --short
 
 [資料送審工作流程](.github/workflows/quality.yml)會重新建置並檢查 Git 差異。提交 Pull Request 時須包含來源及對應生成檔，附原始網址、授權、異動原因、數值差異與複測結果，由另一位維護者覆核。保留既有卡號及公開網址。單一倉庫的追蹤檔案上限為 **900 MB**，以 `python3 audit_storage.py` 盤點已提交版本。
 
+### 首頁與靜態圖表索引
+
+首頁保留舊的查詢參數與純文字入口。[圖表速查](shelf/find.html) 由 `shelf_catalog.py` 呼叫 `find43.py`，沿用現有卡片、空白圖與圖表登錄檔。無 JavaScript 的讀取端可沿 HTML 連結到數值頁、來源及完整製圖設定。例如選擇年度後開啟縣市表，直接使用同表的 `county` 連結。保留查詢字串，不能將製圖連結視為已執行 Python 的證明。
+
+[完整製圖索引](match.html)、[快速選圖](plot-links.html)、[圖層與尺度](map-finder.html)及[觀測值](observations.html)按需開啟。維護時執行 `python3 build.py` 後跑完整測試，請勿直接編輯輸出頁。
+
 ### 原站巡檢
 
 [GitHub Actions](.github/workflows/monitor.yml) 排定每週一臺灣時間 06:17 執行，也可手動觸發。網路巡檢與離線建置分開執行。各項檢查只產生報告，不自動覆寫資料。
@@ -204,6 +210,8 @@ python3 monitor.py --scope links  --output-dir reports/links
 - `data` 核對世界銀行既有觀測值、版本與巴西人口案例。
 - `taiwan` 核對戶政人口密度、香蕉縣市統計與臺北市雨量的指定期間，另輸出 `taiwan.json`。
 - `links` 檢查來源及圖資服務的連線狀態。HTTP 成功不代表內容正確，連線失敗也不能據此判定數值改變。
+
+農糧署 FARM601C 查詢頁若發生網路中斷，改試同年同作物的官方下載版。僅限推送時，若兩次均為網路故障，可覆核七日內的直連紀錄、原表雜湊及本站 CSV 與 API 的 42 個數值。此時工作摘要明列未取得當次原表，舊紀錄不展延。定期、手動與本機巡檢都須取得當次原表。HTTP 錯誤、憑證錯誤、過期、結構或數值差異均不能沿用舊紀錄。
 
 巡檢發現差異時，先檢視 `results.csv`，區分連線失敗、版本修訂、缺值與數值變動，再決定是否更新快照。[維護流程](CONTRIBUTING.md) · [GitHub Issues](https://github.com/hch-stack/GeoTeachAI/issues) · [資料回報](https://forms.gle/mjpzQpvxg2ZSvfqYA)
 

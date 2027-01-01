@@ -150,27 +150,24 @@ body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang T
  #topics .grid{grid-template-columns:1fr}
  .intro h1{font-size:26px}
 }
-#match{scroll-margin-top:88px;overflow-wrap:anywhere}
-#match pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#fff;color:#204936;padding:12px;font:15px/1.8 system-ui,sans-serif}
-#match a{text-decoration:underline;text-underline-offset:3px}
-#match summary{cursor:pointer;padding-block:8px}
-#map-finder{overflow-wrap:anywhere}
-#map-finder pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.7 system-ui,sans-serif}
-
-#home .fastmaps{margin:0 auto 1rem;overflow-wrap:anywhere;font-size:.94rem}
-#home .fastmaps summary{cursor:pointer;font-weight:600;color:#29684e}
-#home .fastmaps a{text-decoration:underline;text-underline-offset:3px;line-height:2}
-#home .fastmaps[open]{background:#f4f8f4;padding:1rem;border-radius:.8rem}
+/* The static header has a longer catalogue than the enhanced navigation. */
+@media(min-width:961px){
+ .top>div.wrap{height:auto;min-height:78px;flex-wrap:wrap;gap:0 24px;padding:12px 0}
+ .top>div.wrap .menu{margin-left:auto}
+ .top>div.wrap .links{order:4;width:100%;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-size:15px}
+}
+#home noscript .wrap{padding-block:14px}
+#home noscript a{text-decoration:underline;text-underline-offset:3px}
+@media(scripting:none){
+ #home .ai-head button{display:none}
+ #home .intro details{width:min(780px,90%);margin:auto;text-align:left}
+}
+#match,#map-finder{scroll-margin-top:88px}
 #home .mapstart{font-size:.9rem;text-decoration:underline;text-underline-offset:4px}
-#home .moreplots{border-bottom:1px solid #dfe8de;padding:1rem 0;line-height:1.7}
-#home .moreplots>summary{cursor:pointer;font-weight:650;color:#25563d}
-#home .moreplots>summary span{font-size:.88rem;font-weight:400;color:#50685a}
-#home .moreplots>p a{display:inline-block;text-decoration:underline;text-underline-offset:4px}
 #home .intro .mapstart{display:inline-block;padding:.3rem 0}
 .blank-guide{font-size:14px;color:#466453;margin:8px auto 14px}.blank-guide summary{cursor:pointer}.blank-guide a{text-decoration:underline}
 #home .intro p{margin-bottom:22px}
 #home .intro .hot{margin-top:18px}
-#home .shelves .moreplots{border:none;padding:0;margin-top:8px}
 #home .shelves .gt-fold>summary{padding:10px 0}
 #home .shelves .gt-fold .shortcuts{margin-top:14px}
 #studio #paired:not(:empty){display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:12px 0;font-size:15px}
@@ -217,3 +214,8 @@ main#studio{padding-top:16px}
  #studio #mapPreview .gt-print{gap:6px}
  #studio #mapPreview .actions :is(button,.btn){font-size:14px;padding:8px 10px}
 }
+@media(max-width:480px){
+ #home .intro .hot{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));max-width:23rem}
+ #home .intro .hot a{padding:.58rem .15rem;text-align:center}
+}
+#home noscript p{overflow-wrap:anywhere}

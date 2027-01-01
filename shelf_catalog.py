@@ -219,6 +219,8 @@ def publish():
     Path('shelf/start.txt').write_text(text+''.join(f"{s['title']} {s['count']} {s['url']}\n" for s in subjects.values()))
     page=Path('shelf.part').read_text().replace('@OUTLINES@',str(counts['outlines'])).replace('@CARDS@',f"{len(cards):,}")
     Path('shelf/index.html').write_text(page)
+    import find43
+    find43.publish(cards, counties, outlines, stock)
 
 
 if __name__=='__main__':

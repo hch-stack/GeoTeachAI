@@ -6,10 +6,13 @@ import io
 import json
 import re
 from calendar import monthrange
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from decimal import Decimal
+from errno import ENETUNREACH, EHOSTUNREACH, ENETDOWN
 from html.parser import HTMLParser
 from pathlib import Path
+from socket import gaierror, EAI_AGAIN
+from urllib.error import HTTPError, URLError
 from urllib.parse import urlencode, urlsplit
 from urllib.request import Request, urlopen
 
@@ -17,6 +20,10 @@ from urllib.request import Request, urlopen
 RAIN_URL = ('https://data.taipei/api/dataset/2de42464-c956-4442-8771-12e8a0ec7742/'
             'resource/2950f91d-e01c-43e2-a349-56ff4e0a2323/download')
 MOI_FIELDS = ('2025 年底人口（人）', '2025 面積（平方公里）', '2025 人口密度（人／平方公里）')
+FARM_QUERY = 'https://agr.afa.gov.tw/afa/pgcropcity.jsp?accountingyear=114&item=03&crop=601'
+FARM_PAGE = FARM_QUERY + '&isPrint=&city=00'
+FARM_EXPORT = FARM_QUERY + '&city=00&isPrint=Y'
+RECENT = '近期紀錄覆核（非當次直連）'
 FARM_FIELDS = ('2025 香蕉種植面積（公頃）', '2025 香蕉收量（公斤）')
 
 
@@ -28,8 +35,7 @@ class SourceError(ValueError):
     """可在報告直接列出的檢核訊息。"""
 
 
-@retry_read
-def download(url):
+def _download(url):
     origin = urlsplit(url)
     if origin.scheme != 'https' or origin.netloc not in ('opdadm.moi.gov.tw', 'agr.afa.gov.tw', 'data.taipei'):
         raise SourceError('請確認原表的官方網址')
@@ -44,6 +50,10 @@ def download(url):
     if not raw or len(raw) > limit:
         raise SourceError('檔案大小異常')
     return raw
+
+
+def download(url, *, retry=True):
+    return retry_read(_download)(url) if retry else _download(url)
 
 
 def number(value):
@@ -182,7 +192,70 @@ def sources():
     ]
 
 
-def check_taiwan(out):
+def network_failure(exc):
+    # Exclude HTTP responses, TLS errors, permanent DNS failures and local I/O.
+    if isinstance(exc, HTTPError):
+        return False
+    reason = exc.reason if isinstance(exc, URLError) else exc
+    return (isinstance(reason, (ConnectionError, TimeoutError))
+            or isinstance(reason, gaierror) and reason.errno == EAI_AGAIN
+            or isinstance(reason, OSError) and reason.errno in
+            (ENETUNREACH, EHOSTUNREACH, ENETDOWN))
+
+
+def recent_farm(entry, expected, now):
+    """Bind the last reviewed live result to this exact release. Never renew it here."""
+    audit = read('api/crop-audit.json')
+    source = audit['reports']['601county']
+    records = [r for r in read('guide/checks.json') if r['id'] == 'FARM601C']
+    if len(records) != 1:
+        raise SourceError('農糧署查核紀錄缺漏或重複')
+    record = records[0]
+    checked = datetime.fromisoformat(record['checked_at'])
+    expires = checked + timedelta(days=7)
+    if not checked.tzinfo or not checked <= now < expires:
+        raise SourceError('農糧署查核紀錄已逾七日或時間異常')
+    if not (entry['url'] == record['url'] == FARM_PAGE
+            and record['file'] == entry['file'] == 'samples/FARM601C.csv'
+            and record['local_sha256'] == entry['local_sha256'] == audit['csv_sha256']['FARM601C']
+            and re.fullmatch('[0-9a-f]{64}', record['sha256'])
+            and record['sha256'] == source['sha256']
+            and source['count'] * 2 == record['expected_numbers'] == len(expected) == 42
+            and record['expected_nulls'] == 0 and None not in expected.values()
+            and record['status'] == '一致' and record['differences'] == 0):
+        raise SourceError('農糧署查核紀錄與本版不符')
+    entry.update(status=RECENT, attempted_at=entry.pop('checked_at'),
+                 prior_check=dict(file='guide/checks.json', checked_at=record['checked_at'],
+                                  expires_at=expires.isoformat(), sha256=record['sha256'],
+                                  expected_numbers=42, expected_nulls=0))
+    note = (f"查詢頁與下載版直連失敗 {'、'.join(entry['network_errors'].values())}。前次核對 {record['checked_at']}，"
+            f"七日效期至 {expires.isoformat()}，本次未取得原表")
+    print('::warning::FARM601C', RECENT, note)
+    return [RECENT, 'FARM601C', FARM_PAGE, '', '原表與本站檔案雜湊紀錄', '', note]
+
+
+@retry_read
+def farm_read(entry):
+    # Retry once with the same county table in download format on transport failure.
+    # A prior HTTP or TLS response must never qualify for the offline check.
+    url = FARM_EXPORT if FARM_PAGE in entry.get('network_errors', {}) else FARM_PAGE
+    entry['last_attempt_url'] = url
+    try:
+        raw = download(url, retry=False)
+    except OSError as exc:
+        if network_failure(exc):
+            entry.setdefault('network_errors', {})[url] = describe(exc)
+            print('FARM601C 無法連線', url, describe(exc))
+            if not isinstance(exc, URLError):
+                raise URLError(exc) from exc
+        raise
+    if url == FARM_EXPORT:
+        entry.update(url=url, source='農糧署當次下載版')
+        print('::warning::FARM601C 查詢頁無法連線，已取得農糧署當次下載版')
+    return raw
+
+
+def check_taiwan(out, *, allow_recent=False):
     rows, audit = [], []
     for key, url, parse in sources():
         entry = dict(id=key, url=url, checked_at=datetime.now(timezone.utc).isoformat(timespec='seconds'))
@@ -191,7 +264,17 @@ def check_taiwan(out):
             local = 'spatial/weather31-taipei.json' if key == '160487' else f'samples/{key}.csv'
             entry.update(file=local, local_sha256=hashlib.sha256(Path(local).read_bytes()).hexdigest())
             expected = index(baseline(key))
-            raw = download(url)
+            if key == 'FARM601C' and url == FARM_PAGE:
+                try:
+                    raw = farm_read(entry)
+                except OSError:
+                    if not allow_recent or FARM_EXPORT not in entry.get('network_errors', {}):
+                        raise
+                    rows.append(recent_farm(entry, expected, datetime.now(timezone.utc)))
+                    continue
+                url = entry['url']
+            else:
+                raw = download(url)
             entry['sha256'] = hashlib.sha256(raw).hexdigest()
             actual = index(parse(raw))
             changes = list(differences(key, url, expected, actual))
@@ -208,7 +291,7 @@ def check_taiwan(out):
             if isinstance(exc, SourceError):
                 error = str(exc)
             entry.update(status='資料讀取失敗', error=error)
-            rows.append([entry['status'], key, url, '', '', '', error])
+            rows.append([entry['status'], key, entry.get('last_attempt_url', url), '', '', '', error])
     (out / 'taiwan.json').write_text(json.dumps(audit, ensure_ascii=False, indent=2) + '\n',
                                      encoding='utf-8')
     return rows

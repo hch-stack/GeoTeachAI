@@ -80,7 +80,8 @@ class StaticDigest(unittest.TestCase):
         counts={r['url'] for r in read('api/stat-all.json').values()
                 if r['id']=='C08' and r['kind']=='symbol' and r['metric']=='age65'
                 and r['area'] not in ('county','town')}
-        for f in ('index.html','data/C08.html'):
+        self.assertIn('plot-links.html',links(Path('index.html').read_text()))
+        for f in ('plot-links.html','data/C08.html'):
             self.assertTrue(counts.issubset(links(Path(f).read_text())))
 
     def test_encoded_chat_links(self):

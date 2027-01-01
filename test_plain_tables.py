@@ -39,7 +39,8 @@ class StaticEvidence(unittest.TestCase):
         home=Path('index.html').read_text()
         for p in ['tables/index.html','comparedata/index.html','comparedata/population.html']:
             self.assertIn(p,home)
-        self.assertIn('1991–2020 年 5.85',home)
+        self.assertIn('href="observations.html"',home)
+        self.assertIn('1991–2020 年 5.85',Path('observations.html').read_text())
         self.assertEqual(len(read('comparedata/index.json')['towns']),368)
         for item in read('comparedata/index.json')['towns']:
             d=read(item['json'].removeprefix(base))

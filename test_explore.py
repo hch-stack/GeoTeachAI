@@ -32,7 +32,8 @@ class Explore(unittest.TestCase):
         self.assertIn('explore/',Path('index.html').read_text()[:4096])
 
     def test_fast_paths(self):
-        self.assertIn(e.shortcuts(),Path('index.html').read_text())
+        self.assertIn('href="plot-links.html"',Path('index.html').read_text())
+        self.assertIn(e.shortcuts(),Path('plot-links.html').read_text())
         years=e.read('explore/world-years.json')
         self.assertIn('2021',years['WB-EG.FEC.RNEW.ZS'])
         registered=set(e.links())

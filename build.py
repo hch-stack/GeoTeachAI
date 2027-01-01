@@ -442,7 +442,28 @@ extra["digest"]=digest.START
 extra["map_finder"]=map_finder.GUIDE
 extra['matching']=site+'match/index.txt'
 import explore
-home='<link rel="alternate" type="text/html" title="AI 查證與製圖" href="https://hch-stack.github.io/GeoTeachAI/official/start.html"><link rel="alternate" type="application/json" title="AI 官方統計製圖" href="https://hch-stack.github.io/GeoTeachAI/official/finder.json">'+P('home.part').read_text().replace('@@GIS@@',gis_catalog.compact()).replace('@@DIGEST@@',digest.home()).replace('@@BRIDGES@@',digest.route_help()+digest.city_counts()).replace('@@QUICK_MAPS@@',quick_maps.publish()).replace('@@FINDER@@',map_finder.publish()).replace('@@MATCH@@',match_index.publish(site,groups)).replace('@@AGE_MAPS@@',age_maps()).replace('@@OBSERVATIONS@@',text_atlas.entry()+inline_values+plain_tables.overview()).replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}').replace('@@SIDRA@@',D['R3901']['links'][1])
+# Keep the full static catalogues available without adding them to every chart request.
+def lookup_page(path,title,body):
+ urls.append(site+path)
+ P(path).write_text(f'''<!doctype html><html lang="zh-Hant"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{esc(title)}｜GeoTeachAI</title><link rel="canonical" href="{site+path}">
+<link rel="stylesheet" href="style.css">
+<header><nav><a class="brand" href="./">GeoTeachAI</a><div class="actions"><a href="maps/">統計地圖</a><a href="read.html">查原值</a><a href="handoff.html">交給我的 AI</a></div></nav></header>
+<main class="narrow lookup"><h1>{esc(title)}</h1>{body}</main></html>''')
+
+lookup_page('match.html','全站製圖索引',
+            '<p>'+link('match/index.txt','依主題分頁的純文字目錄')+'</p>'+match_index.publish(site,groups))
+lookup_page('map-finder.html','地圖範圍與圖層',map_finder.publish()+gis_catalog.compact())
+lookup_page('observations.html','人口、降水與主題數值',text_atlas.entry()+inline_values+plain_tables.overview())
+plot_links=(P('plot-links.part').read_text()
+            .replace('@@QUICK_MAPS@@',quick_maps.publish())
+            .replace('@@BRIDGES@@',digest.route_help()+digest.city_counts())
+            .replace('@@DIGEST@@',digest.home()))
+home='<link rel="alternate" type="text/html" title="AI 查證與製圖" href="https://hch-stack.github.io/GeoTeachAI/official/start.html"><link rel="alternate" type="application/json" title="AI 官方統計製圖" href="https://hch-stack.github.io/GeoTeachAI/official/finder.json">'
+home+= (P('home.part').read_text().replace('@@AGE_MAPS@@',age_maps())
+        .replace('@@TOTAL@@',f'{len(D):,}').replace('@@SOURCES@@',f'{len(D)-len(S)-1:,}')
+        .replace('@@SIDRA@@',D['R3901']['links'][1]))
 for code,value in [('WORLD',routes['C02']['map']),('TW',routes['C08']['map']),('CL',routes['CL01']['climate']),('EQ',routes['EQ01']['points']),('IBGE',D['R3901']['links'][0])]:home=home.replace('@@'+code+'@@',esc(value))
 page('index.html','GeoTeachAI 全球地理資料庫',home.replace('@@TOPICS@@',tiles))
 msg=[f'GeoTeachAI · 11 個主題 · {len(D):,} 張資料卡 · 393 份 CSV · 1 組連線取值。','單頁摘要 '+site+'quick.html','先讀 '+site+'index.json','程式取用 '+site+'api/guide.json','全部指定製圖網址 '+site+'api/charts.json','請區分來源連結、固定快照和原站即時查詢。只回傳清單內符合需求的網址，RG 折線與散布圖可依 api/options.json 加上起迄年，不能推測年份、數值或宣稱已執行。']
@@ -495,12 +516,12 @@ urls.extend(site+p.as_posix() for p in sorted(P('quickdata').glob('*.html')))
 urls.extend(plain_tables.publish())
 text_atlas.publish()
 explore.publish()
-front=P('index.html')
-front.write_text(front.read_text().replace('@@SHORTCUTS@@',explore.shortcuts()))
+lookup_page('plot-links.html','快速選圖',plot_links.replace('@@SHORTCUTS@@',explore.shortcuts()))
 urls.extend(site+name for name in ('blank.html','studio.html','studio/index.html','gis/index.html','rank/index.html'))
 urls.extend(site+p.as_posix() for p in sorted(P('explore').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('digest').glob('*.html')))
 urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
+urls.append(site+'shelf/find.html')
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
 print(len(urls),'pages',len(R),'routes')
 P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，檢查 gap 和 cards。','topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))

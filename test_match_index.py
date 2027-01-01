@@ -1,4 +1,4 @@
-"""Verify only the static homepage and the files available to a non-JS reader."""
+"""Follow the full static catalogue from the homepage without running JavaScript."""
 from collections import Counter
 from html.parser import HTMLParser
 from pathlib import Path
@@ -21,7 +21,7 @@ class Directory(HTMLParser):
         if tag == 'details' and (self.depth or dict(attrs).get('id') == 'match'):
             self.depth += 1
         if self.depth and tag == 'a':
-            self.urls.append(urljoin(SITE,dict(attrs)['href']))
+            self.urls.append(urljoin(SITE+'match.html',dict(attrs)['href']))
 
     def handle_endtag(self, tag):
         if self.depth and tag == 'details':
@@ -35,13 +35,14 @@ class Directory(HTMLParser):
 class Matching(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.home = Directory()
-        cls.home.feed(Path('index.html').read_text())
-        cls.lines = ''.join(cls.home.text).splitlines()
+        cls.catalogue = Directory()
+        cls.catalogue.feed(Path('match.html').read_text())
+        cls.lines = ''.join(cls.catalogue.text).splitlines()
 
     def test_links(self):
-        self.assertEqual(self.home.depth,0)
-        self.assertEqual(Counter(url for url in self.home.urls if '?id=' in url or '?map=' in url),
+        self.assertIn('href="match.html"',Path('index.html').read_text())
+        self.assertEqual(self.catalogue.depth,0)
+        self.assertEqual(Counter(url for url in self.catalogue.urls if '?id=' in url or '?map=' in url),
                          Counter(r['url'] for r in load('api/charts.json')+list(load('api/stat-all.json').values())))
         sources = {k+' '+d['title'] for k,d in load('api/cards.json').items() if d['access']=='source'}
         self.assertTrue(sources.issubset(self.lines),list(sources.difference(self.lines))[:3])
@@ -70,7 +71,7 @@ class Matching(unittest.TestCase):
         self.assertLessEqual(index.stat().st_size,LIMIT)
         files = {SITE+str(p) for p in paths}
         self.assertEqual(files,{line.split()[-1] for line in index.read_text().splitlines() if line.split()[-1].startswith(SITE+"match/")})
-        self.assertTrue(files.issubset(self.home.urls))
+        self.assertTrue(files.issubset(self.catalogue.urls))
         urls=Counter()
         for path in paths:
             self.assertLessEqual(path.stat().st_size,LIMIT)

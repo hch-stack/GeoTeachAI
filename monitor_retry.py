@@ -1,4 +1,5 @@
 """Bounded retries for public source reads only. Never retry a data mismatch."""
+from errno import errorcode
 from functools import wraps
 from ssl import SSLCertVerificationError
 from time import sleep
@@ -9,6 +10,9 @@ def describe(exc):
     if isinstance(exc, HTTPError):
         return f'HTTP {exc.code}'
     reason = getattr(exc, 'reason', exc)
+    if isinstance(reason, OSError) and isinstance(reason.errno, int):
+        # Safe for public logs, without exposing URLs or local paths.
+        return f'{type(reason).__name__} ({errorcode.get(reason.errno, reason.errno)})'
     return type(reason).__name__ if isinstance(reason, Exception) else type(exc).__name__
 
 

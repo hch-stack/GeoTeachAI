@@ -7,7 +7,7 @@ from urllib.parse import urlsplit, quote
 from urllib.request import Request,urlopen
 from urllib.error import HTTPError
 from crosscheck import contrast,load
-from monitor_taiwan import check_taiwan
+from monitor_taiwan import RECENT, check_taiwan
 from monitor_retry import retry_read, describe
 
 def read(name):
@@ -116,7 +116,10 @@ if __name__=='__main__':
     out=args.output_dir
     out.mkdir(parents=True,exist_ok=True)
     report=[]
-    if args.scope in ('taiwan','all'):report.extend(check_taiwan(out))
+    if args.scope in ('taiwan','all'):
+        # Weekly, manual and local runs require live sources.
+        allow_recent = os.getenv('GITHUB_EVENT_NAME') == 'push' and os.getenv('GEOTEACH_EXTENDED') != '1'
+        report.extend(check_taiwan(out, allow_recent=allow_recent))
     if args.scope in ('data','all'):report.extend(check_data())
     if args.scope in ('links','all'):report.extend(check_links(sources()))
     if args.scope!='links' and (os.getenv('GITHUB_EVENT_NAME') in ('schedule','workflow_dispatch') or os.getenv('GEOTEACH_EXTENDED')=='1'):
@@ -126,8 +129,11 @@ if __name__=='__main__':
     with (out/'results.csv').open('w',encoding='utf-8-sig',newline='') as f:
         w=csv.writer(f);w.writerow(['判定','編號','網址','地區','年或項目','原值','現值或狀態'])
         w.writerows(report)
-    pending=[r for r in report if r[0] not in ('一致','版本一致','可連線')]
+    pending=[r for r in report if r[0] not in ('一致','版本一致','可連線',RECENT)]
     summary='## GeoTeachAI 來源檢查\n\n'+'　'.join(f'{k} {n}' for k,n in counts.items())+'\n\n'
+    for row in report:
+        if row[0] == RECENT:
+            summary+=f'**{row[1]} {RECENT}**　{row[6]}。週檢與手動巡檢仍須直連。\n\n'
     summary+='版本更新不一定改動既有數值。連線失敗請回原站複核。明細見 results.csv。\n\n'
     if args.scope in ('taiwan','all'):
         summary+='臺灣原表的檢查時間、來源、SHA-256 和比對筆數見 taiwan.json。\n\n'
