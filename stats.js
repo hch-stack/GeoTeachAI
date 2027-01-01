@@ -192,11 +192,18 @@ async function worldChart(key){
 // Resolve only a single named county, registration year and licensed metric.
 // Never silently substitute a different chart type, year or spatial scope.
 function countyRequest(query,areas){
- const text=query.replaceAll('台','臺').replace(/\s/g,'').replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'')
+ const [raw,...clauses]=query.replaceAll('台','臺').replace(/\s/g,'').replace(/^(?:請)?(?:畫出|畫|繪製|製作)(?:一張)?/,'')
+   .replace(/。$/,'').replace(/分[層級]設色圖/,'分層設色圖').split(/[，,]/)
+ const units=raw.match(/([1-9]\d?)個(?:行政區|鄉鎮市區|區)/)
+ const text=units?raw.replace(units[0],'各區'):raw
  const match=/^(?:(20(?:1[89]|2[0-5]))年(底)?)?([一-龥]{2}[市縣])(?:各行政區|各區|各鄉鎮市區|鄉鎮市區|各鄉鎮)?(?:(20(?:1[89]|2[0-5]))年(底)?)?(?:的)?(出生(?:登記)?(?:人數|數)?|死亡(?:登記)?(?:人數|數)?|高齡人口(?:比例|占比|人數)|65歲以上人口(?:比例|占比|人數)|扶養比|淨遷移|自然增減)(分層設色圖|分級符號圖|地圖|分布圖)?$/.exec(text)
  if(!match||!!match[1]===!!match[4])return
  const [,first,end,county,last,yearEnd,field,style]=match
- if(!Object.keys(areas).some(n=>n.slice(0,3)===county))return
+ const count=Object.keys(areas).filter(n=>n.slice(0,3)===county).length
+ if(!count||units&&+units[1]!==count)return
+ // Restrict optional scope reminders to the same named county.
+ const allowed=['不顯示其他縣市','不顯示其他縣市的資料','只顯示'+county,'只顯示'+county+'各區','只顯示'+county+'各行政區']
+ if(clauses.some(clause=>!allowed.includes(clause)))return
  const year=first||last
  const metric=field.startsWith('出生')?'births':field.startsWith('死亡')?'deaths':
    field==='淨遷移'?'net_moves':field==='自然增減'?'natural_change':
