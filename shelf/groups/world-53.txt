@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SP.POP.65UP.TO.ZS ｜ 人口與健康｜Population ages 65 and above (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.65UP.TO.ZS.json
+WB-SP.POP.7074.FE.5Y ｜ 人口與健康｜Population ages 70-74, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.7074.FE.5Y.json
+WB-SP.POP.7074.MA.5Y ｜ 人口與健康｜Population ages 70-74, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.7074.MA.5Y.json
+WB-SP.POP.7579.FE.5Y ｜ 人口與健康｜Population ages 75-79, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.7579.FE.5Y.json
+WB-SP.POP.7579.MA.5Y ｜ 人口與健康｜Population ages 75-79, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.7579.MA.5Y.json
+WB-SP.POP.80UP.FE.5Y ｜ 人口與健康｜Population ages 80 and above, female (% of female population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.80UP.FE.5Y.json
+WB-SP.POP.80UP.MA.5Y ｜ 人口與健康｜Population ages 80 and above, male (% of male population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.80UP.MA.5Y.json
+WB-SP.POP.BRTH.MF ｜ 人口與健康｜Sex ratio at birth (male births per female births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.BRTH.MF.json
+WB-SP.POP.DPND ｜ 人口與健康｜Age dependency ratio (% of working-age population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.DPND.json
+WB-SP.POP.DPND.OL ｜ 人口與健康｜Age dependency ratio, old (% of working-age population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.DPND.OL.json
+WB-SP.POP.DPND.YG ｜ 人口與健康｜Age dependency ratio, young (% of working-age population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.DPND.YG.json
+WB-SP.POP.GROW ｜ 人口與健康｜Population growth (annual %) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.GROW.json
+WB-SP.POP.SCIE.RD.P6 ｜ 基礎設施｜Researchers in R&D (per million people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.SCIE.RD.P6.json
+WB-SP.POP.TECH.RD.P6 ｜ 基礎設施｜Technicians in R&D (per million people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.TECH.RD.P6.json
+WB-SP.POP.TOTL ｜ 人口與健康｜Population, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.TOTL.json
+WB-SP.POP.TOTL.FE.IN ｜ 人口與健康｜Population, female ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.TOTL.FE.IN.json
+WB-SP.POP.TOTL.FE.ZS ｜ 人口與健康｜Population, female (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.TOTL.FE.ZS.json
+WB-SP.POP.TOTL.MA.IN ｜ 人口與健康｜Population, male ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.TOTL.MA.IN.json
+WB-SP.POP.TOTL.MA.ZS ｜ 人口與健康｜Population, male (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.POP.TOTL.MA.ZS.json
+WB-SP.REG.BRTH.FE.ZS ｜ 人口與健康｜Completeness of birth registration, female (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.REG.BRTH.FE.ZS.json

@@ -1,0 +1,21 @@
+人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-SI5219 ｜ 0至14歲人口數（人） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5219.json
+G-SI5220 ｜ 65歲以上人口數（人） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5220.json
+G-SI5221 ｜ 15至64歲人口數（人） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5221.json
+G-SI5222 ｜ 鄉村人口數（人） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5222.json
+G-TH5301 ｜ 都市地表熱島的城郊對照 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5301.json
+G-TW5102 ｜ 6 歲與 12 歲戶籍人口差距 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5102.json
+G-TW5103 ｜ 青少年在學齡人口中的比重 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5103.json
+G-TW5104 ｜ 青年人口的區位商數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5104.json
+G-TW5106 ｜ 中年人口在工作年齡層中的占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5106.json
+G-TW5107 ｜ 每百名長者中的高齡長者 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5107.json
+G-TW5108 ｜ 百歲人口的相對規模 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5108.json
+G-TW5112 ｜ 縣內人口最多兩地的集中程度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5112.json
+G-TW5113 ｜ 縣內人口前兩名鄉鎮市的規模比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5113.json
+G-TW5114 ｜ 設籍高密度行政區的人口比重 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5114.json
+G-TW5115 ｜ 涵蓋半數人口所需的最少行政區占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5115.json
+G-W1301 ｜ 可用電人口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1301.json
+G-W1603 ｜ 小學末年級新入讀人數與該年級適齡人口之比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1603.json
+G-WB5117 ｜ 淨遷移人數（人） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5117.json
+G-Y036 ｜ 都市供電普及率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y036.json
+G-Y054 ｜ 貧民區人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y054.json

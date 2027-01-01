@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-TH000048517 ｜ CHUMPHON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TH000048517.json
+TN-TH000048550 ｜ KO SAMUI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TH000048550.json
+TN-TH000048552 ｜ NAKHON SI THAMMARAT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TH000048552.json
+TN-TH000048569 ｜ HAT YAI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TH000048569.json
+TN-THW00041018 ｜ UDON THANI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-THW00041018.json
+TN-TOM00065387 ｜ GNASSINGBE EYADEMA INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TOM00065387.json
+TN-TS000060725 ｜ JENDOUBA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TS000060725.json
+TN-TS000060765 ｜ GABES｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TS000060765.json
+TN-TSM00060745 ｜ GAFSA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TSM00060745.json
+TN-TU000017040 ｜ RIZE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TU000017040.json
+TN-TU000017074 ｜ KASTAMONU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TU000017074.json
+TN-TU000017090 ｜ SIVAS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TU000017090.json
+TN-TU000017170 ｜ VAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TU000017170.json
+TN-TU000017240 ｜ ISPARTA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TU000017240.json
+TN-TUM00017022 ｜ ZONGULDAK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017022.json
+TN-TUM00017026 ｜ SINOP｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017026.json
+TN-TUM00017030 ｜ SAMSUN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017030.json
+TN-TUM00017034 ｜ GIRESUN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017034.json
+TN-TUM00017050 ｜ EDIRNE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017050.json
+TN-TUM00017056 ｜ TEKIRDAG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017056.json

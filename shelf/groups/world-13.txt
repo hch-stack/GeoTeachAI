@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-EN.HPT.THRD.NO ｜ 環境與資源｜Plant species (higher), threatened ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.HPT.THRD.NO.json
+WB-EN.MAM.THRD.NO ｜ 環境與資源｜Mammal species, threatened ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.MAM.THRD.NO.json
+WB-EN.POP.DNST ｜ 環境與資源｜Population density (people per sq. km of land area) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.POP.DNST.json
+WB-EN.POP.EL5M.RU.ZS ｜ 環境與資源｜Rural population living in areas where elevation is below 5 meters (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.POP.EL5M.RU.ZS.json
+WB-EN.POP.EL5M.UR.ZS ｜ 環境與資源｜Urban population living in areas where elevation is below 5 meters (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.POP.EL5M.UR.ZS.json
+WB-EN.POP.EL5M.ZS ｜ 環境與資源｜Population living in areas where elevation is below 5 meters (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.POP.EL5M.ZS.json
+WB-EN.POP.SLUM.UR.ZS ｜ 環境與資源｜Population living in slums (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.POP.SLUM.UR.ZS.json
+WB-EN.URB.LCTY ｜ 環境與資源｜Population in largest city ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.URB.LCTY.json
+WB-EN.URB.LCTY.UR.ZS ｜ 環境與資源｜Population in the largest city (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.URB.LCTY.UR.ZS.json
+WB-EN.URB.MCTY ｜ 環境與資源｜Population in urban agglomerations of more than 1 million ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.URB.MCTY.json
+WB-EN.URB.MCTY.TL.ZS ｜ 環境與資源｜Population in urban agglomerations of more than 1 million (% of total population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EN.URB.MCTY.TL.ZS.json
+WB-ER.FSH.AQUA.MT ｜ 環境與資源｜Aquaculture production (metric tons) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.FSH.AQUA.MT.json
+WB-ER.FSH.CAPT.MT ｜ 環境與資源｜Capture fisheries production (metric tons) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.FSH.CAPT.MT.json
+WB-ER.FSH.PROD.MT ｜ 環境與資源｜Total fisheries production (metric tons) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.FSH.PROD.MT.json
+WB-ER.GDP.FWTL.M3.KD ｜ 環境與資源｜Water productivity, total (constant 2015 US$ GDP per cubic meter of total freshwater withdrawal) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.GDP.FWTL.M3.KD.json
+WB-ER.H2O.FWAG.ZS ｜ 環境與資源｜Annual freshwater withdrawals, agriculture (% of total freshwater withdrawal) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.H2O.FWAG.ZS.json
+WB-ER.H2O.FWDM.ZS ｜ 環境與資源｜Annual freshwater withdrawals, domestic (% of total freshwater withdrawal) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.H2O.FWDM.ZS.json
+WB-ER.H2O.FWIN.ZS ｜ 環境與資源｜Annual freshwater withdrawals, industry (% of total freshwater withdrawal) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.H2O.FWIN.ZS.json
+WB-ER.H2O.FWST.ZS ｜ 環境與資源｜Level of water stress: freshwater withdrawal as a proportion of available freshwater resources ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.H2O.FWST.ZS.json
+WB-ER.H2O.FWTL.K3 ｜ 環境與資源｜Annual freshwater withdrawals, total (billion cubic meters) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-ER.H2O.FWTL.K3.json

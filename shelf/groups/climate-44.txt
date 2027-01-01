@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-IT000162240 ｜ VIGNA DI VALLE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000162240.json
+TN-IT000162580 ｜ MONTE S ANGELO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000162580.json
+TN-ITM00016008 ｜ S VALENTINO ALLA MUTA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016008.json
+TN-ITM00016061 ｜ TORINO BRIC CROCE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016061.json
+TN-ITM00016098 ｜ ISTRANA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016098.json
+TN-ITM00016110 ｜ TRIESTE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016110.json
+TN-ITM00016149 ｜ RIMINI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016149.json
+TN-ITM00016153 ｜ CAPE MELE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016153.json
+TN-ITM00016158 ｜ PISA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016158.json
+TN-ITM00016206 ｜ GROSSETO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016206.json
+TN-ITM00016253 ｜ GRAZZANISE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016253.json
+TN-ITM00016280 ｜ PONZA ISLAND｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016280.json
+TN-ITM00016310 ｜ CAPE PALINURO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016310.json
+TN-ITM00016325 ｜ MARINA DI GINOSA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016325.json
+TN-ITM00016344 ｜ MONTE SCURO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016344.json
+TN-ITM00016420 ｜ MESSINA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016420.json
+TN-ITM00016429 ｜ TRAPANI BIRGI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016429.json
+TN-ITM00016480 ｜ COZZO SPADARO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016480.json
+TN-ITM00016546 ｜ DECIMOMANNU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITM00016546.json
+TN-ITW00033126 ｜ SIGONELLA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ITW00033126.json

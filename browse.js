@@ -73,11 +73,11 @@ function searchDirectory(q,topic,kind,original,norm){
  catalog.before(places,list,archive)
  archive.append(catalog)
  list.className='listing search-results'
- // One keyboard stop per result, including taps on its code and availability badge.
+ // Keep links inside the optional detail panel independent of the result link.
  list.addEventListener('click',event=>{
-   if(event.target.closest('a, button') || window.getSelection()?.toString())return
+   if(event.target.closest('a, button, details') || window.getSelection()?.toString())return
    const row=event.target.closest('li')
-   if(row && row.querySelectorAll('a').length===1)row.querySelector('a').click()
+   if(row && row.querySelector('a'))row.querySelector('a').click()
  })
  places.className='find-places'
  let towns=[]
@@ -98,7 +98,7 @@ function searchDirectory(q,topic,kind,original,norm){
  topic.append(primary)
  const terms={'日本':'japan','東京':'tokyo','美國':'united states','邁阿密':'miami','倫敦':'london','英國':'united kingdom','澳洲':'australia','法國':'france','巴黎':'paris','達爾文':'darwin','印度':'india','中國':'china','巴西':'brazil','加拿大':'canada','德國':'germany','紐約':'new york','雪梨':'sydney','肯亞':'kenya'}
  const records=original.map(([el,label])=>({
-   el,label,id:el.querySelector('small').textContent,topic:el.dataset.topic,
+   el,label:label+(el.querySelector('small').textContent==='C60'?' 氣象署 測站 常年均溫 臺北 高雄':''),id:el.querySelector('small').textContent,topic:el.dataset.topic,
    kind:el.dataset.kind,chart:el.dataset.kind!=='source'
  }))
  let found=[],shown=0,topics,quality
@@ -145,9 +145,68 @@ function searchDirectory(q,topic,kind,original,norm){
    const note=document.createElement('span')
    note.className='data-check'
    note.textContent=text[grade]||'查證狀態未載入'
+   if(r.id==='G-WB5104')note.textContent='另有長期平均值製圖節錄，非單年實測'
    if(proof)note.append(proof.date?' · 查證日 '+proof.date:' · 查證日未記錄')
    if(proof?.scope)note.append(' · '+proof.scope)
    item.querySelector('a').append(note)
+   const panel=document.createElement('details'),summary=document.createElement('summary')
+   panel.className='shelf-choice'
+   summary.textContent='選圖與查證'
+   panel.append(summary)
+   item.querySelector('a').after(panel)
+   panel.ontoggle=async()=>{
+     if(!panel.open||panel.dataset.loading)return
+     panel.dataset.loading='1'
+     const content=document.createElement('div')
+     panel.append(content)
+     content.textContent='讀取中…'
+     try{
+       const response=await fetch('shelf/item/'+encodeURIComponent(r.id)+'.json')
+       if(!response.ok)throw Error()
+       const d=await response.json()
+       if(d.id!==r.id)throw Error()
+       const local=url=>url.replace('https://hch-stack.github.io/GeoTeachAI/','')
+       function line(text){
+         const p=document.createElement('p')
+         p.textContent=text
+         content.append(p)
+         return p
+       }
+       content.replaceChildren()
+       line(d.recommend.method)
+       const actions=line('')
+       d.ready.forEach((url,i)=>appendLink(actions,local(url),i?'黑白圖':'彩色圖'))
+       if(d.county_links)appendLink(actions,'explore/'+d.period+'.html','只畫一個縣市')
+       if(d.settings.charts.length)appendLink(actions,local(d.settings.charts[0].url),d.settings.charts[0].title)
+       else if(Object.keys(d.settings.plots).length)appendLink(actions,local(d.page),'選擇指標與製圖')
+       else if(d.settings.maps.length)appendLink(actions,local(d.settings.maps[0].url),d.settings.maps[0].title)
+       line(d.limit)
+       const refs=line('查證　')
+       d.sources.forEach((url,i)=>{
+         const field={'77132':'年底人口與年齡','131138':'出生與死亡','77140':'出生與死亡','77144':'戶籍遷移'}[url.split('/').pop()]
+         appendLink(refs,url,field||'來源 '+(i+1))
+       })
+       if(d.quality.proof)appendLink(refs,local(d.quality.proof.source),'對照紀錄')
+       if(d.recommend.related.length){
+         const next=line('延伸比較　')
+         for(const other of d.recommend.related)appendLink(next,'directory.html?q='+encodeURIComponent(other.id),other.title)
+       }
+       if(Object.keys(d.recommend.layers).length){
+         const layers=line('可參考的圖層　')
+         for(const [label,url] of Object.entries(d.recommend.layers))appendLink(layers,local(url),label)
+         line('先確認範圍與比例尺，選錄資料未涵蓋所有地物。')
+       }
+       if(d.candidate){
+         const alt=line('待核對的線索　')
+         appendLink(alt,d.candidate.url,d.candidate.provider)
+         line(d.candidate.scope+' '+d.candidate.origin_status+'。請勿直接代填。')
+       }
+     }catch{
+       content.textContent='暫時無法載入建議，請開啟上方資料卡查閱原始來源。'
+       panel.addEventListener('toggle',()=>content.remove(),{once:true})
+       delete panel.dataset.loading
+     }
+   }
    return item
  }
  function card(r){
@@ -185,7 +244,7 @@ function searchDirectory(q,topic,kind,original,norm){
      if(topic.value&&topic.value!==r.topic)return false
      if(kind.value&&(kind.value==='stations'?!r.station:kind.value==='chart'?!r.chart:r.kind!==kind.value))return false
      if(lesson)return matches.has(r.id)
-     if(!phrase)return true
+     if(!phrase||r.id.toLowerCase()===phrase)return true
      if(!term&&r.label.includes(phrase))return true
      if(term&&!matches.has(r.id)&&![term.term,...term.aliases].some(w=>norm(w).length<=3&&/^[a-z]+$/.test(norm(w))?false:r.label.includes(norm(w))))return false
      const text=(r.expanded??=expand(r.label))+(matches.has(r.id)&&term?.region?' '+term.region:'')
@@ -194,9 +253,13 @@ function searchDirectory(q,topic,kind,original,norm){
    guidance(term,lesson)
    places.replaceChildren()
    if(phrase&&!kind.value&&!topic.value){
-     const place=phrase.replace(/高齡人口|人口老化|高齡|老化|遷移|人口|出生|死亡|扶養比|比例|占比|20(?:1[89]|2[0-5])年?|\s/g,'')
+     const place=phrase.replace(/出生登記人數|出生登記|各行政區|各區|人數|年底|高齡人口|人口老化|高齡|老化|遷移|人口|出生|死亡|扶養比|比例|占比|20(?:1[89]|2[0-5])年?|\s/g,'')
      const local=place.length>=2?towns.filter(([name])=>name.includes(place)):[]
-     if(local.length&&local.length<=8){
+     const county=towns.find(([name])=>name.slice(0,3)===place)?.[0].slice(0,3)
+     const year=phrase.match(/(?:19|20)\d{2}/)?.[0]
+     if(county&&(!year||(+year>=2018&&+year<=2025))){
+       appendLink(places,'explore/'+(year||2025)+'-'+county+'.html',county+'各區｜'+(year||2025)+' 年人口、出生與遷移製圖 →')
+     }else if(local.length&&local.length<=8){
        for(const [name,code] of local){
          const link=document.createElement('a')
          link.href='comparedata/'+code+'.html'

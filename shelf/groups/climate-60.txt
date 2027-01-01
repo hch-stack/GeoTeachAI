@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-PLM00012160 ｜ ELBLAG MILEJEWO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012160.json
+TN-PLM00012205 ｜ SZCZECIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012205.json
+TN-PLM00012295 ｜ BIALYSTOK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012295.json
+TN-PLM00012330 ｜ LAWICA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012330.json
+TN-PLM00012375 ｜ OKECIE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012375.json
+TN-PLM00012424 ｜ STRACHOWICE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012424.json
+TN-PLM00012497 ｜ WLODAWA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PLM00012497.json
+TN-PO000008535 ｜ LISBOA GEOFISICA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PO000008535.json
+TN-PO000008562 ｜ BEJA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PO000008562.json
+TN-PO000008575 ｜ BRAGANCA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-PO000008575.json
+TN-POM00008515 ｜ SANTA MARIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-POM00008515.json
+TN-POM00008521 ｜ FUNCHAL SCATARINA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-POM00008521.json
+TN-POM00008554 ｜ FARO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-POM00008554.json
+TN-POW00013201 ｜ LAJES AB｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-POW00013201.json
+TN-QAM00041170 ｜ DOHA INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-QAM00041170.json
+TN-REM00061980 ｜ ST DENIS GILLOT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-REM00061980.json
+TN-RIE00100814 ｜ NIS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-RIE00100814.json
+TN-RIE00100818 ｜ BELGRADE OBSERVATORY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-RIE00100818.json
+TN-RIE00111909 ｜ NOVI SAD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-RIE00111909.json
+TN-RMW00040604 ｜ KWAJALEIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-RMW00040604.json

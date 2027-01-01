@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-WB5126 ｜ 戰鬥相關死亡估計（人） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5126.json
+G-WB5129 ｜ 每十萬人故意殺人死亡數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5129.json
+G-WD5318 ｜ 小學入學規定年齡（歲） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5318.json
+G-WG51CC ｜ 貪腐控制估計值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WG51CC.json
+G-WG51GE ｜ 政府效能估計值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WG51GE.json
+G-WG51RL ｜ 法治估計值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WG51RL.json
+G-WG51RQ ｜ 監管品質估計值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WG51RQ.json
+G-WG51VA ｜ 發聲與問責估計值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WG51VA.json
+G-Y004 ｜ 穀物收穫面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y004.json
+G-Y007 ｜ 穀物總產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y007.json
+G-Y011 ｜ 水產養殖產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y011.json
+G-Y020 ｜ 受威脅鳥類種數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y020.json
+G-Y021 ｜ 受威脅魚類種數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y021.json
+G-Y023 ｜ 受威脅哺乳類種數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y023.json
+G-Y024 ｜ 陸域保護區占土地面積（%，依指定保護類別） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y024.json
+G-Y035 ｜ 鄉村供電普及率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y035.json
+G-Y046 ｜ PM2.5 年均暴露（微克／立方公尺） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y046.json
+G-Y059 ｜ 航空起飛架次 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y059.json
+G-Y060 ｜ 按航空公司註冊地統計的載客人次 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y060.json
+G-Y061 ｜ 定期航運連結指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y061.json

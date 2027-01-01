@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-TX.VAL.MRCH.R1.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R1.ZS.json
+WB-TX.VAL.MRCH.R2.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R2.ZS.json
+WB-TX.VAL.MRCH.R3.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R3.ZS.json
+WB-TX.VAL.MRCH.R4.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Middle East & North Africa (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R4.ZS.json
+WB-TX.VAL.MRCH.R5.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in South Asia (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R5.ZS.json
+WB-TX.VAL.MRCH.R6.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Sub-Saharan Africa (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R6.ZS.json
+WB-TX.VAL.MRCH.RS.ZS ｜ 企業與貿易｜Merchandise exports by the reporting economy, residual (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.RS.ZS.json
+WB-TX.VAL.MRCH.WL.CD ｜ 企業與貿易｜Merchandise exports by the reporting economy (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.WL.CD.json
+WB-TX.VAL.MRCH.WR.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies within region (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.WR.ZS.json
+WB-TX.VAL.MRCH.XD.WD ｜ 貿易｜Export value index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.XD.WD.json
+WB-TX.VAL.OTHR.ZS.WT ｜ 企業與貿易｜Computer, communications and other services (% of commercial service exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.OTHR.ZS.WT.json
+WB-TX.VAL.SERV.CD.WT ｜ 企業與貿易｜Commercial service exports (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.SERV.CD.WT.json
+WB-TX.VAL.TECH.CD ｜ 基礎設施｜High-technology exports (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.TECH.CD.json
+WB-TX.VAL.TECH.MF.ZS ｜ 基礎設施｜High-technology exports (% of manufactured exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.TECH.MF.ZS.json
+WB-TX.VAL.TRAN.ZS.WT ｜ 企業與貿易｜Transport services (% of commercial service exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.TRAN.ZS.WT.json
+WB-TX.VAL.TRVL.ZS.WT ｜ 企業與貿易｜Travel services (% of commercial service exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.TRVL.ZS.WT.json
+WB-VC.BTL.DETH ｜ 公共部門｜Battle-related deaths (number of people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-VC.BTL.DETH.json
+WB-VC.IDP.NWCV ｜ 公共部門｜Internally displaced persons, new displacement associated with conflict and violence (number of cases) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-VC.IDP.NWCV.json
+WB-VC.IDP.NWDS ｜ 公共部門｜Internally displaced persons, new displacement associated with disasters (number of cases) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-VC.IDP.NWDS.json
+WB-VC.IHR.PSRC.FE.P5 ｜ 公共部門｜Intentional homicides, female (per 100,000 female) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-VC.IHR.PSRC.FE.P5.json

@@ -1,0 +1,21 @@
+人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C02 ｜ 65 歲以上人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C02.json
+C03 ｜ 日本與韓國的總人口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C03.json
+C04 ｜ 南亞｜人口密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C04.json
+C08 ｜ 12 月戶籍人口與 65 歲以上人數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C08.json
+C100 ｜ 都市人口年成長率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C100.json
+C101 ｜ 西非｜零至十四歲人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C101.json
+C102 ｜ 十五至六十四歲人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C102.json
+C105 ｜ 使用網際網路人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C105.json
+C13 ｜ 西亞｜都市人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C13.json
+C17 ｜ 南亞｜出生時平均餘命 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C17.json
+C18 ｜ 百萬以上城市人口占全體人口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C18.json
+C19 ｜ 東非｜可使用電力人口比例 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C19.json
+C25 ｜ 南歐｜都市人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C25.json
+C29 ｜ 出生時平均餘命 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C29.json
+C30 ｜ 百萬以上城市人口占全體人口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C30.json
+C31 ｜ 可使用電力人口比例 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C31.json
+C33 ｜ 東亞｜65 歲以上人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C33.json
+C34 ｜ 太平洋島國｜總人口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C34.json
+C35 ｜ 南部非洲｜人口密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C35.json
+C37 ｜ 粗出生率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C37.json

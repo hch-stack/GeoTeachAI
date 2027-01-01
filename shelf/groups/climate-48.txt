@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-JA000047837 ｜ TANEGASHIMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047837.json
+TN-JA000047843 ｜ FUKUE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047843.json
+TN-JA000047891 ｜ TAKAMATSU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047891.json
+TN-JA000047892 ｜ UWAJIMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047892.json
+TN-JA000047898 ｜ SHIMIZU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047898.json
+TN-JA000047909 ｜ NAZE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047909.json
+TN-JA000047929 ｜ KUMEJIMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047929.json
+TN-JA000047936 ｜ NAHA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047936.json
+TN-JA000047991 ｜ MINAMI TORI SHIMA MA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JA000047991.json
+TN-JAM00047772 ｜ OSAKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JAM00047772.json
+TN-JAM00047927 ｜ MIYAKO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JAM00047927.json
+TN-JAM00047945 ｜ MINAMI DAITO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JAM00047945.json
+TN-JAW00042402 ｜ CHICHI JIMA BONIN IS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JAW00042402.json
+TN-JM000078388 ｜ MONTEGO BAY SANGSTE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JM000078388.json
+TN-JN000099950 ｜ JAN MAYEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-JN000099950.json
+TN-KE000063723 ｜ GARISSA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-KE000063723.json
+TN-KG000036911 ｜ TOKMAK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-KG000036911.json
+TN-KG000036974 ｜ NARYN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-KG000036974.json
+TN-KG000038345 ｜ TALAS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-KG000038345.json
+TN-KG000038353 ｜ BISHKEK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-KG000038353.json

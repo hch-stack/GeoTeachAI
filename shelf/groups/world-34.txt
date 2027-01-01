@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SE.SEC.ENRL.GC ｜ 教育｜Secondary education, general pupils ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.GC.json
+WB-SE.SEC.ENRL.GC.FE.ZS ｜ 教育｜Secondary education, general pupils (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.GC.FE.ZS.json
+WB-SE.SEC.ENRL.LO.TC.ZS ｜ 教育｜Pupil-teacher ratio, lower secondary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.LO.TC.ZS.json
+WB-SE.SEC.ENRL.TC.ZS ｜ 教育｜Pupil-teacher ratio, secondary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.TC.ZS.json
+WB-SE.SEC.ENRL.UP.TC.ZS ｜ 教育｜Pupil-teacher ratio, upper secondary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.UP.TC.ZS.json
+WB-SE.SEC.ENRL.VO ｜ 教育｜Secondary education, vocational pupils ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.VO.json
+WB-SE.SEC.ENRL.VO.FE.ZS ｜ 教育｜Secondary education, vocational pupils (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.VO.FE.ZS.json
+WB-SE.SEC.ENRR ｜ 教育｜School enrollment, secondary (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRR.json
+WB-SE.SEC.ENRR.FE ｜ 教育｜School enrollment, secondary, female (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRR.FE.json
+WB-SE.SEC.ENRR.MA ｜ 教育｜School enrollment, secondary, male (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRR.MA.json
+WB-SE.SEC.NENR ｜ 教育｜School enrollment, secondary (% net) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.NENR.json
+WB-SE.SEC.NENR.FE ｜ 教育｜School enrollment, secondary, female (% net) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.NENR.FE.json
+WB-SE.SEC.NENR.MA ｜ 教育｜School enrollment, secondary, male (% net) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.NENR.MA.json
+WB-SE.SEC.PRIV.ZS ｜ 教育｜School enrollment, secondary, private (% of total secondary) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.PRIV.ZS.json
+WB-SE.SEC.PROG.FE.ZS ｜ 教育｜Progression to secondary school, female (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.PROG.FE.ZS.json
+WB-SE.SEC.PROG.MA.ZS ｜ 教育｜Progression to secondary school, male (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.PROG.MA.ZS.json
+WB-SE.SEC.PROG.ZS ｜ 教育｜Progression to secondary school (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.PROG.ZS.json
+WB-SE.SEC.TCAQ.FE.ZS ｜ 教育｜Trained teachers in secondary education, female (% of female teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCAQ.FE.ZS.json
+WB-SE.SEC.TCAQ.LO.FE.ZS ｜ 教育｜Trained teachers in lower secondary education, female (% of female teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCAQ.LO.FE.ZS.json
+WB-SE.SEC.TCAQ.LO.MA.ZS ｜ 教育｜Trained teachers in lower secondary education, male (% of male teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.TCAQ.LO.MA.ZS.json

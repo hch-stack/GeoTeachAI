@@ -132,6 +132,12 @@ def core_chart(c,packet,plot,geo):
         shapes=json.loads(geo)
         ids={g[0]:g[1] for g in shapes}
         assert len(packet)==368 and {r['code']:r['name'] for r in packet}==ids
+        if 'county' in c:
+            county=c['county']
+            assert c['group'] in ('annual','ages') and county in {n[:3] for n in ids.values()}
+            shapes=[s for s in shapes if s[1][:3]==county]
+            packet=[r for r in packet if r['name'][:3]==county]
+            title=title.replace('臺灣鄉鎮市區',county+'各鄉鎮市區')
         vals={r['name']:num(r[plot]) for r in packet}
         if plot in ('net_moves','natural_change'):
             body,_,note=cartography(shapes,vals,'signed',unit=' 人')

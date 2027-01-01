@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-USR0000NBUF ｜ BUFFALO CREEK NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NBUF.json
+TN-USR0000NCAT ｜ CATNIP MOUNTAIN NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NCAT.json
+TN-USR0000NCOM ｜ COMBS CANYON NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NCOM.json
+TN-USR0000NCUR ｜ CURRANT CREEK NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NCUR.json
+TN-USR0000NCYW ｜ COYOTE WASH NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NCYW.json
+TN-USR0000NDEA ｜ DEAD CAMEL MOUNTAIN NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NDEA.json
+TN-USR0000NDES ｜ DESATOYA MOUNTAIN NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NDES.json
+TN-USR0000NKAN ｜ KANE SPRINGS NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NKAN.json
+TN-USR0000NKIN ｜ KINGS CANYON NEBRASKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NKIN.json
+TN-USR0000NMOR ｜ MOREY CREEK NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NMOR.json
+TN-USR0000NPAN ｜ PANCAKE NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NPAN.json
+TN-USR0000NROC ｜ ROCK SPRING CREEK NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NROC.json
+TN-USR0000NSIA ｜ SIARD NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NSIA.json
+TN-USR0000NSPG ｜ SPRING GULCH NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NSPG.json
+TN-USR0000NTEX ｜ TEXAS SPRINGS NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NTEX.json
+TN-USR0000OALL ｜ ALLISON OREGON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000OALL.json
+TN-USR0000OBKL ｜ BALD KNOB LOOKOUT OREGON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000OBKL.json
+TN-USR0000OFIS ｜ FISH FIN RIM OREGON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000OFIS.json
+TN-USR0000OFOR ｜ FORT ROCK OREGON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000OFOR.json
+TN-USR0000OGER ｜ GERBER RESERVOIR OREGON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000OGER.json

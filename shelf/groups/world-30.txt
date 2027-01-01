@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SE.ADT.LITR.ZS ｜ 教育｜Literacy rate, adult total (% of people ages 15 and above) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ADT.LITR.ZS.json
+WB-SE.COM.DURS ｜ 教育｜Compulsory education, duration (years) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.COM.DURS.json
+WB-SE.ENR.PRIM.FM.ZS ｜ 教育｜School enrollment, primary (gross), gender parity index (GPI) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ENR.PRIM.FM.ZS.json
+WB-SE.ENR.PRSC.FM.ZS ｜ 教育｜School enrollment, primary and secondary (gross), gender parity index (GPI) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ENR.PRSC.FM.ZS.json
+WB-SE.ENR.SECO.FM.ZS ｜ 教育｜School enrollment, secondary (gross), gender parity index (GPI) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ENR.SECO.FM.ZS.json
+WB-SE.ENR.TERT.FM.ZS ｜ 教育｜School enrollment, tertiary (gross), gender parity index (GPI) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.ENR.TERT.FM.ZS.json
+WB-SE.PRE.DURS ｜ 教育｜Preprimary education, duration (years) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.DURS.json
+WB-SE.PRE.ENRL.TC.ZS ｜ 教育｜Pupil-teacher ratio, preprimary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.ENRL.TC.ZS.json
+WB-SE.PRE.ENRR ｜ 教育｜School enrollment, preprimary (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.ENRR.json
+WB-SE.PRE.ENRR.FE ｜ 教育｜School enrollment, preprimary, female (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.ENRR.FE.json
+WB-SE.PRE.ENRR.MA ｜ 教育｜School enrollment, preprimary, male (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.ENRR.MA.json
+WB-SE.PRE.TCAQ.FE.ZS ｜ 教育｜Trained teachers in preprimary education, female (% of female teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.TCAQ.FE.ZS.json
+WB-SE.PRE.TCAQ.MA.ZS ｜ 教育｜Trained teachers in preprimary education, male (% of male teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.TCAQ.MA.ZS.json
+WB-SE.PRE.TCAQ.ZS ｜ 教育｜Trained teachers in preprimary education (% of total teachers) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRE.TCAQ.ZS.json
+WB-SE.PRM.AGES ｜ 教育｜Primary school starting age (years) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.AGES.json
+WB-SE.PRM.CMPT.FE.ZS ｜ 教育｜Primary completion rate, female (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CMPT.FE.ZS.json
+WB-SE.PRM.CMPT.MA.ZS ｜ 教育｜Primary completion rate, male (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CMPT.MA.ZS.json
+WB-SE.PRM.CMPT.ZS ｜ 教育｜Primary completion rate, total (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CMPT.ZS.json
+WB-SE.PRM.CUAT.FE.ZS ｜ 教育｜Educational attainment, at least completed primary, population 25+ years, female (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CUAT.FE.ZS.json
+WB-SE.PRM.CUAT.MA.ZS ｜ 教育｜Educational attainment, at least completed primary, population 25+ years, male (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CUAT.MA.ZS.json

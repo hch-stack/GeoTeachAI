@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-UK000003302 ｜ VALLEY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UK000003302.json
+TN-UK000003377 ｜ WADDINGTON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UK000003377.json
+TN-UK000003808 ｜ CAMBORNE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UK000003808.json
+TN-UK000047811 ｜ ARMAGH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UK000047811.json
+TN-UK000070765 ｜ WICK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UK000070765.json
+TN-UKM00003017 ｜ KIRKWALL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003017.json
+TN-UKM00003091 ｜ DYCE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003091.json
+TN-UKM00003100 ｜ TIREE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003100.json
+TN-UKM00003171 ｜ LEUCHARS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003171.json
+TN-UKM00003257 ｜ LEEMING｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003257.json
+TN-UKM00003334 ｜ MANCHESTER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003334.json
+TN-UKM00003414 ｜ SHAWBURY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003414.json
+TN-UKM00003502 ｜ ABERPORTH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003502.json
+TN-UKM00003590 ｜ WATTISHAM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003590.json
+TN-UKM00003740 ｜ LYNEHAM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003740.json
+TN-UKM00003772 ｜ HEATHROW｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003772.json
+TN-UKM00003862 ｜ BOURNEMOUTH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKM00003862.json
+TN-UKW00035047 ｜ MANSTON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UKW00035047.json
+TN-UPM00033177 ｜ VOLODYMYR VOLYNSKYI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UPM00033177.json
+TN-UPM00033275 ｜ SUMY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UPM00033275.json

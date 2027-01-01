@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-BN.TRF.KOGT.CD ｜ 經濟與債務｜Net capital account (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BN.TRF.KOGT.CD.json
+WB-BX.GRT.EXTA.CD.WD ｜ 經濟與債務｜Grants, excluding technical cooperation (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GRT.EXTA.CD.WD.json
+WB-BX.GRT.TECH.CD.WD ｜ 經濟與債務｜Technical cooperation grants (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GRT.TECH.CD.WD.json
+WB-BX.GSR.CCIS.CD ｜ 基礎設施｜ICT service exports (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.CCIS.CD.json
+WB-BX.GSR.CCIS.ZS ｜ 基礎設施｜ICT service exports (% of service exports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.CCIS.ZS.json
+WB-BX.GSR.CMCP.ZS ｜ 經濟與債務｜Communications, computer, etc. (% of service exports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.CMCP.ZS.json
+WB-BX.GSR.FCTY.CD ｜ 經濟與債務｜Primary income receipts (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.FCTY.CD.json
+WB-BX.GSR.INSF.ZS ｜ 經濟與債務｜Insurance and financial services (% of service exports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.INSF.ZS.json
+WB-BX.GSR.ROYL.CD ｜ 經濟與債務｜Charges for the use of intellectual property, receipts (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.ROYL.CD.json
+WB-BX.GSR.TRAN.ZS ｜ 經濟與債務｜Transport services (% of service exports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.TRAN.ZS.json
+WB-BX.GSR.TRVL.ZS ｜ 經濟與債務｜Travel services (% of service exports, BoP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.GSR.TRVL.ZS.json
+WB-BX.KLT.DINV.CD.WD ｜ 經濟與債務｜Foreign direct investment, net inflows (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.KLT.DINV.CD.WD.json
+WB-BX.KLT.DINV.WD.GD.ZS ｜ 經濟與債務｜Foreign direct investment, net inflows (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.KLT.DINV.WD.GD.ZS.json
+WB-BX.PEF.TOTL.CD.WD ｜ 經濟與債務｜Portfolio equity, net inflows (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.PEF.TOTL.CD.WD.json
+WB-BX.TRF.CURR.CD ｜ 經濟與債務｜Secondary income receipts (BoP, current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.TRF.CURR.CD.json
+WB-BX.TRF.PWKR.CD.DT ｜ 經濟與債務｜Personal remittances, received (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.TRF.PWKR.CD.DT.json
+WB-BX.TRF.PWKR.DT.GD.ZS ｜ 經濟與債務｜Personal remittances, received (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-BX.TRF.PWKR.DT.GD.ZS.json
+WB-CM.MKT.INDX.ZG ｜ 金融｜S&P Global Equity Indices (annual % change) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-CM.MKT.INDX.ZG.json
+WB-CM.MKT.LCAP.CD ｜ 金融｜Market capitalization of listed domestic companies (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-CM.MKT.LCAP.CD.json
+WB-CM.MKT.LCAP.GD.ZS ｜ 金融｜Market capitalization of listed domestic companies (% of GDP) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-CM.MKT.LCAP.GD.ZS.json

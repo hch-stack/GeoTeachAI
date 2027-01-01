@@ -1,0 +1,21 @@
+產業與經貿 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-G5017 ｜ 總失業率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5017.json
+G-G5018 ｜ 青年失業率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5018.json
+G-G5020 ｜ 工業就業占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5020.json
+G-G5021 ｜ 服務業就業占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5021.json
+G-G5023 ｜ 服務業附加價值占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5023.json
+G-G5024 ｜ 工業附加價值占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5024.json
+G-G5025 ｜ 實質GDP年成長率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5025.json
+G-G5026 ｜ 人均實質GDP年成長率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5026.json
+G-G5027 ｜ 研究發展支出占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5027.json
+G-G5028 ｜ 軍事支出占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5028.json
+G-NT12 ｜ 就業者的服務業占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT12.json
+G-NT13 ｜ 服務業就業結構的短期變動 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT13.json
+G-SI5214 ｜ 脆弱就業占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5214.json
+G-SI5215 ｜ 自僱就業占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5215.json
+G-SI5216 ｜ 受薪就業占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5216.json
+G-SI5217 ｜ 未就學、就業或受訓青年占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5217.json
+G-W1101 ｜ 人均國民所得，世界銀行 Atlas 法，當年美元 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1101.json
+G-W1304 ｜ 製造業附加價值占 GDP（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1304.json
+G-W1501 ｜ 商品與服務進出口合計占 GDP（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1501.json
+G-W1502 ｜ 高科技產品占製造品出口（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1502.json

@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-IQ.SPI.PIL2 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 2 data services score (scale 0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL2.json
+WB-IQ.SPI.PIL3 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 3 data products score  (scale 0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL3.json
+WB-IQ.SPI.PIL4 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 4 data sources score (scale 0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL4.json
+WB-IQ.SPI.PIL5 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 5 data infrastructure score (scale 0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL5.json
+WB-IS.AIR.DPRT ｜ 基礎設施｜Air transport, registered carrier departures worldwide ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.AIR.DPRT.json
+WB-IS.AIR.GOOD.MT.K1 ｜ 基礎設施｜Air transport, freight (million ton-km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.AIR.GOOD.MT.K1.json
+WB-IS.AIR.PSGR ｜ 基礎設施｜Air transport, passengers carried ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.AIR.PSGR.json
+WB-IS.RRS.GOOD.MT.K6 ｜ 基礎設施｜Railways, goods transported (million ton-km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.RRS.GOOD.MT.K6.json
+WB-IS.RRS.PASG.KM ｜ 基礎設施｜Railways, passengers carried (million passenger-km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.RRS.PASG.KM.json
+WB-IS.RRS.TOTL.KM ｜ 基礎設施｜Rail lines (total route-km) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.RRS.TOTL.KM.json
+WB-IS.SHP.GCNW.XQ ｜ 基礎設施｜Liner shipping connectivity index (maximum value in 2004 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.SHP.GCNW.XQ.json
+WB-IS.SHP.GOOD.TU ｜ 基礎設施｜Container port traffic (TEU: 20 foot equivalent units) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IS.SHP.GOOD.TU.json
+WB-IT.CEL.SETS ｜ 基礎設施｜Mobile cellular subscriptions ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.CEL.SETS.json
+WB-IT.CEL.SETS.P2 ｜ 基礎設施｜Mobile cellular subscriptions (per 100 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.CEL.SETS.P2.json
+WB-IT.MLT.MAIN ｜ 基礎設施｜Fixed telephone subscriptions ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.MLT.MAIN.json
+WB-IT.MLT.MAIN.P2 ｜ 基礎設施｜Fixed telephone subscriptions (per 100 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.MLT.MAIN.P2.json
+WB-IT.NET.BBND ｜ 基礎設施｜Fixed broadband subscriptions ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.BBND.json
+WB-IT.NET.BBND.P2 ｜ 基礎設施｜Fixed broadband subscriptions (per 100 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.BBND.P2.json
+WB-IT.NET.SECR ｜ 基礎設施｜Secure Internet servers ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.SECR.json
+WB-IT.NET.SECR.P6 ｜ 基礎設施｜Secure Internet servers (per 1 million people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IT.NET.SECR.P6.json

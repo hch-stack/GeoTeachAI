@@ -1,0 +1,21 @@
+海洋與水文 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-WB5115 ｜ 年淡水取水量占境內資源比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5115.json
+G-Y025 ｜ 海洋保護區占領海面積（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y025.json
+G-Y026 ｜ 每立方公尺淡水取水所對應 GDP（2015 年不變美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y026.json
+G-Y027 ｜ 農業占淡水取水量（%，灌溉與畜牧） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y027.json
+G-Y028 ｜ 民生占淡水取水量（%，含市政、公共服務及商業） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y028.json
+G-Y029 ｜ 工業占淡水取水量（%，含火力發電冷卻） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y029.json
+G-Y030 ｜ 年淡水取水量（十億立方公尺） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y030.json
+G-Y031 ｜ 境內可再生淡水總量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y031.json
+G-Y032 ｜ 人均境內可再生淡水量（立方公尺） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y032.json
+M-24 ｜ 河流上中下游與曲流 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-24.json
+N05 ｜ 赤道太平洋海溫距平 ONI ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N05.json
+N36E ｜ 全球19個冰川分區｜輪廓與面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N36E.json
+N36F ｜ 全球參考冰川的年度質量平衡 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N36F.json
+N3805 ｜ 波多馬克河流量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N3805.json
+N3807 ｜ 布雷斯特潮位站相對海面 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N3807.json
+N3808 ｜ 全球河網與流域 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N3808.json
+OC01 ｜ 西北太平洋及西北大西洋｜海流分量與觀測密度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/OC01.json
+OC02 ｜ 南半球兩處西岸｜海流分量與觀測密度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/OC02.json
+OC03 ｜ 印度洋西南部｜海流分量與觀測密度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/OC03.json
+OC04 ｜ 南太平洋｜海流分量與觀測密度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/OC04.json

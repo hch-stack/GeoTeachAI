@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SH.DYN.1519 ｜ 人口與健康｜Probability of dying among adolescents ages 15-19 years (per 1,000) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.1519.json
+WB-SH.DYN.2024 ｜ 人口與健康｜Probability of dying among youth ages 20-24 years (per 1,000) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.2024.json
+WB-SH.DYN.AIDS.FE.ZS ｜ 人口與健康｜Women's share of population ages 15+ living with HIV (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.AIDS.FE.ZS.json
+WB-SH.DYN.AIDS.ZS ｜ 人口與健康｜Prevalence of HIV, total (% of population ages 15-49) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.AIDS.ZS.json
+WB-SH.DYN.MORT ｜ 人口與健康｜Mortality rate, under-5 (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.MORT.json
+WB-SH.DYN.MORT.FE ｜ 人口與健康｜Mortality rate, under-5, female (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.MORT.FE.json
+WB-SH.DYN.MORT.MA ｜ 人口與健康｜Mortality rate, under-5, male (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.MORT.MA.json
+WB-SH.DYN.NCOM.FE.ZS ｜ 人口與健康｜Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, female (%) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.NCOM.FE.ZS.json
+WB-SH.DYN.NCOM.MA.ZS ｜ 人口與健康｜Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70, male (%) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.NCOM.MA.ZS.json
+WB-SH.DYN.NCOM.ZS ｜ 人口與健康｜Mortality from CVD, cancer, diabetes or CRD between exact ages 30 and 70 (%) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.NCOM.ZS.json
+WB-SH.DYN.NMRT ｜ 人口與健康｜Mortality rate, neonatal (per 1,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.NMRT.json
+WB-SH.H2O.BASW.RU.ZS ｜ 人口與健康｜People using at least basic drinking water services, rural (% of rural population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.H2O.BASW.RU.ZS.json
+WB-SH.H2O.BASW.UR.ZS ｜ 人口與健康｜People using at least basic drinking water services, urban (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.H2O.BASW.UR.ZS.json
+WB-SH.H2O.BASW.ZS ｜ 人口與健康｜People using at least basic drinking water services (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.H2O.BASW.ZS.json
+WB-SH.H2O.SMDW.RU.ZS ｜ 人口與健康｜People using safely managed drinking water services, rural (% of rural population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.H2O.SMDW.RU.ZS.json
+WB-SH.H2O.SMDW.UR.ZS ｜ 人口與健康｜People using safely managed drinking water services, urban (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.H2O.SMDW.UR.ZS.json
+WB-SH.H2O.SMDW.ZS ｜ 人口與健康｜People using safely managed drinking water services (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.H2O.SMDW.ZS.json
+WB-SH.HIV.0014 ｜ 人口與健康｜Children (0-14) living with HIV ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.0014.json
+WB-SH.HIV.1524.FE.ZS ｜ 人口與健康｜Prevalence of HIV, female (% ages 15-24) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.1524.FE.ZS.json
+WB-SH.HIV.1524.MA.ZS ｜ 人口與健康｜Prevalence of HIV, male (% ages 15-24) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.HIV.1524.MA.ZS.json

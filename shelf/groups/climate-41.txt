@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-ICW00016201 ｜ KEFLAVIK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ICW00016201.json
+TN-IN001050200 ｜ KAKINADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN001050200.json
+TN-IN001080500 ｜ BEGUMPETOBSY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN001080500.json
+TN-IN001111200 ｜ MACHILIPATNAM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN001111200.json
+TN-IN001160200 ｜ NELLORE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN001160200.json
+TN-IN003050500 ｜ DIBRUGARH MOHANBAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN003050500.json
+TN-IN004102500 ｜ PATNA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN004102500.json
+TN-IN005010600 ｜ AHMADABAD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN005010600.json
+TN-IN005090100 ｜ DWARKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN005090100.json
+TN-IN005100100 ｜ VERAVAL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN005100100.json
+TN-IN005120501 ｜ BHUJ RUDRAMATA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN005120501.json
+TN-IN005150100 ｜ RAJKOT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN005150100.json
+TN-IN008010200 ｜ SRINAGAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN008010200.json
+TN-IN009010100 ｜ BANGALORE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN009010100.json
+TN-IN009021000 ｜ BELGAUM SAMBRA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN009021000.json
+TN-IN011330900 ｜ SAGAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN011330900.json
+TN-IN011351500 ｜ BHOPAL BAIRAGARH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN011351500.json
+TN-IN012020100 ｜ AKOLA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN012020100.json
+TN-IN012070800 ｜ BOMBAY SANTACRUZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN012070800.json
+TN-IN012190100 ｜ POONA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN012190100.json

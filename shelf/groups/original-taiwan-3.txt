@@ -1,0 +1,21 @@
+臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C23 ｜ 高雄市稻米收穫面積與總產量指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C23.json
+C45 ｜ 臺北市蔬菜交易來源 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C45.json
+C46 ｜ 臺北市水果交易來源 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C46.json
+C49 ｜ 臺中市各區高齡人口比例 ｜ 現成圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C49.json
+C54 ｜ 臺中市有機農作物栽培 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C54.json
+C56 ｜ 臺灣地區國際商港貨物吞吐量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C56.json
+C57 ｜ 臺灣地區國際商港貨櫃裝卸量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C57.json
+C62 ｜ 臺北市氣候年表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C62.json
+C63 ｜ 臺北市氣候月表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C63.json
+C64 ｜ 臺中市果品與特用作物 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C64.json
+C65 ｜ 臺中都市計畫土地分區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C65.json
+CL36 ｜ 臺灣南北｜冬季格網比較 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL36.json
+CU01 ｜ 臺灣兩種海域的起算方式 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU01.json
+CU05 ｜ 臺北故宮文物赴日展覽 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU05.json
+EXT065 ｜ 臺灣｜三維災害潛勢地圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT065.json
+EXT066 ｜ 臺灣｜戶籍人口統計原表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT066.json
+EXT069 ｜ 臺灣｜地質雲地質圖層 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT069.json
+EXT072 ｜ 臺灣｜物種觀察紀錄與分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT072.json
+EXT073 ｜ 臺灣｜本土物種與學名對照 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT073.json
+EXT080 ｜ 臺灣｜歷史文化地圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT080.json

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-CAN01145460 ｜ NEW DENVER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01145460.json
+TN-CAN01157630 ｜ SPARWOOD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01157630.json
+TN-CAN01160899 ｜ BLUE RIVER A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01160899.json
+TN-CAN01162177 ｜ CRISS CREEK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01162177.json
+TN-CAN01163780 ｜ KAMLOOPS A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01163780.json
+TN-CAN01167337 ｜ SILVER CREEK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01167337.json
+TN-CAN01168520 ｜ VAVENBY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01168520.json
+TN-CAN01173210 ｜ GOLDEN A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01173210.json
+TN-CAN01181508 ｜ CHETWYND A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01181508.json
+TN-CAN01192946 ｜ FORT NELSON A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01192946.json
+TN-CAN0119BLM0 ｜ DEASE LAKE AUT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN0119BLM0.json
+TN-CAN01200560 ｜ ATLIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01200560.json
+TN-CAN02100402 ｜ DAWSON A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02100402.json
+TN-CAN02101300 ｜ WHITEHORSE A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02101300.json
+TN-CAN02202115 ｜ FORT SIMPSON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02202115.json
+TN-CAN02202200 ｜ FORT SMITH A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02202200.json
+TN-CAN02202400 ｜ HAY RIVER A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02202400.json
+TN-CAN02202570 ｜ INUVIK A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02202570.json
+TN-CAN02202801 ｜ NORMAN WELLS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02202801.json
+TN-CAN02300500 ｜ BAKER LAKE A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02300500.json

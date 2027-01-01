@@ -4,6 +4,14 @@
 
 GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
 
+## 共用館藏永久規範
+
+[專案規格書與驗收方式](docs/library.md)適用全站。先找符合範圍、期間和指標的現成館藏，主動推薦方法與圖層並由使用者決定，逐項標示可信程度與查證日期，教師及外部 AI 共用同一份館藏。缺資料時明列限制，舊網址持續可用。
+
+[精簡取用入口](shelf/start.txt) · [完整館藏索引](shelf/index.json) · [教師介面](shelf/index.html)
+
+## 資料發布檢查
+
 每次新增、修訂或重新發布可製圖資料，均須通過以下八項檢查。優先保留知識正確性，缺證據時停止製圖，保留查證路徑。全站維持免費，追蹤檔案合計不得超過 900 MB，大型影像只提供合法服務入口。
 
 **舊版 SVG 界線與疊圖座標**　[座標規格及 Python 範例](https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json)。臺灣縣市與鄉鎮（3826）、世界（8857）的繪圖界線和配套圖層儲存為 SVG 方向。用本站繪圖保留原值。轉 GIS 時將每個座標對還原為 `(x, -y)` 一次，再轉經緯度。不可取絕對值。GeoJSON、經緯度及已縮放的 districts.json 不適用。

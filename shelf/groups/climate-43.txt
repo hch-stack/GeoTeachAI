@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-IR000040848 ｜ SHIRAZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IR000040848.json
+TN-IR000407540 ｜ TEHRAN MEHRABAD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IR000407540.json
+TN-IR000407660 ｜ KERMANSHAH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IR000407660.json
+TN-IR000408560 ｜ ZAHEDAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IR000408560.json
+TN-IRM00040712 ｜ UROMIYEH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040712.json
+TN-IRM00040718 ｜ ANZALI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040718.json
+TN-IRM00040729 ｜ ZANJAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040729.json
+TN-IRM00040736 ｜ BABULSAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040736.json
+TN-IRM00040769 ｜ ARAK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040769.json
+TN-IRM00040831 ｜ ABADAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040831.json
+TN-IRM00040875 ｜ BANDAR ABBASS INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IRM00040875.json
+TN-IS000004640 ｜ HAR KENAAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IS000004640.json
+TN-IS000009972 ｜ ELAT 1｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IS000009972.json
+TN-ISE00105694 ｜ BET DAGAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ISE00105694.json
+TN-IT000016090 ｜ VERONA VILLAFRANCA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000016090.json
+TN-IT000016134 ｜ MONTE CIMONE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000016134.json
+TN-IT000016239 ｜ ROMA CIAMPINO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000016239.json
+TN-IT000016320 ｜ BRINDISI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000016320.json
+TN-IT000016560 ｜ CAGLIARI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000016560.json
+TN-IT000160220 ｜ PAGANELLA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IT000160220.json

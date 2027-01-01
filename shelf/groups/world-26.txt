@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-NV.MNF.OTHR.ZS.UN ｜ 經濟與債務｜Other manufacturing (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.OTHR.ZS.UN.json
+WB-NV.MNF.TECH.ZS.UN ｜ 經濟與債務｜Medium and high-tech manufacturing value added (% manufacturing value added) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.TECH.ZS.UN.json
+WB-NV.MNF.TXTL.ZS.UN ｜ 經濟與債務｜Textiles and clothing (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.TXTL.ZS.UN.json
+WB-NV.SRV.EMPL.KD ｜ 經濟與債務｜Services, value added per worker (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.EMPL.KD.json
+WB-NV.SRV.TOTL.CD ｜ 經濟與債務｜Services, value added (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.TOTL.CD.json
+WB-NV.SRV.TOTL.CN ｜ 經濟與債務｜Services, value added (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.TOTL.CN.json
+WB-NV.SRV.TOTL.KD ｜ 經濟與債務｜Services, value added (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.TOTL.KD.json
+WB-NV.SRV.TOTL.KD.ZG ｜ 經濟與債務｜Services, value added (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.TOTL.KD.ZG.json
+WB-NV.SRV.TOTL.KN ｜ 經濟與債務｜Services, value added (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.TOTL.KN.json
+WB-NV.SRV.TOTL.ZS ｜ 經濟與債務｜Services, value added (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.SRV.TOTL.ZS.json
+WB-NY.ADJ.NNTY.CD ｜ 經濟與債務｜Adjusted net national income (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.NNTY.CD.json
+WB-NY.ADJ.NNTY.KD ｜ 經濟與債務｜Adjusted net national income (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.NNTY.KD.json
+WB-NY.ADJ.NNTY.KD.ZG ｜ 經濟與債務｜Adjusted net national income (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.NNTY.KD.ZG.json
+WB-NY.ADJ.NNTY.PC.CD ｜ 經濟與債務｜Adjusted net national income per capita (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.NNTY.PC.CD.json
+WB-NY.ADJ.NNTY.PC.KD ｜ 經濟與債務｜Adjusted net national income per capita (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.NNTY.PC.KD.json
+WB-NY.ADJ.NNTY.PC.KD.ZG ｜ 經濟與債務｜Adjusted net national income per capita (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.NNTY.PC.KD.ZG.json
+WB-NY.ADJ.SVNG.CD ｜ 經濟與債務｜Adjusted net savings, including particulate emission damage (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.SVNG.CD.json
+WB-NY.ADJ.SVNG.GN.ZS ｜ 經濟與債務｜Adjusted net savings, including particulate emission damage (% of GNI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.SVNG.GN.ZS.json
+WB-NY.ADJ.SVNX.CD ｜ 經濟與債務｜Adjusted net savings, excluding particulate emission damage (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.SVNX.CD.json
+WB-NY.ADJ.SVNX.GN.ZS ｜ 經濟與債務｜Adjusted net savings, excluding particulate emission damage (% of GNI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.ADJ.SVNX.GN.ZS.json

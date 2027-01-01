@@ -1,0 +1,21 @@
+臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+EXT138 ｜ 臺灣｜農村發展與坡地水保 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT138.json
+EXT139 ｜ 臺灣｜流域治理與水資源 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT139.json
+FARM001C ｜ 2025 硬質玉米｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM001C.json
+FARM001T ｜ 2025 硬質玉米｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM001T.json
+FARM002C ｜ 2025 食用玉米｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM002C.json
+FARM002T ｜ 2025 食用玉米｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM002T.json
+FARM201C ｜ 2025 甘藷｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM201C.json
+FARM201T ｜ 2025 甘藷｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM201T.json
+FARM305C ｜ 2025 茶葉（茶）｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM305C.json
+FARM305T ｜ 2025 茶葉（茶）｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM305T.json
+FARM419C ｜ 2025 甘藍｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM419C.json
+FARM419T ｜ 2025 甘藍｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM419T.json
+FARM601C ｜ 2025 香蕉｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM601C.json
+FARM601T ｜ 2025 香蕉｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM601T.json
+FARM602C ｜ 2025 鳳梨｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM602C.json
+FARM602T ｜ 2025 鳳梨｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM602T.json
+FARM620C ｜ 2025 本地種芒果｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM620C.json
+FARM620T ｜ 2025 本地種芒果｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM620T.json
+FARM621C ｜ 2025 改良種芒果｜各縣市的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM621C.json
+FARM621T ｜ 2025 改良種芒果｜各鄉鎮市區的種植面積與收量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARM621T.json

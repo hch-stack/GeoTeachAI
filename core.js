@@ -149,10 +149,20 @@ function shareRows(c,table){
 }
 async function openCard(c,batch){
  const requested=args.get('plot')
- if(!c||args.size!==(args.has('plot')?2:1)||args.has('plot')&&!Object.hasOwn(c.charts,requested))throw Error('不支援這個製圖連結，請重新選擇。')
+ const county=(args.get('county')||'').replace(/^台/,'臺')
+ const local=c&&['annual','ages'].includes(c.group)
+ if(args.has('county')&&(!local||!requested||!/^[一-龥]{2}[縣市]$/.test(county)))throw Error('請指定有效縣市、年份與指標。')
+ if(!c||args.size!==(args.has('plot')?2:1)+(county?1:0)||args.has('plot')&&!Object.hasOwn(c.charts,requested))throw Error('不支援這個製圖連結，請重新選擇。')
+ const data=await packet(c,batch)
+ const rows=county?data.filter(r=>r.name.slice(0,3)===county):data.rows||data
+ if(county){
+  if(!rows.length)throw Error('查無這個縣市，不以全臺圖替代。')
+  c={...c,county,title:c.title.replace('臺灣鄉鎮市區',county+'各鄉鎮市區'),
+     charts:Object.fromEntries(Object.entries(c.charts).map(([key,url])=>[key,url+'&county='+encodeURIComponent(county)]))}
+ }
  $('entry').hidden=false
  $('title').textContent=document.title=c.title
- $('meta').textContent=[c.id,c.theme,c.period,c.unit,c.count+' 筆',c.lat!=null?'緯度 '+c.lat+'，經度 '+c.lon:''].filter(Boolean).join(' · ')
+ $('meta').textContent=[c.id,c.theme,c.period,c.unit,county?county+' '+rows.length+' 筆（下載檔含全臺）':c.count+' 筆',c.lat!=null?'緯度 '+c.lat+'，經度 '+c.lon:''].filter(Boolean).join(' · ')
  $('limit').textContent=c.limit
  $('source').href=c.source
  function companion(url,label){
@@ -172,14 +182,13 @@ async function openCard(c,batch){
  $('json').href=c.json
  $('csv').hidden=true
  $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.html,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
- const data=await packet(c,batch)
  $('csv').hidden=false
  const keys=data.fields||Object.keys(data[0])
  const table=document.createElement('table')
  const tr=table.insertRow()
  const labels=c.comparison?['月份','1961–1990（°C）','1991–2020（°C）','後期減前期（°C）','前期有效年數','後期有效年數']:data.labels||keys
  for(const key of labels){const th=document.createElement('th');th.textContent=names[key]||key;tr.append(th)}
- for(const row of c.comparison?.rows||data.rows||data){
+ for(const row of c.comparison?.rows||rows){
   const r=table.insertRow()
   for(const v of Array.isArray(row)?row:keys.map(k=>row[k]))r.insertCell().textContent=v??'缺值'
  }
@@ -189,7 +198,7 @@ async function openCard(c,batch){
   if(!q.cards[c.id])return
   const a=document.createElement('a')
   a.href='guide/topics.html#quality'
-  a.textContent=q.legend[q.cards[c.id]]
+  a.textContent=[q.legend[q.cards[c.id]],q.evidence[c.id]?.date,q.evidence[c.id]?.scope].filter(Boolean).join(' · ')
   $('credit').prepend(a,' · ')
  }).catch(()=>{})
  if(c.economies){const a=document.createElement('a');a.href=c.economies;a.textContent='經濟體代碼與名稱';$('credit').append(' ',a)}
@@ -200,6 +209,20 @@ async function openCard(c,batch){
  $('controls').hidden=false
  for(const key of options)$('metric').add(new Option(c.indicators?.[key]||names[key]||(key==='line'?'折線圖':key+' 年'),key))
  $('metric').value=requested||(c.group==='world'?options.at(-1):options[0])
+ if(local){
+  const label=document.createElement('label'),area=document.createElement('select')
+  label.textContent='製圖範圍'
+  area.add(new Option('全臺',''))
+  for(const name of new Set(data.map(r=>r.name.slice(0,3))))area.add(new Option(name,name))
+  area.value=county
+  area.onchange=()=>{
+   const p=new URLSearchParams({id:c.id,plot:$('metric').value})
+   if(area.value)p.set('county',area.value)
+   location.search=p.toString()
+  }
+  label.append(area)
+  $('controls').prepend(label)
+ }
  let ticket=0,blob
  const select=()=>{
   ticket++
@@ -226,7 +249,7 @@ async function openCard(c,batch){
    blob=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
    $('figure').alt=c.title
    $('figure').src=$('svg').href=blob
-   $('svg').download=c.id+'-'+metric+'.svg'
+   $('svg').download=c.id+'-'+(county?county+'-':'')+metric+'.svg'
    window.attachPrint?.($('svg'),py,svg)
    $('result').hidden=false
    $('message').textContent=($('json').download?'本站備份已核對。':'')+note

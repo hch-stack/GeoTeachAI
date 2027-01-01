@@ -1,0 +1,21 @@
+地形、地質與災害 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-SO48 ｜ 用放大鏡看土壤 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SO48.json
+G-TH5309 ｜ 屋頂離地高度與海拔 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5309.json
+G-TW48D ｜ 土壤液化圖能用來判定一棟房屋嗎？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW48D.json
+G-Y013 ｜ 農村低海拔土地面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y013.json
+G-Y014 ｜ 都市低海拔土地面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y014.json
+G-Y015 ｜ 低海拔土地占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y015.json
+G-Y016 ｜ 低海拔鄉村人口暴露 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y016.json
+G-Y017 ｜ 低海拔都市人口暴露 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y017.json
+G-Y018 ｜ 居於海拔低於 5 公尺地區人口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y018.json
+HT01 ｜ 東非｜山峰位置與高程 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/HT01.json
+HT02 ｜ 安地斯山中段｜山峰位置與高程 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/HT02.json
+HT03 ｜ 中亞至南亞山地｜山峰位置與高程 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/HT03.json
+HT04 ｜ 澳洲至西南太平洋｜山峰位置與高程 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/HT04.json
+M-05 ｜ 板塊運動與海底擴張 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-05.json
+M-06 ｜ 火山島鏈與熱點 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-06.json
+M-21 ｜ 喀斯特地形與地下水 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-21.json
+M-27 ｜ 地震規模和震度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-27.json
+N36A ｜ 全球岩性與地層年代｜跨洲樣點 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N36A.json
+N36B ｜ 國際地質年代｜22 個紀 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N36B.json
+N36C ｜ 全球板塊邊界與來源追蹤 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N36C.json

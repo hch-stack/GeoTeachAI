@@ -106,7 +106,7 @@ function home(){
   const groups=element('div','gt-groups')
   const existing=new Map([...shortcuts.querySelectorAll('a')].map(a=>[a.getAttribute('href'),a]))
   for(const [title,items] of [
-    ['查資料與來源',[['core.html','核心資料庫'],['official/start.html','查官方原表'],['external.html','外部資料來源']]],
+    ['查資料與來源',[['shelf/','找現成圖與資料'],['core.html','核心資料庫'],['official/start.html','查官方原表'],['external.html','外部資料來源']]],
     ['看數值與比較',[['tables/index.html','直接讀數值'],['comparedata/index.html','跨年與跨區比較'],['rank/index.html','排名與缺值']]],
     ['地圖與圖層',[['gis/index.html','下載地理圖層'],['atlas.html','歷史地圖與衛星影像'],['curriculum.html?maps=1','依課綱找底圖']]],
     ['臺灣農業',[['crops.html','作物分布圖'],['agriculture.html','農業統計與農情查詢']]]

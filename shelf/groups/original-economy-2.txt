@@ -1,0 +1,21 @@
+產業與經貿 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+CU13 ｜ 世界商品貿易的集中 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU13.json
+D105 ｜ 購買力平價人均GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D105.json
+D106 ｜ 青年失業率（ILO模型） ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D106.json
+D108 ｜ 總失業率（ILO模型） ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D108.json
+D113 ｜ 畜產生產指數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D113.json
+D114 ｜ 高科技產品占製造品出口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D114.json
+D115 ｜ 食品占商品進口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D115.json
+D118 ｜ 收到個人匯款占GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D118.json
+D119 ｜ 外人直接投資淨流入占GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D119.json
+D120 ｜ 研發支出占GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D120.json
+D121 ｜ 商品出口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D121.json
+D122 ｜ 商品進口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D122.json
+EXT100 ｜ 歐洲｜區域批發電價 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT100.json
+EXT110 ｜ 波蘭｜官方外幣平均匯率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT110.json
+EXT111 ｜ 加拿大｜美元兌加幣日平均匯率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT111.json
+EXT115 ｜ 阿根廷｜國家統計與物價 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT115.json
+EXT122 ｜ 奈及利亞｜產業與國民所得 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT122.json
+EXT128 ｜ 蒙古｜地區經濟與畜牧統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT128.json
+G-G5010 ｜ 經常性醫療支出占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5010.json
+G-G5014 ｜ 政府教育支出占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5014.json

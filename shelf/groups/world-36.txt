@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SE.TER.CUAT.MS.ZS ｜ 教育｜Educational attainment, at least Master's or equivalent, population 25+, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.MS.ZS.json
+WB-SE.TER.CUAT.ST.FE.ZS ｜ 教育｜Educational attainment, at least completed short-cycle tertiary, population 25+, female (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.ST.FE.ZS.json
+WB-SE.TER.CUAT.ST.MA.ZS ｜ 教育｜Educational attainment, at least completed short-cycle tertiary, population 25+, male (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.ST.MA.ZS.json
+WB-SE.TER.CUAT.ST.ZS ｜ 教育｜Educational attainment, at least completed short-cycle tertiary, population 25+, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.CUAT.ST.ZS.json
+WB-SE.TER.ENRL.TC.ZS ｜ 教育｜Pupil-teacher ratio, tertiary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRL.TC.ZS.json
+WB-SE.TER.ENRR ｜ 教育｜School enrollment, tertiary (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRR.json
+WB-SE.TER.ENRR.FE ｜ 教育｜School enrollment, tertiary, female (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRR.FE.json
+WB-SE.TER.ENRR.MA ｜ 教育｜School enrollment, tertiary, male (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.ENRR.MA.json
+WB-SE.TER.TCHR.FE.ZS ｜ 教育｜Tertiary education, academic staff (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.TER.TCHR.FE.ZS.json
+WB-SE.XPD.CPRM.ZS ｜ 教育｜Current education expenditure, primary (% of total expenditure in primary public institutions) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.CPRM.ZS.json
+WB-SE.XPD.CSEC.ZS ｜ 教育｜Current education expenditure, secondary (% of total expenditure in secondary public institutions) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.CSEC.ZS.json
+WB-SE.XPD.CTER.ZS ｜ 教育｜Current education expenditure, tertiary (% of total expenditure in tertiary public institutions) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.CTER.ZS.json
+WB-SE.XPD.CTOT.ZS ｜ 教育｜Current education expenditure, total (% of total expenditure in public institutions) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.CTOT.ZS.json
+WB-SE.XPD.PRIM.PC.ZS ｜ 教育｜Government expenditure per student, primary (% of GDP per capita) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.PRIM.PC.ZS.json
+WB-SE.XPD.PRIM.ZS ｜ 教育｜Expenditure on primary education (% of government expenditure on education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.PRIM.ZS.json
+WB-SE.XPD.SECO.PC.ZS ｜ 教育｜Government expenditure per student, secondary (% of GDP per capita) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.SECO.PC.ZS.json
+WB-SE.XPD.SECO.ZS ｜ 教育｜Expenditure on secondary education (% of government expenditure on education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.SECO.ZS.json
+WB-SE.XPD.TERT.PC.ZS ｜ 教育｜Government expenditure per student, tertiary (% of GDP per capita) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.TERT.PC.ZS.json
+WB-SE.XPD.TERT.ZS ｜ 教育｜Expenditure on tertiary education (% of government expenditure on education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.TERT.ZS.json
+WB-SE.XPD.TOTL.GB.ZS ｜ 教育｜Government expenditure on education, total (% of government expenditure) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.XPD.TOTL.GB.ZS.json

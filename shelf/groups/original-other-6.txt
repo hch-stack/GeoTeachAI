@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+D111 ｜ 小學規定修業年數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D111.json
+D116 ｜ 跨洲比較｜女性上網比例 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D116.json
+D117 ｜ 男性上網比例 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D117.json
+D3802 ｜ 一歐元兌加元 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D3802.json
+G-A03 ｜ 全球城市位置 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-A03.json
+G-A04 ｜ 世界國界與代碼 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-A04.json
+G-A06 ｜ 海岸線與離島 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-A06.json
+G-A07 ｜ 地球經緯網 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-A07.json
+G-B02 ｜ 坡度的百分比與角度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-B02.json
+G-BH54001 ｜ 信義區樣框有多少建物可查高度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-BH54001.json
+G-BH54002 ｜ 每層三公尺的估法適用嗎 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-BH54002.json
+G-BH54003 ｜ 哪些樓高標記需要複查 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-BH54003.json
+G-BH54004 ｜ 改變樣框會改變城郊溫差嗎 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-BH54004.json
+G-BH54005 ｜ 高溫地表在樣區中占多少 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-BH54005.json
+G-BH54006 ｜ 雲邊緩衝距離會讓比較失效嗎 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-BH54006.json
+G-CR53116 ｜ 馬鈴薯的收穫面積與單位面積產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CR53116.json
+G-CR53122 ｜ 甘藷的收穫面積與單位面積產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CR53122.json
+G-CR53125 ｜ 鮮木薯的收穫面積與單位面積產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CR53125.json
+G-CR53157 ｜ 甜菜的收穫面積與單位面積產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CR53157.json
+G-CR53221 ｜ 帶殼扁桃的收穫面積與單位面積產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CR53221.json

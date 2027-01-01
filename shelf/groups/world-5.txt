@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-DC.DAC.ISLL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Iceland (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.ISLL.CD.json
+WB-DC.DAC.ITAL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Italy (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.ITAL.CD.json
+WB-DC.DAC.JPNL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Japan (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.JPNL.CD.json
+WB-DC.DAC.KORL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Korea, Rep. (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.KORL.CD.json
+WB-DC.DAC.LTUL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Lithuania (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.LTUL.CD.json
+WB-DC.DAC.LUXL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Luxembourg (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.LUXL.CD.json
+WB-DC.DAC.NLDL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Netherlands (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.NLDL.CD.json
+WB-DC.DAC.NORL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Norway (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.NORL.CD.json
+WB-DC.DAC.NZLL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, New Zealand (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.NZLL.CD.json
+WB-DC.DAC.POLL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Poland (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.POLL.CD.json
+WB-DC.DAC.PRTL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Portugal (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.PRTL.CD.json
+WB-DC.DAC.SVKL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Slovak Republic (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.SVKL.CD.json
+WB-DC.DAC.SVNL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Slovenia (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.SVNL.CD.json
+WB-DC.DAC.SWEL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Sweden (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.SWEL.CD.json
+WB-DC.DAC.TOTL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, Total (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.TOTL.CD.json
+WB-DC.DAC.USAL.CD ｜ 經濟與債務｜Net bilateral aid flows from DAC donors, United States (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.DAC.USAL.CD.json
+WB-DC.ODA.TLDC.CD ｜ 經濟與債務｜Net ODA provided, to the least developed countries (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.ODA.TLDC.CD.json
+WB-DC.ODA.TLDC.GN.ZS ｜ 經濟與債務｜Net ODA provided to the least developed countries (% of GNI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.ODA.TLDC.GN.ZS.json
+WB-DC.ODA.TOTL.CD ｜ 經濟與債務｜Net ODA provided, total (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.ODA.TOTL.CD.json
+WB-DC.ODA.TOTL.GN.ZS ｜ 經濟與債務｜Net ODA provided, total (% of GNI) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DC.ODA.TOTL.GN.ZS.json

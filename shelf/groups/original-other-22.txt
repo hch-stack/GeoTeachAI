@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+Q02 ｜ 流量測站與流域套疊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q02.json
+Q03 ｜ 水庫集水區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q03.json
+Q04 ｜ 主要流域基本資料 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q04.json
+Q07 ｜ 測站周邊土地覆蓋樣區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q07.json
+Q11 ｜ 濁水溪河道面與縣界套疊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q11.json
+Q12 ｜ 濁水溪河道面流域核驗 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q12.json
+R3909 ｜ 美國各郡空氣品質年度統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3909.json
+RG07 ｜ 東北亞｜扶養壓力和年齡結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG07.json
+RG09 ｜ 中南半島｜穀物單產和肥料 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG09.json
+RG102 ｜ 大洋洲｜自然增減 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG102.json
+RG12 ｜ 東南亞島嶼｜通電與上網 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG12.json
+RG19 ｜ 中亞內陸｜灌溉需求的證據邊界 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG19.json
+RG22 ｜ 東非｜嬰兒死亡與平均餘命 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG22.json
+RG33 ｜ 北美｜航空與鐵路貨運 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG33.json
+RG38 ｜ 安地斯山區｜礦產與服務業 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG38.json
+RG44 ｜ 跨區域比較｜年齡結構與粗死亡率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG44.json
+RG47 ｜ 非洲之角｜健康與壽命 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG47.json
+RG51 ｜ 南部非洲｜年齡結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG51.json
+RG53 ｜ 剛果盆地周邊｜土地利用 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG53.json
+RG55 ｜ 西非內陸｜自然增減 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG55.json

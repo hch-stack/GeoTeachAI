@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-NG000001036 ｜ TILLABERY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NG000001036.json
+TN-NG000001052 ｜ NIAMEY AERO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NG000001052.json
+TN-NG000001090 ｜ ZINDER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NG000001090.json
+TN-NG000061024 ｜ AGADEZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NG000061024.json
+TN-NLM00006235 ｜ DE KOOY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NLM00006235.json
+TN-NLM00006260 ｜ DE BILT 1｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NLM00006260.json
+TN-NLM00006280 ｜ EELDE 1｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NLM00006280.json
+TN-NLM00006310 ｜ VLISSINGEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NLM00006310.json
+TN-NLM00006380 ｜ MAASTRICHT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NLM00006380.json
+TN-NO000001026 ｜ TROMSO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NO000001026.json
+TN-NO000001465 ｜ TORUNGEN FYR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NO000001465.json
+TN-NO000014030 ｜ UTSIRA FYR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NO000014030.json
+TN-NO000050540 ｜ BERGEN FLORIDA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NO000050540.json
+TN-NO000098550 ｜ VARDO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NO000098550.json
+TN-NO000099710 ｜ BJOERNOEYA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NO000099710.json
+TN-NOE00104443 ｜ SKROVA FYR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NOE00104443.json
+TN-NOE00105467 ｜ BODOE VI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NOE00105467.json
+TN-NOE00105476 ｜ HOPEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NOE00105476.json
+TN-NOE00109459 ｜ FRUHOLMEN FYR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NOE00109459.json
+TN-NOE00109485 ｜ SIHCCAJAVRI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-NOE00109485.json

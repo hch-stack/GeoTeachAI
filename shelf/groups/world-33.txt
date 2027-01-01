@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SE.PRM.UNER.FE.ZS ｜ 教育｜Children out of school, female (% of female primary school age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.FE.ZS.json
+WB-SE.PRM.UNER.MA ｜ 教育｜Children out of school, primary, male ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.MA.json
+WB-SE.PRM.UNER.MA.ZS ｜ 教育｜Children out of school, male (% of male primary school age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.MA.ZS.json
+WB-SE.PRM.UNER.ZS ｜ 教育｜Children out of school (% of primary school age) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.UNER.ZS.json
+WB-SE.SEC.AGES ｜ 教育｜Lower secondary school starting age (years) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.AGES.json
+WB-SE.SEC.CMPT.LO.FE.ZS ｜ 教育｜Lower secondary completion rate, female (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CMPT.LO.FE.ZS.json
+WB-SE.SEC.CMPT.LO.MA.ZS ｜ 教育｜Lower secondary completion rate, male (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CMPT.LO.MA.ZS.json
+WB-SE.SEC.CMPT.LO.ZS ｜ 教育｜Lower secondary completion rate, total (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CMPT.LO.ZS.json
+WB-SE.SEC.CUAT.LO.FE.ZS ｜ 教育｜Educational attainment, at least completed lower secondary, population 25+, female (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.LO.FE.ZS.json
+WB-SE.SEC.CUAT.LO.MA.ZS ｜ 教育｜Educational attainment, at least completed lower secondary, population 25+, male (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.LO.MA.ZS.json
+WB-SE.SEC.CUAT.LO.ZS ｜ 教育｜Educational attainment, at least completed lower secondary, population 25+, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.LO.ZS.json
+WB-SE.SEC.CUAT.PO.FE.ZS ｜ 教育｜Educational attainment, at least completed post-secondary, population 25+, female (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.PO.FE.ZS.json
+WB-SE.SEC.CUAT.PO.MA.ZS ｜ 教育｜Educational attainment, at least completed post-secondary, population 25+, male (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.PO.MA.ZS.json
+WB-SE.SEC.CUAT.PO.ZS ｜ 教育｜Educational attainment, at least completed post-secondary, population 25+, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.PO.ZS.json
+WB-SE.SEC.CUAT.UP.FE.ZS ｜ 教育｜Educational attainment, at least completed upper secondary, population 25+, female (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.UP.FE.ZS.json
+WB-SE.SEC.CUAT.UP.MA.ZS ｜ 教育｜Educational attainment, at least completed upper secondary, population 25+, male (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.UP.MA.ZS.json
+WB-SE.SEC.CUAT.UP.ZS ｜ 教育｜Educational attainment, at least completed upper secondary, population 25+, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.CUAT.UP.ZS.json
+WB-SE.SEC.DURS ｜ 教育｜Secondary education, duration (years) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.DURS.json
+WB-SE.SEC.ENRL ｜ 教育｜Secondary education, pupils ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.json
+WB-SE.SEC.ENRL.FE.ZS ｜ 教育｜Secondary education, pupils (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.FE.ZS.json

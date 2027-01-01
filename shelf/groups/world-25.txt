@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-NE.RSB.GNFS.CN ｜ 經濟與債務｜External balance on goods and services (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.CN.json
+WB-NE.RSB.GNFS.KN ｜ 經濟與債務｜External balance on goods and services (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.KN.json
+WB-NE.RSB.GNFS.ZS ｜ 經濟與債務｜External balance on goods and services (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.ZS.json
+WB-NE.TRD.GNFS.ZS ｜ 經濟與債務｜Trade (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.TRD.GNFS.ZS.json
+WB-NV.AGR.EMPL.KD ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added per worker (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.EMPL.KD.json
+WB-NV.AGR.TOTL.CD ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.TOTL.CD.json
+WB-NV.AGR.TOTL.CN ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.TOTL.CN.json
+WB-NV.AGR.TOTL.KD ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.TOTL.KD.json
+WB-NV.AGR.TOTL.KD.ZG ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.TOTL.KD.ZG.json
+WB-NV.AGR.TOTL.KN ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.TOTL.KN.json
+WB-NV.AGR.TOTL.ZS ｜ 經濟與債務｜Agriculture, forestry, and fishing, value added (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.AGR.TOTL.ZS.json
+WB-NV.IND.MANF.CD ｜ 經濟與債務｜Manufacturing, value added (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.IND.MANF.CD.json
+WB-NV.IND.MANF.CN ｜ 經濟與債務｜Manufacturing, value added (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.IND.MANF.CN.json
+WB-NV.IND.MANF.KD ｜ 經濟與債務｜Manufacturing, value added (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.IND.MANF.KD.json
+WB-NV.IND.MANF.KD.ZG ｜ 經濟與債務｜Manufacturing, value added (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.IND.MANF.KD.ZG.json
+WB-NV.IND.MANF.KN ｜ 經濟與債務｜Manufacturing, value added (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.IND.MANF.KN.json
+WB-NV.IND.MANF.ZS ｜ 經濟與債務｜Manufacturing, value added (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.IND.MANF.ZS.json
+WB-NV.MNF.CHEM.ZS.UN ｜ 經濟與債務｜Chemicals (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.CHEM.ZS.UN.json
+WB-NV.MNF.FBTO.ZS.UN ｜ 經濟與債務｜Food, beverages and tobacco (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.FBTO.ZS.UN.json
+WB-NV.MNF.MTRN.ZS.UN ｜ 經濟與債務｜Machinery and transport equipment (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.MTRN.ZS.UN.json

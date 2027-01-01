@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-G5009 ｜ 幼兒三合一疫苗接種率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5009.json
+G-G5011 ｜ 人均經常性醫療支出（當年美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5011.json
+G-G5012 ｜ 孕產婦死亡比（每十萬活產） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5012.json
+G-G5019 ｜ 女性勞動參與率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5019.json
+G-G5030 ｜ 陸地面積（平方公里） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5030.json
+G-G5031 ｜ 總表面積（平方公里） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5031.json
+G-GE5103 ｜ 全球兩個十年的平均距平 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5103.json
+G-GE5104 ｜ 年距平從哪個月起算？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5104.json
+G-GE5105 ｜ 二氧化碳濃度的年內起伏 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5105.json
+G-GE5106 ｜ 去除季節變化後的濃度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5106.json
+G-GE5107 ｜ 低於海平面的點都標為窪地嗎？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5107.json
+G-GE5109 ｜ 平均流量能代表平常的一天嗎？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5109.json
+G-GE5110 ｜ 單日通過測站的水量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5110.json
+G-GE5111 ｜ 連續七天的低流量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5111.json
+G-GE5112 ｜ 大流量日對全年水量的貢獻 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5112.json
+G-GE5114 ｜ 震央位置有多精確？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5114.json
+G-GE5115 ｜ 測站是否圍繞震央？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5115.json
+G-GE5116 ｜ 颶風在一天內增強多少？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5116.json
+G-GE5117 ｜ 最強風離風暴中心多遠？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5117.json
+G-GE5118 ｜ 只讀固定時次會漏掉颶風峰值嗎？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5118.json

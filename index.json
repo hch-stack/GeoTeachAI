@@ -534,6 +534,7 @@
     "reading": "https://hch-stack.github.io/GeoTeachAI/read.html",
     "reading_index": "https://hch-stack.github.io/GeoTeachAI/read/index.json",
     "outline_compose": "https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt",
+    "shelf": "https://hch-stack.github.io/GeoTeachAI/shelf/index.json",
     "outline_atlas": "https://hch-stack.github.io/GeoTeachAI/outlines/index.json",
     "blank_maps": "https://hch-stack.github.io/GeoTeachAI/studio/index.html",
     "studio": "https://hch-stack.github.io/GeoTeachAI/studio.html",

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-USR0000CSQS ｜ SQUAW SPRINGS CALIFORNIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000CSQS.json
+TN-USR0000CTAY ｜ TAYLOR PARK COLORADO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000CTAY.json
+TN-USR0000CWAL ｜ WALKER PASS CALIFORNIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000CWAL.json
+TN-USR0000FTOP ｜ FLATTOP MOUNTAINCLEVELAND 1｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000FTOP.json
+TN-USR0000IBRA ｜ BRACE FLAT IDAHO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000IBRA.json
+TN-USR0000IDEA ｜ DEAD INDIAN RIDGE IDAHO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000IDEA.json
+TN-USR0000IGOO ｜ GOOSE CREEK IDAHO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000IGOO.json
+TN-USR0000IHSB ｜ HORSE BUTTE IDAHO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000IHSB.json
+TN-USR0000IOHI ｜ OHIO GULCH IDAHO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000IOHI.json
+TN-USR0000IROC ｜ ROCK LAKE IDAHO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000IROC.json
+TN-USR0000KING ｜ KINGS POINTDUTCH JOHN 16ESE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000KING.json
+TN-USR0000MHOT ｜ HOT SPRINGS MONTANA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000MHOT.json
+TN-USR0000MKNO ｜ KNOWLTON MONTANA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000MKNO.json
+TN-USR0000MLIT ｜ LITTLE BULLWACKER CREEK MONTAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000MLIT.json
+TN-USR0000MSSC ｜ SOUTH SAWMILL CREEK MONTANA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000MSSC.json
+TN-USR0000MUDS ｜ MUD SPRINGEUREKA 13SW UTAH｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000MUDS.json
+TN-USR0000MWOL ｜ WOLF MOUNTAIN MONTANA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000MWOL.json
+TN-USR0000NALL ｜ ALLIGATOR RIDGE NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NALL.json
+TN-USR0000NANT ｜ ANTELOPE LAKE NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NANT.json
+TN-USR0000NBEA ｜ BEACON LIGHT NEVADA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USR0000NBEA.json

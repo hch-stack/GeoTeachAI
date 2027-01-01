@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SL.EMP.WORK.MA.ZS ｜ 勞動與社會保障｜Wage and salaried workers, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.WORK.MA.ZS.json
+WB-SL.EMP.WORK.ZS ｜ 勞動與社會保障｜Wage and salaried workers, total (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.WORK.ZS.json
+WB-SL.FAM.WORK.FE.ZS ｜ 勞動與社會保障｜Contributing family workers, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.FAM.WORK.FE.ZS.json
+WB-SL.FAM.WORK.MA.ZS ｜ 勞動與社會保障｜Contributing family workers, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.FAM.WORK.MA.ZS.json
+WB-SL.FAM.WORK.ZS ｜ 勞動與社會保障｜Contributing family workers, total (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.FAM.WORK.ZS.json
+WB-SL.GDP.PCAP.EM.KD ｜ 勞動與社會保障｜GDP per person employed (constant 2021 PPP $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.GDP.PCAP.EM.KD.json
+WB-SL.IND.EMPL.FE.ZS ｜ 勞動與社會保障｜Employment in industry, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.IND.EMPL.FE.ZS.json
+WB-SL.IND.EMPL.MA.ZS ｜ 勞動與社會保障｜Employment in industry, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.IND.EMPL.MA.ZS.json
+WB-SL.IND.EMPL.ZS ｜ 勞動與社會保障｜Employment in industry (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.IND.EMPL.ZS.json
+WB-SL.SRV.EMPL.FE.ZS ｜ 勞動與社會保障｜Employment in services, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.SRV.EMPL.FE.ZS.json
+WB-SL.SRV.EMPL.MA.ZS ｜ 勞動與社會保障｜Employment in services, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.SRV.EMPL.MA.ZS.json
+WB-SL.SRV.EMPL.ZS ｜ 勞動與社會保障｜Employment in services (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.SRV.EMPL.ZS.json
+WB-SL.TLF.ACTI.1524.FE.NE.ZS ｜ 勞動與社會保障｜Labor force participation rate for ages 15-24, female (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.1524.FE.NE.ZS.json
+WB-SL.TLF.ACTI.1524.FE.ZS ｜ 勞動與社會保障｜Labor force participation rate for ages 15-24, female (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.1524.FE.ZS.json
+WB-SL.TLF.ACTI.1524.MA.NE.ZS ｜ 勞動與社會保障｜Labor force participation rate for ages 15-24, male (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.1524.MA.NE.ZS.json
+WB-SL.TLF.ACTI.1524.MA.ZS ｜ 勞動與社會保障｜Labor force participation rate for ages 15-24, male (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.1524.MA.ZS.json
+WB-SL.TLF.ACTI.1524.NE.ZS ｜ 勞動與社會保障｜Labor force participation rate for ages 15-24, total (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.1524.NE.ZS.json
+WB-SL.TLF.ACTI.1524.ZS ｜ 勞動與社會保障｜Labor force participation rate for ages 15-24, total (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.1524.ZS.json
+WB-SL.TLF.ACTI.FE.ZS ｜ 勞動與社會保障｜Labor force participation rate, female (% of female population ages 15-64) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.FE.ZS.json
+WB-SL.TLF.ACTI.MA.ZS ｜ 勞動與社會保障｜Labor force participation rate, male (% of male population ages 15-64) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.MA.ZS.json

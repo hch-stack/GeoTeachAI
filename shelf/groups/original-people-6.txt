@@ -1,0 +1,21 @@
+人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-Y055 ｜ 最大城市人口占都市人口（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y055.json
+G-Y056 ｜ 逾百萬人口都市群人口占總人口比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y056.json
+G-Y057 ｜ 鄉村人口年成長率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y057.json
+G-Y058 ｜ 都市人口年成長率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y058.json
+G-Y068 ｜ 上網人口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y068.json
+G-Y069 ｜ 每百萬人口研發研究人員（全時約當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y069.json
+G-Y074 ｜ 國際移民存量占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y074.json
+G-Y075 ｜ 兒童人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y075.json
+G-Y076 ｜ 15 至 64 歲人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y076.json
+G-Y079 ｜ 每百名 15 至 64 歲人口對應的幼年人數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y079.json
+G-Y082 ｜ 五歲以下兒童出生登記比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y082.json
+H3905 ｜ 哈薩克人口統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/H3905.json
+H3906 ｜ 薩摩亞人口統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/H3906.json
+M-28 ｜ 讀人口金字塔 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-28.json
+M-29 ｜ 人口轉型與自然增加 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-29.json
+M-31 ｜ 城鄉聚落與生活圈 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-31.json
+M-38 ｜ 國際移民與難民 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-38.json
+M-39 ｜ 疾病分布與人口分母 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-39.json
+R3901 ｜ 巴西人口普查各聯邦單位 ｜ 現成前五州圖，完整資料需連線 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3901.json
+R3906 ｜ 南非年中人口估計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3906.json

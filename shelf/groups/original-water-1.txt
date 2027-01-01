@@ -1,0 +1,21 @@
+海洋與水文 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C107 ｜ 北非｜農業取水占淡水取水 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C107.json
+C108 ｜ 中亞｜人均內部可再生淡水資源 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C108.json
+C110 ｜ 陸域及海洋保護區占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C110.json
+C47 ｜ 水庫、河川、所在地與功能 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C47.json
+CL16 ｜ 歐洲｜海洋性與大陸性 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL16.json
+EXT021 ｜ 太平洋｜51001浮標風浪與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT021.json
+EXT026 ｜ 太平洋｜Niño3.4月海表溫度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT026.json
+EXT027 ｜ 全球｜珊瑚白化累積熱壓力 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT027.json
+EXT031 ｜ 英格蘭｜水文站點與河流 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT031.json
+EXT032 ｜ 加拿大｜水文測站空間分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT032.json
+EXT041 ｜ 全球｜HydroBASINS分級集水區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT041.json
+EXT048 ｜ 全球｜淡水水質監測資料入口 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT048.json
+EXT051 ｜ 全球｜衛星地表水體變遷 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT051.json
+EXT157 ｜ 全球｜海底地形與水深格網 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT157.json
+EXT159 ｜ 全球｜世界海洋圖集溫鹽分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT159.json
+EXT162 ｜ 全球｜剖面浮標溫鹽觀測 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT162.json
+G-D01 ｜ 世界主要河川 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-D01.json
+G-HM5310 ｜ 菲沙河流域的河谷通道 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5310.json
+G-OC48B ｜ 同一潮位站，兩張表的數字為何不同？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-OC48B.json
+G-OC48C ｜ 舊金山潮位資料缺了哪些月份？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-OC48C.json

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-SPE00120593 ｜ VALLADOLID｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120593.json
+TN-SPE00120611 ｜ BILBAO AEROPUERTO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120611.json
+TN-SPE00120620 ｜ ZAMORA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120620.json
+TN-SPE00120629 ｜ DAROCA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120629.json
+TN-SV000001008 ｜ SVALBARD AIRPORT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SV000001008.json
+TN-SV000020107 ｜ BARENCBURG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SV000020107.json
+TN-SW000002550 ｜ JONKOPINGS FLYGPLATS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SW000002550.json
+TN-SW000002590 ｜ VISBY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SW000002590.json
+TN-SW000008525 ｜ LINKOEPING｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SW000008525.json
+TN-SW000010537 ｜ FALUN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SW000010537.json
+TN-SW000024180 ｜ KARLSTAD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SW000024180.json
+TN-SWE00100026 ｜ OESTERSUND｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00100026.json
+TN-SWE00115961 ｜ SUNDSVALLS FLYGPLATS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00115961.json
+TN-SWE00137494 ｜ FALSTERBO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137494.json
+TN-SWE00137512 ｜ BOLLERUP｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137512.json
+TN-SWE00137534 ｜ MALMO A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137534.json
+TN-SWE00137686 ｜ KARLSHAMN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137686.json
+TN-SWE00137692 ｜ OLANDS SODRA UDDE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137692.json
+TN-SWE00137724 ｜ BREDAKRA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137724.json
+TN-SWE00137750 ｜ OSBY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SWE00137750.json

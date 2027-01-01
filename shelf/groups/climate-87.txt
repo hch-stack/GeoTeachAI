@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-SP000008280 ｜ ALBACETE LOS LLANOS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SP000008280.json
+TN-SP000008410 ｜ CORDOBA AEROPUERTO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SP000008410.json
+TN-SP000009981 ｜ TORTOSAOBSERVATORIO DEL EBR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SP000009981.json
+TN-SP000060040 ｜ LANZAROTE AEROPUERTO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SP000060040.json
+TN-SPE00119720 ｜ A CORUNA ALVEDRO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119720.json
+TN-SPE00119729 ｜ SANTIAGO DE COMPOSTELA LABACOL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119729.json
+TN-SPE00119747 ｜ VITORIA FORONDA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119747.json
+TN-SPE00119756 ｜ ALBACETE OBS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119756.json
+TN-SPE00119792 ｜ ASTURIAS AVILES｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119792.json
+TN-SPE00119828 ｜ OVIEDO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119828.json
+TN-SPE00119837 ｜ AVILA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119837.json
+TN-SPE00119864 ｜ MENORCA MAO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119864.json
+TN-SPE00119909 ｜ BURGOS VILLAFRIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119909.json
+TN-SPE00119954 ｜ ROTA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119954.json
+TN-SPE00119990 ｜ SANTANDER PARAYAS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119990.json
+TN-SPE00119999 ｜ CASTELLON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00119999.json
+TN-SPE00120035 ｜ CIUDAD REAL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120035.json
+TN-SPE00120062 ｜ CUENCA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120062.json
+TN-SPE00120080 ｜ GIRONA COSTA BRAVA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120080.json
+TN-SPE00120134 ｜ SAN SEBASTIAN FUENTERRABIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-SPE00120134.json

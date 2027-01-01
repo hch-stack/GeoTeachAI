@@ -1,0 +1,21 @@
+臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+FARMRICEC ｜ 2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARMRICEC.json
+FARMRICET ｜ 2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARMRICET.json
+G-C06 ｜ 臺灣附近凱米颱風路徑與風速 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-C06.json
+G-CT5207 ｜ 臺中西側的東西向建成剖面 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CT5207.json
+G-F01 ｜ 臺灣高齡人口比例 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-F01.json
+G-F03 ｜ 臺中市各區人口密度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-F03.json
+G-GE5113 ｜ 花蓮地震的日期為何不同？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5113.json
+G-HM5316 ｜ 臺灣本島、澎湖與東亞位置圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5316.json
+G-L02 ｜ 臺中附近衛星影像與雲量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-L02.json
+G-LC53102775 ｜ 臺南市公有免費停車場 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53102775.json
+G-LC53104575 ｜ 高雄市空氣品質人工監測站位置 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53104575.json
+G-LC53109294 ｜ 新竹縣公廁資訊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53109294.json
+G-LC53121191 ｜ 臺北市營業場所衛生優良自主管理分級認證業者名冊【旅館業】 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53121191.json
+G-LC53123996 ｜ 新北市合法民宿名冊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53123996.json
+G-LC53124102 ｜ 新北市醫療器材販賣商名冊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53124102.json
+G-LC53125359 ｜ 新北市實施耕地三七五減租成果統計年報 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53125359.json
+G-LC53125573 ｜ 新北市社區照顧關懷據點名冊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53125573.json
+G-LC53125808 ｜ 新北市立圖書館地址電話一覽表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53125808.json
+G-LC53127890 ｜ 新北市自行車道建設統計資料(新) ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53127890.json
+G-LC53128678 ｜ 基隆市環保局垃圾清運相關資料 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LC53128678.json

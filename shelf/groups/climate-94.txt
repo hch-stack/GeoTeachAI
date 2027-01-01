@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-TUM00017070 ｜ BOLU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017070.json
+TN-TUM00017084 ｜ CORUM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017084.json
+TN-TUM00017092 ｜ ERZINCAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017092.json
+TN-TUM00017096 ｜ ERZURUM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017096.json
+TN-TUM00017112 ｜ CANAKKALE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017112.json
+TN-TUM00017116 ｜ BURSA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017116.json
+TN-TUM00017130 ｜ ANKARA CENTRAL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017130.json
+TN-TUM00017150 ｜ BALIKESIR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017150.json
+TN-TUM00017188 ｜ USAK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017188.json
+TN-TUM00017190 ｜ AFYON｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017190.json
+TN-TUM00017202 ｜ ELAZIG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017202.json
+TN-TUM00017220 ｜ IZMIR GUZELYALI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017220.json
+TN-TUM00017234 ｜ AYDIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017234.json
+TN-TUM00017244 ｜ KONYA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017244.json
+TN-TUM00017260 ｜ OGUZELI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017260.json
+TN-TUM00017280 ｜ DIYARBAKIR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017280.json
+TN-TUM00017292 ｜ MUGLA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017292.json
+TN-TUM00017300 ｜ ANTALYA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017300.json
+TN-TUM00017340 ｜ MERSIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017340.json
+TN-TUM00017370 ｜ ISKENDERUN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-TUM00017370.json

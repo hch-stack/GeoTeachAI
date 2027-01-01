@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-LT5212 ｜ 二級污水處理量與收集量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LT5212.json
+G-LT5213 ｜ 公共污水下水道累計接管戶 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LT5213.json
+G-LT5214 ｜ 醫院加護病床的配置比重 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LT5214.json
+G-LT5215 ｜ 消防車隊中的雲梯車 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-LT5215.json
+G-NC01 ｜ 美國兩岸夏季雨量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NC01.json
+G-NC02 ｜ 三十年來的高溫日數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NC02.json
+G-NG01 ｜ 南北半球的一月與七月 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG01.json
+G-NG06 ｜ 日內土溫變動 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG06.json
+G-NG07 ｜ 土溫的季節變化 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG07.json
+G-NG08 ｜ 深淺土層含水量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG08.json
+G-NG10 ｜ 非洲尼羅河河段判讀 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG10.json
+G-NG11 ｜ 北美密西西比河河段判讀 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG11.json
+G-NG12 ｜ 亞洲湄公河河段判讀 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG12.json
+G-NG13 ｜ 赤道與維多利亞湖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG13.json
+G-NT04 ｜ 同一天，四處的空氣微粒一樣多嗎？ ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT04.json
+G-NT05 ｜ 兩次採樣的變化方向 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT05.json
+G-NT06 ｜ 人工測站的採樣次數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT06.json
+G-NT08 ｜ 路線數和月運量變動 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT08.json
+G-NT09 ｜ 公車運量的月份差異 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT09.json
+G-NT14 ｜ 移工統計的分類與小計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT14.json

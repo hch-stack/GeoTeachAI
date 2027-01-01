@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SL.TLF.PART.ZS ｜ 勞動與社會保障｜Part time employment, total (% of total employment) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.PART.ZS.json
+WB-SL.TLF.TOTL.FE.ZS ｜ 勞動與社會保障｜Labor force, female (% of total labor force) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.TOTL.FE.ZS.json
+WB-SL.TLF.TOTL.IN ｜ 勞動與社會保障｜Labor force, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.TOTL.IN.json
+WB-SL.UEM.1524.FE.NE.ZS ｜ 勞動與社會保障｜Unemployment, youth female (% of female labor force ages 15-24) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.1524.FE.NE.ZS.json
+WB-SL.UEM.1524.FE.ZS ｜ 勞動與社會保障｜Unemployment, youth female (% of female labor force ages 15-24) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.1524.FE.ZS.json
+WB-SL.UEM.1524.MA.NE.ZS ｜ 勞動與社會保障｜Unemployment, youth male (% of male labor force ages 15-24) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.1524.MA.NE.ZS.json
+WB-SL.UEM.1524.MA.ZS ｜ 勞動與社會保障｜Unemployment, youth male (% of male labor force ages 15-24) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.1524.MA.ZS.json
+WB-SL.UEM.1524.NE.ZS ｜ 勞動與社會保障｜Unemployment, youth total (% of total labor force ages 15-24) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.1524.NE.ZS.json
+WB-SL.UEM.1524.ZS ｜ 勞動與社會保障｜Unemployment, youth total (% of total labor force ages 15-24) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.1524.ZS.json
+WB-SL.UEM.ADVN.FE.ZS ｜ 勞動與社會保障｜Unemployment with advanced education, female (% of female labor force with advanced education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.ADVN.FE.ZS.json
+WB-SL.UEM.ADVN.MA.ZS ｜ 勞動與社會保障｜Unemployment with advanced education, male (% of male labor force with advanced education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.ADVN.MA.ZS.json
+WB-SL.UEM.ADVN.ZS ｜ 勞動與社會保障｜Unemployment with advanced education (% of total labor force with advanced education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.ADVN.ZS.json
+WB-SL.UEM.BASC.FE.ZS ｜ 勞動與社會保障｜Unemployment with basic education, female (% of female labor force with basic education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.BASC.FE.ZS.json
+WB-SL.UEM.BASC.MA.ZS ｜ 勞動與社會保障｜Unemployment with basic education, male (% of male labor force with basic education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.BASC.MA.ZS.json
+WB-SL.UEM.BASC.ZS ｜ 勞動與社會保障｜Unemployment with basic education (% of total labor force with basic education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.BASC.ZS.json
+WB-SL.UEM.INTM.FE.ZS ｜ 勞動與社會保障｜Unemployment with intermediate education, female (% of female labor force with intermediate education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.INTM.FE.ZS.json
+WB-SL.UEM.INTM.MA.ZS ｜ 勞動與社會保障｜Unemployment with intermediate education, male (% of male labor force with intermediate education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.INTM.MA.ZS.json
+WB-SL.UEM.INTM.ZS ｜ 勞動與社會保障｜Unemployment with intermediate education (% of total labor force with intermediate education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.INTM.ZS.json
+WB-SL.UEM.NEET.FE.ME.ZS ｜ 勞動與社會保障｜Share of youth not in education, employment or training, female (% of female youth population) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.NEET.FE.ME.ZS.json
+WB-SL.UEM.NEET.FE.ZS ｜ 勞動與社會保障｜Share of youth not in education, employment or training, female (% of female youth population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.NEET.FE.ZS.json

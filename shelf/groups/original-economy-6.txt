@@ -1,0 +1,21 @@
+產業與經貿 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-Y103 ｜ 商業服務出口額 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y103.json
+G-Y104 ｜ 運輸服務出口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y104.json
+G-Y105 ｜ 旅行服務出口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y105.json
+H3808 ｜ 公平貿易最低價格與溢價 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/H3808.json
+M-34 ｜ 工業區位與產業群聚 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-34.json
+R3902 ｜ 秘魯月平均匯率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3902.json
+R3903 ｜ 中亞兩國官方匯率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3903.json
+R3904 ｜ 澳洲月度匯率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3904.json
+R3907 ｜ 迦納銀行間美元匯率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3907.json
+RG04 ｜ 中國｜製造業與服務業轉型 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG04.json
+RG05 ｜ 中國｜進出口依存變化 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG05.json
+RG06 ｜ 東北亞｜經濟成長與用電 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG06.json
+RG100 ｜ 大洋洲｜出口與進口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG100.json
+RG105 ｜ 大洋洲｜製造與服務 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG105.json
+RG26 ｜ 南部非洲｜礦產租和礦石出口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG26.json
+RG30 ｜ 中歐｜製造業與製成品出口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG30.json
+RG35 ｜ 美國｜服務業與製造業長期占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG35.json
+RG36 ｜ 北美｜墨西哥的出口與供應鏈 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG36.json
+RG41 ｜ 中美洲｜港口和貿易依存 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG41.json
+RG45 ｜ 跨洲數位落差｜使用網路和人均 GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG45.json

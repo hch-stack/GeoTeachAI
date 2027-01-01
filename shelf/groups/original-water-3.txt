@@ -1,0 +1,21 @@
+海洋與水文 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+P02 ｜ 赤道太平洋四海區月海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/P02.json
+Q13 ｜ 七處外海長期平均海流 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q13.json
+R3905 ｜ 吐瓦魯富納富提B站相對潮位 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3905.json
+RG11 ｜ 南亞｜農業用水與人均水資源 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG11.json
+RG18 ｜ 西亞｜乾燥區內部淡水與城市 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG18.json
+RG91 ｜ 中亞｜人均淡水與人口成長 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG91.json
+ZO02 ｜ 日本以東｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO02.json
+ZO03 ｜ 阿拉斯加灣｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO03.json
+ZO04 ｜ 加州外海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO04.json
+ZO05 ｜ 赤道東太平洋｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO05.json
+ZO06 ｜ 秘魯外海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO06.json
+ZO07 ｜ 智利外海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO07.json
+ZO08 ｜ 巴西外海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO08.json
+ZO09 ｜ 佛羅里達以東｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO09.json
+ZO10 ｜ 紐芬蘭東側｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO10.json
+ZO11 ｜ 挪威海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO11.json
+ZO12 ｜ 摩洛哥外海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO12.json
+ZO13 ｜ 幾內亞灣｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO13.json
+ZO14 ｜ 納米比亞外海｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO14.json
+ZO15 ｜ 南非南側｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO15.json

@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-IQ.CPA.ENVR.XQ ｜ 公共部門｜CPIA policy and institutions for environmental sustainability rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.ENVR.XQ.json
+WB-IQ.CPA.FINQ.XQ ｜ 公共部門｜CPIA quality of budgetary and financial management rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.FINQ.XQ.json
+WB-IQ.CPA.FINS.XQ ｜ 公共部門｜CPIA financial sector rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.FINS.XQ.json
+WB-IQ.CPA.FISP.XQ ｜ 公共部門｜CPIA fiscal policy rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.FISP.XQ.json
+WB-IQ.CPA.GNDR.XQ ｜ 公共部門｜CPIA gender equality rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.GNDR.XQ.json
+WB-IQ.CPA.HRES.XQ ｜ 公共部門｜CPIA building human resources rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.HRES.XQ.json
+WB-IQ.CPA.IRAI.XQ ｜ 公共部門｜IDA resource allocation index (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.IRAI.XQ.json
+WB-IQ.CPA.MACR.XQ ｜ 公共部門｜CPIA macroeconomic management rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.MACR.XQ.json
+WB-IQ.CPA.PADM.XQ ｜ 公共部門｜CPIA quality of public administration rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.PADM.XQ.json
+WB-IQ.CPA.PRES.XQ ｜ 公共部門｜CPIA equity of public resource use rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.PRES.XQ.json
+WB-IQ.CPA.PROP.XQ ｜ 公共部門｜CPIA property rights and rule-based governance rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.PROP.XQ.json
+WB-IQ.CPA.PROT.XQ ｜ 公共部門｜CPIA social protection rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.PROT.XQ.json
+WB-IQ.CPA.PUBS.XQ ｜ 公共部門｜CPIA public sector management and institutions cluster average (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.PUBS.XQ.json
+WB-IQ.CPA.REVN.XQ ｜ 公共部門｜CPIA efficiency of revenue mobilization rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.REVN.XQ.json
+WB-IQ.CPA.SOCI.XQ ｜ 公共部門｜CPIA policies for social inclusion/equity cluster average (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.SOCI.XQ.json
+WB-IQ.CPA.STRC.XQ ｜ 公共部門｜CPIA structural policies cluster average (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.STRC.XQ.json
+WB-IQ.CPA.TRAD.XQ ｜ 公共部門｜CPIA trade rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.TRAD.XQ.json
+WB-IQ.CPA.TRAN.XQ ｜ 公共部門｜CPIA transparency, accountability, and corruption in the public sector rating (1=low to 6=high) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.CPA.TRAN.XQ.json
+WB-IQ.SPI.OVRL ｜ 公共部門｜Statistical performance indicators (SPI): Overall score (scale 0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.OVRL.json
+WB-IQ.SPI.PIL1 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 1 data use score (scale 0-100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL1.json

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-LG000026406 ｜ LIEPAJA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LG000026406.json
+TN-LG000026416 ｜ SALDUS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LG000026416.json
+TN-LG000026544 ｜ DAUGAVPILS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LG000026544.json
+TN-LH000026509 ｜ KLAIPEDA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LH000026509.json
+TN-LH000026524 ｜ SIAULIAI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LH000026524.json
+TN-LH000026531 ｜ BIRZAI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LH000026531.json
+TN-LH000026629 ｜ KAUNAS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LH000026629.json
+TN-LH000026730 ｜ VILNIUS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LH000026730.json
+TN-LO000011934 ｜ POPRAD TATRY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LO000011934.json
+TN-LOE00105562 ｜ HURBANOVO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LOE00105562.json
+TN-LOE00116344 ｜ KOSICE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LOE00116344.json
+TN-LOM00011826 ｜ PIESTANY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LOM00011826.json
+TN-LOM00011903 ｜ SLIAC｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-LOM00011903.json
+TN-MBM00078925 ｜ LE LAMENTIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MBM00078925.json
+TN-MD000033815 ｜ KISINEV｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MD000033815.json
+TN-MFM00067005 ｜ DZAOUDZI PAMANDZI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MFM00067005.json
+TN-MG000044212 ｜ ULAAN GOM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MG000044212.json
+TN-MG000044218 ｜ HOVD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MG000044218.json
+TN-MG000044231 ｜ MUREN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MG000044231.json
+TN-MG000044239 ｜ BULGAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-MG000044239.json

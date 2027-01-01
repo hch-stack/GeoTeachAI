@@ -1,0 +1,40 @@
+GeoTeachAI｜找圖、找資料、查證。先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+現成空白圖、國家、鄉鎮 https://hch-stack.github.io/GeoTeachAI/outlines/start.txt
+臺中市 2025 年底高齡占比 https://hch-stack.github.io/GeoTeachAI/C49.svg 原表核對與黑白版 https://hch-stack.github.io/GeoTeachAI/shelf/item/C49.json
+臺灣 2018–2025 年各縣市的鄉鎮出生、死亡、遷移、年底人口與高齡占比 https://hch-stack.github.io/GeoTeachAI/explore/towns.html
+各縣市製圖請開該年度縣市頁，使用表格上方當地連結，不要交付全臺圖。
+2025 出生與死亡逐月原表核對 https://hch-stack.github.io/GeoTeachAI/guide/registrations-2025.json
+例如臺南市 https://hch-stack.github.io/GeoTeachAI/explore/2025-臺南市.html
+出生登記 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2025&plot=births&county=臺南市
+巴西 2022 年普查人口前五州（現成統計圖，完整表需連線） https://hch-stack.github.io/GeoTeachAI/shelf/item/R3901.json
+世界各國高齡占比 https://hch-stack.github.io/GeoTeachAI/shelf/item/C02.json
+臺灣測站常年氣溫、溼度、風速 https://hch-stack.github.io/GeoTeachAI/shelf/item/C60.json
+自選範圍、等高距與疊圖 https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt
+依教學問題查數值 https://hch-stack.github.io/GeoTeachAI/explore/ 主題與圖層 https://hch-stack.github.io/GeoTeachAI/guide/topics.html
+依編號讀單卡，例 https://hch-stack.github.io/GeoTeachAI/shelf/item/TWA2025.json
+先讀 read 和 sources，再看 quality.proof 的範圍與日期。ready 為現成圖，settings 是瀏覽器 Python 設定，勿聲稱已執行。recommend 為可選建議，勿自行加圖層。
+同源備份不算獨立查證。版本日期不等於查證日。候選來源不可代填。圖層選錄不全，空白不等於零。
+完整索引 https://hch-stack.github.io/GeoTeachAI/shelf/index.json 全卡 https://hch-stack.github.io/GeoTeachAI/shelf/cards.json
+自然地理剖面 158 https://hch-stack.github.io/GeoTeachAI/shelf/groups/nature.txt
+世界測站氣溫 2740 https://hch-stack.github.io/GeoTeachAI/shelf/groups/climate.txt
+臺灣鄉鎮 202 https://hch-stack.github.io/GeoTeachAI/shelf/groups/taiwan.txt
+各國與地區 217 https://hch-stack.github.io/GeoTeachAI/shelf/groups/profiles.txt
+世界指標 1181 https://hch-stack.github.io/GeoTeachAI/shelf/groups/world.txt
+歷史測站氣溫 1961–1990 1621 https://hch-stack.github.io/GeoTeachAI/shelf/groups/baseline.txt
+世界區域統計 10 https://hch-stack.github.io/GeoTeachAI/shelf/groups/regions.txt
+臺灣鄉鎮全年統計 8 https://hch-stack.github.io/GeoTeachAI/shelf/groups/annual.txt
+臺灣鄉鎮年齡結構 8 https://hch-stack.github.io/GeoTeachAI/shelf/groups/ages.txt
+世界降水與氣溫 17 https://hch-stack.github.io/GeoTeachAI/shelf/groups/weather.txt
+亞洲降水與氣溫增補 10 https://hch-stack.github.io/GeoTeachAI/shelf/groups/weatherplus.txt
+河川、地質、農業與文化算例 6 https://hch-stack.github.io/GeoTeachAI/shelf/groups/cases.txt
+臺灣地方 221 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-taiwan.txt
+氣候與大氣 116 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-climate.txt
+地形、地質與災害 133 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-land.txt
+海洋與水文 65 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-water.txt
+生物與環境 123 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-ecology.txt
+人口與聚落 154 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-people.txt
+農業與能源 79 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-livelihood.txt
+產業與經貿 130 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-economy.txt
+文化、歷史與社會 41 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-culture.txt
+地圖與空間資料 18 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-maps.txt
+其他地理主題 459 https://hch-stack.github.io/GeoTeachAI/shelf/groups/original-other.txt

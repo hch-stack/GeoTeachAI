@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-BR002047016 ｜ FRANCA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BR002047016.json
+TN-BR002549075 ｜ CURITIBA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BR002549075.json
+TN-BR00D8-0390 ｜ PRESIDENTE PRUDENTE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BR00D8-0390.json
+TN-BR00E3-0070 ｜ SAO PAULO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BR00E3-0070.json
+TN-BR00E4-1230 ｜ CAMPINAS AEROPORTO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BR00E4-1230.json
+TN-BR057324290 ｜ MONTES CLAROS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BR057324290.json
+TN-BRM00082900 ｜ RECIFE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BRM00082900.json
+TN-BRM00083332 ｜ POSSE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BRM00083332.json
+TN-BRM00083377 ｜ BRASILIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BRM00083377.json
+TN-BRM00083592 ｜ CARATINGA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BRM00083592.json
+TN-BRM00083897 ｜ FLORIANOPOLIS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BRM00083897.json
+TN-BRM00083997 ｜ STVITORIA DO PALMAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BRM00083997.json
+TN-BUM00015552 ｜ VARNA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BUM00015552.json
+TN-BUM00015614 ｜ SOFIA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BUM00015614.json
+TN-BUM00015730 ｜ KURDJALI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BUM00015730.json
+TN-CAN01017230 ｜ SHAWNIGAN LAKE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01017230.json
+TN-CAN01021261 ｜ CAMPBELL RIVER A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01021261.json
+TN-CAN01021830 ｜ COMOX A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01021830.json
+TN-CAN01026270 ｜ PORT HARDY A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01026270.json
+TN-CAN01032730 ｜ ESTEVAN POINT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN01032730.json

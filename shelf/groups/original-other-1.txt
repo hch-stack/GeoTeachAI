@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C06 ｜ 各觀光據點逐月人次 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C06.json
+C07 ｜ 依類型逐月人次 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C07.json
+C103 ｜ 總扶養比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C103.json
+C104 ｜ 嬰兒死亡率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C104.json
+C106 ｜ 成人識字率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C106.json
+C21 ｜ 水庫三類用水結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C21.json
+C22 ｜ 縣市自來水每人每日生活用水相對指數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C22.json
+C38 ｜ 粗死亡率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C38.json
+C3801 ｜ 巴西聯邦單位與大區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C3801.json
+C3803 ｜ 日本國勢調查 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C3803.json
+C3805 ｜ 巴西 Selic 日利率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C3805.json
+C3806 ｜ 日本每日外匯行情 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C3806.json
+C43 ｜ 六項蔬菜種植、收穫及產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C43.json
+C55 ｜ 市區公車月運量與核定路線 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C55.json
+C58 ｜ 歷年13處國家風景區全區遊客人次推估表 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C58.json
+C66 ｜ 22縣市戶籍遷入及遷出 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C66.json
+C77 ｜ 稻作種植家數依面積級距 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C77.json
+C83 ｜ 南美洲南部｜穀物單位面積產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C83.json
+C85 ｜ 肥料施用強度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C85.json
+C92 ｜ 人均用電量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C92.json

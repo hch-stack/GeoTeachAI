@@ -1,0 +1,21 @@
+地形、地質與災害 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+ZQ11 ｜ 東加附近｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ11.json
+ZQ12 ｜ 阿拉斯加南部｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ12.json
+ZQ13 ｜ 北美西岸｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ13.json
+ZQ14 ｜ 墨西哥中南部｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ14.json
+ZQ15 ｜ 中美洲西岸｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ15.json
+ZQ16 ｜ 秘魯及鄰海｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ16.json
+ZQ17 ｜ 智利北中部｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ17.json
+ZQ18 ｜ 加勒比海｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ18.json
+ZQ19 ｜ 土耳其與東地中海｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ19.json
+ZQ20 ｜ 伊朗及鄰區｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ20.json
+ZQ21 ｜ 喜馬拉雅周邊｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ21.json
+ZQ22 ｜ 中亞東段｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ22.json
+ZQ23 ｜ 東非裂谷｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ23.json
+ZQ24 ｜ 南大西洋南桑威奇｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ24.json
+ZS03 ｜ 北海道中部｜土壤質地、酸鹼及有機碳 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZS03.json
+ZS07 ｜ 四川盆地｜土壤質地、酸鹼及有機碳 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZS07.json
+ZS09 ｜ 蒙古草原｜土壤質地、酸鹼及有機碳 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZS09.json
+ZS14 ｜ 呵叻高原｜土壤質地、酸鹼及有機碳 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZS14.json
+ZS16 ｜ 婆羅洲內陸｜土壤質地、酸鹼及有機碳 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZS16.json
+ZS20 ｜ 恆河平原｜土壤質地、酸鹼及有機碳 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZS20.json

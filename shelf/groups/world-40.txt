@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SH.SGR.CRSK.ZS ｜ 人口與健康｜Risk of catastrophic expenditure for surgical care (% of people at risk) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.SGR.CRSK.ZS.json
+WB-SH.SGR.IRSK.ZS ｜ 人口與健康｜Risk of impoverishing expenditure for surgical care (% of people at risk) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.SGR.IRSK.ZS.json
+WB-SH.STA.ANVC.ZS ｜ 人口與健康｜Pregnant women receiving prenatal care (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.ANVC.ZS.json
+WB-SH.STA.BASS.RU.ZS ｜ 人口與健康｜People using at least basic sanitation services, rural (% of rural population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.BASS.RU.ZS.json
+WB-SH.STA.BASS.UR.ZS ｜ 人口與健康｜People using at least basic sanitation services, urban (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.BASS.UR.ZS.json
+WB-SH.STA.BASS.ZS ｜ 人口與健康｜People using at least basic sanitation services (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.BASS.ZS.json
+WB-SH.STA.BFED.ZS ｜ 人口與健康｜Exclusive breastfeeding (% of children under 6 months) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.BFED.ZS.json
+WB-SH.STA.BRTC.ZS ｜ 人口與健康｜Births attended by skilled health staff (% of total) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.BRTC.ZS.json
+WB-SH.STA.BRTW.ZS ｜ 人口與健康｜Low-birthweight babies (% of births) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.BRTW.ZS.json
+WB-SH.STA.HYGN.RU.ZS ｜ 人口與健康｜People with basic handwashing facilities including soap and water, rural (% of rural population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.HYGN.RU.ZS.json
+WB-SH.STA.HYGN.UR.ZS ｜ 人口與健康｜People with basic handwashing facilities including soap and water, urban (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.HYGN.UR.ZS.json
+WB-SH.STA.HYGN.ZS ｜ 人口與健康｜People with basic handwashing facilities including soap and water (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.HYGN.ZS.json
+WB-SH.STA.MALN.FE.ZS ｜ 人口與健康｜Prevalence of underweight, weight for age, female (% of children under 5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.MALN.FE.ZS.json
+WB-SH.STA.MALN.MA.ZS ｜ 人口與健康｜Prevalence of underweight, weight for age, male (% of children under 5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.MALN.MA.ZS.json
+WB-SH.STA.MALN.ZS ｜ 人口與健康｜Prevalence of underweight, weight for age (% of children under 5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.MALN.ZS.json
+WB-SH.STA.MMRT ｜ 人口與健康｜Maternal mortality ratio (modeled estimate, per 100,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.MMRT.json
+WB-SH.STA.MMRT.NE ｜ 人口與健康｜Maternal mortality ratio (national estimate, per 100,000 live births) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.MMRT.NE.json
+WB-SH.STA.ODFC.RU.ZS ｜ 人口與健康｜People practicing open defecation, rural (% of rural population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.ODFC.RU.ZS.json
+WB-SH.STA.ODFC.UR.ZS ｜ 人口與健康｜People practicing open defecation, urban (% of urban population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.ODFC.UR.ZS.json
+WB-SH.STA.ODFC.ZS ｜ 人口與健康｜People practicing open defecation (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.ODFC.ZS.json

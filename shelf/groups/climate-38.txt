@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-GME00102268 ｜ DUSSELDORF｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102268.json
+TN-GME00102308 ｜ GORLITZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102308.json
+TN-GME00102332 ｜ MEININGEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102332.json
+TN-GME00102356 ｜ WURZBURG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102356.json
+TN-GME00102380 ｜ NURNBERG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102380.json
+TN-GME00102396 ｜ AUGSBURG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102396.json
+TN-GME00111430 ｜ MUENSTER OSNABRUECK AIRPORT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00111430.json
+TN-GME00111457 ｜ KAHLER ASTEN WST｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00111457.json
+TN-GME00111474 ｜ TRIER PETRISBERG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00111474.json
+TN-GME00114621 ｜ BROCKEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00114621.json
+TN-GME00120946 ｜ FREUDENSTADT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00120946.json
+TN-GME00120982 ｜ GIESSEN WETTENBERG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00120982.json
+TN-GME00120994 ｜ ANGERMUNDE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00120994.json
+TN-GME00121006 ｜ GROSSER ARBER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00121006.json
+TN-GME00121030 ｜ KIEL HOLTENAU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00121030.json
+TN-GME00121042 ｜ KOLN BONN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00121042.json
+TN-GME00121138 ｜ REGENSBURG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00121138.json
+TN-GMM00010022 ｜ LECK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GMM00010022.json
+TN-GMM00010156 ｜ LUBECK BLANKENSEE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GMM00010156.json
+TN-GMM00010161 ｜ BOLTENHAGEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GMM00010161.json

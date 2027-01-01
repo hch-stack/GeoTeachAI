@@ -1,0 +1,11 @@
+世界區域統計 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+ZONE-AFE ｜ 東部與南部非洲（AFE）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-AFE.json
+ZONE-AFW ｜ 西部與中部非洲（AFW）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-AFW.json
+ZONE-EAS ｜ 東亞及太平洋地區（EAS）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-EAS.json
+ZONE-ECS ｜ 歐洲與中亞（ECS）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-ECS.json
+ZONE-LCN ｜ 拉丁美洲與加勒比海（LCN）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-LCN.json
+ZONE-MEA ｜ 中東、北非、阿富汗及巴基斯坦（MEA）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-MEA.json
+ZONE-NAC ｜ 北美洲（NAC）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-NAC.json
+ZONE-SAS ｜ 南亞（SAS）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-SAS.json
+ZONE-SSF ｜ 撒哈拉以南非洲（SSF）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-SSF.json
+ZONE-WLD ｜ 世界（WLD）｜區域人口、土地利用、電力與經濟 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZONE-WLD.json

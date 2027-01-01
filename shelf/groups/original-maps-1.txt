@@ -1,0 +1,19 @@
+地圖與空間資料 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+CU23 ｜ 誰在維護地圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU23.json
+EXT039 ｜ 日本｜地形與歷史航照圖磚 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT039.json
+EXT061 ｜ 肯亞｜次國家行政區界線 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT061.json
+EXT114 ｜ 阿根廷｜省級行政區中心點 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT114.json
+EXT144 ｜ 美國｜USGS地形底圖服務 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT144.json
+EXT145 ｜ 全球｜衛星底圖WMTS服務 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT145.json
+EXT147 ｜ 全球｜地球觀測WMTS圖磚 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT147.json
+G-GE5108 ｜ 圖層中的八千公尺山峰分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5108.json
+G-HM5320 ｜ 澳洲殖民行政區劃提案 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5320.json
+G-HM5332 ｜ 早期地圖中的假想南方大陸 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5332.json
+G3802 ｜ 群眾地圖授權 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G3802.json
+M-03 ｜ 地圖投影與面積變形 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-03.json
+M-11 ｜ 主題地圖如何呈現國界 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-11.json
+M-12 ｜ 衛星如何觀察地表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-12.json
+M-13 ｜ 校園田野調查與地圖標記 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-13.json
+M-15 ｜ 選擇地圖的分析方式 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-15.json
+T3805 ｜ 行政界線及國土利用現況 WMTS 目錄 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3805.json
+V3901 ｜ 全球小比例尺行政及自然向量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/V3901.json

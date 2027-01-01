@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-FIE00144862 ｜ RAUTAVAARA YLA LUOSTA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00144862.json
+TN-FIE00144877 ｜ LIPERI JOENSUUN LENTOASEMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00144877.json
+TN-FIE00144882 ｜ JUUKA NIEMELA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00144882.json
+TN-FIE00145377 ｜ KAJAANI LENTOASEMA 1｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00145377.json
+TN-FIE00145616 ｜ RAAHE LAPALUOTO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00145616.json
+TN-FIE00145627 ｜ SIIKAJOKI REVONLAHTI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00145627.json
+TN-FIE00145677 ｜ VAALA PELSO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00145677.json
+TN-FIE00145881 ｜ KEMI AJOS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00145881.json
+TN-FIE00146062 ｜ KUUSAMO LENTOASEMA 1｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146062.json
+TN-FIE00146067 ｜ KUUSAMO KIUTAKONGAS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146067.json
+TN-FIE00146162 ｜ YLITORNIO MELTOSJARVI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146162.json
+TN-FIE00146187 ｜ PELLO KK MUSEOTIE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146187.json
+TN-FIE00146241 ｜ ROVANIEMI RAUTATIEASEMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146241.json
+TN-FIE00146258 ｜ ROVANIEMI APUKKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146258.json
+TN-FIE00146343 ｜ SAVUKOSKI KK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146343.json
+TN-FIE00146423 ｜ MUONIO ALAMUONIO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146423.json
+TN-FIE00146508 ｜ KITTILA POKKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146508.json
+TN-FIE00146538 ｜ SODANKYLA LOKKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146538.json
+TN-FIE00146543 ｜ SODANKYLA VUOTSO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146543.json
+TN-FIE00146598 ｜ SALLA VARRIOTUNTURI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146598.json

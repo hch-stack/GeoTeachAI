@@ -1,0 +1,21 @@
+農業與能源 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C15 ｜ 大洋洲｜農林漁業附加價值占 GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C15.json
+C24 ｜ 全國毛發電量及結構 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C24.json
+C27 ｜ 中美洲｜農林漁業附加價值占 GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C27.json
+C44 ｜ 各區主要園藝作物蔬菜類合計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C44.json
+C51 ｜ 作物生產指數（2014 至 2016 年平均為 100） ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C51.json
+C53 ｜ 南美洲｜永久作物用地占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C53.json
+C73 ｜ 北歐｜再生能源占最終能源消費 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C73.json
+C74 ｜ 東南亞｜再生能源發電占總發電 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C74.json
+C75 ｜ 可耕地占土地面積 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C75.json
+C78 ｜ 可耕作地面積依主要灌溉水源 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C78.json
+C80 ｜ 稻作、蔬菜、果樹種植家數依初級農產品可銷售收入有無｜按可銷售收入有無分類，未分收入的種植家數請另查 C76 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C80.json
+C82 ｜ 北美洲｜農業用地占土地面積 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C82.json
+C84 ｜ 糧食生產指數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C84.json
+C87 ｜ 石油租占GDP ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C87.json
+C91 ｜ 俄羅斯與北美｜人均能源使用 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C91.json
+CU32 ｜ 抗蟲作物與產量損失 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU32.json
+D3803 ｜ 英國小麥產量（公噸） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D3803.json
+D3804 ｜ 美國核能發電（TWh） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D3804.json
+EXT101 ｜ 大不列顛｜各區電力碳強度預報 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT101.json
+EXT102 ｜ 德國｜公共電力供應結構 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT102.json

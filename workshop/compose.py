@@ -198,7 +198,7 @@ async def build(q,fetch,report=lambda msg:None):
                     lines.append((part,{**props,'source_file':path}))
         if not lines:missing.append(key)
         else:pack[key]=lines
-    require(pack,'所選圖層在此範圍沒有可畫的資料。請更換圖層、縮小等高距或調整範圍。')
+    require(pack,'所選圖層在此範圍沒有可畫的資料。選錄圖層可能缺少小範圍細節，不能推論當地沒有該地物。請更換圖層、縮小等高距或調整範圍。')
     meta['empty']=missing
     features=[dict(type='Feature',geometry=mapping(mask),properties=dict(layer='研究範圍'))]
     for key,rows in pack.items():

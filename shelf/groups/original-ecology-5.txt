@@ -1,0 +1,21 @@
+生物與環境 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+B37083 ｜ 生物紀錄分布｜National Herbarium of Victoria (MEL) AVH data ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37083.json
+B37084 ｜ 生物紀錄分布｜Flora Atlas N.T. ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37084.json
+B37085 ｜ 生物紀錄分布｜Centre for Australian National Biodiversity Research (CANB) AVH data ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37085.json
+B37086 ｜ 生物紀錄分布｜Microflora Danica: Bacterial 16S rRNA genes (UMIs) ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37086.json
+B37087 ｜ 生物紀錄分布｜Museums Victoria provider for OZCAM ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37087.json
+B37088 ｜ 生物紀錄分布｜Data associated with 'A 17-year time-series of fungal environmental DNA from a coastal marine ecosystem reveals long-term seasonal-scale and inter-annual diversity patterns' ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37088.json
+B37089 ｜ 生物紀錄分布｜LBBG_TEXEL - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in Texel (the Netherlands) ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37089.json
+B37090 ｜ 生物紀錄分布｜Bird migration monitoring Lista and Jomfruland ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37090.json
+B37091 ｜ 生物紀錄分布｜EURISCO, The European Genetic Resources Search Catalogue ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37091.json
+B37092 ｜ 生物紀錄分布｜Griffon Vulture movement on the Balkans ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37092.json
+B37093 ｜ 生物紀錄分布｜USDA United States National Fungus Collections ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37093.json
+B37094 ｜ 生物紀錄分布｜SeasonWatch - Tree Phenology Dataset (India) ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37094.json
+B37095 ｜ 生物紀錄分布｜Natural History Museum Rotterdam - Observations ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37095.json
+C76 ｜ 農牧業八大類作物種植家數｜各縣市稻作、蔬菜、果樹種植家數及總家數，未分銷售收入 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C76.json
+C81 ｜ 中非｜森林占土地面積 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C81.json
+CU27 ｜ 地方生態知識與時間 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU27.json
+EXT043 ｜ 北大西洋｜大西洋黑鮪出現紀錄 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT043.json
+EXT044 ｜ 全球｜鮪屬海洋物種學名 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT044.json
+EXT176 ｜ 全球｜碳收支與排放 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT176.json
+G-FA51GF ｜ 森林部門排放與移除｜森林地面積（千公頃） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-FA51GF.json

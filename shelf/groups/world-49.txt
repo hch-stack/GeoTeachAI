@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SL.UEM.NEET.MA.ME.ZS ｜ 勞動與社會保障｜Share of youth not in education, employment or training, male (% of male youth population)  (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.NEET.MA.ME.ZS.json
+WB-SL.UEM.NEET.MA.ZS ｜ 勞動與社會保障｜Share of youth not in education, employment or training, male (% of male youth population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.NEET.MA.ZS.json
+WB-SL.UEM.NEET.ME.ZS ｜ 勞動與社會保障｜Share of youth not in education, employment or training, total (% of youth population)  (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.NEET.ME.ZS.json
+WB-SL.UEM.NEET.ZS ｜ 勞動與社會保障｜Share of youth not in education, employment or training, total (% of youth population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.NEET.ZS.json
+WB-SL.UEM.TOTL.FE.NE.ZS ｜ 勞動與社會保障｜Unemployment, female (% of female labor force) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.TOTL.FE.NE.ZS.json
+WB-SL.UEM.TOTL.FE.ZS ｜ 勞動與社會保障｜Unemployment, female (% of female labor force) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.TOTL.FE.ZS.json
+WB-SL.UEM.TOTL.MA.NE.ZS ｜ 勞動與社會保障｜Unemployment, male (% of male labor force) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.TOTL.MA.NE.ZS.json
+WB-SL.UEM.TOTL.MA.ZS ｜ 勞動與社會保障｜Unemployment, male (% of male labor force) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.TOTL.MA.ZS.json
+WB-SL.UEM.TOTL.NE.ZS ｜ 勞動與社會保障｜Unemployment, total (% of total labor force) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.TOTL.NE.ZS.json
+WB-SL.UEM.TOTL.ZS ｜ 勞動與社會保障｜Unemployment, total (% of total labor force) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.UEM.TOTL.ZS.json
+WB-SM.POP.ASYS.EA ｜ 勞動與社會保障｜Asylum-seekers by country or territory of asylum ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.ASYS.EA.json
+WB-SM.POP.ASYS.EO ｜ 勞動與社會保障｜Asylum-seekers by country or territory of origin ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.ASYS.EO.json
+WB-SM.POP.FDIP ｜ 勞動與社會保障｜Forcibly displaced people ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.FDIP.json
+WB-SM.POP.NETM ｜ 勞動與社會保障｜Net migration ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.NETM.json
+WB-SM.POP.RHCR.EA ｜ 勞動與社會保障｜Refugees under the mandate of the UNHCR by country or territory of asylum ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.RHCR.EA.json
+WB-SM.POP.RHCR.EO ｜ 勞動與社會保障｜Refugees under the mandate of the UNHCR by country or territory of origin ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.RHCR.EO.json
+WB-SM.POP.TOTL ｜ 勞動與社會保障｜International migrant stock, total ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.TOTL.json
+WB-SM.POP.TOTL.ZS ｜ 勞動與社會保障｜International migrant stock (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SM.POP.TOTL.ZS.json
+WB-SN.ITK.DEFC.ZS ｜ 人口與健康｜Prevalence of undernourishment (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SN.ITK.DEFC.ZS.json
+WB-SN.ITK.MSFI.ZS ｜ 人口與健康｜Prevalence of moderate or severe food insecurity in the population (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SN.ITK.MSFI.ZS.json

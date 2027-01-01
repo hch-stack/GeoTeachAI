@@ -1,0 +1,21 @@
+人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+EXT002 ｜ 挪威｜區域年齡與性別人口表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT002.json
+EXT003 ｜ 瑞典｜地區人口與婚姻狀態 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT003.json
+EXT008 ｜ 歐洲｜2023年元旦人口 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT008.json
+EXT015 ｜ 全球｜2023年難民與境內流離失所者 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT015.json
+EXT016 ｜ 全球｜出生時平均預期壽命 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT016.json
+EXT113 ｜ 墨西哥｜人口結構與人口統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT113.json
+EXT117 ｜ 紐西蘭｜人口與遷移統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT117.json
+EXT123 ｜ 烏干達｜人口普查與地區資料 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT123.json
+EXT125 ｜ 坦尚尼亞｜人口與社經統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT125.json
+EXT126 ｜ 沙烏地阿拉伯｜人口與勞動統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT126.json
+EXT129 ｜ 吉爾吉斯｜區域人口與遷徙 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT129.json
+EXT133 ｜ 馬來西亞｜州別人口年齡與族群 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT133.json
+G-CT5210 ｜ 聚落是否集中在少數方格 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-CT5210.json
+G-E10 ｜ 都市計畫區每萬人公園等設施面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-E10.json
+G-F02 ｜ 高齡人口的性別組成 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-F02.json
+G-F08 ｜ 扶養比與老化指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-F08.json
+G-G5001 ｜ 出生時平均餘命（歲） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5001.json
+G-G5002 ｜ 總生育率（每名女性子女數） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5002.json
+G-G5003 ｜ 粗出生率（‰） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5003.json
+G-G5005 ｜ 女性出生時平均餘命（歲） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5005.json

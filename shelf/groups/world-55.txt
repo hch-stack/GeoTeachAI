@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-TM.QTY.MRCH.XD.WD ｜ 貿易｜Import volume index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.QTY.MRCH.XD.WD.json
+WB-TM.TAX.MANF.BC.ZS ｜ 貿易｜Binding coverage, manufactured products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MANF.BC.ZS.json
+WB-TM.TAX.MANF.BR.ZS ｜ 貿易｜Bound rate, simple mean, manufactured products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MANF.BR.ZS.json
+WB-TM.TAX.MANF.SM.AR.ZS ｜ 貿易｜Tariff rate, applied, simple mean, manufactured products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MANF.SM.AR.ZS.json
+WB-TM.TAX.MANF.SM.FN.ZS ｜ 貿易｜Tariff rate, most favored nation, simple mean, manufactured products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MANF.SM.FN.ZS.json
+WB-TM.TAX.MANF.WM.AR.ZS ｜ 貿易｜Tariff rate, applied, weighted mean, manufactured products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MANF.WM.AR.ZS.json
+WB-TM.TAX.MANF.WM.FN.ZS ｜ 貿易｜Tariff rate, most favored nation, weighted mean, manufactured products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MANF.WM.FN.ZS.json
+WB-TM.TAX.MRCH.BC.ZS ｜ 貿易｜Binding coverage, all products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MRCH.BC.ZS.json
+WB-TM.TAX.MRCH.BR.ZS ｜ 貿易｜Bound rate, simple mean, all products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MRCH.BR.ZS.json
+WB-TM.TAX.MRCH.SM.AR.ZS ｜ 貿易｜Tariff rate, applied, simple mean, all products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MRCH.SM.AR.ZS.json
+WB-TM.TAX.MRCH.SM.FN.ZS ｜ 貿易｜Tariff rate, most favored nation, simple mean, all products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MRCH.SM.FN.ZS.json
+WB-TM.TAX.MRCH.WM.AR.ZS ｜ 貿易｜Tariff rate, applied, weighted mean, all products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MRCH.WM.AR.ZS.json
+WB-TM.TAX.MRCH.WM.FN.ZS ｜ 貿易｜Tariff rate, most favored nation, weighted mean, all products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.MRCH.WM.FN.ZS.json
+WB-TM.TAX.TCOM.BC.ZS ｜ 貿易｜Binding coverage, primary products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.TCOM.BC.ZS.json
+WB-TM.TAX.TCOM.BR.ZS ｜ 貿易｜Bound rate, simple mean, primary products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.TCOM.BR.ZS.json
+WB-TM.TAX.TCOM.SM.AR.ZS ｜ 貿易｜Tariff rate, applied, simple mean, primary products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.TCOM.SM.AR.ZS.json
+WB-TM.TAX.TCOM.SM.FN.ZS ｜ 貿易｜Tariff rate, most favored nation, simple mean, primary products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.TCOM.SM.FN.ZS.json
+WB-TM.TAX.TCOM.WM.AR.ZS ｜ 貿易｜Tariff rate, applied, weighted mean, primary products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.TCOM.WM.AR.ZS.json
+WB-TM.TAX.TCOM.WM.FN.ZS ｜ 貿易｜Tariff rate, most favored nation, weighted mean, primary products (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.TAX.TCOM.WM.FN.ZS.json
+WB-TM.UVI.MRCH.XD.WD ｜ 企業與貿易｜Import unit value index (2015 = 100) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TM.UVI.MRCH.XD.WD.json

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-CHM00059211 ｜ BAISE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059211.json
+TN-CHM00059254 ｜ GUIPING｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059254.json
+TN-CHM00059265 ｜ WUZHOU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059265.json
+TN-CHM00059293 ｜ HEYUAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059293.json
+TN-CHM00059316 ｜ SHANTOU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059316.json
+TN-CHM00059431 ｜ NANNING｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059431.json
+TN-CHM00059501 ｜ SHANWEI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059501.json
+TN-CHM00059632 ｜ QINZHOU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059632.json
+TN-CHM00059663 ｜ YANGJIANG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059663.json
+TN-CHM00059758 ｜ HAIKOU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059758.json
+TN-CHM00059981 ｜ XISHA DAO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00059981.json
+TN-CI000085469 ｜ ISLA DE PASCUA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CI000085469.json
+TN-CI000085585 ｜ JUAN FERNANDEZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CI000085585.json
+TN-CI000085799 ｜ PUERTO MONTT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CI000085799.json
+TN-CI000085874 ｜ BALMACEDA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CI000085874.json
+TN-CI000085934 ｜ PUNTA ARENAS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CI000085934.json
+TN-CIM00085574 ｜ ARTURO MERINO BENITEZ INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CIM00085574.json
+TN-CIM00085682 ｜ CARRIEL SUR INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CIM00085682.json
+TN-CK000096996 ｜ COCOS ISLAND AERO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CK000096996.json
+TN-CO000080259 ｜ CALI ALFONSO BONILL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CO000080259.json

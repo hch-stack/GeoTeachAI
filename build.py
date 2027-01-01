@@ -229,6 +229,7 @@ extra["comparisons"]=site+"comparedata/index.json"
 extra["reading"]=site+"read.html"
 extra["reading_index"]=site+"read/index.json"
 extra["outline_compose"]=site+"outlines/compose.txt"
+extra["shelf"]=site+"shelf/index.json"
 extra["outline_atlas"]=site+"outlines/index.json"
 extra["blank_maps"]=site+"studio/index.html"
 extra["studio"]=site+"studio.html"
@@ -533,3 +534,5 @@ rank_audit.main()
 
 import teaching_guide
 teaching_guide.publish()
+import shelf_catalog
+shelf_catalog.publish()

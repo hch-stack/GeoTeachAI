@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-CAN02300902 ｜ KUGLUKTUK A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02300902.json
+TN-CAN02301000 ｜ CORAL HARBOUR A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02301000.json
+TN-CAN02400600 ｜ CAMBRIDGE BAY A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02400600.json
+TN-CAN02400635 ｜ CAPE DORSET A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02400635.json
+TN-CAN02400804 ｜ CLYDE RIVER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02400804.json
+TN-CAN02401200 ｜ EUREKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02401200.json
+TN-CAN02402350 ｜ HALL BEACH A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02402350.json
+TN-CAN02402594 ｜ IQALUIT UA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02402594.json
+TN-CAN02403206 ｜ POND INLET｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02403206.json
+TN-CAN02403500 ｜ RESOLUTE CARS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN02403500.json
+TN-CAN03011240 ｜ CAMROSE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03011240.json
+TN-CAN03012209 ｜ EDMONTON MUNICIPAL CR10｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03012209.json
+TN-CAN0301222F ｜ EDMONTON STONY PLAIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN0301222F.json
+TN-CAN03012515 ｜ FABYAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03012515.json
+TN-CAN03013961 ｜ LLOYDMINSTER A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03013961.json
+TN-CAN03035340 ｜ QUEENSTOWN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03035340.json
+TN-CAN0303M9JM ｜ OKOTOKS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN0303M9JM.json
+TN-CAN03053600 ｜ KANANASKIS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03053600.json
+TN-CAN03062696 ｜ FORT MCMURRAY CS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03062696.json
+TN-CAN03073140 ｜ HIGH LEVEL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN03073140.json

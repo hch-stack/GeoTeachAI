@@ -1,0 +1,21 @@
+文化、歷史與社會 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+CU04 ｜ 南極條約與合作 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU04.json
+CU19 ｜ 歐洲藝術與跨文化交流 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU19.json
+D104 ｜ 東非與北歐｜國會單院或下議院女性議席 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D104.json
+D112 ｜ 中等教育規定修業年數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/D112.json
+EXT057 ｜ 全球｜歷史地圖典藏 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT057.json
+EXT059 ｜ 全球｜政治制度與民主指標 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT059.json
+EXT060 ｜ 全球｜武裝衝突事件與死亡估計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT060.json
+G-G5013 ｜ 女性國會議席占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5013.json
+G-G5015 ｜ 中等教育粗在學率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5015.json
+G-G5016 ｜ 初等教育粗在學率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5016.json
+G-HM5305 ｜ 歐洲語言在海外的分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5305.json
+G-HM5307 ｜ 非洲宗教分區與傳教站 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5307.json
+G-HM5318 ｜ 淺間山噴發的歷史圖像 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5318.json
+G-HM5323 ｜ 歐洲族群遷徙與征服 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5323.json
+G-HM5333 ｜ 宗教改革時期的歐洲 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5333.json
+G-HM5337 ｜ 歷史普查中的識字差距 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5337.json
+G-HM5340 ｜ 美國歷史財富分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5340.json
+G-TN53003 ｜ 私立學校在各學段占多少？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53003.json
+G-W1604 ｜ 高等教育粗在學率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1604.json
+G-WD5315 ｜ 義務教育年數（年） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5315.json

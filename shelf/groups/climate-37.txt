@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-GLW00017605 ｜ THULE OP SITE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GLW00017605.json
+TN-GM000001474 ｜ BREMEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000001474.json
+TN-GM000002716 ｜ STUTTGART｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000002716.json
+TN-GM000003038 ｜ SCHWERIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000003038.json
+TN-GM000003342 ｜ POTSDAM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000003342.json
+TN-GM000004063 ｜ BAMBERG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000004063.json
+TN-GM000004155 ｜ ZUGSPITZE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000004155.json
+TN-GM000004199 ｜ MUENCHEN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000004199.json
+TN-GM000004204 ｜ JENA STERNWARTE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000004204.json
+TN-GM000010147 ｜ HAMBURG FUHLSBUETTEL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000010147.json
+TN-GM000010393 ｜ LINDENBERG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000010393.json
+TN-GM000010962 ｜ HOHENPEISSENBERG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GM000010962.json
+TN-GME00102177 ｜ HELGOLAND｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102177.json
+TN-GME00102185 ｜ LIST SYLT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102185.json
+TN-GME00102193 ｜ SCHLESWIG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102193.json
+TN-GME00102212 ｜ ROSTOCK WARNEMUNDE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102212.json
+TN-GME00102220 ｜ GREIFSWALD｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102220.json
+TN-GME00102228 ｜ EMDEN FLUGPLATZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102228.json
+TN-GME00102244 ｜ HANNOVER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102244.json
+TN-GME00102252 ｜ MAGDEBURG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-GME00102252.json

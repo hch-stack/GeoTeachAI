@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-BL000085223 ｜ COCHABAMBA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BL000085223.json
+TN-BL000085365 ｜ YACUIBA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BL000085365.json
+TN-BLM00085123 ｜ SANTA ANA DEL YACUMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BLM00085123.json
+TN-BLM00085196 ｜ CONCEPCION｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BLM00085196.json
+TN-BLM00085201 ｜ EL ALTO INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BLM00085201.json
+TN-BN000005319 ｜ NATITINGOU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BN000005319.json
+TN-BN000005344 ｜ COTONOU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BN000005344.json
+TN-BN000065306 ｜ KANDI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BN000065306.json
+TN-BN000065335 ｜ SAVE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BN000065335.json
+TN-BOM00026554 ｜ VERHNEDVINSK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026554.json
+TN-BOM00026666 ｜ VITEBSK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026666.json
+TN-BOM00026706 ｜ ZHELEZNODOROZHNYJ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026706.json
+TN-BOM00026825 ｜ GRODNO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026825.json
+TN-BOM00026850 ｜ MINSK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026850.json
+TN-BOM00026863 ｜ MOGILEV｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026863.json
+TN-BOM00026941 ｜ BARANOVICHI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00026941.json
+TN-BOM00033008 ｜ BREST｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00033008.json
+TN-BOM00033036 ｜ MOZYR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00033036.json
+TN-BOM00033038 ｜ VASILEVICI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00033038.json
+TN-BOM00033041 ｜ GOMEL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-BOM00033041.json

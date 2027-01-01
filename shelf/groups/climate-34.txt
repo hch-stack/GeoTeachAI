@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-FIE00146698 ｜ UTSJOKI KEVO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146698.json
+TN-FIE00146703 ｜ UTSJOKI NUORGAM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00146703.json
+TN-FIM00002801 ｜ ENONTEKIO KILPISJARVI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIM00002801.json
+TN-FJ000091680 ｜ NADI AIRPORT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FJ000091680.json
+TN-FJM00091683 ｜ NAUSORI INTL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FJM00091683.json
+TN-FMW00040504 ｜ POHNPEI WSO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FMW00040504.json
+TN-FP000091925 ｜ HIVA OA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091925.json
+TN-FP000091929 ｜ BORA BORA MOTU MUTE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091929.json
+TN-FP000091938 ｜ TAHITI FAAA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091938.json
+TN-FP000091943 ｜ TAKAROA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091943.json
+TN-FP000091948 ｜ MANGAREVA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091948.json
+TN-FP000091954 ｜ TUBUAI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091954.json
+TN-FP000091958 ｜ RAPA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FP000091958.json
+TN-FR000007130 ｜ RENNES｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007130.json
+TN-FR000007190 ｜ STRASBOURG ENTZHEIM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007190.json
+TN-FR000007255 ｜ BOURGES AERODROME｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007255.json
+TN-FR000007510 ｜ MERIGNAC AEROPORT DE BORDEAUX｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007510.json
+TN-FR000007560 ｜ MONT AIGOUAL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007560.json
+TN-FR000007630 ｜ BLAGNAC AEROP TOULOUSE BLAGNA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007630.json
+TN-FR000007650 ｜ MARIGNANE AEROPORT MARSEILLE M｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FR000007650.json

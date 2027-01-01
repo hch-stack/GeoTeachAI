@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-EN000026045 ｜ KUNDA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EN000026045.json
+TN-EN000026115 ｜ RISTNA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EN000026115.json
+TN-EN000026242 ｜ TARTU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EN000026242.json
+TN-EN000026249 ｜ VORU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EN000026249.json
+TN-ENE00100914 ｜ VILSANDI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-ENE00100914.json
+TN-EZ000011464 ｜ MILESOVKA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EZ000011464.json
+TN-EZM00011406 ｜ CHEB｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EZM00011406.json
+TN-EZM00011520 ｜ PRAHA LIBUS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EZM00011520.json
+TN-EZM00011603 ｜ LIBEREC｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EZM00011603.json
+TN-EZM00011723 ｜ TURANY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EZM00011723.json
+TN-EZM00011787 ｜ LYSA HORA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-EZM00011787.json
+TN-FI000002401 ｜ JYVASKYLA LENTOASEMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FI000002401.json
+TN-FI000002963 ｜ JOKIOINEN JOKIOISTEN OBSERVATO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FI000002963.json
+TN-FI000007501 ｜ SODANKYLA AWS｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FI000007501.json
+TN-FIE00141810 ｜ PARAINEN UTO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00141810.json
+TN-FIE00141855 ｜ JOMALA JOMALABY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00141855.json
+TN-FIE00141925 ｜ HANKO RUSSARO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00141925.json
+TN-FIE00142025 ｜ HANKO TVARMINNE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00142025.json
+TN-FIE00142116 ｜ VIHTI MAASOJA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00142116.json
+TN-FIE00142305 ｜ PORVOO EMASALO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-FIE00142305.json

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-IN012201100 ｜ RATNAGIRI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN012201100.json
+TN-IN012230300 ｜ SHOLAPUR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN012230300.json
+TN-IN017010300 ｜ BALASORE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN017010300.json
+TN-IN017111200 ｜ BHUBANESWAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN017111200.json
+TN-IN019070100 ｜ BIKANER｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN019070100.json
+TN-IN019180500 ｜ JODHPUR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN019180500.json
+TN-IN019191200 ｜ KOTA AERODROME｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN019191200.json
+TN-IN020020300 ｜ CUDDALORE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN020020300.json
+TN-IN020031700 ｜ COIMBATORE PEELAMED｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN020031700.json
+TN-IN020040900 ｜ MADRAS MINAMBAKKAM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN020040900.json
+TN-IN020100400 ｜ PAMBAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN020100400.json
+TN-IN020130700 ｜ TIRUCHCHIRAPALLI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN020130700.json
+TN-IN021010100 ｜ AGARTALA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN021010100.json
+TN-IN022021900 ｜ NEW DELHI SAFDARJUN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN022021900.json
+TN-IN022030600 ｜ GOA PANJIM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN022030600.json
+TN-IN024141500 ｜ CALCUTTA DUM DUM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN024141500.json
+TN-IN025010100 ｜ MINICOYOBSY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN025010100.json
+TN-IN099999901 ｜ PORT BLAIR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IN099999901.json
+TN-IR000040706 ｜ TABRIZ｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IR000040706.json
+TN-IR000040841 ｜ KERMAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-IR000040841.json

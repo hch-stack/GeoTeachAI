@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-UPM00034300 ｜ KHARKIV｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UPM00034300.json
+TN-UPM00034415 ｜ IZIUM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UPM00034415.json
+TN-UPM00034504 ｜ DNIPROPETROVSK｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UPM00034504.json
+TN-UPM00034712 ｜ MARIUPOL｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-UPM00034712.json
+TN-USC00010160 ｜ ALEXANDER CITY｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00010160.json
+TN-USC00010402 ｜ ATMORE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00010402.json
+TN-USC00012813 ｜ FAIRHOPE 2 NE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00012813.json
+TN-USC00013251 ｜ GENEVA 2｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00013251.json
+TN-USC00013645 ｜ HAMILTON 3 S｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00013645.json
+TN-USC00015121 ｜ MARION JUNCTION 2 NE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00015121.json
+TN-USC00017207 ｜ SAND MT SUBSTN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00017207.json
+TN-USC00017304 ｜ SCOTTSBORO｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00017304.json
+TN-USC00018998 ｜ WINFIELD 2 SW｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00018998.json
+TN-USC00020288 ｜ APACHE JUNCTION 5 NE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00020288.json
+TN-USC00025412 ｜ MC NARY 2N｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00025412.json
+TN-USC00027716 ｜ SELIGMAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00027716.json
+TN-USC00027855 ｜ SHOW LOW AP｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00027855.json
+TN-USC00028396 ｜ TACNA 3 NE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00028396.json
+TN-USC00029542 ｜ WUPATKI NM｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00029542.json
+TN-USC00029634 ｜ YOUNGTOWN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00029634.json

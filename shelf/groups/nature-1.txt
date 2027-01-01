@@ -1,0 +1,21 @@
+自然地理剖面 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+NAT001 ｜ 印度河平原與喀喇崑崙山脈｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT001.json
+NAT002 ｜ 恆河平原與尼泊爾喜馬拉雅山｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT002.json
+NAT003 ｜ 布拉馬普特拉河谷與不丹山區｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT003.json
+NAT004 ｜ 青藏高原與柴達木盆地｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT004.json
+NAT005 ｜ 塔里木盆地與天山｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT005.json
+NAT006 ｜ 準噶爾盆地與阿爾泰山｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT006.json
+NAT007 ｜ 帕米爾高原與塔吉克盆地｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT007.json
+NAT008 ｜ 費爾干納盆地與天山西部｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT008.json
+NAT009 ｜ 哈薩克丘陵與巴爾喀什湖周邊｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT009.json
+NAT010 ｜ 裏海東岸與圖蘭低地｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT010.json
+NAT011 ｜ 蒙古高原與戈壁｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT011.json
+NAT012 ｜ 黃土高原與華北平原｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT012.json
+NAT013 ｜ 四川盆地與川西高原｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT013.json
+NAT014 ｜ 長江下游平原與東海陸棚｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT014.json
+NAT015 ｜ 珠江三角洲與南海陸坡｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT015.json
+NAT016 ｜ 臺灣中央山脈與東側海盆｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT016.json
+NAT017 ｜ 臺灣北部與沖繩海槽｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT017.json
+NAT018 ｜ 臺灣海峽與呂宋海峽西緣｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT018.json
+NAT019 ｜ 琉球島弧與琉球海溝｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT019.json
+NAT020 ｜ 日本東北地方與日本海溝｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT020.json

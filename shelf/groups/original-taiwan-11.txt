@@ -1,0 +1,21 @@
+臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+T36109 ｜ 臺灣368鄉鎮市區｜年末人口、面積及密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36109.json
+T36114 ｜ 臺灣368鄉鎮市區｜年末人口、面積及密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36114.json
+T36F ｜ 臺灣活動斷層分段資料 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36F.json
+T36S ｜ 臺灣溫泉露頭調查｜鄉鎮、泉質與坐標 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36S.json
+T3801 ｜ 臺灣368鄉鎮市區年底人口及面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3801.json
+T3802 ｜ 臺中市都市計畫土地使用分區 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3802.json
+T3803 ｜ 臺北市工廠登記數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3803.json
+T3806 ｜ 臺中市都市計畫範圍與人口 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3806.json
+T3807 ｜ 臺灣活動斷層線段 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3807.json
+T3901 ｜ 臺南舊地名與俗稱 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3901.json
+T3902 ｜ 臺南行政區沿革 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3902.json
+T3903 ｜ 臺鐵車站位置 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3903.json
+V3903 ｜ 臺灣縣市參考界線 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/V3903.json
+ZA01 ｜ 臺灣西部｜地表氣候、輻射與風 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZA01.json
+ZA02 ｜ 臺灣山區｜地表氣候、輻射與風 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZA02.json
+ZE01 ｜ 臺灣海峽至琉球海溝｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE01.json
+ZE26 ｜ 臺灣中部橫斷｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE26.json
+ZM01 ｜ 臺灣西部｜每日氣溫雙產品比對 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZM01.json
+ZO01 ｜ 臺灣東方｜浮標海流與海溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZO01.json
+ZQ01 ｜ 臺灣周邊｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ01.json

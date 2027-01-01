@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SI.DST.50MD ｜ 貧窮｜Proportion of people living below 50 percent of median income (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.50MD.json
+WB-SI.DST.FRST.10 ｜ 貧窮｜Income share held by lowest 10% ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.FRST.10.json
+WB-SI.DST.FRST.20 ｜ 貧窮｜Income share held by lowest 20% ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.DST.FRST.20.json
+WB-SI.POV.DDAY ｜ 貧窮｜Poverty headcount ratio at $3.00 a day (2021 PPP) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.DDAY.json
+WB-SI.POV.GAPS ｜ 貧窮｜Poverty gap at $3.00 a day (2021 PPP) (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.GAPS.json
+WB-SI.POV.GINI ｜ 貧窮｜Gini index ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.GINI.json
+WB-SI.POV.LMIC ｜ 貧窮｜Poverty headcount ratio at $4.20 a day (2021 PPP) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.LMIC.json
+WB-SI.POV.LMIC.GP ｜ 貧窮｜Poverty gap at $4.20 a day (2021 PPP) (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.LMIC.GP.json
+WB-SI.POV.MPWB ｜ 貧窮｜Multidimensional poverty headcount ratio (World Bank) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.MPWB.json
+WB-SI.POV.NAHC ｜ 貧窮｜Poverty headcount ratio at national poverty lines (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.NAHC.json
+WB-SI.POV.SOPO ｜ 貧窮｜Poverty headcount ratio at societal poverty line (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.SOPO.json
+WB-SI.POV.UMIC ｜ 貧窮｜Poverty headcount ratio at $8.30 a day (2021 PPP) (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.UMIC.json
+WB-SI.POV.UMIC.GP ｜ 貧窮｜Poverty gap at $8.30 a day (2021 PPP) (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.POV.UMIC.GP.json
+WB-SI.SPR.PGAP ｜ 貧窮｜Prosperity gap (average shortfall from a prosperity standard of $28/day) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SI.SPR.PGAP.json
+WB-SL.AGR.EMPL.FE.ZS ｜ 勞動與社會保障｜Employment in agriculture, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.AGR.EMPL.FE.ZS.json
+WB-SL.AGR.EMPL.MA.ZS ｜ 勞動與社會保障｜Employment in agriculture, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.AGR.EMPL.MA.ZS.json
+WB-SL.AGR.EMPL.ZS ｜ 勞動與社會保障｜Employment in agriculture (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.AGR.EMPL.ZS.json
+WB-SL.EMP.1524.SP.FE.NE.ZS ｜ 勞動與社會保障｜Employment to population ratio, ages 15-24, female (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.1524.SP.FE.NE.ZS.json
+WB-SL.EMP.1524.SP.FE.ZS ｜ 勞動與社會保障｜Employment to population ratio, ages 15-24, female (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.1524.SP.FE.ZS.json
+WB-SL.EMP.1524.SP.MA.NE.ZS ｜ 勞動與社會保障｜Employment to population ratio, ages 15-24, male (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.1524.SP.MA.NE.ZS.json

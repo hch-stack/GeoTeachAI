@@ -1,0 +1,21 @@
+產業與經貿 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-WD5336 ｜ 運輸服務占商業服務進口比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5336.json
+G-WD5337 ｜ 旅行服務占商業服務進口比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5337.json
+G-WD5339 ｜ 銷往高所得經濟體的商品出口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5339.json
+G-WD5341 ｜ 商品出口額（當年美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5341.json
+G-WD5342 ｜ 商品進口額（當年美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5342.json
+G-Y009 ｜ 食物生產指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y009.json
+G-Y086 ｜ 旅遊收入占出口比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y086.json
+G-Y087 ｜ 旅遊支出占進口比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y087.json
+G-Y088 ｜ 進口單價指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y088.json
+G-Y091 ｜ 資通訊產品進口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y091.json
+G-Y092 ｜ 製成品進口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y092.json
+G-Y093 ｜ 礦石金屬進口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y093.json
+G-Y094 ｜ 進口價值指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y094.json
+G-Y095 ｜ 商業服務進口額 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y095.json
+G-Y096 ｜ 出口數量指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y096.json
+G-Y097 ｜ 出口單價指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y097.json
+G-Y099 ｜ 食品出口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y099.json
+G-Y100 ｜ 資通訊產品出口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y100.json
+G-Y101 ｜ 製成品出口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y101.json
+G-Y102 ｜ 出口價值指數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y102.json

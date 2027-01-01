@@ -1,0 +1,15 @@
+人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+RG82 ｜ 拉丁美洲｜幼年與高齡 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG82.json
+RG83 ｜ 南美南部｜經濟與人口年增率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG83.json
+RG84 ｜ 中亞五國｜人口轉型 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG84.json
+RG90 ｜ 中亞｜城鎮人口結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG90.json
+RG98 ｜ 密克羅尼西亞地區｜人口密度與都市 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG98.json
+RG99 ｜ 澳洲與紐西蘭｜壽命與高齡 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG99.json
+T3905 ｜ 縣市出生與死亡登記 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3905.json
+W3701 ｜ 國際移民存量占人口% ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/W3701.json
+W3702 ｜ 淨遷移人數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/W3702.json
+ZW02 ｜ 全球經濟體｜可使用電力人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW02.json
+ZW03 ｜ 全球經濟體｜都市人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW03.json
+ZW05 ｜ 全球經濟體｜65歲以上人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW05.json
+ZW07 ｜ 全球經濟體｜至少有基本飲水服務的人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW07.json
+ZW08 ｜ 全球經濟體｜使用網際網路人口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW08.json

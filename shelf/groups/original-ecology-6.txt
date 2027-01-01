@@ -1,0 +1,21 @@
+生物與環境 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-FA51GPP ｜ 農業生產前後環節排放｜肥料製造二氧化碳排放（千公噸） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-FA51GPP.json
+G-WB5103 ｜ 森林面積（平方公里） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5103.json
+G-WB5130 ｜ 溫室氣體排放含土地利用變化與林業（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5130.json
+G-WB5131 ｜ 溫室氣體排放不含土地利用變化與林業（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5131.json
+G-WB5133 ｜ 二氧化碳排放不含土地利用變化與林業（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5133.json
+G-WB5135 ｜ 農業二氧化碳排放（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5135.json
+G-WB5136 ｜ 工業燃燒二氧化碳排放（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5136.json
+G-WB5137 ｜ 工業製程二氧化碳排放（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5137.json
+G-WB5138 ｜ 發電及供熱二氧化碳排放（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5138.json
+G-WB5139 ｜ 廢棄物部門二氧化碳排放（百萬公噸CO₂當量） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5139.json
+G-Y019 ｜ 森林覆蓋率 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y019.json
+G-Y022 ｜ 受威脅高等植物種數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y022.json
+M-26 ｜ 森林、草原與荒漠的過渡帶 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-26.json
+R3908 ｜ 美國基改作物種植占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R3908.json
+RG15 ｜ 大洋洲｜森林及保護區分母 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG15.json
+RG21 ｜ 薩赫爾｜農業用地與森林 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG21.json
+RG25 ｜ 剛果盆地｜森林覆蓋及人口密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG25.json
+RG37 ｜ 亞馬遜流域國家｜森林與農地 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG37.json
+RG48 ｜ 西非沿岸｜農業與森林 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG48.json
+RG71 ｜ 亞馬遜周邊｜森林與農業比重 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG71.json

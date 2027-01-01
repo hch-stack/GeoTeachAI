@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SL.EMP.1524.SP.MA.ZS ｜ 勞動與社會保障｜Employment to population ratio, ages 15-24, male (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.1524.SP.MA.ZS.json
+WB-SL.EMP.1524.SP.NE.ZS ｜ 勞動與社會保障｜Employment to population ratio, ages 15-24, total (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.1524.SP.NE.ZS.json
+WB-SL.EMP.1524.SP.ZS ｜ 勞動與社會保障｜Employment to population ratio, ages 15-24, total (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.1524.SP.ZS.json
+WB-SL.EMP.MPYR.FE.ZS ｜ 勞動與社會保障｜Employers, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.MPYR.FE.ZS.json
+WB-SL.EMP.MPYR.MA.ZS ｜ 勞動與社會保障｜Employers, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.MPYR.MA.ZS.json
+WB-SL.EMP.MPYR.ZS ｜ 勞動與社會保障｜Employers, total (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.MPYR.ZS.json
+WB-SL.EMP.SELF.FE.ZS ｜ 勞動與社會保障｜Self-employed, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.SELF.FE.ZS.json
+WB-SL.EMP.SELF.MA.ZS ｜ 勞動與社會保障｜Self-employed, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.SELF.MA.ZS.json
+WB-SL.EMP.SELF.ZS ｜ 勞動與社會保障｜Self-employed, total (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.SELF.ZS.json
+WB-SL.EMP.SMGT.FE.ZS ｜ 勞動與社會保障｜Female share of employment in senior and middle management (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.SMGT.FE.ZS.json
+WB-SL.EMP.TOTL.SP.FE.NE.ZS ｜ 勞動與社會保障｜Employment to population ratio, 15+, female (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.TOTL.SP.FE.NE.ZS.json
+WB-SL.EMP.TOTL.SP.FE.ZS ｜ 勞動與社會保障｜Employment to population ratio, 15+, female (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.TOTL.SP.FE.ZS.json
+WB-SL.EMP.TOTL.SP.MA.NE.ZS ｜ 勞動與社會保障｜Employment to population ratio, 15+, male (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.TOTL.SP.MA.NE.ZS.json
+WB-SL.EMP.TOTL.SP.MA.ZS ｜ 勞動與社會保障｜Employment to population ratio, 15+, male (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.TOTL.SP.MA.ZS.json
+WB-SL.EMP.TOTL.SP.NE.ZS ｜ 勞動與社會保障｜Employment to population ratio, 15+, total (%) (national estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.TOTL.SP.NE.ZS.json
+WB-SL.EMP.TOTL.SP.ZS ｜ 勞動與社會保障｜Employment to population ratio, 15+, total (%) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.TOTL.SP.ZS.json
+WB-SL.EMP.VULN.FE.ZS ｜ 勞動與社會保障｜Vulnerable employment, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.VULN.FE.ZS.json
+WB-SL.EMP.VULN.MA.ZS ｜ 勞動與社會保障｜Vulnerable employment, male (% of male employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.VULN.MA.ZS.json
+WB-SL.EMP.VULN.ZS ｜ 勞動與社會保障｜Vulnerable employment, total (% of total employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.VULN.ZS.json
+WB-SL.EMP.WORK.FE.ZS ｜ 勞動與社會保障｜Wage and salaried workers, female (% of female employment) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.EMP.WORK.FE.ZS.json

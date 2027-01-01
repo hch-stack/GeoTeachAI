@@ -1,0 +1,21 @@
+農業與能源 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-WB5124 ｜ 中度或重度糧食不安全盛行率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5124.json
+G-WD5308 ｜ 農林漁業每位就業者附加價值（2015年不變美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5308.json
+G-Y001 ｜ 農地占陸地面積比例 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y001.json
+G-Y002 ｜ 人均可耕地 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y002.json
+G-Y003 ｜ 可耕地占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y003.json
+G-Y006 ｜ 灌溉農地占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y006.json
+G-Y012 ｜ 漁業捕撈產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y012.json
+G-Y089 ｜ 農業原料進口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y089.json
+G-Y098 ｜ 農業原料出口占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y098.json
+M-33 ｜ 農業區位與市場距離 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/M-33.json
+RG101 ｜ 澳洲與紐西蘭｜穀物與耕地 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG101.json
+RG104 ｜ 澳洲與紐西蘭｜發電與能源消費 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG104.json
+RG14 ｜ 澳紐｜農業面積與產值結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG14.json
+RG17 ｜ 西亞｜石油租與產業占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG17.json
+RG20 ｜ 北非｜可耕地與穀物產量效率 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG20.json
+RG23 ｜ 非洲之角｜電力近用與發電結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG23.json
+RG27 ｜ 北歐｜再生能源的兩種比例 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG27.json
+RG28 ｜ 西歐｜能源消耗與電力 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG28.json
+RG31 ｜ 東歐｜糧食生產指數與單產 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG31.json
+RG32 ｜ 俄羅斯｜礦產與石油租 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG32.json

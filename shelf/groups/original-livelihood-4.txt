@@ -1,0 +1,20 @@
+農業與能源 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+RG40 ｜ 南美草原地帶｜農牧土地和耕地 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG40.json
+RG43 ｜ 跨洲比較｜不同地區的能源結構 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG43.json
+RG50 ｜ 薩赫爾｜電力與數位落差 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG50.json
+RG54 ｜ 東非｜耕地與穀物 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG54.json
+RG57 ｜ 東非沿岸｜能源可近性 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG57.json
+RG58 ｜ 西非沿岸｜農業與製造 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG58.json
+RG59 ｜ 中非石油生產國｜石油租與服務 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG59.json
+RG69 ｜ 中美洲｜穀物產出與耕地 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG69.json
+RG75 ｜ 南美東部｜再生能源的兩種分母 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG75.json
+RG76 ｜ 巴拉圭河周邊｜農業與服務 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG76.json
+RG81 ｜ 加勒比海｜農地與農業產值 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG81.json
+RG86 ｜ 中亞｜農地與可耕地 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG86.json
+RG87 ｜ 中亞｜製造與農業 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG87.json
+RG88 ｜ 中亞｜再生能源與電力 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG88.json
+RG89 ｜ 裏海東側｜石油租與產業 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG89.json
+RG97 ｜ 大洋洲｜農業與服務 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/RG97.json
+W3705 ｜ 核能發電占比% ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/W3705.json
+ZW04 ｜ 全球經濟體｜可耕地占陸地面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW04.json
+ZW06 ｜ 全球經濟體｜農林漁業附加價值占GDP ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZW06.json

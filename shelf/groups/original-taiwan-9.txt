@@ -1,0 +1,21 @@
+臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-SAT52003 ｜ 臺北市區植生是否集中成片 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52003.json
+G-SAT52004 ｜ 澎湖水域在對角線上相通嗎 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52004.json
+G-SAT52005 ｜ 雲林田區改用百公尺網格的影響 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52005.json
+G-SAT52008 ｜ 嘉義沿海封閉水面篩選 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52008.json
+G-SAT52009 ｜ 桃園機場周邊連續非植生帶 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52009.json
+G-SAT52010 ｜ 花蓮雲影周邊需要留多少緩衝 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52010.json
+G-TH5302 ｜ 大安森林公園與臺北車站樣區的地表溫差 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5302.json
+G-TN53004 ｜ 桃園國小名錄的中間值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53004.json
+G-TN53005 ｜ 臺北一般高中集中在哪些區？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53005.json
+G-TN53007 ｜ 澎湖各鄉市的兩份名錄比例 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53007.json
+G-TN53009 ｜ 新竹縣國中名錄按鄉鎮市分類 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53009.json
+G-TN53010 ｜ 臺東市占全縣名錄的比例 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53010.json
+G-TN53011 ｜ 新竹市私立一般高中占比怎麼算？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53011.json
+G-TN53012 ｜ 連江四鄉各見於幾份名錄？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53012.json
+G-TN54004 ｜ 臺鐵車站的單車註記 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN54004.json
+G-TW5109 ｜ 村里的平均人口規模 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5109.json
+G-TW5111 ｜ 村里平均行政面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW5111.json
+H36K ｜ 臺灣原住民族文化與南島語族 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/H36K.json
+H36L ｜ 臺灣歷史地圖與地名變遷 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/H36L.json
+H3805 ｜ 臺灣歷史地圖與地方史料 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/H3805.json

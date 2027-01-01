@@ -1,0 +1,21 @@
+氣候與大氣 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C60 ｜ 氣象站月相對溼度與風速常年值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C60.json
+CL13 ｜ 東非高原｜赤道附近的溫度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL13.json
+CL33 ｜ 跨半球｜地中海型氣候 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL33.json
+CL35 ｜ 東亞沿岸｜颱風季降水判讀 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL35.json
+EXT022 ｜ 大西洋與太平洋｜熱帶氣旋活動 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT022.json
+EXT024 ｜ 全球｜IBTrACS熱帶氣旋歷史路徑 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT024.json
+EXT025 ｜ 赤道太平洋｜聖嬰海洋指數ONI ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT025.json
+EXT029 ｜ 全球｜地磁活動與極光帶 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT029.json
+EXT030 ｜ 美國堪薩斯州｜格點天氣預報 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT030.json
+EXT036 ｜ 日本東京｜分區天氣預報 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT036.json
+EXT038 ｜ 西北太平洋｜颱風生成數統計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT038.json
+EXT132 ｜ 新加坡｜雨量站與時段降雨 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT132.json
+EXT134 ｜ 香港｜分區降雨與氣溫 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT134.json
+EXT174 ｜ 全球低中緯度｜CHIRPS降水估計 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT174.json
+EXT175 ｜ 美國｜乾旱監測指標與地圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT175.json
+G-C02 ｜ 紐約各月氣溫與降水常年值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-C02.json
+G-C03 ｜ 日高低溫與降水量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-C03.json
+G-C07 ｜ 日照時數與相對濕度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-C07.json
+G-GE5101 ｜ 南北半球的年溫度距平 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5101.json
+G-GE5102 ｜ 高緯與低緯的年溫度距平 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-GE5102.json

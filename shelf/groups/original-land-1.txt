@@ -1,0 +1,21 @@
+地形、地質與災害 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C109 ｜ 加勒比海｜海拔低於五公尺地區人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C109.json
+CU24 ｜ 海地地震後協作製圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU24.json
+EQ01 ｜ 全球顯著地震｜震源深度與規模 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EQ01.json
+EXT019 ｜ 全球｜自然事件位置與時間 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT019.json
+EXT020 ｜ 全球｜地震警報與災害風險 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT020.json
+EXT035 ｜ 全球｜地震震央深度與規模 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT035.json
+EXT049 ｜ 全球｜Randolph冰川邊界清冊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT049.json
+EXT149 ｜ 全球｜IU地震測站網 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT149.json
+EXT152 ｜ 全球｜地震公報與震源目錄 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT152.json
+EXT155 ｜ 全球｜板塊運動與古地理重建 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT155.json
+EXT156 ｜ 全球｜地形高程與光達資料 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT156.json
+G-B01 ｜ 20 公尺高程格網 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-B01.json
+G-B04 ｜ 地質圖上的沉積岩 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-B04.json
+G-C01 ｜ 同站號的海拔記錄相同嗎？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-C01.json
+G-FA51GV ｜ 排水有機土壤排放｜耕作有機土面積（公頃） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-FA51GV.json
+G-HM5313 ｜ 巴拿馬運河的船閘與高程 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5313.json
+G-NG09 ｜ 土壤含水率的月際變動 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG09.json
+G-NG14 ｜ 吉力馬札羅山的緯度與高程 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG14.json
+G-NG15 ｜ 丹奈利峰的緯度與高程 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NG15.json
+G-PL48 ｜ 全球地震、火山與板塊邊界 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-PL48.json

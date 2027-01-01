@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+C94 ｜ 貨櫃港口運量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C94.json
+C95 ｜ 北美與歐洲｜航空客運量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C95.json
+C96 ｜ 鐵路路線長度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C96.json
+C97 ｜ 鐵路貨運周轉量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C97.json
+CL01 ｜ 東亞季風｜日本海側與太平洋側 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL01.json
+CL02 ｜ 中國沿海與內陸｜冬夏溫差 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL02.json
+CL03 ｜ 中國西南｜高原與盆地 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL03.json
+CL04 ｜ 日本與韓國｜緯度相近的冬季 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL04.json
+CL05 ｜ 東南亞｜赤道與熱帶季風 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL05.json
+CL06 ｜ 中南半島｜雨季高峰 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL06.json
+CL07 ｜ 南亞｜西南季風與印度半島 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL07.json
+CL08 ｜ 南亞｜恆河平原的東西差異 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL08.json
+CL09 ｜ 中亞｜乾燥與寒冷 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL09.json
+CL10 ｜ 西亞｜地中海岸與沙漠內陸 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL10.json
+CL11 ｜ 北非｜海岸與撒哈拉 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL11.json
+CL12 ｜ 非洲｜薩赫爾至幾內亞灣 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL12.json
+CL14 ｜ 剛果盆地｜赤道兩側雨季 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL14.json
+CL15 ｜ 南部非洲｜東西岸雨季 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL15.json
+CL17 ｜ 歐洲南北｜地中海夏乾 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL17.json
+CL18 ｜ 俄羅斯｜西伯利亞冬寒 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL18.json

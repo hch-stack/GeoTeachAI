@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-VC.IHR.PSRC.MA.P5 ｜ 公共部門｜Intentional homicides, male (per 100,000 male) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-VC.IHR.PSRC.MA.P5.json
+WB-VC.IHR.PSRC.P5 ｜ 公共部門｜Intentional homicides (per 100,000 people) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-VC.IHR.PSRC.P5.json
+WB-per_allsp.adq_pop_tot ｜ 勞動與社會保障｜Adequacy of social protection and labor programs (% of total welfare of beneficiary households) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_allsp.adq_pop_tot.json
+WB-per_allsp.ben_q1_tot ｜ 勞動與社會保障｜Benefit incidence of social protection and labor programs to poorest quintile (% of total SPL benefits) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_allsp.ben_q1_tot.json
+WB-per_allsp.cov_pop_tot ｜ 勞動與社會保障｜Coverage of social protection and labor programs (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_allsp.cov_pop_tot.json
+WB-per_sa_allsa.adq_pop_tot ｜ 勞動與社會保障｜Adequacy of social safety net programs (% of total welfare of beneficiary households) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.adq_pop_tot.json
+WB-per_sa_allsa.ben_q1_tot ｜ 勞動與社會保障｜Benefit incidence of social safety net programs to poorest quintile (% of total safety net benefits) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.ben_q1_tot.json
+WB-per_sa_allsa.cov_pop_tot ｜ 勞動與社會保障｜Coverage of social safety net programs (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.cov_pop_tot.json
+WB-per_sa_allsa.cov_q1_tot ｜ 勞動與社會保障｜Coverage of social safety net programs in poorest quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.cov_q1_tot.json
+WB-per_sa_allsa.cov_q2_tot ｜ 勞動與社會保障｜Coverage of social safety net programs in 2nd quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.cov_q2_tot.json
+WB-per_sa_allsa.cov_q3_tot ｜ 勞動與社會保障｜Coverage of social safety net programs in 3rd quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.cov_q3_tot.json
+WB-per_sa_allsa.cov_q4_tot ｜ 勞動與社會保障｜Coverage of social safety net programs in 4th quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.cov_q4_tot.json
+WB-per_sa_allsa.cov_q5_tot ｜ 勞動與社會保障｜Coverage of social safety net programs in richest quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_sa_allsa.cov_q5_tot.json
+WB-per_si_allsi.adq_pop_tot ｜ 勞動與社會保障｜Adequacy of social insurance programs (% of total welfare of beneficiary households) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.adq_pop_tot.json
+WB-per_si_allsi.ben_q1_tot ｜ 勞動與社會保障｜Benefit incidence of social insurance programs to poorest quintile (% of total social insurance benefits) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.ben_q1_tot.json
+WB-per_si_allsi.cov_pop_tot ｜ 勞動與社會保障｜Coverage of social insurance programs (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.cov_pop_tot.json
+WB-per_si_allsi.cov_q1_tot ｜ 勞動與社會保障｜Coverage of social insurance programs in poorest quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.cov_q1_tot.json
+WB-per_si_allsi.cov_q2_tot ｜ 勞動與社會保障｜Coverage of social insurance programs in 2nd quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.cov_q2_tot.json
+WB-per_si_allsi.cov_q3_tot ｜ 勞動與社會保障｜Coverage of social insurance programs in 3rd quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.cov_q3_tot.json
+WB-per_si_allsi.cov_q4_tot ｜ 勞動與社會保障｜Coverage of social insurance programs in 4th quintile (% of population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-per_si_allsi.cov_q4_tot.json

@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-NE.GDI.FTOT.KD ｜ 經濟與債務｜Gross fixed capital formation (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.FTOT.KD.json
+WB-NE.GDI.FTOT.KD.ZG ｜ 經濟與債務｜Gross fixed capital formation (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.FTOT.KD.ZG.json
+WB-NE.GDI.FTOT.KN ｜ 經濟與債務｜Gross fixed capital formation (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.FTOT.KN.json
+WB-NE.GDI.FTOT.ZS ｜ 經濟與債務｜Gross fixed capital formation (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.FTOT.ZS.json
+WB-NE.GDI.STKB.CD ｜ 經濟與債務｜Changes in inventories (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.STKB.CD.json
+WB-NE.GDI.STKB.CN ｜ 經濟與債務｜Changes in inventories (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.STKB.CN.json
+WB-NE.GDI.STKB.KN ｜ 經濟與債務｜Changes in inventories (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.STKB.KN.json
+WB-NE.GDI.TOTL.CD ｜ 經濟與債務｜Gross capital formation (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.TOTL.CD.json
+WB-NE.GDI.TOTL.CN ｜ 經濟與債務｜Gross capital formation (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.TOTL.CN.json
+WB-NE.GDI.TOTL.KD ｜ 經濟與債務｜Gross capital formation (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.TOTL.KD.json
+WB-NE.GDI.TOTL.KD.ZG ｜ 經濟與債務｜Gross capital formation (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.TOTL.KD.ZG.json
+WB-NE.GDI.TOTL.KN ｜ 經濟與債務｜Gross capital formation (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.TOTL.KN.json
+WB-NE.GDI.TOTL.ZS ｜ 經濟與債務｜Gross capital formation (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.GDI.TOTL.ZS.json
+WB-NE.IMP.GNFS.CD ｜ 經濟與債務｜Imports of goods and services (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.IMP.GNFS.CD.json
+WB-NE.IMP.GNFS.CN ｜ 經濟與債務｜Imports of goods and services (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.IMP.GNFS.CN.json
+WB-NE.IMP.GNFS.KD ｜ 經濟與債務｜Imports of goods and services (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.IMP.GNFS.KD.json
+WB-NE.IMP.GNFS.KD.ZG ｜ 經濟與債務｜Imports of goods and services (annual % growth) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.IMP.GNFS.KD.ZG.json
+WB-NE.IMP.GNFS.KN ｜ 經濟與債務｜Imports of goods and services (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.IMP.GNFS.KN.json
+WB-NE.IMP.GNFS.ZS ｜ 經濟與債務｜Imports of goods and services (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.IMP.GNFS.ZS.json
+WB-NE.RSB.GNFS.CD ｜ 經濟與債務｜External balance on goods and services (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.CD.json

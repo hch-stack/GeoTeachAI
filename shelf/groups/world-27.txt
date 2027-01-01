@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-NY.EXP.CAPM.KN ｜ 經濟與債務｜Exports as a capacity to import (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.EXP.CAPM.KN.json
+WB-NY.GDP.COAL.RT.ZS ｜ 環境與資源｜Coal rents (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.COAL.RT.ZS.json
+WB-NY.GDP.DEFL.ZS ｜ 金融｜GDP deflator (base year varies by country) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.DEFL.ZS.json
+WB-NY.GDP.DISC.CN ｜ 經濟與債務｜Discrepancy in expenditure estimate of GDP (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.DISC.CN.json
+WB-NY.GDP.DISC.KN ｜ 經濟與債務｜Discrepancy in expenditure estimate of GDP (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.DISC.KN.json
+WB-NY.GDP.FRST.RT.ZS ｜ 環境與資源｜Forest rents (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.FRST.RT.ZS.json
+WB-NY.GDP.MINR.RT.ZS ｜ 環境與資源｜Mineral rents (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MINR.RT.ZS.json
+WB-NY.GDP.MKTP.CD ｜ 經濟與債務｜GDP (current US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MKTP.CD.json
+WB-NY.GDP.MKTP.CN ｜ 經濟與債務｜GDP (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MKTP.CN.json
+WB-NY.GDP.MKTP.KD ｜ 經濟與債務｜GDP (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MKTP.KD.json
+WB-NY.GDP.MKTP.KN ｜ 經濟與債務｜GDP (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MKTP.KN.json
+WB-NY.GDP.MKTP.PP.CD ｜ 經濟與債務｜GDP, PPP (current international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MKTP.PP.CD.json
+WB-NY.GDP.MKTP.PP.KD ｜ 經濟與債務｜GDP, PPP (constant 2021 international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.MKTP.PP.KD.json
+WB-NY.GDP.NGAS.RT.ZS ｜ 環境與資源｜Natural gas rents (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.NGAS.RT.ZS.json
+WB-NY.GDP.PCAP.CD ｜ 經濟與債務｜GDP per capita (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.CD.json
+WB-NY.GDP.PCAP.CN ｜ 經濟與債務｜GDP per capita (current LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.CN.json
+WB-NY.GDP.PCAP.KD ｜ 經濟與債務｜GDP per capita (constant 2015 US$) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.KD.json
+WB-NY.GDP.PCAP.KN ｜ 經濟與債務｜GDP per capita (constant LCU) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.KN.json
+WB-NY.GDP.PCAP.PP.CD ｜ 經濟與債務｜GDP per capita, PPP (current international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.PP.CD.json
+WB-NY.GDP.PCAP.PP.KD ｜ 經濟與債務｜GDP per capita, PPP (constant 2021 international $) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NY.GDP.PCAP.PP.KD.json

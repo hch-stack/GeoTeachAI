@@ -1,0 +1,21 @@
+產業與經貿 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-W1503 ｜ 燃料占商品出口（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1503.json
+G-W1504 ｜ 食品占商品進口（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1504.json
+G-W1505 ｜ 礦石與金屬占商品出口（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1505.json
+G-WB5100 ｜ 肥料消耗量相對生產量（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5100.json
+G-WD5300 ｜ 政府最終消費占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5300.json
+G-WD5301 ｜ 家戶及服務家戶的非營利機構最終消費占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5301.json
+G-WD5302 ｜ 最終消費合計占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5302.json
+G-WD5303 ｜ 商品及服務出口占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5303.json
+G-WD5304 ｜ 商品及服務進口占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5304.json
+G-WD5305 ｜ 商品及服務淨出口占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5305.json
+G-WD5306 ｜ 固定資本形成毛額占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5306.json
+G-WD5307 ｜ 資本形成毛額占GDP比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5307.json
+G-WD5309 ｜ 工業每位就業者附加價值（2015年不變美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5309.json
+G-WD5310 ｜ 服務業每位就業者附加價值（2015年不變美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5310.json
+G-WD5311 ｜ 製造業附加價值年增率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5311.json
+G-WD5312 ｜ 化學工業占製造業附加價值比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5312.json
+G-WD5313 ｜ 食品飲料及菸草業占製造業附加價值比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5313.json
+G-WD5314 ｜ 紡織成衣業占製造業附加價值比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5314.json
+G-WD5327 ｜ 無酬家屬工作者占就業者比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5327.json
+G-WD5328 ｜ 每位就業者的GDP（2021年不變購買力平價國際元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5328.json

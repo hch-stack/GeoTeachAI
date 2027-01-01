@@ -1,0 +1,21 @@
+臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+AG319 ｜ 臺灣農業天然災害救助專區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG319.json
+AG320 ｜ 臺灣農產品批發市場交易行情 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG320.json
+AG403 ｜ 臺北市農情調查｜分區果品面積與產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG403.json
+AG409 ｜ 臺南市農產面積及產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG409.json
+AG410 ｜ 全臺縣市農產作物產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG410.json
+AG411 ｜ 全臺縣市作物結構及收穫面積 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG411.json
+AG412 ｜ 臺中市各區雜糧生產 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG412.json
+AG416 ｜ 臺中市各區花卉生產 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG416.json
+AG417 ｜ 桃園市107年農產面積及產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG417.json
+AG419 ｜ 臺灣104年農牧戶稻作規模 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG419.json
+AG420 ｜ 臺灣104年農牧場作物種植情形 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG420.json
+AG421 ｜ 臺灣104年農牧戶作物種植情形 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG421.json
+AG423 ｜ 臺南白河區蓮子作物分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG423.json
+AG424 ｜ 臺南白河區香蕉作物分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG424.json
+AG425 ｜ 臺南白河區二期稻米分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG425.json
+AG426 ｜ 臺北市各區主要果實種植面積及產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG426.json
+AG427 ｜ 臺北市各區特用作物種植面積及產量 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG427.json
+AG428 ｜ 高雄市鳥松區農作物生產報告 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG428.json
+C11 ｜ 臺北與高雄的降雨 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C11.json
+C111 ｜ 臺中市各區水稻面積與糙米產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C111.json

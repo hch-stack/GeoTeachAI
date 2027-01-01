@@ -1,0 +1,21 @@
+世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WB-SE.PRM.CUAT.ZS ｜ 教育｜Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CUAT.ZS.json
+WB-SE.PRM.DURS ｜ 教育｜Primary education, duration (years) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.DURS.json
+WB-SE.PRM.ENRL ｜ 教育｜Primary education, pupils ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRL.json
+WB-SE.PRM.ENRL.FE.ZS ｜ 教育｜Primary education, pupils (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRL.FE.ZS.json
+WB-SE.PRM.ENRL.TC.ZS ｜ 教育｜Pupil-teacher ratio, primary ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRL.TC.ZS.json
+WB-SE.PRM.ENRR ｜ 教育｜School enrollment, primary (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRR.json
+WB-SE.PRM.ENRR.FE ｜ 教育｜School enrollment, primary, female (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRR.FE.json
+WB-SE.PRM.ENRR.MA ｜ 教育｜School enrollment, primary, male (% gross) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRR.MA.json
+WB-SE.PRM.GINT.FE.ZS ｜ 教育｜Gross intake ratio in first grade of primary education, female (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.GINT.FE.ZS.json
+WB-SE.PRM.GINT.MA.ZS ｜ 教育｜Gross intake ratio in first grade of primary education, male (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.GINT.MA.ZS.json
+WB-SE.PRM.GINT.ZS ｜ 教育｜Gross intake ratio in first grade of primary education, total (% of relevant age group) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.GINT.ZS.json
+WB-SE.PRM.NENR ｜ 教育｜School enrollment, primary (% net) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.NENR.json
+WB-SE.PRM.NENR.FE ｜ 教育｜School enrollment, primary, female (% net) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.NENR.FE.json
+WB-SE.PRM.NENR.MA ｜ 教育｜School enrollment, primary, male (% net) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.NENR.MA.json
+WB-SE.PRM.NINT.FE.ZS ｜ 教育｜Net intake rate in grade 1, female (% of official school-age population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.NINT.FE.ZS.json
+WB-SE.PRM.NINT.MA.ZS ｜ 教育｜Net intake rate in grade 1, male (% of official school-age population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.NINT.MA.ZS.json
+WB-SE.PRM.NINT.ZS ｜ 教育｜Net intake rate in grade 1 (% of official school-age population) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.NINT.ZS.json
+WB-SE.PRM.OENR.FE.ZS ｜ 教育｜Over-age students, primary, female (% of female enrollment) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.OENR.FE.ZS.json
+WB-SE.PRM.OENR.MA.ZS ｜ 教育｜Over-age students, primary, male (% of male enrollment) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.OENR.MA.ZS.json
+WB-SE.PRM.OENR.ZS ｜ 教育｜Over-age students, primary (% of enrollment) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.OENR.ZS.json

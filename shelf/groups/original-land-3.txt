@@ -1,0 +1,21 @@
+地形、地質與災害 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+N36D ｜ 全球全新世火山｜岩性與地貌 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N36D.json
+N3801 ｜ 大峽谷附近地質單元 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N3801.json
+N3802 ｜ 北緯36度地形剖面 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N3802.json
+N3806 ｜ 全球規模至少7地震震央 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/N3806.json
+PH11 ｜ 歐洲山地的高程差 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/PH11.json
+PH44 ｜ 北美板塊邊界的空值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/PH44.json
+PH45 ｜ 北大西洋與北極的板塊邊界 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/PH45.json
+R24A ｜ 東亞山峰的地圖高程 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/R24A.json
+SL01 ｜ 亞利桑那圖森附近｜土壤水熱日變化 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/SL01.json
+SL02 ｜ 北卡羅來納艾許維爾附近｜土壤水熱日變化 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/SL02.json
+SL03 ｜ 奧克拉荷馬斯蒂爾沃特附近｜土壤水熱日變化 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/SL03.json
+SL04 ｜ 加州默塞德附近｜土壤水熱日變化 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/SL04.json
+T3904 ｜ 收容處所與斷層線的平面距離分組 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T3904.json
+V01 ｜ 火山位置判讀｜日本、義大利與夏威夷 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/V01.json
+ZE02 ｜ 巴士海峽｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE02.json
+ZE03 ｜ 日本海溝｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE03.json
+ZE04 ｜ 馬里亞納海溝｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE04.json
+ZE05 ｜ 巽他海溝｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE05.json
+ZE06 ｜ 東加海溝｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE06.json
+ZE07 ｜ 阿留申島弧｜地形與海底剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZE07.json

@@ -1,0 +1,21 @@
+其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-SAT52007 ｜ 中央山脈陰影如何影響植生占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SAT52007.json
+G-SG48 ｜ 表土中的砂、粉砂與黏土 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SG48.json
+G-SI5202 ｜ 新生兒死亡率（每千活產） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5202.json
+G-SI5203 ｜ 女性存活至65歲比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5203.json
+G-SI5204 ｜ 男性存活至65歲比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5204.json
+G-SI5206 ｜ 女性成人死亡機率（‰） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5206.json
+G-SI5207 ｜ 男性成人死亡機率（‰） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5207.json
+G-SI5211 ｜ 15歲以上勞動參與率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5211.json
+G-SI5212 ｜ 勞動力中的女性占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5212.json
+G-SI5218 ｜ 15至64歲勞動參與率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5218.json
+G-TH5304 ｜ 固定樣本追蹤城郊溫差 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5304.json
+G-TH5305 ｜ 整景雲量能預測街區可用格數嗎 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5305.json
+G-TH5307 ｜ 高樓如何影響典型建築高度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5307.json
+G-TH5308 ｜ 跨街區比較高樓占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5308.json
+G-TH5310 ｜ 建築高度分布的中間一半 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5310.json
+G-TN53001 ｜ 哪個鄉未出現在國小名錄？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53001.json
+G-TN53002 ｜ 國中和一般高中名錄重疊多少？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53002.json
+G-TN53006 ｜ 兩個東區若合併會怎樣？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53006.json
+G-TN53008 ｜ 只保留兩表共有鄉鎮會漏掉多少國小？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN53008.json
+G-TN54001 ｜ 交通要衝的 AED 分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TN54001.json

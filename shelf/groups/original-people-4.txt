@@ -1,0 +1,21 @@
+人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+G-G5006 ｜ 男性出生時平均餘命（歲） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5006.json
+G-G5007 ｜ 至少有基本飲水服務的人口比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5007.json
+G-G5008 ｜ 至少有基本衛生設施服務的人口比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5008.json
+G-G5029 ｜ 人口密度（人／平方公里） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-G5029.json
+G-HM5306 ｜ 各國人口密度與城市人口 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5306.json
+G-HM5336 ｜ 美國人口普查中的華人分布 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-HM5336.json
+G-L17 ｜ 全市人口密度如何合併？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-L17.json
+G-NT10 ｜ 都市計畫區的人口密度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT10.json
+G-NT11 ｜ 都市計畫中的人口設定 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-NT11.json
+G-R161 ｜ 八十歲以上人口比例 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-R161.json
+G-R162 ｜ 學齡前人口（0 至 5 歲） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-R162.json
+G-R163 ｜ 25 至 44 歲人口性別比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-R163.json
+G-R164 ｜ 平均每戶戶籍人口 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-R164.json
+G-R165 ｜ 高齡人口比例年差 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-R165.json
+G-SI5201 ｜ 都市安全管理衛生服務比例（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5201.json
+G-SI5205 ｜ 15至19歲女性生育率（‰） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5205.json
+G-SI5208 ｜ 女性人口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5208.json
+G-SI5209 ｜ 女性中80歲以上人口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5209.json
+G-SI5210 ｜ 男性中80歲以上人口占比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5210.json
+G-SI5213 ｜ 15歲以上就業人口比（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SI5213.json

@@ -1,0 +1,21 @@
+世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+TN-CAN08401703 ｜ GANDER INTL A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN08401703.json
+TN-CAN08403800 ｜ STEPHENVILLE A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN08403800.json
+TN-CAN08501100 ｜ CARTWRIGHT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN08501100.json
+TN-CAN08501900 ｜ GOOSE A｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CAN08501900.json
+TN-CD000004700 ｜ NDJAMENA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CD000004700.json
+TN-CE000434730 ｜ NUWARA ELIYA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CE000434730.json
+TN-CF000004450 ｜ BRAZZAVILLE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CF000004450.json
+TN-CHM00050353 ｜ HUMA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050353.json
+TN-CHM00050434 ｜ TULIHE｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050434.json
+TN-CHM00050527 ｜ HAILAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050527.json
+TN-CHM00050557 ｜ NENJIANG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050557.json
+TN-CHM00050564 ｜ SUNWU｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050564.json
+TN-CHM00050632 ｜ BUGT｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050632.json
+TN-CHM00050658 ｜ KESHAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050658.json
+TN-CHM00050727 ｜ ARXAN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050727.json
+TN-CHM00050745 ｜ QIQIHAR｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050745.json
+TN-CHM00050756 ｜ HAILUN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050756.json
+TN-CHM00050788 ｜ FUJIN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050788.json
+TN-CHM00050854 ｜ ANDA｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050854.json
+TN-CHM00050915 ｜ ULIASTAI｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-CHM00050915.json

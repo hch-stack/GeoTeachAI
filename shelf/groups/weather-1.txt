@@ -1,0 +1,18 @@
+世界降水與氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+WX-ASN00009021 ｜ 伯斯 PERTH AIRPORT｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-ASN00009021.json
+WX-ASN00014015 ｜ 達爾文 DARWIN AIRPORT｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-ASN00014015.json
+WX-ASN00023034 ｜ 阿德雷德 ADELAIDE AIRPORT｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-ASN00023034.json
+WX-ASN00066037 ｜ 雪梨 SYDNEY AIRPORT AMO｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-ASN00066037.json
+WX-ASN00086282 ｜ 墨爾本 MELBOURNE AIRPORT｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-ASN00086282.json
+WX-ASN00094008 ｜ 荷巴特 HOBART AIRPORT｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-ASN00094008.json
+WX-GM000003319 ｜ 柏林 BERLIN-DAHLEM｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-GM000003319.json
+WX-NO000001026 ｜ 特羅姆瑟 TROMSO｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-NO000001026.json
+WX-NO000050540 ｜ 卑爾根 BERGEN FLORIDA｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-NO000050540.json
+WX-RSM00024959 ｜ 雅庫次克 JAKUTSK｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-RSM00024959.json
+WX-RSM00031510 ｜ 布拉戈維申斯克 BLAGOVESCENSK｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-RSM00031510.json
+WX-USW00012839 ｜ 邁阿密 MIAMI INTL AP｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-USW00012839.json
+WX-USW00022521 ｜ 檀香山 HONOLULU INTL AP｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-USW00022521.json
+WX-USW00023174 ｜ 洛杉磯 LOS ANGELES INTL AP｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-USW00023174.json
+WX-USW00024233 ｜ 西雅圖 SEATTLE TACOMA AP｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-USW00024233.json
+WX-USW00026411 ｜ 費爾班克斯 FAIRBANKS INTL AP｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-USW00026411.json
+WX-USW00094846 ｜ 芝加哥 CHICAGO OHARE INTL AP｜月降水量、雨日與日最高最低均溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WX-USW00094846.json

@@ -71,6 +71,14 @@ def quality():
             coverage[key] = 'B'
             evidence[key] = {'date': proof['checked_at'][:10], 'scope': proof['scope'],
                              'checks': proof['expected_numbers'], 'source': SITE+'guide/checks.json'}
+    registration = load('guide/registrations-2025.json')
+    if (coverage.get('TWA2025') == 'C' and registration['checks'] == 736
+            and len(registration['inputs']) == 12
+            and {m:r['url'] for m,r in registration['inputs'].items()} == load('guide/months-2025.json')
+            and registration['hashes'] == {e:digest('library/data/annual/TWA2025.'+e) for e in ('csv','json')}):
+        coverage['TWA2025'] = 'B'
+        evidence['TWA2025'] = {k:registration[k] for k in ('date','scope','checks')}
+        evidence['TWA2025']['source'] = SITE+'guide/registrations-2025.json'
     if coverage.keys() != load('answers/cards.json').keys():
         raise ValueError('查證清單與全庫不一致')
     return dict(legend=LEGEND, wdi_audit=SITE+'guide/wdi-check.json', note='version 是原表版本日期，非查證日。沒有 date 代表未留查證日期。B 不表示獨立雙來源。',
