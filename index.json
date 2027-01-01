@@ -549,6 +549,8 @@
     "maps": "https://hch-stack.github.io/GeoTeachAI/api/maps.json",
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",
     "lessons": "https://hch-stack.github.io/GeoTeachAI/api/lessons.json",
-    "curriculum": "https://hch-stack.github.io/GeoTeachAI/api/curriculum.json"
+    "curriculum": "https://hch-stack.github.io/GeoTeachAI/api/curriculum.json",
+    "lesson_html": "https://hch-stack.github.io/GeoTeachAI/lessons/",
+    "lesson_by_card": "https://hch-stack.github.io/GeoTeachAI/api/by-card.json"
   }
 }

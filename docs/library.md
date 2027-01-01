@@ -39,3 +39,10 @@
 執行 `python check_age42.py` 重新下載內政部 2018–2025 年 12 月村里單一年齡原表，對照 368 個鄉鎮市區各六個欄位。執行 `python check_power.py` 逐卡核對 NASA POWER 的原始月份、座標、單位、均溫與平均日降水。執行 `python farm42.py --verify` 對照縣市年報及下載表。個別查證失敗或來源變動，須由維護者複查。歷史比對紀錄分別位於 [人口](../guide/age42.json)與[氣候](../guide/power42.json)。查證等級 B 限於明載欄位的單一原表。
 
 既有 GitHub Actions 每週排程及手動巡檢會執行上述三項檢查，個別失敗不影響其他機構的檢查。也可在本機執行 `GEOTEACH_EXTENDED=1 python monitor.py --scope taiwan` 與 `GEOTEACH_EXTENDED=1 python monitor.py --scope data`。報告寫入 reports/results.csv，沒有自動覆蓋正式資料。驗收時外部平台、模擬查找、直接重播網址分項記錄。
+
+## 課綱與核心資料共用規格
+
+- 由 [課綱短頁](https://hch-stack.github.io/GeoTeachAI/lessons/) 依學段選學習內容。程式用 [逐條索引](../api/lessons.json) 的 code 或 alias 精確比對，再開 page 或 url。由卡號反查可用 [by-card.json](../api/by-card.json)，範圍限已配對卡片。
+- 原有 ids 及 cards 保留原目錄格式。每條 selection 內的 primary 對應優先資源，resources 同時收錄原卡、核心卡、氣候表與空間圖層。活動型條目可無主卡。來源指引不可當成已驗證數值，下載前核對年份、單位與範圍。figure 是現成圖例子，plot 是可調整設定的範例，均須比對實際指標。
+- 更新 lesson-links.json 的候選資料、教學活動與判讀限制。未確認相同分母、統計期間和行政界線時不得合併試算。先更新館藏再建置，執行 python build.py 與 python -m unittest test_alignment test_lessons test_lesson44。現有網址、舊欄位與查證說明應一併保留。
+- 每週臺灣原表巡檢包含六類稻作的縣市與鄉鎮表，以及中央氣象署月均溫、降水量、雨日與風速表。相符僅限檢查的欄位及期別。無法讀取或欄位、數字變動時送人工複核，不自動覆寫。

@@ -2,6 +2,8 @@
 
 # GeoTeachAI｜地理資料、空間圖層與 Python 製圖
 
+教師請直接開啟 [GeoTeachAI 網站](https://hch-stack.github.io/GeoTeachAI/) 或 [依課綱找資料](https://hch-stack.github.io/GeoTeachAI/curriculum.html)。
+
 GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源的靜態資料集。Python 在建置階段產生索引、資料表與製圖設定，GitHub Pages 透過 HTTPS 發布。GIS 軟體、資料處理程式及 AI Agent 可直接讀取 CSV、JSON、GeoJSON 和純文字，無須執行前端 JavaScript。
 
 [網站](https://hch-stack.github.io/GeoTeachAI/) · [全庫索引](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [GIS 圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.json) · [查證紀錄](https://hch-stack.github.io/GeoTeachAI/guide/quality.json) · [協作規範](CONTRIBUTING.md) · [授權](NOTICE.md) · [English](README_EN.md)
@@ -11,7 +13,7 @@ GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源
 <!-- counts -->
 | 原目錄主題 | 全站資料卡 | CSV 統計表 | 課綱學習內容 | 其中附試算表 | 統計地圖設定 |
 |---:|---:|---:|---:|---:|---:|
-| 11 | 7,717 | 6,571 | 280 | 200 | 8,312 |
+| 11 | 7,717 | 6,571 | 280 | 207 | 8,312 |
 <!-- /counts -->
 
 資料卡 ID 是站內資源識別碼。同一份原表可能依年份、區域或指標衍生多張卡。卡片數、獨立來源數與觀測筆數各有不同的統計口徑。

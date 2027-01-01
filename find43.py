@@ -63,7 +63,7 @@ def publish(cards, counties, outlines, stock):
             link(ROOT+'regional.html','非洲氣候、澳洲與臺灣降雨、尼羅河')]),
         section('臺灣農業', [link(ROOT+'farm.html','香蕉、鳳梨、落花生、茶葉原表與圖'),
             link(ROOT+'crops.html','稻米等作物縣市分布圖')]),
-        section('其他主題', [link(SITE+'stock41/index.html','現成圖表'),link(SITE+'official/start.html','官方原表查證'),
+        section('其他主題', [link(SITE+'lessons/','課綱、資料及教學活動'),link(SITE+'stock41/index.html','現成圖表'),link(SITE+'official/start.html','官方原表查證'),
              link(SITE+'maps/','統計地圖'),link(SITE+'digest/','全部主題與資料列'),link(SITE+'outlines/start.txt','空白圖圖資')])
     ])
     for y in years:

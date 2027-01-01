@@ -147,6 +147,51 @@ function shareRows(c,table){
    '請依上列數值回答，列出計算、單位與來源。缺值不可當零，未讀原站請勿聲稱已獨立查證。'].filter(Boolean).join('\n'))
  }
 }
+// Use the rendered legend so the mobile key always follows the actual breaks,
+// including tied quantiles, county filters and circles of different sizes.
+function mapPreview(svg){
+ const doc=new DOMParser().parseFromString(svg,'image/svg+xml')
+ const legend=$('map-legend'),view=$('map-window'),button=$('map-zoom')
+ const title=doc.querySelector('text[data-part="title"]')?.textContent
+ if(title)$('figure').alt=title
+ const heading=document.createElement('strong')
+ heading.textContent=title||'地圖圖例'
+ legend.replaceChildren(heading)
+ for(const mark of doc.querySelectorAll('rect[data-part="legend"],circle[data-part="legend"]')){
+  const label=mark.nextElementSibling
+  if(label?.localName!=='text')continue
+  const item=document.createElement('span'),chip=document.createElement('i')
+  const circle=mark.localName==='circle'
+  const width=circle?2*Number(mark.getAttribute('r')):20
+  chip.style.width=chip.style.height=width+'px'
+  chip.style.backgroundColor=mark.getAttribute('fill')
+  if(circle)chip.style.borderRadius='50%'
+  chip.setAttribute('aria-hidden','true')
+  item.append(chip,label.textContent)
+  legend.append(item)
+ }
+ const symbols=!!doc.querySelector('circle[data-part="legend"]')
+ if(symbols){
+  const note=document.createElement('small')
+  note.textContent='圓的大小表示級別，零值不畫圓。符號可能重疊。'
+  legend.append(note)
+ }
+ function zoom(on){
+  view.classList.toggle('zoomed',on)
+  view.tabIndex=on?0:-1
+  button.setAttribute('aria-pressed',String(on))
+  button.textContent=on?'顯示全圖':'放大地圖'
+  $('map-hint').hidden=!on
+  // Open at the map centre. Graduated-symbol maps use the left two thirds.
+  const centre=symbols?1/3:1/2
+  view.scrollLeft=on?view.scrollWidth*centre-view.clientWidth/2:0
+  view.scrollTop=on?(view.scrollHeight-view.clientHeight)/2:0
+ }
+ button.onclick=()=>zoom(!view.classList.contains('zoomed'))
+ zoom(false)
+ $('map-tools').hidden=false
+ legend.hidden=legend.childElementCount<2
+}
 async function openCard(c,batch){
  const requested=args.get('plot')
  const county=(args.get('county')||'').replace(/^台/,'臺')
@@ -249,6 +294,7 @@ async function openCard(c,batch){
    blob=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}))
    $('figure').alt=c.title
    $('figure').src=$('svg').href=blob
+   if(path==='town')mapPreview(svg)
    $('svg').download=c.id+'-'+(county?county+'-':'')+metric+'.svg'
    window.attachPrint?.($('svg'),py,svg)
    $('result').hidden=false

@@ -38,7 +38,11 @@ def check():
             assert all(math.isfinite(float(row[3+j])) for j in range(len(info['codes']))),k
     syllabus=json.loads(Path('api/curriculum.json').read_text())
     public(syllabus['source'])
+    library=json.loads(Path('shelf/cards.json').read_text())
     for item in syllabus['items']:
+        selection=item['selection']
+        assert set(selection['ids'])<=library.keys()
+        assert not selection['primary'] or selection['primary']==selection['resources'][0]['id']
         assert item['content'].strip() and item['stage'] and item['page']>0
         assert item['ids']==[d['id'] for d in item['cards']]
         for d in item['cards']:

@@ -14,7 +14,7 @@ class Alignment(unittest.TestCase):
             for old in ('exam.html','check.html','inquiry.html','組卷','甲乙卷'):
                 self.assertNotIn(old,text)
         for code,items in links.items():
-            block=page.split('id="'+code+'"',1)[1].split('</details>',1)[0]
+            block=page.split('id="'+code+'"',1)[1].split('<details class="lesson"',1)[0]
             for item in items:
                 if item['kind']!='blank':
                     self.assertNotIn(escape(item['url']),block)
@@ -61,7 +61,7 @@ class Alignment(unittest.TestCase):
             self.assertNotIn('map_exercises',lesson)
             level='ⅡⅢⅣⅤ'.index(code.split('-')[1])+2
             page=Path(f'workshop/level-{level}-7.html').read_text()
-            block=body.split('id="'+code+'"',1)[1].split('</details>',1)[0]
+            block=body.split('id="'+code+'"',1)[1].split('<details class="lesson"',1)[0]
             for html,activity in ((page,activity),(block,active[code])):
                 self.assertIn('href="'+escape(activity['url'])+'"',html)
                 self.assertIn(escape(activity['note']),html)

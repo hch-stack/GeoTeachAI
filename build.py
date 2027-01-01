@@ -247,6 +247,8 @@ extra['maps']=site+'api/maps.json'
 extra['start']=site+'START.md'
 extra['lessons']=site+'api/lessons.json'
 extra['curriculum']=site+'api/curriculum.json'
+extra['lesson_html']=site+'lessons/'
+extra['lesson_by_card']=site+'api/by-card.json'
 idx.update(resources=extra,scope=f'{len(D)} 筆來源線索，{len(S)} 份 CSV 快照，1 組連線取值。count 是歷史原始索引，browse_count 是教師主題導覽。',snapshots=['samples/'+k+'.csv' for k in S],guide=site+'api/guide.json',all_charts=site+'api/charts.json',chart_count=len(R))
 P('index.json').write_text(json.dumps(idx,ensure_ascii=False,indent=2)+'\n')
 # Render a lightweight world preview from the same joined observations
@@ -524,7 +526,7 @@ urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
 urls.append(site+'shelf/find.html')
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
 print(len(urls),'pages',len(R),'routes')
-P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，檢查 gap 和 cards。','topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
+P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，先讀 selection.resources，再檢查 gap 和 cards。','topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
 
 from workshop import compose_catalog
 compose_catalog.build()

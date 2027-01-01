@@ -139,17 +139,22 @@ def core_chart(c,packet,plot,geo):
             packet=[r for r in packet if r['name'][:3]==county]
             title=title.replace('臺灣鄉鎮市區',county+'各鄉鎮市區')
         vals={r['name']:num(r[plot]) for r in packet}
+        # cartography changes only the final drawing transform. Keep county
+        # maps and the separate symbol renderer in their original positions.
+        insets='county' not in c
         if plot in ('net_moves','natural_change'):
-            body,_,note=cartography(shapes,vals,'signed',unit=' 人')
+            body,_,note=cartography(shapes,vals,'signed',unit=' 人',insets=insets)
             body+=text(22,62,'登記總數之差，非比率。橙色為負，藍色為正，米白為零。',15,part='legend')
         elif plot=='senior_pct':
             vals={r['name']:100*r['age65']/r['population'] for r in packet}
-            body,_,note=cartography(shapes,vals,'fixed')
+            body,_,note=cartography(shapes,vals,'fixed',insets=insets)
             note+='按未取整比例分級，表列值四捨五入。'
             body+=text(22,62,'依原始人數計算後分級，顯示百分比已四捨五入。',15)
-        elif plot=='dependency_ratio':body,_,note=cartography(shapes,vals,'quantile',unit=' 人')
-        elif plot=='density':body,_,note=cartography(shapes,vals,'quantile',unit=' 人／平方公里')
-        else:body,_,note,_=totals(shapes,vals,'symbol','人')
+        elif plot=='dependency_ratio':body,_,note=cartography(shapes,vals,'quantile',unit=' 人',insets=insets)
+        elif plot=='density':body,_,note=cartography(shapes,vals,'quantile',unit=' 人／平方公里',insets=insets)
+        else:
+            body,_,note,_=totals(shapes,vals,'symbol','人')
+            if insets:note+='分級符號圖保留臺澎金馬的相對位置，部分遠離島圖形省略，行政區統計仍保留。'
     else:
         if group=='profiles':title=c['name']+' ｜ '+c['period']
         if group=='climate':title=c['title'].split('（1961')[0]+' ｜ '+c['period']+' ｜ '+str(c['lat'])+'°, '+str(c['lon'])+'°'

@@ -88,7 +88,7 @@ class Lessons(unittest.TestCase):
         self.assertAlmostEqual(sum(float(r[1]) for r in values('C22'))/22,100,places=3)
         self.assertEqual(sum(int(r[3]) for r in values('C06')),1874994)
         for row in read(ROOT+'api/curriculum.json')['items']:
-            expected=any(c['access']=='csv' for c in row['cards'])
+            expected=any(c.get('csv') for c in row['selection']['resources'])
             self.assertEqual(row['status']=='有試算表',expected)
             if row['status']=='到原站查資料':
                 self.assertTrue(row['practice'].strip())

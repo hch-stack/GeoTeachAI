@@ -41,7 +41,7 @@ class Evidence(unittest.TestCase):
             run(fixture)
 
     def test_monitor_failure_isolated(self):
-        with patch('check_age42.audit',side_effect=TimeoutError()),patch('farm42.verify',return_value=None):
+        with patch('check_age42.audit',side_effect=TimeoutError()),patch('farm42.verify',return_value=None),patch('monitor44.audit',return_value=[]):
             self.assertEqual([v[0] for v in audit42.scheduled('taiwan')],['待複核','一致'])
         with patch('check_power.audit',return_value={'records':{},'pending':{}}):
             self.assertEqual(audit42.scheduled('data')[0][0],'待複核')

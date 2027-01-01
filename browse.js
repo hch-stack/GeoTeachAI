@@ -283,7 +283,8 @@ function searchDirectory(q,topic,kind,original,norm){
      if(lesson)return matches.has(r.id)
      if(!phrase||r.id.toLowerCase()===phrase)return true
      if(!term&&r.label.includes(phrase))return true
-     if(term&&!matches.has(r.id)&&![term.term,...term.aliases].some(w=>norm(w).length<=3&&/^[a-z]+$/.test(norm(w))?false:r.label.includes(norm(w))))return false
+     const equivalent=term?.term==='人口老化' && (r.label.includes('高齡')||r.label.includes('人口老化'))
+     if(term&&!equivalent&&!matches.has(r.id)&&![term.term,...term.aliases].some(w=>norm(w).length<=3&&/^[a-z]+$/.test(norm(w))?false:r.label.includes(norm(w))))return false
      const text=(r.expanded??=expand(r.label))+(matches.has(r.id)&&term?.region?' '+term.region:'')
      return query.every(w=>text.includes(w)||(terms[w]&&text.includes(terms[w]))||(w==='地圖'&&(term||query.length>1)&&r.map))
    })

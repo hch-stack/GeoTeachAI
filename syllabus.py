@@ -45,14 +45,16 @@ def generate(cards,site,page,link,dump):
     atlas=atlas_courses.publish(rows,exercises,site)
     levels=list(dict.fromkeys(i['stage'] for i in rows))
     note='學習內容依國家教育研究院《十二年國民基本教育課程綱要 社會領域》。主題、配對及提醒由 GeoTeachAI 整理。資料可能只支援部分探究，請核對年代與地區。'
-    body='<h1>依課綱找資料</h1><a href="studio.html">到地理製圖工坊選底圖與圖層</a><p>選學段與主題，點開學習內容就能看原始來源。也可以直接輸入關鍵字或課綱代碼。</p>'
+    body='<link rel="stylesheet" href="lesson44.css"><h1>依課綱找資料</h1><a href="studio.html">到地理製圖工坊選底圖與圖層</a><p>選學段與主題，點開學習內容就能看原始來源。也可以直接輸入關鍵字或課綱代碼。</p>'
     body+='<section class="panel"><div class="grid"><label>學段<select id="stage"><option value="">全部學段</option>'+''.join('<option>'+e(s)+'</option>' for s in levels)+'</select></label>'
     body+='<label>主題<select id="theme"><option value="">全部主題</option></select></label><label>學習內容或代碼<input type="search" id="keyword" placeholder="例如人口、颱風、地Ad-IV-2"></label></div><p><label><input type="checkbox" id="downloadable" style="width:auto;display:inline"> 只看有試算表的條目</label>　<label><input type="checkbox" id="mapped" style="width:auto;display:inline"> 只看有空白底圖的條目</label>　<button id="reset">清除條件</button></p><div role="status" id="matches">共 280 條</div></section>'
     body+='<p>國小涵蓋中、高年級社會領域，部分條目尚無地理資料。國中與普高列地理學習內容。</p>'
+    from lesson44 import Lessons
+    picks=Lessons(site,[r['code'] for r in rows])
     reverse={}
     Path('api/lessons').mkdir(exist_ok=True)
     lookup={'instructions':'依 code 或 alias 精確比對。讀 url，先查 task、practice（如有）、supplement（延伸讀圖，僅支援部分探究）、gap、method，再讀 cards。source 須回原站，csv 只支援部分問題。依欄位核算，從 charts 選完全符合的網址，無合適設定時明說。無資料不得猜值。','items':[]}
-    body+='<p>先看「試著做」和「還要查什麼」，再選資料。想用自己的 AI？按「複製給 AI」，貼到對話中。若讀不到網址，可自行下載試算表交給 AI。</p>'
+    body+='<p>先看推薦資料，再展開查證與分析方法。想用自己的 AI？按「複製給 AI」，貼到對話中。若讀不到網址，可自行下載試算表交給 AI。</p>'
     for item in rows:
         stage,theme,code,content=[item[k] for k in ('stage','topic','code','content')]
         ids=item['ids']
@@ -65,11 +67,17 @@ def generate(cards,site,page,link,dump):
         path='api/lessons/'+slug+'.json'
         item['url']=site+path
         item['alias']=alias
+        item['selection']=picks.select(item,slug)
+        downloadable=sum(bool(r.get('csv')) for r in item['selection']['resources'])
         item['status']='有試算表' if downloadable else ('到原站查資料' if ids else '課堂活動')
         lookup['items'].append({k:item[k] for k in ('code','alias','stage','content','status','url')})
-        label=f'{downloadable} 份試算表' if downloadable else item['status']
+        lookup['items'][-1]['page']=item['selection']['url']
+        label=f'{downloadable} 份試算表' if downloadable else item['selection']['coverage']
         body+=f'<details class="lesson" id="{e(code)}" data-stage="{e(stage)}" data-theme="{e(theme)}" data-csv="{downloadable}"><summary><small>{e(stage)} · {e(theme)} · {e(code)}</small><br><strong>{e(content)}</strong>　<small>{label}</small></summary>'
         outlines=[m for m in exercises.get(code,[]) if m['kind']=='blank']
+        if outlines:item['map_exercises']=outlines
+        body+=picks.panel(item,slug)
+        body+='<details><summary>分析方法、底圖與原始資料</summary>'
         if code in atlas:
             body+='<p class="map-exercises">'+link(atlas[code]['url'],'開啟現成底圖 · '+str(len(atlas[code]['maps']))+' 張')+'</p>'
         if outlines:
@@ -104,12 +112,16 @@ def generate(cards,site,page,link,dump):
         for ref in item['extra']:
             body+='<p>延伸閱讀　'+link(ref['url'],ref['title'])+'</p>'
         dump(path,item)
-        prompt=f"請協助我教{stage}「{code} {content}」。{item['task']}{item.get('practice','')}\n請先讀 {site+path} ，核對原始來源、地區、年份、單位和欄位。{item['gap']} 若有合適數據，列出算法並用 Python 製圖或提供符合需求的 charts 網址。請區分已執行和建議步驟，列出引用來源。讀不到請告訴我要提供哪些資料，勿猜數字、網址或因果。"
+        body+='</details>'
+        plan=item['selection']
+        prompt=f"請協助我教{stage}「{code} {content}」。{plan['activity']}\n請開啟 {plan['url']} 或 {item['url']} 先看 selection.primary 與 resources，核對原始來源、地區、年份和單位。{plan['caution']}{item['gap']} 有合適資料時請用 Python 製圖，或提供符合條件的現成圖與完整製圖網址。缺資料請明說，勿推測數值或因果。"
         if code in extra:
             prompt+='\n延伸讀圖僅供部分探究。'+extra[code]['title']+' '+extra[code]['url']+' '+extra[code]['note']
         body+=f'<button data-copy="ask-{slug}">複製給 AI</button>　'+link(path,'AI 資料入口')+f'<details><summary>查看提問內容</summary><pre id="ask-{slug}">'+e(prompt)+'</pre></details>'
         body+=f'<p>'+link(item['official'],'課綱原文 · 第 '+str(item['page'])+' 頁')+'　'+link('participate.html?type=suggest&code='+code,'推薦這一條的資料')+'</p></details>'
-    body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=9"></script>'
+    body+='<p>'+note+'　'+link(source['source'],'官方課綱 PDF')+'　'+link('api/curriculum.json','AI 對照表')+'</p><script defer src="curriculum.js?v=44"></script>'
+    picks.finish(dump)
+    lookup['instructions']='先讀 page 精簡網頁或 url 內的 selection。primary 是優先資料，resources 含來源、圖層與製圖範例，範例不代表整題答案。'+lookup['instructions']
     dump('api/lessons.json',lookup)
     source['note']=note
     dump('api/curriculum.json',source)

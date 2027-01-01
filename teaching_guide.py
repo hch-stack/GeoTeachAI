@@ -103,7 +103,7 @@ def publish():
     for item in load('api/lessons.json')['items']:
         lesson = load(item['url'].removeprefix(SITE))
         lessons[item['code']] = dict(alias=item['alias'], stage=item['stage'], topic=lesson['topic'],
-                                     cards=lesson['ids'], url=item['url'])
+                                     cards=list(dict.fromkeys(lesson['selection']['ids']+lesson['ids'])), url=item['url'])
     tables = load('tables/cards.json')
     answers = load('answers/cards.json')
     doc = ['<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">',

@@ -2,6 +2,7 @@
 import check_age42
 import check_power
 import farm42
+import monitor44
 
 
 def scheduled(scope):
@@ -27,4 +28,6 @@ def scheduled(scope):
                 result.append(['一致',code,root,'','已核對資料卡數',len(records),len(records)])
         except Exception as exc:
             result.append(['待複核',code,root,'','原表重查未完成','',type(exc).__name__])
+    if scope in ('taiwan', 'all'):
+        result.extend(monitor44.audit())
     return result

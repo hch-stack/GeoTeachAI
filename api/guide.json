@@ -54,6 +54,8 @@
     "start": "https://hch-stack.github.io/GeoTeachAI/START.md",
     "lessons": "https://hch-stack.github.io/GeoTeachAI/api/lessons.json",
     "curriculum": "https://hch-stack.github.io/GeoTeachAI/api/curriculum.json",
+    "lesson_html": "https://hch-stack.github.io/GeoTeachAI/lessons/",
+    "lesson_by_card": "https://hch-stack.github.io/GeoTeachAI/api/by-card.json",
     "questions": "https://hch-stack.github.io/GeoTeachAI/explore/topics.json",
     "digest": "https://hch-stack.github.io/GeoTeachAI/digest/",
     "map_finder": "https://hch-stack.github.io/GeoTeachAI/map-finder/index.txt",
@@ -153,7 +155,7 @@
   "cards": "https://hch-stack.github.io/GeoTeachAI/api/cards.json",
   "chart_list": "https://hch-stack.github.io/GeoTeachAI/api/charts.json",
   "rules": [
-    "有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，檢查 gap 和 cards。",
+    "有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，先讀 selection.resources，再檢查 gap 和 cards。",
     "topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。",
     "請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。",
     "沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。",
