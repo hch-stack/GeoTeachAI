@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地理探究｜GeoTeachAI</title>
+<link rel="icon" href="logo.svg">
+<link rel="stylesheet" href="style.css">
+<style>
+main.study{max-width:1020px;padding:clamp(20px,4vw,52px) 5% 48px;color:#214638}
+.study h1{margin:0 0 8px;font-size:clamp(30px,4vw,40px)}
+.study p{margin:6px 0 16px}
+.study label,.study summary{font-weight:700;cursor:pointer}
+.study textarea{display:block;width:100%;margin:10px 0;padding:12px;font:inherit;color:inherit;border:1px solid #829e90;border-radius:10px;resize:vertical}
+.study button{font:inherit;font-weight:600;cursor:pointer;padding:10px 16px;border-radius:10px;background:#20543f;color:white;border:0}
+.study .examples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:14px 0 26px}
+.study article{display:flex;flex-direction:column;align-items:start;background:white;border:1px solid #dce6df;border-radius:16px;padding:18px}
+.study article h2{font-size:19px;line-height:1.5;margin:8px 0 14px;flex:1}
+.study article button{color:#19503c;background:#eaf3eb;width:100%}
+.study article a{font-size:15px;margin-top:12px}
+.study button:hover{background:#163d30;color:white}
+.study small{font-size:15px;color:#446450}
+.study details{border-top:1px solid #ceded4;padding:14px 0}
+.study details a{display:inline-block;padding:7px 16px 7px 0}
+.study #notice:empty{margin:0}
+.study #notice{font-weight:600}
+.study #manualCopy{font-size:16px}
+@media(max-width:740px){
+.study .examples{grid-template-columns:1fr;gap:10px}
+.study article{display:grid;grid-template-columns:1fr auto;padding:14px;align-items:center}
+.study article h2{grid-column:1/-1;grid-row:2;font-size:18px}
+.study article a{grid-row:1;grid-column:2;margin:0}
+.study article button,.study article [role=status],.study article textarea{grid-column:1/-1;min-width:0}
+}
+</style>
+</head>
+<body>
+<header><nav><a href="./">GeoTeachAI</a><a href="handoff.html">交給我的 AI</a></nav></header>
+<main class="study">
+<h1>地理探究</h1>
+<p>複製提問，貼到自己的 AI。先看它找到的資料與建議，討論後再決定怎麼分析、畫什麼圖。</p>
+<form>
+<label for="ask">你想研究什麼？</label>
+<textarea id="ask" rows="2" required maxlength="1500" placeholder="例如，臺灣東、西部的測站，冬季降雨有什麼差異？"></textarea>
+<button type="submit">複製我的提問</button>
+<a href="handoff.html#aiApps">開啟 AI</a>
+<p role="status" id="notice"></p>
+<textarea id="manualCopy" rows="7" readonly hidden aria-label="手動複製完整提問" style="display:none"></textarea>
+</form>
+<p style="margin-top:24px"><strong>也可以從這三個例子開始</strong></p>
+<div class="examples">
+<article>
+<small>跨年比較</small>
+<h2>2018 至 2025 年，埔里鎮的高齡人口占比如何變化？</h2>
+<button type="button">複製範例提問</button>
+<a href="comparedata/10008020.html">查看歷年人口</a>
+</article>
+<article>
+<small>兩地比較</small>
+<h2>2023 至 2025 年，每年 7 月臺北市和臺中市的測站平均降雨量有何差異？</h2>
+<button type="button">複製範例提問</button>
+<a href="spatial/compare.html?left=臺北市&amp;right=臺中市&amp;kind=rain&amp;period=7">查看測站比較</a>
+</article>
+<article>
+<small>空間分析</small>
+<h2>2020 至 2024 年，全球規模 6 以上的地震，有多少比例的震央距板塊邊界 100 公里以內？</h2>
+<button type="button">複製範例提問</button>
+<a href="spatial/lab.html?topic=quakes&amp;year=all&amp;km=100">查看震央分布</a>
+</article>
+</div>
+<details><summary>複製時會一起帶入哪些說明？</summary>
+<p id="guide">請到 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 找資料及分析建議。先列出資料頁和原始來源、年份、地區、單位、缺值及使用限制。區分本站整理值與你已核對的原表，讀不到時請說明，別猜數字。提出適合的分析與製圖方法，說明各自能回答什麼，等我選定後再計算及製圖。使用 Python，附上來源與計算方式。若無法執行，請提供已確認符合需求的本站製圖連結，找不到就直說。空間分布相近無法單獨證明因果。</p>
+<p>範例另附資料網址與查證提醒，可自行核對<a href="comparedata/10008020.json">埔里人口表</a>、<a href="spatial/monthly/index.txt">測站月資料</a>或<a href="spatial/summary.txt">地震距離統計</a>。若 AI 打不開網頁，請改用<a href="handoff.html#manual">附上數值的方式提問</a>。</p></details>
+<details id="tools"><summary>自行操作跨年比較與空間分析工具</summary>
+<a href="compare.html">世界指標與跨年比較</a><a href="comparedata/index.html">鄉鎮與世界人口</a><a href="spatial/compare.html">兩地比較與查點</a><a href="spatial/explore.html">框選範圍與疊圖</a><a href="spatial/nature.html">地形與氣候</a><a href="spatial/lab.html">板塊邊界與地震</a><a href="spatial/index.html">完整空間分析工具與資料包</a><a href="inquiry.html">跨圖層讀圖探究</a>
+</details>
+</main>
+<script type="module" src="teacher-layout.js"></script>
+<script type="module">
+const find=id=>document.getElementById(id)
+const notes=[
+ 'comparedata/10008020.json 核對南投縣埔里鎮年底戶籍人口與 65 歲以上人口，占比差用百分點表示。',
+ 'spatial/compare.txt 依 https://hch-stack.github.io/GeoTeachAI/spatial/monthly/index.txt 取齊兩市測站，逐市採三年同月皆有效的固定站群，列站數。測站平均不能代表縣市面積平均。',
+ 'spatial/summary.txt 核對 UTC 年份、震央到最近板塊邊界的距離與事件總數，區分預先統計及自行計算。'
+]
+const manual=find('manualCopy')
+async function copy(button,question,note=''){
+ const msg=button.closest('article')?.querySelector('[role=status]')||find('notice')
+ document.querySelectorAll('.study [role=status]').forEach(n=>n.textContent='')
+ manual.hidden=true
+ manual.style.display='none'
+ const prompt=[question,find('guide').textContent,note && '資料線索 https://hch-stack.github.io/GeoTeachAI/'+note].filter(Boolean).join('\n')
+ try{
+  await navigator.clipboard.writeText(prompt)
+  msg.textContent='已複製。請到自己的 AI 貼上並送出。'
+ }catch{
+  msg.textContent='請手動複製反白文字，再貼到自己的 AI。'
+  msg.after(manual)
+  manual.value=prompt
+  manual.hidden=false
+  manual.style.display='block'
+  manual.focus()
+  manual.select()
+ }
+}
+document.querySelector('form').onsubmit=e=>{
+ e.preventDefault()
+ const q=find('ask').value.trim()
+ if(q)copy(e.currentTarget,q)
+ else find('notice').textContent='請先輸入問題。'
+}
+document.querySelectorAll('.examples article').forEach((card,i)=>{
+ const status=document.createElement('small')
+ status.setAttribute('role','status')
+ card.append(status)
+ card.querySelector('button').onclick=()=>copy(card,card.querySelector('h2').textContent,notes[i])
+})
+</script>
+</body></html>

@@ -39,7 +39,7 @@ if(path.startsWith('spatial/') && !document.querySelector('header,nav')){
   const nav=document.createElement('nav')
   nav.className='gt-spatial'
   nav.setAttribute('aria-label','地理工具')
-  for(const [url,name] of [['./','GeoTeachAI'],['gis/index.html','下載圖層'],['charts.html','製圖']]){
+  for(const [url,name] of [['./','GeoTeachAI'],['investigate.html','地理探究'],['gis/index.html','下載圖層'],['charts.html','製圖']]){
     const a=document.createElement('a')
     a.href=new URL(url,root)
     a.textContent=name

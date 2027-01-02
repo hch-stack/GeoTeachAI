@@ -41,7 +41,7 @@ function navigation(){
   icon.alt = ''
   brand.prepend(icon)
   brand.append(element('small','','地理教學 AI'))
-  const main = [['directory.html','找資料'],['curriculum.html','依課綱找'],['charts.html','製圖']]
+  const main = [['directory.html','找資料'],['curriculum.html','依課綱找'],['charts.html','製圖'],['investigate.html','地理探究']]
   const links = element('div','links')
   links.append(...main.map(pair=>link(...pair)))
   const menu = element('details','menu')
@@ -52,7 +52,7 @@ function navigation(){
   const groups = [
     ['常用',main],
     ['資料與查證',[['core.html','核心資料庫'],['external.html','原始資料來源'],['official/start.html','查官方原表'],['rank/index.html','查排名與缺值']]],
-    ['地圖與分析',[['gis/index.html','下載地理圖層'],['atlas.html','界線與歷史地圖'],['compare.html','跨年比較'],['spatial/explore.html','空間分析']]],
+    ['地圖與分析',[['gis/index.html','下載地理圖層'],['atlas.html','界線與歷史地圖']]],
     ['協助',[['./#ai-tools','AI 使用方式'],['ai.html','AI 與程式入口'],['https://forms.gle/mjpzQpvxg2ZSvfqYA','回報問題']]]
   ]
   for(const [title,items] of groups){
@@ -107,7 +107,7 @@ function home(){
   const existing=new Map([...shortcuts.querySelectorAll('a')].map(a=>[a.getAttribute('href'),a]))
   for(const [title,items] of [
     ['查資料與來源',[['shelf/','找現成圖與資料'],['core.html','核心資料庫'],['official/start.html','查官方原表'],['external.html','外部資料來源']]],
-    ['看數值與比較',[['tables/index.html','直接讀數值'],['comparedata/index.html','跨年與跨區比較'],['rank/index.html','排名與缺值']]],
+    ['看數值與比較',[['tables/index.html','直接讀數值'],['investigate.html','地理探究'],['rank/index.html','排名與缺值']]],
     ['地圖與圖層',[['gis/index.html','下載地理圖層'],['atlas.html','歷史地圖與衛星影像'],['curriculum.html?maps=1','依課綱找底圖']]],
     ['臺灣農業',[['crops.html','作物分布圖'],['agriculture.html','農業統計與農情查詢']]]
   ]){
@@ -120,8 +120,12 @@ function home(){
     }
     groups.append(col)
   }
+  const archive=existing.get('comparedata/index.html')
+  if(archive)extra.append(archive)
   shortcuts.before(groups)
   if(!shortcuts.childElementCount)shortcuts.remove()
+  const world=shelf.querySelector('a[href="compare.html"]')
+  if(world)extra.append(world)
   shelf.querySelector('.extras a[href="atlas.html"]')?.remove()
   const start=one('#entryURL')
   start.textContent=root.href
@@ -283,7 +287,7 @@ function simplify(){
     const examples=head.querySelector('.actions')
     const other=fold('範例與進階工具',examples)
     const tools=element('div','gt-ways')
-    for(const [url,label] of [['official/start.html','依指標與年份查原表'],['core.html','核心資料庫'],['compare.html','跨年比較'],['spatial/explore.html','空間分析'],['atlas.html','界線與圖磚']])tools.append(link(url,label))
+    for(const [url,label] of [['official/start.html','依指標與年份查原表'],['core.html','核心資料庫'],['investigate.html','地理探究'],['atlas.html','界線與圖磚']])tools.append(link(url,label))
     other.append(tools)
     head.replaceChildren(title,filters,other)
     if(location.search||location.hash==='#catalog')title.scrollIntoView()
