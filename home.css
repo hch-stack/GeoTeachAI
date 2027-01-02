@@ -1,3 +1,4 @@
+:where(#home svg.i[viewBox]){fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 body{background:white;color:#214638;font:16px/1.5 "Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif}
 #home,.bottom{max-width:none;padding:0}
 .wrap{width:min(1160px,90%);margin:auto}

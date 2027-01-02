@@ -1,4 +1,5 @@
 """Small linked HTML editions derived from the same rows as the text atlas."""
+from source_policy import SHORT
 from collections import defaultdict
 from html import escape
 from pathlib import Path
@@ -114,7 +115,7 @@ class Digest:
         self.directory[g].append((theme,title,k,label))
     def finish(self):
         menu=header('地理資料、來源與 Python 製圖')+'<p>'+GUIDE+HELP+'</p>'
-        menu+=route_help()+'<p>'+shortcuts()+'</p>'
+        menu+='<p>'+SHORT+'</p>'+route_help()+'<p>'+shortcuts()+'</p>'
         for g,items in self.directory.items():
             title=self.groups[g]
             key='group-'+g

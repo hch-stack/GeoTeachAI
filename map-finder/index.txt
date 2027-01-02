@@ -25,6 +25,7 @@ https://hch-stack.github.io/GeoTeachAI/map-finder/town-1.txt
 測站常年值 https://hch-stack.github.io/GeoTeachAI/inquiry/normal.csv
 作物種植面積與收量 https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt
 地形剖面與原值 https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt
+站內不足或讀取受阻，主動搜尋政府、國際組織或研究機構原表。分列站內外來源與網址，核對年份、範圍、定義及單位，查證後先討論再製圖。替代須說明差異並經同意。無法查證明說，不猜數字。
 單一縣市內各鄉鎮市區｜人口 1
 https://hch-stack.github.io/GeoTeachAI/map-finder/local-1.txt
 單一縣市內各鄉鎮市區｜人口 2

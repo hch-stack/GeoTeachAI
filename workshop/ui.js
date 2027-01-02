@@ -285,7 +285,7 @@ function actions(){
  $('copy').onclick=()=>clipboard(share())
  $('recommend').onclick=()=>{
   const area=document.createElement('textarea')
-  area.value='請依照 GeoTeachAI 空白地圖工坊 https://hch-stack.github.io/GeoTeachAI/workshop/guide.txt 的規則，為'+meta.title+'（region='+q.region+'）推薦 '+q.n+' 個適合練習的地點，說明教學理由，提供可開啟的教師製圖網址。只從以下項目選取：'+Object.keys(meta.points).filter(k=>inside(q.box,meta.points[k])).map(k=>k+'='+meta.points[k][0]).join('、')+'。'+(q.pair?'請產生甲乙卷。':'')+'\n我的教學目標：'
+  area.value='站內不足或讀取受阻，主動搜尋政府、國際組織或研究機構原表。分列站內外來源與網址，核對年份、範圍、定義及單位，查證後先討論再製圖。替代須說明差異並經同意。無法查證明說，不猜數字。外部資料只供查證或討論，不可自行加入本站題庫或製圖參數。\n請依照 GeoTeachAI 空白地圖工坊 https://hch-stack.github.io/GeoTeachAI/workshop/guide.txt 的規則，為'+meta.title+'（region='+q.region+'）推薦 '+q.n+' 個適合練習的地點，說明教學理由，提供可開啟的教師製圖網址。只從以下項目選取：'+Object.keys(meta.points).filter(k=>inside(q.box,meta.points[k])).map(k=>k+'='+meta.points[k][0]).join('、')+'。'+(q.pair?'請產生甲乙卷。':'')+'\n我的教學目標：'
   const box=popup('交給我的 AI');para(box,'補上教學目標，複製給你使用的 AI。開啟回傳的教師網址後，核對地點再下載。')
   box.append(area);button(box,'複製給我的 AI',()=>{const v=area.value;$('modal').close();clipboard(v)},'green')
  }

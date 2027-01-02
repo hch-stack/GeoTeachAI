@@ -1,4 +1,5 @@
 """Small, scope-first navigation derived only from declared routes."""
+from source_policy import SHORT
 from collections import defaultdict
 from html import escape
 from pathlib import Path
@@ -86,6 +87,7 @@ def publish():
         # Keep the original scope list together for readers with a short context.
         if slug=='town':
             guide.extend(GUIDES)
+            guide.append(SHORT)
     # Supply valid fragments for each indicator to lightweight single-page readers.
     short=['統計地圖完整網址為 '+base+'stats.html?map= 加下列同列代碼及其允許的結尾。範圍代碼 '+
            '、'.join(v+'='+k for k,v in AREAS.items())]

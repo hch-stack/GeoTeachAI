@@ -119,7 +119,7 @@ function library(){
  $('prompt').onclick=async()=>{
   if($('student').disabled)return feedback('請先完成有效的題目設定。')
   const form=cfg.pair?'甲乙卷'+(cfg.disjoint==='1'?'，兩卷各主題題點完全不重複':''):'單卷'
-  const text='請使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 為 '+cfg.grade+' 年級製作'+form+'，每卷 '+Object.values(cfg.counts).reduce((sum,n)=>sum+n,0)+' 題。保留網址中的年級、難度、色彩、題數、卷別及限定範圍。若不符合請說明，勿自行更換條件。請回覆一個可點擊的教師組卷網址。\n'+share()+'\n'+Object.entries(cfg.counts).map(([k,n])=>banks[k].title+' '+n+' 題，'+(pools[k]?.map(id=>banks[k].items[id].name+'（'+id+'）').join('、')||'全選')).join('\n')
+  const text='站內不足或讀取受阻，主動搜尋政府、國際組織或研究機構原表。分列站內外來源與網址，核對年份、範圍、定義及單位，查證後先討論再製圖。替代須說明差異並經同意。無法查證明說，不猜數字。外部資料只供查證或討論，不可自行加入本站題庫或製圖參數。\n請使用 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 為 '+cfg.grade+' 年級製作'+form+'，每卷 '+Object.values(cfg.counts).reduce((sum,n)=>sum+n,0)+' 題。保留網址中的年級、難度、色彩、題數、卷別及限定範圍。若不符合請說明，勿自行更換條件。請回覆一個可點擊的教師組卷網址。\n'+share()+'\n'+Object.entries(cfg.counts).map(([k,n])=>banks[k].title+' '+n+' 題，'+(pools[k]?.map(id=>banks[k].items[id].name+'（'+id+'）').join('、')||'全選')).join('\n')
   $('hand').value=text;$('hand').hidden=false
   try{await navigator.clipboard.writeText(text);feedback('已複製，請貼給自己的 AI。')}catch{$('hand').select();feedback('請手動複製文字。')}
  }

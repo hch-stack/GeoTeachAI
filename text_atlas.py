@@ -1,4 +1,5 @@
 """Bounded text editions of the existing cards, for readers that lose href or JS."""
+from source_policy import POLICY
 from collections import defaultdict
 from pathlib import Path
 from html import escape
@@ -167,11 +168,12 @@ def publish():
     write('brazil',b['title']+'\n'+RULE+'\n普查與年中估計口徑不同。僅世界銀行折線圖 '+b['chart']+'\n'+b['html']+'\n'+'\n'.join('\t'.join(map(clean,row)) for row in [b['fields'],*b['rows']]))
     guide=['GeoTeachAI｜依教師提問找原值、來源與 Python 圖表','地圖先查指標頁，同頁附實際數值、原始來源與完整製圖連結 '+base+'maps/','全庫輕量版 '+base+'digest/',RULE,map_finder.TIP,map_finder.GUIDE,
            '同年比較用同一指標。跨年變化量＝期末減期初，正基期的變化率＝變化量除以期初乘 100%。占比之差用百分點。不能由共同變化推論因果。',
-           '查不到時請貼資料卡原值 '+base+'handoff.html', '已知卡號可用 '+URL+'cards.json']
+           '站內不足先外查原表，無法連網請貼原值 '+base+'handoff.html', '已知卡號可用 '+URL+'cards.json']
     for q,k in DIRECT:
         guide.append(q+' '+dest(k))
         if k=='TWA2025':
             guide.extend(map_finder.GUIDES)
+            guide.append(POLICY)
     guide.extend(['看地形起伏、平原與山脈高差？沿剖面比較距離和高程，樣點不代表山峰高度。 '+dest('topic-nature'),
                   '某城市哪月最熱？用測站月均溫，依英文國名與站名查。 '+dest('topic-climate'),
                   '以前比現在冷嗎？同站同月比較兩期均溫與有效年數。 '+dest('topic-baseline'),

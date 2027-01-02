@@ -129,7 +129,7 @@ function home(){
   shelf.querySelector('.extras a[href="atlas.html"]')?.remove()
   const start=one('#entryURL')
   start.textContent=root.href
-  tools.querySelector('p').replaceChildren('將網址貼給 AI，告訴它地區、年份和想比較的指標。',link('handoff.html','幫我整理提問 →'))
+  tools.querySelector('p').replaceChildren('把網址和問題貼給 AI。站內資料不足時，請能連網的 AI 查找外部原表，和你討論後再製圖。',link('handoff.html','幫我整理提問 →'))
   if(maps)maps.textContent='數值與製圖連結'
   const samples=one('#home .row a[href="charts.html"]')
   if(samples)samples.hash='catalog'

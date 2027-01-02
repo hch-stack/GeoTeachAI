@@ -1,4 +1,5 @@
 """Small script-free paths to existing tables. Copy only registered chart URLs."""
+from source_policy import POLICY
 import csv
 import wdi47
 import catalog47
@@ -263,7 +264,7 @@ def publish():
     import selection50
     selection50.start()
     result['catalog']=dict(index=BASE+'catalog.json',html=BASE+'catalog.html',count=len(cards))
-    save(OUT/'index.json',dict(start=BASE+'start.txt',guide='全庫每卡都有 menu。先讀查證範圍與限制，依 labels 選同鍵 routes 的完整網址。過長改讀 parts，查無指定條件勿替代。分頁先讀 mini 精簡清單。catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結。世界指標另讀 menu 的 limit 與 routes，依年或經濟體選原網址。或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
+    save(OUT/'index.json',dict(start=BASE+'start.txt',external_source_policy=POLICY,guide='全庫每卡都有 menu。先讀查證範圍與限制，依 labels 選同鍵 routes 的完整網址。過長改讀 parts，查無指定條件勿替代。分頁先讀 mini 精簡清單。catalog 涵蓋全庫，其他入口為重疊的專題速查。按 group 選分頁，讀原值、查證狀態與設定。依主題讀 index，世界統計再選 topic，清單過長改讀 parts 後選分頁 index。開 url 讀原值及圖表連結。世界指標另讀 menu 的 limit 與 routes，依年或經濟體選原網址。或讀 settings 的 sources、quality、csv 與 settings.plots 或 charts。選中相符的參數原樣交付，查無同年同尺度地圖需明說。',subjects=result,world_terms=BASE+'terms.json',world_methods=BASE+'methods.json',world_audit=SITE+'guide/wdi48.json'))
     page('index','查數值與製圖','從原表查證，再選適合的地圖或圖表。',[section('依主題查詢',[
         link(BASE+'catalog.html','跨主題速查'),link(BASE+'farm.html','臺灣農業'),link(BASE+'cities.html','城市氣候'),link(BASE+'world.html','世界統計')])])
 

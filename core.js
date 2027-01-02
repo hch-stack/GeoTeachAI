@@ -63,6 +63,7 @@ function browse(idx,rows){
   filter()
  }).catch(()=>{})
 }
+const sourceGuidance='站內不足或讀取受阻，主動搜尋政府、國際組織或研究機構原表。分列站內外來源與網址，核對年份、範圍、定義及單位，查證後先討論再製圖。替代須說明差異並經同意。無法查證明說，不猜數字。'
 async function copy(value){
  try{await navigator.clipboard.writeText(value);$('feedback').textContent='已複製，可以貼上。'}
  catch{$('feedback').textContent=value}
@@ -153,7 +154,7 @@ function shareRows(c,table,places){
    return
   }
   const chart=c.charts[$('metric').value]
-  copy(['GeoTeachAI '+c.title,$('meta').textContent,c.limit,$('credit').textContent,
+  copy(['GeoTeachAI '+c.title,sourceGuidance,$('meta').textContent,c.limit,$('credit').textContent,
    ...new Set([c.source,...(c.sources||[]),c.page,c.html,c.json,c.paired_json]),
    '以下為 '+matches.length+' / '+rows.length+' 筆。'+(matches.length<rows.length?'僅為部分資料，不能推論全體排名。':''),
    columns,...matches,chart&&!filter.value.trim()&&'本站製圖 '+chart,
@@ -255,7 +256,7 @@ async function openCard(c,batch,translations,places){
  if(c.paired_page)companion(c.group==='climate'?c.paired_page+'&plot=compare':c.paired_page,'同站氣溫 '+(c.group==='baseline'?'1991–2020':'1961–1990'))
  $('json').href=c.json
  $('csv').hidden=true
- $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,c.page,c.html,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
+ $('copy').onclick=()=>copy(['請使用 GeoTeachAI '+c.title,sourceGuidance,c.page,c.html,c.json,...(c.paired_json?['同站另一期 '+c.paired_json]:[]),'請先核對期間、單位與來源。若無法讀取，請告訴我，不要猜數字。',c.charts[$('metric').value]||''].join('\n'))
  $('csv').hidden=false
  const keys=data.fields||Object.keys(data[0])
  const table=document.createElement('table')

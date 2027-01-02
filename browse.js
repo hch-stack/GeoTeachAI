@@ -1,6 +1,11 @@
 const get=id=>document.getElementById(id)
 document.querySelectorAll('[data-copy]').forEach(button=>button.onclick=async()=>{
  const target=get(button.dataset.copy)
+ // Add guidance to teaching prompts only. URLs and report drafts must remain verbatim.
+ if(/^(msg$|ask-|guide-|topic[0-9]|ai$|compare$)/.test(target.id) && !target.dataset.sourcePolicy){
+   target.prepend('站內不足或讀取受阻，主動搜尋政府、國際組織或研究機構原表。分列站內外來源與網址，核對年份、範圍、定義及單位，查證後先討論再製圖。替代須說明差異並經同意。無法查證明說，不猜數字。\n')
+   target.dataset.sourcePolicy='1'
+ }
  try{await navigator.clipboard.writeText(target.textContent);button.textContent=button.id==='copyDraft'?'已複製，請貼到 Google 表單':'已複製，請貼到 AI 對話'}
  catch{const d=target.closest('details');if(d)d.open=true;target.hidden=false;window.getSelection().selectAllChildren(target);button.textContent='請手動複製反白內容'}
 })

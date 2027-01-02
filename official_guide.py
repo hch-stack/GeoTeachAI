@@ -1,4 +1,5 @@
 """Build compact, static teacher and AI views without fetching external data."""
+from source_policy import POLICY
 import csv
 from official.flow import plan
 import hashlib
@@ -102,9 +103,9 @@ def publish():
         title=escape(label(r)+'（'+r['unit']+'）')
         page='<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+title+'</title><link rel="stylesheet" href="../guide.css"><a href="../">← 全部指標</a><h1>'+title+'</h1><p>選定年份後，展開「數值處理」可選其他年份或並列同年指標。未列地區不當成零。</p>'+''.join(rows)+'<p><a href="'+group+'.json">完整來源、署名、查核紀錄與製圖網址</a></p></html>'
         (ROOT/(path+'.html')).write_text(page)
-    dump('finder.json',dict(opts,comparison=BASE+'?官方=第一份完整名稱&比較=第二份完整名稱#map',series=items))
+    dump('finder.json',dict(opts,external_source_policy=POLICY,comparison=BASE+'?官方=第一份完整名稱&比較=第二份完整名稱#map',series=items))
     summary=f'{len(groups)} 項指標 · {len(sources)} 份年度表 · {sum(r["rows"] for r in sources.values()):,} 筆'
-    start=(ROOT/'start.part').read_text().replace('@@DATA@@',summary).replace('@@LIST@@',''.join(quick))
+    start=(ROOT/'start.part').read_text().replace('@@POLICY@@',POLICY).replace('@@DATA@@',summary).replace('@@LIST@@',''.join(quick))
     (ROOT/'start.html').write_text(start)
     htmltext='<p>'+summary+'</p>'+''.join('<details><summary>'+t+'（'+str(len(rows))+'）</summary><ul>'+''.join(sorted(rows))+'</ul></details>' for t,rows in sorted(html.items()))
     p=ROOT/'index.html'

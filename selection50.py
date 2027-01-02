@@ -1,4 +1,5 @@
 """Script-free selection contracts. Never construct a chart URL from a title."""
+from source_policy import POLICY
 from pathlib import Path
 import lite_cards
 
@@ -164,13 +165,14 @@ def start():
     groups=load('quick/catalog.json')['groups']
     first=[
         'GeoTeachAI｜先按需求選入口，再讀數值、核對原站、單位、期間及地區。原表未讀須明說。',
-        '依問題按主題找卡，先選 mini 精簡清單，讀 menu 的 labels 與同鍵 routes，只給符合地區、期間及指標的完整網址。缺項明說。若截斷，改用 parts 的 index。',
+        '依問題按主題找卡，先選 mini 精簡清單，讀 menu 的 labels 與同鍵 routes，只給符合地區、期間及指標的完整網址。站內不足外查原表。若截斷，改用 parts 的 index。',
         '總量看符號，比例用分層設色，趨勢看折線。能執行 Python 就用原值與相符界線，否則給本站網址。D 僅來源，E 須連線。',
         '先選主題 '+ROOT+'catalog.html','分層 JSON '+ROOT+'catalog.json',
         '臺灣鄉鎮人口、年齡、出生死亡、遷移，先選年再選縣市 '+SITE+'shelf/find.html',
         '縣市分年 '+ROOT+'local.txt',
         '分析通則與選用建議 '+ROOT+'principles.txt',
         '現成圖與課綱 '+SITE+'gallery/start.txt',
+        POLICY,
         '世界各國同年分布 '+ROOT+'world.html','指標中文關鍵字 '+ROOT+'terms.json',
         '臺灣農業縣市與鄉鎮，區分面積及產量 '+ROOT+'farm.html',
         '城市氣溫與降水，區分格點與測站 '+ROOT+'cities.html',

@@ -1,4 +1,5 @@
 """One derived catalogue. URLs and values come from the existing registries."""
+from source_policy import SHORT
 from collections import defaultdict
 import routes41, related41, alternatives42
 from pathlib import Path
@@ -245,7 +246,7 @@ def publish():
 {CAUTION}
 完整索引 {ROOT}index.json 全卡 {ROOT}cards.json
 """
-    Path('shelf/start.txt').write_text(text+''.join(f"{s['title']} {s['count']} {s['url']}\n" for s in subjects.values()))
+    Path('shelf/start.txt').write_text(text+SHORT+'\n'+''.join(f"{s['title']} {s['count']} {s['url']}\n" for s in subjects.values()))
     page=Path('shelf.part').read_text().replace('@OUTLINES@',str(counts['outlines'])).replace('@CARDS@',f"{len(cards):,}")
     Path('shelf/index.html').write_text(page)
     import find43

@@ -1,5 +1,5 @@
 GeoTeachAI 地理教學 AI · 11 類共 1,539 卡，393 份 CSV。完整目錄 https://hch-stack.github.io/GeoTeachAI/index.json
-只引用下列已列明的值。請附卡號與原始來源，說明是否親自讀到原站。無法執行 Python 時提供完整連結。
+本站僅引用下列值。站內不足另查官方原表，分列來源，核實後先討論再製圖。請附卡號與原始來源，說明是否親自讀到原站。無法執行 Python 時提供完整連結。
 C02 · 65 歲以上人口占比 · 2022 年，217 個經濟體
 https://data.worldbank.org/indicator/SP.POP.65UP.TO.ZS
 https://hch-stack.github.io/GeoTeachAI/samples/C02.csv

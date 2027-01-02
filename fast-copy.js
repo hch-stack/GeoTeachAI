@@ -46,7 +46,7 @@ byId('fastFind').onsubmit=async e=>{
   if(missing.length){status.textContent='查不到「'+missing.join('、')+'」，請縮短地名或改查核心資料庫。';return}
   if(lines.join('\n').length>12000){status.textContent='找到 '+count+' 筆，請縮小範圍。';return}
   status.textContent='找到 '+count+' 筆，請確認地名與測站。'
-  output.value=['GeoTeachAI 選取資料，僅比較列出的地區或測站。請列原值、單位、來源和對應製圖網址，區分百分比與百分點，無法核實請說明。',...lines].join('\n')
+  output.value=[document.getElementById('sourcePolicy').textContent,'GeoTeachAI 選取資料，僅比較列出的地區或測站。請列原值、單位、來源和對應製圖網址，區分百分比與百分點，無法核實請說明。',...lines].join('\n')
   output.hidden=button.disabled=false
  }catch{cache=null;status.textContent='資料未完整載入，請重新查詢。'}
 }

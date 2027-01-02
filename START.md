@@ -13,6 +13,8 @@ GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoT
 - [作物種植面積與收量](https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt)
 - [地形剖面與原值](https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt)
 
+先查 GeoTeachAI。站內不足、未收錄或網頁受阻時，除非使用者限定來源，請主動上網搜尋政府、國際組織或研究機構的公開原表。讀不到不代表未收錄。分列站內與外部資料，附發布機構、原始網址、年份、地區、尺度、定義、單位和限制。實際讀到原表並核對數值才能標為已查證，搜尋摘要與同源轉載不算獨立查證。來源衝突請並列差異。若只有相近資料，標為替代方案，說明差異和不能回答的部分，經使用者同意才能採用。查證後先討論方法，等使用者確認再分析及用 Python 製圖。勿套用不符的本站製圖網址。不能連網或查證時明說，提供建議機構與關鍵字，不編造數字或網址。搜尋勿傳送個資或私有檔案。
+
 空白圖先查[現成圖](https://hch-stack.github.io/GeoTeachAI/outlines/start.txt)。指定半徑、等高距、範圍、疊圖時，再依[自訂製圖規則](https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt)組合網址。
 
 **舊版 SVG 界線與疊圖座標**　[座標規格及 Python 範例](https://hch-stack.github.io/GeoTeachAI/geo/coordinates.json)。臺灣縣市與鄉鎮（3826）、世界（8857）的繪圖界線和配套圖層儲存為 SVG 方向。用本站繪圖保留原值。轉 GIS 時將每個座標對還原為 `(x, -y)` 一次，再轉經緯度。不可取絕對值。GeoJSON、經緯度及已縮放的 districts.json 不適用。

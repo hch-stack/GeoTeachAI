@@ -1,4 +1,5 @@
 """Build self-contained, text-first evidence packs from the existing catalogue."""
+from source_policy import POLICY, SHORT
 import csv
 import json
 import re
@@ -92,7 +93,7 @@ def front(site,packets):
     rain=next(s for s in Path('inquiry/guide.txt').read_text().splitlines() if s.endswith('/Taiwan_precp.html'))
     rice_map=next(r['url'] for r in packets['FARMRICEC']['routes'] if r['params']['metric']=='稻穀總產量')
     example=' '.join(n[3:]+kg for n,_,_,kg in packets['FARMRICET']['rows'] if n.startswith('花蓮縣'))
-    intro=['跨資料查證 v38｜多表比較，先列來源、年份、單位、缺值及共同範圍。網址不同不證明獨立。無法讀下一頁請下載「交給我的 AI」多份資料合併檔。',
+    intro=['跨資料查證 v38｜多表比較，先列來源、年份、單位、缺值及共同範圍。網址不同不證明獨立。站內不足外查官方原表，核實後先討論再製圖。',
            '跨主題先讀合併表或點主題再點卡號 '+site+'read.html',
            '全庫組合與核對 '+LINK+'start.txt',
            '中央氣象署 C11 測站 1991–2020｜站名 緯度 海拔m 年均溫°C 12月 1月 2月 年降水mm（常年值，非預報，臺北曾遷站）',
@@ -247,5 +248,5 @@ def publish(cards,groups,packets):
         start.append(label+' '+LINK+key+'.txt')
 
     if set(index)!=set(cards):raise ValueError('主題目錄與資料庫不一致')
-    (ROOT/'index.json').write_text(json.dumps(dict(guide=RULES,start=LINK+'start.txt',cards=index),ensure_ascii=False,separators=(',',':'))+'\n')
-    save('start.txt',start)
+    (ROOT/'index.json').write_text(json.dumps(dict(external_source_policy=POLICY,guide=RULES,start=LINK+'start.txt',cards=index),ensure_ascii=False,separators=(',',':'))+'\n')
+    save('start.txt',[start[0],SHORT,*start[1:]])
