@@ -12,6 +12,7 @@ Python 0–14歲 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plo
 Python 15–64歲 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=age15_64
 Python 65歲以上 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=age65
 Python 年底人口 https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2019&plot=population
+全臺鄉鎮市區 CSV https://hch-stack.github.io/GeoTeachAI/library/data/ages/AGE2019.csv
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 行政區	代碼	期間	年底人口	0–14歲	15–64歲	65歲以上	高齡占比 (%)	扶養比（每百人）
 連江縣南竿鄉	09007010	2019	7599	978	5749	872	11.48	32.18

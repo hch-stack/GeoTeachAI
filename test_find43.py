@@ -58,6 +58,26 @@ class QuickHTML(unittest.TestCase):
                 self.assertEqual(len(expected),len(LABELS))
                 self.assertEqual({u for u in doc.urls if '&county=' in u},expected)
 
+    def test_local_downloads(self):
+        for year in range(2018,2026):
+            downloads=set()
+            for prefix in ('AGE','TWA'):
+                key=prefix+str(year)
+                url=load(f'quick/draw/{key}.json')['csv']
+                self.assertTrue(Path(url.removeprefix(SITE)).is_file())
+                self.assertIn(url,Path(f'answers/{key}.txt').read_text())
+                downloads.add(url)
+            self.assertEqual(len(downloads),2)
+            self.assertTrue(downloads<=Reader(f'explore/{year}.html').urls)
+            paths=list(Path('explore').glob(f'{year}-*.html'))
+            self.assertEqual(len(paths),22)
+            for path in paths:
+                first=path.read_bytes()[:1024]
+                for url in downloads:
+                    self.assertIn(url.encode(),first,path)
+                self.assertIn(b'plot=senior_pct',first,path)
+                self.assertTrue(downloads<=Reader(str(path)).urls)
+
     def test_blank(self):
         urls = set()
         for path in Path('shelf').glob('blank-*.html'):

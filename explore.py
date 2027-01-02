@@ -69,6 +69,12 @@ def towns():
         age,flow=f'AGE{year}',f'TWA{year}'
         ah,ar=dataset(age)
         fh,fr=dataset(flow)
+        downloads=[]
+        for header,label in [(ah,'年底分齡人口'),(fh,'全年人口登記')]:
+            url,=[s.rsplit(' ',1)[1] for s in header.splitlines() if s.startswith('全臺鄉鎮市區 CSV ')]
+            assert url.startswith(BASE+'library/data/') and Path(url.removeprefix(BASE)).is_file()
+            downloads.append(a(label,url))
+        csv_links=f'<p>下載 {year} 年全臺鄉鎮市區 CSV　'+' · '.join(downloads)+'</p>'
         other={r[1]:r for r in fr}
         assert len(other)==len(fr)==len(set(r[1] for r in ar))==len(ar)==368
         counties=defaultdict(list)
@@ -95,7 +101,7 @@ def towns():
         top+=f'<p>{a("全臺年底年齡結構",BASE+"digest/"+age+".html")}　{plots(age)}</p><p>{a("全臺全年登記",BASE+"digest/"+flow+".html")}　{plots(flow)}</p>'
         top+='<p>高齡占比為 65 歲以上占總人口百分比。扶養比為每百名 15–64 歲人口對應的幼年與高齡人數。自然增減為出生減死亡，淨遷移為遷入減遷出，含初設戶籍，可重複登記。兩者相加未必等於年底人口變化。</p>'
         top+='　'.join(a(c,f'{year}-{c}.html') for c in counties)
-        page(str(year),f'{year} 年鄉鎮人口與遷移',top)
+        page(str(year),f'{year} 年鄉鎮人口與遷移',top+csv_links)
         shared=top
         for i,(c,rows) in enumerate(counties.items()):
             charts=[(line.split(' ',1)[1].rsplit(' ',1)) for line in (ah+'\n'+fh).splitlines() if line.startswith('Python ')]
@@ -104,10 +110,12 @@ def towns():
             work=workers[c]
             dep=(total-work)*100/work
             top=(f'<p>{c}合計　年底戶籍人口 {total:,} 人，65 歲以上 {old:,} 人（{old*100/total:.2f}%）。'
-                 f'扶養比 {dep:.2f}，由幼年與高齡共 {total-work:,} 人除以 15 至 64 歲人口 {work:,} 人後乘 100。</p>'
-                 f'<p>全年出生登記 {births:,} 人、死亡登記 {deaths:,} 人、淨遷移 {net:,} 人。全縣市依人數合計後計算。'
+                 f'扶養比 {dep:.2f}，由幼年與高齡共 {total-work:,} 人除以 15 至 64 歲人口 {work:,} 人後乘 100。</p>')
+            flow_note=(f'<p>全年出生登記 {births:,} 人、死亡登記 {deaths:,} 人、淨遷移 {net:,} 人。全縣市依人數合計後計算。'
                  '未提供年中人口，不能據此計算粗出生率。</p>')
+            top+=csv_links
             top+=f'<p>只畫{c}鄉鎮市區（瀏覽器需開啟 JavaScript） · {local}</p><p>內政部戶政司 · {sources}。出生與死亡按登記年計，並非發生年。逐月原表核對僅涵蓋出生與死亡，未核對遷移。高齡占比為年底 65 歲以上戶籍人口除以年底戶籍人口。</p>'
+            top+=f'<p>下載後，請在名稱欄（name）篩選開頭為「{c}」的資料，代碼欄（code）請保留前導零。</p>'+flow_note
             if year==2025 and c=='臺中市':
                 top+=a('現成高齡占比圖',BASE+'C49.svg')+' · '+a('黑白版',BASE+'C49-bw.svg')
             top+=f'<h2 id="c{i}">{c}</h2><div class="scroll"><table><caption>{year} 年 · 人口以人計，全年按登記數計</caption><tr>'+''.join('<th>'+s+'</th>' for s in ['行政區','年底人口','65歲以上','高齡占比%','扶養比','自然增減','淨遷移','出生登記','死亡登記'])+'</tr>'

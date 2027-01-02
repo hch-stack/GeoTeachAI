@@ -74,8 +74,10 @@ def publish():
     from digest import Digest
     digest=Digest(groups)
     import wdi47
-    def register(k,g,theme,title,head,cols,rows,charts):
+    def register(k,g,theme,title,head,cols,rows,charts,download=None):
         digest.card(k,g,theme,title,head,cols,rows,charts,clean)
+        if download:
+            head=[*head, "全臺鄉鎮市區 CSV "+download]
         assert k not in registry
         header='\n'.join([title+' · '+k,*filter(None,head),RULE])
         names=pages(k,header,('\t'.join(map(clean,row)) for row in rows),'\t'.join(map(clean,cols)))
@@ -113,7 +115,8 @@ def publish():
                 if k=='WB-SP.POP.TOTL':head.append('2010–2024 各國人口折線圖 '+dest('population'))
             for field,url in c['charts'].items():
                 head.append('Python '+c.get('indicators',{}).get(field,LABELS.get(field,field))+' '+url)
-            register(k,g,c['theme'],title,head,cols,rows,[(line.rsplit(' ',1)[0],line.rsplit(' ',1)[1]) for line in head if line and line.startswith('Python ')])
+            register(k,g,c['theme'],title,head,cols,rows,[(line.rsplit(' ',1)[0],line.rsplit(' ',1)[1]) for line in head if line and line.startswith('Python ')],
+                     download=c['csv'] if g in ('ages','annual') else None)
     for topic in read('index.json')['topics']:
         groups['original-'+Path(topic['file']).stem]=topic['topic']
     import map_finder

@@ -14,6 +14,7 @@ Python 遷入 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2020&plot=m
 Python 遷出 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2020&plot=move_out
 Python 淨遷移 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2020&plot=net_moves
 Python 自然增減 https://hch-stack.github.io/GeoTeachAI/core.html?id=TWA2020&plot=natural_change
+全臺鄉鎮市區 CSV https://hch-stack.github.io/GeoTeachAI/library/data/annual/TWA2020.csv
 本站整理值與原站須分開標示。缺值不可當零。跨年先核對尺度、單位與定義。圖表請複製符合條件的完整網址。
 行政區	代碼	期間	出生登記	死亡登記	自然增減	遷入	遷出	淨遷移
 連江縣南竿鄉	09007010	2020	75	39	36	544	541	3
