@@ -52,3 +52,7 @@ main.map-picker{display:grid;grid-template-columns:minmax(310px,31%) minmax(0,1f
  .map-picker .actions{gap:6px}
  .map-picker .actions :is(button,.btn){font-size:14px;padding:8px 9px}
 }
+
+body .map-modes a.tw-quick-map{grid-column:1/-1;flex-wrap:wrap;gap:3px 14px;padding:10px 12px;text-align:center;background:#fff;border:1px solid #cadccd;color:#20543f}
+body .map-modes .tw-quick-map small{display:block;white-space:normal;max-width:100%;font:400 14px/1.55 system-ui,sans-serif;text-wrap:balance}
+body .map-modes a.tw-quick-map:is(:hover,:focus-visible){background:#e2eee4;border-color:#548567}

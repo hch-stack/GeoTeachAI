@@ -23,6 +23,16 @@ export function modeBar(target,selected){
     item.append(label)
     bar.append(item)
   })
+  if(!location.pathname.endsWith('/official/start.html')){
+    const taiwan=document.createElement('a')
+    taiwan.className='tw-quick-map'
+    taiwan.href='https://map.hgeoh.com/zh-tw/'
+    taiwan.target='_blank'
+    taiwan.rel='noopener noreferrer'
+    taiwan.innerHTML='<strong>快速製作臺灣地圖 ↗</strong><small>等高線、通用電子地圖、經建版地形圖、衛星影像</small>'
+    taiwan.setAttribute('aria-label',taiwan.textContent+'（另開分頁）')
+    bar.append(taiwan)
+  }
   target.before(bar)
 }
 if(location.pathname.endsWith('/blank.html')){
