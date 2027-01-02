@@ -1,0 +1,15 @@
+GeoTeachAI 現成圖庫｜svg 主圖、bw 黑白、practice 練習。csv 原值、geojson 圖層、edit 重新製圖。未列即未附。
+課綱索引是延伸參考，請核對地點、尺度與年份。原圖署名及授權見圖中註記與來源。
+臺灣、世界與區域底圖｜河川、洋流、板塊、玉山等高線 https://hch-stack.github.io/GeoTeachAI/gallery/base.txt
+地形剖面、地震、氣候與降水樣線 https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt
+氣候分區、降水分布、尼羅河與板塊震央 https://hch-stack.github.io/GeoTeachAI/gallery/physical.txt
+城市氣候與區域對照 https://hch-stack.github.io/GeoTeachAI/gallery/climate.txt
+人口與高齡化 https://hch-stack.github.io/GeoTeachAI/gallery/people.txt
+農業面積、收量與歷年產量 https://hch-stack.github.io/GeoTeachAI/gallery/farm.txt
+臺灣各縣市的鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/county.txt
+單一鄉鎮市區底圖 https://hch-stack.github.io/GeoTeachAI/gallery/town.txt
+各國與地區底圖、一級行政區參考界線 https://hch-stack.github.io/GeoTeachAI/gallery/country.txt
+越南一級行政區 https://hch-stack.github.io/GeoTeachAI/gallery/admin.txt
+依課綱代碼 https://hch-stack.github.io/GeoTeachAI/gallery/lessons.txt
+完整 JSON https://hch-stack.github.io/GeoTeachAI/gallery/index.json
+教師找圖 https://hch-stack.github.io/GeoTeachAI/gallery/index.html

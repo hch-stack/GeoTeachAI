@@ -70,7 +70,7 @@ a[download]{{font-weight:650}}summary{{cursor:pointer}}details{{margin-top:1rem;
 <main id="top"><a href="../">GeoTeachAI 地理教學 AI</a>
 <h1>現成教學圖表</h1>
 <p>本頁 {len(records)} 組統計圖及兩張疊圖。點圖名預覽彩圖，選彩色或黑白下載。列印時請按紙張大小縮放並保留圖源。</p>
-<nav><a href="../nature42/index.html">氣候與河川</a><a href="../boundary42/index.html">各國行政區</a><a href="../farm42/index.html">農作物比較</a></nav>
+<nav><a href="../gallery/index.html">現成圖庫</a><a href="../nature42/index.html">氣候與河川</a><a href="../boundary42/index.html">各國行政區</a><a href="../farm42/index.html">農作物比較</a></nav>
 <nav><a href="#tw">臺灣縣市</a><a href="#plates">板塊與震央</a>{nav}<a href="index.json">統計圖 JSON 目錄</a></nav>
 <section id="tw"><h2>臺灣縣市</h2>
 <article><a href="tropic.svg">臺灣縣市界與北回歸線｜無地名</a>

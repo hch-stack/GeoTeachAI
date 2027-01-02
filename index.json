@@ -553,6 +553,7 @@
     "direct_maps": "https://hch-stack.github.io/GeoTeachAI/shelf/find.html",
     "quick_topics": "https://hch-stack.github.io/GeoTeachAI/quick/index.json",
     "chart_selection": "https://hch-stack.github.io/GeoTeachAI/quick/start.txt",
+    "figures": "https://hch-stack.github.io/GeoTeachAI/gallery/start.txt",
     "nature_transects": "https://hch-stack.github.io/GeoTeachAI/nature46/index.json",
     "paired_climate": "https://hch-stack.github.io/GeoTeachAI/atlas45/index.json",
     "lesson_html": "https://hch-stack.github.io/GeoTeachAI/lessons/",

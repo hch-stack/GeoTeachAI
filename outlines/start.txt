@@ -13,6 +13,7 @@ https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town&mark=63000010:甲
 中心取 GeoNames 1665181（東經 120.95727°、北緯 23.47°）。Mapzen Skadi 1 角秒高程格網，等高距 100 公尺，每 500 公尺加粗。MultiLineString 的 properties.elev_m 為公尺。僅供地形判讀。要改半徑、等高距或加入其他圖層請改用自訂疊圖。
 
 先依問題選一份短目錄，逐行讀 ID 和名稱。請照錄 ID，保留大小寫及前導零。
+各國外框及一級界線分列。依圖庫三碼可查 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-{ID}.json 的 admin1（如 JPN），先查版本及限制。
 國家與地區 https://hch-stack.github.io/GeoTeachAI/outlines/country.txt
 世界與區域 https://hch-stack.github.io/GeoTeachAI/outlines/region.txt
 臺灣縣市內鄉鎮界 https://hch-stack.github.io/GeoTeachAI/outlines/county.txt

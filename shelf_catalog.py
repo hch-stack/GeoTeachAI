@@ -100,6 +100,8 @@ def publish():
             item['stat']=stats[slug]['url']
         overlays[m['id']].append(item)
     static={k:[SITE+k+'.svg',SITE+k+'-bw.svg'] for k in ['C49','R3901']}
+    import figure_library
+    gallery_ids=figure_library.ed_sources()
     county_rows=load('library/data/annual/TWA2025.json')
     counties=sorted({r['name'][:3] for r in county_rows})
     assert len(counties)==22
@@ -188,6 +190,7 @@ def publish():
         # Rendering options come last so small readers see scope and evidence first.
         record['settings']=settings
         record['limit']=library_contract.restrictions(key,record['limit'])
+        if key in gallery_ids:record['gallery']=figure_library.card_link(key)
         selection50.publish(group,record,registry)
         save('shelf/item/'+key+'.json',record)
     save('shelf/cards.json',directory)
@@ -216,6 +219,7 @@ def publish():
          settings=dict(studio=SITE+'studio/maps.json',statistics=SITE+'api/stat-all.json',charts=SITE+'api/charts.json',core=SITE+'core/index.json'),
          sources=SITE+'official/sources.json',quality=SITE+'guide/quality.json',topics=SITE+'guide/topics.json',groups=subjects))
     text=f"""GeoTeachAI｜找圖、找資料、查證。{POLICY}
+統一地理圖庫 {SITE}gallery/start.txt
 全庫選圖與原值 {SITE}quick/start.txt
 缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 {ROOT}alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 {ROOT}routes.txt

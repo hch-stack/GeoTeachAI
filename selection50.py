@@ -1,5 +1,6 @@
 """Script-free selection contracts. Never construct a chart URL from a title."""
 from pathlib import Path
+import lite_cards
 
 from library_contract import facts, registration_months
 from catalog47 import plot_label
@@ -7,7 +8,7 @@ from teaching_guide import SITE, load, save
 
 ROOT=SITE+'quick/'
 OUT=Path('quick/draw')
-HOW='先核對指標、地區、時間、單位及來源。依 labels 選取同鍵 routes 原網址，不能拿預設圖代替指定條件。缺值不補零。'
+HOW='labels、routes 同鍵。缺值不補零。'
 TYPES={
     'line':('折線圖','看同一地區隨時間的變化，先核對量尺與缺年。'),
     'map':('分層設色圖','以同一分母定義比較空間分布，跨圖比較要使用相同級距。'),
@@ -79,7 +80,7 @@ def finish(group,c,menu):
               quality=quality['code'],check=quality['label'],source=c['sources'][0],
               csv=c['csv'],values=SITE+'digest/'+k+'.html' if c['csv'] else None,
               settings=SITE+'shelf/item/'+k+'.json',guide=HOW,chart=menu['chart'],limit=menu['limit'])
-    if not menu['routes']:meta['guide']='無直接製圖網址。'+menu['limit']
+    if not menu['routes']:meta['guide']='未登錄本站圖址。'
     if 'county_links' in c:meta['county_links']=c['county_links']
     if group=='annual':
         migration=[s for s in c['sources'] if s.endswith('/77144')]
@@ -93,7 +94,7 @@ def finish(group,c,menu):
     if k=='G-WB5104':meta['related_menu']=ROOT+'draw/WB-AG.LND.PRCP.MM.json'
     if c['ready']:meta['ready']=c['ready']
     if c['settings']['maps'] and quality['code'] not in ('D','E'):
-        meta['overlays']='只用 settings 內 settings.maps 已列明的區域、指標及圖層。'
+        meta['overlays']='本站選項見 settings.maps。'
     if group=='world':
         # Year-only legacy menus originally supplied an empty labels object.
         if not menu['labels']:menu['labels']={s:s+' 年' for s in menu['routes']}
@@ -103,7 +104,9 @@ def finish(group,c,menu):
         menu.pop(field,None)
     meta.update(facts=facts(group,c,menu['kind']),restrictions=c['limit'],
                 principles=ROOT+'principles.txt')
-    save(OUT/(k+'.json'),{**meta,**chunk(menu),**menu})
+    for field in ('gallery','lite'):menu.pop(field,None)
+    if c.get('gallery'):meta['gallery']=c['gallery']
+    lite_cards.publish({**meta,**chunk(menu),**menu},c)
 
 def publish(group,c,registry):
     k=c['id']
@@ -162,12 +165,19 @@ def start():
     first=[
         'GeoTeachAI｜資料與圖表圖書館。使用者及外部 AI 自選方法、工具和呈現方式。',
         '分層 JSON，按主題讀 index → mini → menu '+ROOT+'catalog.json',
+        '現成圖庫｜底圖、專題、黑白、練習與課綱 '+SITE+'gallery/start.txt',
+        'menu 如有 lite 即附 2 KiB 短卡。options 為標籤及原圖址，pages 依首末鍵選網址。多圖須核對指標、地區與年份。',
         '依主題瀏覽 '+ROOT+'catalog.html',
         '臺灣單一縣市人口與遷移，按年找各區數值和圖 '+ROOT+'local.txt',
         '地理知識與分析通則 '+ROOT+'principles.txt',
+
+        '測站常年值｜25 站氣溫、雨量、雨日及風速，新竹期間較短 '+SITE+'inquiry/normal.csv',
+        '測站來源及站址變動 '+SITE+'investigate/stations.txt',
+        '臺灣落花生與芒果｜縣市與鄉鎮種植面積、收量，未列不補零 '+SITE+'inquiry/1.txt',
+        '一級行政區圖資與適用限制 '+SITE+'boundary42/index.html',
         'menu 內 csv 是本站資料表，values 看數值，settings 查定義及授權。D 僅來源，E 須連線。check 與 proof 表明核對範圍，未讀原站宜註明。',
         '本站圖址見 labels 與同鍵 routes。選項過長可讀 parts 的 index，單一縣市另見 county_links。地區、年份、指標不合時可另行分析，無預設圖仍可查資料。',
-        'facts 列本表尺度、時段、列識別欄位和各欄缺值數，rows 為 null 表示無本站 CSV。upstream 僅列可辨識的上游代碼，不能推定獨立。rights_links 為已辨識的授權頁。',
+        'facts 列尺度、列鍵與缺值，詳情見 settings。上游代碼不同不能推定獨立。',
         '臺灣鄉鎮人口、年齡、出生死亡、遷移，先選年再選縣市 '+SITE+'shelf/find.html',
         '世界各國同年分布 '+ROOT+'world.html','指標中文關鍵字 '+ROOT+'terms.json',
         '臺灣農業縣市與鄉鎮，區分面積及產量 '+ROOT+'farm.html',

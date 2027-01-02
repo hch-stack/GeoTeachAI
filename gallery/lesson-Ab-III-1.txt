@@ -1,0 +1,5 @@
+臺灣鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-town.json
+臺灣縣市界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-county.json
+臺灣本島 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw.json
+臺灣本島高程分帶 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw_ranges.json
+臺灣本島主要河段 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw_rivers.json

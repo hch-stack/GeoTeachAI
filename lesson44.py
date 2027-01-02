@@ -127,6 +127,7 @@ class Lessons:
         if r['id'] in self.extracts:links.append(anchor(r['details'],'節錄與署名'))
         if 'figure' in r:
             f=r['figure']
+            links.append('延伸讀圖 · '+e(f['title'])+'（核對地區與期間）')
             links.extend([anchor(f['svg'],'現成圖'),anchor(f['bw'],'黑白圖')])
             if f.get('practice'):links.append(anchor(f['practice'],'練習圖'))
         if 'plot' in r:
@@ -227,5 +228,5 @@ class Lessons:
         for i,(stage,items) in enumerate(self.pages.items(),1):
             self.write('stage'+str(i),stage,''.join('<p>'+anchor(url,t)+'</p>' for t,url in items))
             menu.append('<p>'+anchor('stage'+str(i)+'.html',stage+' · '+str(len(items))+' 條')+'</p>')
-        self.write('index','依學段找資料','<p>選學段與學習內容，先核對時間、適用範圍與限制。現成圖和製圖範例只呈現部分資料。</p>'+''.join(menu)+anchor('../api/lessons.json','逐條索引 JSON'))
+        self.write('index','依學段找資料','<p><a href="../gallery/index.html">依課綱找現成圖</a></p><p>選學段與學習內容，先核對時間、適用範圍與限制。現成圖和製圖範例只呈現部分資料。</p>'+''.join(menu)+anchor('../api/lessons.json','逐條索引 JSON'))
         dump('api/by-card.json',dict(self.backlinks))

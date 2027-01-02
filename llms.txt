@@ -2,6 +2,7 @@
 
 GeoTeachAI · 原目錄 1,539 張，另含核心資料。
 全庫選圖與查證 https://hch-stack.github.io/GeoTeachAI/quick/start.txt
+現成圖庫 https://hch-stack.github.io/GeoTeachAI/gallery/start.txt
 統計地圖與數值 https://hch-stack.github.io/GeoTeachAI/maps/
 全庫輕量版 https://hch-stack.github.io/GeoTeachAI/digest/
 依提問選資料 https://hch-stack.github.io/GeoTeachAI/explore/ 常用說法 https://hch-stack.github.io/GeoTeachAI/explore/topics.json

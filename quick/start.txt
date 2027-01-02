@@ -1,11 +1,17 @@
 GeoTeachAI｜資料與圖表圖書館。使用者及外部 AI 自選方法、工具和呈現方式。
 分層 JSON，按主題讀 index → mini → menu https://hch-stack.github.io/GeoTeachAI/quick/catalog.json
+現成圖庫｜底圖、專題、黑白、練習與課綱 https://hch-stack.github.io/GeoTeachAI/gallery/start.txt
+menu 如有 lite 即附 2 KiB 短卡。options 為標籤及原圖址，pages 依首末鍵選網址。多圖須核對指標、地區與年份。
 依主題瀏覽 https://hch-stack.github.io/GeoTeachAI/quick/catalog.html
 臺灣單一縣市人口與遷移，按年找各區數值和圖 https://hch-stack.github.io/GeoTeachAI/quick/local.txt
 地理知識與分析通則 https://hch-stack.github.io/GeoTeachAI/quick/principles.txt
+測站常年值｜25 站氣溫、雨量、雨日及風速，新竹期間較短 https://hch-stack.github.io/GeoTeachAI/inquiry/normal.csv
+測站來源及站址變動 https://hch-stack.github.io/GeoTeachAI/investigate/stations.txt
+臺灣落花生與芒果｜縣市與鄉鎮種植面積、收量，未列不補零 https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt
+一級行政區圖資與適用限制 https://hch-stack.github.io/GeoTeachAI/boundary42/index.html
 menu 內 csv 是本站資料表，values 看數值，settings 查定義及授權。D 僅來源，E 須連線。check 與 proof 表明核對範圍，未讀原站宜註明。
 本站圖址見 labels 與同鍵 routes。選項過長可讀 parts 的 index，單一縣市另見 county_links。地區、年份、指標不合時可另行分析，無預設圖仍可查資料。
-facts 列本表尺度、時段、列識別欄位和各欄缺值數，rows 為 null 表示無本站 CSV。upstream 僅列可辨識的上游代碼，不能推定獨立。rights_links 為已辨識的授權頁。
+facts 列尺度、列鍵與缺值，詳情見 settings。上游代碼不同不能推定獨立。
 臺灣鄉鎮人口、年齡、出生死亡、遷移，先選年再選縣市 https://hch-stack.github.io/GeoTeachAI/shelf/find.html
 世界各國同年分布 https://hch-stack.github.io/GeoTeachAI/quick/world.html
 指標中文關鍵字 https://hch-stack.github.io/GeoTeachAI/quick/terms.json

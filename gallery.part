@@ -1,0 +1,38 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>現成圖庫｜GeoTeachAI</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f0;color:#20382d;font:16px/1.6 system-ui,"Microsoft JhengHei",sans-serif}
+main{max-width:850px;margin:auto;padding:24px 18px 64px}nav{border-bottom:1px solid #ccd7cc;padding-bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:10px}nav b{font-size:20px}nav a{text-decoration:none}small,p{color:#526253;font-size:15px}h1{font-size:32px;margin:28px 0 4px}p{margin:4px 0 16px}a{color:#105f4a;overflow-wrap:anywhere;text-underline-offset:3px}
+input,select{padding:10px;border:1px solid #a3bbae;border-radius:9px;font:inherit;color:inherit;background:white}input{flex:1;min-width:0}#tools{gap:8px;margin-bottom:12px;display:flex}#tools[hidden]{display:none}
+.group{background:white;border:1px solid #dae3da;border-radius:12px;margin:10px 0;overflow:hidden}
+summary{cursor:pointer;color:#25513b}.group>summary{padding:15px 18px;font-weight:650}.group[open]>summary{background:#e3eddf}span{float:right;font-weight:400;font-size:14px}article{border-top:1px solid #dde5dc;padding:14px 18px}
+article div{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}article div a{border:1px solid #c4d3c9;text-decoration:none;padding:5px 10px;border-radius:7px}article div a:first-child{background:#26543c;color:white}article summary{font-size:14px}article details{margin-top:8px}h3{font-size:17px;margin:0}small a{white-space:nowrap}summary:hover,a:hover{filter:brightness(.85)}
+@media(max-width:540px){main{padding:15px 12px}input,select{width:100%}#tools{flex-wrap:wrap}input{flex-basis:100%}.group>summary{padding:13px}article{padding:13px}}
+</style>
+<main><nav><b><a href="../">GeoTeachAI</a></b><a href="../lessons/">依課綱找資料</a><a href="../studio.html">製圖工坊</a></nav>
+<h1>現成圖庫</h1>
+<p>選一張圖直接下載，或用原始資料重新製圖。課綱代碼供延伸閱讀，請核對活動所需的年份與範圍。</p>
+<div id="tools" hidden><input id="q" aria-label="搜尋圖庫" placeholder="輸入地名、主題或課綱代碼"><select id="format" aria-label="選擇圖版"><option value="">全部圖版</option><option>黑白版</option><option>學生練習</option><option>課綱參考</option></select></div>
+<small id="count" aria-live="polite"></small>
+@@CARDS@@
+<p>授權條件依各圖及來源標示。<a href="start.txt">AI 圖庫索引</a> · <a href="index.json">完整目錄 JSON</a> · <a href="../quick/principles.txt">地理分析通則</a></p></main>
+<script>
+const id=k=>document.getElementById(k),norm=s=>s.normalize('NFKC').replaceAll('台','臺').toLowerCase().replace(/\s/g,'');
+const groups=Array.from(document.querySelectorAll('.group'),g=>[g,Array.from(g.querySelectorAll('article'),a=>[a,norm(a.dataset.tags+a.querySelector('h3').textContent+(a.querySelector('small')?.textContent||''))])]);
+function filter(){
+ let total=0;const q=norm(id('q').value),type=id('format').value;
+ for(const [g,items] of groups){
+  let n=0;
+  for(const [a,t] of items){
+   a.hidden=!t.includes(q)||!!(type&&!a.textContent.includes(type));
+   if(!a.hidden)n++;
+  }
+  g.querySelector('span').textContent=n;g.hidden=!n;g.open=!!(q||type)&&n<=40;total+=n;
+ }
+ id('count').textContent=total?'共 '+total+' 組圖件':'找不到相符的圖，請更換關鍵字或選擇全部圖版。';
+}
+id('tools').hidden=false;
+id('q').oninput=id('format').onchange=filter;
+id('q').value=new URLSearchParams(location.search).get('q')||'';
+filter();
+</script></html>
