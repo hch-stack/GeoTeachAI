@@ -38,7 +38,7 @@ main.study{max-width:1020px;padding:clamp(20px,4vw,52px) 5% 48px;color:#214638}
 <header><nav><a href="./">GeoTeachAI</a><a href="handoff.html">交給我的 AI</a></nav></header>
 <main class="study">
 <h1>地理探究</h1>
-<p>複製提問，貼到自己的 AI。先看它找到的資料與建議，討論後再決定怎麼分析、畫什麼圖。</p>
+<p>複製提問，貼到自己的 AI。站內資料不足時，提問會請 AI 上網找可信來源。先核對資料，再一起決定怎麼分析、畫什麼圖。</p>
 <form>
 <label for="ask">你想研究什麼？</label>
 <textarea id="ask" rows="2" required maxlength="1500" placeholder="例如，臺灣東、西部的測站，冬季降雨有什麼差異？"></textarea>
@@ -69,7 +69,10 @@ main.study{max-width:1020px;padding:clamp(20px,4vw,52px) 5% 48px;color:#214638}
 </article>
 </div>
 <details><summary>複製時會一起帶入哪些說明？</summary>
-<p id="guide">請到 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 找資料及分析建議。先列出資料頁和原始來源、年份、地區、單位、缺值及使用限制。區分本站整理值與你已核對的原表，讀不到時請說明，別猜數字。提出適合的分析與製圖方法，說明各自能回答什麼，等我選定後再計算及製圖。使用 Python，附上來源與計算方式。若無法執行，請提供已確認符合需求的本站製圖連結，找不到就直說。空間分布相近無法單獨證明因果。</p>
+<div id="guide"><p>請先到 GeoTeachAI https://hch-stack.github.io/GeoTeachAI/ 找資料及分析建議。若站內未收錄、資料不足或網頁無法讀取，請說明遇到的情況，主動上網搜尋政府機關、國際組織或研究機構公開的原始資料。網頁打不開時，請勿斷言本站未收錄。</p>
+<p>先找符合問題的資料。若只有相近資料，請標為「替代方案」，說明年份、地區範圍、空間尺度或統計定義的差異，以及哪些問題仍無法回答。等我同意後才能替代。</p>
+<p>分列本站與外部資料，附發布機構、原始資料網址、年份、地區、單位、缺值及使用限制。區分本站整理值與實際核對過的原表。無法連網或查證時，請說明限制，提供建議查詢的機構與關鍵字，不要猜測數值或編造網址。</p>
+<p>提出分析與製圖方法，說明各自能回答什麼，等我選定後再用 Python 計算及製圖，附上來源與計算方式。若無法執行，請提供已確認符合需求的本站製圖連結，找不到就直說。空間分布相近無法單獨證明因果。</p></div>
 <p>範例另附資料網址與查證提醒，可自行核對<a href="comparedata/10008020.json">埔里人口表</a>、<a href="spatial/monthly/index.txt">測站月資料</a>或<a href="spatial/summary.txt">地震距離統計</a>。若 AI 打不開網頁，請改用<a href="handoff.html#manual">附上數值的方式提問</a>。</p></details>
 <details id="tools"><summary>自行操作跨年比較與空間分析工具</summary>
 <a href="compare.html">世界指標與跨年比較</a><a href="comparedata/index.html">鄉鎮與世界人口</a><a href="spatial/compare.html">兩地比較與查點</a><a href="spatial/explore.html">框選範圍與疊圖</a><a href="spatial/nature.html">地形與氣候</a><a href="spatial/lab.html">板塊邊界與地震</a><a href="spatial/index.html">完整空間分析工具與資料包</a><a href="inquiry.html">跨圖層讀圖探究</a>
