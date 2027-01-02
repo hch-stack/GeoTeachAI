@@ -1,0 +1,18 @@
+全球板塊｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+聚合、張裂與錯動型板塊邊界｜概念示意圖｜地Bb-Ⅴ-1
+箭頭長短不表示速度。例子只代表局部邊界，實際運動方向可能斜交，俯視圖未呈現隱沒深度。
+NOAA Ocean Exploration，What are the different types of plate tectonic boundaries?　GeoTeachAI 依概念繪製 https://oceanexplorer.noaa.gov/facts/plate-boundaries.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/models/margins.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/models/margins-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/models/margins-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/models/margins-blank.svg
+概念對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/models/margins.csv
+全球板塊邊界與地震震央｜實證地圖｜地Bb-Ⅴ-1 地Db-Ⅴ-3
+震央可重疊，規模類型可能不同。模型邊界不等同活動斷層，地震分布不能用來預測災損。
+USGS ComCat｜Natural Earth 1:110m｜PB2002 Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen · ODC-By 1.0 https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/society/pacific.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/society/pacific-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/society/pacific-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/society/pacific-blank.svg
+震央清單，板塊線另見圖層 https://hch-stack.github.io/GeoTeachAI/standard/society/pacific.csv
+圖層 https://hch-stack.github.io/GeoTeachAI/spatial/plates.geojson

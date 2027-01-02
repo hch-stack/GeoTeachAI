@@ -1,6 +1,62 @@
 {
-  "note": "課綱代碼供選圖參考。先看資料期間與限制。概念示意圖不能當觀測值，練習與空白版不含預設題目。",
+  "note": "課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。",
   "items": [
+    {
+      "id": "koppen",
+      "title": "全球氣候類型分布｜柯本五大類",
+      "unit": "全球氣候",
+      "source": "Beck et al. (2023) · doi.org/10.6084/m9.figshare.21789074.v2 · CC BY 4.0｜GeoTeachAI 合併細類並製圖。",
+      "url": "https://api.figshare.com/v2/articles/21789074/versions/2",
+      "limit": "依氣溫與降水將 30 個細類合併為五大類。白色為海洋或無資料。0.5° 格網可能略去小島及局部高山氣候。",
+      "codes": [
+        "地Ba-Ⅴ-3",
+        "地Ba-Ⅴ-4"
+      ],
+      "category": "實證地圖",
+      "level": "必備",
+      "course_refs": {
+        "地Ba-Ⅴ-3": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-3.json",
+        "地Ba-Ⅴ-4": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-4.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#koppen",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/climate.txt"
+    },
+    {
+      "id": "wind-cells",
+      "title": "行星風系與三圈環流",
+      "unit": "全球氣候",
+      "source": "英國氣象局 Met Office · Global circulation patterns｜GeoTeachAI 整理繪製。",
+      "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/atmosphere/global-circulation-patterns",
+      "limit": "理想化的緯向平均模型。氣壓帶位置會隨季節移動，地形與海陸分布也會改變局部風向。",
+      "codes": [
+        "地Ba-Ⅴ-2"
+      ],
+      "category": "理論模型",
+      "level": "必備",
+      "course_refs": {
+        "地Ba-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#wind-cells",
+      "csv_content": "概念對照，非觀測",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/climate.txt"
+    },
     {
       "id": "world-rain",
       "title": "世界氣候比較｜降水的季節分布",
@@ -27,7 +83,8 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/climate/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#world-rain",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/climate.txt"
     },
     {
       "id": "world-range",
@@ -55,12 +112,13 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/climate/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#world-range",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/climate.txt"
     },
     {
       "id": "gyres",
       "title": "世界表層洋流｜五大副熱帶環流",
-      "unit": "全球氣候",
+      "unit": "全球洋流",
       "category": "概念示意圖",
       "level": "必備",
       "codes": [
@@ -84,12 +142,13 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/ocean/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#gyres",
-      "csv_content": "圖號與名稱對照，非觀測"
+      "csv_content": "圖號與名稱對照，非觀測",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/ocean.txt"
     },
     {
       "id": "drifters",
       "title": "世界主要洋流｜十處年平均流向",
-      "unit": "全球氣候",
+      "unit": "全球洋流",
       "category": "實證地圖",
       "level": "探究",
       "codes": [
@@ -98,7 +157,7 @@
       "source": "NOAA Global Drifter Program · CC BY 4.0",
       "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
       "references": [],
-      "limit": "十處網格年平均向量，非即時海況。CSV 含逐點原表網址。",
+      "limit": "十處網格年平均向量，資料截至 2023-02-28，起年未列。CSV 含逐點原表網址。",
       "course_refs": {
         "地Ba-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-2.json"
       },
@@ -111,7 +170,180 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/ocean/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#drifters",
-      "csv_content": "觀測點與原表連結"
+      "csv_content": "觀測點與原表連結",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/ocean.txt"
+    },
+    {
+      "id": "cold",
+      "title": "親潮與拉布拉多涼流｜中高緯海域年平均流向",
+      "unit": "全球洋流",
+      "category": "實證地圖",
+      "level": "探究",
+      "codes": [
+        "地Ba-Ⅴ-2"
+      ],
+      "source": "NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖",
+      "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
+      "references": [
+        "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(137.125):4:(163)%5D%5B(32.125):4:(52)%5D,V%5B(137.125):4:(163)%5D%5B(32.125):4:(52)%5D",
+        "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-64.875):4:(-39)%5D%5B(41.125):4:(61)%5D,V%5B(-64.875):4:(-39)%5D%5B(41.125):4:(61)%5D"
+      ],
+      "limit": "圈選兩處偏南的流向。鄰近格點可能屬其他流系，寒暖性質不能單憑流向判定。 氣候資料截至 2023-02-28，起年未列，非即時海況。",
+      "course_refs": {
+        "地Ba-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/streams/cold.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/streams/cold-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/streams/cold-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/streams/cold-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/streams/cold.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/streams/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#cold",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/ocean.txt"
+    },
+    {
+      "id": "counterflow",
+      "title": "太平洋北赤道逆流｜東西向流速的緯度差異",
+      "unit": "全球洋流",
+      "category": "實證地圖",
+      "level": "探究",
+      "codes": [
+        "地Ba-Ⅴ-2"
+      ],
+      "source": "NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖",
+      "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
+      "references": [
+        "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-164.875):8:(-115)%5D%5B(-4.875):8:(15)%5D,V%5B(-164.875):8:(-115)%5D%5B(-4.875):8:(15)%5D"
+      ],
+      "limit": "各緯列取圖內 26 個格點的東向分量算術平均，不代表整個太平洋。正值向東、負值向西。 氣候資料截至 2023-02-28，起年未列，非即時海況。",
+      "course_refs": {
+        "地Ba-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/streams/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#counterflow",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/ocean.txt"
+    },
+    {
+      "id": "monsoon",
+      "title": "北印度洋季風洋流｜一月與七月",
+      "unit": "全球洋流",
+      "category": "實證地圖",
+      "level": "必備",
+      "codes": [
+        "地Ba-Ⅴ-2"
+      ],
+      "source": "NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖",
+      "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_monthlymeans/index.html",
+      "references": [
+        "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_monthlymeans.csv?U%5B0:6:6%5D%5B(48.125):10:(98)%5D%5B(-4.875):10:(25)%5D,V%5B0:6:6%5D%5B(48.125):10:(98)%5D%5B(-4.875):10:(25)%5D"
+      ],
+      "limit": "比較斯里蘭卡南方同一格點的東向分量。流向有季節差異，並非整個海域同步反轉。 氣候資料截至 2023-02-28，起年未列，非即時海況。",
+      "course_refs": {
+        "地Ba-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ba-V-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/streams/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#monsoon",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/ocean.txt"
+    },
+    {
+      "id": "tw-month-temp",
+      "title": "臺灣本島｜1 月與 7 月測站均溫分布",
+      "unit": "臺灣氣候",
+      "source": "中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。",
+      "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+      "limit": "本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。圓點表示站值，未內插等溫線。",
+      "codes": [
+        "地Ac-Ⅳ-2"
+      ],
+      "category": "實證地圖",
+      "level": "必備",
+      "course_refs": {
+        "地Ac-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ac-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-month-temp",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/taiwan-weather.txt"
+    },
+    {
+      "id": "tw-year-rain",
+      "title": "臺灣本島｜年降水量分布",
+      "unit": "臺灣氣候",
+      "source": "中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。",
+      "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+      "limit": "本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。年量採原表年值。",
+      "codes": [
+        "地Ac-Ⅳ-2"
+      ],
+      "category": "實證地圖",
+      "level": "必備",
+      "course_refs": {
+        "地Ac-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ac-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-year-rain",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/taiwan-weather.txt"
+    },
+    {
+      "id": "tw-season-rain",
+      "title": "臺灣本島｜冬夏兩季降水分布",
+      "unit": "臺灣氣候",
+      "source": "中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。",
+      "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+      "limit": "本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。冬、夏季各取三個月的降水常年值加總。",
+      "codes": [
+        "地Ac-Ⅳ-2"
+      ],
+      "category": "實證地圖",
+      "level": "必備",
+      "course_refs": {
+        "地Ac-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ac-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/atmos/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-season-rain",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/taiwan-weather.txt"
     },
     {
       "id": "tw-season",
@@ -139,7 +371,8 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/climate/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-season",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/taiwan-weather.txt"
     },
     {
       "id": "tw-height",
@@ -167,7 +400,134 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/climate/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-height",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/taiwan-weather.txt"
+    },
+    {
+      "id": "isotherms",
+      "unit": "臺灣氣候",
+      "title": "臺灣本島｜一月與七月等溫線",
+      "category": "實證地圖",
+      "level": "必備",
+      "codes": [
+        "地Ac-Ⅳ-2"
+      ],
+      "source": "Karger et al. (2021) CHELSA V2.1 · 30 角秒 · CC0｜Natural Earth 1:50m",
+      "url": "https://www.chelsa-climate.org/datasets/chelsa_climatologies",
+      "references": [
+        "https://doi.org/10.16904/envidat.228.v2.1"
+      ],
+      "limit": "1981–2010 年模式格網，非測站觀測。與氣象署 1991–2020 年圖期間不同，不能直接相減推論暖化。CSV 保留裁切前矩形格網。",
+      "course_refs": {
+        "地Ac-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ac-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/isotherms/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#isotherms",
+      "csv_content": "格網，每列由起始經度依步長向東排列（°C）",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/taiwan-weather.txt"
+    },
+    {
+      "id": "tw-ranges",
+      "unit": "臺灣地形",
+      "title": "臺灣五大山脈與代表山峰",
+      "category": "實證地圖",
+      "level": "必備",
+      "codes": [
+        "地Ab-Ⅳ-2"
+      ],
+      "source": "GeoNames TW（CC BY 4.0）及 GeoTeachAI 教學定位點　／　NOAA NCEI ETOPO 2022（60 角秒）",
+      "limit": "代表山峰用於定位山脈，未必是最高峰。分層設色呈現高程，無法界定山脈範圍。",
+      "url": "https://download.geonames.org/export/dump/TW.zip",
+      "references": [
+        "https://doi.org/10.25921/fd45-gt74",
+        "https://hch-stack.github.io/GeoTeachAI/workshop/banks.json"
+      ],
+      "course_refs": {
+        "地Ab-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ab-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/land/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-ranges",
+      "csv_content": "定位點，不含底圖與河線",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/relief.txt"
+    },
+    {
+      "id": "tw-lowlands",
+      "unit": "臺灣地形",
+      "title": "臺灣主要平原與盆地",
+      "category": "實證地圖",
+      "level": "必備",
+      "codes": [
+        "地Ab-Ⅳ-2"
+      ],
+      "source": "GeoNames TW（CC BY 4.0）及 GeoTeachAI 教學定位點　／　NOAA NCEI ETOPO 2022（60 角秒）",
+      "limit": "平原與盆地採區內代表位置定位。高程相近的地區可能分屬不同地形區。",
+      "url": "https://download.geonames.org/export/dump/TW.zip",
+      "references": [
+        "https://doi.org/10.25921/fd45-gt74",
+        "https://hch-stack.github.io/GeoTeachAI/workshop/banks.json"
+      ],
+      "course_refs": {
+        "地Ab-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ab-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/land/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-lowlands",
+      "csv_content": "定位點，不含底圖與河線",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/relief.txt"
+    },
+    {
+      "id": "tw-waterways",
+      "unit": "臺灣地形",
+      "title": "臺灣主要河川與地勢",
+      "category": "實證地圖",
+      "level": "必備",
+      "codes": [
+        "地Ab-Ⅳ-2"
+      ],
+      "source": "經濟部水利署 RIVERLIN（政府資料開放授權條款第 1 版）　／　NOAA NCEI ETOPO 2022（60 角秒）",
+      "limit": "依河名與位置選取 11 條河川的部分河段，圓點僅供定位。支流和上游異名河段未完整呈現。",
+      "url": "https://data.gov.tw/dataset/25780",
+      "references": [
+        "https://doi.org/10.25921/fd45-gt74",
+        "https://hch-stack.github.io/GeoTeachAI/workshop/banks.json"
+      ],
+      "course_refs": {
+        "地Ab-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ab-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/land/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#tw-waterways",
+      "csv_content": "定位點，不含底圖與河線",
+      "layers": [
+        "https://hch-stack.github.io/GeoTeachAI/gis/tw-rivers.geojson"
+      ],
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/relief.txt"
     },
     {
       "id": "taiwan-relief",
@@ -193,7 +553,68 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/terrain/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#taiwan-relief",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/relief.txt"
+    },
+    {
+      "id": "contour-forms",
+      "unit": "地形判讀",
+      "title": "等高線的形狀與疏密",
+      "category": "概念示意圖",
+      "level": "必備",
+      "codes": [
+        "地Bb-Ⅴ-3"
+      ],
+      "source": "GeoTeachAI 原繪　／　判讀依據　Introductory Physical Geology Laboratory Manual, Ch. 7",
+      "limit": "四幅為獨立示意圖，未按比例繪製。等高線密集表示陡坡，是否為斷崖仍須其他資料確認。",
+      "url": "https://www.saskoer.ca/geolmanual/chapter/overview-of-topographic-maps/",
+      "references": [],
+      "course_refs": {
+        "地Bb-Ⅴ-3": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Bb-V-3.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/land/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#contour-forms",
+      "csv_content": "概念對照，非觀測",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/landforms.txt"
+    },
+    {
+      "id": "fluvial-forms",
+      "unit": "地形判讀",
+      "title": "河階與沖積扇的地形特徵",
+      "category": "概念示意圖",
+      "level": "必備",
+      "codes": [
+        "地Bb-Ⅴ-2",
+        "地Bb-Ⅴ-3"
+      ],
+      "source": "GeoTeachAI 原繪　／　概念參考　S. Earle, Physical Geology, 2nd ed., Ch. 13",
+      "limit": "圖形未按比例繪製。左圖為河流下切後留下的一對河階，右圖呈現不同時期河道可能擺動的範圍。",
+      "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+      "references": [
+        "https://opentextbc.ca/physicalgeology2ed/chapter/13-4-stream-types/"
+      ],
+      "course_refs": {
+        "地Bb-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Bb-V-2.json",
+        "地Bb-Ⅴ-3": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Bb-V-3.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/land/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#fluvial-forms",
+      "csv_content": "概念對照，非觀測",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/landforms.txt"
     },
     {
       "id": "east-contours",
@@ -219,7 +640,36 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/terrain/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#east-contours",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/landforms.txt"
+    },
+    {
+      "id": "margins",
+      "title": "聚合、張裂與錯動型板塊邊界",
+      "category": "概念示意圖",
+      "level": "必備",
+      "codes": [
+        "地Bb-Ⅴ-1"
+      ],
+      "unit": "全球板塊",
+      "source": "NOAA Ocean Exploration，What are the different types of plate tectonic boundaries?　GeoTeachAI 依概念繪製",
+      "url": "https://oceanexplorer.noaa.gov/facts/plate-boundaries.html",
+      "limit": "箭頭長短不表示速度。例子只代表局部邊界，實際運動方向可能斜交，俯視圖未呈現隱沒深度。",
+      "references": [],
+      "course_refs": {
+        "地Bb-Ⅴ-1": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Bb-V-1.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/models/margins.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/models/margins-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/models/margins-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/models/margins-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/models/margins.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/models/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#margins",
+      "csv_content": "概念對照，非觀測",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/plates.txt"
     },
     {
       "id": "pacific",
@@ -248,9 +698,100 @@
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/society/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#pacific",
       "csv_content": "震央清單，板塊線另見圖層",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/plates.txt",
       "layers": [
         "https://hch-stack.github.io/GeoTeachAI/spatial/plates.geojson"
       ]
+    },
+    {
+      "id": "pyramid",
+      "title": "2025 年底臺灣人口金字塔",
+      "category": "統計圖表",
+      "level": "必備",
+      "codes": [
+        "地Ad-Ⅳ-2"
+      ],
+      "unit": "人口地理",
+      "source": "內政部戶政司「村里戶數、單一年齡人口」77132，GeoTeachAI 依性別與年齡加總｜政府資料開放授權條款第 1 版",
+      "url": "https://data.gov.tw/dataset/77132",
+      "limit": "每組跨五歲，最上組含所有滿 100 歲者。圖中人數以萬人為單位，四捨五入至小數點後兩位。戶籍與常住人口可能不同。",
+      "references": [
+        "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download"
+      ],
+      "course_refs": {
+        "地Ad-Ⅳ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ad-IV-2.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/models/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#pyramid",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/population.txt"
+    },
+    {
+      "id": "transition",
+      "title": "人口轉型模型的前四個階段",
+      "category": "理論模型",
+      "level": "必備",
+      "codes": [
+        "地Bc-Ⅴ-1"
+      ],
+      "unit": "人口地理",
+      "source": "Max Roser（2023），Our World in Data，Demographic Transition，依前四階段概念重繪",
+      "url": "https://ourworldindata.org/demographic-transition",
+      "limit": "曲線只表示相對高低，階段寬度不代表實際年數。模型省略遷移，各地的轉型路徑可能不同。",
+      "references": [],
+      "course_refs": {
+        "地Bc-Ⅴ-1": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Bc-V-1.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/models/transition.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/models/transition-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/models/transition-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/models/transition-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/models/transition.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/models/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#transition",
+      "csv_content": "概念對照，非觀測",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/population.txt"
+    },
+    {
+      "id": "density",
+      "title": "2023 年世界人口密度分布",
+      "category": "實證地圖",
+      "level": "必備",
+      "codes": [
+        "地Bc-Ⅴ-2",
+        "地Ka-Ⅴ-1"
+      ],
+      "unit": "人口地理",
+      "source": "世界銀行 WDI，EN.POP.DNST（FAO 等）｜Natural Earth 1:50m，GeoTeachAI 簡化國界",
+      "url": "https://data.worldbank.org/indicator/EN.POP.DNST",
+      "limit": "按國家或地區平均，無法呈現境內差異。斜線表示沒有對應數值，部分小島因比例尺而難以辨識。",
+      "references": [
+        "https://www.naturalearthdata.com/"
+      ],
+      "course_refs": {
+        "地Bc-Ⅴ-2": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Bc-V-2.json",
+        "地Ka-Ⅴ-1": "https://hch-stack.github.io/GeoTeachAI/api/lessons/G-Ka-V-1.json"
+      },
+      "files": {
+        "svg": "https://hch-stack.github.io/GeoTeachAI/standard/models/density.svg",
+        "bw": "https://hch-stack.github.io/GeoTeachAI/standard/models/density-bw.svg",
+        "practice": "https://hch-stack.github.io/GeoTeachAI/standard/models/density-practice.svg",
+        "blank": "https://hch-stack.github.io/GeoTeachAI/standard/models/density-blank.svg",
+        "csv": "https://hch-stack.github.io/GeoTeachAI/standard/models/density.csv"
+      },
+      "python": "https://hch-stack.github.io/GeoTeachAI/standard/models/build.py",
+      "page": "https://hch-stack.github.io/GeoTeachAI/standard/#density",
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/population.txt"
     },
     {
       "id": "ageing",
@@ -278,7 +819,8 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/society/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#ageing",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/population.txt"
     },
     {
       "id": "cityages",
@@ -304,7 +846,8 @@
       },
       "python": "https://hch-stack.github.io/GeoTeachAI/standard/society/build.py",
       "page": "https://hch-stack.github.io/GeoTeachAI/standard/#cityages",
-      "csv_content": "繪圖資料"
+      "csv_content": "繪圖資料",
+      "unit_index": "https://hch-stack.github.io/GeoTeachAI/standard/population.txt"
     }
   ]
 }

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "koppen",
+    "title": "全球氣候類型分布｜柯本五大類",
+    "unit": "全球氣候",
+    "source": "Beck et al. (2023) · doi.org/10.6084/m9.figshare.21789074.v2 · CC BY 4.0｜GeoTeachAI 合併細類並製圖。",
+    "url": "https://api.figshare.com/v2/articles/21789074/versions/2",
+    "limit": "依氣溫與降水將 30 個細類合併為五大類。白色為海洋或無資料。0.5° 格網可能略去小島及局部高山氣候。",
+    "codes": [
+      "地Ba-Ⅴ-3",
+      "地Ba-Ⅴ-4"
+    ],
+    "category": "實證地圖",
+    "level": "必備"
+  },
+  {
+    "id": "wind-cells",
+    "title": "行星風系與三圈環流",
+    "unit": "全球氣候",
+    "source": "英國氣象局 Met Office · Global circulation patterns｜GeoTeachAI 整理繪製。",
+    "url": "https://www.metoffice.gov.uk/weather/learn-about/weather/atmosphere/global-circulation-patterns",
+    "limit": "理想化的緯向平均模型。氣壓帶位置會隨季節移動，地形與海陸分布也會改變局部風向。",
+    "codes": [
+      "地Ba-Ⅴ-2"
+    ],
+    "category": "理論模型",
+    "level": "必備"
+  },
+  {
+    "id": "tw-month-temp",
+    "title": "臺灣本島｜1 月與 7 月測站均溫分布",
+    "unit": "臺灣氣候",
+    "source": "中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。",
+    "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+    "limit": "本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。圓點表示站值，未內插等溫線。",
+    "codes": [
+      "地Ac-Ⅳ-2"
+    ],
+    "category": "實證地圖",
+    "level": "必備"
+  },
+  {
+    "id": "tw-year-rain",
+    "title": "臺灣本島｜年降水量分布",
+    "unit": "臺灣氣候",
+    "source": "中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。",
+    "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+    "limit": "本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。年量採原表年值。",
+    "codes": [
+      "地Ac-Ⅳ-2"
+    ],
+    "category": "實證地圖",
+    "level": "必備"
+  },
+  {
+    "id": "tw-season-rain",
+    "title": "臺灣本島｜冬夏兩季降水分布",
+    "unit": "臺灣氣候",
+    "source": "中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。",
+    "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html",
+    "limit": "本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。冬、夏季各取三個月的降水常年值加總。",
+    "codes": [
+      "地Ac-Ⅳ-2"
+    ],
+    "category": "實證地圖",
+    "level": "必備"
+  }
+]

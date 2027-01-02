@@ -1,0 +1,50 @@
+臺灣氣候｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+臺灣本島｜1 月與 7 月測站均溫分布｜實證地圖｜地Ac-Ⅳ-2
+本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。圓點表示站值，未內插等溫線。
+中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。 https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-month-temp.csv
+臺灣本島｜年降水量分布｜實證地圖｜地Ac-Ⅳ-2
+本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。年量採原表年值。
+中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。 https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-year-rain.csv
+臺灣本島｜冬夏兩季降水分布｜實證地圖｜地Ac-Ⅳ-2
+本島選站，無法推估站間分布。臺北站於 1992–1997 年間曾暫遷。冬、夏季各取三個月的降水常年值加總。
+中央氣象署｜測站月平均值，1991–2020 年。底圖採內政部地政司村里界（2025 年）簡化。政府資料開放授權條款第 1 版。 https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/atmos/tw-season-rain.csv
+臺灣北部、東北部與南部的降水季節變化｜統計圖表｜地Ac-Ⅳ-2 地Ba-Ⅴ-1
+各站僅代表當地。臺北站於 1992 年 2 月至 1997 年 8 月暫遷臺北師院。常年值無法呈現個別年份的天氣。
+中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。 https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season.csv
+臺灣不同海拔測站的氣溫與降水｜統計圖表｜地Ac-Ⅳ-2 地Ba-Ⅴ-1
+三站的緯度相近，坡向及地形仍有差異。站間溫差不能直接推算全臺各地的氣溫垂直遞減率。
+中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。 https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height.csv
+臺灣本島｜一月與七月等溫線｜實證地圖｜地Ac-Ⅳ-2
+1981–2010 年模式格網，非測站觀測。與氣象署 1991–2020 年圖期間不同，不能直接相減推論暖化。CSV 保留裁切前矩形格網。
+Karger et al. (2021) CHELSA V2.1 · 30 角秒 · CC0｜Natural Earth 1:50m https://www.chelsa-climate.org/datasets/chelsa_climatologies
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms-blank.svg
+格網，每列由起始經度依步長向東排列（°C） https://hch-stack.github.io/GeoTeachAI/standard/isotherms/isotherms.csv
+補充來源 https://doi.org/10.16904/envidat.228.v2.1

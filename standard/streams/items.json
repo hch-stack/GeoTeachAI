@@ -1,0 +1,51 @@
+[
+  {
+    "id": "cold",
+    "title": "親潮與拉布拉多涼流｜中高緯海域年平均流向",
+    "unit": "全球洋流",
+    "category": "實證地圖",
+    "level": "探究",
+    "codes": [
+      "地Ba-Ⅴ-2"
+    ],
+    "source": "NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖",
+    "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
+    "references": [
+      "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(137.125):4:(163)%5D%5B(32.125):4:(52)%5D,V%5B(137.125):4:(163)%5D%5B(32.125):4:(52)%5D",
+      "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-64.875):4:(-39)%5D%5B(41.125):4:(61)%5D,V%5B(-64.875):4:(-39)%5D%5B(41.125):4:(61)%5D"
+    ],
+    "limit": "圈選兩處偏南的流向。鄰近格點可能屬其他流系，寒暖性質不能單憑流向判定。 氣候資料截至 2023-02-28，起年未列，非即時海況。"
+  },
+  {
+    "id": "counterflow",
+    "title": "太平洋北赤道逆流｜東西向流速的緯度差異",
+    "unit": "全球洋流",
+    "category": "實證地圖",
+    "level": "探究",
+    "codes": [
+      "地Ba-Ⅴ-2"
+    ],
+    "source": "NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖",
+    "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
+    "references": [
+      "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-164.875):8:(-115)%5D%5B(-4.875):8:(15)%5D,V%5B(-164.875):8:(-115)%5D%5B(-4.875):8:(15)%5D"
+    ],
+    "limit": "各緯列取圖內 26 個格點的東向分量算術平均，不代表整個太平洋。正值向東、負值向西。 氣候資料截至 2023-02-28，起年未列，非即時海況。"
+  },
+  {
+    "id": "monsoon",
+    "title": "北印度洋季風洋流｜一月與七月",
+    "unit": "全球洋流",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Ba-Ⅴ-2"
+    ],
+    "source": "NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖",
+    "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_monthlymeans/index.html",
+    "references": [
+      "https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_monthlymeans.csv?U%5B0:6:6%5D%5B(48.125):10:(98)%5D%5B(-4.875):10:(25)%5D,V%5B0:6:6%5D%5B(48.125):10:(98)%5D%5B(-4.875):10:(25)%5D"
+    ],
+    "limit": "比較斯里蘭卡南方同一格點的東向分量。流向有季節差異，並非整個海域同步反轉。 氣候資料截至 2023-02-28，起年未列，非即時海況。"
+  }
+]

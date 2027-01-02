@@ -1,0 +1,46 @@
+全球洋流｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+世界表層洋流｜五大副熱帶環流｜概念示意圖｜地Ba-Ⅴ-2
+選繪主要流系。CSV 僅為圖號對照，不能量測流速、實際路徑或季節變動。
+NOAA Ocean Service、Britannica｜概念整理 https://oceanservice.noaa.gov/education/tutorial_currents/04currents3.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres-blank.svg
+圖號與名稱對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres.csv
+補充來源 https://www.britannica.com/science/ocean-current
+世界主要洋流｜十處年平均流向｜實證地圖｜地Ba-Ⅴ-2
+十處網格年平均向量，資料截至 2023-02-28，起年未列。CSV 含逐點原表網址。
+NOAA Global Drifter Program · CC BY 4.0 https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters-blank.svg
+觀測點與原表連結 https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters.csv
+親潮與拉布拉多涼流｜中高緯海域年平均流向｜實證地圖｜地Ba-Ⅴ-2
+圈選兩處偏南的流向。鄰近格點可能屬其他流系，寒暖性質不能單憑流向判定。 氣候資料截至 2023-02-28，起年未列，非即時海況。
+NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖 https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/streams/cold.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/streams/cold-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/streams/cold-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/streams/cold-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/streams/cold.csv
+補充來源 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(137.125):4:(163)%5D%5B(32.125):4:(52)%5D,V%5B(137.125):4:(163)%5D%5B(32.125):4:(52)%5D
+補充來源 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-64.875):4:(-39)%5D%5B(41.125):4:(61)%5D,V%5B(-64.875):4:(-39)%5D%5B(41.125):4:(61)%5D
+太平洋北赤道逆流｜東西向流速的緯度差異｜實證地圖｜地Ba-Ⅴ-2
+各緯列取圖內 26 個格點的東向分量算術平均，不代表整個太平洋。正值向東、負值向西。 氣候資料截至 2023-02-28，起年未列，非即時海況。
+NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖 https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/streams/counterflow.csv
+補充來源 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_annualmeans.csv?U%5B(-164.875):8:(-115)%5D%5B(-4.875):8:(15)%5D,V%5B(-164.875):8:(-115)%5D%5B(-4.875):8:(15)%5D
+北印度洋季風洋流｜一月與七月｜實證地圖｜地Ba-Ⅴ-2
+比較斯里蘭卡南方同一格點的東向分量。流向有季節差異，並非整個海域同步反轉。 氣候資料截至 2023-02-28，起年未列，非即時海況。
+NOAA Global Drifter Program · CC BY 4.0｜GeoTeachAI 抽樣，Natural Earth 底圖 https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_monthlymeans/index.html
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/streams/monsoon.csv
+補充來源 https://erddap.aoml.noaa.gov/gdp/erddap/griddap/drifter_monthlymeans.csv?U%5B0:6:6%5D%5B(48.125):10:(98)%5D%5B(-4.875):10:(25)%5D,V%5B0:6:6%5D%5B(48.125):10:(98)%5D%5B(-4.875):10:(25)%5D

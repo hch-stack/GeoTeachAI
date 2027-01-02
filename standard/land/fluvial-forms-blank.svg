@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>河階與沖積扇的地形特徵</title><rect width="1200" height="820" fill="white"/>
+<text x="48" y="60" text-anchor="start" font-weight="700" font-size="34" fill="#202020" >河階與沖積扇的地形特徵</text>
+<text x="1150" y="58" text-anchor="end" font-weight="400" font-size="21" fill="#202020" >地形判讀　／　空白版</text>
+<path d="M48 87H1152 M48 712H1152" fill="none" stroke="#202020" stroke-linejoin="round" stroke-width="1.5" />
+<text x="60" y="153" text-anchor="start" font-weight="700" font-size="24" fill="#202020" >橫剖面</text>
+<text x="635" y="153" text-anchor="start" font-weight="700" font-size="24" fill="#202020" >平面圖</text>
+<path d="M600 124V675" fill="none" stroke="#aaaaaa" stroke-linejoin="round" stroke-width="1" />
+<path d="M60 216L132 365H244L277 469H300L310 498H350L360 469H405L432 365H495L570 240V546H60Z" fill="white" stroke="#202020" stroke-linejoin="round" stroke-width="3" />
+<path d="M60 272L124 400H230L254 490L291 506H364L420 483L446 400H512L570 310V546H60Z" fill="white" stroke="#202020" stroke-linejoin="round" stroke-width="1.5" />
+<path d="M304 480H356L350 498H310Z" fill="#222222" stroke="none" stroke-linejoin="round" stroke-width="2" />
+<path d="M132 365H244 M432 365H495" fill="none" stroke="#333333" stroke-linejoin="round" stroke-width="6" />
+<path d="M640 191H862Q841 260 878 328L687 382L640 356Z M902 191H1140V355L1096 382L900 328Q866 254 902 191Z" fill="white" stroke="#202020" stroke-linejoin="round" stroke-width="2" />
+<path d="M889 312Q975 366 1131 475Q906 630 649 475Q810 362 889 312Z" fill="white" stroke="#333333" stroke-linejoin="round" stroke-width="2" />
+<path d="M888 305Q898 382 770 421L693 495" fill="none" stroke="#202020" stroke-linejoin="round" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M888 312Q938 359 981 387T1081 501" fill="none" stroke="#202020" stroke-linejoin="round" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M890 321Q947 417 871 510L851 548" fill="none" stroke="#202020" stroke-linejoin="round" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M883 191Q851 254 889 312C883 386 982 407 942 484L956 549" fill="none" stroke="#222222" stroke-linejoin="round" stroke-width="6" />
+<text x="48" y="752" text-anchor="start" font-weight="400" font-size="19" fill="#202020" >圖形未按比例繪製。左圖為河流下切後留下的一對河階，右圖呈現不同時期河道可能擺動的範圍。</text>
+<text x="48" y="791" text-anchor="start" font-weight="400" font-size="17" fill="#202020" >來源　GeoTeachAI 原繪　／　概念參考　S. Earle, Physical Geology, 2nd ed., Ch. 13</text>
+</svg>

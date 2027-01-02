@@ -1,0 +1,84 @@
+[
+  {
+    "id": "tw-ranges",
+    "unit": "臺灣地形",
+    "title": "臺灣五大山脈與代表山峰",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Ab-Ⅳ-2"
+    ],
+    "source": "GeoNames TW（CC BY 4.0）及 GeoTeachAI 教學定位點　／　NOAA NCEI ETOPO 2022（60 角秒）",
+    "limit": "代表山峰用於定位山脈，未必是最高峰。分層設色呈現高程，無法界定山脈範圍。",
+    "url": "https://download.geonames.org/export/dump/TW.zip",
+    "references": [
+      "https://doi.org/10.25921/fd45-gt74",
+      "https://hch-stack.github.io/GeoTeachAI/workshop/banks.json"
+    ]
+  },
+  {
+    "id": "tw-lowlands",
+    "unit": "臺灣地形",
+    "title": "臺灣主要平原與盆地",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Ab-Ⅳ-2"
+    ],
+    "source": "GeoNames TW（CC BY 4.0）及 GeoTeachAI 教學定位點　／　NOAA NCEI ETOPO 2022（60 角秒）",
+    "limit": "平原與盆地採區內代表位置定位。高程相近的地區可能分屬不同地形區。",
+    "url": "https://download.geonames.org/export/dump/TW.zip",
+    "references": [
+      "https://doi.org/10.25921/fd45-gt74",
+      "https://hch-stack.github.io/GeoTeachAI/workshop/banks.json"
+    ]
+  },
+  {
+    "id": "tw-waterways",
+    "unit": "臺灣地形",
+    "title": "臺灣主要河川與地勢",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Ab-Ⅳ-2"
+    ],
+    "source": "經濟部水利署 RIVERLIN（政府資料開放授權條款第 1 版）　／　NOAA NCEI ETOPO 2022（60 角秒）",
+    "limit": "依河名與位置選取 11 條河川的部分河段，圓點僅供定位。支流和上游異名河段未完整呈現。",
+    "url": "https://data.gov.tw/dataset/25780",
+    "references": [
+      "https://doi.org/10.25921/fd45-gt74",
+      "https://hch-stack.github.io/GeoTeachAI/workshop/banks.json"
+    ]
+  },
+  {
+    "id": "contour-forms",
+    "unit": "地形判讀",
+    "title": "等高線的形狀與疏密",
+    "category": "概念示意圖",
+    "level": "必備",
+    "codes": [
+      "地Bb-Ⅴ-3"
+    ],
+    "source": "GeoTeachAI 原繪　／　判讀依據　Introductory Physical Geology Laboratory Manual, Ch. 7",
+    "limit": "四幅為獨立示意圖，未按比例繪製。等高線密集表示陡坡，是否為斷崖仍須其他資料確認。",
+    "url": "https://www.saskoer.ca/geolmanual/chapter/overview-of-topographic-maps/",
+    "references": []
+  },
+  {
+    "id": "fluvial-forms",
+    "unit": "地形判讀",
+    "title": "河階與沖積扇的地形特徵",
+    "category": "概念示意圖",
+    "level": "必備",
+    "codes": [
+      "地Bb-Ⅴ-2",
+      "地Bb-Ⅴ-3"
+    ],
+    "source": "GeoTeachAI 原繪　／　概念參考　S. Earle, Physical Geology, 2nd ed., Ch. 13",
+    "limit": "圖形未按比例繪製。左圖為河流下切後留下的一對河階，右圖呈現不同時期河道可能擺動的範圍。",
+    "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/",
+    "references": [
+      "https://opentextbc.ca/physicalgeology2ed/chapter/13-4-stream-types/"
+    ]
+  }
+]

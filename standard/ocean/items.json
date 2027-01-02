@@ -2,7 +2,7 @@
   {
     "id": "gyres",
     "title": "世界表層洋流｜五大副熱帶環流",
-    "unit": "全球氣候",
+    "unit": "全球洋流",
     "category": "概念示意圖",
     "level": "必備",
     "codes": [
@@ -18,7 +18,7 @@
   {
     "id": "drifters",
     "title": "世界主要洋流｜十處年平均流向",
-    "unit": "全球氣候",
+    "unit": "全球洋流",
     "category": "實證地圖",
     "level": "探究",
     "codes": [
@@ -27,6 +27,6 @@
     "source": "NOAA Global Drifter Program · CC BY 4.0",
     "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
     "references": [],
-    "limit": "十處網格年平均向量，非即時海況。CSV 含逐點原表網址。"
+    "limit": "十處網格年平均向量，資料截至 2023-02-28，起年未列。CSV 含逐點原表網址。"
   }
 ]

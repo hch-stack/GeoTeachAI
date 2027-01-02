@@ -1,0 +1,26 @@
+地形判讀｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+等高線的形狀與疏密｜概念示意圖｜地Bb-Ⅴ-3
+四幅為獨立示意圖，未按比例繪製。等高線密集表示陡坡，是否為斷崖仍須其他資料確認。
+GeoTeachAI 原繪　／　判讀依據　Introductory Physical Geology Laboratory Manual, Ch. 7 https://www.saskoer.ca/geolmanual/chapter/overview-of-topographic-maps/
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms-blank.svg
+概念對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/land/contour-forms.csv
+河階與沖積扇的地形特徵｜概念示意圖｜地Bb-Ⅴ-2 地Bb-Ⅴ-3
+圖形未按比例繪製。左圖為河流下切後留下的一對河階，右圖呈現不同時期河道可能擺動的範圍。
+GeoTeachAI 原繪　／　概念參考　S. Earle, Physical Geology, 2nd ed., Ch. 13 https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms-blank.svg
+概念對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/land/fluvial-forms.csv
+補充來源 https://opentextbc.ca/physicalgeology2ed/chapter/13-4-stream-types/
+花東縱谷玉里附近的等高線與剖面｜實證地圖｜地Bb-Ⅴ-3
+格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。
+NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域 https://doi.org/10.25921/fd45-gt74
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours.csv

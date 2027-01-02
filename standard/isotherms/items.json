@@ -1,0 +1,18 @@
+[
+  {
+    "id": "isotherms",
+    "unit": "臺灣氣候",
+    "title": "臺灣本島｜一月與七月等溫線",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Ac-Ⅳ-2"
+    ],
+    "source": "Karger et al. (2021) CHELSA V2.1 · 30 角秒 · CC0｜Natural Earth 1:50m",
+    "url": "https://www.chelsa-climate.org/datasets/chelsa_climatologies",
+    "references": [
+      "https://doi.org/10.16904/envidat.228.v2.1"
+    ],
+    "limit": "1981–2010 年模式格網，非測站觀測。與氣象署 1991–2020 年圖期間不同，不能直接相減推論暖化。CSV 保留裁切前矩形格網。"
+  }
+]

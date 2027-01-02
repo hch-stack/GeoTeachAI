@@ -1,0 +1,43 @@
+人口地理｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+2025 年底臺灣人口金字塔｜統計圖表｜地Ad-Ⅳ-2
+每組跨五歲，最上組含所有滿 100 歲者。圖中人數以萬人為單位，四捨五入至小數點後兩位。戶籍與常住人口可能不同。
+內政部戶政司「村里戶數、單一年齡人口」77132，GeoTeachAI 依性別與年齡加總｜政府資料開放授權條款第 1 版 https://data.gov.tw/dataset/77132
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/models/pyramid.csv
+補充來源 https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/2C7688CB-B505-4D00-B11C-66C4D31B024F/resource/008BCB78-3608-48AB-8431-BB7377340424/download
+人口轉型模型的前四個階段｜理論模型｜地Bc-Ⅴ-1
+曲線只表示相對高低，階段寬度不代表實際年數。模型省略遷移，各地的轉型路徑可能不同。
+Max Roser（2023），Our World in Data，Demographic Transition，依前四階段概念重繪 https://ourworldindata.org/demographic-transition
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/models/transition.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/models/transition-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/models/transition-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/models/transition-blank.svg
+概念對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/models/transition.csv
+2023 年世界人口密度分布｜實證地圖｜地Bc-Ⅴ-2 地Ka-Ⅴ-1
+按國家或地區平均，無法呈現境內差異。斜線表示沒有對應數值，部分小島因比例尺而難以辨識。
+世界銀行 WDI，EN.POP.DNST（FAO 等）｜Natural Earth 1:50m，GeoTeachAI 簡化國界 https://data.worldbank.org/indicator/EN.POP.DNST
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/models/density.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/models/density-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/models/density-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/models/density-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/models/density.csv
+補充來源 https://www.naturalearthdata.com/
+臺灣幼年與高齡人口占比的變化｜統計圖表｜地Ad-Ⅳ-2 地Bc-Ⅴ-1
+涵蓋臺澎金馬 368 個鄉鎮市區。圖中省略 15–64 歲組，兩條線的占比合計未達 100%。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。
+內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版 https://data.gov.tw/dataset/77132
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/society/ageing.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/society/ageing-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/society/ageing-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/society/ageing-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/society/ageing.csv
+2025 年底六都人口年齡結構｜統計圖表｜地Ad-Ⅳ-2
+各市長條全長均為 100%，無法比較人口總數。標示值經四捨五入，加總可能略有差異。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。
+內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版 https://data.gov.tw/dataset/77132
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/society/cityages.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/society/cityages-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/society/cityages-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/society/cityages-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/society/cityages.csv

@@ -1,0 +1,40 @@
+臺灣地形｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+臺灣五大山脈與代表山峰｜實證地圖｜地Ab-Ⅳ-2
+代表山峰用於定位山脈，未必是最高峰。分層設色呈現高程，無法界定山脈範圍。
+GeoNames TW（CC BY 4.0）及 GeoTeachAI 教學定位點　／　NOAA NCEI ETOPO 2022（60 角秒） https://download.geonames.org/export/dump/TW.zip
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges-blank.svg
+定位點，不含底圖與河線 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-ranges.csv
+補充來源 https://doi.org/10.25921/fd45-gt74
+補充來源 https://hch-stack.github.io/GeoTeachAI/workshop/banks.json
+臺灣主要平原與盆地｜實證地圖｜地Ab-Ⅳ-2
+平原與盆地採區內代表位置定位。高程相近的地區可能分屬不同地形區。
+GeoNames TW（CC BY 4.0）及 GeoTeachAI 教學定位點　／　NOAA NCEI ETOPO 2022（60 角秒） https://download.geonames.org/export/dump/TW.zip
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands-blank.svg
+定位點，不含底圖與河線 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-lowlands.csv
+補充來源 https://doi.org/10.25921/fd45-gt74
+補充來源 https://hch-stack.github.io/GeoTeachAI/workshop/banks.json
+臺灣主要河川與地勢｜實證地圖｜地Ab-Ⅳ-2
+依河名與位置選取 11 條河川的部分河段，圓點僅供定位。支流和上游異名河段未完整呈現。
+經濟部水利署 RIVERLIN（政府資料開放授權條款第 1 版）　／　NOAA NCEI ETOPO 2022（60 角秒） https://data.gov.tw/dataset/25780
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways-blank.svg
+定位點，不含底圖與河線 https://hch-stack.github.io/GeoTeachAI/standard/land/tw-waterways.csv
+補充來源 https://doi.org/10.25921/fd45-gt74
+補充來源 https://hch-stack.github.io/GeoTeachAI/workshop/banks.json
+圖層 https://hch-stack.github.io/GeoTeachAI/gis/tw-rivers.geojson
+臺灣本島的高程分布與東西剖面｜實證地圖｜地Ab-Ⅳ-2
+格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。
+NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域 https://doi.org/10.25921/fd45-gt74
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief.csv

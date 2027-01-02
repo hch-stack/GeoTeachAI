@@ -80,7 +80,7 @@ def draw(measured,mode,title):
                 suffix='（'+k+'）' if k!='其他' else ''
                 cols=5 if measured else 7
                 keys.append(text(48+(i%cols)*(290 if measured else 210),871+34*(i//cols),f'{i+1}  {name}{suffix}',16,'start',f'fill="{c}"'))
-    msg='圓點為網格中心。等長箭頭只示流向，非流速或路徑。來源快照未註明平均期間。' if measured else '示意位置，非航行路徑。暖流用實線、寒流用虛線，其餘實線只示流向。北印度洋隨季風改變，省略季節性流系。'
+    msg='圓點為網格中心。等長箭頭只示流向，非流速或路徑。資料截至 2023-02-28，起年未列。' if measured else '示意位置，非航行路徑。暖流用實線、寒流用虛線，其餘實線只示流向。北印度洋隨季風改變，省略季節性流系。'
     if not blank:a.append(text(50,985,msg,18,'start'))
     a.append(text(50,1024,'底圖 Natural Earth 1:50m v5.1.2   /   '+('NOAA Global Drifter Program · annual means · CC BY 4.0' if measured else '環流概念參考 NOAA Ocean Service · Boundary Currents 及 Britannica · Ocean current'),17,'start'))
     return ''.join(a)+'<g id="map-legend">'+''.join(keys)+'</g></svg>'
@@ -100,5 +100,5 @@ for m in [False,True]:
         else:
             w.writerow(['id','name','class','schematic_only'])
             for i,(name,k,_) in enumerate(flows,1):w.writerow([i,name,k,True])
-    items.append(dict(id=key,title=title,unit='全球氣候',category='實證地圖' if m else '概念示意圖',level='探究' if m else '必備',codes=['地Ba-Ⅴ-2'],source='NOAA Global Drifter Program · CC BY 4.0' if m else 'NOAA Ocean Service、Britannica｜概念整理',url='https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html' if m else noaa, references=[] if m else [ref],limit='十處網格年平均向量，非即時海況。CSV 含逐點原表網址。' if m else '選繪主要流系。CSV 僅為圖號對照，不能量測流速、實際路徑或季節變動。'))
+    items.append(dict(id=key,title=title,unit='全球洋流',category='實證地圖' if m else '概念示意圖',level='探究' if m else '必備',codes=['地Ba-Ⅴ-2'],source='NOAA Global Drifter Program · CC BY 4.0' if m else 'NOAA Ocean Service、Britannica｜概念整理',url='https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html' if m else noaa, references=[] if m else [ref],limit='十處網格年平均向量，資料截至 2023-02-28，起年未列。CSV 含逐點原表網址。' if m else '選繪主要流系。CSV 僅為圖號對照，不能量測流速、實際路徑或季節變動。'))
 (D/'items.json').write_text(json.dumps(items,ensure_ascii=False,indent=2))

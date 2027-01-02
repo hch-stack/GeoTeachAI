@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif"><title>人口轉型模型的前四個階段</title><rect width="1200" height="820" fill="white"/>
+<text x="40" y="53" font-size="34" fill="#222" text-anchor="start" font-weight="700">人口轉型模型的前四個階段</text>
+<text x="40" y="102" font-size="22" fill="#222" text-anchor="start" font-weight="400">自然增加率 ＝ 粗出生率 − 粗死亡率</text>
+<path d="M740 95h64" stroke="#444" stroke-width="4" fill="none" />
+<text x="818" y="102" font-size="21" fill="#222" text-anchor="start" font-weight="400">粗出生率</text>
+<path d="M960 95h64" stroke="#111" stroke-width="4" fill="none" stroke-dasharray="10 6"/>
+<text x="1038" y="102" font-size="21" fill="#222" text-anchor="start" font-weight="400">粗死亡率</text>
+<text x="230" y="172" font-size="23" fill="#222" text-anchor="middle" font-weight="700">第一階段</text>
+<text x="230" y="621" font-size="22" fill="#222" text-anchor="middle" font-weight="700">自然增加率低</text>
+<text x="230" y="657" font-size="18" fill="#222" text-anchor="middle" font-weight="400">出生率高、死亡率高</text>
+<text x="490" y="172" font-size="23" fill="#222" text-anchor="middle" font-weight="700">第二階段</text>
+<path d="M360 195V575" stroke="#aaa" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="490" y="621" font-size="22" fill="#222" text-anchor="middle" font-weight="700">自然增加率上升</text>
+<text x="490" y="657" font-size="18" fill="#222" text-anchor="middle" font-weight="400">出生率高、死亡率下降</text>
+<text x="750" y="172" font-size="23" fill="#222" text-anchor="middle" font-weight="700">第三階段</text>
+<path d="M620 195V575" stroke="#aaa" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="750" y="621" font-size="22" fill="#222" text-anchor="middle" font-weight="700">自然增加率下降</text>
+<text x="750" y="657" font-size="18" fill="#222" text-anchor="middle" font-weight="400">出生率下降、死亡率低</text>
+<text x="1010" y="172" font-size="23" fill="#222" text-anchor="middle" font-weight="700">第四階段</text>
+<path d="M880 195V575" stroke="#aaa" stroke-width="1" fill="none" stroke-dasharray="4 4"/>
+<text x="1010" y="621" font-size="22" fill="#222" text-anchor="middle" font-weight="700">自然增加率低</text>
+<text x="1010" y="657" font-size="18" fill="#222" text-anchor="middle" font-weight="400">出生率低、死亡率低</text>
+<path d="M100 195V575H1140" stroke="#444" stroke-width="2" fill="none" />
+<text x="68" y="217" font-size="20" fill="#222" text-anchor="middle" font-weight="400">高</text>
+<text x="68" y="571" font-size="20" fill="#222" text-anchor="middle" font-weight="400">低</text>
+<text x="1140" y="698" font-size="19" fill="#222" text-anchor="end" font-weight="400">時間 →</text>
+<path d="M100 236L180 226 263 244 360 233 C450 229 560 232 620 246 S750 465 880 488 L1140 496 L1140 516 880 514 C800 510 762 519 620 493 C478 467 454 261 360 257 L263 271 180 245 100 261Z" stroke="none" stroke-width="0" fill="#eee" />
+<path d="M100 236L180 226 263 244 360 233 C450 229 560 232 620 246 S750 465 880 488 L1140 496" stroke="#444" stroke-width="5" fill="none" />
+<path d="M100 261L180 245 263 271 360 257 C454 261 478 467 620 493 S800 510 880 514 L1140 516" stroke="#111" stroke-width="5" fill="none" stroke-dasharray="13 8"/>
+<text x="593" y="368" font-size="21" fill="#222" text-anchor="middle" font-weight="700">自然增加率</text>
+<path d="M40 720H1160" stroke="#bbb" stroke-width="1" fill="none" />
+<text x="40" y="757" font-size="18" fill="#222" text-anchor="start" font-weight="400">曲線只表示相對高低，階段寬度不代表實際年數。模型省略遷移，各地的轉型路徑可能不同。</text>
+<text x="40" y="792" font-size="16" fill="#222" text-anchor="start" font-weight="400">資料來源　Max Roser（2023），Our World in Data，Demographic Transition，依前四階段概念重繪</text>
+</svg>

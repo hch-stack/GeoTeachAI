@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif"><title>聚合、張裂與錯動型板塊邊界</title><rect width="1200" height="820" fill="white"/>
+<text x="40" y="53" font-size="34" fill="#222" text-anchor="start" font-weight="700">聚合、張裂與錯動型板塊邊界</text>
+<text x="40" y="102" font-size="21" fill="#222" text-anchor="start" font-weight="400">俯視圖　｜　粗線表示板塊邊界，箭頭表示兩側板塊的相對運動方向。</text>
+<text x="220" y="180" font-size="27" fill="#222" text-anchor="middle" font-weight="700">甲</text>
+<g transform="translate(220 352)">
+<path d="M-165 -132H165V132H-165Z" stroke="#777" stroke-width="1" fill="#dcefed" />
+<path d="M0 -132H165V132H0Z" stroke="#777" stroke-width="1" fill="#f8e9d7" />
+<path d="M0 -132V132" stroke="#222" stroke-width="5" fill="none" />
+<path d="M-49 -6H15V-19L50 0 15 19V6H-49Z" stroke="none" stroke-width="0" fill="#006580" transform="translate(-82 0) rotate(0)"/>
+<path d="M-49 -6H15V-19L50 0 15 19V6H-49Z" stroke="none" stroke-width="0" fill="#b63d1d" transform="translate(82 0) rotate(180)"/>
+</g>
+<path d="M88 558h264" stroke="#aaa" stroke-width="1" fill="none" />
+<path d="M88 632h264" stroke="#aaa" stroke-width="1" fill="none" />
+<text x="600" y="180" font-size="27" fill="#222" text-anchor="middle" font-weight="700">乙</text>
+<g transform="translate(600 352)">
+<path d="M-165 -132H165V132H-165Z" stroke="#777" stroke-width="1" fill="#dcefed" />
+<path d="M0 -132H165V132H0Z" stroke="#777" stroke-width="1" fill="#f8e9d7" />
+<path d="M0 -132V132" stroke="#222" stroke-width="5" fill="none" />
+<path d="M-49 -6H15V-19L50 0 15 19V6H-49Z" stroke="none" stroke-width="0" fill="#006580" transform="translate(-82 0) rotate(180)"/>
+<path d="M-49 -6H15V-19L50 0 15 19V6H-49Z" stroke="none" stroke-width="0" fill="#b63d1d" transform="translate(82 0) rotate(0)"/>
+</g>
+<path d="M468 558h264" stroke="#aaa" stroke-width="1" fill="none" />
+<path d="M468 632h264" stroke="#aaa" stroke-width="1" fill="none" />
+<text x="980" y="180" font-size="27" fill="#222" text-anchor="middle" font-weight="700">丙</text>
+<g transform="translate(980 352)">
+<path d="M-165 -132H165V132H-165Z" stroke="#777" stroke-width="1" fill="#dcefed" />
+<path d="M0 -132H165V132H0Z" stroke="#777" stroke-width="1" fill="#f8e9d7" />
+<path d="M0 -132V132" stroke="#222" stroke-width="5" fill="none" />
+<path d="M-49 -6H15V-19L50 0 15 19V6H-49Z" stroke="none" stroke-width="0" fill="#006580" transform="translate(-82 0) rotate(270)"/>
+<path d="M-49 -6H15V-19L50 0 15 19V6H-49Z" stroke="none" stroke-width="0" fill="#b63d1d" transform="translate(82 0) rotate(90)"/>
+</g>
+<path d="M848 558h264" stroke="#aaa" stroke-width="1" fill="none" />
+<path d="M848 632h264" stroke="#aaa" stroke-width="1" fill="none" />
+<path d="M40 720H1160" stroke="#bbb" stroke-width="1" fill="none" />
+<text x="40" y="757" font-size="18" fill="#222" text-anchor="start" font-weight="400">箭頭長短不表示速度。例子只代表局部邊界，實際運動方向可能斜交，俯視圖未呈現隱沒深度。</text>
+<text x="40" y="792" font-size="16" fill="#222" text-anchor="start" font-weight="400">資料來源　NOAA Ocean Exploration，What are the different types of plate tectonic boundaries?　GeoTeachAI 依概念繪製</text>
+</svg>

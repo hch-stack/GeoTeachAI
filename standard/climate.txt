@@ -1,0 +1,33 @@
+全球氣候｜課綱代碼供選圖參考。先看資料期間與限制。概念示意圖與理論模型不能當觀測值，練習與空白版不含預設題目。
+全球氣候類型分布｜柯本五大類｜實證地圖｜地Ba-Ⅴ-3 地Ba-Ⅴ-4
+依氣溫與降水將 30 個細類合併為五大類。白色為海洋或無資料。0.5° 格網可能略去小島及局部高山氣候。
+Beck et al. (2023) · doi.org/10.6084/m9.figshare.21789074.v2 · CC BY 4.0｜GeoTeachAI 合併細類並製圖。 https://api.figshare.com/v2/articles/21789074/versions/2
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/atmos/koppen.csv
+行星風系與三圈環流｜理論模型｜地Ba-Ⅴ-2
+理想化的緯向平均模型。氣壓帶位置會隨季節移動，地形與海陸分布也會改變局部風向。
+英國氣象局 Met Office · Global circulation patterns｜GeoTeachAI 整理繪製。 https://www.metoffice.gov.uk/weather/learn-about/weather/atmosphere/global-circulation-patterns
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells-blank.svg
+概念對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/atmos/wind-cells.csv
+世界氣候比較｜降水的季節分布｜統計圖表｜地Ba-Ⅴ-1 地Ba-Ⅴ-3
+格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。
+NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。 https://power.larc.nasa.gov/docs/services/api/temporal/climatology/
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain.csv
+歐洲由西向東的氣溫年較差｜統計圖表｜地Ba-Ⅴ-1 地Ba-Ⅴ-3
+格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。
+NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。 https://power.larc.nasa.gov/docs/services/api/temporal/climatology/
+彩色 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range.svg
+黑白印刷 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range-bw.svg
+學生練習 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range-practice.svg
+空白 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range-blank.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range.csv

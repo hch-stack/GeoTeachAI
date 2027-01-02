@@ -10,7 +10,7 @@ GeoTeachAI 為教師、GIS 軟體與外部 AI 提供可追溯的地理資料與�
 | --- | --- |
 | 依指標選圖 | 從 [選圖指引](quick/start.txt) 讀取 [分層目錄](quick/catalog.json)，依主題選 `mini` 與 `menu`。用相同鍵對照 `labels` 和 `routes`。長選單可改讀 `lite`，短卡每頁上限 2 KiB。 |
 | 依課綱取圖 | [學段目錄](gallery/lessons.txt) 涵蓋 280 條學習內容。48 條可直接讀圖，125 條僅供輔助，107 條尚缺適用現成圖。讀取 [課綱範例](api/lessons/G-Db-V-3.json) 的 `figure_fit` 可取得配圖與限制。 |
-| 地理教學標準圖庫 | [六單元](https://hch-stack.github.io/GeoTeachAI/standard/index.html) · [短目錄](standard/start.txt) · [結構化紀錄](standard/index.json)。按課綱挑選 11 組圖的彩色、黑白、練習與空白 SVG。[重建與資料限制](standard/README.md) |
+| 地理教學標準圖庫 | [七單元](https://hch-stack.github.io/GeoTeachAI/standard/index.html) · [短目錄](standard/start.txt) · [結構化紀錄](standard/index.json)。按課綱挑選 29 組圖的彩色、黑白、練習與空白 SVG。[重建與資料限制](standard/README.md) |
 | 下載現成圖 | [圖庫短目錄](gallery/start.txt) 收錄 781 組。依 [圖件紀錄](gallery/item/nature46-andes.json) 的 `svg`、`bw`、`practice`、`csv` 選取可用版本。缺少欄位時請勿自行拼接檔名。 |
 | 自訂底圖 | [底圖清單](outlines/start.txt) 和 [組合參數](outlines/compose.txt) 列出支援範圍。可直接開啟 [全臺鄉鎮界](https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town) 或 [玉山周邊等高線](https://hch-stack.github.io/GeoTeachAI/blank.html?base=yushan)。 |
 | 核對人口與界線 | [彰化縣範例](https://hch-stack.github.io/GeoTeachAI/explore/2024-彰化縣.html) 提供 [全臺分齡 CSV](library/data/ages/AGE2024.csv) 與 [高齡占比製圖連結](https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=senior_pct&county=彰化縣)。以字串讀取 `code`，保留前導零，篩選縣市後再核對界線版本。 |

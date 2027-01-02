@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<title>河階與沖積扇的地形特徵</title><rect width="1200" height="820" fill="white"/>
+<text x="48" y="60" text-anchor="start" font-weight="700" font-size="34" fill="#183342" >河階與沖積扇的地形特徵</text>
+<text x="1150" y="58" text-anchor="end" font-weight="400" font-size="21" fill="#183342" >地形判讀　／　概念示意圖</text>
+<path d="M48 87H1152 M48 712H1152" fill="none" stroke="#183342" stroke-linejoin="round" stroke-width="1.5" />
+<text x="60" y="153" text-anchor="start" font-weight="700" font-size="24" fill="#183342" >橫剖面　／　A</text>
+<text x="60" y="620" text-anchor="start" font-weight="700" font-size="28" fill="#a23822" >河階</text>
+<text x="60" y="663" text-anchor="start" font-weight="400" font-size="21" fill="#183342" >舊河床或氾濫平原殘留於現今河道上方。</text>
+<text x="635" y="153" text-anchor="start" font-weight="700" font-size="24" fill="#183342" >平面圖　／　B</text>
+<text x="635" y="620" text-anchor="start" font-weight="700" font-size="28" fill="#a23822" >沖積扇</text>
+<text x="635" y="663" text-anchor="start" font-weight="400" font-size="21" fill="#183342" >河流出山後坡度減緩，砂礫堆積成扇狀。</text>
+<path d="M600 124V675" fill="none" stroke="#aaaaaa" stroke-linejoin="round" stroke-width="1" />
+<path d="M60 216L132 365H244L277 469H300L310 498H350L360 469H405L432 365H495L570 240V546H60Z" fill="#f2d6a2" stroke="#183342" stroke-linejoin="round" stroke-width="3" />
+<path d="M60 272L124 400H230L254 490L291 506H364L420 483L446 400H512L570 310V546H60Z" fill="#8dcab0" stroke="#183342" stroke-linejoin="round" stroke-width="1.5" />
+<path d="M304 480H356L350 498H310Z" fill="#086595" stroke="none" stroke-linejoin="round" stroke-width="2" />
+<path d="M132 365H244 M432 365H495" fill="none" stroke="#a23822" stroke-linejoin="round" stroke-width="6" />
+<path d="M188 356V301H225 M384 347H418L432 392 M330 468V431" fill="none" stroke="#183342" stroke-linejoin="round" stroke-width="2" />
+<text x="188" y="287" text-anchor="middle" font-weight="700" font-size="20" fill="#183342" >階面</text>
+<text x="381" y="337" text-anchor="middle" font-weight="700" font-size="20" fill="#183342" >階崖</text>
+<text x="330" y="420" text-anchor="middle" font-weight="700" font-size="20" fill="#183342" >現今河道</text>
+<path d="M640 191H862Q841 260 878 328L687 382L640 356Z M902 191H1140V355L1096 382L900 328Q866 254 902 191Z" fill="#8dcab0" stroke="#183342" stroke-linejoin="round" stroke-width="2" />
+<path d="M889 312Q975 366 1131 475Q906 630 649 475Q810 362 889 312Z" fill="#f2d6a2" stroke="#a23822" stroke-linejoin="round" stroke-width="2" />
+<path d="M888 305Q898 382 770 421L693 495" fill="none" stroke="#183342" stroke-linejoin="round" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M888 312Q938 359 981 387T1081 501" fill="none" stroke="#183342" stroke-linejoin="round" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M890 321Q947 417 871 510L851 548" fill="none" stroke="#183342" stroke-linejoin="round" stroke-width="2" stroke-dasharray="7 7"/>
+<path d="M883 191Q851 254 889 312C883 386 982 407 942 484L956 549" fill="none" stroke="#086595" stroke-linejoin="round" stroke-width="6" />
+<path d="M880 246l-9 18-9-18Z" fill="#086595" stroke="none" stroke-linejoin="round" stroke-width="2" />
+<path d="M886 310L976 275H1011 M972 536L1050 552" fill="none" stroke="#183342" stroke-linejoin="round" stroke-width="2" />
+<text x="1020" y="281" text-anchor="start" font-weight="700" font-size="21" fill="#183342" >扇頂</text>
+<text x="1059" y="560" text-anchor="start" font-weight="700" font-size="21" fill="#183342" >扇端</text>
+<text x="729" y="218" text-anchor="middle" font-weight="400" font-size="20" fill="#183342" >山地</text>
+<text x="1014" y="218" text-anchor="middle" font-weight="400" font-size="20" fill="#183342" >山地</text>
+<text x="786" y="588" text-anchor="start" font-weight="400" font-size="18" fill="#183342" >虛線表示可能的舊河道</text>
+<text x="48" y="752" text-anchor="start" font-weight="400" font-size="19" fill="#183342" >圖形未按比例繪製。左圖為河流下切後留下的一對河階，右圖呈現不同時期河道可能擺動的範圍。</text>
+<text x="48" y="791" text-anchor="start" font-weight="400" font-size="17" fill="#183342" >來源　GeoTeachAI 原繪　／　概念參考　S. Earle, Physical Geology, 2nd ed., Ch. 13</text>
+</svg>

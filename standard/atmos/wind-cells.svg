@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif" fill="#181818" role="img" xml:lang="zh-Hant">
+<title>行星風系與三圈環流</title><rect width="1600" height="1080" fill="white"/>
+<text x="48" y="58" font-size="34" text-anchor="start" font-weight="700" fill="inherit">行星風系與三圈環流</text>
+<text x="1552" y="55" font-size="22" text-anchor="end" font-weight="400" fill="inherit">箭頭指吹向，風名依來向　／　高度與距離未按比例</text>
+<path d="M48 84H1552" fill="none" stroke="#444" stroke-width="2" />
+<text x="260" y="129" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">近地面風向（上北、右東）</text>
+<text x="660" y="129" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">緯度與氣壓帶</text>
+<text x="1150" y="129" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">南北向垂直剖面（左為地表、右為高空）</text>
+<path d="M55 183H510M817 183H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="190" font-size="21" text-anchor="start" font-weight="400" fill="inherit">90°N</text>
+<text x="640" y="190" font-size="23" text-anchor="start" font-weight="700" fill="inherit">極地高壓</text>
+<text x="1520" y="190" font-size="18" text-anchor="middle" font-weight="700" fill="#0d6487">下沉</text>
+<path d="M1430 183 L853 183" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 183) rotate(180.0)"/>
+<path d="M138 213 L76 277" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(76 277) rotate(134.09061955080085)"/>
+<path d="M236 213 L174 277" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(174 277) rotate(134.09061955080085)"/>
+<path d="M853 193 L853 297" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 297) rotate(90.0)"/>
+<path d="M1430 297 L1430 193" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(1430 193) rotate(-90.0)"/>
+<text x="352" y="253" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">極地東風</text>
+<text x="1140" y="253" font-size="25" text-anchor="middle" font-weight="700" fill="inherit">極地環流</text>
+<path d="M55 307H510M817 307H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="314" font-size="21" text-anchor="start" font-weight="400" fill="inherit">60°N</text>
+<text x="640" y="314" font-size="23" text-anchor="start" font-weight="700" fill="inherit">副極地低壓</text>
+<text x="1520" y="314" font-size="18" text-anchor="middle" font-weight="700" fill="#ad4028">上升</text>
+<path d="M853 307 L1430 307" fill="none" stroke="#ad4028" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#ad4028" stroke="none" stroke-width="0" transform="translate(1430 307) rotate(0.0)"/>
+<path d="M76 401 L138 337" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(138 337) rotate(-45.90938044919914)"/>
+<path d="M174 401 L236 337" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(236 337) rotate(-45.90938044919914)"/>
+<path d="M853 421 L853 317" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 317) rotate(-90.0)"/>
+<path d="M1430 317 L1430 421" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(1430 421) rotate(90.0)"/>
+<text x="352" y="377" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">盛行西風</text>
+<text x="1140" y="377" font-size="25" text-anchor="middle" font-weight="700" fill="inherit">費雷爾環流</text>
+<path d="M55 431H510M817 431H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="438" font-size="21" text-anchor="start" font-weight="400" fill="inherit">30°N</text>
+<text x="640" y="438" font-size="23" text-anchor="start" font-weight="700" fill="inherit">副熱帶高壓</text>
+<text x="1520" y="438" font-size="18" text-anchor="middle" font-weight="700" fill="#0d6487">下沉</text>
+<path d="M1430 431 L853 431" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 431) rotate(180.0)"/>
+<path d="M138 461 L76 525" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(76 525) rotate(134.09061955080085)"/>
+<path d="M236 461 L174 525" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(174 525) rotate(134.09061955080085)"/>
+<path d="M853 441 L853 545" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 545) rotate(90.0)"/>
+<path d="M1430 545 L1430 441" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(1430 441) rotate(-90.0)"/>
+<text x="352" y="501" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">東北信風</text>
+<text x="1140" y="501" font-size="25" text-anchor="middle" font-weight="700" fill="inherit">哈德里環流</text>
+<path d="M55 555H510M817 555H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="562" font-size="21" text-anchor="start" font-weight="400" fill="inherit">0°</text>
+<text x="640" y="562" font-size="23" text-anchor="start" font-weight="700" fill="inherit">赤道低壓</text>
+<text x="1520" y="562" font-size="18" text-anchor="middle" font-weight="700" fill="#ad4028">上升</text>
+<path d="M853 555 L1430 555" fill="none" stroke="#ad4028" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#ad4028" stroke="none" stroke-width="0" transform="translate(1430 555) rotate(0.0)"/>
+<path d="M138 649 L76 585" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(76 585) rotate(-134.09061955080085)"/>
+<path d="M236 649 L174 585" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(174 585) rotate(-134.09061955080085)"/>
+<path d="M853 669 L853 565" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 565) rotate(-90.0)"/>
+<path d="M1430 565 L1430 669" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(1430 669) rotate(90.0)"/>
+<text x="352" y="625" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">東南信風</text>
+<text x="1140" y="625" font-size="25" text-anchor="middle" font-weight="700" fill="inherit">哈德里環流</text>
+<path d="M55 679H510M817 679H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="686" font-size="21" text-anchor="start" font-weight="400" fill="inherit">30°S</text>
+<text x="640" y="686" font-size="23" text-anchor="start" font-weight="700" fill="inherit">副熱帶高壓</text>
+<text x="1520" y="686" font-size="18" text-anchor="middle" font-weight="700" fill="#0d6487">下沉</text>
+<path d="M1430 679 L853 679" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 679) rotate(180.0)"/>
+<path d="M76 709 L138 773" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(138 773) rotate(45.90938044919914)"/>
+<path d="M174 709 L236 773" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(236 773) rotate(45.90938044919914)"/>
+<path d="M853 689 L853 793" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 793) rotate(90.0)"/>
+<path d="M1430 793 L1430 689" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(1430 689) rotate(-90.0)"/>
+<text x="352" y="749" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">盛行西風</text>
+<text x="1140" y="749" font-size="25" text-anchor="middle" font-weight="700" fill="inherit">費雷爾環流</text>
+<path d="M55 803H510M817 803H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="810" font-size="21" text-anchor="start" font-weight="400" fill="inherit">60°S</text>
+<text x="640" y="810" font-size="23" text-anchor="start" font-weight="700" fill="inherit">副極地低壓</text>
+<text x="1520" y="810" font-size="18" text-anchor="middle" font-weight="700" fill="#ad4028">上升</text>
+<path d="M853 803 L1430 803" fill="none" stroke="#ad4028" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#ad4028" stroke="none" stroke-width="0" transform="translate(1430 803) rotate(0.0)"/>
+<path d="M138 897 L76 833" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(76 833) rotate(-134.09061955080085)"/>
+<path d="M236 897 L174 833" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(174 833) rotate(-134.09061955080085)"/>
+<path d="M853 917 L853 813" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 813) rotate(-90.0)"/>
+<path d="M1430 813 L1430 917" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(1430 917) rotate(90.0)"/>
+<text x="352" y="873" font-size="24" text-anchor="middle" font-weight="700" fill="inherit">極地東風</text>
+<text x="1140" y="873" font-size="25" text-anchor="middle" font-weight="700" fill="inherit">極地環流</text>
+<path d="M55 927H510M817 927H1510" fill="none" stroke="#999" stroke-width="1" stroke-dasharray="6 5"/>
+<text x="530" y="934" font-size="21" text-anchor="start" font-weight="400" fill="inherit">90°S</text>
+<text x="640" y="934" font-size="23" text-anchor="start" font-weight="700" fill="inherit">極地高壓</text>
+<text x="1520" y="934" font-size="18" text-anchor="middle" font-weight="700" fill="#0d6487">下沉</text>
+<path d="M1430 927 L853 927" fill="none" stroke="#0d6487" stroke-width="3" />
+<path d="M0 0L-13 -6V6Z" fill="#0d6487" stroke="none" stroke-width="0" transform="translate(853 927) rotate(180.0)"/>
+<path d="M48 965H1552" fill="none" stroke="#444" stroke-width="2" />
+<text x="48" y="1007" font-size="20" text-anchor="start" font-weight="400" fill="inherit">理想化的緯向平均模型。氣壓帶位置會隨季節移動，地形與海陸分布也會改變局部風向。</text>
+<text x="48" y="1047" font-size="18" text-anchor="start" font-weight="400" fill="inherit">資料來源　英國氣象局 Met Office · Global circulation patterns｜GeoTeachAI 整理繪製。</text></svg>
