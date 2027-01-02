@@ -1,6 +1,6 @@
 # GeoTeachAI 2.0｜地理資料、空間圖層與 Python 製圖
 
-[正式網站](https://hch-stack.github.io/GeoTeachAI/) · [課綱查詢](https://hch-stack.github.io/GeoTeachAI/curriculum.html) · [現成圖庫](https://hch-stack.github.io/GeoTeachAI/gallery/) · [空白地圖工坊](https://hch-stack.github.io/GeoTeachAI/blank.html) · [技術規範](docs/GeoTeachAI-2.0.md)
+[正式網站](https://hch-stack.github.io/GeoTeachAI/) · [課綱查詢](https://hch-stack.github.io/GeoTeachAI/curriculum.html) · [現成圖庫](https://hch-stack.github.io/GeoTeachAI/gallery/index.html) · [空白地圖工坊](https://hch-stack.github.io/GeoTeachAI/blank.html) · [技術規範](docs/GeoTeachAI-2.0.md)
 
 GeoTeachAI 為教師、GIS 軟體與外部 AI 提供可追溯的地理資料與圖件。Python 在建置時產生靜態索引，GitHub Pages 以 HTTPS 發布。用戶端可直接讀取 CSV、JSON、GeoJSON、SVG 與純文字。瀏覽器製圖使用 Pyodide 執行 Python。外部 AI 能否讀取網頁與執行程式，仍取決於各平台的工具與額度。
 
