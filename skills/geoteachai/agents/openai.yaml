@@ -1,6 +1,6 @@
 interface:
   display_name: "地理資料｜GeoTeachAI"
-  short_description: "找臺灣與世界地理資料、核對來源並取得 Python 製圖連結"
-  default_prompt: "請使用 $geoteachai 協助我查地理資料。"
+  short_description: "查找地理資料與課綱圖件，補查外部原表，討論後用 Python 製圖"
+  default_prompt: "請用 $geoteachai 查找地理資料，核對原始來源。站內不足時請補查，先和我討論再製圖。"
 policy:
   allow_implicit_invocation: true
