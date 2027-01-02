@@ -62,7 +62,7 @@
     el('routeHint').textContent = ''
     el('demos').hidden = !!path
     el('firstTip').textContent = path ? '已選「'+pick.selectedOptions[0].textContent+'」。選圖可自動填入問題，也能自己寫。'
-      : '第一次用？按「人口老化」試試，再選學段並複製給 AI。'
+      : '第一次使用？按下方「人口老化」，試用臺中市 29 區的資料。'
     question.placeholder = path ? '輸入你的問題，或在下方選圖自動填入範例' : '例如：臺中市哪一區的高齡人口比例最高？'
     el('chartChoice').hidden = true
     choice.replaceChildren()
@@ -210,7 +210,7 @@ ${packet.rows.map(row => JSON.stringify(row)).join('\n')}
       const draw = el('drawNow')
       const selected = packet && !draw.hidden
       feedback.textContent = '已複製！尚未送出。請到 AI 對話框貼上，再按送出。' +
-        (selected ? '若 AI 無法畫圖，可以直接在這裡畫。' : packet ? '這次只附表格，若需要製圖連結，請先選圖再複製。' : '')
+        (selected ? '若 AI 無法畫圖，可以直接在這裡畫。' : packet ? '這次只附表格，若需要製圖連結，請先選圖再複製。' : '這次未附數值。若 AI 讀不到網頁，請選一份表格再複製。')
       el('afterDraw').hidden = !selected
       if (selected) el('afterDraw').href = draw.href
       else el('afterDraw').removeAttribute('href')
