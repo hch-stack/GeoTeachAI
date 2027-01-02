@@ -1,3 +1,4 @@
-直接讀圖｜臺灣鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-town.json
-直接讀圖｜臺灣本島主要河段 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw_rivers.json
+地Ab-Ⅴ-1｜直接讀圖。用震央點、河段線與行政區面核對圖徵和屬性，震源深度與時間須查事件檔。 https://hch-stack.github.io/GeoTeachAI/lessons/G-Ab-V-1.html
 直接讀圖｜全球板塊界線與地震震央｜2020–2024 年，規模 6 以上 https://hch-stack.github.io/GeoTeachAI/gallery/item/plates-events.json
+直接讀圖｜臺灣本島主要河段 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw_rivers.json
+直接讀圖｜臺灣鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-town.json

@@ -163,27 +163,23 @@ def publish(group,c,registry):
 def start():
     groups=load('quick/catalog.json')['groups']
     first=[
-        'GeoTeachAI｜資料與圖表圖書館。使用者及外部 AI 自選方法、工具和呈現方式。',
-        '分層 JSON，按主題讀 index → mini → menu '+ROOT+'catalog.json',
-        '現成圖庫｜底圖、專題、黑白、練習與課綱 '+SITE+'gallery/start.txt',
-        'menu 如有 lite 即附 2 KiB 短卡。options 為標籤及原圖址，pages 依首末鍵選網址。多圖須核對指標、地區與年份。',
-        '依主題瀏覽 '+ROOT+'catalog.html',
-        '臺灣單一縣市人口與遷移，按年找各區數值和圖 '+ROOT+'local.txt',
-        '地理知識與分析通則 '+ROOT+'principles.txt',
-
-        '測站常年值｜25 站氣溫、雨量、雨日及風速，新竹期間較短 '+SITE+'inquiry/normal.csv',
-        '測站來源及站址變動 '+SITE+'investigate/stations.txt',
-        '臺灣落花生與芒果｜縣市與鄉鎮種植面積、收量，未列不補零 '+SITE+'inquiry/1.txt',
-        '一級行政區圖資與適用限制 '+SITE+'boundary42/index.html',
-        'menu 內 csv 是本站資料表，values 看數值，settings 查定義及授權。D 僅來源，E 須連線。check 與 proof 表明核對範圍，未讀原站宜註明。',
-        '本站圖址見 labels 與同鍵 routes。選項過長可讀 parts 的 index，單一縣市另見 county_links。地區、年份、指標不合時可另行分析，無預設圖仍可查資料。',
-        'facts 列尺度、列鍵與缺值，詳情見 settings。上游代碼不同不能推定獨立。',
+        'GeoTeachAI｜先按需求選入口，再讀數值、核對原站、單位、期間及地區。原表未讀須明說。',
+        '依問題按主題找卡，先選 mini 精簡清單，讀 menu 的 labels 與同鍵 routes，只給符合地區、期間及指標的完整網址。缺項明說。若截斷，改用 parts 的 index。',
+        '總量看符號，比例用分層設色，趨勢看折線。能執行 Python 就用原值與相符界線，否則給本站網址。D 僅來源，E 須連線。',
+        '先選主題 '+ROOT+'catalog.html','分層 JSON '+ROOT+'catalog.json',
         '臺灣鄉鎮人口、年齡、出生死亡、遷移，先選年再選縣市 '+SITE+'shelf/find.html',
+        '縣市分年 '+ROOT+'local.txt',
+        '分析通則與選用建議 '+ROOT+'principles.txt',
+        '現成圖與課綱 '+SITE+'gallery/start.txt',
         '世界各國同年分布 '+ROOT+'world.html','指標中文關鍵字 '+ROOT+'terms.json',
         '臺灣農業縣市與鄉鎮，區分面積及產量 '+ROOT+'farm.html',
         '城市氣溫與降水，區分格點與測站 '+ROOT+'cities.html',
         '臺灣與各國空白底圖 '+SITE+'shelf/blank.html','地形剖面與板塊 '+SITE+'shelf/physical.html',
         '地理圖層與標準座標 '+SITE+'gis/index.html','資料不足或只有來源 '+SITE+'official/start.html',
+        '氣象署測站常年值（新竹期間較短） '+SITE+'inquiry/normal.csv',
+        '測站來源及站址變動 '+SITE+'investigate/stations.txt',
+        '臺灣落花生與芒果種植面積、收量 '+SITE+'inquiry/1.txt',
+        '一級行政區圖資與版本 '+SITE+'boundary42/index.html',
         '常用資料卡，請按題意選擇，勿套用示例年份。']
     for key in ['AGE2025','TWA2025','C08','C49','WB-SP.POP.TOTL','WB-SP.DYN.TFRT.IN','WB-AG.LND.FRST.ZS',
                 'WB-AG.LND.PRCP.MM','REGJPN','FARMRICET','FARMRICEC','NAT001','EQ01']:
@@ -195,6 +191,10 @@ def start():
         first.append(m['title']+' · '+m['labels'][slot]+' '+m['routes'][slot])
     first+=['完整分組。依各頁標題選 index，測站按地區分段，世界統計先選 topic。']
     first.extend(g['title']+' '+g['index'] for g in groups.values())
+    first.extend([
+        '方法由使用者與 AI 自選。menu 的 lite 可分頁讀取，options 附原圖址。csv 是本站整理值，settings 列定義與授權，proof 記錄核對範圍。上游代碼不同不代表來源獨立。',
+        '課綱配圖｜直接讀圖與輔助資料 '+SITE+'gallery/lessons.txt',
+    ])
     local=['臺灣鄉鎮市區｜按年份點選縣市，內含年底人口與全年登記數。單月及密度另查主題表。']
     for path in sorted(Path('shelf/local').glob('AGE[0-9][0-9][0-9][0-9].txt')):
         year=path.stem[-4:]

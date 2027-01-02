@@ -1,4 +1,5 @@
-輔助讀圖｜玉山周邊等高線 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-yushan.json
-直接讀圖｜臺灣本島高程分帶 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw_ranges.json
+地Ab-Ⅳ-2｜直接讀圖。由西向東辨平地和山地，對照北部剖面及玉山局部地形，高程帶無法畫定山脈界。 https://hch-stack.github.io/GeoTeachAI/lessons/G-Ab-IV-2.html
 直接讀圖｜臺灣中部與兩側海底地形剖面｜ ETOPO 2022 https://hch-stack.github.io/GeoTeachAI/gallery/item/nature46-central.json
+直接讀圖｜臺灣本島高程分帶 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw_ranges.json
 直接讀圖｜臺灣北部與兩側海底地形剖面｜ ETOPO 2022 https://hch-stack.github.io/GeoTeachAI/gallery/item/nature46-north.json
+輔助讀圖｜玉山周邊等高線 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-yushan.json

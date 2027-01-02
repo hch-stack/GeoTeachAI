@@ -1,1 +1,2 @@
+地Eb-Ⅴ-1｜輔助讀圖。可用所附事件檔核對經緯順序與事件碼，缺值清理和去重須在原始資料實作，重疊點未必重複。 https://hch-stack.github.io/GeoTeachAI/lessons/G-Eb-V-1.html
 輔助讀圖｜全球板塊界線與地震震央｜2020–2024 年，規模 6 以上 https://hch-stack.github.io/GeoTeachAI/gallery/item/plates-events.json

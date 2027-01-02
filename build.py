@@ -490,7 +490,7 @@ msg.insert(1,'AI 分頁來源目錄 '+extra['discovery'])
 msg.insert(1,'完整表格資料包 '+extra['tables'])
 msg.insert(1,'地圖資料包 '+extra['maps'])
 msg.insert(1,'AI 快速指引 '+site+'START.md')
-body='<div class="narrow"><h1>AI 與程式資料入口</h1><p>'+link('gallery/start.txt','現成圖庫 TXT')+'</p><p><a href="quick/start.txt">全庫選圖指引</a> · <a href="quick/catalog.html">依主題查原值與來源</a></p><p><a href="studio/">地理製圖工坊 · AI 速查</a></p><p><a href="core/guide.json">核心資料庫短目錄</a></p><p><a class="btn" href="read.html">從問題找資料</a>　<a href="read/index.json">分層目錄</a></p><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="investigate/start.txt">跨資料查證</a>　<a href="investigate/index.json">合併檔目錄</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
+body='<div class="narrow"><h1>AI 與程式資料入口</h1><p><a href="quick/start.txt">全庫選圖指引</a> · <a href="quick/catalog.html">依主題查原值與來源</a> · '+link('gallery/start.txt','現成圖庫 TXT')+'</p><p><a href="studio/">地理製圖工坊 · AI 速查</a></p><p><a href="core/guide.json">核心資料庫短目錄</a></p><p><a class="btn" href="read.html">從問題找資料</a>　<a href="read/index.json">分層目錄</a></p><p><a href="spatial/index.html">空間分析資料包</a>　<a href="review/index.json">來源查證</a></p><p><a href="inquiry/index.html">地理探究</a>　<a href="inquiry/index.json">查證與跨年查詢目錄</a></p><p><a href="ready.txt">純文字入口</a>　<a href="investigate/start.txt">跨資料查證</a>　<a href="investigate/index.json">合併檔目錄</a>　<a href="lite/index.json">11 類文字目錄</a>　<a download href="draw.py">精簡製圖程式</a> ＋ <a download href="chart.py">製圖模組</a></p><p><a href="api/ready.json">Python 製圖入口</a>　<a href="geoteach.py" download>下載 Python 製圖程式</a></p><p><a href="handoff.html">教師請用「交給我的 AI」</a>　<a href="START.md">AI 快速指引</a>　<a href="api/discovery.json">AI 分頁來源目錄</a>　<a href="api/agriculture.json">臺灣農業</a>　<a href="api/tables.json">完整表格資料包</a>　<a href="api/maps.json">地圖資料包</a></p><p>'+msg[0]+'以下各層可直接讀取，不需執行 JavaScript。</p><button data-copy="ai">複製入口說明</button><pre id="ai">'+esc('\n'.join(msg))+'</pre>'
 compare=['GeoTeachAI 高齡人口跨尺度查詢。請使用以下公開摘要，附完整網址與卡號。請分清貼入內容及你親自查證的資料，無法查證請說明。','指標為 65 歲以上人口占總人口的百分比。臺灣為戶籍人口，世界為各經濟體人口估計。各圖年份、定義與級距可能不同，不能只比較顏色。']
 for code,kind in [('C49',''),('C08','town'),('C08','county'),('C02','')]:
  row=next(i for i in R if i['params']['id']==code and i['params']['chart']=='map' and i['params'].get('scale','')==kind)
@@ -526,7 +526,7 @@ msg.insert(1,'依提問選資料 '+site+'explore/ 常用說法 '+site+'explore/t
 msg.insert(1,'全庫輕量版 '+digest.START)
 msg.insert(1,'統計地圖與數值 '+quick_maps.START)
 urls.extend(site+p.as_posix() for p in sorted(P('maps').glob('*.html')))
-msg.insert(1,'現成圖庫 '+site+'gallery/start.txt')
+msg.append('現成圖庫與課綱 '+site+'gallery/start.txt')
 msg.insert(1,'全庫選圖與查證 '+site+'quick/start.txt')
 P('start.txt').write_text('\n'.join(msg)+'\n')
 P('llms.txt').write_text('# GeoTeachAI\n\n'+P('start.txt').read_text())

@@ -134,7 +134,7 @@ def publish(cards,page):
         menu[group.startswith('original-')].append(link(index[group]['html'],title+f' · {size:,}'))
     counts=Counter(load('guide/quality.json')['cards'].values())
     note=f"共 {len(cards):,} 張，有 CSV {len(cards)-counts['D']-counts['E']:,} 張、僅來源 {counts['D']:,} 張、需連線 {counts['E']} 張。"
-    guide='mini 清單有 lite 可讀 2 KiB 短卡，或由 menu 開頭取 lite。依 labels 選同鍵 routes。未列出指定條件則回報缺口。先選 groups 的 index，再選分頁 index。若 segmented 為真，先選測站區段再讀其 index。世界指標依 topic 開 url 查年份。其餘讀 values、source、settings，僅用相符的 plots。settings 含全部來源與查證範圍。'
-    save('quick/catalog.json',dict(start=ROOT+'start.txt',guide=guide+POLICY,legend=legend,groups=index))
+    guide='優先讀 mini 精簡清單，按每卡 menu 讀製圖建議與限制，依 labels 選同鍵 routes。未列出指定條件則回報缺口。先選 groups 的 index，再選分頁 index。若 segmented 為真，先選測站區段再讀其 index。世界指標依 topic 開 url 查年份。其餘讀 values、source、settings，僅用相符的 plots。settings 含全部來源與查證範圍。'
+    save('quick/catalog.json',dict(start=ROOT+'start.txt',guide=guide+POLICY+'清單或選單有 lite 時可讀 2 KiB 短卡。',legend=legend,groups=index))
     page('catalog','跨主題速查',note,[section('核心資料',menu[False]),section('其他主題',menu[True]),
          link(SITE+'directory.html','改用關鍵字搜尋'),link(ROOT+'catalog.json',' 全庫 JSON')])

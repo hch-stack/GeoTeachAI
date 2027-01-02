@@ -1,10 +1,4 @@
 GeoTeachAI｜Python 地圖，先選地區，再選年份與指標。
-依課綱與主題找現成圖、黑白及練習版 https://hch-stack.github.io/GeoTeachAI/gallery/start.txt
-依指標、期間查短卡、CSV 與圖址 https://hch-stack.github.io/GeoTeachAI/quick/start.txt
-各國外框與一級區界版本 https://hch-stack.github.io/GeoTeachAI/gallery/country.txt
-氣象署測站常年值，按站別核對期間及單位 https://hch-stack.github.io/GeoTeachAI/inquiry/normal.csv
-臺灣作物縣市及鄉鎮表，種植面積與收穫面積須區分 https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt
-自然地理圖層、剖面與原值 https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt
 若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。
 核算請用原值與來源頁，列出實讀數值和原始機關網址。原站未開啟須明說。點子位置只供示意。
 全球 1
@@ -25,6 +19,12 @@ https://hch-stack.github.io/GeoTeachAI/map-finder/oceania-1.txt
 https://hch-stack.github.io/GeoTeachAI/map-finder/county-1.txt
 全臺鄉鎮市區 1
 https://hch-stack.github.io/GeoTeachAI/map-finder/town-1.txt
+課綱、黑白及練習圖 https://hch-stack.github.io/GeoTeachAI/gallery/start.txt
+指標與製圖 https://hch-stack.github.io/GeoTeachAI/quick/start.txt
+各國外框與一級區界 https://hch-stack.github.io/GeoTeachAI/gallery/country.txt
+測站常年值 https://hch-stack.github.io/GeoTeachAI/inquiry/normal.csv
+作物種植面積與收量 https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt
+地形剖面與原值 https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt
 單一縣市內各鄉鎮市區｜人口 1
 https://hch-stack.github.io/GeoTeachAI/map-finder/local-1.txt
 單一縣市內各鄉鎮市區｜人口 2

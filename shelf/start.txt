@@ -1,5 +1,4 @@
-GeoTeachAI｜找圖、找資料、查證。現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
-統一地理圖庫 https://hch-stack.github.io/GeoTeachAI/gallery/start.txt
+GeoTeachAI｜找圖、找資料、查證。先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 全庫選圖與原值 https://hch-stack.github.io/GeoTeachAI/quick/start.txt
 缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 https://hch-stack.github.io/GeoTeachAI/shelf/alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 https://hch-stack.github.io/GeoTeachAI/shelf/routes.txt
@@ -19,6 +18,8 @@ GeoTeachAI｜找圖、找資料、查證。現成圖、製圖設定、圖層和�
 世界各國高齡占比 https://hch-stack.github.io/GeoTeachAI/shelf/item/C02.json
 臺灣測站常年氣溫、溼度、風速 https://hch-stack.github.io/GeoTeachAI/shelf/item/C60.json
 自選範圍、等高距與疊圖 https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt
+課綱、黑白及練習圖 https://hch-stack.github.io/GeoTeachAI/gallery/start.txt
+地理分析通則與選用建議 https://hch-stack.github.io/GeoTeachAI/quick/principles.txt
 依教學問題查數值 https://hch-stack.github.io/GeoTeachAI/explore/ 主題與圖層 https://hch-stack.github.io/GeoTeachAI/guide/topics.html
 依編號讀單卡，例 https://hch-stack.github.io/GeoTeachAI/shelf/item/TWA2025.json
 先讀 read 和 sources，再看 quality.proof 的範圍與日期。ready 為現成圖，settings 是瀏覽器 Python 設定，勿聲稱已執行。recommend 為可選建議，勿自行加圖層。

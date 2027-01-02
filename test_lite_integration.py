@@ -157,3 +157,59 @@ class Lite(unittest.TestCase):
                 url=entry.split()[-1]
                 self.assertIn(url.encode(),first,page)
                 self.assertTrue(local(url).is_file())
+
+    def test_home_to_reviewed_figures(self):
+        """Follow only static links, including lessons with no usable image."""
+        from test_find43 import Reader
+        home=Reader('index.html').urls
+        self.assertIn(SITE+'gallery/lessons.txt',home)
+        self.assertIn(SITE+'gallery/start.txt',home)
+        self.assertIn(SITE+'gallery/index.html',home)
+        self.assertIn(SITE+'gallery/start.txt',Path('quick/start.txt').read_bytes()[:1024].decode(errors='ignore'))
+        lessons={r['page']:r for r in load('api/lessons.json')['items']}
+        reviews=load('curriculum_fit.json')
+        seen=set()
+        stack=[local(SITE+'gallery/lessons.txt')]
+        while stack:
+            path=stack.pop()
+            self.assertNotIn(path,seen)
+            seen.add(path)
+            rows=path.read_text().splitlines()
+            urls=[row.rsplit(' ',1)[1] for row in rows]
+            if not path.name.startswith('lesson-'):
+                stack.extend(local(url) for url in urls)
+                continue
+            lesson=lessons.pop(urls[0])
+            code=lesson['code']
+            review=reviews[code]
+            self.assertEqual(path.stem,'lesson-'+Path(lesson['page']).stem)
+            self.assertIn(review['reason'],rows[0])
+            self.assertTrue(local(urls[0]).is_file())
+            keys=review['direct']+review['related']
+            self.assertEqual([local(url).stem for url in urls[1:]],keys)
+            if not keys:self.assertIn('尚缺適用現成圖',rows[0])
+            for line,key in zip(rows[1:],keys):
+                self.assertTrue(line.startswith('直接讀圖｜' if key in review['direct'] else '輔助讀圖｜'))
+        self.assertFalse(lessons)
+
+    def test_existing_discovery_order(self):
+        from test_find43 import Reader
+        home=Path('index.html').read_bytes()
+        links=['shelf/find.html','quick/start.txt','shelf/routes.txt',
+               'shelf/alternatives.txt','shelf/start.txt','gallery/start.txt']
+        self.assertIn((SITE+'quick/start.txt').encode(),home[:1024])
+        offsets=[home.index(('<a href="'+SITE+path+'"').encode()) for path in links]
+        self.assertEqual(offsets,sorted(offsets))
+        self.assertLess(offsets[4],1536)
+        self.assertTrue({SITE+path for path in links}<=Reader('index.html').urls)
+        for path,targets in {
+            'quick/start.txt':['quick/catalog.html','quick/catalog.json','shelf/find.html'],
+            'shelf/start.txt':['quick/start.txt','shelf/alternatives.txt','shelf/routes.txt'],
+            'map-finder/index.txt':['map-finder/world-1.txt','map-finder/town-1.txt'],
+            'answers/index.txt':['maps/','digest/','map-finder/index.txt','answers/cards.json'],
+            'llms.txt':['quick/start.txt','maps/','digest/'],
+        }.items():
+            data=Path(path).read_bytes()
+            pos=[data.index((SITE+target).encode()) for target in targets+['gallery/start.txt']]
+            self.assertEqual(pos,sorted(pos),path)
+            self.assertLess(pos[-2],1100,path)

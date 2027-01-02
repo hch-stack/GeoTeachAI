@@ -135,14 +135,13 @@ def compact(name,lines):
 
 def publish():
     for folder in ('item','card'):(OUT/folder).mkdir(exist_ok=True,parents=True)
-    records_by_id={};groups=defaultdict(list);cards=defaultdict(list);courses=defaultdict(list)
+    records_by_id={};groups=defaultdict(list);cards=defaultdict(list)
     for r in records():
         k=r['id']
         assert k not in records_by_id
         records_by_id[k]=r
         groups[r['group']].append(r)
         if 'card' in r:cards[r['card']].append(r)
-        for code in r.get('course_refs',[]):courses[code].append(k)
         save(OUT/'item'/(k+'.json'),r)
     def row(r):return r['title'],item_url(r['id'])
     assert set(cards)==ed_sources()
@@ -166,18 +165,22 @@ def publish():
             lines.insert(0,('落花生與芒果 2021–2025 鄉鎮種植面積及收量（不含收穫面積）',SITE+'inquiry/1.txt'))
         start.append(title+' '+compact(group,lines))
     by_stage=defaultdict(list)
-    for l in load('api/lessons.json')['items']:
-        code=l['code']
-        if code in courses:
-            path=compact('lesson-'+l['page'].split('/')[-1][:-5],[(('直接讀圖' if code in records_by_id[i].get('direct_refs',[]) else '輔助讀圖')+'｜'+records_by_id[i]['title'],item_url(i)) for i in courses[code]])
-            by_stage[l['stage']].append((code+' '+l['content'],path))
-        else:
-            compact('lesson-'+l['page'].split('/')[-1][:-5],[('未找到適合的現成圖。查閱課綱說明',l['page'])])
+    reviews=load('curriculum_fit.json')
+    for lesson in load('api/lessons.json')['items']:
+        code=lesson['code']
+        fit=reviews[code]
+        status='直接讀圖' if fit['direct'] else '輔助讀圖' if fit['related'] else '尚缺適用現成圖'
+        lines=[(code+'｜'+status+'。'+fit['reason'],lesson['page'])]
+        # Keep the scope note and the reviewed order even on plain-text clients.
+        for role,label in [('direct','直接讀圖'),('related','輔助讀圖')]:
+            lines.extend((label+'｜'+records_by_id[k]['title'],item_url(k)) for k in fit[role])
+        path=compact('lesson-'+Path(lesson['page']).stem,lines)
+        by_stage[lesson['stage']].append((code+' '+lesson['content']+'（'+status+'）',path))
     # Old split pages should point to the reviewed set, never the discarded pairings.
     for name in ('lesson-Ab-II-1','lesson-G-Ca-IV-2'):
         for n in (0,1):
             compact(f'{name}-0-{n}', [('課綱配圖已逐條重審，查看適用範圍', BASE+name+'.txt')])
-    start.append('依課綱代碼 '+compact('lessons',[(s,compact('stage-'+str(i),lines)) for i,(s,lines) in enumerate(by_stage.items())]))
+    start.append('依課綱代碼查圖與適用限制 '+compact('lessons',[(s,compact('stage-'+str(i),lines)) for i,(s,lines) in enumerate(by_stage.items())]))
     start.extend(['完整 JSON '+BASE+'index.json','教師找圖 '+BASE+'index.html'])
     (OUT/'start.txt').write_text('\n'.join(start)+'\n')
     save(OUT/'index.json',dict(guide=BASE+'start.txt',groups=GROUPS,items=list(records_by_id.values())))

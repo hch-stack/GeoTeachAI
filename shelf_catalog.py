@@ -218,8 +218,7 @@ def publish():
          quick=SITE+'quick/index.json',selection=SITE+'quick/start.txt',transects=SITE+'nature46/index.json',direct=ROOT+'routes.txt',alternatives=ROOT+'alternatives.json',ready=dict(farm=SITE+'farm42/index.json',nature=SITE+'nature42/index.html',regions=SITE+'boundary42/index.json',tropic=[SITE+'stock41/tropic.svg',SITE+'stock41/tropic-bw.svg'],editions=SITE+'stock41/index.json',plates=SITE+'stock41/plates.json',outlines=SITE+'outlines/index.json',statistical=static),
          settings=dict(studio=SITE+'studio/maps.json',statistics=SITE+'api/stat-all.json',charts=SITE+'api/charts.json',core=SITE+'core/index.json'),
          sources=SITE+'official/sources.json',quality=SITE+'guide/quality.json',topics=SITE+'guide/topics.json',groups=subjects))
-    text=f"""GeoTeachAI｜找圖、找資料、查證。{POLICY}
-統一地理圖庫 {SITE}gallery/start.txt
+    text=f"""GeoTeachAI｜找圖、找資料、查證。先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
 全庫選圖與原值 {SITE}quick/start.txt
 缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 {ROOT}alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 {ROOT}routes.txt
@@ -238,6 +237,8 @@ def publish():
 世界各國高齡占比 {ROOT}item/C02.json
 臺灣測站常年氣溫、溼度、風速 {ROOT}item/C60.json
 自選範圍、等高距與疊圖 {SITE}outlines/compose.txt
+課綱、黑白及練習圖 {SITE}gallery/start.txt
+地理分析通則與選用建議 {SITE}quick/principles.txt
 依教學問題查數值 {SITE}explore/ 主題與圖層 {SITE}guide/topics.html
 依編號讀單卡，例 {ROOT}item/TWA2025.json
 先讀 read 和 sources，再看 quality.proof 的範圍與日期。ready 為現成圖，settings 是瀏覽器 Python 設定，勿聲稱已執行。recommend 為可選建議，勿自行加圖層。
