@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-EG.ELC.PETR.ZS ｜ 環境與資源｜Electricity production from oil sources (% of total) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.ELC.PETR.ZS.json
 WB-EG.ELC.RNEW.ZS ｜ 環境與資源｜Renewable electricity output (% of total electricity output) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.ELC.RNEW.ZS.json
 WB-EG.ELC.RNWX.KH ｜ 環境與資源｜Electricity production from renewable sources, excluding hydroelectric (kWh) ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-EG.ELC.RNWX.KH.json

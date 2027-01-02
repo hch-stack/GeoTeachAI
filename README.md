@@ -1,5 +1,7 @@
 <img src="logo.svg" width="52" alt="GeoTeachAI">
 
+[2.0 架構與永久性設計規範](docs/GeoTeachAI-2.0.md) · [地理知識與分析建議](quick/principles.txt)　獨立整合副本，尚未部署。
+
 # GeoTeachAI｜地理資料、空間圖層與 Python 製圖
 
 教師請直接開啟 [GeoTeachAI 網站](https://hch-stack.github.io/GeoTeachAI/) 或 [依課綱找資料](https://hch-stack.github.io/GeoTeachAI/curriculum.html)。

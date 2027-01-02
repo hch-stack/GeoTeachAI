@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-NV.MNF.OTHR.ZS.UN ｜ 經濟與債務｜Other manufacturing (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.OTHR.ZS.UN.json
 WB-NV.MNF.TECH.ZS.UN ｜ 經濟與債務｜Medium and high-tech manufacturing value added (% manufacturing value added) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.TECH.ZS.UN.json
 WB-NV.MNF.TXTL.ZS.UN ｜ 經濟與債務｜Textiles and clothing (% of value added in manufacturing) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NV.MNF.TXTL.ZS.UN.json

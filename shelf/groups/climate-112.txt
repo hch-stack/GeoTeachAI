@@ -1,4 +1,4 @@
-世界測站氣溫 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界測站氣溫 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 TN-USC00367931 ｜ SELINSGROVE 2 S｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00367931.json
 TN-USC00368073 ｜ SHIPPENSBURG｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00368073.json
 TN-USC00369298 ｜ WARREN｜逐月平均氣溫 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TN-USC00369298.json

@@ -2,7 +2,7 @@
 本站 https://hch-stack.github.io/GeoTeachAI/data/C54.html
 來源 https://data.gov.tw/dataset/91792
 政府資料開放授權條款第1版 https://data.gov.tw/license
-限有機登記，分項和合計不能相加，戶數不可跨作物加總。
+限有機登記，分項和合計不能相加，戶數不可跨作物加總。戶數及面積依單位分列，0 公頃不能推論無登記戶。
 2025 · 公頃、戶 · 58 筆
 臺中市政府農業局。GeoTeachAI 篩選欄位與期間、翻譯欄名。 原表「20325-02-01-2 臺中市有機農作物栽培概況」。
 Python 2025｜臺中市有機農作物 · 戶 https://hch-stack.github.io/GeoTeachAI/?id=C54&year=2025&chart=bar&metric=%E6%88%B6

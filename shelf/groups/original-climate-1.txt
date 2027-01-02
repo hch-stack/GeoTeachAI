@@ -1,4 +1,4 @@
-氣候與大氣 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+氣候與大氣 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 C60 ｜ 氣象站月相對溼度與風速常年值 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C60.json
 CL13 ｜ 東非高原｜赤道附近的溫度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL13.json
 CL33 ｜ 跨半球｜地中海型氣候 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CL33.json

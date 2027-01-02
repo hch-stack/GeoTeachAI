@@ -1,4 +1,4 @@
-人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+人口與聚落 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 EXT002 ｜ 挪威｜區域年齡與性別人口表 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT002.json
 EXT003 ｜ 瑞典｜地區人口與婚姻狀態 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT003.json
 EXT008 ｜ 歐洲｜2023年元旦人口 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT008.json

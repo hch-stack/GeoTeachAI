@@ -1,4 +1,4 @@
-GeoTeachAI｜找圖、找資料、查證。先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+GeoTeachAI｜找圖、找資料、查證。現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 全庫選圖與原值 https://hch-stack.github.io/GeoTeachAI/quick/start.txt
 缺資料或範圍不合時，先說明差異，不可冒充原題。替代圖與使用限制 https://hch-stack.github.io/GeoTeachAI/shelf/alternatives.txt
 直接取圖，縣市、世界指標、底圖、氣候與作物 https://hch-stack.github.io/GeoTeachAI/shelf/routes.txt

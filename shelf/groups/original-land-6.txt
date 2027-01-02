@@ -1,4 +1,4 @@
-地形、地質與災害 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+地形、地質與災害 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 ZQ11 ｜ 東加附近｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ11.json
 ZQ12 ｜ 阿拉斯加南部｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ12.json
 ZQ13 ｜ 北美西岸｜規模至少6地震與震源深度 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZQ13.json

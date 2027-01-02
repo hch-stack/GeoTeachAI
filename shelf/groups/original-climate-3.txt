@@ -1,4 +1,4 @@
-氣候與大氣 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+氣候與大氣 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 ZA08 ｜ 塔里木盆地｜地表氣候、輻射與風 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZA08.json
 ZA09 ｜ 蒙古草原｜地表氣候、輻射與風 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZA09.json
 ZA10 ｜ 西伯利亞中部｜地表氣候、輻射與風 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/ZA10.json

@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-TX.VAL.MRCH.R1.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in East Asia & Pacific (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R1.ZS.json
 WB-TX.VAL.MRCH.R2.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Europe & Central Asia (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R2.ZS.json
 WB-TX.VAL.MRCH.R3.ZS ｜ 企業與貿易｜Merchandise exports to low- and middle-income economies in Latin America & the Caribbean (% of total merchandise exports) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-TX.VAL.MRCH.R3.ZS.json

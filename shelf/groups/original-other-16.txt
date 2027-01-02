@@ -1,4 +1,4 @@
-其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+其他地理主題 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 G-W1102 ｜ 每十萬名成人的商業銀行分行數 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1102.json
 G-W1103 ｜ 消費者物價年增率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1103.json
 G-W1104 ｜ 外人直接投資淨流入占比 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-W1104.json

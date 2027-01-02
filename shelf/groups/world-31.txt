@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-SE.PRM.CUAT.ZS ｜ 教育｜Educational attainment, at least completed primary, population 25+ years, total (%) (cumulative) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.CUAT.ZS.json
 WB-SE.PRM.DURS ｜ 教育｜Primary education, duration (years) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.DURS.json
 WB-SE.PRM.ENRL ｜ 教育｜Primary education, pupils ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.PRM.ENRL.json

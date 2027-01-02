@@ -2,7 +2,7 @@
 本站 https://hch-stack.github.io/GeoTeachAI/data/C77.html
 來源 https://data.gov.tw/dataset/72640
 政府資料開放授權條款第1版 https://data.gov.tw/license
-普查種植規模，非收穫面積或產量。級距為公頃，下含上不含。
+普查種植規模，非收穫面積或產量。級距為公頃，下含上不含。跨表可能有相同計數，不能重複加總或視為獨立查證。
 2020 年 · 家 · 22 筆
 行政院主計總處。地理教學AI 篩選、整理欄名及地名。 原表「農牧業「稻作」種植家數按面積規模分」。
 Python 2020｜各縣市稻作經營規模 · 稻作家數 https://hch-stack.github.io/GeoTeachAI/?id=C77&year=2020&chart=bar&metric=%E7%A8%BB%E4%BD%9C%E5%AE%B6%E6%95%B8

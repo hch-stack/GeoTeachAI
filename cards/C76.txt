@@ -6,7 +6,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C76.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C76.json
 2020 年 · 家
 https://hch-stack.github.io/GeoTeachAI/samples/C76.csv
-同一家可種多種作物，不可加總各類。
+同一家可種多種作物，不可加總各類。跨表可能有相同計數，不能重複加總或視為獨立查證。
 縣市 | 年 | 總家數 | 稻作 | 蔬菜 | 果樹
 南投縣 | 2020 | 38833 | 3898 | 10044 | 20585
 嘉義市 | 2020 | 5270 | 2205 | 798 | 2074

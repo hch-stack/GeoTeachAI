@@ -1,6 +1,7 @@
 """Script-free selection contracts. Never construct a chart URL from a title."""
 from pathlib import Path
 
+from library_contract import facts, registration_months
 from catalog47 import plot_label
 from teaching_guide import SITE, load, save
 
@@ -12,7 +13,7 @@ TYPES={
     'map':('分層設色圖','以同一分母定義比較空間分布，跨圖比較要使用相同級距。'),
     'fixed':('分層設色圖（固定級距）','核對分母和級距，才可跨區或跨年比色。'),
     'quantile':('分層設色圖（分位數）','看同圖內相對位置。不同圖的同一顏色未必代表同一數值。'),
-    'signed':('正負分層設色圖','以零為分界比較登記數差額，保留正負號，不能當成比率。'),
+    'signed':('正負分層設色圖','以零為分界看總量差額，受人口基數影響，不能當成比率。另製圖可用符號大小表示絕對量，以形狀或顏色表示正負。'),
     'symbol':('分級符號圖','比較總量，符號表示級距。代表點不等於實際分布。'),
     'proportional':('比例符號圖','圓面積與總量成正比。圓心只代表行政區，不是田地或住址。'),
     'bar':('長條圖','比較同單位的類別或地區，確認是否僅列部分名次。'),
@@ -84,6 +85,9 @@ def finish(group,c,menu):
         migration=[s for s in c['sources'] if s.endswith('/77144')]
         vital=[s for s in c['sources'] if s not in migration]
         assert migration and vital
+        months=registration_months(k[-4:])
+        assert set(months)==set(vital)
+        meta['birth_death_months']=months
         meta['source_by_slot']={s:(migration if s in ('move_in','move_out','net_moves') else vital) for s in menu['routes']}
         meta['guide']+=' 依 source_by_slot 選來源，單一縣市請另開 county_links。'
     if k=='G-WB5104':meta['related_menu']=ROOT+'draw/WB-AG.LND.PRCP.MM.json'
@@ -94,6 +98,11 @@ def finish(group,c,menu):
         # Year-only legacy menus originally supplied an empty labels object.
         if not menu['labels']:menu['labels']={s:s+' 年' for s in menu['routes']}
         meta['unit']='依指標名稱及原表定義'
+    # World menus can be rebuilt independently. Never retain stale derived evidence.
+    for field in ('facts','principles','restrictions'):
+        menu.pop(field,None)
+    meta.update(facts=facts(group,c,menu['kind']),restrictions=c['limit'],
+                principles=ROOT+'principles.txt')
     save(OUT/(k+'.json'),{**meta,**chunk(menu),**menu})
 
 def publish(group,c,registry):
@@ -151,10 +160,14 @@ def publish(group,c,registry):
 def start():
     groups=load('quick/catalog.json')['groups']
     first=[
-        'GeoTeachAI｜先按需求選入口，再讀數值、核對原站、單位、期間及地區。原表未讀須明說。',
-        '依問題按主題找卡，先選 mini 精簡清單，讀 menu 的 labels 與同鍵 routes，只給符合地區、期間及指標的完整網址。缺項明說。若截斷，改用 parts 的 index。',
-        '總量看符號，比例用分層設色，趨勢看折線。能執行 Python 就用原值與相符界線，否則給本站網址。D 僅來源，E 須連線。',
-        '先選主題 '+ROOT+'catalog.html','分層 JSON '+ROOT+'catalog.json',
+        'GeoTeachAI｜資料與圖表圖書館。使用者及外部 AI 自選方法、工具和呈現方式。',
+        '分層 JSON，按主題讀 index → mini → menu '+ROOT+'catalog.json',
+        '依主題瀏覽 '+ROOT+'catalog.html',
+        '臺灣單一縣市人口與遷移，按年找各區數值和圖 '+ROOT+'local.txt',
+        '地理知識與分析通則 '+ROOT+'principles.txt',
+        'menu 內 csv 是本站資料表，values 看數值，settings 查定義及授權。D 僅來源，E 須連線。check 與 proof 表明核對範圍，未讀原站宜註明。',
+        '本站圖址見 labels 與同鍵 routes。選項過長可讀 parts 的 index，單一縣市另見 county_links。地區、年份、指標不合時可另行分析，無預設圖仍可查資料。',
+        'facts 列本表尺度、時段、列識別欄位和各欄缺值數，rows 為 null 表示無本站 CSV。upstream 僅列可辨識的上游代碼，不能推定獨立。rights_links 為已辨識的授權頁。',
         '臺灣鄉鎮人口、年齡、出生死亡、遷移，先選年再選縣市 '+SITE+'shelf/find.html',
         '世界各國同年分布 '+ROOT+'world.html','指標中文關鍵字 '+ROOT+'terms.json',
         '臺灣農業縣市與鄉鎮，區分面積及產量 '+ROOT+'farm.html',
@@ -172,4 +185,11 @@ def start():
         first.append(m['title']+' · '+m['labels'][slot]+' '+m['routes'][slot])
     first+=['完整分組。依各頁標題選 index，測站按地區分段，世界統計先選 topic。']
     first.extend(g['title']+' '+g['index'] for g in groups.values())
+    local=['臺灣鄉鎮市區｜按年份點選縣市，內含年底人口與全年登記數。單月及密度另查主題表。']
+    for path in sorted(Path('shelf/local').glob('AGE[0-9][0-9][0-9][0-9].txt')):
+        year=path.stem[-4:]
+        annual=path.with_name('TWA'+year+'.txt')
+        assert path.read_text().splitlines()[1:]==annual.read_text().splitlines()[1:]
+        local.append(year+' '+SITE+str(path))
+    Path('quick/local.txt').write_text('\n'.join(local)+'\n')
     Path('quick/start.txt').write_text('\n'.join(first)+'\n')

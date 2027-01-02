@@ -1,4 +1,4 @@
-河川、地質、農業與文化算例 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+河川、地質、農業與文化算例 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 CASE-FAITH ｜ 英格蘭九區與威爾斯普查｜宗教自我認同 ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CASE-FAITH.json
 CASE-GLACIER ｜ 全球冰川清冊 19 分區面積與數量 ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CASE-GLACIER.json
 CASE-HERD ｜ 臺中市家畜數｜市合計與 29 區列值之差 ｜ 有數據 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CASE-HERD.json

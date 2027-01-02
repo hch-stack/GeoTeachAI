@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-DT.NFL.IFAD.CD ｜ 經濟與債務｜Net official flows from UN agencies, IFAD (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IFAD.CD.json
 WB-DT.NFL.ILOG.CD ｜ 經濟與債務｜Net official flows from UN agencies, ILO (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.ILOG.CD.json
 WB-DT.NFL.IMFN.CD ｜ 經濟與債務｜Net financial flows, IMF nonconcessional (NFL, current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-DT.NFL.IMFN.CD.json

@@ -1,4 +1,4 @@
-生物與環境 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+生物與環境 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 B37022 ｜ 生物紀錄分布｜INSDC Sequences ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37022.json
 B37023 ｜ 生物紀錄分布｜Great Backyard Bird Count ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37023.json
 B37024 ｜ 生物紀錄分布｜Global soil organisms ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/B37024.json

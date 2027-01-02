@@ -1,5 +1,7 @@
 # 共同維護
 
+[2.0 架構與永久性設計規範](docs/GeoTeachAI-2.0.md) · [地理知識與分析建議](quick/principles.txt)　獨立整合副本，尚未部署。
+
 介面改版請遵守[教師介面永久性設計規範](docs/teacher-design.md)，並分別驗收教師操作及外部 AI 讀取。
 
 **教師**可在 [Issues](https://github.com/hch-stack/GeoTeachAI/issues) 提出問題。請提供資料編號、教學用途、原始機關網址、遇到的問題及日期。請勿附上學生作品、可辨識個人的位置、帳密或授權不明的附件。

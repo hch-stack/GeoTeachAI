@@ -1,4 +1,4 @@
-農業與能源 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+農業與能源 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 G-WB5124 ｜ 中度或重度糧食不安全盛行率（%） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WB5124.json
 G-WD5308 ｜ 農林漁業每位就業者附加價值（2015年不變美元） ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-WD5308.json
 G-Y001 ｜ 農地占陸地面積比例 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-Y001.json

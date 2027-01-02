@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-SN.ITK.SVFI.ZS ｜ 人口與健康｜Prevalence of severe food insecurity in the population (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SN.ITK.SVFI.ZS.json
 WB-SN.ITK.VITA.ZS ｜ 人口與健康｜Vitamin A supplementation coverage rate (% of children ages 6-59 months) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SN.ITK.VITA.ZS.json
 WB-SP.ADO.TFRT ｜ 人口與健康｜Adolescent fertility rate (births per 1,000 women ages 15-19) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SP.ADO.TFRT.json

@@ -6,7 +6,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C47.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C47.json
 2025 · 項
 https://hch-stack.github.io/GeoTeachAI/samples/C47.csv
-依原表頓號拆列用途計數。功能多寡無法衡量供水能力或防洪效果。
+依原表頓號拆列用途計數。功能多寡無法衡量供水能力或防洪效果。兩份水庫表收錄不同，未列不代表零。此 CSV 未列所在地。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 2025｜水庫登載功能項數 · 長條圖 https://hch-stack.github.io/GeoTeachAI/?id=C47&year=2025&chart=bar
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

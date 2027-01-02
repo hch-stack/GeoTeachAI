@@ -1,4 +1,4 @@
-地圖與空間資料 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+地圖與空間資料 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 CU23 ｜ 誰在維護地圖 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/CU23.json
 EXT039 ｜ 日本｜地形與歷史航照圖磚 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT039.json
 EXT061 ｜ 肯亞｜次國家行政區界線 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/EXT061.json

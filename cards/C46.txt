@@ -6,7 +6,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C46.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C46.json
 2025 年 · 公斤、%
 https://hch-stack.github.io/GeoTeachAI/samples/C46.csv
-依來源地統計，含「其他」。交易地不是生產地，交易量不是消費量。
+依來源地統計，含「其他」。交易地不是生產地，交易量不是消費量。「其他」涵蓋地區可能不同，按名稱合併有誤判風險。
 年 | 來源地 | 公斤 | 占比百分比
 2025 | 苗栗縣 | 6202135 | 4.18
 2025 | 臺中市 | 13681201 | 9.23

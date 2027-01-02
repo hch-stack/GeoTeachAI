@@ -15,7 +15,7 @@ BASE = SITE+'quick/'
 OUT = Path('quick')
 FIND = SITE+'shelf/find.html'
 COMMON = {
-    **WORLD, 'SP.POP.TOTL':'總人口數','SM.POP.NETM':'淨遷移人數','FP.CPI.TOTL':'消費者物價指數', 'NY.GDP.PCAP.KD':'人均 GDP（2015 年不變美元）',
+    **WORLD, 'AG.LND.PRCP.MM':'長期平均年降水深度（非單年實測）', 'SP.POP.TOTL':'總人口數','SM.POP.NETM':'淨遷移人數','FP.CPI.TOTL':'消費者物價指數', 'NY.GDP.PCAP.KD':'人均 GDP（2015 年不變美元）',
     'NY.GDP.MKTP.KD.ZG':'實質 GDP 年成長率','SL.UEM.TOTL.ZS':'失業率（國際勞工組織模型估計）',
     'AG.LND.AGRI.ZS':'農業用地占土地面積比率','AG.YLD.CREL.KG':'穀物單位面積產量',
     'EG.ELC.ACCS.ZS':'可使用電力的人口比例','EG.FEC.RNEW.ZS':'再生能源占最終能源消費比率',
@@ -238,7 +238,7 @@ def world(keys):
     page('methods','按圖表找指標','總量用分級符號，比例看分布，淨額保留正負，本幣只看同一地區。下列為新增圖表與暫緩項目，原有分層設色圖請回世界統計查詢。',method_links,'world')
     save(OUT/'methods.json',dict(guide='讀 '+BASE+'draw/{id}.json，確認查證範圍、圖表與限制。只給 routes 內符合指定年份或經濟體的完整網址。沒有對應設定就回報缺口，勿用預設圖替代。',methods=methods))
     words=['少子化','人口老化','人口密度','都市化','貧富差距','人均GDP','糧食安全','森林覆蓋率','降雨量']
-    page('world','世界統計｜選指標與年份','先查來源與單位，再按年份或經濟體選圖。只用指標頁列出的完整網址，找不到相符選項請明說。缺值不補零。',[
+    page('world','世界統計｜選指標與年份','指標頁提供來源、單位與可選圖表，亦可用資料表另行分析。缺值不代表零。',[
         section('找指標',[link(SITE+'directory.html?topic=core-world','用中文、英文或代碼搜尋'),link(BASE+'methods.html','按圖表找指標'),link(BASE+'zh.json','中英對照 JSON')]),
         section('教學關鍵字',[link(SITE+'directory.html?topic=core-world&q='+word,word) for word in words]),
         '<p>中文為本站教學譯名。相關詞供搜尋，請以指標定義及單位判讀。</p>',section('常用指標',common),section('全部主題｜按指標代碼查',links)])

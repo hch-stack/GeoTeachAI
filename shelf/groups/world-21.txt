@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-IQ.SPI.PIL2 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 2 data services score (scale 0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL2.json
 WB-IQ.SPI.PIL3 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 3 data products score  (scale 0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL3.json
 WB-IQ.SPI.PIL4 ｜ 公共部門｜Statistical performance indicators (SPI): Pillar 4 data sources score (scale 0-100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-IQ.SPI.PIL4.json

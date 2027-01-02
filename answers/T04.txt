@@ -2,7 +2,7 @@
 本站 https://hch-stack.github.io/GeoTeachAI/data/T04.html
 來源 https://data.gov.tw/dataset/131232
 政府資料開放授權條款第1版 https://data.gov.tw/license
-臺北市登記工廠合計，未提供單一廠址或土地價格。廠房與廠地定義不同。
+臺北市登記工廠合計，未提供單一廠址或土地價格。廠房與廠地定義不同。跨表可能有相同計數，不能重複加總或視為獨立查證。
 2011 至 2025 · 平方公尺、家 · 15 筆
 臺北市政府主計處 · 131232 · 臺北市工廠廠地 · GeoTeachAI 教學節錄及整理
 Python 2011 至 2025｜臺北市登記工廠廠地面積（平方公尺） https://hch-stack.github.io/GeoTeachAI/?id=T04&year=2011-2025&chart=line

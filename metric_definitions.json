@@ -1,0 +1,9 @@
+{
+ "ages":{
+  "senior_pct":{"numerator":["age65"],"denominator":"population","factor":100,"unit":"%","scope":"同年底戶籍人口，高齡人口為65歲以上"},
+  "dependency_ratio":{"numerator":["age0_14","age65"],"denominator":"age15_64","factor":100,"unit":"每百名15至64歲人口對應人數","scope":"同年底戶籍人口，非實際扶養負擔"}
+ },
+ "taiwan":{
+  "density":{"numerator":["population"],"denominator":"area_km2","factor":1,"unit":"人／平方公里","scope":"同年底戶籍人口與相應面積"}
+ }
+}

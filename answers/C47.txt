@@ -2,7 +2,7 @@
 本站 https://hch-stack.github.io/GeoTeachAI/data/C47.html
 來源 https://data.gov.tw/dataset/32726
 政府資料開放授權條款第1版 https://data.gov.tw/license
-依原表頓號拆列用途計數。功能多寡無法衡量供水能力或防洪效果。
+依原表頓號拆列用途計數。功能多寡無法衡量供水能力或防洪效果。兩份水庫表收錄不同，未列不代表零。此 CSV 未列所在地。
 2025 · 項 · 40 筆
 經濟部水利署 · 32726 · 水庫、河川、所在地與功能 · GeoTeachAI 教學節錄及整理
 Python 2025｜水庫登載功能項數 https://hch-stack.github.io/GeoTeachAI/?id=C47&year=2025&chart=bar

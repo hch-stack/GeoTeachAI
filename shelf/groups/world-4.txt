@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-CM.MKT.LDOM.NO ｜ 金融｜Listed domestic companies, total ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-CM.MKT.LDOM.NO.json
 WB-CM.MKT.TRAD.CD ｜ 金融｜Stocks traded, total value (current US$) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-CM.MKT.TRAD.CD.json
 WB-CM.MKT.TRAD.GD.ZS ｜ 金融｜Stocks traded, total value (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-CM.MKT.TRAD.GD.ZS.json

@@ -1,4 +1,4 @@
-臺灣鄉鎮 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+臺灣鄉鎮 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 TWVS202011 ｜ 2020-11 臺灣鄉鎮市區出生、死亡與自然增減 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWVS202011.json
 TWVS202012 ｜ 2020-12 臺灣鄉鎮市區出生、死亡與自然增減 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWVS202012.json
 TWVS202101 ｜ 2021-01 臺灣鄉鎮市區出生、死亡與自然增減 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWVS202101.json

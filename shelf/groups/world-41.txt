@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-SH.STA.ORCF.ZS ｜ 人口與健康｜Diarrhea treatment (% of children under 5 receiving oral rehydration and continued feeding) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.ORCF.ZS.json
 WB-SH.STA.ORTH ｜ 人口與健康｜Diarrhea treatment (% of children under 5 who received ORS packet) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.ORTH.json
 WB-SH.STA.OWGH.FE.ZS ｜ 人口與健康｜Prevalence of overweight, weight for height, female (% of children under 5) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.STA.OWGH.FE.ZS.json

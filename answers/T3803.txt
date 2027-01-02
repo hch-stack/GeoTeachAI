@@ -4,7 +4,7 @@
 來源 https://data.gov.tw/api/v2/rest/dataset/131232
 來源 https://data.gov.tw/license
 政府資料開放授權條款第1版 https://data.gov.tw/license
-統計為年底登記現有家數。登記範圍及制度可能變化，不能推論產值。
+統計為年底登記現有家數。登記範圍及制度可能變化，不能推論產值。跨表可能有相同計數，不能重複加總或視為獨立查證。
 1968–2025 年底 · 家 · 58 筆
 臺北市政府主計處，臺北市工廠登記概況，資料集 131232。GeoTeachAI 篩選、彙整與欄位整理。
 Python 臺北市｜1968–2025 年底登記現有工廠家數 https://hch-stack.github.io/GeoTeachAI/?id=T3803&year=1968-2025&chart=line

@@ -1,4 +1,4 @@
-臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+臺灣地方 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 FARMRICEC ｜ 2025 稻米（六類稻作）｜各縣市的實際種植面積與稻穀總產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARMRICEC.json
 FARMRICET ｜ 2025 稻米（六類稻作）｜各鄉鎮市區的實際種植面積與稻穀總產量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/FARMRICET.json
 G-C06 ｜ 臺灣附近凱米颱風路徑與風速 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-C06.json

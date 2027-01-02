@@ -6,7 +6,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/C77.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/C77.json
 2020 年 · 家
 https://hch-stack.github.io/GeoTeachAI/samples/C77.csv
-普查種植規模，非收穫面積或產量。級距為公頃，下含上不含。
+普查種植規模，非收穫面積或產量。級距為公頃，下含上不含。跨表可能有相同計數，不能重複加總或視為獨立查證。
 縣市 | 年 | 稻作家數 | 未滿半公頃 | 十公頃以上
 南投縣 | 2020 | 3898 | 2709 | 20
 嘉義市 | 2020 | 2205 | 1464 | 14

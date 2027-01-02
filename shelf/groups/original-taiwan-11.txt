@@ -1,4 +1,4 @@
-臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+臺灣地方 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 T36109 ｜ 臺灣368鄉鎮市區｜年末人口、面積及密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36109.json
 T36114 ｜ 臺灣368鄉鎮市區｜年末人口、面積及密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36114.json
 T36F ｜ 臺灣活動斷層分段資料 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/T36F.json

@@ -1,4 +1,4 @@
-人口與聚落 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+人口與聚落 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 C02 ｜ 65 歲以上人口占比 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C02.json
 C03 ｜ 日本與韓國的總人口 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C03.json
 C04 ｜ 南亞｜人口密度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C04.json

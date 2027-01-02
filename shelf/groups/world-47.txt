@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-SL.TLF.ACTI.ZS ｜ 勞動與社會保障｜Labor force participation rate, total (% of total population ages 15-64) (modeled ILO estimate) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ACTI.ZS.json
 WB-SL.TLF.ADVN.FE.ZS ｜ 勞動與社會保障｜Labor force with advanced education, female (% of female working-age population with advanced education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ADVN.FE.ZS.json
 WB-SL.TLF.ADVN.MA.ZS ｜ 勞動與社會保障｜Labor force with advanced education, male (% of male working-age population with advanced education) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SL.TLF.ADVN.MA.ZS.json

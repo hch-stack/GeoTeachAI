@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-SH.DYN.1519 ｜ 人口與健康｜Probability of dying among adolescents ages 15-19 years (per 1,000) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.1519.json
 WB-SH.DYN.2024 ｜ 人口與健康｜Probability of dying among youth ages 20-24 years (per 1,000) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.2024.json
 WB-SH.DYN.AIDS.FE.ZS ｜ 人口與健康｜Women's share of population ages 15+ living with HIV (%) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SH.DYN.AIDS.FE.ZS.json

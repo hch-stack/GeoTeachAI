@@ -1,4 +1,4 @@
-其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+其他地理主題 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 Q02 ｜ 流量測站與流域套疊 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q02.json
 Q03 ｜ 水庫集水區 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q03.json
 Q04 ｜ 主要流域基本資料 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/Q04.json

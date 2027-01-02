@@ -1,5 +1,6 @@
 from pathlib import Path as P
 import csv,json,re,hashlib
+from library_contract import restrictions
 base='https://raw.githubusercontent.com/hch-stack/GeoTeachAI/main/'
 idx=json.loads(P('index.json').read_text())
 D={}
@@ -370,7 +371,7 @@ for k,i in D.items():
  if k in S:
   body+='<p>'+link('../handoff.html?table='+k,'帶入這份表格，交給我的 AI')+'　'+link('../api/tables/'+k+'.json','讀取完整資料包')+'</p>'
   msg.append('含欄名、數值與圖表設定 '+site+'api/tables/'+k+'.json')
-  msg.extend([i['period']+' · '+i['unit'],i['csv'],i['limit']])
+  msg.extend([i['period']+' · '+i['unit'],i['csv'],restrictions(k,i['limit'])])
   if len(S[k])<=30:msg.append('\n'.join(' | '.join(r) for r in [i['fields'],*S[k]]))
  if k=='C02':msg.append('世界銀行 SP.POP.65UP.TO.ZS · 217 個經濟體，214 筆配對，CHI、GIB、XKX 未上圖。')
  if k in ['C49','C08','C41','C42']:msg.append('高齡人口比例＝同區同月底 65 歲以上人口合計 ÷ 戶籍總人口合計 × 100%。不得平均村里比率。')
@@ -411,6 +412,7 @@ for k,i in D.items():
   if k in verified:schema['license']='https://creativecommons.org/licenses/by/4.0/'
   body+='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False).replace('<',r'\u003c')+'</script>'
   desc=title+' · '+i['period']+' · '+i['unit']+' · CSV 與 Python 製圖'
+ if restrictions(k,''):body=body.replace('</h1>','</h1><p>'+esc(restrictions(k,''))+'</p>',1)
  if k=='C08':body=body.replace('</h1>','</h1>'+digest.city_counts(),1)
  if '剖面' in title:body=body.replace('</h1>','</h1>'+digest.route_help(),1)
  page('data/'+k+'.html',title+' · '+k,body+'</article>',desc)
@@ -538,7 +540,7 @@ urls.extend(site+p.as_posix() for p in sorted(P('comparedata').glob('*.html')))
 urls.append(site+'shelf/find.html')
 P('sitemap.xml').write_text('<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+u+'</loc></url>' for u in urls)+'</urlset>')
 print(len(urls),'pages',len(R),'routes')
-P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，先讀 selection.resources，再檢查 gap 和 cards。','topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
+P('api/guide.json').write_text(json.dumps(dict(resources=extra,start=site+'index.json',topics=idx['topics'],cards=site+'api/cards.json',chart_list=site+'api/charts.json',rules=['課綱代碼可查 resources.lessons 的 code 或 alias，url 與 selection.resources 提供資料，gap 和 cards 說明缺口與對應卡。','topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。','本站圖址依 params 對應 url，僅 RG 折線與散布圖可依 options.json 縮短期間。未收錄的組合無法保證站內支援。亦可用原表另行製圖。','沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。','統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。'],chart_types=charts),ensure_ascii=False,indent=2))
 
 from workshop import compose_catalog
 compose_catalog.build()

@@ -61,6 +61,7 @@ def plots(k):
     return ' · '.join(chart(*s[7:].rsplit(' ',1)) for s in header.splitlines() if s.startswith('Python '))
 
 def towns():
+    from library_contract import registration_months
     years=range(2018,2026)
     nav='　'.join(a(str(y),BASE+f'explore/{y}.html') for y in years)
     page('towns','鄉鎮人口與遷移',f'<p>先選年份，再選縣市。每年涵蓋全臺 368 個鄉鎮市區。</p><p>{nav}</p><p>比較人口老化時，同時看 65 歲以上人數與占總人口的比例。比較遷移時，留意全年登記次數與年底人數的差別。</p>')
@@ -83,16 +84,22 @@ def towns():
             counties[r[0][:3]].append([r[0],pop,old,r[7],r[8],natural,net,birth,death])
         assert len(counties)==22
         fields={'77132':'年底人口與年齡','131138':'出生與死亡','77140':'出生與死亡','77144':'戶籍遷移'}
+        months=registration_months(year)
+        if len(months)>1:
+            for url,period in months.items():
+                code=url.rsplit('/',1)[-1]
+                span=f'{period[0]} 至 {period[-1]}' if len(period)>1 and period==list(range(period[0],period[-1]+1)) else '、'.join(map(str,period))
+                fields[code]+=f'（{span} 月）'
         sources=' · '.join(a(fields[code]+' '+code,u) for u in sorted(set(re.findall(r'來源 (https://\S+)',ah+fh))) for code in [u.rsplit('/',1)[-1]])
         top=f'<p>{nav}</p><p>內政部戶籍登記 · {sources} · 政府資料開放授權條款第 1 版。同一機關不同表，不能當成獨立查證。</p>'
-        top+=f'<p>{a("年底年齡結構",BASE+"digest/"+age+".html")}　{plots(age)}</p><p>{a("全年登記",BASE+"digest/"+flow+".html")}　{plots(flow)}</p>'
+        top+=f'<p>{a("全臺年底年齡結構",BASE+"digest/"+age+".html")}　{plots(age)}</p><p>{a("全臺全年登記",BASE+"digest/"+flow+".html")}　{plots(flow)}</p>'
         top+='<p>高齡占比為 65 歲以上占總人口百分比。扶養比為每百名 15–64 歲人口對應的幼年與高齡人數。自然增減為出生減死亡，淨遷移為遷入減遷出，含初設戶籍，可重複登記。兩者相加未必等於年底人口變化。</p>'
         top+='　'.join(a(c,f'{year}-{c}.html') for c in counties)
         page(str(year),f'{year} 年鄉鎮人口與遷移',top)
         shared=top
         for i,(c,rows) in enumerate(counties.items()):
             charts=[(line.split(' ',1)[1].rsplit(' ',1)) for line in (ah+'\n'+fh).splitlines() if line.startswith('Python ')]
-            local=' · '.join(a(label,url+'&county='+c) for label,url in charts)
+            local=' · '.join(a(c+' · '+label,url+'&county='+c) for label,url in charts)
             total,old,net,births,deaths=[sum(r[j] for r in rows) for j in (1,2,6,7,8)]
             work=workers[c]
             dep=(total-work)*100/work
@@ -100,7 +107,7 @@ def towns():
                  f'扶養比 {dep:.2f}，由幼年與高齡共 {total-work:,} 人除以 15 至 64 歲人口 {work:,} 人後乘 100。</p>'
                  f'<p>全年出生登記 {births:,} 人、死亡登記 {deaths:,} 人、淨遷移 {net:,} 人。全縣市依人數合計後計算。'
                  '未提供年中人口，不能據此計算粗出生率。</p>')
-            top+=f'<p>只畫{c}鄉鎮市區（瀏覽器需開啟 JavaScript） · {local}</p><p>內政部戶政司 · {sources}。出生與死亡按登記年計，並非發生年。高齡占比為年底 65 歲以上戶籍人口除以年底戶籍人口。</p>'
+            top+=f'<p>只畫{c}鄉鎮市區（瀏覽器需開啟 JavaScript） · {local}</p><p>內政部戶政司 · {sources}。出生與死亡按登記年計，並非發生年。逐月原表核對僅涵蓋出生與死亡，未核對遷移。高齡占比為年底 65 歲以上戶籍人口除以年底戶籍人口。</p>'
             if year==2025 and c=='臺中市':
                 top+=a('現成高齡占比圖',BASE+'C49.svg')+' · '+a('黑白版',BASE+'C49-bw.svg')
             top+=f'<h2 id="c{i}">{c}</h2><div class="scroll"><table><caption>{year} 年 · 人口以人計，全年按登記數計</caption><tr>'+''.join('<th>'+s+'</th>' for s in ['行政區','年底人口','65歲以上','高齡占比%','扶養比','自然增減','淨遷移','出生登記','死亡登記'])+'</tr>'

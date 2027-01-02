@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-NE.RSB.GNFS.CN ｜ 經濟與債務｜External balance on goods and services (current LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.CN.json
 WB-NE.RSB.GNFS.KN ｜ 經濟與債務｜External balance on goods and services (constant LCU) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.KN.json
 WB-NE.RSB.GNFS.ZS ｜ 經濟與債務｜External balance on goods and services (% of GDP) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-NE.RSB.GNFS.ZS.json

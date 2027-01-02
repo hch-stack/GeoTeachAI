@@ -1,4 +1,4 @@
-臺灣鄉鎮全年統計 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+臺灣鄉鎮全年統計 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 TWA2018 ｜ 2018 年臺灣鄉鎮市區全年出生、死亡、自然增減與戶籍遷入、遷出、淨遷移 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWA2018.json
 TWA2019 ｜ 2019 年臺灣鄉鎮市區全年出生、死亡、自然增減與戶籍遷入、遷出、淨遷移 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWA2019.json
 TWA2020 ｜ 2020 年臺灣鄉鎮市區全年出生、死亡、自然增減與戶籍遷入、遷出、淨遷移 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWA2020.json

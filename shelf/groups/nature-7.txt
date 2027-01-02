@@ -1,4 +1,4 @@
-自然地理剖面 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+自然地理剖面 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 NAT121 ｜ 火地島與德雷克海峽｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT121.json
 NAT122 ｜ 亞馬遜河口與大西洋陸棚｜東西向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT122.json
 NAT123 ｜ 亞馬遜盆地中段與巴西高原｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT123.json

@@ -6,7 +6,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/T04.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T04.json
 2011 至 2025 · 平方公尺、家
 https://hch-stack.github.io/GeoTeachAI/samples/T04.csv
-臺北市登記工廠合計，未提供單一廠址或土地價格。廠房與廠地定義不同。
+臺北市登記工廠合計，未提供單一廠址或土地價格。廠房與廠地定義不同。跨表可能有相同計數，不能重複加總或視為獨立查證。
 年底 | 廠地平方公尺 | 廠房平方公尺 | 現有家數
 2011 | 732983 | 490632 | 1217
 2012 | 725791 | 495034 | 1254

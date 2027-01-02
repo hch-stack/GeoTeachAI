@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-SE.SEC.ENRL.GC ｜ 教育｜Secondary education, general pupils ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.GC.json
 WB-SE.SEC.ENRL.GC.FE.ZS ｜ 教育｜Secondary education, general pupils (% female) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.GC.FE.ZS.json
 WB-SE.SEC.ENRL.LO.TC.ZS ｜ 教育｜Pupil-teacher ratio, lower secondary ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-SE.SEC.ENRL.LO.TC.ZS.json

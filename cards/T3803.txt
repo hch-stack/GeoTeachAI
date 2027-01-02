@@ -8,7 +8,7 @@ Python 資料包 https://hch-stack.github.io/GeoTeachAI/api/ready/T3803.json
 含欄名、數值與圖表設定 https://hch-stack.github.io/GeoTeachAI/api/tables/T3803.json
 1968–2025 年底 · 家
 https://hch-stack.github.io/GeoTeachAI/samples/T3803.csv
-統計為年底登記現有家數。登記範圍及制度可能變化，不能推論產值。
+統計為年底登記現有家數。登記範圍及制度可能變化，不能推論產值。跨表可能有相同計數，不能重複加總或視為獨立查證。
 若無法執行 Python，請提供符合條件的完整網址。若未列出，請勿猜測。
 臺北市｜1968–2025 年底登記現有工廠家數 · 折線圖 https://hch-stack.github.io/GeoTeachAI/?id=T3803&year=1968-2025&chart=line
 請核對時間、地區、單位與授權，說明使用限制。來源網址不代表已取得原件。請勿猜數字或宣稱未執行的操作。

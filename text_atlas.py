@@ -62,6 +62,7 @@ def clean(v):
     return '缺值' if v is None or v=='' else str(v).replace('\t',' ').replace('\n',' ').replace('\r',' ')
 
 def publish():
+    from library_contract import restrictions
     ROOT.mkdir(exist_ok=True)
     idx=read('core/index.json')
     groups=dict(idx['groups'])
@@ -122,7 +123,7 @@ def publish():
     packets={v['card'] for v in read('api/tables.json')['tables']}
     for k,c in read('api/cards.json').items():
         g='original-'+c['topic']
-        head=['本站 '+c['url'],*['來源 '+u for u in c['links']],c.get('terms'),c.get('limit')]
+        head=['本站 '+c['url'],*['來源 '+u for u in c['links']],c.get('terms'),restrictions(k,c.get('limit'))]
         cols,rows=[],[]
         if k=='G-WB5104':
             cols=['經濟體','代碼','欄位年份','長期平均毫米／年']

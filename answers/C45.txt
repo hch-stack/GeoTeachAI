@@ -2,7 +2,7 @@
 本站 https://hch-stack.github.io/GeoTeachAI/data/C45.html
 來源 https://data.gov.tw/dataset/131727
 政府資料開放授權條款第1版 https://data.gov.tw/license
-依來源地統計，含「其他」。交易地不是生產地，交易量不是消費量。
+依來源地統計，含「其他」。交易地不是生產地，交易量不是消費量。「其他」涵蓋地區可能不同，按名稱合併有誤判風險。
 2025 年 · 公斤、% · 12 筆
 臺北市政府主計處。地理教學AI 篩選、整理欄名及地名。 原表「臺北市蔬菜交易情形按來源地區別」。
 Python 2025｜臺北市蔬菜交易來源 · 公斤 https://hch-stack.github.io/GeoTeachAI/?id=C45&year=2025&chart=bar&metric=%E5%85%AC%E6%96%A4

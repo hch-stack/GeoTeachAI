@@ -1,4 +1,4 @@
-臺灣地方 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+臺灣地方 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 A3701 ｜ 臺北附近格點30年高溫與強降水日數 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/A3701.json
 AG200 ｜ 臺灣農情資源網｜農情報告資源網 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG200.json
 AG300 ｜ 農情調查｜鄉鎮單一作物規模 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/AG300.json

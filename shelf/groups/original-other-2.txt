@@ -1,4 +1,4 @@
-其他地理主題 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+其他地理主題 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 C94 ｜ 貨櫃港口運量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C94.json
 C95 ｜ 北美與歐洲｜航空客運量 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C95.json
 C96 ｜ 鐵路路線長度 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/C96.json

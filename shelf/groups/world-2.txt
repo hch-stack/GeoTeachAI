@@ -1,4 +1,4 @@
-世界指標 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+世界指標 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 WB-AG.LND.TOTL.UR.K2 ｜ 環境與資源｜Urban land area (sq. km) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.LND.TOTL.UR.K2.json
 WB-AG.PRD.CREL.MT ｜ 環境與資源｜Cereal production (metric tons) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.CREL.MT.json
 WB-AG.PRD.CROP.XD ｜ 環境與資源｜Crop production index (2014-2016 = 100) ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/WB-AG.PRD.CROP.XD.json

@@ -160,9 +160,9 @@
   "cards": "https://hch-stack.github.io/GeoTeachAI/api/cards.json",
   "chart_list": "https://hch-stack.github.io/GeoTeachAI/api/charts.json",
   "rules": [
-    "有課綱代碼先讀 resources.lessons，比對 code 或 alias，再取 url，先讀 selection.resources，再檢查 gap 和 cards。",
+    "課綱代碼可查 resources.lessons 的 code 或 alias，url 與 selection.resources 提供資料，gap 和 cards 說明缺口與對應卡。",
     "topic.file 相對 index.json。先找卡號，access 為 source 僅提供來源，csv 是固定快照，live 須連官方。",
-    "請以 params 完整比對，回傳 url 原文。僅 RG 折線與散布圖可依 options.json 縮短期間。禁止自創未收錄的組合。無相符年份或尺度請追問。",
+    "本站圖址依 params 對應 url，僅 RG 折線與散布圖可依 options.json 縮短期間。未收錄的組合無法保證站內支援。亦可用原表另行製圖。",
     "沒有執行或讀到原始資料要說明，提供網站連結不等於已製圖。",
     "統計母數、期間、缺值與邊界版本須揭露。不得把相關當成因果。"
   ],

@@ -1,4 +1,4 @@
-臺灣鄉鎮 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+臺灣鄉鎮 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 TWMI201909 ｜ 2019-09 臺灣鄉鎮市區戶籍遷入、遷出與淨遷移 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWMI201909.json
 TWMI201910 ｜ 2019-10 臺灣鄉鎮市區戶籍遷入、遷出與淨遷移 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWMI201910.json
 TWMI201911 ｜ 2019-11 臺灣鄉鎮市區戶籍遷入、遷出與淨遷移 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/TWMI201911.json

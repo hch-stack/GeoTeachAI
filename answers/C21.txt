@@ -2,7 +2,7 @@
 本站 https://hch-stack.github.io/GeoTeachAI/data/C21.html
 來源 https://data.gov.tw/dataset/32728
 政府資料開放授權條款第1版 https://data.gov.tw/license
-按原表各標的用水量總計計算農業、生活、工業占比。排除缺項或零分母，不含發電放流與回流。 已排除一筆名稱含問號的水庫，不能宣稱全數。
+按原表各標的用水量總計計算農業、生活、工業占比。排除缺項或零分母，不含發電放流與回流。 已排除一筆名稱含問號的水庫，不能宣稱全數。兩份水庫表收錄不同，未列不代表零。
 2025 · % · 50 筆
 經濟部水利署。GeoTeachAI 篩選欄位與期間、翻譯欄名。 原表「水庫營運」。
 Python 2025｜水庫用水占比 · 農業百分比（%） https://hch-stack.github.io/GeoTeachAI/?id=C21&year=2025&chart=bar&metric=%E8%BE%B2%E6%A5%AD%E7%99%BE%E5%88%86%E6%AF%94

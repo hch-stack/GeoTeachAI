@@ -1,4 +1,4 @@
-自然地理剖面 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+自然地理剖面 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 NAT001 ｜ 印度河平原與喀喇崑崙山脈｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT001.json
 NAT002 ｜ 恆河平原與尼泊爾喜馬拉雅山｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT002.json
 NAT003 ｜ 布拉馬普特拉河谷與不丹山區｜南北向高程剖面 ｜ 可製圖 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/NAT003.json

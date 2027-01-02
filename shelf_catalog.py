@@ -5,7 +5,7 @@ from pathlib import Path
 from teaching_guide import SITE, load, save
 
 ROOT = SITE + 'shelf/'
-POLICY = '先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。'
+POLICY = '現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。'
 CAUTION = '同源備份不算獨立查證。版本日期不等於查證日。候選來源不可代填。圖層選錄不全，空白不等於零。'
 METHODS = {
     'annual':'出生與死亡按登記年計，用分級符號圖比較總數，勿解讀為出生率。遷移可重複登記。',
@@ -84,7 +84,7 @@ def publish():
             terms[k].append(t)
     candidates=load('review/second.json')
     charts=defaultdict(list)
-    import selection50
+    import selection50, library_contract
     registry={}
     for entry in load('api/charts.json'):
         registry[entry['url']]=entry['params']
@@ -187,6 +187,7 @@ def publish():
                 record['candidate']={k:candidate[k] for k in ('provider','url','scope','origin_status','independent_verified')}
         # Rendering options come last so small readers see scope and evidence first.
         record['settings']=settings
+        record['limit']=library_contract.restrictions(key,record['limit'])
         selection50.publish(group,record,registry)
         save('shelf/item/'+key+'.json',record)
     save('shelf/cards.json',directory)

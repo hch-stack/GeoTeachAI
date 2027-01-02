@@ -1,4 +1,4 @@
-地形、地質與災害 · 先核對範圍、期間、指標、單位與分母。優先交付吻合的現成圖，再選有查核紀錄的製圖設定或組合圖層。無數值請回原站，缺漏或版本不符就停止推論。
+地形、地質與災害 · 現成圖、製圖設定、圖層和原表可依需要選用。適用性取決於範圍、期間、指標、單位與分母。資料缺漏或版本不同會限制推論。
 G-SO48 ｜ 用放大鏡看土壤 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-SO48.json
 G-TH5309 ｜ 屋頂離地高度與海拔 ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TH5309.json
 G-TW48D ｜ 土壤液化圖能用來判定一棟房屋嗎？ ｜ 僅來源 ｜ https://hch-stack.github.io/GeoTeachAI/shelf/item/G-TW48D.json
