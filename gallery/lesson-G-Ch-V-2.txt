@@ -1,8 +1,4 @@
-非洲 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-africa.json
-南美洲 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-sa.json
-尼阿美｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL12-1.json
-奈洛比｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL13-1.json
-開普敦｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL15-1.json
-基多｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL24-1.json
-安托法加斯塔｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL25-1.json
-南美南部｜平原與山麓｜布宜諾斯艾利斯、門多薩 2001–2025 年格網氣候統計 https://hch-stack.github.io/GeoTeachAI/gallery/item/atlas45-CL47.json
+直接讀圖｜基多｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL24-1.json
+直接讀圖｜瑪瑙斯｜2001–2025 年格網氣候圖 https://hch-stack.github.io/GeoTeachAI/gallery/item/CL24-2.json
+直接讀圖｜南美洲與安地斯山脈地形剖面｜ ETOPO 2022 https://hch-stack.github.io/GeoTeachAI/gallery/item/nature46-andes.json
+直接讀圖｜非洲及周邊氣候分區｜1991–2020 https://hch-stack.github.io/GeoTeachAI/gallery/item/nature42-africa.json

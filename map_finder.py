@@ -7,6 +7,15 @@ from core_plot import TW_FIELDS
 from stat_catalog import REGIONS, TERRAIN
 
 ROOT = 'map-finder/'
+# Keep established entry points connected to the same curated sources.
+GUIDES = [
+    '依課綱與主題找現成圖、黑白及練習版 '+base+'gallery/start.txt',
+    '依指標、期間查短卡、CSV 與圖址 '+base+'quick/start.txt',
+    '各國外框與一級區界版本 '+base+'gallery/country.txt',
+    '氣象署測站常年值，按站別核對期間及單位 '+base+'inquiry/normal.csv',
+    '臺灣作物縣市及鄉鎮表，種植面積與收穫面積須區分 '+base+'inquiry/1.txt',
+    '自然地理圖層、剖面與原值 '+base+'gallery/relief.txt',
+]
 GUIDE = base+ROOT+'index.txt'
 TIP = '若首頁截斷或只看到片段，先依範圍查精簡地圖目錄。每個網址獨立一行，不接標點。全球圖不能代替洲圖，分級符號圖不能代替點子圖。'
 AREAS = dict(world='全球', **REGIONS, county='臺灣縣市', town='全臺鄉鎮市區')
@@ -57,7 +66,7 @@ def publish():
             for key,url in c['charts'].items():
                 rows.extend([TW_FIELDS[key],url])
             buckets['ages'].append('\n'.join(rows))
-    guide=['GeoTeachAI｜Python 地圖，先選地區，再選年份與指標。',TIP,
+    guide=['GeoTeachAI｜Python 地圖，先選地區，再選年份與指標。',*GUIDES,TIP,
            '核算請用原值與來源頁，列出實讀數值和原始機關網址。原站未開啟須明說。點子位置只供示意。']
     links=[]
     for slug,caption in pages.items():

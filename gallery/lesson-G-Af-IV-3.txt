@@ -1,3 +1,4 @@
-臺灣鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-town.json
-臺灣縣市界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-county.json
-臺灣本島 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw.json
+輔助讀圖｜臺灣鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-town.json
+輔助讀圖｜臺灣 22 縣市｜2025 年底總人口（人） https://hch-stack.github.io/GeoTeachAI/gallery/item/C08-3.json
+輔助讀圖｜2025 稻米（六類稻作）｜各縣市實際種植面積（公頃） https://hch-stack.github.io/GeoTeachAI/gallery/item/FARMRICEC-1.json
+輔助讀圖｜2025 鳳梨｜各縣市種植面積（公頃） https://hch-stack.github.io/GeoTeachAI/gallery/item/FARM602C-1.json

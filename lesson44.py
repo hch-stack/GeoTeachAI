@@ -15,6 +15,10 @@ def anchor(url,label):
 class Lessons:
     def __init__(self, site, codes):
         self.site=site
+        import figure_library
+        self.fit=read('curriculum_fit.json')
+        assert self.fit.keys()==set(codes)
+        self.figures={r['id']:r for r in figure_library.records()}
         self.review=read('lesson-links.json')
         assert set(codes)==self.review.keys()
         self.layers={'spatial/'+r['file']:r for r in read('spatial/layers.json').values()}
@@ -127,14 +131,14 @@ class Lessons:
         if r['id'] in self.extracts:links.append(anchor(r['details'],'節錄與署名'))
         if 'figure' in r:
             f=r['figure']
-            links.append('延伸讀圖 · '+e(f['title'])+'（核對地區與期間）')
+            links.append('同資料卡附圖（可能與這一課的地點或主題不同） · '+e(f['title'])+'（核對地區與期間）')
             links.extend([anchor(f['svg'],'現成圖'),anchor(f['bw'],'黑白圖')])
             if f.get('practice'):links.append(anchor(f['practice'],'練習圖'))
         if 'plot' in r:
             plot=r['plot']
             links.append(anchor(plot['url'],'開啟製圖'))
         note=r.get('limit','')
-        if 'figure' in r: note+=' 現成圖範例　'+r['figure']['title']
+
         if 'plot' in r: note+=' 製圖範例　'+r['plot']['title']
         if r.get('unit'): note+='　單位　'+r['unit']
         return ('<section class="pick"><b>'+e(r['title'])+'</b><br><small>'+e(str(r['period'])+' · '+r['quality']+' '+r.get('checked',''))+
@@ -143,7 +147,22 @@ class Lessons:
     def panel(self,item,slug):
         plan=item['selection']
         rows=plan['resources']
+        fit=self.fit[item['code']]
+        def view(k):
+            f=self.figures[k]
+            return dict(id=k,title=f['title'],svg=f['svg'],details=self.site+'gallery/item/'+k+'.json')
+        summary={key:[view(k) for k in fit[key]] for key in ('direct','related')}
+        summary['reason']=fit['reason']
+        item['figure_fit']=summary
+        caption='可直接讀圖' if fit['direct'] else '輔助讀圖' if fit['related'] else '尚缺合適的現成圖'
+        picks='<p><b>'+caption+'</b>　'+e(fit['reason'])+'</p>'
+        for kind,label in [('direct','直接'),('related','輔助')]:
+            if summary[kind]:
+                picks+='<p>'+label+'　'+' · '.join(anchor(f['svg'],f['title']) for f in summary[kind])+'</p>'
+        if fit['direct'] or fit['related']:
+            picks+='<p>'+anchor(self.site+'gallery/index.html?q='+item['alias'],'查看圖版、來源與限制')+'</p>'
         part='<section class="selection"><p><b>試著做　</b>'+e(plan['activity'])+'</p>'
+        part+=picks
         if plan.get('evidence'):
             part+='<p><b>核對線索　</b>'+e(plan['evidence'])+'</p>'
         reading=plan.get('reading')

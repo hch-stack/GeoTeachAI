@@ -30,20 +30,19 @@ def ed_sources():
 def records():
     by_svg={}
     course=defaultdict(list)
-    lessons=load('api/lessons.json')['items']
-    for l in lessons:
-        for r in load(l['url'][len(SITE):])['selection']['resources']:
-            if r.get('figure'):course[r['figure']['svg']].append(l['code'])
+    direct=defaultdict(list)
+    for code,fit in load('curriculum_fit.json').items():
+        for key in fit['direct']+fit['related']:course[key].append(code)
+        for key in fit['direct']:direct[key].append(code)
     outlines=load('outlines/index.json')['cards']
-    for code,unit in load('outlines/courses.json').items():
-        for key in unit['maps']:course[outlines[key]['svg']].append(code)
     def add(key,kind,title,links,**meta):
         versions={a:absolute(links[a]) for a in ['svg','bw','practice'] if links.get(a)}
         svg=versions['svg']
         assert svg not in by_svg and key not in by_svg.values()
         by_svg[svg]=key
         data=dict(id=key,title=title,group=kind,**versions,**meta)
-        if svg in course:data['course_refs']=course[svg]
+        if key in course:data['course_refs']=course[key]
+        if key in direct:data['direct_refs']=direct[key]
         return data
     boundaries=load('boundary42/index.json')
     adm=boundaries['areas']
@@ -74,14 +73,14 @@ def records():
         kind='climate' if k.startswith('CL') else 'farm' if k.startswith('FARM') else 'people'
         s=load('shelf/item/'+k+'.json')
         yield add(Path(r['svg']).stem,kind,r['title'],r,card=k,source=r['source'],csv=s['csv'],edit=r['url'],
-                  details=SITE+'shelf/item/'+k+'.json',limit=s['limit'],check=s['quality']['label'])
+                  details=SITE+'shelf/item/'+k+'.json',limit=(s['limit'].replace('降水為該月平均每日量，不能直接相加當月量或年量。','CSV 降水為各月平均日量（mm／日）。圖中長條已乘各月平均天數，表示估計月雨量（mm），勿重複換算。') if kind=='climate' else s['limit']),check=s['quality']['label'])
     for k in ['C49','R3901']:
         s=load('shelf/item/'+k+'.json')
         is_tw=k=='C49'
         title='臺中市各區 65 歲以上戶籍人口比例｜2025 年底' if is_tw else '巴西人口前五州｜2022 年普查'
         edit=load('api/C49-links.json')[0]['url'] if is_tw else load('api/R3901-summary.json')['python_chart']
         yield add(k,'people',title,dict(zip(('svg','bw'),s['ready'])),card=k,source=s['sources'][0],csv=s['csv'],edit=edit,
-                  details=SITE+'shelf/item/'+k+'.json',limit=s['limit'],terms=s['terms'] or load('api/ready/'+k+'.json')['terms'])
+                  details=SITE+'shelf/item/'+k+'.json',limit=(s['limit'].replace('無區碼及界線','CSV 未附區碼或界線，圖中另配區界') if is_tw else s['limit']),terms=s['terms'] or load('api/ready/'+k+'.json')['terms'])
     for folder in ('atlas45','nature46'):
         for r in load(folder+'/index.json'):
             k=Path(r['svg']).stem
@@ -108,7 +107,7 @@ def records():
     for k,version,name in [('numbers',v,'編號圖'),('outline',dict(svg=v['blank'],bw=v['blank_bw']),'空白圖')]:
         yield add('vn-'+k,'admin','越南 2025 年改制後一級行政區｜'+name,version,source=v['source'],
                   geojson=v['url'],details=SITE+'boundary42/index.html#vnm',terms=v['license'],original=[v['dataset']],limit=v['note']+f" 行政新制自 {v['administration_start']} 運作，向量版本生效日 {v['valid_from']}。")
-    assert course.keys()<=by_svg.keys()
+    assert course.keys()<=set(by_svg.values())
 
 def compact(name,lines):
     """Bound the index itself, including pointers to deeper pages."""
@@ -149,7 +148,7 @@ def publish():
     assert set(cards)==ed_sources()
     for k,rows in cards.items():compact('card/'+k,[row(r) for r in rows])
     start=['GeoTeachAI 現成圖庫｜svg 主圖、bw 黑白、practice 練習。csv 原值、geojson 圖層、edit 重新製圖。未列即未附。',
-           '課綱索引是延伸參考，請核對地點、尺度與年份。原圖署名及授權見圖中註記與來源。']
+           'course_refs 含全部課綱參考，direct_refs 為可直接讀圖的子集。其餘為輔助。原圖署名及授權見圖中註記與來源。']
     for group,title in GROUPS.items():
         rows=groups[group]
         if group=='town':
@@ -170,8 +169,14 @@ def publish():
     for l in load('api/lessons.json')['items']:
         code=l['code']
         if code in courses:
-            path=compact('lesson-'+l['page'].split('/')[-1][:-5],[row(records_by_id[i]) for i in courses[code]])
+            path=compact('lesson-'+l['page'].split('/')[-1][:-5],[(('直接讀圖' if code in records_by_id[i].get('direct_refs',[]) else '輔助讀圖')+'｜'+records_by_id[i]['title'],item_url(i)) for i in courses[code]])
             by_stage[l['stage']].append((code+' '+l['content'],path))
+        else:
+            compact('lesson-'+l['page'].split('/')[-1][:-5],[('未找到適合的現成圖。查閱課綱說明',l['page'])])
+    # Old split pages should point to the reviewed set, never the discarded pairings.
+    for name in ('lesson-Ab-II-1','lesson-G-Ca-IV-2'):
+        for n in (0,1):
+            compact(f'{name}-0-{n}', [('課綱配圖已逐條重審，查看適用範圍', BASE+name+'.txt')])
     start.append('依課綱代碼 '+compact('lessons',[(s,compact('stage-'+str(i),lines)) for i,(s,lines) in enumerate(by_stage.items())]))
     start.extend(['完整 JSON '+BASE+'index.json','教師找圖 '+BASE+'index.html'])
     (OUT/'start.txt').write_text('\n'.join(start)+'\n')
@@ -191,7 +196,7 @@ def write_html(groups):
             tags=' '.join([r['id'],r.get('card',''),title]+[lessons[k]['content'] for k in codes])
             links=[link(r[a],label) for a,label in [('svg','彩色圖' if 'bw' in r else '底圖'),('bw','黑白版'),
                 ('practice','學生練習'),('csv','CSV'),('geojson','圖層'),('edit','調整製圖')] if r.get(a)]
-            refs=' '.join(link(lessons[x]['page'],x) for x in codes)
+            refs=' '.join(link(lessons[x]['page'],x+('（直接）' if x in r.get('direct_refs',[]) else '（輔助）')) for x in codes)
             notes=' '.join(esc(r.get(a) or '') for a in ('limit','check','terms'))
             if 'admin1' in r:
                 extra=r['admin1']

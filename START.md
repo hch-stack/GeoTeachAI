@@ -4,7 +4,16 @@
 
 GIS 或 Python 請優先用[精簡圖層清單](https://hch-stack.github.io/GeoTeachAI/gis/start.txt)的 GeoJSON。WGS84 依經度、緯度排列，**不翻轉 Y**。比較高低時先核對地區、年份、單位及缺值。[排名索引](https://hch-stack.github.io/GeoTeachAI/rank/index.json)只涵蓋收錄的觀測值。
 
-按問題查[原值、來源與製圖網址](https://hch-stack.github.io/GeoTeachAI/answers/index.txt)。先讀[免費 AI 入口](https://hch-stack.github.io/GeoTeachAI/read.html)，內含鄉鎮高齡變化及測站降水。找圖先讀[統一館藏](https://hch-stack.github.io/GeoTeachAI/shelf/start.txt)，依地區、期間、指標核對圖與原始來源。另見[主題數值摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)，可直接查測站降水、同站溫差、人口等範例。未列出時查[全部靜態表](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[跨年合併表](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)。勿以不同期間或格網代替測站。
+按問題查[原值、來源與製圖網址](https://hch-stack.github.io/GeoTeachAI/answers/index.txt)。先讀[免費 AI 入口](https://hch-stack.github.io/GeoTeachAI/read.html)，內含鄉鎮高齡變化及測站降水。
+
+- [依課綱與主題找現成圖、黑白及練習版](https://hch-stack.github.io/GeoTeachAI/gallery/start.txt)
+- [依指標、期間查短卡、CSV 與圖址](https://hch-stack.github.io/GeoTeachAI/quick/start.txt)
+- [各國外框與一級區界版本](https://hch-stack.github.io/GeoTeachAI/gallery/country.txt)
+- [氣象署測站常年值，按站別核對期間及單位](https://hch-stack.github.io/GeoTeachAI/inquiry/normal.csv)
+- [臺灣作物縣市及鄉鎮表，種植面積與收穫面積須區分](https://hch-stack.github.io/GeoTeachAI/inquiry/1.txt)
+- [自然地理圖層、剖面與原值](https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt)
+
+找圖先讀[統一館藏](https://hch-stack.github.io/GeoTeachAI/shelf/start.txt)，依地區、期間、指標核對圖與原始來源。另見[主題數值摘要](https://hch-stack.github.io/GeoTeachAI/tables/summary.json)，可直接查測站降水、同站溫差、人口等範例。未列出時查[全部靜態表](https://hch-stack.github.io/GeoTeachAI/tables/index.html)或[跨年合併表](https://hch-stack.github.io/GeoTeachAI/comparedata/index.html)。勿以不同期間或格網代替測站。
 
 空白圖先查[現成圖](https://hch-stack.github.io/GeoTeachAI/outlines/start.txt)。指定半徑、等高距、範圍、疊圖時，再依[自訂製圖規則](https://hch-stack.github.io/GeoTeachAI/outlines/compose.txt)組合網址。
 

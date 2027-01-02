@@ -11,7 +11,7 @@ article div{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}article div a{borde
 </style>
 <main><nav><b><a href="../">GeoTeachAI</a></b><a href="../lessons/">依課綱找資料</a><a href="../studio.html">製圖工坊</a></nav>
 <h1>現成圖庫</h1>
-<p>選一張圖直接下載，或用原始資料重新製圖。課綱代碼供延伸閱讀，請核對活動所需的年份與範圍。</p>
+<p>選一張圖直接下載，或用原始資料重新製圖。「直接」可練習核心讀圖任務。「輔助」提供部分線索。點課綱代碼查看適用範圍與缺口。</p>
 <div id="tools" hidden><input id="q" aria-label="搜尋圖庫" placeholder="輸入地名、主題或課綱代碼"><select id="format" aria-label="選擇圖版"><option value="">全部圖版</option><option>黑白版</option><option>學生練習</option><option>課綱參考</option></select></div>
 <small id="count" aria-live="polite"></small>
 @@CARDS@@

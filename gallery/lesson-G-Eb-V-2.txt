@@ -1,0 +1,4 @@
+輔助讀圖｜臺灣鄉鎮市區界 https://hch-stack.github.io/GeoTeachAI/gallery/item/map-tw-town.json
+輔助讀圖｜2025 稻米（六類稻作）｜各縣市實際種植面積（公頃） https://hch-stack.github.io/GeoTeachAI/gallery/item/FARMRICEC-1.json
+直接讀圖｜全球規模 ≥ 6 地震與板塊邊界｜ 2020–2024 UTC https://hch-stack.github.io/GeoTeachAI/gallery/item/nature46-plates.json
+直接讀圖｜全球板塊界線與地震震央｜2020–2024 年，規模 6 以上 https://hch-stack.github.io/GeoTeachAI/gallery/item/plates-events.json

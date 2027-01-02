@@ -76,8 +76,8 @@ class Lite(unittest.TestCase):
                     self.assertTrue(local(url).exists(),url)
         self.assertEqual(assets,{p for p in Path('.').rglob('*.svg') if str(p) not in (
             'logo.svg','world.svg','preview-C49.svg','preview-CL16.svg','preview-FARMRICEC.svg')})
-        self.assertEqual((len(items),len(assets),len(refs),sum('course_refs' in r for r in items)),(781,944,78,131))
-        self.assertEqual(sum(len(r.get('course_refs',[])) for r in items),331)
+        self.assertEqual((len(items),len(assets),len(refs),sum('course_refs' in r for r in items)),(781,944,173,110))
+        self.assertEqual(sum(len(r.get('course_refs',[])) for r in items),353)
         self.assertEqual(sum('practice' in r for r in items),32)
         for p in Path('gallery').rglob('*'):
             if p.is_file() and p.name not in ('index.json','index.html'):
@@ -108,3 +108,52 @@ class Lite(unittest.TestCase):
         self.assertIn('176 筆空白',load('gallery/item/map-plates.json')['limit'])
         self.assertIn('2026-02-18',load('gallery/item/vn-outline.json')['limit'])
         self.assertIn('未核對遷移',load('quick/lite/TWA2025.json')['proof']['scope'])
+
+    def test_curriculum_fit(self):
+        from collections import Counter
+        from html import escape
+        import unicodedata
+        figures={r['id']:r for r in load('gallery/index.json')['items']}
+        reviews=load('curriculum_fit.json')
+        codes={l['code']:l for l in load('api/lessons.json')['items']}
+        self.assertEqual(len(reviews),280)
+        self.assertEqual(codes.keys(),reviews.keys())
+        counts=Counter()
+        for code,record in reviews.items():
+            key=unicodedata.normalize('NFKC',code).replace('地','G-')
+            html=Path(f'lessons/{key}.html').read_text()
+            p=Path(f'api/lessons/{key}.json')
+            self.assertIn(b'"figure_fit"',p.read_bytes()[:1024])
+            fit=load(p)['figure_fit']
+            self.assertTrue(record['reason'] and record['reason']==fit['reason'])
+            self.assertIn(escape(record['reason']),html)
+            ids=record['direct']+record['related']
+            self.assertEqual(len(set(ids)),len(ids))
+            self.assertEqual(set(ids),{k for k,v in figures.items() if code in v.get('course_refs',[])})
+            self.assertEqual(set(record['direct']),{k for k,v in figures.items() if code in v.get('direct_refs',[])})
+            short=Path(f'gallery/lesson-{key}.txt').read_text()
+            for role in ('direct','related'):
+                self.assertEqual([v['id'] for v in fit[role]],record[role])
+                for v in fit[role]:
+                    self.assertIn(v['svg'],html)
+                    self.assertEqual(v['svg'],figures[v['id']]['svg'])
+                    self.assertIn(v['details'],short)
+            counts['direct' if record['direct'] else 'related' if record['related'] else 'gap']+=1
+        self.assertEqual(counts,dict(direct=48,related=125,gap=107))
+        climate=[v for v in figures.values() if v['group']=='climate' and v['id'].startswith('CL')]
+        self.assertEqual(len(climate),64)
+        for f in climate:
+            self.assertIn('估計月雨量',local(f['svg']).read_text())
+            self.assertIn('平均日量',f['limit'])
+            self.assertIn('估計月雨量',f['limit'])
+        self.assertNotIn('地Ba-Ⅴ-4',figures['atlas45-CL48'].get('course_refs',[]))
+        self.assertIn('地Ba-Ⅴ-4',figures['nature42-africa']['course_refs'])
+
+    def test_reader_paths(self):
+        from map_finder import GUIDES
+        for page in ['map-finder/index.txt','answers/index.txt','START.md']:
+            first=Path(page).read_bytes()[:2048]
+            for entry in GUIDES:
+                url=entry.split()[-1]
+                self.assertIn(url.encode(),first,page)
+                self.assertTrue(local(url).is_file())

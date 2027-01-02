@@ -4,7 +4,7 @@
 
 [現成圖庫](gallery/index.html) · [圖庫短目錄](gallery/start.txt) · [全庫選圖](quick/start.txt) · [短卡與圖庫格式](docs/GeoTeachAI-2.0.md#七資料卡與圖庫整合決策)
 
-靜態入口沿用既有卡號。讀取端可直接解析 2 KiB 以內的選單，較長選單開頭附有 `lite` 網址。短卡的 `options` 對應標籤和圖址，`pages` 指向分頁。圖庫的 `course_refs` 代表既有課綱延伸關聯。
+靜態入口沿用既有卡號。讀取端可直接解析 2 KiB 以內的選單，較長選單開頭附有 `lite` 網址。短卡的 `options` 對應標籤和圖址，`pages` 指向分頁。圖庫的 `course_refs` 包含全部課綱關聯，`direct_refs` 為可直接讀圖的子集。課綱頁與圖庫皆依 [逐條審查結果](curriculum_fit.json) 建置。各課 `api/lessons/{alias}.json` 的 `figure_fit` 分列直接關聯、輔助圖件及限制。
 
 # GeoTeachAI｜地理資料、空間圖層與 Python 製圖
 
