@@ -1,16 +1,20 @@
-<img src="logo.svg" width="52" alt="GeoTeachAI">
+# GeoTeachAI 2.0｜地理資料、空間圖層與 Python 製圖
 
-[2.0 架構與永久性設計規範](docs/GeoTeachAI-2.0.md) · [地理知識與分析建議](quick/principles.txt)　獨立整合副本，尚未部署。
+[正式網站](https://hch-stack.github.io/GeoTeachAI/) · [課綱查詢](https://hch-stack.github.io/GeoTeachAI/curriculum.html) · [現成圖庫](https://hch-stack.github.io/GeoTeachAI/gallery/) · [空白地圖工坊](https://hch-stack.github.io/GeoTeachAI/blank.html) · [技術規範](docs/GeoTeachAI-2.0.md)
 
-[現成圖庫](gallery/index.html) · [圖庫短目錄](gallery/start.txt) · [逐條課綱配圖與限制](gallery/lessons.txt) · [全庫選圖](quick/start.txt) · [短卡與圖庫格式](docs/GeoTeachAI-2.0.md#七資料卡與圖庫整合決策)
+GeoTeachAI 為教師、GIS 軟體與外部 AI 提供可追溯的地理資料與圖件。Python 在建置時產生靜態索引，GitHub Pages 以 HTTPS 發布。用戶端可直接讀取 CSV、JSON、GeoJSON、SVG 與純文字。瀏覽器製圖使用 Pyodide 執行 Python。外部 AI 能否讀取網頁與執行程式，仍取決於各平台的工具與額度。
 
-靜態入口沿用既有卡號。讀取端可直接解析 2 KiB 以內的選單，較長選單開頭附有 `lite` 網址。短卡的 `options` 對應標籤和圖址，`pages` 指向分頁。圖庫的 `course_refs` 包含全部課綱關聯，`direct_refs` 為可直接讀圖的子集。課綱頁與圖庫皆依 [逐條審查結果](curriculum_fit.json) 建置。各課 `api/lessons/{alias}.json` 的 `figure_fit` 分列直接關聯、輔助圖件及限制。
+## 2.0 取用路徑
 
-# GeoTeachAI｜地理資料、空間圖層與 Python 製圖
+| 需求 | 入口及判讀方式 |
+| --- | --- |
+| 依指標選圖 | 從 [選圖指引](quick/start.txt) 讀取 [分層目錄](quick/catalog.json)，依主題選 `mini` 與 `menu`。用相同鍵對照 `labels` 和 `routes`。長選單可改讀 `lite`，短卡每頁上限 2 KiB。 |
+| 依課綱取圖 | [學段目錄](gallery/lessons.txt) 涵蓋 280 條學習內容。48 條可直接讀圖，125 條僅供輔助，107 條尚缺適用現成圖。讀取 [課綱範例](api/lessons/G-Db-V-3.json) 的 `figure_fit` 可取得配圖與限制。 |
+| 下載現成圖 | [圖庫短目錄](gallery/start.txt) 收錄 781 組。依 [圖件紀錄](gallery/item/nature46-andes.json) 的 `svg`、`bw`、`practice`、`csv` 選取可用版本。缺少欄位時請勿自行拼接檔名。 |
+| 自訂底圖 | [底圖清單](outlines/start.txt) 和 [組合參數](outlines/compose.txt) 列出支援範圍。可直接開啟 [全臺鄉鎮界](https://hch-stack.github.io/GeoTeachAI/blank.html?base=tw-town) 或 [玉山周邊等高線](https://hch-stack.github.io/GeoTeachAI/blank.html?base=yushan)。 |
+| 核對人口與界線 | [彰化縣範例](https://hch-stack.github.io/GeoTeachAI/explore/2024-彰化縣.html) 提供 [全臺分齡 CSV](library/data/ages/AGE2024.csv) 與 [高齡占比製圖連結](https://hch-stack.github.io/GeoTeachAI/core.html?id=AGE2024&plot=senior_pct&county=彰化縣)。以字串讀取 `code`，保留前導零，篩選縣市後再核對界線版本。 |
 
-教師請直接開啟 [GeoTeachAI 網站](https://hch-stack.github.io/GeoTeachAI/) 或 [依課綱找資料](https://hch-stack.github.io/GeoTeachAI/curriculum.html)。
-
-GeoTeachAI 將政府統計、國際指標與地理圖資整理成可追溯來源的靜態資料集。Python 在建置階段產生索引、資料表與製圖設定，GitHub Pages 透過 HTTPS 發布。GIS 軟體、資料處理程式及 AI Agent 可直接讀取 CSV、JSON、GeoJSON 和純文字，無須執行前端 JavaScript。
+維護時編輯 [課綱配圖對照](curriculum_fit.json)，再以 `python build.py` 重建。圖庫的 `course_refs` 包含所有關聯，`direct_refs` 為可直接讀圖的子集。資料定義與查證範圍由本站維護，分析方法與工具由使用者自行選擇，詳見 [地理分析通則](quick/principles.txt)。
 
 [網站](https://hch-stack.github.io/GeoTeachAI/) · [全庫索引](https://hch-stack.github.io/GeoTeachAI/answers/cards.json) · [GIS 圖層](https://hch-stack.github.io/GeoTeachAI/gis/index.json) · [查證紀錄](https://hch-stack.github.io/GeoTeachAI/guide/quality.json) · [協作規範](CONTRIBUTING.md) · [授權](NOTICE.md) · [English](README_EN.md)
 
