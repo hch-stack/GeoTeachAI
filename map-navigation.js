@@ -29,8 +29,10 @@ export function modeBar(target,selected){
     taiwan.href='https://map.hgeoh.com/zh-tw/'
     taiwan.target='_blank'
     taiwan.rel='noopener noreferrer'
-    taiwan.innerHTML='<strong>快速製作臺灣地圖 ↗</strong><small>等高線、通用電子地圖、經建版地形圖、衛星影像</small>'
-    taiwan.setAttribute('aria-label',taiwan.textContent+'（另開分頁）')
+    taiwan.innerHTML='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M14 4h6v6M20 4l-9 9M10 5H4v15h15v-6"/></svg>臺灣地圖'
+    taiwan.title='快速製作臺灣地圖｜等高線、通用電子地圖、經建版地形圖、衛星影像（另開分頁）'
+    taiwan.setAttribute('aria-label',taiwan.title)
+    bar.classList.add('with-taiwan')
     bar.append(taiwan)
   }
   target.before(bar)
