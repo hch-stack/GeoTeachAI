@@ -172,6 +172,7 @@ def start():
         '縣市分年 '+ROOT+'local.txt',
         '分析通則與選用建議 '+ROOT+'principles.txt',
         '現成圖與課綱 '+SITE+'gallery/start.txt',
+        '氣候、洋流、地形、板塊、人口標準圖 '+SITE+'standard/start.txt',
         POLICY,
         '世界各國同年分布 '+ROOT+'world.html','指標中文關鍵字 '+ROOT+'terms.json',
         '臺灣農業縣市與鄉鎮，區分面積及產量 '+ROOT+'farm.html',

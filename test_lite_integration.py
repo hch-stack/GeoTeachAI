@@ -74,7 +74,10 @@ class Lite(unittest.TestCase):
             for url in [*r.values(),*r.get('admin1',{}).values()]:
                 if isinstance(url,str) and url.startswith(SITE):
                     self.assertTrue(local(url).exists(),url)
-        self.assertEqual(assets,{p for p in Path('.').rglob('*.svg') if str(p) not in (
+        standard={local(r['files'][key]) for r in load('standard/index.json')['items']
+                  for key in ('svg','bw','practice','blank')}
+        self.assertEqual(len(standard),44)
+        self.assertEqual(assets | standard,{p for p in Path('.').rglob('*.svg') if str(p) not in (
             'logo.svg','world.svg','preview-C49.svg','preview-CL16.svg','preview-FARMRICEC.svg')})
         self.assertEqual((len(items),len(assets),len(refs),sum('course_refs' in r for r in items)),(781,944,173,110))
         self.assertEqual(sum(len(r.get('course_refs',[])) for r in items),353)

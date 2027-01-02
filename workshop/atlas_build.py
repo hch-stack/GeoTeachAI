@@ -165,6 +165,7 @@ def regional():
                custom='',layout='map',style='bw',title=True,crop=False,notes=[],moves={},legend=True)
         result=sheet(data,q)
         svg=result['svg']
+        if k=='currents':svg=Path('standard/ocean/drifters-bw.svg').read_text()
         if base=='tw':
             svg=svg[:-6]+taiwan_grid(data['bounds'],result['transform'])+'</svg>'
         title={'tw_ranges':'臺灣本島高程分帶','tw_rivers':'臺灣本島主要河段','landforms':'世界高程分帶'}.get(k,m['title'])

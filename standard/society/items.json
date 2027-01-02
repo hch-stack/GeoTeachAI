@@ -1,0 +1,43 @@
+[
+  {
+    "id": "pacific",
+    "unit": "全球板塊",
+    "title": "全球板塊邊界與地震震央",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Bb-Ⅴ-1",
+      "地Db-Ⅴ-3"
+    ],
+    "source": "USGS ComCat｜Natural Earth 1:110m｜PB2002 Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen · ODC-By 1.0",
+    "limit": "震央可重疊，規模類型可能不同。模型邊界不等同活動斷層，地震分布不能用來預測災損。",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=2020-01-01&endtime=2024-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake"
+  },
+  {
+    "id": "ageing",
+    "unit": "人口地理",
+    "title": "臺灣幼年與高齡人口占比的變化",
+    "category": "統計圖表",
+    "level": "必備",
+    "codes": [
+      "地Ad-Ⅳ-2",
+      "地Bc-Ⅴ-1"
+    ],
+    "source": "內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版",
+    "limit": "涵蓋臺澎金馬 368 個鄉鎮市區。圖中省略 15–64 歲組，兩條線的占比合計未達 100%。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。",
+    "url": "https://data.gov.tw/dataset/77132"
+  },
+  {
+    "id": "cityages",
+    "unit": "人口地理",
+    "title": "2025 年底六都人口年齡結構",
+    "category": "統計圖表",
+    "level": "延伸",
+    "codes": [
+      "地Ad-Ⅳ-2"
+    ],
+    "source": "內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版",
+    "limit": "各市長條全長均為 100%，無法比較人口總數。標示值經四捨五入，加總可能略有差異。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。",
+    "url": "https://data.gov.tw/dataset/77132"
+  }
+]

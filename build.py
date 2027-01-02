@@ -596,3 +596,6 @@ if generate(D,site,page,link,dump) != reverse:
 
 import figure_library
 figure_library.publish()
+
+from standard.publish import publish as publish_standard
+publish_standard()

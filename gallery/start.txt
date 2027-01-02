@@ -1,4 +1,5 @@
 GeoTeachAI 現成圖庫｜svg 主圖、bw 黑白、practice 練習。csv 原值、geojson 圖層、edit 重新製圖。未列即未附。
+氣候、洋流、地形、板塊、人口標準圖 https://hch-stack.github.io/GeoTeachAI/standard/start.txt
 course_refs 含全部課綱參考，direct_refs 為可直接讀圖的子集。其餘為輔助。原圖署名及授權見圖中註記與來源。
 臺灣、世界與區域底圖｜河川、洋流、板塊、玉山等高線 https://hch-stack.github.io/GeoTeachAI/gallery/base.txt
 地形剖面、地震、氣候與降水樣線 https://hch-stack.github.io/GeoTeachAI/gallery/relief.txt

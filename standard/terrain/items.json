@@ -1,0 +1,28 @@
+[
+  {
+    "id": "taiwan-relief",
+    "unit": "臺灣地形",
+    "title": "臺灣本島的高程分布與東西剖面",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Ab-Ⅳ-2"
+    ],
+    "source": "NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域",
+    "limit": "格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。",
+    "url": "https://doi.org/10.25921/fd45-gt74"
+  },
+  {
+    "id": "east-contours",
+    "unit": "地形判讀",
+    "title": "花東縱谷玉里附近的等高線與剖面",
+    "category": "實證地圖",
+    "level": "必備",
+    "codes": [
+      "地Bb-Ⅴ-3"
+    ],
+    "source": "NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域",
+    "limit": "格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。",
+    "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+]

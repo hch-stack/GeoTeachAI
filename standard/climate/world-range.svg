@@ -1,0 +1,248 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="850" viewBox="0 0 1320 850" role="img" xml:lang="zh-Hant">
+<title>歐洲由西向東的氣溫年較差｜2001–2025 年格網平均</title><desc>上圖為月均溫折線，下圖為月降水量長條，三欄採相同刻度。</desc>
+<rect width="1320" height="850" fill="white"/>
+<g fill="#152e43" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<text x="36" y="54" font-size="33" text-anchor="start" font-weight="700" fill="#152e43">歐洲由西向東的氣溫年較差</text>
+<text x="1284" y="51" font-size="22" text-anchor="end" font-weight="400" fill="#152e43">2001–2025 年格網平均</text>
+<path d="M36 78 H1284" stroke="#152e43" stroke-width="2"/>
+<text x="36" y="125" font-size="26" text-anchor="start" font-weight="700" fill="#152e43">倫敦</text>
+<text x="438" y="124" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">51.51°N   0.13°W</text>
+<text x="36" y="175" font-size="19" text-anchor="start" font-weight="700" fill="#bc471f">月均溫（°C）</text>
+<text x="36" y="449" font-size="19" text-anchor="start" font-weight="700" fill="#176d91">估計月降水量（mm）</text>
+<path d="M78 362.0 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="366.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">-20</text>
+<path d="M78 330.0 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="334.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">-10</text>
+<path d="M78 298.0 H438" stroke="#152e43" stroke-width="1.5"/>
+<text x="68" y="302.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">0</text>
+<path d="M78 266.0 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="270.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">10</text>
+<path d="M78 234.0 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="238.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">20</text>
+<path d="M78 202.0 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="206.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">30</text>
+<path d="M78 658 H438" stroke="#152e43" stroke-width="1"/>
+<text x="68" y="664" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">0</text>
+<path d="M78 613 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="619" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">30</text>
+<path d="M78 568 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="574" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">60</text>
+<path d="M78 523 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="529" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">90</text>
+<path d="M78 478 H438" stroke="#c6d5db" stroke-width="1"/>
+<text x="68" y="484" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">120</text>
+<text x="93" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">1</text>
+<text x="93" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">1</text>
+<rect x="83" y="560.3500" width="20" height="97.6500" fill="#176d91"><title>1 月　65.1 mm</title></rect>
+<circle cx="93" cy="284.752" r="4.5" fill="#bc471f"><title>1 月　4.14 °C</title></circle>
+<text x="123" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">2</text>
+<text x="123" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">2</text>
+<rect x="113" y="576.6688" width="20" height="81.3312" fill="#176d91"><title>2 月　54.2 mm</title></rect>
+<circle cx="123" cy="284.336" r="4.5" fill="#bc471f"><title>2 月　4.27 °C</title></circle>
+<text x="153" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">3</text>
+<text x="153" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">3</text>
+<rect x="143" y="583.1350" width="20" height="74.8650" fill="#176d91"><title>3 月　49.9 mm</title></rect>
+<circle cx="153" cy="278.512" r="4.5" fill="#bc471f"><title>3 月　6.09 °C</title></circle>
+<text x="183" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">4</text>
+<text x="183" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">4</text>
+<rect x="173" y="595.4500" width="20" height="62.5500" fill="#176d91"><title>4 月　41.7 mm</title></rect>
+<circle cx="183" cy="269.136" r="4.5" fill="#bc471f"><title>4 月　9.02 °C</title></circle>
+<text x="213" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">5</text>
+<text x="213" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">5</text>
+<rect x="203" y="576.1600" width="20" height="81.8400" fill="#176d91"><title>5 月　54.6 mm</title></rect>
+<circle cx="213" cy="258.736" r="4.5" fill="#bc471f"><title>5 月　12.27 °C</title></circle>
+<text x="243" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">6</text>
+<text x="243" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">6</text>
+<rect x="233" y="574.3000" width="20" height="83.7000" fill="#176d91"><title>6 月　55.8 mm</title></rect>
+<circle cx="243" cy="248.464" r="4.5" fill="#bc471f"><title>6 月　15.48 °C</title></circle>
+<text x="273" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">7</text>
+<text x="273" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">7</text>
+<rect x="263" y="568.7200" width="20" height="89.2800" fill="#176d91"><title>7 月　59.5 mm</title></rect>
+<circle cx="273" cy="241.584" r="4.5" fill="#bc471f"><title>7 月　17.63 °C</title></circle>
+<text x="303" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">8</text>
+<text x="303" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">8</text>
+<rect x="293" y="559.4200" width="20" height="98.5800" fill="#176d91"><title>8 月　65.7 mm</title></rect>
+<circle cx="303" cy="242.608" r="4.5" fill="#bc471f"><title>8 月　17.31 °C</title></circle>
+<text x="333" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">9</text>
+<text x="333" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">9</text>
+<rect x="323" y="591.4000" width="20" height="66.6000" fill="#176d91"><title>9 月　44.4 mm</title></rect>
+<circle cx="333" cy="251.120" r="4.5" fill="#bc471f"><title>9 月　14.65 °C</title></circle>
+<text x="363" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">10</text>
+<text x="363" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">10</text>
+<rect x="353" y="547.7950" width="20" height="110.2050" fill="#176d91"><title>10 月　73.5 mm</title></rect>
+<circle cx="363" cy="261.872" r="4.5" fill="#bc471f"><title>10 月　11.29 °C</title></circle>
+<text x="393" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">11</text>
+<text x="393" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">11</text>
+<rect x="383" y="547.7500" width="20" height="110.2500" fill="#176d91"><title>11 月　73.5 mm</title></rect>
+<circle cx="393" cy="274.544" r="4.5" fill="#bc471f"><title>11 月　7.33 °C</title></circle>
+<text x="423" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">12</text>
+<text x="423" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">12</text>
+<rect x="413" y="551.0500" width="20" height="106.9500" fill="#176d91"><title>12 月　71.3 mm</title></rect>
+<circle cx="423" cy="282.672" r="4.5" fill="#bc471f"><title>12 月　4.79 °C</title></circle>
+<polyline points="93,284.752 123,284.336 153,278.512 183,269.136 213,258.736 243,248.464 273,241.584 303,242.608 333,251.120 363,261.872 393,274.544 423,282.672" stroke="#bc471f" fill="none" stroke-width="3"/>
+<text x="36" y="387" font-size="14" text-anchor="start" font-weight="400" fill="#152e43">月</text>
+<text x="36" y="683" font-size="16" text-anchor="start" font-weight="400" fill="#152e43">月</text>
+<text x="36" y="727" font-size="19" text-anchor="start" font-weight="700" fill="#152e43">氣溫年較差 13.5 °C</text>
+<text x="438" y="727" font-size="19" text-anchor="end" font-weight="700" fill="#152e43">降水最多在 11 月</text>
+<text x="458" y="125" font-size="26" text-anchor="start" font-weight="700" fill="#152e43">華沙</text>
+<text x="860" y="124" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">52.23°N   21.01°E</text>
+<text x="458" y="175" font-size="19" text-anchor="start" font-weight="700" fill="#bc471f">月均溫（°C）</text>
+<text x="458" y="449" font-size="19" text-anchor="start" font-weight="700" fill="#176d91">估計月降水量（mm）</text>
+<path d="M500 362.0 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="366.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">-20</text>
+<path d="M500 330.0 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="334.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">-10</text>
+<path d="M500 298.0 H860" stroke="#152e43" stroke-width="1.5"/>
+<text x="490" y="302.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">0</text>
+<path d="M500 266.0 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="270.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">10</text>
+<path d="M500 234.0 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="238.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">20</text>
+<path d="M500 202.0 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="206.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">30</text>
+<path d="M500 658 H860" stroke="#152e43" stroke-width="1"/>
+<text x="490" y="664" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">0</text>
+<path d="M500 613 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="619" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">30</text>
+<path d="M500 568 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="574" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">60</text>
+<path d="M500 523 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="529" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">90</text>
+<path d="M500 478 H860" stroke="#c6d5db" stroke-width="1"/>
+<text x="490" y="484" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">120</text>
+<text x="515" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">1</text>
+<text x="515" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">1</text>
+<rect x="505" y="590.1100" width="20" height="67.8900" fill="#176d91"><title>1 月　45.3 mm</title></rect>
+<circle cx="515" cy="310.704" r="4.5" fill="#bc471f"><title>1 月　-3.97 °C</title></circle>
+<text x="545" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">2</text>
+<text x="545" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">2</text>
+<rect x="535" y="600.3904" width="20" height="57.6096" fill="#176d91"><title>2 月　38.4 mm</title></rect>
+<circle cx="545" cy="305.200" r="4.5" fill="#bc471f"><title>2 月　-2.25 °C</title></circle>
+<text x="575" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">3</text>
+<text x="575" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">3</text>
+<rect x="565" y="599.8750" width="20" height="58.1250" fill="#176d91"><title>3 月　38.8 mm</title></rect>
+<circle cx="575" cy="290.512" r="4.5" fill="#bc471f"><title>3 月　2.34 °C</title></circle>
+<text x="605" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">4</text>
+<text x="605" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">4</text>
+<rect x="595" y="596.3500" width="20" height="61.6500" fill="#176d91"><title>4 月　41.1 mm</title></rect>
+<circle cx="605" cy="270.224" r="4.5" fill="#bc471f"><title>4 月　8.68 °C</title></circle>
+<text x="635" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">5</text>
+<text x="635" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">5</text>
+<rect x="625" y="547.3300" width="20" height="110.6700" fill="#176d91"><title>5 月　73.8 mm</title></rect>
+<circle cx="635" cy="251.888" r="4.5" fill="#bc471f"><title>5 月　14.41 °C</title></circle>
+<text x="665" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">6</text>
+<text x="665" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">6</text>
+<rect x="655" y="558.1000" width="20" height="99.9000" fill="#176d91"><title>6 月　66.6 mm</title></rect>
+<circle cx="665" cy="239.952" r="4.5" fill="#bc471f"><title>6 月　18.14 °C</title></circle>
+<text x="695" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">7</text>
+<text x="695" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">7</text>
+<rect x="685" y="544.5400" width="20" height="113.4600" fill="#176d91"><title>7 月　75.6 mm</title></rect>
+<circle cx="695" cy="232.016" r="4.5" fill="#bc471f"><title>7 月　20.62 °C</title></circle>
+<text x="725" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">8</text>
+<text x="725" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">8</text>
+<rect x="715" y="565.0000" width="20" height="93.0000" fill="#176d91"><title>8 月　62.0 mm</title></rect>
+<circle cx="725" cy="234.000" r="4.5" fill="#bc471f"><title>8 月　20.0 °C</title></circle>
+<text x="755" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">9</text>
+<text x="755" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">9</text>
+<rect x="745" y="580.1500" width="20" height="77.8500" fill="#176d91"><title>9 月　51.9 mm</title></rect>
+<circle cx="755" cy="251.024" r="4.5" fill="#bc471f"><title>9 月　14.68 °C</title></circle>
+<text x="785" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">10</text>
+<text x="785" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">10</text>
+<rect x="775" y="584.9950" width="20" height="73.0050" fill="#176d91"><title>10 月　48.7 mm</title></rect>
+<circle cx="785" cy="271.120" r="4.5" fill="#bc471f"><title>10 月　8.4 °C</title></circle>
+<text x="815" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">11</text>
+<text x="815" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">11</text>
+<rect x="805" y="594.1000" width="20" height="63.9000" fill="#176d91"><title>11 月　42.6 mm</title></rect>
+<circle cx="815" cy="286.928" r="4.5" fill="#bc471f"><title>11 月　3.46 °C</title></circle>
+<text x="845" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">12</text>
+<text x="845" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">12</text>
+<rect x="835" y="591.9700" width="20" height="66.0300" fill="#176d91"><title>12 月　44.0 mm</title></rect>
+<circle cx="845" cy="302.672" r="4.5" fill="#bc471f"><title>12 月　-1.46 °C</title></circle>
+<polyline points="515,310.704 545,305.200 575,290.512 605,270.224 635,251.888 665,239.952 695,232.016 725,234.000 755,251.024 785,271.120 815,286.928 845,302.672" stroke="#bc471f" fill="none" stroke-width="3"/>
+<text x="458" y="387" font-size="14" text-anchor="start" font-weight="400" fill="#152e43">月</text>
+<text x="458" y="683" font-size="16" text-anchor="start" font-weight="400" fill="#152e43">月</text>
+<text x="458" y="727" font-size="19" text-anchor="start" font-weight="700" fill="#152e43">氣溫年較差 24.6 °C</text>
+<text x="860" y="727" font-size="19" text-anchor="end" font-weight="700" fill="#152e43">降水最多在 7 月</text>
+<text x="880" y="125" font-size="26" text-anchor="start" font-weight="700" fill="#152e43">莫斯科</text>
+<text x="1282" y="124" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">55.75°N   37.62°E</text>
+<text x="880" y="175" font-size="19" text-anchor="start" font-weight="700" fill="#bc471f">月均溫（°C）</text>
+<text x="880" y="449" font-size="19" text-anchor="start" font-weight="700" fill="#176d91">估計月降水量（mm）</text>
+<path d="M922 362.0 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="366.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">-20</text>
+<path d="M922 330.0 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="334.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">-10</text>
+<path d="M922 298.0 H1282" stroke="#152e43" stroke-width="1.5"/>
+<text x="912" y="302.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">0</text>
+<path d="M922 266.0 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="270.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">10</text>
+<path d="M922 234.0 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="238.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">20</text>
+<path d="M922 202.0 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="206.0" font-size="16" text-anchor="end" font-weight="400" fill="#152e43">30</text>
+<path d="M922 658 H1282" stroke="#152e43" stroke-width="1"/>
+<text x="912" y="664" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">0</text>
+<path d="M922 613 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="619" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">30</text>
+<path d="M922 568 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="574" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">60</text>
+<path d="M922 523 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="529" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">90</text>
+<path d="M922 478 H1282" stroke="#c6d5db" stroke-width="1"/>
+<text x="912" y="484" font-size="17" text-anchor="end" font-weight="400" fill="#152e43">120</text>
+<text x="937" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">1</text>
+<text x="937" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">1</text>
+<rect x="927" y="585.4600" width="20" height="72.5400" fill="#176d91"><title>1 月　48.4 mm</title></rect>
+<circle cx="937" cy="332.080" r="4.5" fill="#bc471f"><title>1 月　-10.65 °C</title></circle>
+<text x="967" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">2</text>
+<text x="967" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">2</text>
+<rect x="957" y="594.8836" width="20" height="63.1164" fill="#176d91"><title>2 月　42.1 mm</title></rect>
+<circle cx="967" cy="328.784" r="4.5" fill="#bc471f"><title>2 月　-9.62 °C</title></circle>
+<text x="997" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">3</text>
+<text x="997" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">3</text>
+<rect x="987" y="594.2950" width="20" height="63.7050" fill="#176d91"><title>3 月　42.5 mm</title></rect>
+<circle cx="997" cy="310.992" r="4.5" fill="#bc471f"><title>3 月　-4.06 °C</title></circle>
+<text x="1027" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">4</text>
+<text x="1027" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">4</text>
+<rect x="1017" y="584.2000" width="20" height="73.8000" fill="#176d91"><title>4 月　49.2 mm</title></rect>
+<circle cx="1027" cy="284.688" r="4.5" fill="#bc471f"><title>4 月　4.16 °C</title></circle>
+<text x="1057" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">5</text>
+<text x="1057" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">5</text>
+<rect x="1047" y="528.7300" width="20" height="129.2700" fill="#176d91"><title>5 月　86.2 mm</title></rect>
+<circle cx="1057" cy="257.648" r="4.5" fill="#bc471f"><title>5 月　12.61 °C</title></circle>
+<text x="1087" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">6</text>
+<text x="1087" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">6</text>
+<rect x="1077" y="529.7500" width="20" height="128.2500" fill="#176d91"><title>6 月　85.5 mm</title></rect>
+<circle cx="1087" cy="246.864" r="4.5" fill="#bc471f"><title>6 月　15.98 °C</title></circle>
+<text x="1117" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">7</text>
+<text x="1117" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">7</text>
+<rect x="1107" y="518.0350" width="20" height="139.9650" fill="#176d91"><title>7 月　93.3 mm</title></rect>
+<circle cx="1117" cy="237.264" r="4.5" fill="#bc471f"><title>7 月　18.98 °C</title></circle>
+<text x="1147" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">8</text>
+<text x="1147" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">8</text>
+<rect x="1137" y="545.0050" width="20" height="112.9950" fill="#176d91"><title>8 月　75.3 mm</title></rect>
+<circle cx="1147" cy="242.864" r="4.5" fill="#bc471f"><title>8 月　17.23 °C</title></circle>
+<text x="1177" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">9</text>
+<text x="1177" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">9</text>
+<rect x="1167" y="561.7000" width="20" height="96.3000" fill="#176d91"><title>9 月　64.2 mm</title></rect>
+<circle cx="1177" cy="261.136" r="4.5" fill="#bc471f"><title>9 月　11.52 °C</title></circle>
+<text x="1207" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">10</text>
+<text x="1207" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">10</text>
+<rect x="1197" y="553.8400" width="20" height="104.1600" fill="#176d91"><title>10 月　69.4 mm</title></rect>
+<circle cx="1207" cy="284.432" r="4.5" fill="#bc471f"><title>10 月　4.24 °C</title></circle>
+<text x="1237" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">11</text>
+<text x="1237" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">11</text>
+<rect x="1227" y="571.6000" width="20" height="86.4000" fill="#176d91"><title>11 月　57.6 mm</title></rect>
+<circle cx="1237" cy="305.008" r="4.5" fill="#bc471f"><title>11 月　-2.19 °C</title></circle>
+<text x="1267" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">12</text>
+<text x="1267" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#152e43">12</text>
+<rect x="1257" y="579.4150" width="20" height="78.5850" fill="#176d91"><title>12 月　52.4 mm</title></rect>
+<circle cx="1267" cy="322.736" r="4.5" fill="#bc471f"><title>12 月　-7.73 °C</title></circle>
+<polyline points="937,332.080 967,328.784 997,310.992 1027,284.688 1057,257.648 1087,246.864 1117,237.264 1147,242.864 1177,261.136 1207,284.432 1237,305.008 1267,322.736" stroke="#bc471f" fill="none" stroke-width="3"/>
+<text x="880" y="387" font-size="14" text-anchor="start" font-weight="400" fill="#152e43">月</text>
+<text x="880" y="683" font-size="16" text-anchor="start" font-weight="400" fill="#152e43">月</text>
+<text x="880" y="727" font-size="19" text-anchor="start" font-weight="700" fill="#152e43">氣溫年較差 29.6 °C</text>
+<text x="1282" y="727" font-size="19" text-anchor="end" font-weight="700" fill="#152e43">降水最多在 7 月</text>
+<path d="M36 755 H1284" stroke="#152e43" stroke-width="1.5"/>
+<text x="36" y="791" font-size="18" text-anchor="start" font-weight="400" fill="#152e43">格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。</text>
+<text x="36" y="824" font-size="17" text-anchor="start" font-weight="400" fill="#152e43">資料來源　NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。</text>
+</g></svg>

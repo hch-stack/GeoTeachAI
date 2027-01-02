@@ -1,0 +1,47 @@
+GeoTeachAI 地理教學標準圖庫
+課綱代碼供選圖參考。先看資料期間與限制。概念示意圖不能當觀測值，練習與空白版不含預設題目。
+完整來源、課綱與四種圖版 https://hch-stack.github.io/GeoTeachAI/standard/index.json
+全球氣候 · 世界氣候比較｜降水的季節分布｜統計圖表｜地Ba-Ⅴ-1 地Ba-Ⅴ-3
+格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。
+https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-rain.csv
+全球氣候 · 歐洲由西向東的氣溫年較差｜統計圖表｜地Ba-Ⅴ-1 地Ba-Ⅴ-3
+格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。
+https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/world-range.csv
+全球氣候 · 世界表層洋流｜五大副熱帶環流｜概念示意圖｜地Ba-Ⅴ-2
+選繪主要流系。CSV 僅為圖號對照，不能量測流速、實際路徑或季節變動。
+https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres.svg
+圖號與名稱對照，非觀測 https://hch-stack.github.io/GeoTeachAI/standard/ocean/gyres.csv
+全球氣候 · 世界主要洋流｜十處年平均流向｜實證地圖｜地Ba-Ⅴ-2
+十處網格年平均向量，非即時海況。CSV 含逐點原表網址。
+https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters.svg
+觀測點與原表連結 https://hch-stack.github.io/GeoTeachAI/standard/ocean/drifters.csv
+臺灣氣候 · 臺灣北部、東北部與南部的降水季節變化｜統計圖表｜地Ac-Ⅳ-2 地Ba-Ⅴ-1
+各站僅代表當地。臺北站於 1992 年 2 月至 1997 年 8 月暫遷臺北師院。常年值無法呈現個別年份的天氣。
+https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-season.csv
+臺灣氣候 · 臺灣不同海拔測站的氣溫與降水｜統計圖表｜地Ac-Ⅳ-2 地Ba-Ⅴ-1
+三站的緯度相近，坡向及地形仍有差異。站間溫差不能直接推算全臺各地的氣溫垂直遞減率。
+https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/climate/tw-height.csv
+臺灣地形 · 臺灣本島的高程分布與東西剖面｜實證地圖｜地Ab-Ⅳ-2
+格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。
+https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/terrain/taiwan-relief.csv
+地形判讀 · 花東縱谷玉里附近的等高線與剖面｜實證地圖｜地Bb-Ⅴ-3
+格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。
+https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/terrain/east-contours.csv
+全球板塊 · 全球板塊邊界與地震震央｜實證地圖｜地Bb-Ⅴ-1 地Db-Ⅴ-3
+震央可重疊，規模類型可能不同。模型邊界不等同活動斷層，地震分布不能用來預測災損。
+https://hch-stack.github.io/GeoTeachAI/standard/society/pacific.svg
+震央清單，板塊線另見圖層 https://hch-stack.github.io/GeoTeachAI/standard/society/pacific.csv
+人口地理 · 臺灣幼年與高齡人口占比的變化｜統計圖表｜地Ad-Ⅳ-2 地Bc-Ⅴ-1
+涵蓋臺澎金馬 368 個鄉鎮市區。圖中省略 15–64 歲組，兩條線的占比合計未達 100%。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。
+https://hch-stack.github.io/GeoTeachAI/standard/society/ageing.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/society/ageing.csv
+人口地理 · 2025 年底六都人口年齡結構｜統計圖表｜地Ad-Ⅳ-2
+各市長條全長均為 100%，無法比較人口總數。標示值經四捨五入，加總可能略有差異。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。
+https://hch-stack.github.io/GeoTeachAI/standard/society/cityages.svg
+繪圖資料 https://hch-stack.github.io/GeoTeachAI/standard/society/cityages.csv

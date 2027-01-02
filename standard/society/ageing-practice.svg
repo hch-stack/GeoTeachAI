@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif"><title>臺灣幼年與高齡人口占比的變化</title><rect width="1200" height="820" fill="white"/>
+<text x="44" y="54" fill="#182831" text-anchor="start" font-size="34" font-weight="700">臺灣幼年與高齡人口占比的變化</text>
+<text x="44" y="103" fill="#182831" text-anchor="start" font-size="21" font-weight="400">各年年底該年齡組人數 ÷ 同年全臺戶籍人口 × 100%</text>
+<path d="M745 95h60" fill="none" stroke="#086981" stroke-width="3" stroke-dasharray="9 5"/>
+<path d="M769 89h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<text x="819" y="103" fill="#182831" text-anchor="start" font-size="20" font-weight="400">0–14 歲</text>
+<path d="M959 95h60" fill="none" stroke="#b63817" stroke-width="3" />
+<circle cx="989.00" cy="95.00" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<text x="1033" y="103" fill="#182831" text-anchor="start" font-size="20" font-weight="400">65 歲以上</text>
+<path d="M112 645H1127" fill="none" stroke="#555" stroke-width="1" />
+<text x="94" y="652" fill="#182831" text-anchor="end" font-size="19" font-weight="400">0%</text>
+<path d="M112 545H1127" fill="none" stroke="#cbd8dc" stroke-width="1" />
+<text x="94" y="552" fill="#182831" text-anchor="end" font-size="19" font-weight="400">5%</text>
+<path d="M112 445H1127" fill="none" stroke="#cbd8dc" stroke-width="1" />
+<text x="94" y="452" fill="#182831" text-anchor="end" font-size="19" font-weight="400">10%</text>
+<path d="M112 345H1127" fill="none" stroke="#cbd8dc" stroke-width="1" />
+<text x="94" y="352" fill="#182831" text-anchor="end" font-size="19" font-weight="400">15%</text>
+<path d="M112 245H1127" fill="none" stroke="#cbd8dc" stroke-width="1" />
+<text x="94" y="252" fill="#182831" text-anchor="end" font-size="19" font-weight="400">20%</text>
+<path d="M112 145H1127" fill="none" stroke="#cbd8dc" stroke-width="1" />
+<text x="94" y="152" fill="#182831" text-anchor="end" font-size="19" font-weight="400">25%</text>
+<text x="154" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2018</text>
+<text x="286" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2019</text>
+<text x="418" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2020</text>
+<text x="550" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2021</text>
+<text x="682" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2022</text>
+<text x="814" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2023</text>
+<text x="946" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2024</text>
+<text x="1078" y="681" fill="#182831" text-anchor="middle" font-size="20" font-weight="400">2025</text>
+<path d="M154,386.554 286,389.92 418,393.452 550,397.738 682,402.644 814,406.456 946,410.61 1078,414.786" fill="none" stroke="#086981" stroke-width="3" stroke-dasharray="9 5"/>
+<path d="M148 380.554h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M280 383.92h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M412 387.452h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M544 391.738h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M676 396.644h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M808 400.456h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M940 404.61h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M1072 408.786h12v12h-12Z" fill="#086981" stroke="white" stroke-width="0.6" />
+<path d="M154,353.888 286,339.352 418,323.514 550,307.97400000000005 682,293.756 814,278.056 946,261.354 1078,243.856" fill="none" stroke="#b63817" stroke-width="3" />
+<circle cx="154.00" cy="353.89" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="286.00" cy="339.35" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="418.00" cy="323.51" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="550.00" cy="307.97" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="682.00" cy="293.76" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="814.00" cy="278.06" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="946.00" cy="261.35" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<circle cx="1078.00" cy="243.86" r="7" fill="#b63817" stroke="white" stroke-width=".65"/>
+<path d="M44 722H1156" fill="none" stroke="#cbd8dc" stroke-width="2" />
+<text x="44" y="757" fill="#182831" text-anchor="start" font-size="16" font-weight="400">涵蓋臺澎金馬 368 個鄉鎮市區。圖中省略 15–64 歲組，兩條線的占比合計未達 100%。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。</text>
+<text x="44" y="793" fill="#41545c" text-anchor="start" font-size="16" font-weight="400">資料來源　內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版</text>
+</svg>

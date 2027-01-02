@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif"><title>2025 年底六都人口年齡結構</title><rect width="1200" height="820" fill="white"/>
+<text x="44" y="54" fill="#222" text-anchor="start" font-size="34" font-weight="700">2025 年底六都人口年齡結構</text>
+<text x="44" y="103" fill="#222" text-anchor="start" font-size="21" font-weight="400">各年齡組占該市年底戶籍人口的百分比</text>
+<path d="M620 84h23v20h-23Z" fill="#555" stroke="#777" stroke-width="0.6" />
+<text x="654" y="102" fill="#222" text-anchor="start" font-size="20" font-weight="400">0–14 歲</text>
+<path d="M800 84h23v20h-23Z" fill="#eee" stroke="#777" stroke-width="0.6" />
+<text x="834" y="102" fill="#222" text-anchor="start" font-size="20" font-weight="400">15–64 歲</text>
+<path d="M980 84h23v20h-23Z" fill="#111" stroke="#777" stroke-width="0.6" />
+<text x="1014" y="102" fill="#222" text-anchor="start" font-size="20" font-weight="400">65 歲以上</text>
+<text x="142.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">0%</text>
+<path d="M142.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="240.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">10%</text>
+<path d="M240.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="338.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">20%</text>
+<path d="M338.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="436.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">30%</text>
+<path d="M436.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="534.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">40%</text>
+<path d="M534.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="632.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">50%</text>
+<path d="M632.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="730.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">60%</text>
+<path d="M730.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="828.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">70%</text>
+<path d="M828.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="926.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">80%</text>
+<path d="M926.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="1024.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">90%</text>
+<path d="M1024.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="1122.0" y="167" fill="#222" text-anchor="middle" font-size="18" font-weight="400">100%</text>
+<path d="M1122.0 181V678" fill="none" stroke="#ccc" stroke-width="1" />
+<text x="122" y="234" fill="#222" text-anchor="end" font-size="22" font-weight="700">臺北市</text>
+<path d="M142 198h117.26141388403477v55h-117.26141388403477Z" fill="#555" stroke="white" stroke-width="1" />
+<text x="200.63070694201738" y="233" fill="white" text-anchor="middle" font-size="19" font-weight="700">12.0%</text>
+<path d="M259.26141388403477 198h625.8034266759636v55h-625.8034266759636Z" fill="#eee" stroke="white" stroke-width="1" />
+<text x="572.1631272220166" y="233" fill="#222" text-anchor="middle" font-size="19" font-weight="700">63.9%</text>
+<path d="M885.0648405599984 198h236.9351594400016v55h-236.9351594400016Z" fill="#111" stroke="white" stroke-width="1" />
+<text x="1003.5324202799992" y="233" fill="white" text-anchor="middle" font-size="19" font-weight="700">24.2%</text>
+<text x="122" y="316" fill="#222" text-anchor="end" font-size="22" font-weight="700">新北市</text>
+<path d="M142 280h105.36857534962523v55h-105.36857534962523Z" fill="#555" stroke="white" stroke-width="1" />
+<text x="194.68428767481262" y="315" fill="white" text-anchor="middle" font-size="19" font-weight="700">10.8%</text>
+<path d="M247.36857534962525 280h679.1344558029742v55h-679.1344558029742Z" fill="#eee" stroke="white" stroke-width="1" />
+<text x="586.9358032511124" y="315" fill="#222" text-anchor="middle" font-size="19" font-weight="700">69.3%</text>
+<path d="M926.5030311525995 280h195.49696884740055v55h-195.49696884740055Z" fill="#111" stroke="white" stroke-width="1" />
+<text x="1024.2515155762999" y="315" fill="white" text-anchor="middle" font-size="19" font-weight="700">19.9%</text>
+<text x="122" y="398" fill="#222" text-anchor="end" font-size="22" font-weight="700">桃園市</text>
+<path d="M142 362h128.68006790352538v55h-128.68006790352538Z" fill="#555" stroke="white" stroke-width="1" />
+<text x="206.34003395176268" y="397" fill="white" text-anchor="middle" font-size="19" font-weight="700">13.1%</text>
+<path d="M270.68006790352536 362h687.4663136181556v55h-687.4663136181556Z" fill="#eee" stroke="white" stroke-width="1" />
+<text x="614.4132247126031" y="397" fill="#222" text-anchor="middle" font-size="19" font-weight="700">70.1%</text>
+<path d="M958.146381521681 362h163.85361847831902v55h-163.85361847831902Z" fill="#111" stroke="white" stroke-width="1" />
+<text x="1040.0731907608404" y="397" fill="white" text-anchor="middle" font-size="19" font-weight="700">16.7%</text>
+<text x="122" y="480" fill="#222" text-anchor="end" font-size="22" font-weight="700">臺中市</text>
+<path d="M142 444h124.948876838309v55h-124.948876838309Z" fill="#555" stroke="white" stroke-width="1" />
+<text x="204.4744384191545" y="479" fill="white" text-anchor="middle" font-size="19" font-weight="700">12.7%</text>
+<path d="M266.948876838309 444h684.5597906894454v55h-684.5597906894454Z" fill="#eee" stroke="white" stroke-width="1" />
+<text x="609.2287721830317" y="479" fill="#222" text-anchor="middle" font-size="19" font-weight="700">69.9%</text>
+<path d="M951.5086675277544 444h170.49133247224563v55h-170.49133247224563Z" fill="#111" stroke="white" stroke-width="1" />
+<text x="1036.7543337638772" y="479" fill="white" text-anchor="middle" font-size="19" font-weight="700">17.4%</text>
+<text x="122" y="562" fill="#222" text-anchor="end" font-size="22" font-weight="700">臺南市</text>
+<path d="M142 526h108.50599494622605v55h-108.50599494622605Z" fill="#555" stroke="white" stroke-width="1" />
+<text x="196.25299747311303" y="561" fill="white" text-anchor="middle" font-size="19" font-weight="700">11.1%</text>
+<path d="M250.50599494622605 526h670.7959774939176v55h-670.7959774939176Z" fill="#eee" stroke="white" stroke-width="1" />
+<text x="585.9039836931848" y="561" fill="#222" text-anchor="middle" font-size="19" font-weight="700">68.4%</text>
+<path d="M921.3019724401436 526h200.69802755985634v55h-200.69802755985634Z" fill="#111" stroke="white" stroke-width="1" />
+<text x="1021.6509862200718" y="561" fill="white" text-anchor="middle" font-size="19" font-weight="700">20.5%</text>
+<text x="122" y="644" fill="#222" text-anchor="end" font-size="22" font-weight="700">高雄市</text>
+<path d="M142 608h106.07256455199379v55h-106.07256455199379Z" fill="#555" stroke="white" stroke-width="1" />
+<text x="195.03628227599688" y="643" fill="white" text-anchor="middle" font-size="19" font-weight="700">10.8%</text>
+<path d="M248.0725645519938 608h670.1603835875442v55h-670.1603835875442Z" fill="#eee" stroke="white" stroke-width="1" />
+<text x="583.1527563457659" y="643" fill="#222" text-anchor="middle" font-size="19" font-weight="700">68.4%</text>
+<path d="M918.2329481395379 608h203.76705186046212v55h-203.76705186046212Z" fill="#111" stroke="white" stroke-width="1" />
+<text x="1020.116474069769" y="643" fill="white" text-anchor="middle" font-size="19" font-weight="700">20.8%</text>
+<path d="M44 722H1156" fill="none" stroke="#ccc" stroke-width="2" />
+<text x="44" y="757" fill="#222" text-anchor="start" font-size="16" font-weight="400">各市長條全長均為 100%，無法比較人口總數。標示值經四捨五入，加總可能略有差異。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。</text>
+<text x="44" y="793" fill="#555" text-anchor="start" font-size="16" font-weight="400">資料來源　內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版</text>
+</svg>

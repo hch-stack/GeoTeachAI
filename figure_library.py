@@ -181,6 +181,7 @@ def publish():
         for n in (0,1):
             compact(f'{name}-0-{n}', [('課綱配圖已逐條重審，查看適用範圍', BASE+name+'.txt')])
     start.append('依課綱代碼查圖與適用限制 '+compact('lessons',[(s,compact('stage-'+str(i),lines)) for i,(s,lines) in enumerate(by_stage.items())]))
+    start.insert(1,'氣候、洋流、地形、板塊、人口標準圖 '+SITE+'standard/start.txt')
     start.extend(['完整 JSON '+BASE+'index.json','教師找圖 '+BASE+'index.html'])
     (OUT/'start.txt').write_text('\n'.join(start)+'\n')
     save(OUT/'index.json',dict(guide=BASE+'start.txt',groups=GROUPS,items=list(records_by_id.values())))

@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="850" viewBox="0 0 1320 850" role="img" xml:lang="zh-Hant">
+<title>臺灣不同海拔測站的氣溫與降水｜1991–2020 年測站常年值</title><desc>上圖為月均溫折線，下圖為月降水量長條，三欄採相同刻度。</desc>
+<rect width="1320" height="850" fill="white"/>
+<g fill="#151515" font-family="Noto Sans CJK TC,Microsoft JhengHei,sans-serif">
+<text x="36" y="54" font-size="33" text-anchor="start" font-weight="700" fill="#151515">臺灣不同海拔測站的氣溫與降水</text>
+<text x="1284" y="51" font-size="22" text-anchor="end" font-weight="400" fill="#151515">1991–2020 年測站常年值</text>
+<path d="M36 78 H1284" stroke="#151515" stroke-width="2"/>
+<text x="36" y="125" font-size="26" text-anchor="start" font-weight="700" fill="#151515">樣點 甲</text>
+<path d="M152 128 H438" stroke="#151515" stroke-width="1"/>
+<text x="36" y="175" font-size="19" text-anchor="start" font-weight="700" fill="#111111">月均溫（°C）</text>
+<text x="36" y="449" font-size="19" text-anchor="start" font-weight="700" fill="#606060">月降水量（mm）</text>
+<path d="M78 362.0 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="366.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">-10</text>
+<path d="M78 330.0 H438" stroke="#151515" stroke-width="1.5"/>
+<text x="68" y="334.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">0</text>
+<path d="M78 298.0 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="302.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">10</text>
+<path d="M78 266.0 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="270.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">20</text>
+<path d="M78 234.0 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="238.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">30</text>
+<path d="M78 202.0 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="206.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">40</text>
+<path d="M78 658 H438" stroke="#151515" stroke-width="1"/>
+<text x="68" y="664" font-size="17" text-anchor="end" font-weight="400" fill="#151515">0</text>
+<path d="M78 613 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="619" font-size="17" text-anchor="end" font-weight="400" fill="#151515">250</text>
+<path d="M78 568 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="574" font-size="17" text-anchor="end" font-weight="400" fill="#151515">500</text>
+<path d="M78 523 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="529" font-size="17" text-anchor="end" font-weight="400" fill="#151515">750</text>
+<path d="M78 478 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="68" y="484" font-size="17" text-anchor="end" font-weight="400" fill="#151515">1000</text>
+<text x="93" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">1</text>
+<text x="93" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">1</text>
+<text x="123" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">2</text>
+<text x="123" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">2</text>
+<text x="153" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">3</text>
+<text x="153" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">3</text>
+<text x="183" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">4</text>
+<text x="183" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">4</text>
+<text x="213" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">5</text>
+<text x="213" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">5</text>
+<text x="243" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">6</text>
+<text x="243" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">6</text>
+<text x="273" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">7</text>
+<text x="273" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">7</text>
+<text x="303" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">8</text>
+<text x="303" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">8</text>
+<text x="333" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">9</text>
+<text x="333" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">9</text>
+<text x="363" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">10</text>
+<text x="363" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">10</text>
+<text x="393" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">11</text>
+<text x="393" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">11</text>
+<text x="423" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">12</text>
+<text x="423" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">12</text>
+<text x="36" y="387" font-size="14" text-anchor="start" font-weight="400" fill="#151515">月</text>
+<text x="36" y="683" font-size="16" text-anchor="start" font-weight="400" fill="#151515">月</text>
+<path d="M36 731 H438" stroke="#cccccc" stroke-width="1"/>
+<text x="458" y="125" font-size="26" text-anchor="start" font-weight="700" fill="#151515">樣點 乙</text>
+<path d="M574 128 H860" stroke="#151515" stroke-width="1"/>
+<text x="458" y="175" font-size="19" text-anchor="start" font-weight="700" fill="#111111">月均溫（°C）</text>
+<text x="458" y="449" font-size="19" text-anchor="start" font-weight="700" fill="#606060">月降水量（mm）</text>
+<path d="M500 362.0 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="366.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">-10</text>
+<path d="M500 330.0 H860" stroke="#151515" stroke-width="1.5"/>
+<text x="490" y="334.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">0</text>
+<path d="M500 298.0 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="302.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">10</text>
+<path d="M500 266.0 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="270.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">20</text>
+<path d="M500 234.0 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="238.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">30</text>
+<path d="M500 202.0 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="206.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">40</text>
+<path d="M500 658 H860" stroke="#151515" stroke-width="1"/>
+<text x="490" y="664" font-size="17" text-anchor="end" font-weight="400" fill="#151515">0</text>
+<path d="M500 613 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="619" font-size="17" text-anchor="end" font-weight="400" fill="#151515">250</text>
+<path d="M500 568 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="574" font-size="17" text-anchor="end" font-weight="400" fill="#151515">500</text>
+<path d="M500 523 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="529" font-size="17" text-anchor="end" font-weight="400" fill="#151515">750</text>
+<path d="M500 478 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="490" y="484" font-size="17" text-anchor="end" font-weight="400" fill="#151515">1000</text>
+<text x="515" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">1</text>
+<text x="515" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">1</text>
+<text x="545" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">2</text>
+<text x="545" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">2</text>
+<text x="575" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">3</text>
+<text x="575" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">3</text>
+<text x="605" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">4</text>
+<text x="605" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">4</text>
+<text x="635" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">5</text>
+<text x="635" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">5</text>
+<text x="665" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">6</text>
+<text x="665" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">6</text>
+<text x="695" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">7</text>
+<text x="695" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">7</text>
+<text x="725" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">8</text>
+<text x="725" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">8</text>
+<text x="755" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">9</text>
+<text x="755" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">9</text>
+<text x="785" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">10</text>
+<text x="785" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">10</text>
+<text x="815" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">11</text>
+<text x="815" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">11</text>
+<text x="845" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">12</text>
+<text x="845" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">12</text>
+<text x="458" y="387" font-size="14" text-anchor="start" font-weight="400" fill="#151515">月</text>
+<text x="458" y="683" font-size="16" text-anchor="start" font-weight="400" fill="#151515">月</text>
+<path d="M458 731 H860" stroke="#cccccc" stroke-width="1"/>
+<text x="880" y="125" font-size="26" text-anchor="start" font-weight="700" fill="#151515">樣點 丙</text>
+<path d="M996 128 H1282" stroke="#151515" stroke-width="1"/>
+<text x="880" y="175" font-size="19" text-anchor="start" font-weight="700" fill="#111111">月均溫（°C）</text>
+<text x="880" y="449" font-size="19" text-anchor="start" font-weight="700" fill="#606060">月降水量（mm）</text>
+<path d="M922 362.0 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="366.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">-10</text>
+<path d="M922 330.0 H1282" stroke="#151515" stroke-width="1.5"/>
+<text x="912" y="334.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">0</text>
+<path d="M922 298.0 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="302.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">10</text>
+<path d="M922 266.0 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="270.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">20</text>
+<path d="M922 234.0 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="238.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">30</text>
+<path d="M922 202.0 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="206.0" font-size="16" text-anchor="end" font-weight="400" fill="#151515">40</text>
+<path d="M922 658 H1282" stroke="#151515" stroke-width="1"/>
+<text x="912" y="664" font-size="17" text-anchor="end" font-weight="400" fill="#151515">0</text>
+<path d="M922 613 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="619" font-size="17" text-anchor="end" font-weight="400" fill="#151515">250</text>
+<path d="M922 568 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="574" font-size="17" text-anchor="end" font-weight="400" fill="#151515">500</text>
+<path d="M922 523 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="529" font-size="17" text-anchor="end" font-weight="400" fill="#151515">750</text>
+<path d="M922 478 H1282" stroke="#cccccc" stroke-width="1"/>
+<text x="912" y="484" font-size="17" text-anchor="end" font-weight="400" fill="#151515">1000</text>
+<text x="937" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">1</text>
+<text x="937" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">1</text>
+<text x="967" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">2</text>
+<text x="967" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">2</text>
+<text x="997" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">3</text>
+<text x="997" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">3</text>
+<text x="1027" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">4</text>
+<text x="1027" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">4</text>
+<text x="1057" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">5</text>
+<text x="1057" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">5</text>
+<text x="1087" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">6</text>
+<text x="1087" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">6</text>
+<text x="1117" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">7</text>
+<text x="1117" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">7</text>
+<text x="1147" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">8</text>
+<text x="1147" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">8</text>
+<text x="1177" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">9</text>
+<text x="1177" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">9</text>
+<text x="1207" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">10</text>
+<text x="1207" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">10</text>
+<text x="1237" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">11</text>
+<text x="1237" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">11</text>
+<text x="1267" y="387" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">12</text>
+<text x="1267" y="683" font-size="16" text-anchor="middle" font-weight="400" fill="#151515">12</text>
+<text x="880" y="387" font-size="14" text-anchor="start" font-weight="400" fill="#151515">月</text>
+<text x="880" y="683" font-size="16" text-anchor="start" font-weight="400" fill="#151515">月</text>
+<path d="M880 731 H1282" stroke="#cccccc" stroke-width="1"/>
+<path d="M36 755 H1284" stroke="#151515" stroke-width="1.5"/>
+<text x="36" y="791" font-size="18" text-anchor="start" font-weight="400" fill="#151515">三站的緯度相近，坡向及地形仍有差異。站間溫差不能直接推算全臺各地的氣溫垂直遞減率。</text>
+<text x="36" y="824" font-size="17" text-anchor="start" font-weight="400" fill="#151515">資料來源　中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。</text>
+</g></svg>

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "world-rain",
+    "title": "世界氣候比較｜降水的季節分布",
+    "unit": "全球氣候",
+    "category": "統計圖表",
+    "level": "必備",
+    "codes": [
+      "地Ba-Ⅴ-1",
+      "地Ba-Ⅴ-3"
+    ],
+    "source": "NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。",
+    "limit": "格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。",
+    "url": "https://power.larc.nasa.gov/docs/services/api/temporal/climatology/"
+  },
+  {
+    "id": "world-range",
+    "title": "歐洲由西向東的氣溫年較差",
+    "unit": "全球氣候",
+    "category": "統計圖表",
+    "level": "延伸",
+    "codes": [
+      "地Ba-Ⅴ-1",
+      "地Ba-Ⅴ-3"
+    ],
+    "source": "NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。",
+    "limit": "格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。",
+    "url": "https://power.larc.nasa.gov/docs/services/api/temporal/climatology/"
+  },
+  {
+    "id": "tw-season",
+    "title": "臺灣北部、東北部與南部的降水季節變化",
+    "unit": "臺灣氣候",
+    "category": "統計圖表",
+    "level": "必備",
+    "codes": [
+      "地Ac-Ⅳ-2",
+      "地Ba-Ⅴ-1"
+    ],
+    "source": "中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。",
+    "limit": "各站僅代表當地。臺北站於 1992 年 2 月至 1997 年 8 月暫遷臺北師院。常年值無法呈現個別年份的天氣。",
+    "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html"
+  },
+  {
+    "id": "tw-height",
+    "title": "臺灣不同海拔測站的氣溫與降水",
+    "unit": "臺灣氣候",
+    "category": "統計圖表",
+    "level": "延伸",
+    "codes": [
+      "地Ac-Ⅳ-2",
+      "地Ba-Ⅴ-1"
+    ],
+    "source": "中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。",
+    "limit": "三站的緯度相近，坡向及地形仍有差異。站間溫差不能直接推算全臺各地的氣溫垂直遞減率。",
+    "url": "https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html"
+  }
+]

@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>地理教學標準圖庫｜GeoTeachAI</title>
+<style>
+*{box-sizing:border-box}body{background:#f5f6f0;margin:0;color:#193b31;font:16px/1.65 system-ui,sans-serif}main{max-width:1080px;padding:24px 20px 100px;margin:auto}a{color:#12614c;text-underline-offset:4px}
+header,nav,.links{display:flex;flex-wrap:wrap;gap:8px;align-items:center}header{gap:18px;font-size:15px;border-bottom:1px solid #cad6ca;padding-bottom:14px}header b{margin-right:auto}
+h1{font-size:clamp(26px,5vw,40px);margin:36px 0 0}h2{margin:42px 0 14px}small{font-weight:600;color:#4b7065;font-size:15px}h3{font-size:22px;margin:4px 0 16px;line-height:1.4}
+p{color:#455c54;margin:10px 0 20px}nav a,.links a{background:#fff;border:1px solid #c4d6ca;border-radius:10px;padding:9px 14px;text-decoration:none}nav a:hover,.links a:hover,.links a:first-child{background:#165241;color:white}
+article{display:grid;grid-template-columns:48% 1fr;gap:24px;background:white;border-radius:18px;margin-bottom:16px;padding:22px;border:1px solid #dce4d9;align-items:center;overflow-wrap:anywhere}
+article:target{border-color:#23795c}img{width:100%;display:block}summary{cursor:pointer;color:#12614c;font-weight:bold;padding:8px 0}article p,details,.links{font-size:15px}
+@media(max-width:760px){article{grid-template-columns:1fr;padding:14px;gap:12px}main{padding:16px 12px 60px}.links{display:grid;grid-template-columns:1fr 1fr;text-align:center}header{gap:10px}nav a{padding:8px 10px}}
+</style>
+<main><header><b><a href="../">GeoTeachAI</a></b><a href="../gallery/">現成圖庫</a><a href="../blank.html">空白底圖</a><a href="start.txt">AI 索引</a></header>
+<h1>地理教學標準圖庫</h1>
+<p>選單元，點圖放大，或直接下載可編輯的 SVG。練習版保留圖形供判讀，空白版留給學生動手畫。課綱代碼供選圖參考。</p>
+
+<nav><a href="#u0">全球氣候</a><a href="#u1">臺灣氣候</a><a href="#u2">臺灣地形</a><a href="#u3">地形判讀</a><a href="#u4">全球板塊</a><a href="#u5">人口地理</a></nav>
+<h2 id="u0"><small>01</small> 全球氣候</h2>
+<article id="world-rain"><a class="preview" href="climate/world-rain.svg"><img loading="lazy" alt="放大檢視世界氣候比較｜降水的季節分布" src="climate/world-rain.svg"></a>
+<div><small>必備　/　統計圖表</small><h3>世界氣候比較｜降水的季節分布</h3><div class="links"><a download href="climate/world-rain.svg">彩色</a><a download href="climate/world-rain-bw.svg">黑白印刷</a><a download href="climate/world-rain-practice.svg">學生練習</a><a download href="climate/world-rain-blank.svg">空白</a></div>
+<p>格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ba-V-1.html">地Ba-Ⅴ-1 氣候要素。</a>　<a href="../lessons/G-Ba-V-3.html">地Ba-Ⅴ-3 氣候類型。</a><p><a href="https://power.larc.nasa.gov/docs/services/api/temporal/climatology/">NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。</a></p>
+<a download href="climate/world-rain.csv">繪圖資料 CSV</a>　<a href="climate/build.py">Python 原始碼</a>　<a href="#world-rain">圖件連結</a></details></div></article>
+<article id="world-range"><a class="preview" href="climate/world-range.svg"><img loading="lazy" alt="放大檢視歐洲由西向東的氣溫年較差" src="climate/world-range.svg"></a>
+<div><small>延伸　/　統計圖表</small><h3>歐洲由西向東的氣溫年較差</h3><div class="links"><a download href="climate/world-range.svg">彩色</a><a download href="climate/world-range-bw.svg">黑白印刷</a><a download href="climate/world-range-practice.svg">學生練習</a><a download href="climate/world-range-blank.svg">空白</a></div>
+<p>格網平均值無法代表整座城市。估計月降水量採每日平均量乘當月平均天數，2 月按 28.24 天計算。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ba-V-1.html">地Ba-Ⅴ-1 氣候要素。</a>　<a href="../lessons/G-Ba-V-3.html">地Ba-Ⅴ-3 氣候類型。</a><p><a href="https://power.larc.nasa.gov/docs/services/api/temporal/climatology/">NASA POWER Climatology v2.10.2 · MERRA-2 · CC BY 4.0｜2001–2025 年，GeoTeachAI 換算月量並繪圖。</a></p>
+<a download href="climate/world-range.csv">繪圖資料 CSV</a>　<a href="climate/build.py">Python 原始碼</a>　<a href="#world-range">圖件連結</a></details></div></article>
+<article id="gyres"><a class="preview" href="ocean/gyres.svg"><img loading="lazy" alt="放大檢視世界表層洋流｜五大副熱帶環流" src="ocean/gyres.svg"></a>
+<div><small>必備　/　概念示意圖</small><h3>世界表層洋流｜五大副熱帶環流</h3><div class="links"><a download href="ocean/gyres.svg">彩色</a><a download href="ocean/gyres-bw.svg">黑白印刷</a><a download href="ocean/gyres-practice.svg">學生練習</a><a download href="ocean/gyres-blank.svg">空白</a></div>
+<p>選繪主要流系。CSV 僅為圖號對照，不能量測流速、實際路徑或季節變動。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ba-V-2.html">地Ba-Ⅴ-2 大氣環流與洋流。</a><p><a href="https://oceanservice.noaa.gov/education/tutorial_currents/04currents3.html">NOAA Ocean Service、Britannica｜概念整理</a> · <a href="https://www.britannica.com/science/ocean-current">補充來源</a></p>
+<a download href="ocean/gyres.csv">圖號與名稱對照，非觀測 CSV</a>　<a href="ocean/build.py">Python 原始碼</a>　<a href="#gyres">圖件連結</a></details></div></article>
+<article id="drifters"><a class="preview" href="ocean/drifters.svg"><img loading="lazy" alt="放大檢視世界主要洋流｜十處年平均流向" src="ocean/drifters.svg"></a>
+<div><small>探究　/　實證地圖</small><h3>世界主要洋流｜十處年平均流向</h3><div class="links"><a download href="ocean/drifters.svg">彩色</a><a download href="ocean/drifters-bw.svg">黑白印刷</a><a download href="ocean/drifters-practice.svg">學生練習</a><a download href="ocean/drifters-blank.svg">空白</a></div>
+<p>十處網格年平均向量，非即時海況。CSV 含逐點原表網址。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ba-V-2.html">地Ba-Ⅴ-2 大氣環流與洋流。</a><p><a href="https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html">NOAA Global Drifter Program · CC BY 4.0</a></p>
+<a download href="ocean/drifters.csv">觀測點與原表連結 CSV</a>　<a href="ocean/build.py">Python 原始碼</a>　<a href="#drifters">圖件連結</a></details></div></article>
+<h2 id="u1"><small>02</small> 臺灣氣候</h2>
+<article id="tw-season"><a class="preview" href="climate/tw-season.svg"><img loading="lazy" alt="放大檢視臺灣北部、東北部與南部的降水季節變化" src="climate/tw-season.svg"></a>
+<div><small>必備　/　統計圖表</small><h3>臺灣北部、東北部與南部的降水季節變化</h3><div class="links"><a download href="climate/tw-season.svg">彩色</a><a download href="climate/tw-season-bw.svg">黑白印刷</a><a download href="climate/tw-season-practice.svg">學生練習</a><a download href="climate/tw-season-blank.svg">空白</a></div>
+<p>各站僅代表當地。臺北站於 1992 年 2 月至 1997 年 8 月暫遷臺北師院。常年值無法呈現個別年份的天氣。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ac-IV-2.html">地Ac-Ⅳ-2 臺灣的氣候特色。</a>　<a href="../lessons/G-Ba-V-1.html">地Ba-Ⅴ-1 氣候要素。</a><p><a href="https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html">中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。</a></p>
+<a download href="climate/tw-season.csv">繪圖資料 CSV</a>　<a href="climate/build.py">Python 原始碼</a>　<a href="#tw-season">圖件連結</a></details></div></article>
+<article id="tw-height"><a class="preview" href="climate/tw-height.svg"><img loading="lazy" alt="放大檢視臺灣不同海拔測站的氣溫與降水" src="climate/tw-height.svg"></a>
+<div><small>延伸　/　統計圖表</small><h3>臺灣不同海拔測站的氣溫與降水</h3><div class="links"><a download href="climate/tw-height.svg">彩色</a><a download href="climate/tw-height-bw.svg">黑白印刷</a><a download href="climate/tw-height-practice.svg">學生練習</a><a download href="climate/tw-height-blank.svg">空白</a></div>
+<p>三站的緯度相近，坡向及地形仍有差異。站間溫差不能直接推算全臺各地的氣溫垂直遞減率。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ac-IV-2.html">地Ac-Ⅳ-2 臺灣的氣候特色。</a>　<a href="../lessons/G-Ba-V-1.html">地Ba-Ⅴ-1 氣候要素。</a><p><a href="https://www.cwa.gov.tw/V8/C/C/Statistics/monthlymean.html">中央氣象署｜臺灣測站氣候統計，1991–2020 年。政府資料開放授權條款第 1 版。</a></p>
+<a download href="climate/tw-height.csv">繪圖資料 CSV</a>　<a href="climate/build.py">Python 原始碼</a>　<a href="#tw-height">圖件連結</a></details></div></article>
+<h2 id="u2"><small>03</small> 臺灣地形</h2>
+<article id="taiwan-relief"><a class="preview" href="terrain/taiwan-relief.svg"><img loading="lazy" alt="放大檢視臺灣本島的高程分布與東西剖面" src="terrain/taiwan-relief.svg"></a>
+<div><small>必備　/　實證地圖</small><h3>臺灣本島的高程分布與東西剖面</h3><div class="links"><a download href="terrain/taiwan-relief.svg">彩色</a><a download href="terrain/taiwan-relief-bw.svg">黑白印刷</a><a download href="terrain/taiwan-relief-practice.svg">學生練習</a><a download href="terrain/taiwan-relief-blank.svg">空白</a></div>
+<p>格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ab-IV-2.html">地Ab-Ⅳ-2 臺灣主要地形的分布與特色。</a><p><a href="https://doi.org/10.25921/fd45-gt74">NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域</a></p>
+<a download href="terrain/taiwan-relief.csv">繪圖資料 CSV</a>　<a href="terrain/build.py">Python 原始碼</a>　<a href="#taiwan-relief">圖件連結</a></details></div></article>
+<h2 id="u3"><small>04</small> 地形判讀</h2>
+<article id="east-contours"><a class="preview" href="terrain/east-contours.svg"><img loading="lazy" alt="放大檢視花東縱谷玉里附近的等高線與剖面" src="terrain/east-contours.svg"></a>
+<div><small>必備　/　實證地圖</small><h3>花東縱谷玉里附近的等高線與剖面</h3><div class="links"><a download href="terrain/east-contours.svg">彩色</a><a download href="terrain/east-contours-bw.svg">黑白印刷</a><a download href="terrain/east-contours-practice.svg">學生練習</a><a download href="terrain/east-contours-blank.svg">空白</a></div>
+<p>格距約 1.7 至 1.9 公里，等高線由格網內插。剖面垂直誇大，不宜量測局部坡度或峰高。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Bb-V-3.html">地Bb-Ⅴ-3 地形辨識。</a><p><a href="https://doi.org/10.25921/fd45-gt74">NOAA NCEI ETOPO 2022 60 角秒地表抽樣，公眾領域</a></p>
+<a download href="terrain/east-contours.csv">繪圖資料 CSV</a>　<a href="terrain/build.py">Python 原始碼</a>　<a href="#east-contours">圖件連結</a></details></div></article>
+<h2 id="u4"><small>05</small> 全球板塊</h2>
+<article id="pacific"><a class="preview" href="society/pacific.svg"><img loading="lazy" alt="放大檢視全球板塊邊界與地震震央" src="society/pacific.svg"></a>
+<div><small>必備　/　實證地圖</small><h3>全球板塊邊界與地震震央</h3><div class="links"><a download href="society/pacific.svg">彩色</a><a download href="society/pacific-bw.svg">黑白印刷</a><a download href="society/pacific-practice.svg">學生練習</a><a download href="society/pacific-blank.svg">空白</a></div>
+<p>震央可重疊，規模類型可能不同。模型邊界不等同活動斷層，地震分布不能用來預測災損。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Bb-V-1.html">地Bb-Ⅴ-1 地形營力。</a>　<a href="../lessons/G-Db-V-3.html">地Db-Ⅴ-3 問題探究：利用地圖觀察或標定某地表現象的發生地點，討論其空間分布型態與成因。</a><p><a href="https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&amp;starttime=2020-01-01&amp;endtime=2024-12-31T23:59:59.999&amp;minmagnitude=6&amp;eventtype=earthquake">USGS ComCat｜Natural Earth 1:110m｜PB2002 Peter Bird (2003) / Hugo Ahlenius, Nordpil via fraxen · ODC-By 1.0</a></p>
+<a download href="society/pacific.csv">震央清單，板塊線另見圖層 CSV</a>　<a href="society/build.py">Python 原始碼</a>　<a href="#pacific">圖件連結</a></details></div></article>
+<h2 id="u5"><small>06</small> 人口地理</h2>
+<article id="ageing"><a class="preview" href="society/ageing.svg"><img loading="lazy" alt="放大檢視臺灣幼年與高齡人口占比的變化" src="society/ageing.svg"></a>
+<div><small>必備　/　統計圖表</small><h3>臺灣幼年與高齡人口占比的變化</h3><div class="links"><a download href="society/ageing.svg">彩色</a><a download href="society/ageing-bw.svg">黑白印刷</a><a download href="society/ageing-practice.svg">學生練習</a><a download href="society/ageing-blank.svg">空白</a></div>
+<p>涵蓋臺澎金馬 368 個鄉鎮市區。圖中省略 15–64 歲組，兩條線的占比合計未達 100%。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ad-IV-2.html">地Ad-Ⅳ-2 臺灣的人口組成。</a>　<a href="../lessons/G-Bc-V-1.html">地Bc-Ⅴ-1 人口成長與人口轉型。</a><p><a href="https://data.gov.tw/dataset/77132">內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版</a></p>
+<a download href="society/ageing.csv">繪圖資料 CSV</a>　<a href="society/build.py">Python 原始碼</a>　<a href="#ageing">圖件連結</a></details></div></article>
+<article id="cityages"><a class="preview" href="society/cityages.svg"><img loading="lazy" alt="放大檢視2025 年底六都人口年齡結構" src="society/cityages.svg"></a>
+<div><small>延伸　/　統計圖表</small><h3>2025 年底六都人口年齡結構</h3><div class="links"><a download href="society/cityages.svg">彩色</a><a download href="society/cityages-bw.svg">黑白印刷</a><a download href="society/cityages-practice.svg">學生練習</a><a download href="society/cityages-blank.svg">空白</a></div>
+<p>各市長條全長均為 100%，無法比較人口總數。標示值經四捨五入，加總可能略有差異。戶籍人口與常住人口可能不同。不可只憑占比判定人口轉型階段。</p><details><summary>課綱、來源與資料下載</summary><a href="../lessons/G-Ad-IV-2.html">地Ad-Ⅳ-2 臺灣的人口組成。</a><p><a href="https://data.gov.tw/dataset/77132">內政部戶政司「村里戶數、單一年齡人口」資料集 77132，GeoTeachAI 彙整計算｜政府資料開放授權條款第 1 版</a></p>
+<a download href="society/cityages.csv">繪圖資料 CSV</a>　<a href="society/build.py">Python 原始碼</a>　<a href="#cityages">圖件連結</a></details></div></article></main>

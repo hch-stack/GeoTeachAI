@@ -1,0 +1,32 @@
+[
+  {
+    "id": "gyres",
+    "title": "世界表層洋流｜五大副熱帶環流",
+    "unit": "全球氣候",
+    "category": "概念示意圖",
+    "level": "必備",
+    "codes": [
+      "地Ba-Ⅴ-2"
+    ],
+    "source": "NOAA Ocean Service、Britannica｜概念整理",
+    "url": "https://oceanservice.noaa.gov/education/tutorial_currents/04currents3.html",
+    "references": [
+      "https://www.britannica.com/science/ocean-current"
+    ],
+    "limit": "選繪主要流系。CSV 僅為圖號對照，不能量測流速、實際路徑或季節變動。"
+  },
+  {
+    "id": "drifters",
+    "title": "世界主要洋流｜十處年平均流向",
+    "unit": "全球氣候",
+    "category": "實證地圖",
+    "level": "探究",
+    "codes": [
+      "地Ba-Ⅴ-2"
+    ],
+    "source": "NOAA Global Drifter Program · CC BY 4.0",
+    "url": "https://erddap.aoml.noaa.gov/gdp/erddap/info/drifter_annualmeans/index.html",
+    "references": [],
+    "limit": "十處網格年平均向量，非即時海況。CSV 含逐點原表網址。"
+  }
+]
